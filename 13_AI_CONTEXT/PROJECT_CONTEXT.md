@@ -25,11 +25,20 @@ Seven Divine Origins: Solarius (Sun), Tsukuyomi (Moon), Terranus (Earth), Aether
 ## Power system
 Eidolon relates body, mind, and soul. Six paths: Aura, Arcana, Soul, Curse, Divine, Abyssal. Hybrids are possible. Every ability needs activation conditions, costs, limits, and counters. NULL GENESIS is an anomaly, not an ordinary seventh path.
 
+## Akira's first two planned Origin transformations
+- **SOLARIUS:** first awakening target Chapters 70–100; current roadmap placement Chapter 088. Classic Radiance is the initial/basic form; Solar Armor is a later advanced form that must be earned. Solar identity: solar energy, direct offense, physical reinforcement, radiant attacks, with meaningful energy consumption and overheating costs.
+- **TSUKUYOMI:** first awakening target Chapters 150–200; current roadmap placement Chapter 180. Lunar identity: soul, memory, perception, spiritual control, and balance; it must not feel like a recolored SOLARIUS. The approved concept has three stages, with Stage I/II retaining Akira's black hair and Stage III potentially introducing silver-violet hair changes.
+- Only these two transformations are planned for the first 200 chapters. The other five Origins are postponed until later story development.
+- Akira uses his approved everyday wardrobe for ordinary combat; there is no separate default combat outfit.
+
+## Chapter roadmap
+The current proposed Chapter 001–200 roadmap is stored in 08_STORY_ARCS/chapter_roadmap_001-200.md. It includes five provisional planning blocks and proposed chapter beats. Important: the master story architecture still plans seven major sagas. The five blocks in the 200-chapter roadmap are provisional groupings, not a decision to reduce the series to five sagas. Reconcile before locking final saga/chapter boundaries.
+
 ## Artifact and factions
 Eternal Soul Stone connects to the Seven Origins and is central to Astaroth's plan. Amaya's pure lunar bloodline is required by the current premise; additional conditions and true purpose remain unsettled. Factions: Eclipse Order, Arcane Academy, Shadow Guild, Divine Watchers, Abyss Cult, Black Seraphim.
 
 ## Seven planned sagas
-The Awakening; Arcane Academy; The Lost Kingdom; Abyssal Descent; The Divine War; The Eternal Moon; The Last Creation. Planning estimate: 245–310 episodes.
+The Awakening; Arcane Academy; The Lost Kingdom; Abyssal Descent; The Divine War; The Eternal Moon; The Last Creation. Planning estimate: 245–310 episodes. This macro structure remains the current series architecture until formally revised.
 
 ## Ending direction
 Bittersweet. One proposal has the realms stabilized at a permanent cost; Amaya survives with diminished lunar authority; Akira survives but loses NULL GENESIS and some memories. Exact outcome is PROPOSED, not locked.
@@ -43,4 +52,4 @@ Akira has five approved everyday outfits. Standard Casual (black-white-blue hood
 
 
 ## Official title and protagonist combat update — 2026-12-18
-The official comic title is **SEVEN SAGA** (the repository URL/name remains CURSED-DIVINITY). Akira uses his five approved everyday outfits for ordinary combat; he has no separate default combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, weaknesses, and the exact relationship to NULL GENESIS remain to be developed.
+The official comic title is **SEVEN SAGA** (the repository URL/name remains CURSED-DIVINITY). Akira uses his five approved everyday outfits for ordinary combat; he has no separate standard combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, weaknesses, and the exact relationship to NULL GENESIS remain to be developed.
