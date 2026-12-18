@@ -48,3 +48,7 @@ Every ability must define source/path, activation, range/duration, energy cost, 
 
 ## Exceptions
 NULL GENESIS is not an ordinary Eidolon path and needs separate rules. Amaya's Lunar Authority is a bloodline-linked Divine expression, not an unrestricted source of power. Neither character bypasses all constraints.
+
+
+## Akira's Seven Origin Transformations — concept approved 2026-12-18
+Akira can access seven distinct transformations associated with the Seven Divine Origins: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. These are high-complexity combat states, not ordinary Eidolon paths and not simple costume changes. Their exact source, interaction with NULL GENESIS, activation conditions, duration, costs, counters, and whether forms can be combined or chained are OPEN and require a dedicated balance specification. Do not assume that Akira can freely use all seven from the beginning.
