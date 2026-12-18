@@ -39,6 +39,7 @@
 - [Proposed Chapter Roadmap 001–200](08_STORY_ARCS/chapter_roadmap_001-200.md)
 - [Saga I — The Broken Moon: Detailed Chapters 001–030](08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md)
 - [Episode Script Template](09_EPISODES/episode_template.md)
+- [Chapter 001 — An Ordinary Day (50-panel production draft)](09_EPISODES/chapter_001_an_ordinary_day.md)
 
 ## Visual and AI production
 - [Art Direction](11_VISUAL_BIBLE/art_direction.md)
