@@ -37,6 +37,7 @@
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
 - [Seven Sagas](08_STORY_ARCS/seven_sagas.md)
 - [Proposed Chapter Roadmap 001–200](08_STORY_ARCS/chapter_roadmap_001-200.md)
+- [Saga I — The Broken Moon: Detailed Chapters 001–030](08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md)
 - [Episode Script Template](09_EPISODES/episode_template.md)
 
 ## Visual and AI production
