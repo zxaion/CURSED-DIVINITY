@@ -28,3 +28,10 @@
 - Added a mystery/foreshadowing ledger and rules to protect later reveals.
 - Confirmed continuity guardrails: no Origin transformation in Chapters 001–030; Akira remains physically outmatched; ordinary combat uses approved everyday outfits.
 - Outline remains PROPOSED pending owner review. The recurring hunter's identity and several family/pendant/NULL GENESIS mysteries remain open.
+
+
+## 2026-12-18 — Chapter 001 production script drafted
+- Added `09_EPISODES/chapter_001_an_ordinary_day.md`, a 50-panel vertical WEBTOON script with bilingual dialogue (EN/ID), camera and composition directions, acting, SFX, and panel-specific image prompts.
+- Script follows the Chapter 001 outline: morning sibling routine, household repair and breakfast, a brief anonymous watcher sighting, evening conversation, and a restrained silver glint from the old pendant.
+- Akira remains in his approved Standard Casual outfit; no combat, Origin transformation, or explained NULL GENESIS appears.
+- Script status is DRAFT. Watcher identity, pendant function/design, family history, and exact setting details remain OPEN/PROPOSED.
