@@ -32,3 +32,11 @@
 - Owner confirmed Akira uses his selected everyday outfits for ordinary combat; no separate standard combat costume.
 - Owner established seven complex-combat transformations associated with Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis.
 - Detailed transformation designs and mechanics remain to be developed.
+
+
+## 2026-12-18 — Proposed Chapter Roadmap 001–200
+- Added 08_STORY_ARCS/chapter_roadmap_001-200.md with working titles and planned story beats for all 200 chapters.
+- Recorded the owner's target window for SOLARIUS (Chapters 70–100); current proposed awakening is Chapter 088.
+- Recorded the owner's target window for TSUKUYOMI (Chapters 150–200); current proposed awakening is Chapter 180.
+- Recorded Akira's gradual progression, Amaya's parallel storyline, supporting-cast arcs, and a provisional mystery/foreshadowing ledger.
+- Explicitly marked the roadmap PROPOSED and noted that its five planning blocks must be reconciled with the existing seven-saga macro architecture before final lock.
