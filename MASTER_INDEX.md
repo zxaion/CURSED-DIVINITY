@@ -23,7 +23,7 @@
 
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
-- [Akira Kurogane](04_CHARACTERS/akira_kurogane.md)
+- [Akira Kurogane — Main Protagonist](04_CHARACTERS/akira_kurogane.md)
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
 - [Astaroth](04_CHARACTERS/astaroth.md)
 - [Supporting Cast](04_CHARACTERS/supporting_cast.md)
@@ -52,7 +52,7 @@
 
 ## Protocol for a fresh conversation
 1. Read this index, CANON_RULES.md, PROJECT_CONTEXT.md, and CURRENT_STATE.md.
-2. Consult the relevant character, lore, system, or saga file before writing.
+2. Consult relevant character, lore, system, or saga files before writing.
 3. Treat PROPOSED and OPEN material as undecided.
 4. After an approved decision, update its source document, CHANGELOG.md, and CONTINUITY_LOG.md.
 5. Keep CURRENT_STATE.md and PROJECT_CONTEXT.md concise and current.
