@@ -37,3 +37,10 @@ Last updated: 2026-12-18
 7. Outline Saga I episode by episode.
 
 Important: many detailed mechanics and ending specifics are proposals, not final canon.
+
+
+## 2026-12-18 — Protagonist profile update
+- [x] Owner's supplied character sheets designated as Akira's primary visual reference.
+- [x] Detailed protagonist profile added: 04_CHARACTERS/akira_kurogane.md.
+- [x] Project context and master index updated.
+- [ ] Confirm proposed height (182 cm), exact family history, signature katana origin, and transformation-stage designs.
