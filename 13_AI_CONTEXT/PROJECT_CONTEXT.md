@@ -3,7 +3,7 @@
 Use this compact handoff in fresh conversations. Read MASTER_INDEX.md, CANON_RULES.md, and CURRENT_STATE.md first.
 
 ## Identity
-THE CURSED DIVINITY is an original long-running fantasy action-adventure WEBTOON on modern Earth with a hidden supernatural world. Tone balances serious action and natural comedy. Visual direction: premium Korean manhwa. Target 40–60 panels per episode. English and Indonesian editions share one canon. Intended ending: emotional bittersweet.
+SEVEN SAGA is an original long-running fantasy action-adventure WEBTOON on modern Earth with a hidden supernatural world. Tone balances serious action and natural comedy. Visual direction: premium Korean manhwa. Target 40–60 panels per episode. English and Indonesian editions share one canon. Intended ending: emotional bittersweet.
 
 ## Premise
 Akira Kurogane seeks to rescue his older sister Amaya after she is abducted by forces serving Astaroth, a cursed fallen angel. Amaya is a genuine descendant of Tsukuyomi, the Moon Origin. Astaroth seeks the Eternal Soul Stone for revenge against the First Creator and to destroy the created order. Akira discovers NULL GENESIS, an anomalous ability outside ordinary classifications.
@@ -40,3 +40,7 @@ Do not treat every brainstormed name, age, ability, twist, or ending detail as c
 
 ## Approved everyday wardrobe — 2026-12-18
 Akira has five approved everyday outfits. Standard Casual (black-white-blue hooded jacket, white T-shirt, black cargo/jogger trousers, blue hanging strap, black-white-blue high-tops) is the primary/default. The other approved options are Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater. See 04_CHARACTERS/akira_kurogane.md for wardrobe details and continuity rules.
+
+
+## Official title and protagonist combat update — 2026-12-18
+The official comic title is **SEVEN SAGA** (the repository URL/name remains CURSED-DIVINITY). Akira uses his five approved everyday outfits for ordinary combat; he has no separate default combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, weaknesses, and the exact relationship to NULL GENESIS remain to be developed.
