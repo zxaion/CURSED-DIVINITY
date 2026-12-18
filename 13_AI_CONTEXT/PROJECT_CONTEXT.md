@@ -36,3 +36,7 @@ Bittersweet. One proposal has the realms stabilized at a permanent cost; Amaya s
 
 ## Continuity warnings
 Do not treat every brainstormed name, age, ability, twist, or ending detail as canon. Do not make Akira omnipotent or Amaya passive. Do not flatten Astaroth into evil-for-evil's-sake. Not all supernatural beings are evil. Comedy cannot erase consequences. Do not copy distinctive material from other franchises. When uncertain, label PROPOSED.
+
+
+## Approved everyday outfit update — 2026-12-18
+Akira's official default casual outfit is now the owner-approved three-view design: black hooded jacket with white color blocking and blue accents, white inner T-shirt, black relaxed cargo/jogger trousers with a blue hanging strap, and black-white-blue high-top sneakers. Four other casual outfit directions are documented as unapproved options in 04_CHARACTERS/akira_kurogane.md.
