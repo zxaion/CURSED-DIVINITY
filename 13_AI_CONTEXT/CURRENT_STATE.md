@@ -55,3 +55,10 @@ Important: many detailed mechanics and ending specifics are proposals, not final
 - [x] Owner approved all five outfits shown on the Akira turnaround sheet as the main everyday wardrobe set.
 - [x] Standard Casual remains the primary/default look.
 - [x] Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater are approved alternate everyday looks.
+
+
+## 2026-12-18 — Title and combat system direction
+- [x] Official comic title changed to SEVEN SAGA; repository URL remains CURSED-DIVINITY.
+- [x] Owner confirmed Akira uses his everyday wardrobe for ordinary combat; no separate standard combat outfit.
+- [x] Owner established the core concept of seven Origin-linked combat transformations.
+- [ ] Design and balance each of the seven Origin transformations individually.
