@@ -1,4 +1,4 @@
-# THE CURSED DIVINITY
+# SEVEN SAGA
 
 **Canonical Story Bible and Production Repository**
 
@@ -20,3 +20,7 @@ Read MASTER_INDEX.md, CANON_RULES.md, 13_AI_CONTEXT/PROJECT_CONTEXT.md, and 13_A
 
 ## Languages
 English and Indonesian editions share one canon. Localization can change wording, never plot facts.
+
+
+## Title update — 2026-12-18
+The official comic title is **SEVEN SAGA**. The existing GitHub repository name remains CURSED-DIVINITY for continuity of its URL; this does not change the comic's title.
