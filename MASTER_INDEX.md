@@ -1,7 +1,58 @@
 # MASTER INDEX
 
-THE CURSED DIVINITY — canonical story and production repository.
+## Project overview
+- Title: **THE CURSED DIVINITY**
+- Format: long-running vertical WEBTOON.
+- Setting: modern Earth + hidden supernatural world.
+- Tone: serious action balanced with natural comedy.
+- Visual direction: premium Korean manhwa.
+- Target: 40–60 panels per episode.
+- Languages: English and Indonesian, same canon.
+- Ending direction: emotional bittersweet.
 
-Start with `CANON_RULES.md`, `01_STORY_BIBLE/overview.md`, and `13_AI_CONTEXT/PROJECT_CONTEXT.md`.
+## Canon governance
+- [Canon Rules](CANON_RULES.md)
+- [Changelog](CHANGELOG.md)
+- [Story Bible](01_STORY_BIBLE/overview.md)
 
-See `13_AI_CONTEXT/CURRENT_STATE.md` for progress and `13_AI_CONTEXT/NEXT_TASKS.md` for priorities.
+## World and mythology
+- [Cosmology and Seven Divine Origins](02_MYTHOLOGY/cosmology.md)
+- [Six Realms](03_WORLD_BUILDING/six_realms.md)
+- [Timeline](10_TIMELINE/timeline.md)
+- [Artifacts](07_ARTIFACTS/artifacts.md)
+
+## Characters
+- [Character Index](04_CHARACTERS/character_index.md)
+- [Akira Kurogane](04_CHARACTERS/akira_kurogane.md)
+- [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
+- [Astaroth](04_CHARACTERS/astaroth.md)
+- [Supporting Cast](04_CHARACTERS/supporting_cast.md)
+- [Relationships](04_CHARACTERS/relationships.md)
+
+## Systems and organizations
+- [Eidolon Power System](05_POWER_SYSTEM/eidolon_system.md)
+- [Factions](06_FACTIONS/factions.md)
+
+## Story architecture
+- [Saga Overview](08_STORY_ARCS/saga_overview.md)
+- [Seven Sagas](08_STORY_ARCS/seven_sagas.md)
+- [Episode Script Template](09_EPISODES/episode_template.md)
+
+## Visual and AI production
+- [Art Direction](11_VISUAL_BIBLE/art_direction.md)
+- [AI Production Workflow](12_AI_PRODUCTION/workflow.md)
+
+## AI continuity handoff
+- [Project Context](13_AI_CONTEXT/PROJECT_CONTEXT.md)
+- [Current State](13_AI_CONTEXT/CURRENT_STATE.md)
+- [Open Mysteries](13_AI_CONTEXT/OPEN_MYSTERIES.md)
+- [Character Status](13_AI_CONTEXT/CHARACTER_STATUS.md)
+- [Continuity Log](13_AI_CONTEXT/CONTINUITY_LOG.md)
+- [Next Tasks](13_AI_CONTEXT/NEXT_TASKS.md)
+
+## Protocol for a fresh conversation
+1. Read this index, CANON_RULES.md, PROJECT_CONTEXT.md, and CURRENT_STATE.md.
+2. Consult the relevant character, lore, system, or saga file before writing.
+3. Treat PROPOSED and OPEN material as undecided.
+4. After an approved decision, update its source document, CHANGELOG.md, and CONTINUITY_LOG.md.
+5. Keep CURRENT_STATE.md and PROJECT_CONTEXT.md concise and current.
