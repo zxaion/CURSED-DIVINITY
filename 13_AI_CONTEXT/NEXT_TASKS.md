@@ -5,8 +5,11 @@
 - [ ] Resolve the Broken Moon incident and the pendant's role in it.
 - [ ] Decide what Amaya knows before the abduction and what clue she leaves Akira.
 - [ ] Name and define the recurring Eclipse Order hunter.
-- [ ] Convert Chapter 001 into a 40–60 panel vertical WEBTOON script.
+- [x] Draft Chapter 001 as a 50-panel vertical WEBTOON script: `09_EPISODES/chapter_001_an_ordinary_day.md` (DRAFT; creator review pending).
 - [ ] Create a chapter continuity sheet for Chapters 001–030.
+
+- [ ] Review Chapter 001 script: dialogue, visual beats, panel pacing, and image prompts.
+- [ ] Generate and QC the approved Chapter 001 panel artwork after script sign-off.
 
 ## Priority 2 — Canon decisions
 - [ ] Confirm final ages and family history of Akira and Amaya.
