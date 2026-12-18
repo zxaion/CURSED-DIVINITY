@@ -19,3 +19,12 @@
 - Akira uses his approved everyday wardrobe during ordinary combat.
 - The roadmap currently uses five provisional planning blocks. This does not replace the existing seven-saga master architecture; reconciliation is an open task.
 - All chapter titles and beats remain proposed until detailed outlines are reviewed and approved.
+
+
+## 2026-12-18 — Saga I detailed outline recorded as proposed
+- Added 30 chapter-level outlines for Saga I — The Broken Moon.
+- Each chapter includes its dramatic conflict, character movement, key scenes, and chapter-ending hook.
+- Added saga-wide character arcs for Akira, Amaya, the first Eclipse Order hunter, and Astaroth's faction presence.
+- Added a mystery/foreshadowing ledger and rules to protect later reveals.
+- Confirmed continuity guardrails: no Origin transformation in Chapters 001–030; Akira remains physically outmatched; ordinary combat uses approved everyday outfits.
+- Outline remains PROPOSED pending owner review. The recurring hunter's identity and several family/pendant/NULL GENESIS mysteries remain open.
