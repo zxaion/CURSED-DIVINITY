@@ -22,7 +22,8 @@ Last updated: 2026-12-18
 - [ ] Full technique encyclopedia and balance audit.
 - [ ] Detailed maps, locations, and faction histories.
 - [ ] Reconcile the provisional five-block 001–200 roadmap with the established seven-saga architecture.
-- [ ] Review and approve Saga I detailed outline; convert Chapter 001 into a panel script.
+- [ ] Review and approve Saga I detailed outline.
+- [x] Chapter 001 50-panel production script drafted; creator review pending.
 - [ ] Visual reference library and EN/ID lettering standards.
 
 ## Immediate priorities
