@@ -1,7 +1,7 @@
 # MASTER INDEX
 
 ## Project overview
-- Title: **THE CURSED DIVINITY**
+- Title: **SEVEN SAGA**
 - Format: long-running vertical WEBTOON.
 - Setting: modern Earth + hidden supernatural world.
 - Tone: serious action balanced with natural comedy.
