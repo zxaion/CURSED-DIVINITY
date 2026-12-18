@@ -1,6 +1,14 @@
 # NEXT TASKS
 
-## Priority 1 — Canon decisions
+## Priority 1 — Saga I review and scripting
+- [ ] Review and approve/revise the detailed Saga I outline: 08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md.
+- [ ] Resolve the Broken Moon incident and the pendant's role in it.
+- [ ] Decide what Amaya knows before the abduction and what clue she leaves Akira.
+- [ ] Name and define the recurring Eclipse Order hunter.
+- [ ] Convert Chapter 001 into a 40–60 panel vertical WEBTOON script.
+- [ ] Create a chapter continuity sheet for Chapters 001–030.
+
+## Priority 2 — Canon decisions
 - [ ] Confirm final ages and family history of Akira and Amaya.
 - [ ] Confirm supporting cast names and roles.
 - [ ] Decide the nature of the First Creator and Seven Origins.
@@ -9,25 +17,21 @@
 - [ ] Lock NULL GENESIS source, costs, stages, and hard limits.
 - [ ] Approve or revise the bittersweet ending.
 
-## Priority 2 — Character and visual bible
-- [ ] Akira: front/side/back/three-quarter, expressions, casual/combat outfits, power states.
+## Priority 3 — Character and visual bible
+- [ ] Akira: front/side/back/three-quarter, expressions, everyday outfits, and power states.
 - [ ] Amaya: views, expressions, captive outfit, lunar awakening stages.
 - [ ] Astaroth: base/fallen/combat forms, wings, halo, armor, expressions.
 - [ ] Supporting cast sheets.
 - [ ] Height chart and palette references.
 - [ ] Weapons, props, accessories.
 
-## Priority 3 — Story architecture
-- [ ] Define Broken Moon incident.
-- [ ] Reconcile proposed Chapter 001–200 roadmap's five provisional planning blocks with the seven-saga master architecture.
-- [ ] Review and finalize chapter titles and beats in 08_STORY_ARCS/chapter_roadmap_001-200.md.
-- [ ] Detail Saga I and outline Chapters 001–030 individually.
-- [ ] Build foreshadowing/payoff ledger.
+## Priority 4 — Story architecture
+- [ ] Reconcile the proposed Chapter 001–200 roadmap's five provisional planning blocks with the seven-saga master architecture.
+- [ ] Build a foreshadowing/payoff ledger across all seven sagas.
 - [ ] Track Amaya's parallel storyline.
-- [ ] Define travel, realm access, secrecy, timeline rules.
+- [ ] Define travel, realm access, secrecy, and timeline rules.
 
-## Priority 4 — Production
+## Priority 5 — Production
 - [ ] Create prompt templates tied to approved reference IDs.
 - [ ] Define panel QC rubric.
 - [ ] Set EN/ID typography and lettering rules.
-- [ ] Produce pilot episode script.
