@@ -1,44 +1,211 @@
-# AKIRA KUROGANE
+# AKIRA KUROGANE — MAIN PROTAGONIST
 
-Status: core protagonist concept established; detailed lore partly PROPOSED.
+Status: **CORE CHARACTER / VISUAL DIRECTION APPROVED BY PROJECT OWNER — 2026-12-18**. Details explicitly labeled PROPOSED remain open for later approval.
 
-## Profile
-- Role: main protagonist.
-- Age: 17 (working profile; verify before canon lock).
-- Personality: calm, intelligent, sarcastic, observant, independent.
-- Public impression: relaxed or unmotivated; privately analytical and alert.
-- Emotional center: bond with older sister Amaya.
-- Initial goal: rescue Amaya.
-- Long-term direction: understand the hidden world and prevent a larger catastrophe.
+## 1. Identity
+- Name: Akira Kurogane.
+- Role: central protagonist of THE CURSED DIVINITY.
+- Gender: male.
+- Current working age: 17.
+- Narrative function: the apparently ordinary young man whose journey from powerless outsider to a being capable of challenging the laws of creation drives the main story.
+- Emotional anchor: his older sister, Amaya Kurogane.
 
-## Behavior
-Akira avoids unnecessary effort, dislikes long meetings and being ordered around, and uses dry humor under pressure. Apparent indifference must not be confused with lack of compassion. He becomes decisive when people close to him are threatened.
+## 2. Visual canon — based on the two owner-supplied reference sheets
+The supplied full-body turnaround and facial-expression sheet are the primary visual references for Akira. Preserve the same identity across casual, combat, and transformed designs.
 
-## Combat
-Adaptive martial arts combined with supernatural techniques. He reads opponents, identifies patterns, and uses strategy rather than relying only on raw output.
+### Face and hair
+- Hair: deep black, medium length, heavily layered, messy and naturally tousled. Uneven separated strands and long irregular fringe partially cover the forehead and sometimes the eyes.
+- Hair inspiration: the layered, fragmented silhouette associated with Ken Kaneki's black-haired appearance in Tokyo Ghoul, adapted into an original design. Do not copy Kaneki's exact haircut or facial identity.
+- Eyes: solid deep black irises with very dark pupils; retain readable highlights and eye anatomy so expressions remain legible. His gaze is usually relaxed, observant, and difficult to read.
+- Face: refined handsome young male face, clean proportions, defined but not exaggerated jawline, straight nose, balanced cheekbones, and elegant facial structure. The owner requested a general face-shape direction reminiscent of Gojo Satoru; interpret this only as a broad handsome, sharp-featured aesthetic, not a replica.
+- Skin: natural light complexion, realistic texture in close-ups.
+- Expression baseline: calm, slightly tired or indifferent, subtle sarcasm. Avoid making him permanently emotionless.
 
-## NULL GENESIS
-A rare, unclassified ability associated with interacting with the structure or rules of other powers.
+### Body and proportions
+- Working height: **182 cm** (PROPOSED; adjust if the owner chooses another value).
+- Build: tall, lean-athletic, long-limbed, naturally conditioned. Defined core and functional muscle from training, not bulky bodybuilding proportions.
+- Silhouette: narrow-to-medium waist, proportionate shoulders, long legs; clothes hang loosely without hiding the overall athletic frame.
+- Maintain identical head-to-body ratio, limb length, shoulder width, and facial identity in all reference views.
 
-Proposed progression:
-1. Null Perception — perceive energy structures and weaknesses.
-2. Null Contact — disrupt energy flow through contact.
-3. Null Adaptation — adapt to certain energy rules.
-4. Null Severance — sever a connection between an ability and its source.
-5. Null Rewrite — alter a limited rule or interaction.
-6. Genesis Paradox — interact with creation-level laws.
+### Everyday outfit — visual direction approved
+- Minimal black zip hoodie or simple black hooded jacket, relaxed fit.
+- Plain white T-shirt underneath.
+- Loose black cargo trousers with restrained side pockets and functional straps.
+- Black-and-white low-top sneakers.
+- Minimal accessories; no excessive chains, logos, armor, or decorative hardware.
+- Palette: black, charcoal, white, and muted grey.
+- Keep the outfit clean and practical. It should look like ordinary modern streetwear, not a fantasy costume.
 
-These stages are a proposal, not a locked progression.
+## 3. Outfit modes
 
-## Proposed limitations
-- Requires understanding of target structure.
-- Consumes substantial energy and concentration.
-- Cannot arbitrarily erase anything.
-- Overuse may cause memory loss, identity instability, emotional damage, or soul fractures.
-- Strong opponents can resist, interrupt, deceive, or exploit incomplete understanding.
+### A. Everyday / casual
+Use the supplied full-body reference as the main guide: black hoodie, white shirt, loose black cargo pants, black-white sneakers. This is the default design for school, home, city scenes, and slice-of-life comedy.
 
-## Character arc
-Starts focused on rescuing his sister; learns to trust allies; confronts morally complex factions; accepts responsibility for wider consequences; eventually faces a costly choice concerning the world and his identity.
+### B. Combat — casual mode
+Akira initially fights in his everyday clothes or a reinforced version of them. The silhouette remains minimal. The hoodie may be removed, opened, damaged, or tied around the waist when appropriate, but preserve his recognizable black-and-white palette.
 
-## Open questions
-Family history; parents' fate; source of NULL GENESIS; exact fighting style and weapon; final stages, visuals, costs.
+### C. Combat — equipped mode
+A practical combat variation with:
+- Reinforced dark jacket or fitted upper layer that preserves freedom of movement.
+- Flexible black trousers and durable footwear.
+- Low-profile protective wraps or guards at forearms, wrists, knees, and shins.
+- No bulky armor in the early story.
+- Equipment should appear earned and upgraded through the journey.
+
+### D. Transformation mode — proposed visual progression
+Transformation must change the visual language without changing Akira's face, hair identity, or body proportions.
+1. **Initial Null Awakening:** darkened clothing accents, subtle black energy distortion, thin pale lines briefly appearing around the hands and eyes.
+2. **Null Combat Form:** streamlined black combat outfit with restrained graphite reinforcement; pale silver-white structural lines appear only when NULL GENESIS activates. No oversized armor or excessive ornaments.
+3. **Advanced Null Form:** the environment and nearby energy structures visibly distort; the outfit gains minimal geometric seams or markings. His hair may lift slightly from the energy pressure, but remains black and recognizably the same layered cut.
+4. **Genesis Paradox state:** rare and costly; the visual field becomes quiet and unnaturally clear, with black negative space and fine white structural fractures. Avoid turning this into a generic glowing god transformation.
+
+These form names and exact designs are PROPOSED until separately approved.
+
+## 4. Weapons and fighting style
+
+### Primary combat methods
+Akira is versatile, but his fighting style develops over time rather than giving him mastery of everything at the beginning.
+
+- **Empty-hand combat:** close-range striking, counters, throws, joint control, footwork, and adaptive martial arts. His early style is practical and defensive.
+- **Katana:** a precision weapon used when reach, cutting power, or a controlled finish is necessary. It is not permanently summoned at the beginning; acquisition and training should be shown.
+- **Gauntlets:** reinforced hand and forearm equipment for blocking, impact, grappling, and channeling controlled Eidolon. Early gauntlets are practical tools; later versions may be modified to withstand NULL GENESIS feedback.
+- **Weapon progression:** unarmed survival first, then a weapon learned through a mentor or earned after a major trial; gauntlets become a tactical alternative, not an automatic power multiplier.
+
+### Combat identity
+Akira observes, tests, adapts, and exploits openings. He should win early encounters through positioning, timing, and teamwork rather than hidden overwhelming strength. His later power can become extraordinary, but combat intelligence remains his signature.
+
+## 5. Personality
+- Calm and observant; speaks only when he has something useful or amusing to say.
+- Intelligent and analytical, with a dry, understated sense of humor.
+- Independent and stubborn; dislikes being controlled or burdened with pointless rules.
+- Often appears lazy or unmotivated, partly because he dislikes wasting effort.
+- Secretly compassionate; notices distress even when he pretends not to care.
+- Can be blunt, especially when someone is being arrogant or dishonest.
+- Has difficulty asking for help and tends to carry guilt privately.
+
+Comedy should emerge naturally from his deadpan reactions, practical priorities, awkward social situations, and occasional obsession with money or food. Do not reduce him to a one-note lazy genius.
+
+## 6. Family background — proposed framework
+- Akira and Amaya Kurogane are siblings and grew up relying heavily on one another.
+- Amaya is the closest person in his life and, during their ordinary years, often takes responsibility for practical matters.
+- Their family's financial situation is modest rather than wealthy. Akira is unusually conscious of expenses, small debts, repair costs, food prices, and the value of money.
+- The fate and supernatural history of their parents remain a major OPEN mystery. Do not decide that they are dead, alive, villains, or secret divine beings without approval.
+- The ordinary family life should feel genuine before the supernatural conflict destroys its stability.
+
+## 7. Motivation and goals
+### Initial goal
+Find Amaya and bring her home safely. At first, Akira does not seek power, fame, revenge, or a heroic title.
+
+### Developing goals
+- Become strong enough that he will not be helpless when someone he loves is threatened.
+- Understand why Amaya was targeted and what the hidden world is concealing.
+- Protect people who become his responsibility, even when he dislikes the role.
+- Discover the truth behind NULL GENESIS without allowing it to erase his identity.
+- Eventually decide whether creation's laws should be preserved, destroyed, or changed.
+
+## 8. Fears, weaknesses, and vulnerabilities
+The owner specifically selected three emotional weaknesses: **his past, his mistakes, and money**.
+
+### Past
+Akira is vulnerable to memories and unresolved events from his childhood. Certain reminders can disrupt his composure, especially if they connect to his family or a moment when he failed to act.
+
+### Mistakes and guilt
+He struggles to forgive himself for errors that cause harm. He may overcorrect, take reckless risks, or refuse help because he believes he must personally make things right. The exact defining past mistake is OPEN and should be developed as a meaningful story event, not a random tragic detail.
+
+### Money
+Akira is financially practical and dislikes waste. Limited funds can affect equipment, travel, food, medical treatment, and choices. Money-related comedy is welcome, but financial pressure should sometimes create real constraints.
+
+### Other vulnerabilities
+- Early physical weakness and limited combat experience.
+- Difficulty trusting others with responsibility.
+- Emotional blind spots around Amaya.
+- Overanalysis can delay action.
+- NULL GENESIS may harm memory, identity, concentration, or soul stability.
+- Opponents can exploit incomplete understanding, deception, range, hostages, terrain, and simultaneous threats.
+
+## 9. Relationships
+- **Amaya Kurogane:** older sister and emotional anchor. Akira wants to rescue her, but their relationship must mature into mutual trust and respect rather than permanent dependence.
+- **Lucien Valcrest (PROPOSED):** intellectual rival; clashes with Akira's laid-back attitude and dry humor.
+- **Reina Ashford (PROPOSED):** combat rival who challenges his discipline and helps him understand teamwork.
+- **Kael Veyron (PROPOSED):** quiet, guarded ally; their trust develops through actions rather than speeches.
+- **Miko (PROPOSED):** comic friction, food-related banter, and incomplete ancient knowledge.
+- **Seraphine Noctis (PROPOSED):** researcher/mentor dynamic; Akira questions her methods while relying on her expertise.
+- **Astaroth:** ideological and existential antagonist. Astaroth sees the system as a prison; Akira must discover whether freedom can be achieved without destroying everyone.
+
+All supporting-cast relationships remain subject to final character approval.
+
+## 10. Personality development
+1. **Ordinary Akira:** sarcastic, detached, practical, avoids trouble; family is his priority.
+2. **Powerless survivor:** frightened and frustrated by the hidden world's scale; learns basic discipline and accepts help.
+3. **Reluctant fighter:** becomes more responsible but still resists leadership and emotional exposure.
+4. **Trusted teammate:** learns that protecting others does not mean controlling every outcome.
+5. **Burdened protector:** faces the consequences of his mistakes and the danger of using NULL GENESIS.
+6. **Mature protagonist:** accepts uncertainty, shares responsibility, and chooses his values independently of revenge or fear.
+
+He should retain humor and recognizable personality throughout; growth is not a transformation into a permanently grim character.
+
+## 11. Power journey — weak to extraordinary, with earned progression
+The power curve is intentionally gradual. Akira must face defeats, training, tactical setbacks, injuries, and consequences.
+
+### Stage 0 — Ordinary / unawakened
+- No reliable combat ability and no recognized Eidolon classification.
+- Vulnerable to ordinary trained fighters and supernatural threats.
+- Survives through observation, escape, improvisation, and help from others.
+
+### Stage 1 — First perception
+- Begins to notice abnormal energy patterns and danger cues.
+- Cannot yet control or cancel powers.
+- Learns basic conditioning, defense, and weapon safety.
+- Must retreat from opponents who outclass him.
+
+### Stage 2 — Null Perception
+- Can identify parts of an ability's structure, energy flow, or activation pattern.
+- Understanding is incomplete; false readings and unfamiliar techniques can mislead him.
+- Gains tactical advantage, not raw invulnerability.
+
+### Stage 3 — Null Contact
+- Through direct contact and precise timing, can disrupt a limited energy flow.
+- Requires proximity, concentration, and a correct read.
+- Stronger opponents can overpower, interrupt, or punish contact attempts.
+
+### Stage 4 — Null Adaptation
+- Can adjust to specific patterns after exposure and analysis.
+- Adaptation is not instant immunity and does not make repeated attacks harmless.
+- Each adaptation has limits and may fail against a changed technique.
+
+### Stage 5 — Null Severance
+- Can sever a defined connection between an ability and its source under strict conditions.
+- Requires a clear understanding of the connection and carries significant cost.
+- Cannot sever every power, concept, life, or law at will.
+
+### Stage 6 — Null Rewrite
+- Can alter a narrow rule or interaction within a limited target, duration, and scope.
+- Requires exceptional understanding and a substantial resource cost.
+- Errors may damage Akira's own memory, identity, or soul.
+
+### Stage 7 — Genesis Paradox
+- Can interact with creation-level structures in exceptional circumstances.
+- This is not limitless omnipotence. Conditions, opposition, and irreversible consequences remain.
+- The exact final form and its cost are OPEN.
+
+## 12. Trials required for progression
+Every major advancement must be earned through some combination of:
+- Physical training and recovery.
+- Tactical defeat and analysis.
+- Emotional confrontation with guilt or fear.
+- Learning from allies and accepting help.
+- A difficult choice with lasting consequences.
+- Understanding the target power's structure.
+- Sacrificing a resource, advantage, memory, or safe option.
+
+Never unlock a new stage simply because the plot needs Akira to win. Each new ability must have an activation condition, limitation, counter, and cost recorded in the Eidolon/NULL GENESIS rules.
+
+## 13. Character writing rules
+- Akira may be unusually talented, but he is not competent at everything from page one.
+- Keep his black hair, black eyes, facial identity, and lean-athletic silhouette consistent.
+- His everyday outfit remains minimal and recognizably close to the supplied reference.
+- Combat and transformation outfits evolve in clear, documented steps.
+- Do not make money weakness a gag in every scene; use it selectively.
+- His past mistake must have emotional and narrative consequences.
+- Keep Amaya important without making Akira's entire personality dependent on her.
+- His rise to overwhelming strength must feel costly, gradual, and earned.
