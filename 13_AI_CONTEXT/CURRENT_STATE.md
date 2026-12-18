@@ -16,13 +16,17 @@ Last updated: 2026-12-18
 - [x] Seven-saga macro outline.
 - [x] Episode script template and AI production workflow.
 - [x] Visual direction and AI context handoff.
+- [x] Proposed Chapter 001–200 roadmap saved in 08_STORY_ARCS/chapter_roadmap_001-200.md.
+- [x] Roadmap includes chapter titles, planned story beats, character progression, mysteries, and SOLARIUS/TSUKUYOMI target windows.
 
 ## Still to do
 - [ ] Final canon lock for cosmology and chronology.
 - [ ] Final supporting cast approval and character sheets.
 - [ ] Full technique encyclopedia and balance audit.
 - [ ] Detailed maps, locations, and faction histories.
-- [ ] Episode-by-episode saga outlines.
+- [ ] Reconcile the provisional five-block 001–200 roadmap with the existing seven-saga master architecture.
+- [ ] Finalize the 001–200 roadmap after saga reconciliation.
+- [ ] Develop Saga I chapter-by-chapter outlines.
 - [ ] Episode 1 script.
 - [ ] Visual reference library.
 - [ ] English/Indonesian lettering standards.
@@ -34,7 +38,8 @@ Last updated: 2026-12-18
 4. Define Eternal Soul Stone's exact purpose and activation conditions.
 5. Lock NULL GENESIS costs and hard limits.
 6. Create canonical character sheets.
-7. Outline Saga I episode by episode.
+7. Reconcile macro saga structure with Chapter 001–200 roadmap.
+8. Outline Saga I episode by episode.
 
 Important: many detailed mechanics and ending specifics are proposals, not final canon.
 
@@ -62,3 +67,11 @@ Important: many detailed mechanics and ending specifics are proposals, not final
 - [x] Owner confirmed Akira uses his everyday wardrobe for ordinary combat; no separate standard combat outfit.
 - [x] Owner established the core concept of seven Origin-linked combat transformations.
 - [ ] Design and balance each of the seven Origin transformations individually.
+
+
+## 2026-12-18 — Chapter roadmap 001–200 recorded
+- [x] Saved the proposed 200-chapter roadmap at 08_STORY_ARCS/chapter_roadmap_001-200.md.
+- [x] Recorded SOLARIUS target window at Chapters 70–100; current proposed first awakening at Chapter 088.
+- [x] Recorded TSUKUYOMI target window at Chapters 150–200; current proposed first awakening at Chapter 180.
+- [x] Recorded that no third Origin transformation is planned in this 200-chapter stretch.
+- [ ] Reconcile the roadmap's five provisional planning blocks with the established seven-saga architecture before finalizing macro continuity.
