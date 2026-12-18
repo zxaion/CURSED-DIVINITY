@@ -36,6 +36,7 @@
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
 - [Seven Sagas](08_STORY_ARCS/seven_sagas.md)
+- [Proposed Chapter Roadmap 001–200](08_STORY_ARCS/chapter_roadmap_001-200.md)
 - [Episode Script Template](09_EPISODES/episode_template.md)
 
 ## Visual and AI production
