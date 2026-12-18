@@ -38,28 +38,33 @@ The supplied full-body turnaround and facial-expression sheet are the primary vi
 
 ## 3. Outfit modes
 
-### A. Everyday / casual
-Use the supplied full-body reference as the main guide: black hoodie, white shirt, loose black cargo pants, black-white sneakers. This is the default design for school, home, city scenes, and slice-of-life comedy.
+### A. Everyday / casual wardrobe
+Akira has five owner-approved everyday outfits. Standard Casual (black-white-blue hooded jacket, white T-shirt, black cargo/jogger trousers with blue strap, black-white-blue high-top sneakers) is his primary/default look. The other approved options are Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater. Use the wardrobe notes in this file to select a look appropriate to the scene.
 
-### B. Combat — casual mode
-Akira initially fights in his everyday clothes or a reinforced version of them. The silhouette remains minimal. The hoodie may be removed, opened, damaged, or tied around the waist when appropriate, but preserve his recognizable black-and-white palette.
+### B. Ordinary combat — no separate combat costume
+**Owner decision — 2026-12-18:** Akira uses his everyday wardrobe for ordinary combat. Do not design or assign him a separate standard combat outfit. He fights in whichever of his five approved everyday looks he is wearing in that scene. Clothing may become dirty, torn, wet, or damaged as a consequence of combat, but do not automatically replace it with armor or a tactical uniform.
 
-### C. Combat — equipped mode
-A practical combat variation with:
-- Reinforced dark jacket or fitted upper layer that preserves freedom of movement.
-- Flexible black trousers and durable footwear.
-- Low-profile protective wraps or guards at forearms, wrists, knees, and shins.
-- No bulky armor in the early story.
-- Equipment should appear earned and upgraded through the journey.
+Katana, gauntlets, and empty-hand combat are fighting methods/equipment, not reasons to change his base outfit. Protective equipment may be used only when a specific story situation justifies it and should not become a default costume.
 
-### D. Transformation mode — proposed visual progression
-Transformation must change the visual language without changing Akira's face, hair identity, or body proportions.
-1. **Initial Null Awakening:** darkened clothing accents, subtle black energy distortion, thin pale lines briefly appearing around the hands and eyes.
-2. **Null Combat Form:** streamlined black combat outfit with restrained graphite reinforcement; pale silver-white structural lines appear only when NULL GENESIS activates. No oversized armor or excessive ornaments.
-3. **Advanced Null Form:** the environment and nearby energy structures visibly distort; the outfit gains minimal geometric seams or markings. His hair may lift slightly from the energy pressure, but remains black and recognizably the same layered cut.
-4. **Genesis Paradox state:** rare and costly; the visual field becomes quiet and unnaturally clear, with black negative space and fine white structural fractures. Avoid turning this into a generic glowing god transformation.
+### C. Seven Origin Transformations — core concept approved
+For complex or high-level combat, Akira can enter **seven distinct transformation states**, each associated with one of the Seven Divine Origins:
+1. **Solarius — Sun**
+2. **Tsukuyomi — Moon**
+3. **Terranus — Earth**
+4. **Aetherion — Space**
+5. **Chronos — Time**
+6. **Noxaris — Void**
+7. **Genesis — Origin**
 
-These form names and exact designs are PROPOSED until separately approved.
+These are seven Origin-linked combat transformations, not seven everyday outfits and not seven unrelated characters. They are connected to Akira's exceptional power and the story's Seven Origins framework. Their individual names, visual designs, abilities, activation conditions, duration, costs, weaknesses, compatibility, and progression remain OPEN for dedicated design and balancing.
+
+### D. Transformation design continuity
+- Each transformation must be visually distinct and immediately identifiable by silhouette, energy language, and restrained Origin-specific motifs.
+- Preserve Akira's core identity: same face, deep-black eyes, black layered hair, and recognizable body proportions.
+- Transformation may alter or manifest parts of clothing/armor, but should not erase his recognizable base silhouette without a story reason.
+- Transformations are for complex/high-level combat; routine fights remain in his selected everyday outfit.
+- Do not treat the seven forms as automatically mastered or freely switchable at the beginning. Unlocking and controlling them must be earned through story trials and carry meaningful limits/costs.
+- NULL GENESIS remains Akira's anomalous core ability; the exact relationship between it and the seven Origin transformations must be developed consistently with the cosmology.
 
 ## 4. Weapons and fighting style
 
