@@ -47,3 +47,10 @@
 - Expanded every chapter with conflict, character development, key scenes, and an ending hook/cliffhanger.
 - Added Saga I character arcs, mystery/foreshadowing controls, pacing guidance, continuity rules, and production checklist.
 - Preserved all details as PROPOSED pending creator review; no open mystery was silently promoted to canon.
+
+
+## 2026-12-18 — Chapter 001 production script draft
+- Added `09_EPISODES/chapter_001_an_ordinary_day.md` with a complete 50-panel vertical WEBTOON production script.
+- Included shot/camera direction, character action and expression, English dialogue with Indonesian localization, SFX, and an image prompt for every panel.
+- Preserved Chapter 001 outline beats and continuity: ordinary sibling life, anonymous watcher, evening question, and restrained pendant glint.
+- Marked the script DRAFT; character identity details, watcher, pendant function, and other unresolved matters remain open pending creator review.
