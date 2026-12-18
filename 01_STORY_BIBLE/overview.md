@@ -1,4 +1,4 @@
-# THE CURSED DIVINITY — STORY BIBLE
+# SEVEN SAGA — STORY BIBLE
 
 ## Premise
 On a modern Earth that appears ordinary, a hidden supernatural society coexists with humanity. Spirits, cursed entities, monsters, ancient clans, angels, demons, and divine beings operate behind a veil.
@@ -39,3 +39,7 @@ Serious danger has lasting consequences. Humor comes from character dynamics and
 
 ## Canon caution
 The broad premise and selected direction are established. Many detailed names, mechanics, factions, twists, and ending specifics remain PROPOSED until explicitly approved.
+
+
+## Official title update — 2026-12-18
+The comic's official title is now **SEVEN SAGA**, replacing the previous working title. The existing GitHub repository URL remains unchanged.
