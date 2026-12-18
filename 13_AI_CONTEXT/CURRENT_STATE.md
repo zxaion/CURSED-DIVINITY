@@ -44,3 +44,8 @@ Important: many detailed mechanics and ending specifics are proposals, not final
 - [x] Detailed protagonist profile added: 04_CHARACTERS/akira_kurogane.md.
 - [x] Project context and master index updated.
 - [ ] Confirm proposed height (182 cm), exact family history, signature katana origin, and transformation-stage designs.
+
+
+## 2026-12-18 — Everyday outfit decision
+- [x] Owner approved the black-white-blue hooded jacket turnaround as Akira's official everyday outfit.
+- [x] Four additional casual outfit concepts documented as optional, not yet individually canon-locked.
