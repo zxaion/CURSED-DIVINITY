@@ -209,3 +209,29 @@ Never unlock a new stage simply because the plot needs Akira to win. Each new ab
 - His past mistake must have emotional and narrative consequences.
 - Keep Amaya important without making Akira's entire personality dependent on her.
 - His rise to overwhelming strength must feel costly, gradual, and earned.
+
+
+## 3A. Everyday outfit decision — 2026-12-18
+**Owner-approved default everyday outfit:** the newly supplied three-view design sheet (front, side, back). This replaces the earlier plain black hoodie + white T-shirt + cargo pants as the default design.
+
+### Official default outfit
+- Black casual hooded jacket with white panels/stripes and restrained electric-blue accents.
+- White inner T-shirt.
+- Black relaxed-fit jogger/cargo trousers with practical side pockets.
+- Blue hanging strap detail at the trouser waist/side.
+- Black, white, and blue high-top sneakers.
+- Small blue geometric patch on the upper sleeve.
+- Overall silhouette remains practical, youthful, minimal, and recognizably modern.
+- Preserve the jacket's front/side/back construction and color blocking consistently.
+
+### Additional everyday outfit concepts
+A new concept board presents four further alternatives. These are **design options**, not yet four separately approved canonical outfits:
+1. **Minimal hoodie look:** plain black oversized hoodie, white undershirt, black cargo trousers, understated dark sneakers.
+2. **Urban techwear coat:** long black lightweight coat over a dark simple top, black utility trousers, restrained blue detailing.
+3. **Academy / smart casual:** black jacket or blazer, white shirt, narrow dark tie, black trousers, simple black shoes. Use only if the story's school/institution context supports it.
+4. **Relaxed sweater look:** oversized light-grey or off-white graphic-free sweater, black cargo trousers, black-and-white sneakers.
+
+The official everyday outfit remains the black-white-blue hooded jacket design. The four alternatives can be assigned to different days, locations, seasons, or story situations after the owner chooses which to retain.
+
+### Visual consistency rule
+The outfit changes do not alter Akira's approved identity: messy layered black hair, deep-black eyes, refined sharp-featured face, and tall lean-athletic proportions. Do not change eye color to blue; blue is an outfit accent only.
