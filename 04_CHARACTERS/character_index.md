@@ -16,3 +16,7 @@ Names and detailed profiles for supporting characters remain PROPOSED unless sep
 
 ## Antagonist cadre — working concepts
 A proposed group called **Black Seraphim** serves or aligns with Astaroth. Proposed members: Belial, Vesper, Malach, Nyxara, Azrael, and Samael. Their final identities, ranks, motives, and membership remain PROPOSED.
+
+
+## Protagonist visual reference
+Akira's primary visual reference is the two owner-supplied sheets from 2026-12-18. See [Akira Kurogane — Main Protagonist](akira_kurogane.md) for the complete appearance, outfit modes, weapons, personality, motivations, vulnerabilities, relationships, and power progression.
