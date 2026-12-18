@@ -20,3 +20,7 @@ A proposed group called **Black Seraphim** serves or aligns with Astaroth. Propo
 
 ## Protagonist visual reference
 Akira's primary visual reference is the two owner-supplied sheets from 2026-12-18. See [Akira Kurogane — Main Protagonist](akira_kurogane.md) for the complete appearance, outfit modes, weapons, personality, motivations, vulnerabilities, relationships, and power progression.
+
+
+## Approved everyday wardrobe
+Akira's main everyday wardrobe contains five owner-approved looks: Standard Casual (primary/default), Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater. Full details and wardrobe continuity rules are in [Akira Kurogane — Main Protagonist](akira_kurogane.md).
