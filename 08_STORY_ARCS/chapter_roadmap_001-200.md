@@ -1,0 +1,345 @@
+# SEVEN SAGA — CHAPTER ROADMAP 001–200
+
+**Status: PROPOSED ROADMAP — NOT YET LOCKED AS FINAL CANON**  
+**Recorded:** 2026-12-18  
+**Language editions:** English and Indonesian share one plot canon.
+
+This document records the current 200-chapter planning pass. It is a working macro-to-mid-level roadmap, not 200 finalized scripts. Chapter titles, scene order, supporting-cast beats, antagonists, and exact awakening events may be revised during detailed outlining.
+
+## Critical continuity note
+
+The repository's existing master architecture plans **seven major sagas** (see [saga_overview.md](saga_overview.md) and [seven_sagas.md](seven_sagas.md)). This 200-chapter roadmap currently groups the first planned story stretch into **five provisional planning blocks**. Those five blocks are not a decision to reduce the overall series to five sagas and do not replace the seven-saga architecture. Reconcile the chapter ranges with the seven-saga structure during the next macro-outline revision.
+
+## Fixed owner-approved planning constraints
+
+- Akira uses his approved everyday wardrobe for ordinary combat; there is no separate default combat outfit.
+- Akira's first two planned Origin transformations are SOLARIUS and TSUKUYOMI. The other five transformations are deliberately postponed until later story development.
+- **SOLARIUS target window: Chapters 70–100.** The current draft places its first awakening at Chapter 088.
+- **TSUKUYOMI target window: Chapters 150–200.** The current draft places its first awakening at Chapter 180.
+- These are target windows, not immutable deadlines. Do not force an awakening if the story has not earned it.
+- SOLARIUS and TSUKUYOMI must have significantly different strengths, weaknesses, mechanics, visual language, and combat approaches, each grounded in its respective Divine Origin.
+- Akira begins weak and develops through setbacks, training, mistakes, sacrifice, and earned mastery. He must not become effortlessly overpowered.
+- No third Origin transformation is planned in this 200-chapter stretch.
+
+## Major structure
+
+| Provisional block | Chapters | Main focus |
+|---|---:|---|
+| I — The Broken Moon | 001–030 | Ordinary life, Amaya's abduction, hidden supernatural world |
+| II — The Hidden World | 031–060 | Eclipse Order, Eidolon, allies, first missions |
+| III — The First Sun | 061–100 | Academy, conflicts, first SOLARIUS awakening |
+| IV — The Lost Kingdom | 101–145 | Ancient civilization, NULL GENESIS clues, lunar bloodline |
+| V — The Eternal Moon | 146–200 | Amaya's parallel story, Tsukuyomi mysteries, second awakening |
+
+---
+
+# BLOCK I — THE BROKEN MOON (001–030)
+
+**Theme:** An ordinary life becomes a nightmare.  
+**Purpose:** Establish Akira and Amaya's bond, reveal the supernatural world gradually, make the abduction emotionally consequential, and give Akira a personal reason to begin the journey.
+
+| Chapter | Working title | Planned story beat |
+|---:|---|---|
+| 001 | An Ordinary Day | Introduce Akira and Amaya's everyday life. |
+| 002 | The Lazy Genius | Show Akira as intelligent, observant, relaxed, and sarcastic. |
+| 003 | Breakfast War | Develop sibling chemistry through natural comedy. |
+| 004 | The Unusual Visitor | A mysterious figure watches the siblings' home. |
+| 005 | A Strange Incident | Akira witnesses an inexplicable event. |
+| 006 | The Invisible World | First clues that supernatural beings exist alongside humanity. |
+| 007 | The Broken Moon | An abnormal lunar phenomenon occurs. |
+| 008 | Someone Is Watching | Akira realizes he is being followed. |
+| 009 | The Red-Eyed Stranger | First direct encounter with a supernatural creature. |
+| 010 | Don't Touch My Sister | Akira attempts to protect Amaya from a mysterious threat. |
+| 011 | The First Wound | Akira is injured by a supernatural attack. |
+| 012 | A Normal Lie | Amaya conceals something about the family. |
+| 013 | The Old Pendant | Akira discovers a clue connected to a family pendant. |
+| 014 | The Night Visitors | Supernatural entities approach the siblings' home. |
+| 015 | The Man in Black | A member of the Black Seraphim appears. |
+| 016 | The Forgotten Name | The name Tsukuyomi is mentioned for the first time. |
+| 017 | The Last Dinner | Emotional sibling scene before the tragedy. |
+| 018 | Fallen Light | Astaroth's presence is foreshadowed. |
+| 019 | The Abduction | Amaya is kidnapped. |
+| 020 | Empty Room | Akira returns to a destroyed home and finds Amaya gone. |
+| 021 | No Way Back | Akira commits to finding his sister. |
+| 022 | The Unknown Symbol | He discovers an unfamiliar supernatural symbol. |
+| 023 | The First Hunter | Akira encounters an Eclipse Order hunter. |
+| 024 | You Can't Fight Them | Akira is decisively defeated by a supernatural enemy. |
+| 025 | The Unclassified Boy | His anomalous ability cannot be categorized. |
+| 026 | A Deal with Hunters | Akira accepts help from the Eclipse Order. |
+| 027 | The Hidden Entrance | He enters a facility connected to the hidden world. |
+| 028 | The World Beneath | Akira learns that another civilization exists beneath ordinary society. |
+| 029 | The Name Astaroth | The name of Amaya's abductor is identified. |
+| 030 | The First Step | Akira begins his search and rescue journey. |
+
+**Block endpoint:** Akira learns that Amaya's abduction is connected to a much larger supernatural conflict and to the Kurogane family.
+
+# BLOCK II — THE HIDDEN WORLD (031–060)
+
+**Theme:** The world is larger and more dangerous than Akira imagined.  
+**Purpose:** Introduce the Eclipse Order, Eidolon, the supporting cast, basic training, and the first field mission. Show that Akira is not conventionally gifted.
+
+| Chapter | Working title | Planned story beat |
+|---:|---|---|
+| 031 | The Eclipse Order | Akira is introduced to the hunter organization. |
+| 032 | Six Paths | Explain the six Eidolon paths. |
+| 033 | The Awakened | Akira meets Eidolon users. |
+| 034 | The Evaluation | Akira undergoes an ability assessment. |
+| 035 | No Classification | His ability fits none of the known categories. |
+| 036 | The Weakest Candidate | Others consider him unfit to become a hunter. |
+| 037 | The First Training | Begin physical and basic combat training. |
+| 038 | The Pain of Weakness | Akira suffers repeated training failures. |
+| 039 | The Silent Observer | Kael begins watching Akira closely. |
+| 040 | The Crimson Fist | Introduce Reina Ashford. |
+| 041 | A Bad First Impression | Akira and Reina clash. |
+| 042 | The Arcane Prodigy | Introduce Lucien Valcrest. |
+| 043 | The Perfect Failure | Lucien dismisses Akira as talentless. |
+| 044 | A Strange Little Spirit | Miko appears. |
+| 045 | The Hungry Spirit | Comedy develops between Miko and Akira. |
+| 046 | The Forbidden Scholar | Introduce Seraphine Noctis. |
+| 047 | The Cursed Laboratory | Akira witnesses research into cursed entities. |
+| 048 | Field Assignment | The group receives its first field mission. |
+| 049 | The Abandoned District | They investigate a district infected by curses. |
+| 050 | Cursed Spirit | The team fights a Cursed Spirit. |
+| 051 | The Wrong Move | Akira makes a tactical mistake. |
+| 052 | Broken Formation | The team is pushed into a losing position. |
+| 053 | Null Perception | Akira begins seeing the structure of an enemy's energy. |
+| 054 | One Opening | He identifies a weakness in the enemy's defense. |
+| 055 | The First Counter | Akira wins a small exchange through analysis. |
+| 056 | Something Is Wrong | Seraphine detects an anomaly in Akira's soul. |
+| 057 | The Hidden Report | A confidential report about the Kurogane family is discovered. |
+| 058 | The Black Seraphim | The antagonist faction begins moving openly. |
+| 059 | The Unwritten Symbol | An unfamiliar symbol appears in an ancient record. |
+| 060 | Invitation to the Academy | Akira receives an opportunity to enter Arcane Academy. |
+
+**Block endpoint:** Akira understands that his power is not one of the six ordinary Eidolon paths.
+
+# BLOCK III — THE FIRST SUN (061–100)
+
+**Theme:** Power must be earned, and every awakening carries a price.  
+**Purpose:** Develop rivalries, teamwork, academy life, NULL GENESIS fundamentals, and the first Origin transformation.
+
+| Chapter | Working title | Planned story beat |
+|---:|---|---|
+| 061 | Arcane Academy | Akira enters the academy. |
+| 062 | The New Student | He meets students from different backgrounds. |
+| 063 | Roommates | Build everyday comedy and relationships. |
+| 064 | The Ranking Test | First academy assessment. |
+| 065 | Lowest Rank | Akira receives a poor result. |
+| 066 | The Six Disciplines | Expand the explanation of the six Eidolon paths. |
+| 067 | The Training Ground | Akira begins intensive training. |
+| 068 | Unwanted Attention | Other students begin targeting him. |
+| 069 | The Duel Invitation | Lucien challenges Akira. |
+| 070 | A Prodigy's Pride | Akira loses to Lucien. |
+| 071 | The Cost of Failure | Akira confronts his weakness and past mistakes. |
+| 072 | Null Contact | Akira learns to disrupt an opponent's energy flow through contact. |
+| 073 | The Unstable Power | Null Contact proves dangerous to his own body. |
+| 074 | The Academy Tournament | The academy tournament begins. |
+| 075 | First Round | Akira wins a match through strategy. |
+| 076 | Crimson vs Unwritten | Akira fights Reina. |
+| 077 | The Broken Gauntlet | Akira's equipment is destroyed. |
+| 078 | The Second Round | The next opponent presents a greater challenge. |
+| 079 | The Unseen Technique | Akira develops a new combat approach. |
+| 080 | The Intruder | A Black Seraphim infiltrator enters the academy. |
+| 081 | The False Student | The infiltrator's identity is exposed. |
+| 082 | Emergency Bell | The academy enters emergency lockdown. |
+| 083 | The Sealed Hall | Students are trapped in a restricted area. |
+| 084 | Protect Them | Akira chooses to protect his classmates. |
+| 085 | The Price of Strength | Akira sustains a serious injury. |
+| 086 | The Failing Light | An unfamiliar energy begins emerging from him. |
+| 087 | The First Origin | Akira sees a solar symbol within his consciousness. |
+| 088 | SOLARIUS | First awakening of the basic solar transformation. |
+| 089 | The Golden Awakening | Akira struggles to control Classic Radiance. |
+| 090 | Unfamiliar Power | SOLARIUS nearly overwhelms him. |
+| 091 | The Solar Strike | Akira uses Radiant Edge. |
+| 092 | The Burning Limit | Overheating becomes a serious risk. |
+| 093 | The First Victory | Akira defeats the enemy with help from his team. |
+| 094 | The Aftermath | Akira must recover from the battle. |
+| 095 | The Sun's Secret | Seraphine discovers records concerning Solarius. |
+| 096 | A New Classification | The Eclipse Order cannot classify Akira's transformation. |
+| 097 | The Solar Test | Akira undergoes controlled ability testing. |
+| 098 | The Second Form | Early clues point toward Solar Armor. |
+| 099 | Beyond the First Awakening | Akira learns that SOLARIUS has multiple stages. |
+| 100 | The First Sun | Akira accepts that the first awakening is only the beginning. |
+
+**Milestone — SOLARIUS:** Target window Chapters 70–100; current planned first awakening Chapter 088. Classic Radiance awakens first. Solar Armor is not immediately mastered and must be earned later.
+
+# BLOCK IV — THE LOST KINGDOM (101–145)
+
+**Theme:** The past contains truths that the present deliberately buried.  
+**Purpose:** Develop SOLARIUS, introduce ancient civilization and demons, deepen the NULL GENESIS mystery, and reveal clues about Amaya's lunar bloodline.
+
+| Chapter | Working title | Planned story beat |
+|---:|---|---|
+| 101 | Beyond the Academy | Akira's group receives a new mission. |
+| 102 | The Northern Expedition | They travel to an ancient region. |
+| 103 | A Village Without Shadows | They find a village whose residents have lost their shadows. |
+| 104 | The Missing Expedition | A previous hunter team has disappeared. |
+| 105 | The Ancient Map | A map to a lost kingdom is discovered. |
+| 106 | Into the Forbidden Forest | The group enters a forbidden forest. |
+| 107 | The Guardian Beast | They encounter an ancient guardian. |
+| 108 | A Test of Strength | Akira is defeated despite possessing SOLARIUS. |
+| 109 | The Solar Armor | Akira begins understanding SOLARIUS's advanced form. |
+| 110 | The White-Gold Flame | Solar Armor manifests imperfectly for the first time. |
+| 111 | The Price of Ascension | Solar Armor's energy consumption strains Akira. |
+| 112 | A Different Kind of Enemy | An enemy resistant to solar energy appears. |
+| 113 | The Silent Ruins | The group discovers ancient ruins. |
+| 114 | The Forgotten Language | Miko recognizes an ancient script. |
+| 115 | The Seven Thrones | They discover symbols of the Seven Divine Origins. |
+| 116 | The First Scripture | A fragment of the Genesis Scripture is found. |
+| 117 | The Ancient Demon | An ancient creature awakens. |
+| 118 | A Kingdom's Sin | The kingdom's experiments on souls are revealed. |
+| 119 | The Lost Heir | They meet a surviving descendant of the kingdom. |
+| 120 | A Deal with the Dead | Akira makes a bargain with an ancient guardian. |
+| 121 | The Soul Archive | Records of the kingdom's inhabitants are discovered. |
+| 122 | The Unwritten Record | NULL GENESIS appears in the archive. |
+| 123 | Before Humanity | The records suggest the anomaly predates human history. |
+| 124 | The False History | The accepted history of the Divine Origins is shown to be incomplete. |
+| 125 | The Shadow Beneath | Nyxara begins observing Akira's group. |
+| 126 | The Broken Seal | An ancient seal begins to fail. |
+| 127 | The Abyssal Echo | Abyssal energy emerges within the kingdom. |
+| 128 | The Forgotten Guardian | The guardian reveals how the kingdom fell. |
+| 129 | The King's Last Memory | Akira experiences the memory of an ancient king. |
+| 130 | The First Betrayal | An ally's hidden intentions are exposed. |
+| 131 | The Black Seraphim's Hunt | The Black Seraphim attack the group. |
+| 132 | The Devourer | Belial appears. |
+| 133 | A Soul Eater | Belial begins consuming hunters' energy. |
+| 134 | The Unbreakable Will | Akira attempts to fight using SOLARIUS. |
+| 135 | A Sun Against the Abyss | Solar attacks fail to break Belial's defense. |
+| 136 | The Last Defense | Reina and Kael protect the group. |
+| 137 | The Cost of Victory | Akira nearly loses control through excessive energy use. |
+| 138 | The Broken Kingdom | The ruins begin collapsing. |
+| 139 | A Memory of the Moon | Miko discovers records concerning Tsukuyomi. |
+| 140 | The Pure Lunar Bloodline | Amaya's connection to Tsukuyomi is revealed. |
+| 141 | The Moon's Chosen | Akira learns more about Amaya's lunar heritage. |
+| 142 | A Message from Amaya | Evidence that Amaya is alive is found. |
+| 143 | The Unfinished Scripture | A crucial part of the Genesis Scripture remains missing. |
+| 144 | The Road to the Abyss | The group decides to pursue deeper answers. |
+| 145 | The Kingdom That Remembered | The connection between NULL GENESIS and creation becomes more significant. |
+
+**Block endpoint:** Akira discovers evidence that Amaya is alive and that her bloodline is tied to Tsukuyomi. He still does not know the complete truth about her captivity or the Stone.
+
+# BLOCK V — THE ETERNAL MOON (146–200)
+
+**Theme:** Some powers preserve what would otherwise be lost.  
+**Purpose:** Interweave Amaya's independent storyline with Akira's journey, explore Tsukuyomi's legacy, reveal more of Astaroth's motive, and awaken TSUKUYOMI.
+
+| Chapter | Working title | Planned story beat |
+|---:|---|---|
+| 146 | The Lunar Records | The group studies the Tsukuyomi records. |
+| 147 | The Forgotten Moon | The history of the Moon Origin is explored. |
+| 148 | A World Beyond the Veil | A route toward a hidden supernatural region is discovered. |
+| 149 | The Moon's Calling | Akira experiences strange phenomena beneath moonlight. |
+| 150 | The Silver Dream | Akira dreams of a world connected to the Moon Origin. |
+| 151 | The Captive Princess | The story shifts to Amaya's perspective. |
+| 152 | The Prison of Stars | Amaya is held in Astaroth's secret facility. |
+| 153 | The Fallen Seraph | Astaroth reveals part of his history. |
+| 154 | The Moon's Refusal | Amaya refuses to cooperate with Astaroth. |
+| 155 | The Eternal Soul Stone | Amaya learns the artifact's apparent purpose. |
+| 156 | The Memory Keeper | Amaya discovers records left by Tsukuyomi. |
+| 157 | The Bloodline's Secret | The truth of her lunar heritage becomes clearer. |
+| 158 | A Voice from the Past | Amaya hears a voice through a lunar relic. |
+| 159 | The Forgotten Sister | Return to Akira as he begins losing certain memories. |
+| 160 | The Lunar Anomaly | Seraphine detects changes in Akira's soul. |
+| 161 | The Second Origin | Evidence suggests a second transformation may be possible. |
+| 162 | The Moonlit Sanctuary | The group discovers a sanctuary of Tsukuyomi. |
+| 163 | The Lunar Guardians | They encounter ancient lunar guardians. |
+| 164 | The Trial of Memory | Akira must confront memories from his past. |
+| 165 | The Face of Regret | Akira's guilt and past mistakes are explored. |
+| 166 | The Unforgiven Memory | Akira faces his fear of failing those he loves. |
+| 167 | The Price of Remembering | Lunar power is shown to have risks involving memory. |
+| 168 | The Silent Moon | Akira temporarily loses access to a form of spiritual perception. |
+| 169 | The Lunar Weapon | Akira discovers a weapon connected to Tsukuyomi. |
+| 170 | The Crescent Blade | His katana reacts to lunar energy. |
+| 171 | The Moon's Balance | Akira learns that lunar power requires balance, not aggression alone. |
+| 172 | The Black Seraphim's Arrival | Enemies attack the lunar sanctuary. |
+| 173 | The Dream Eater | Vesper appears and attacks the group's consciousness. |
+| 174 | The False Reality | Akira becomes trapped in an illusion. |
+| 175 | The Forgotten Face | Akira confronts his most precious memories of Amaya. |
+| 176 | The Last Memory | He faces a choice between preserving a memory and saving another person. |
+| 177 | The Moon Awakens | Tsukuyomi energy begins awakening within Akira. |
+| 178 | The Lunar Awakening | Akira undergoes the initial physical and spiritual transformation. |
+| 179 | The Violet Moon | Akira's eyes turn luminous violet. |
+| 180 | TSUKUYOMI | First awakening of the lunar transformation. |
+| 181 | The Moon That Sees All | Akira gains lunar perception. |
+| 182 | Soul Veil | He learns to manipulate spiritual veils and perception. |
+| 183 | Moon Phase Control | Akira begins changing the properties of lunar techniques through phases. |
+| 184 | The First Lunar Domain | The first lunar domain manifests. |
+| 185 | The Cost of the Moon | Lunar power strains Akira's concentration and mental stability. |
+| 186 | The Lunar Ascension | Stage II begins to emerge. |
+| 187 | The Silver Thread | Akira discovers a way to connect lunar energy with soul structures. |
+| 188 | The Last Guardian | A lunar guardian warns him about the Eternal Soul Stone. |
+| 189 | The Truth of the Stone | The artifact's true function becomes clearer. |
+| 190 | The Vessel | Akira learns the ritual requires a vessel able to contain the Seven Origins. |
+| 191 | The Unwritten Vessel | Clues point toward Akira as a possible vessel. |
+| 192 | The Fallen Truth | A deeper account of Astaroth's past is revealed. |
+| 193 | Freedom or Destruction | Astaroth's followers begin questioning his philosophy and methods. |
+| 194 | The Moon's Last Trial | Akira faces an enemy with soul-manipulation abilities. |
+| 195 | The Lunar Dominion | The first clues toward Stage III appear. |
+| 196 | The Broken Boundary | Boundaries between realms begin weakening. |
+| 197 | The Sister's Signal | Akira receives a signal originating from Amaya. |
+| 198 | Beyond the Moon | Akira finds a path toward Amaya's location. |
+| 199 | The Distance Between Us | The siblings come close to reuniting. |
+| 200 | The Eternal Moon | The block ends with Akira and Amaya near one another as Astaroth's threat escalates. |
+
+**Milestone — TSUKUYOMI:** Target window Chapters 150–200; current planned first awakening Chapter 180. Its control, soul, memory, perception, and balance mechanics must differ substantially from SOLARIUS's direct offensive solar style.
+
+---
+
+## Character progression across Chapters 001–200
+
+| Chapters | Character direction | Power progression |
+|---|---|---|
+| 001–030 | Independent, relaxed, then disoriented by loss | Ordinary human; anomalous potential only |
+| 031–060 | Serious training begins; learns cooperation | Null Perception |
+| 061–087 | Competitive, increasingly responsible, still fallible | Null Contact; unstable |
+| 088–100 | Faces responsibility for newly awakened power | SOLARIUS: Classic Radiance |
+| 101–145 | More strategic and willing to accept risk | SOLARIUS development; Solar Armor begins |
+| 146–179 | Introspective; confronts regret, fear, and memory | Lunar clues and preparation |
+| 180–200 | Learns balance and a different way to fight | TSUKUYOMI awakening and early mastery |
+
+## Supporting-cast development requirements
+
+Supporting characters must have independent goals, conflicts, relationships, and decisions. Their storylines should not exist only to praise, train, rescue, or explain things to Akira.
+
+- **Lucien Valcrest:** moves from arrogant prodigy toward recognizing his limitations; family conflict and personal ambition remain relevant.
+- **Reina Ashford:** seeks to prove herself beyond her family name and develops an individual martial style.
+- **Kael Veyron:** his Shadow Guild past creates a conflict of loyalty and identity.
+- **Miko:** provides comedy and historical knowledge; her own identity and motives remain a long-term mystery.
+- **Seraphine Noctis:** researches NULL GENESIS and Eidolon while pursuing motives that may diverge from the Eclipse Order.
+- **Amaya Kurogane:** has an independent parallel storyline during captivity; she studies the Stone, Tsukuyomi records, and her own awakening rather than remaining a passive hostage.
+
+## Mystery and foreshadowing ledger
+
+| Mystery / clue | Setup | Planned reveal |
+|---|---:|---:|
+| NULL GENESIS symbol | 025 | 122 |
+| Kurogane family secret | 013 | 140–141 |
+| Miko's true identity | 044 | Later saga; not resolved in this roadmap |
+| Astaroth's history | 018 | 153 and 192 |
+| Eternal Soul Stone | 155 | 189 |
+| Akira as a possible vessel | 190 | 191 and later |
+| Relationship between NULL GENESIS and Seven Origins | 059 | Gradual reveal from 122 onward |
+
+These are proposed setup/payoff placements, not immutable answers. Keep a separate continuity ledger when the exact answers are approved.
+
+## Episode and panel production guidance
+
+- Standard target remains 40–60 vertical WEBTOON panels per episode.
+- A 45–55 panel average is a planning estimate, not a rigid rule.
+- Possible pacing pattern: opening hook, character/development, central conflict, escalation, ending hook or resolution.
+- Vary pacing for comedy, mystery, exploration, emotional scenes, and action. Do not force every chapter to end on a cliffhanger or contain a fight.
+- Each detailed chapter outline should specify: objective, POV, location, cast, conflict, emotional turn, new information, continuity changes, panel/scroll rhythm, and ending beat.
+- Track Akira's injuries, resources, abilities, costs, relationships, items, and knowledge after every chapter. Track Amaya's location, agency, knowledge, and lunar progression in parallel.
+
+## Items deliberately left undecided
+
+- Whether Akira ultimately masters all Seven Origins.
+- Miko's true identity and full agenda.
+- Whether the First Creator is the final antagonist.
+- Astaroth's ultimate fate and whether redemption is possible.
+- Amaya's final fate and the exact terms of her reunion with Akira.
+- The full price and final limits of NULL GENESIS.
+- The final reconciliation of this 200-chapter plan with the seven major sagas.
+- Exact chapter-level scene details, dialogue, and final titles.
+
+Do not silently promote these open questions to canon.
