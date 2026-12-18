@@ -49,3 +49,9 @@ Important: many detailed mechanics and ending specifics are proposals, not final
 ## 2026-12-18 — Everyday outfit decision
 - [x] Owner approved the black-white-blue hooded jacket turnaround as Akira's official everyday outfit.
 - [x] Four additional casual outfit concepts documented as optional, not yet individually canon-locked.
+
+
+## 2026-12-18 — Everyday wardrobe set finalized
+- [x] Owner approved all five outfits shown on the Akira turnaround sheet as the main everyday wardrobe set.
+- [x] Standard Casual remains the primary/default look.
+- [x] Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater are approved alternate everyday looks.
