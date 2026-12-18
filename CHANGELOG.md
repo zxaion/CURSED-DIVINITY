@@ -25,3 +25,10 @@
 - Owner approved all five looks shown on the turnaround sheet as Akira's main everyday wardrobe set.
 - Standard Casual (black-white-blue hooded jacket) remains the primary/default outfit.
 - Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater are now approved wardrobe variants rather than pending options.
+
+
+## 2026-12-18 — SEVEN SAGA title and Akira combat direction
+- Official comic title changed from the previous working title to **SEVEN SAGA**. Existing repository name/URL was retained.
+- Owner confirmed Akira uses his selected everyday outfits for ordinary combat; no separate standard combat costume.
+- Owner established seven complex-combat transformations associated with Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis.
+- Detailed transformation designs and mechanics remain to be developed.
