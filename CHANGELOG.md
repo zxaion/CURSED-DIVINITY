@@ -29,7 +29,7 @@
 
 ## 2026-12-18 — SEVEN SAGA title and Akira combat direction
 - Official comic title changed from the previous working title to **SEVEN SAGA**. Existing repository name/URL was retained.
-- Owner confirmed Akira uses his selected everyday outfits for ordinary combat; no separate standard combat costume.
+- Owner confirmed Akira uses his everyday outfits for ordinary combat; no separate standard combat costume.
 - Owner established seven complex-combat transformations associated with Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis.
 - Detailed transformation designs and mechanics remain to be developed.
 
@@ -40,3 +40,10 @@
 - Recorded the owner's target window for TSUKUYOMI (Chapters 150–200); current proposed awakening is Chapter 180.
 - Recorded Akira's gradual progression, Amaya's parallel storyline, supporting-cast arcs, and a provisional mystery/foreshadowing ledger.
 - Explicitly marked the roadmap PROPOSED and noted that its five planning blocks must be reconciled with the existing seven-saga macro architecture before final lock.
+
+
+## 2026-12-18 — Saga I detailed outline
+- Added 08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md covering Chapters 001–030.
+- Expanded every chapter with conflict, character development, key scenes, and an ending hook/cliffhanger.
+- Added Saga I character arcs, mystery/foreshadowing controls, pacing guidance, continuity rules, and production checklist.
+- Preserved all details as PROPOSED pending creator review; no open mystery was silently promoted to canon.
