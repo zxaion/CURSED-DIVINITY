@@ -19,8 +19,9 @@
 
 ## Priority 3 — Story architecture
 - [ ] Define Broken Moon incident.
-- [ ] Detail Saga I.
-- [ ] Create episode-by-episode outlines.
+- [ ] Reconcile proposed Chapter 001–200 roadmap's five provisional planning blocks with the seven-saga master architecture.
+- [ ] Review and finalize chapter titles and beats in 08_STORY_ARCS/chapter_roadmap_001-200.md.
+- [ ] Detail Saga I and outline Chapters 001–030 individually.
 - [ ] Build foreshadowing/payoff ledger.
 - [ ] Track Amaya's parallel storyline.
 - [ ] Define travel, realm access, secrecy, timeline rules.
