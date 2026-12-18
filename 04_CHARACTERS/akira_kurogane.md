@@ -224,14 +224,21 @@ Never unlock a new stage simply because the plot needs Akira to win. Each new ab
 - Overall silhouette remains practical, youthful, minimal, and recognizably modern.
 - Preserve the jacket's front/side/back construction and color blocking consistently.
 
-### Additional everyday outfit concepts
-A new concept board presents four further alternatives. These are **design options**, not yet four separately approved canonical outfits:
-1. **Minimal hoodie look:** plain black oversized hoodie, white undershirt, black cargo trousers, understated dark sneakers.
-2. **Urban techwear coat:** long black lightweight coat over a dark simple top, black utility trousers, restrained blue detailing.
-3. **Academy / smart casual:** black jacket or blazer, white shirt, narrow dark tie, black trousers, simple black shoes. Use only if the story's school/institution context supports it.
-4. **Relaxed sweater look:** oversized light-grey or off-white graphic-free sweater, black cargo trousers, black-and-white sneakers.
+### Approved everyday outfit set — 2026-12-18
+The owner has approved all five looks on the latest turnaround sheet as Akira's **main everyday outfit set**. The five designs are canonical wardrobe options, not merely unapproved concepts.
 
-The official everyday outfit remains the black-white-blue hooded jacket design. The four alternatives can be assigned to different days, locations, seasons, or story situations after the owner chooses which to retain.
+1. **Standard Casual — primary/default:** black hooded jacket with white color blocking and blue accents, white T-shirt, black cargo/jogger trousers with blue hanging strap, and black-white-blue high-top sneakers. This is the default look unless a scene specifies another outfit.
+2. **Minimal Hoodie:** plain black oversized hoodie, white undershirt, black cargo trousers, understated dark sneakers.
+3. **Urban Techwear:** long black lightweight coat over a dark simple top, black utility trousers, restrained blue detailing.
+4. **Academy Smart Casual:** black jacket or blazer, white shirt, narrow dark tie, black trousers, simple black shoes. Use for school, formal academy, or institution-related scenes.
+5. **Relaxed Sweater:** oversized light-grey or off-white graphic-free sweater, black cargo trousers, black-and-white sneakers.
+
+### Wardrobe continuity
+- Standard Casual is the primary/default everyday look.
+- Select the other four based on weather, location, activity, school/institution context, and scene mood.
+- Keep the same face, black layered hair, deep-black eyes, body proportions, and overall silhouette across every outfit.
+- Blue remains a restrained clothing accent only; Akira's eyes stay deep black.
+- All five outfits belong to the everyday wardrobe set. They are not combat transformations or separate characters.
 
 ### Visual consistency rule
 The outfit changes do not alter Akira's approved identity: messy layered black hair, deep-black eyes, refined sharp-featured face, and tall lean-athletic proportions. Do not change eye color to blue; blue is an outfit accent only.
