@@ -13,3 +13,9 @@
 - Expanded Akira's everyday, casual-combat, equipped-combat, and proposed transformation modes.
 - Documented katana, empty-hand combat, gauntlets, personality, motivation, weaknesses, relationships, family-background questions, and gradual NULL GENESIS progression.
 - Kept inferred details such as 182 cm height, exact family history, and transformation stages explicitly PROPOSED pending confirmation.
+
+
+## 2026-12-18 — Akira everyday outfit approved
+- Replaced the earlier plain black hoodie as Akira's official default everyday outfit with the owner's black-white-blue hooded jacket turnaround (front/side/back).
+- Added four alternative everyday outfit concepts: minimalist hoodie, urban techwear coat, academy smart-casual, and relaxed sweater.
+- Kept the four alternatives as options pending individual selection.
