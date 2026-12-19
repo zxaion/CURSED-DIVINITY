@@ -43,6 +43,7 @@
 
 ## Visual and AI production
 - [Art Direction](11_VISUAL_BIBLE/art_direction.md)
+- [Primary Visual Validation — Characters & Kurogane Residence](11_VISUAL_BIBLE/primary_visual_validation.md)
 - [AI Production Workflow](12_AI_PRODUCTION/workflow.md)
 
 ## AI continuity handoff
