@@ -38,3 +38,8 @@ Last updated: 2026-12-18
 6. Convert Chapter 001 into a 40–60 panel production script.
 
 Important: the Saga I outline is PROPOSED. Specific scene details, supporting cast roles, the operative's identity, and mystery answers remain subject to approval.
+
+
+## 2026-12-19 production language decision
+- Chapter 001 artwork and production lettering are English-only for the current production pass.
+- Indonesian localization is deferred to a separate edition after the English master is complete and approved.
