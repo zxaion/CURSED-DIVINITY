@@ -53,3 +53,7 @@ Akira has five approved everyday outfits. Standard Casual (black-white-blue hood
 
 ## Official title and protagonist combat update — 2026-12-18
 The official comic title is **SEVEN SAGA** (the repository URL/name remains CURSED-DIVINITY). Akira uses his five approved everyday outfits for ordinary combat; he has no separate standard combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, weaknesses, and the exact relationship to NULL GENESIS remain to be developed.
+
+
+## Amaya visual identity — owner-selected reference, 2026-12-19
+The owner-designated Amaya reference image is the primary identity authority: long flowing layered silver-lavender hair, luminous lavender-purple eyes, elegant facial design, dark-violet star-shaped dangling earrings with metallic details, and a black high-collar outfit with purple accents and restrained gold trim. The pictured outfit is one approved look, not automatically her only/everyday outfit. Adapt the design to premium Korean manhwa rendering while preserving her recognizable identity. Use the actual owner-supplied image as a visual reference when generating; this text is only a handoff summary.
