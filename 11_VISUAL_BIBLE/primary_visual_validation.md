@@ -76,3 +76,9 @@ The following remain open unless separately approved:
 - Any hidden history or supernatural properties of the residence.
 
 **Production rule:** use this document as the primary visual validation standard for Chapter 001 and subsequent continuity checks. The owner-supplied images should be attached as visual references in image-generation workflows; written descriptions do not replace those image inputs.
+
+
+## 6. Language consistency
+- The current Chapter 001 production master is English-only.
+- All visible lettering in generated panels and final lettering must be English; do not mix Indonesian captions or dialogue into the English artwork.
+- Indonesian localization is a separate future edition, produced only after the English master is approved.
