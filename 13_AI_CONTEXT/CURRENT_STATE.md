@@ -24,9 +24,12 @@ Last updated: 2026-12-18
 - [ ] Reconcile the provisional five-block 001–200 roadmap with the established seven-saga architecture.
 - [ ] Review and approve Saga I detailed outline.
 - [x] Chapter 001 50-panel production script drafted; creator review pending.
-- [ ] Visual reference library and EN/ID lettering standards.
+- [x] Primary visual validation standard recorded for Akira, Amaya, and Kurogane Residence.
+- [ ] Complete room-by-room environment reference sheets and EN/ID lettering standards.
 
 ## Immediate priorities
+- [x] Establish primary visual validation rules for character identity and Chapter 001 home environment.
+- [ ] Create definitive room reference images and validate Chapter 001 panels against them.
 1. Review Saga I's 30 chapter outlines and approve/revise major story beats.
 2. Resolve the Broken Moon incident and its causal relationship to the pendant.
 3. Decide what Amaya knows before the abduction and what clue she leaves Akira.
