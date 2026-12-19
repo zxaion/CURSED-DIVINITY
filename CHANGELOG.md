@@ -61,3 +61,10 @@
 - Recorded her long silver-lavender hair, lavender-purple eyes, elegant facial design, violet star-shaped dangling earrings, and black high-collar outfit with purple and restrained gold accents.
 - Clarified that the pictured outfit is an approved reference look, not automatically her only or everyday outfit.
 - Future artwork should adapt the design to the project's premium Korean manhwa visual direction while preserving her identity.
+
+
+## 2026-12-19 — Primary visual validation standard
+- Added `11_VISUAL_BIBLE/primary_visual_validation.md`.
+- Consolidated owner-approved character identity references and Amaya's selected everyday outfit direction.
+- Set the Kurogane Residence environment direction to a modest contemporary apartment and documented room continuity requirements.
+- Explicitly marked generated environment concepts as exploratory where they conflict with the approved modest-apartment direction.
