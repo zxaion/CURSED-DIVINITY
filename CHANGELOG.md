@@ -68,3 +68,8 @@
 - Consolidated owner-approved character identity references and Amaya's selected everyday outfit direction.
 - Set the Kurogane Residence environment direction to a modest contemporary apartment and documented room continuity requirements.
 - Explicitly marked generated environment concepts as exploratory where they conflict with the approved modest-apartment direction.
+
+
+## 2026-12-19 — English-only Chapter 001 production
+- Updated the Chapter 001 production script to use English-only dialogue and visible lettering.
+- Deferred Indonesian localization to a separate edition after the English master is completed and approved.
