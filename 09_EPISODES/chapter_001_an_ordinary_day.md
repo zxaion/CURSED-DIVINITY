@@ -7,7 +7,7 @@
 **Script status:** DRAFT — awaiting creator review  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scrolling · premium Korean manhwa  
-**Dialogue:** English master / Indonesian localization  
+**Dialogue and on-art text:** English only (Indonesian localization deferred)  
 **Genre and tone:** Contemporary slice-of-life, sibling comedy, restrained supernatural mystery
 
 ---
@@ -57,7 +57,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Very tall establishing shot; high wide view looking down a contemporary city street at early morning.
 - **Visual action:** Apartment blocks rise behind a street beginning to wake. A bus moves through the lower frame; a few pedestrians cross under soft morning light.
 - **Text:** Narration (EN): “Another ordinary morning.”  
-  ID: “Pagi biasa lainnya.”
 - **SFX:** Distant traffic, birds.
 - **Image prompt:** Premium Korean manhwa vertical establishing illustration of a contemporary Indonesian-inspired urban neighborhood at early morning, modest apartment buildings, quiet street, first commuters and a passing bus, pale blue sky, soft natural sunlight, cinematic atmospheric depth, grounded everyday realism, no recognizable real-world signage, no text.
 
@@ -79,7 +78,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Extreme close-up, low bedside angle.
 - **Visual action:** Akira's hand reaches blindly across the table, misses the phone, and knocks a pen to the floor.
 - **Text:** Akira (EN): “...Three more minutes.”  
-  ID: “...Tiga menit lagi.”
 - **SFX:** TIK—CLATTER.
 - **Image prompt:** Premium Korean manhwa close-up of Akira's hand reaching sleepily across a bedside table and missing a vibrating phone, pen tipping off the edge, soft morning shadows, expressive hand acting, no text.
 
@@ -101,7 +99,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Doorway medium shot, slight low angle.
 - **Visual action:** Amaya stands at the open door, arms loosely folded, looking at the blanket-covered shape.
 - **Text:** Amaya (EN): “Akira. You have three minutes.”  
-  ID: “Akira. Waktumu tinggal tiga menit.”
 - **SFX:** Door latch, soft.
 - **Image prompt:** Premium Korean manhwa medium shot from inside bedroom toward doorway, Amaya anchor standing with calm firm posture and one hand near the door, looking toward the bed, natural apartment hallway behind her, morning backlight, no text.
 
@@ -109,7 +106,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Close-up on Akira's face emerging from blanket, one eye barely open.
 - **Visual action:** His expression is flat, tired, faintly sarcastic.
 - **Text:** Akira (EN): “Until what?”  
-  ID: “Tiga menit menuju apa?”
 - **SFX:** Silence.
 - **Image prompt:** Premium Korean manhwa close-up of Akira anchor peeking from under blanket, one deep-black eye half-open, messy black fringe, deadpan sleepy expression, soft fabric framing his face, no text.
 
@@ -119,7 +115,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Narrow vertical panel, hallway perspective.
 - **Visual action:** Amaya reaches for the curtain cord just outside the bedroom.
 - **Text:** Amaya (EN): “Until I open these.”  
-  ID: “Sampai aku membuka ini.”
 - **SFX:** None.
 - **Image prompt:** Premium Korean manhwa narrow vertical hallway-bedroom composition, Amaya anchor's hand reaching toward curtain cord, sunlight outlining her silhouette, anticipation before action, no text.
 
@@ -134,7 +129,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Close-up, slightly overhead.
 - **Visual action:** Akira recoils and covers his face with a pillow.
 - **Text:** Akira (EN): “That's excessive.”  
-  ID: “Itu berlebihan.”
 - **SFX:** POF.
 - **Image prompt:** Premium Korean manhwa close-up of Akira anchor shielding his face with pillow against sudden sunlight, dry comic reaction, soft detailed fabric, no text.
 
@@ -142,23 +136,19 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Medium two-shot at bedroom doorway.
 - **Visual action:** Amaya points toward the hallway; Akira sits up slowly, hair disheveled.
 - **Text:** Amaya (EN): “You promised to fix the kitchen light.”  
-  ID: “Kau berjanji memperbaiki lampu dapur.”
 - **Text 2:** Akira (EN): “I said I'd look at it.”  
-  ID: “Aku bilang akan melihatnya.”
 - **Image prompt:** Premium Korean manhwa medium two-shot, Amaya anchor standing firm at bedroom door, Akira anchor sitting on bed with messy hair and sleepy deadpan face, natural sibling dynamic, warm morning light, no text.
 
 ### PANEL 13
 - **Shot / camera:** Close-up on Amaya, eye level.
 - **Visual action:** She gives him a patient look that makes it clear she remembers the exact wording.
 - **Text:** Amaya (EN): “You looked at it yesterday.”  
-  ID: “Kemarin kau sudah melihatnya.”
 - **Image prompt:** Premium Korean manhwa close-up of Amaya anchor with a small knowing expression, calm eyes, subtle restrained smile, soft warm light, no text.
 
 ### PANEL 14
 - **Shot / camera:** Close-up on Akira, slight low angle.
 - **Visual action:** Akira considers this, then looks away as if the distinction is legally significant.
 - **Text:** Akira (EN): “Then the inspection is complete.”  
-  ID: “Berarti pemeriksaannya sudah selesai.”
 - **Image prompt:** Premium Korean manhwa close-up of Akira anchor looking aside with dry sarcastic expression, black fringe framing deep-black eyes, understated comedy, no text.
 
 ### PANEL 15
@@ -179,14 +169,12 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Medium shot from counter height.
 - **Visual action:** Akira glances up, reaches for a chair, and checks the fixture. Amaya watches him while continuing breakfast.
 - **Text:** Amaya (EN): “Careful.”  
-  ID: “Hati-hati.”
 - **Image prompt:** Premium Korean manhwa medium kitchen shot, Akira anchor carefully inspecting a ceiling light from a stable chair, Amaya anchor watching from counter, practical sibling familiarity, no text.
 
 ### PANEL 18
 - **Shot / camera:** Tight insert on Akira's hand and fixture.
 - **Visual action:** He adjusts the loose cover and checks the switch. The light steadies.
 - **Text:** Akira (EN): “It was loose.”  
-  ID: “Koneksinya longgar.”
 - **SFX:** CLICK.
 - **Image prompt:** Premium Korean manhwa detailed close-up of Akira's hand securing a simple ceiling light cover, practical careful movement, warm light becoming steady, no text.
 
@@ -196,72 +184,61 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Wide kitchen table shot, eye level.
 - **Visual action:** They sit across from each other at a small table with a simple breakfast. Akira looks satisfied with the repair; Amaya looks unimpressed.
 - **Text:** Amaya (EN): “So you can finish a task.”  
-  ID: “Jadi kau bisa menyelesaikan tugas.”
 - **Image prompt:** Premium Korean manhwa wide two-shot at a small apartment breakfast table, Akira anchor and Amaya anchor seated opposite each other, simple home breakfast, relaxed everyday atmosphere, warm sunlight, no text.
 
 ### PANEL 20
 - **Shot / camera:** Close-up on Akira, three-quarter angle.
 - **Visual action:** He takes a bite, avoiding her eyes.
 - **Text:** Akira (EN): “When the task is interesting.”  
-  ID: “Kalau tugasnya menarik.”
 - **Image prompt:** Premium Korean manhwa close-up of Akira anchor eating breakfast with a deadpan expression, gaze slightly averted, soft morning light, no text.
 
 ### PANEL 21
 - **Shot / camera:** Close-up on Amaya's hand placing a small household bill or receipt on the table.
 - **Visual action:** The paper sits between them; do not show readable personal data or exact amounts.
 - **Text:** Amaya (EN): “And this is interesting?”  
-  ID: “Kalau yang ini menarik?”
 - **Image prompt:** Premium Korean manhwa insert of Amaya's hand placing a generic household bill or receipt on a small kitchen table beside breakfast, no legible numbers or personal information, warm light, no text.
 
 ### PANEL 22
 - **Shot / camera:** Over-the-shoulder from Akira toward the bill.
 - **Visual action:** Akira studies the receipt, calculating mentally.
 - **Text:** Akira (EN): “The price went up again.”  
-  ID: “Harganya naik lagi.”
 - **Image prompt:** Premium Korean manhwa over-shoulder view of Akira anchor studying a generic household receipt, subtle focused eyes, kitchen table detail, no readable text or numbers.
 
 ### PANEL 23
 - **Shot / camera:** Close-up on Akira's fingers tapping the table beside the receipt.
 - **Visual action:** He calculates the difference with quiet concentration.
 - **Text:** Akira (EN): “We should switch brands.”  
-  ID: “Kita sebaiknya ganti merek.”
 - **Image prompt:** Premium Korean manhwa close-up of Akira's fingers tapping thoughtfully beside a generic receipt, simple breakfast dishes nearby, small domestic detail, no text.
 
 ### PANEL 24
 - **Shot / camera:** Medium shot on Amaya.
 - **Visual action:** Amaya slides an extra portion of food toward him without making a show of it.
 - **Text:** Amaya (EN): “Eat first. Save the economy later.”  
-  ID: “Makan dulu. Selamatkan ekonomi nanti.”
 - **Image prompt:** Premium Korean manhwa medium shot of Amaya anchor casually sliding an extra breakfast portion across the table toward Akira, affectionate but matter-of-fact expression, warm home light, no text.
 
 ### PANEL 25
 - **Shot / camera:** Close-up on Akira's face and plate.
 - **Visual action:** He notices the extra food, pauses, then quietly accepts it.
 - **Text:** Akira (EN): “I wasn't complaining.”  
-  ID: “Aku tidak sedang mengeluh.”
 - **Image prompt:** Premium Korean manhwa close-up of Akira anchor noticing an extra serving, restrained grateful expression quickly hidden behind a neutral face, breakfast plate foreground, no text.
 
 ### PANEL 26
 - **Shot / camera:** Two-shot, slight high angle.
 - **Visual action:** Amaya gives him a look; Akira keeps eating as though nothing happened.
 - **Text:** Amaya (EN): “You were calculating out loud.”  
-  ID: “Kau menghitungnya dengan suara keras.”
 - **Text 2:** Akira (EN): “Efficient use of time.”  
-  ID: “Efisiensi waktu.”
 - **Image prompt:** Premium Korean manhwa two-shot at breakfast, Amaya anchor amused and Akira anchor pretending to focus on his food, natural sibling chemistry, no text.
 
 ### PANEL 27
 - **Shot / camera:** Medium shot, side angle toward the apartment entrance.
 - **Visual action:** Akira puts on his bag and checks that he has his phone. Amaya tidies the table.
 - **Text:** Amaya (EN): “Don't forget your keys.”  
-  ID: “Jangan lupa kuncimu.”
 - **Image prompt:** Premium Korean manhwa medium side view in apartment entryway, Akira anchor wearing approved Standard Casual outfit and shoulder bag, checking phone, Amaya anchor behind him tidying breakfast, domestic morning atmosphere, no text.
 
 ### PANEL 28
 - **Shot / camera:** Insert close-up of Akira's hand holding keys.
 - **Visual action:** He lifts the keys into view with a small, confident gesture.
 - **Text:** Akira (EN): “Already accounted for.”  
-  ID: “Sudah masuk perhitungan.”
 - **SFX:** JINGLE.
 - **Image prompt:** Premium Korean manhwa close-up insert of Akira's hand holding a simple keyring, sleeve of black-white-blue jacket visible, clean composition, no text.
 
@@ -269,9 +246,7 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Medium two-shot at the open apartment door.
 - **Visual action:** Akira steps out. Amaya remains in the doorway, watching him leave with a soft, familiar expression.
 - **Text:** Amaya (EN): “Have a good day.”  
-  ID: “Semoga harimu menyenangkan.”
 - **Text 2:** Akira (EN): “Try not to miss me.”  
-  ID: “Jangan terlalu merindukanku.”
 - **Image prompt:** Premium Korean manhwa medium two-shot at modest apartment doorway, Akira anchor stepping into hallway, Amaya anchor standing in doorway with subtle affectionate expression, natural morning light, no text.
 
 ## Sequence D — The watcher / Mystery intrusion (Panels 30–38)
@@ -280,7 +255,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Exterior wide shot from across the street, eye level.
 - **Visual action:** Akira exits the apartment building and joins the morning foot traffic.
 - **Text:** Narration (EN): “The city kept moving.”  
-  ID: “Kota terus bergerak.”
 - **Image prompt:** Premium Korean manhwa wide street-level view of Akira anchor leaving a modest apartment building and joining ordinary commuters, contemporary urban neighborhood, bright morning, cinematic depth, no text.
 
 ### PANEL 31
@@ -307,14 +281,12 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Same axis as Panel 33, slightly wider.
 - **Visual action:** The bus clears. The stranger is gone. The space where they stood is empty.
 - **Text:** Akira (EN): “...Huh.”  
-  ID: “...Hm.”
 - **Image prompt:** Premium Korean manhwa street view after a bus has passed, empty patch of sidewalk where an indistinct stranger had been standing, Akira's point of view, quiet subtle mystery, no text.
 
 ### PANEL 35
 - **Shot / camera:** Medium close-up, eye level.
 - **Visual action:** Akira looks for one more beat, then shrugs and continues walking.
 - **Text:** Akira (EN): “Probably nothing.”  
-  ID: “Mungkin bukan apa-apa.”
 - **Image prompt:** Premium Korean manhwa medium close-up of Akira anchor glancing across the road, then turning away with restrained skepticism, morning street bokeh behind him, no text.
 
 ### PANEL 36
@@ -342,28 +314,24 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Tall exterior establishing shot, late afternoon transitioning to evening.
 - **Visual action:** The same apartment building under a blue-grey evening sky. Windows begin to glow.
 - **Text:** Narration (EN): “By evening, everything looked normal again.”  
-  ID: “Menjelang malam, semuanya kembali terlihat normal.”
 - **Image prompt:** Premium Korean manhwa tall vertical exterior of the same modest apartment building at blue-grey dusk, scattered warm windows lighting up, calm neighborhood, cinematic evening atmosphere, no text.
 
 ### PANEL 40
 - **Shot / camera:** Interior medium shot, kitchen.
 - **Visual action:** Akira returns home, loosening his bag strap. Amaya is in the kitchen.
 - **Text:** Akira (EN): “I'm back.”  
-  ID: “Aku pulang.”
 - **Image prompt:** Premium Korean manhwa medium shot inside modest apartment kitchen at evening, Akira anchor entering in the same Standard Casual outfit, bag over shoulder, Amaya anchor visible in background, warm practical lighting, no text.
 
 ### PANEL 41
 - **Shot / camera:** Medium close-up on Amaya.
 - **Visual action:** She answers without turning fully, keeping her tone casual.
 - **Text:** Amaya (EN): “There's food on the table.”  
-  ID: “Ada makanan di meja.”
 - **Image prompt:** Premium Korean manhwa medium close-up of Amaya anchor in kitchen at evening, glancing toward Akira with a calm familiar expression, warm light and domestic background, no text.
 
 ### PANEL 42
 - **Shot / camera:** Insert of dinner on the table, then Akira's hand entering frame.
 - **Visual action:** Akira sets his bag down near the chair and reaches for the plate.
 - **Text:** Akira (EN): “You didn't have to wait.”  
-  ID: “Kau tidak perlu menungguku.”
 - **Image prompt:** Premium Korean manhwa close insert of a simple home-cooked dinner on a small table, Akira's jacket sleeve and hand entering frame to set down a bag and reach for a plate, warm evening light, no text.
 
 ### PANEL 43
@@ -377,28 +345,24 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Close-up on Amaya, slight three-quarter angle.
 - **Visual action:** She looks at Akira more carefully than before, as if deciding whether to ask something.
 - **Text:** Amaya (EN): “Have you noticed anything strange lately?”  
-  ID: “Akhir-akhir ini kau melihat sesuatu yang aneh?”
 - **Image prompt:** Premium Korean manhwa close-up of Amaya anchor studying Akira with a careful, serious expression, warm light fading into cool shadow, intimate dinner background, no text.
 
 ### PANEL 45
 - **Shot / camera:** Close-up on Akira, three-quarter angle.
 - **Visual action:** He pauses with his chopsticks or fork halfway to his mouth. His eyes lift toward her.
 - **Text:** Akira (EN): “Define strange.”  
-  ID: “Aneh seperti apa?”
 - **Image prompt:** Premium Korean manhwa close-up of Akira anchor pausing mid-meal and looking up, observant deep-black eyes, understated curiosity, soft cinematic lighting, no text.
 
 ### PANEL 46
 - **Shot / camera:** Medium two-shot, slight high angle.
 - **Visual action:** Amaya considers her words. Akira waits, expression neutral but attentive.
 - **Text:** Amaya (EN): “Around the building. On your way home. Anywhere.”  
-  ID: “Di sekitar gedung. Dalam perjalanan pulang. Di mana saja.”
 - **Image prompt:** Premium Korean manhwa medium two-shot at dinner, Amaya anchor choosing her words while Akira anchor listens, quiet tension beneath ordinary domestic setting, no text.
 
 ### PANEL 47
 - **Shot / camera:** Close-up on Akira, eye level.
 - **Visual action:** He gives a small shrug, trying to turn the question into a joke.
 - **Text:** Akira (EN): “Only the usual. Bad traffic. Worse prices.”  
-  ID: “Paling cuma hal biasa. Macet parah. Harga makin mahal.”
 - **Image prompt:** Premium Korean manhwa close-up of Akira anchor giving a small shrug and dry half-smirk, deep-black eyes, warm kitchen light, no text.
 
 ### PANEL 48
@@ -411,7 +375,6 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Bedroom doorway / corridor, medium-long shot from behind Akira.
 - **Visual action:** Later that night, Akira walks into his room. The apartment is dim and quiet. Amaya remains alone in the living area.
 - **Text:** Narration (EN): “Some questions were easier to leave unanswered.”  
-  ID: “Ada pertanyaan yang lebih mudah dibiarkan tanpa jawaban.”
 - **Image prompt:** Premium Korean manhwa medium-long view down a dim apartment corridor at night, Akira anchor seen from behind walking into his bedroom, Amaya anchor a distant quiet silhouette in the living area, restrained blue-grey shadows and warm practical light, no text.
 
 ### PANEL 50
@@ -423,9 +386,9 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 
 ---
 
-## 6. Dialogue-only localization check
+## 6. English-language production standard
 
-All spoken lines appear in both languages panel by panel. Indonesian localization is meaning-equivalent, not a separate continuity. Keep Akira's lines dry and concise; keep Amaya warm, direct, and understated. Do not add explanatory dialogue about the pendant or the watcher.
+All visible lettering in Chapter 001 artwork must be English only: dialogue, narration, signs when readable, and sound effects where applicable. Do not include Indonesian translations, bilingual duplicate balloons, or mixed-language captions in the artwork. Keep Akira's lines dry and concise; keep Amaya warm, direct, and understated. Indonesian localization is deferred to a separate later edition and must not be mixed into the English master artwork.
 
 ## 7. Scroll rhythm and lettering notes
 
@@ -461,3 +424,8 @@ The following remain **PROPOSED / OPEN**, not canon-locked by this script:
 6. Final dialogue wording and localization.
 
 **End of Chapter 001 production draft.**
+
+
+## 10. Language lock for current production
+
+The current production master is **English-only**. Every generated panel and any lettering added in post-production must use English consistently. Do not place Indonesian text in the image. Indonesian localization can be prepared separately after the English chapter is complete and approved.
