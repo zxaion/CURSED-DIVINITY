@@ -52,3 +52,9 @@
 - Established Kurogane Residence as a modest contemporary apartment direction, explicitly excluding mansion/luxury-estate interpretations.
 - Recorded room continuity needs for living room, compact kitchen/dining, Akira's bedroom, Amaya's bedroom, corridor/entrance, and exterior.
 - Generated concept art remains exploratory; owner-supplied references and approved written decisions take precedence. Exact floor plan and decorative details remain open.
+
+
+## 2026-12-19 — English-only production master
+- Owner requested consistent English first.
+- Updated `09_EPISODES/chapter_001_an_ordinary_day.md` to remove Indonesian dialogue translations from the current production master.
+- All Chapter 001 visible text and generated artwork lettering must be English only; Indonesian localization is deferred to a separate edition.
