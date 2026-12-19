@@ -26,6 +26,8 @@
 - [ ] Astaroth: base/fallen/combat forms, wings, halo, armor, expressions.
 - [ ] Supporting cast sheets.
 - [ ] Height chart and palette references.
+- [x] Establish primary visual validation standard for character identity and Kurogane Residence.
+- [ ] Create definitive room-by-room environment references and validate Chapter 001 panel backgrounds.
 - [ ] Weapons, props, accessories.
 
 ## Priority 4 — Story architecture
