@@ -35,3 +35,11 @@
 - Script follows the Chapter 001 outline: morning sibling routine, household repair and breakfast, a brief anonymous watcher sighting, evening conversation, and a restrained silver glint from the old pendant.
 - Akira remains in his approved Standard Casual outfit; no combat, Origin transformation, or explained NULL GENESIS appears.
 - Script status is DRAFT. Watcher identity, pendant function/design, family history, and exact setting details remain OPEN/PROPOSED.
+
+
+## 2026-12-19 — Amaya visual identity reference selected
+- Owner supplied and designated a character image as Amaya Kurogane's primary visual reference.
+- Identity anchors: long flowing silver-lavender layered hair; luminous lavender-purple eyes; elegant facial structure; dark-violet star-shaped dangling earrings with metallic details; black high-collar outfit with purple accents and restrained gold trim.
+- The reference outfit is one approved look; its status as her everyday/default outfit remains unspecified.
+- Apply the identity consistently in future character sheets and Chapter 001 panels, adapting rendering to the project's premium Korean manhwa style.
+- No new power, bloodline, chronology, or plot information was inferred from the image.
