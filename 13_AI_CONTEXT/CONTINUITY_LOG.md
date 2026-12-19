@@ -43,3 +43,12 @@
 - The reference outfit is one approved look; its status as her everyday/default outfit remains unspecified.
 - Apply the identity consistently in future character sheets and Chapter 001 panels, adapting rendering to the project's premium Korean manhwa style.
 - No new power, bloodline, chronology, or plot information was inferred from the image.
+
+
+## 2026-12-19 — Primary visual validation established
+- Added `11_VISUAL_BIBLE/primary_visual_validation.md` as the primary visual consistency standard for Chapter 001.
+- Confirmed the owner-supplied Amaya image as primary identity reference; recorded silver-lavender hair, lavender-purple eyes, and violet star earrings.
+- Recorded Elegant Casual Design 01 as Amaya's selected everyday outfit concept.
+- Established Kurogane Residence as a modest contemporary apartment direction, explicitly excluding mansion/luxury-estate interpretations.
+- Recorded room continuity needs for living room, compact kitchen/dining, Akira's bedroom, Amaya's bedroom, corridor/entrance, and exterior.
+- Generated concept art remains exploratory; owner-supplied references and approved written decisions take precedence. Exact floor plan and decorative details remain open.
