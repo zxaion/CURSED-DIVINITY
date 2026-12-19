@@ -54,3 +54,10 @@
 - Included shot/camera direction, character action and expression, English dialogue with Indonesian localization, SFX, and an image prompt for every panel.
 - Preserved Chapter 001 outline beats and continuity: ordinary sibling life, anonymous watcher, evening question, and restrained pendant glint.
 - Marked the script DRAFT; character identity details, watcher, pendant function, and other unresolved matters remain open pending creator review.
+
+
+## 2026-12-19 — Amaya visual reference approved
+- Owner designated the newly supplied character image as Amaya Kurogane's primary visual identity reference.
+- Recorded her long silver-lavender hair, lavender-purple eyes, elegant facial design, violet star-shaped dangling earrings, and black high-collar outfit with purple and restrained gold accents.
+- Clarified that the pictured outfit is an approved reference look, not automatically her only or everyday outfit.
+- Future artwork should adapt the design to the project's premium Korean manhwa visual direction while preserving her identity.
