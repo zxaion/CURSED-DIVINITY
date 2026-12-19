@@ -9,7 +9,7 @@
 - [ ] Create a chapter continuity sheet for Chapters 001–030.
 
 - [ ] Review Chapter 001 script: dialogue, visual beats, panel pacing, and image prompts.
-- [ ] Generate and QC the approved Chapter 001 panel artwork after script sign-off.
+- [ ] Generate and QC the approved Chapter 001 panel artwork after script sign-off (English-only lettering).
 
 ## Priority 2 — Canon decisions
 - [ ] Confirm final ages and family history of Akira and Amaya.
