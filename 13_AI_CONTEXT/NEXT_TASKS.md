@@ -63,3 +63,15 @@ Last updated: 2026-12-20
 - [ ] Map the five provisional roadmap blocks (001–200) to the seven-saga master architecture and define the remaining 201+ range.
 - [ ] Define Amaya's lunar ability costs and the activation/limits/counterplay for each Origin transformation before scripting their major uses.
 - [ ] Confirm working ages and establish a relative chronology/day-count ledger for Saga I.
+
+
+## PHASE 3 — Story architecture audit
+- [x] Compare the five provisional roadmap blocks against the seven-saga macro architecture.
+- [x] Audit the documented Akira, Amaya, supporting-cast, and Astaroth progression at macro level.
+- [x] Record missing saga allocations, unresolved character-arc milestones, and dependencies in `13_AI_CONTEXT/PHASE_3_STORY_ARCHITECTURE_AUDIT.md`.
+- [x] Align the Story Bible and Canon Rules protagonist wording with the approved gradual-power progression.
+- [x] Align Master Index art direction and Project Context's Akira wardrobe summary with approved references.
+- [ ] Creator approval required: decide final mapping and chapter ranges for Sagas I–VII, including 201+.
+- [ ] Creator approval required: decide Amaya's captivity/research/escape milestones and reunion timing.
+- [ ] Define and approve Astaroth's operational plan, faction hierarchy, and major escalation beats.
+- [ ] Build a chapter-by-chapter character status and foreshadowing/payoff ledger before scripting beyond Chapter 001.
