@@ -275,3 +275,7 @@ PHASE 7's foundation is complete when:
 - Sovereignty: the Covenant can no longer directly govern the person's will. It does **not** automatically sever or erase the Covenant; residual effects may remain.
 
 These are conceptual stages, not guaranteed progression. Triggers, eligibility, exact mechanics, costs, duration, counters, and any separate severance condition remain OPEN.
+
+
+## D-20 — Soul Rebellion operating model (design direction set)
+The working mechanics are: a forced-Covenant victim sparks Rebellion by consciously choosing against an imposed command, anchored by a self-defined conviction, promise, relationship, or remembered truth. **Resistance** briefly interrupts one direct command (cost: soul-force fatigue and temporary ability instability). **Reversal**, after understanding one Covenant clause, disrupts/turns back one identified command or influence once per focused confrontation (cost: substantial soul-force, temporary suppression of one personal ability, detectable Rebellion Scar). **Sovereignty** is rare autonomy of will: the Covenant cannot dictate decisions, intentions, or voluntary actions. It leaves a permanent Sovereignty Scar and lasting soul-force burden; non-volitional clauses and ritual accounting may remain. It does not sever the Covenant. Astaroth can exploit external conditions and remaining clauses, but cannot simply override Sovereignty. Progression is not guaranteed; unrelated bonds are unaffected; severance requires a separate mechanism.
