@@ -94,7 +94,7 @@ jobs:
           test -n "$changed" || { echo "::error::No changed files found"; exit 1; }
           while IFS= read -r file; do
             case "$file" in
-              .github/workflows/*.yml|automation/*.md|automation/*/*.md|automation/*/*/*.md|01_STORY_BIBLE/*.md|02_MYTHOLOGY/*.md|03_WORLD_BUILDING/*.md|04_CHARACTERS/*.md|05_POWER_SYSTEM/*.md|06_FACTIONS/*.md|07_ARTIFACTS/*.md|08_STORY_ARCS/*.md|09_EPISODES/*.md|10_TIMELINE/*.md|11_VISUAL_BIBLE/*.md|12_AI_PRODUCTION/*.md|13_AI_CONTEXT/*.md|CANON_RULES.md|CHANGELOG.md|MASTER_INDEX.md) ;;
+              .github/workflows/*.yml|automation/*|01_STORY_BIBLE/*.md|02_MYTHOLOGY/*.md|03_WORLD_BUILDING/*.md|04_CHARACTERS/*.md|05_POWER_SYSTEM/*.md|06_FACTIONS/*.md|07_ARTIFACTS/*.md|08_STORY_ARCS/*.md|09_EPISODES/*.md|10_TIMELINE/*.md|11_VISUAL_BIBLE/*.md|12_AI_PRODUCTION/*.md|13_AI_CONTEXT/*.md|CANON_RULES.md|CHANGELOG.md|MASTER_INDEX.md) ;;
               *) echo "::error::Disallowed path in proposal: $file"; exit 1 ;;
             esac
           done <<< "$changed"
