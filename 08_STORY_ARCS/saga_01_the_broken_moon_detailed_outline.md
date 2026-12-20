@@ -2,7 +2,7 @@
 ## Detailed Chapter Outline — Chapters 001–030
 
 **Project:** SEVEN SAGA  
-**Status:** PROPOSED DEVELOPMENT OUTLINE — pending creator approval  
+**Status:** Assistant-authored working canon outline under delegated creative authority; detailed chapter beats remain subject to scripting and continuity QA.  
 **Scope:** 30 chapters; story beats are detailed planning, not final panel scripts.  
 **Format target:** Vertical WEBTOON, normally 40–60 panels per chapter.  
 **Tone:** Contemporary supernatural mystery, grounded sibling comedy, escalating danger, emotional action.
@@ -34,7 +34,7 @@
 7. Keep comedy character-based. It should reveal affection and personality, not undermine danger or trauma.
 8. The chapter-ending hooks should vary: emotional, visual, investigative, threat-based, or mystery-based. Avoid 30 identical cliffhangers.
 9. Keep the seven-saga macro architecture intact. This outline develops only Saga I.
-10. Exact family history, the pendant's full function, and the precise mechanics of Akira's anomaly remain OPEN until separately approved.
+10. Exact family history, the pendant's complete history, and the ultimate cause/ceiling of Akira's anomaly remain controlled mysteries. Reveal only what the reader and characters can plausibly learn at each stage; use Phase 9 source canon for objective facts.
 
 ---
 
@@ -155,7 +155,7 @@
 **Character development:** Amaya's protective instincts become more visible; Akira recognizes that she knows what is happening.
 
 **Key scenes:**
-- The moon appears to have a thin dark fracture across its surface. Phones capture inconsistent images.
+- A dark, fracture-like seam appears across the Moon from some viewing angles, but this is a cross-realm Lunar Continuity distortion, not a physical split in the Human Realm's astronomical Moon. Phones capture inconsistent images.
 - Streetlights flicker; shadows point in the wrong direction; a few people experience missing seconds.
 - Amaya pulls Akira away from an area where the air seems to fold.
 - Akira sees pale symbols briefly suspended in the sky, then forgets their exact shape.
@@ -259,16 +259,16 @@
 
 **Purpose:** Give the pendant tangible importance without revealing its complete mythology.
 
-**Conflict:** Akira secretly examines the pendant while Amaya is away. A hidden compartment or response mechanism activates.
+**Conflict:** Akira secretly examines the pendant while Amaya is away. He notices an incomplete pattern, but the pendant does not activate a hidden compartment or provide an on-demand memory.
 
 **Character development:** Akira's curiosity crosses a boundary. He begins to understand that Amaya's secrecy may have been built around protecting him, but he resents being excluded.
 
 **Key scenes:**
 - Akira finds the pendant wrapped in the same cloth.
 - He notices a second pattern under the metal surface, visible only when moonlight hits it.
-- Touching it produces a brief sensation of a vast night sky and a voice he cannot understand.
-- He sees a fragmented image: a woman standing beneath a pale moon, but cannot identify her.
-- The pendant warms and then goes cold. Akira experiences a short headache and loses the last few seconds of memory.
+- He can see only a partial surface pattern under a particular angle of light; it is not legible as a message.
+- No voice, person-image, memory playback, location signal, or explanation is produced.
+- The pendant gives no reliable response to Akira's touch. He is left with an incomplete visual clue and more questions than answers.
 - Amaya returns and immediately knows he touched it.
 
 **Cliffhanger:** Amaya takes the pendant from him and says, “It was never meant to answer you.”
@@ -382,8 +382,8 @@
 - Amaya uses a stronger silver seal, exposing the crescent mark across her skin.
 - The seal begins to fail. Akira reaches for her and is thrown back.
 - Amaya could attempt a dangerous escape but sees that Akira would be caught in the backlash.
-- She deliberately lowers her defense and allows herself to be captured, while secretly transferring a trace of lunar energy or a clue to Akira.
-- The kidnappers vanish through a spatial distortion.
+- She deliberately lowers her defense and allows herself to be captured rather than expose Akira to the backlash. The incomplete phase-imprint already preserved in the pendant remains the clue available to him; she does not create a new transfer during the abduction.
+- The kidnappers vanish through a prepared spatial threshold.
 
 **Cliffhanger:** Akira lies amid the wreckage, holding the small clue Amaya left behind. In the sky, the broken moon briefly brightens.
 
@@ -569,7 +569,7 @@
 - The Order's senior official orders the file restricted.
 - Akira notices that the restriction was issued before the abduction was officially reported.
 
-**Cliffhanger:** A recovered fragment of the operative's communication plays one sentence: “The moon-blood is secured. The vessel remains unconfirmed.”
+**Cliffhanger:** A recovered fragment of the operative's communication plays one sentence: “The moon-blood is secured. The boy's anomaly remains unclassified.”
 
 ## CHAPTER 030 — THE FIRST STEP
 
@@ -647,7 +647,7 @@
 | Name Tsukuyomi | 016 | An ancient lunar authority or lineage | Seven Origins exposition |
 | Astaroth | 016, 018, 029 | A powerful fallen celestial antagonist | His complete history and ideology |
 | NULL signature | 025, 030 | Akira is anomalous | Full NULL GENESIS mechanism |
-| “Vessel remains unconfirmed” | 029 | Akira may be connected to the enemy's plan | Exact ritual requirements |
+| Akira's anomaly remains unclassified | 025, 029 | The enemy has noticed something unusual about Akira | The anomaly's origin, purpose, and limits |
 
 ## Questions intentionally left open
 
@@ -656,7 +656,7 @@
 - What exactly is the pendant, and why does it respond to Amaya and Akira differently?
 - Did Akira's anomaly exist before the broken moon event?
 - Why does Astaroth want Amaya alive?
-- What does “vessel” mean in the operative's report?
+- What does Astaroth's network know or suspect about Akira's anomaly, and how reliable is that intelligence?
 - Which Eclipse Order hunter becomes Akira's recurring guide, and what are their private motives?
 
 Do not answer these questions in Saga I unless a later approved outline explicitly calls for it.
@@ -692,4 +692,4 @@ For each chapter, the panel script must add:
 - End-panel composition and hook.
 - Continuity updates: injuries, clothing, objects, knowledge, relationships, timeline, and unresolved clues.
 
-**Saga I completion condition:** By Chapter 030, readers should care about Akira and Amaya as siblings, understand why Amaya was taken, recognize that Akira is currently weak, see the hidden world as a complex society, and want to learn what NULL GENESIS means—without yet knowing the full answers.
+**Saga I opening-tranche completion condition:** By Chapter 030, readers should care about Akira and Amaya as siblings, understand that Amaya was targeted for her lunar inheritance/capability (while the complete ritual purpose remains concealed), recognize that Akira is currently weak, see the hidden world as a complex society, and want to learn what NULL GENESIS means—without yet knowing the full answers. Saga I continues through Chapter 060.
