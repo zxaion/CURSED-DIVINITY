@@ -129,3 +129,11 @@
 - Clarified that the two are distinct: the Fracture is the causal event and the Broken Moon is its consequence.
 - Kept mechanism, interval, participants, physical/cosmological meaning, scale/duration, and connections to Amaya's clue/pendant/Eternal Soul Stone OPEN.
 - Updated the open-mystery and lore dependency records without treating the full mystery as solved.
+
+## 2026-12-20 — Creator decision: Eternal Soul Stone and Astaroth's objective
+- Creator confirmed that the Eternal Soul Stone awakens or grants access to power outside the Seven Divine Origins and requires a specific offering.
+- Creator confirmed Astaroth's objective: rebuild the world's order according to his will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
+- Added a dedicated Stone specification separating confirmed core purpose from proposed metaphysics, capabilities, offering model, activation, limits, and failure states.
+- Developed a proposed interpretation of the Nameless Subject as a paradox of Absence and Perfection, explicitly not an eighth Origin by default.
+- Expanded Astaroth's proposed strategy while preserving the distinction between his beliefs and objective truth.
+- Exact offering, Stone mechanics, Amaya's ritual role, and the Subject's ontology/capabilities remain OPEN.
