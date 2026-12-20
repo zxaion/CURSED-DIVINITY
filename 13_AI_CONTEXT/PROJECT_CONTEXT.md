@@ -3,7 +3,7 @@
 Use this compact handoff in fresh conversations. Read MASTER_INDEX.md, CANON_RULES.md, and CURRENT_STATE.md first.
 
 ## Identity
-SEVEN SAGA is an original long-running fantasy action-adventure WEBTOON on modern Earth with a hidden supernatural world. Tone balances serious action and natural comedy. Visual direction: premium Korean manhwa. Target 40–60 panels per episode. English and Indonesian editions share one canon. Intended ending: emotional bittersweet.
+SEVEN SAGA is an original long-running fantasy action-adventure WEBTOON on modern Earth with a hidden supernatural world. Tone balances serious action and natural comedy. Visual direction: premium anime-stylized illustration with expressive anime character design, clean intentional linework, and painterly cinematic environments. Target 40–60 panels per episode. The English edition is the current production master; Indonesian localization is a separate edition created after English approval. Intended ending: emotional bittersweet.
 
 ## Premise
 Akira Kurogane seeks to rescue his older sister Amaya after she is abducted by forces serving Astaroth, a cursed fallen angel. Amaya is a genuine descendant of Tsukuyomi, the Moon Origin. Astaroth seeks the Eternal Soul Stone for revenge against the First Creator and to destroy the created order. Akira discovers NULL GENESIS, an anomalous ability outside ordinary classifications.
