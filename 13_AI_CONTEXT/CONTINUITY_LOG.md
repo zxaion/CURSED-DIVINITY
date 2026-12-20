@@ -291,3 +291,13 @@
 
 
 ## 2026-12-20 — PHASE 9 first integrated canon batch\n- Added `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md` as the author-side source for the First Creator, Seven Origins, Celestial Fracture, Broken Moon, Moonveil Pendant clue, and NULL GENESIS progression.\n- Broken Moon is a persistent cross-realm Lunar Continuity wound caused by the Celestial Fracture; the Human Realm's astronomical Moon was not physically split.\n- Amaya deliberately left an incomplete phase-imprint in the Moonveil Pendant; Chapter 001's glint remains passive and reveals no technique or exposition.\n- NULL GENESIS is Akira's bounded anomaly with defined progression, costs, counters, and failure states; it is not an Origin, Eidolon path, Stone power, or guaranteed Nameless Subject counter.\n- Preserved SOLARIUS and TSUKUYOMI target windows and deferred the other five transformations beyond the initial 001–200 tranche.\n- Synchronized Master Index, Changelog, Current State, and Next Tasks. Further source-level synchronization and continuity QA remain active.\n
+
+## 2026-12-21 — PHASE 9 Batch 2 source synchronization
+- Akira's character dossier now uses the five-stage NULL GENESIS progression; the older eight-label draft is superseded.
+- Eidolon documentation now distinguishes NULL GENESIS from ordinary paths, Origin transformations, and the Stone's extra-Origin expressions.
+- Amaya's dossier now records the incomplete Moonveil Pendant phase-imprint and her limited pre-abduction knowledge.
+- Cosmology and timeline now define the Broken Moon as a persistent cross-realm Lunar Continuity wound caused by the Celestial Fracture; the Human Realm's astronomical Moon was not physically split.
+- Chapter 001 retains the pendant's restrained silver glint and does not reveal its function to the reader.
+- Eternal Soul Stone history now identifies the Quiet Assembly as its post-Fracture builders and Astaroth as its later repurposer. Ordinary offerings and Ledger Release are specified in the new history ledger.
+- The operating architecture, artifact overview, Master Index, Open Mysteries, Current State, and Next Tasks were synchronized.
+- Astaroth's curse history, Amaya's full Lunar Anchor progression, and final cross-file QA remain active.
