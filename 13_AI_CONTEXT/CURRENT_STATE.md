@@ -18,7 +18,7 @@ Last updated: 2026-12-21
 - [x] Comic-wide anime-stylized art direction synchronized across the visual bible and Chapter 001 prompt language.
 - [x] English-master / separate Indonesian-localization workflow documented.
 
-## Phase 9 — integrated canon batches 2–4 (2026-12-21)
+## Phase 9 — integrated canon batches 2–5 (2026-12-21)
 - [x] Replaced Akira's conflicting legacy NULL GENESIS progression with the five-stage Phase 9 model.
 - [x] Synchronized the Eidolon framework to distinguish NULL GENESIS from Eidolon paths, Origin transformations, and the Eternal Soul Stone.
 - [x] Added Amaya's Moonveil Pendant clue and independent knowledge state to her character dossier.
