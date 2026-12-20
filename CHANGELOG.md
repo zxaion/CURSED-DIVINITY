@@ -342,3 +342,11 @@
 - Clarified why Astaroth needs the Eternal Soul Stone and Amaya's Lunar Anchor capability while preserving uncertainty about the Nameless Subject's response.
 - Updated Astaroth's character profile, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
 - Preserved the identities of the authorities who imposed the Edict, the full Immutable Concordance archive, and the Edict's possible removal as controlled mysteries.
+
+
+## 2026-12-21 — PHASE 9 Batch 4: Amaya's Lunar Authority progression
+- Added `04_CHARACTERS/amaya_lunar_authority_progression.md` defining the inherited source and five stages: Lunar Echo, Moonlit Perception, Anchor Thread, Counterphase, and Lunar Accord.
+- Defined phase debt, Lunar Scar, costs, range/target boundaries, failure states, counterplay, and limits on Stone/Subject interaction.
+- Established the First Stone Incident as an early Counterphase demonstration, not full mastery or automatic Covenant severance.
+- Clarified that Amaya is not a mandatory offering for ordinary Stone use and cannot create missing Threefold Offering components or command the Nameless Subject.
+- Updated Amaya's character dossier, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
