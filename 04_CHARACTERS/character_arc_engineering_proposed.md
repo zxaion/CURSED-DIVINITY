@@ -261,6 +261,8 @@ Use this template at every saga boundary:
 **Disposition:** This is a proposed character-engineering framework. It does not lock canon, chronology, chapter ranges, relationships, or character fates. The story continues beyond Chapter 200; this matrix applies to the complete series, not only the initial tranche.
 
 ## 7. Soul Covenant / Soul Rebellion — integrated character case study (PROPOSED)
+
+**Authority update (2026-12-21):** Current Stone validation and Amaya threshold rules are governed by the authoritative Stone and Amaya dossiers. Earlier OPEN notes in this matrix do not override those sources.
 The detailed three-encounter sequence is maintained in `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`.
 
 - **Akira:** moves from trying to break the bond for another person toward respecting their agency and coordinating without taking control.
