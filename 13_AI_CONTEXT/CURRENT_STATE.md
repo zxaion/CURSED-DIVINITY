@@ -1,6 +1,6 @@
 # CURRENT STATE
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 ## Repository
 - GitHub: https://github.com/zxaion/CURSED-DIVINITY
@@ -47,17 +47,12 @@ Last updated: 2026-12-20
 
 ## Immediate priorities
 - [x] Establish primary visual validation rules for character identity and Chapter 001 home environment.
-- [ ] Create definitive room reference images and validate Chapter 001 panels against them.
 - [x] Synchronize the approved comic-wide anime visual direction across production documentation.
-1. Review Saga I's 30 chapter outlines and approve/revise major story beats.
-2. Develop the consequences and potential remedies for the Broken Moon's Lunar Continuity wound.
-3. Continue Amaya's independent investigation and reveal the Moonveil Pendant clue gradually.
-4. Name and define the recurring Eclipse Order hunter.
-5. Confirm Akira and Amaya's family history.
-6. Convert Chapter 001 into a 40–60 panel production script.
-
-Important: the Saga I outline is PROPOSED. Specific scene details, supporting cast roles, the operative's identity, and mystery answers remain subject to approval.
-
+- [x] Complete first Phase 9 canon batch for cosmology, Broken Moon, Moonveil Pendant, and NULL GENESIS.
+- [x] Synchronize Akira, Amaya, Eidolon, cosmology, timeline, and Chapter 001 continuity.
+- [x] Define Eternal Soul Stone history, ordinary offering categories, and Ledger Release constraints.
+- [ ] Complete Astaroth's curse history and Amaya's Lunar Anchor progression.
+- [ ] Run repository-wide continuity and source-link QA before revising Saga I episode scripts.
 
 ## 2026-12-19 production language decision
 - Chapter 001 artwork and production lettering are English-only for the current production pass.
