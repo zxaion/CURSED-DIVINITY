@@ -126,3 +126,9 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Added `04_CHARACTERS/character_arc_engineering_proposed.md` with saga-by-saga state tracks for Akira, Amaya, and Astaroth, plus independent arc contracts for Lucien, Reina, Kael, Miko, and Seraphine.
 - Added relationship continuity, knowledge-state tracking, power/progression constraints, and a reusable saga-boundary character-state sheet.
 - All character milestones and outcomes remain PROPOSED. No deaths, survivals, romantic outcomes, redemption, final power states, or chapter ranges were decided.
+
+
+## 2026-12-20 — PHASE 7 Mystery & Lore Dependency Architecture
+- Added `02_MYTHOLOGY/mystery_lore_dependency_architecture_proposed.md` with dossiers for the Broken Moon, pendant, Kurogane family, First Creator, Seven Origins, NULL GENESIS, Lunar Authority, Eternal Soul Stone, Astaroth, six realms/Veil Accord, factions, and Miko.
+- Added staged evidence/reveal ladders, cross-mystery collision checks, lore taxonomy safeguards, and creator approval gates.
+- All answers remain OPEN or PROPOSED. No lore mechanics or chapter placements were silently locked; Chapters 001–200 remain the initial tranche only.
