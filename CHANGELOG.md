@@ -416,3 +416,11 @@
 - Checked Chapter 001 script against the Phase 9 reader-reveal boundary; no change was required.
 - Rechecked 58 Master Index Markdown links against the repository tree; no missing targets.
 - Broader audit remains active for supporting-cast, faction, chronology, visual, and production documents.
+
+
+## 2026-12-21 — Phase 10 continuity audit Batch 3
+- Corrected the Character Index's stale Astaroth objective: he seeks to awaken the Nameless Subject and rebuild the world's order according to his will, not simply destroy creation.
+- Replaced the obsolete proposed Black Seraphim member list with the current CANON six-member Inner Choir from the authoritative faction dossier.
+- Clarified that earlier names such as Belial, Vesper, and Nyxara are not automatically members of the Inner Choir.
+- Corrected residual vessel-condition language in proposed character and mystery planning matrices and updated the saga dependency map's 700-chapter risk control.
+- Audited key supporting cast, character relationship, timeline, six-realm, Veil Accord, Eidolon, Shadow Guild, Black Seraphim, visual validation, and production workflow files for the sampled high-impact rules. Additional line-by-line checks remain.
