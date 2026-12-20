@@ -102,7 +102,7 @@ The repository's existing master architecture plans **seven major sagas** (see [
 | 050 | Cursed Spirit | The team fights a Cursed Spirit. |
 | 051 | The Wrong Move | Akira makes a tactical mistake. |
 | 052 | Broken Formation | The team is pushed into a losing position. |
-| 053 | Null Perception | Akira begins seeing the structure of an enemy's energy. |
+| 053 | NULL SIGHT | Akira begins perceiving one active supernatural relation through its trigger, anchor, and effect. He can identify a dependency but cannot cancel it. |
 | 054 | One Opening | He identifies a weakness in the enemy's defense. |
 | 055 | The First Counter | Akira wins a small exchange through analysis. |
 | 056 | Something Is Wrong | Seraphine detects an anomaly in Akira's soul. |
@@ -111,7 +111,7 @@ The repository's existing master architecture plans **seven major sagas** (see [
 | 059 | The Unwritten Symbol | An unfamiliar symbol appears in an ancient record. |
 | 060 | Invitation to the Academy | Akira receives an opportunity to enter Arcane Academy. |
 
-**Block endpoint:** Akira understands that his power is not one of the six ordinary Eidolon paths.
+**Block endpoint:** Akira begins to understand that NULL GENESIS is not one of the six ordinary Eidolon paths.
 
 # BLOCK III — THE FIRST SUN (061–100)
 
@@ -131,8 +131,8 @@ The repository's existing master architecture plans **seven major sagas** (see [
 | 069 | The Duel Invitation | Lucien challenges Akira. |
 | 070 | A Prodigy's Pride | Akira loses to Lucien. |
 | 071 | The Cost of Failure | Akira confronts his weakness and past mistakes. |
-| 072 | Null Contact | Akira learns to disrupt an opponent's energy flow through contact. |
-| 073 | The Unstable Power | Null Contact proves dangerous to his own body. |
+| 072 | NULL TRACE | After correctly reading one relation, Akira briefly interrupts a narrow connection between trigger and effect. |
+| 073 | The Unstable Trace | NULL TRACE strains Akira's Eidolon control and fine motor precision; he cannot repeat it safely. |
 | 074 | The Academy Tournament | The academy tournament begins. |
 | 075 | First Round | Akira wins a match through strategy. |
 | 076 | Crimson vs Unwritten | Akira fights Reina. |
@@ -290,8 +290,8 @@ The repository's existing master architecture plans **seven major sagas** (see [
 | Chapters | Character direction | Power progression |
 |---|---|---|
 | 001–030 | Independent, relaxed, then disoriented by loss | Ordinary human; anomalous potential only |
-| 031–060 | Serious training begins; learns cooperation | Null Perception |
-| 061–087 | Competitive, increasingly responsible, still fallible | Null Contact; unstable |
+| 031–060 | Serious training begins; learns cooperation | NULL SIGHT (Stage I) |
+| 061–087 | Competitive, increasingly responsible, still fallible | NULL TRACE (Stage II); unstable |
 | 088–100 | Faces responsibility for newly awakened power | SOLARIUS: Classic Radiance |
 | 101–145 | More strategic and willing to accept risk | SOLARIUS development; Solar Armor begins |
 | 146–179 | Introspective; confronts regret, fear, and memory | Lunar clues and preparation |
