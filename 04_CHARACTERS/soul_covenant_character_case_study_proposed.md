@@ -125,7 +125,7 @@ Recommended dramatic use:
 - A different participant's True Name is bound to the threshold.
 - Kael is proposed as the participant associated with the Soul Covenant component.
 
-These are proposed allocations, not fixed canon. Do not make Amaya a mandatory offering by implication. Do not imply that a successful Soul Rebellion automatically invalidates the entire threefold ritual; its actual effect on ritual accounting remains a separate open mechanic.
+These are proposed scene allocations, not fixed saga placement or final outcomes. Amaya is not a mandatory offering. The effect of Soul Rebellion on ritual accounting is governed by `07_ARTIFACTS/eternal_soul_stone_architecture.md`: resistance does not automatically invalidate all registered components, but if a Soul Covenant can no longer perform its defined binding function, the ritual may stall, destabilize, or fail depending on its current state.
 
 ## 8. Continuity and writing guardrails
 
@@ -161,3 +161,6 @@ These are proposed allocations, not fixed canon. Do not make Amaya a mandatory o
 - [ ] The threefold ritual remains complete as a requirement; no component is silently removed.
 - [ ] All unapproved events and chapter placements remain PROPOSED.
 \n\n## Canon event cross-reference — First Stone Incident\nThe first verified Stone operation is now documented in `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md`. It demonstrates a Bound Witness entering Resistance during a forced Covenant and Amaya interrupting threshold progression through Lunar Anchor phase control. This does not lock the proposed allocation of Kael as the Threefold Offering's Soul Covenant participant, does not change Kael's existing Covenant terms, and does not resolve the proposed later Reversal/Sovereignty scenes. This dossier remains a proposed character-story implementation; the incident file governs the established event.\n
+
+## Phase 9 authority note — 2026-12-21
+This remains a PROPOSED character-driven case study. Current Soul Rebellion stage mechanics and Stone accounting rules are defined by `07_ARTIFACTS/eternal_soul_stone_architecture.md`, `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`, and the authoritative Kael character arc. Any earlier OPEN note in this case study is superseded where it conflicts with those sources.
