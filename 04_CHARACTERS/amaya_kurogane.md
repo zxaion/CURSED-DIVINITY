@@ -39,3 +39,17 @@ Their sibling bond is the emotional spine of the story. Preserve shared memories
 
 ## Open questions
 Precise descent; what Amaya knew before abduction; how she awakens without losing agency; permanent cost of full lunar authority.
+
+## Creator-approved canon role — D-13: The Lunar Anchor (2026-12-20)
+
+**Status: CONFIRMED by creator.**
+
+Amaya is **The Lunar Anchor**: her Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the awakening of The Nameless Subject. Her role is not merely to serve as ritual fuel or a captive awaiting rescue.
+
+- She can stabilize the boundary through which extra-Origin power is accessed.
+- Her authority can also constrain, disrupt, or alter the conditions of the Subject's awakening; she is not only an enabling key.
+- Astaroth needs her capability, but cannot fully command her power, choices, or the outcome she may produce.
+- Amaya is not thereby established as a mandatory offering for every Stone activation.
+- This role does not make her omnipotent or automatically stronger than the Stone, Astaroth, or the Nameless Subject.
+
+**Still OPEN:** the exact operating mechanism, range, duration, costs, failure states, counters, awakening stages, and whether the Stone's threshold can ever be stabilized by another means. Preserve Amaya's independent agency and meaningful choices throughout the captivity and escape storyline.
