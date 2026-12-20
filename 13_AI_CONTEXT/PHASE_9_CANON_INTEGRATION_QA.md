@@ -4,7 +4,7 @@
 
 ## 1. Audit scope
 The audit checked the current source-of-truth documents and handoff references for:
-- First Creator, Seven Origins, Celestial Fracture, Broken Moon, and Moonveil Pendant;
+- First Creator, Seven Origins, Celestial Fracture, Broken Moon, and Moonveil Pendant;\n- six-realm identities, Veil Accord governance, realm-travel rules, and Human Realm concealment limits;
 - Akira's NULL GENESIS progression and its separation from Eidolon, Origin transformations, and the Eternal Soul Stone;
 - Eternal Soul Stone operating classes, ordinary offerings, Threefold Offering, Ledger Release, and First Stone Incident;
 - Astaroth's Closed-Gate Edict, Cinder Authority, Cinder Trace, and strategic limitations;
@@ -47,9 +47,18 @@ The audit checked the current source-of-truth documents and handoff references f
 - Her independent investigation and choices remain part of the captivity arc.
 
 ### 2.6 Repository navigation — PASS
-- Checked 56 Markdown links in `MASTER_INDEX.md` against the repository tree.
+- Checked 57 Markdown links in `MASTER_INDEX.md` against the repository tree.
 - No missing Master Index targets were found.
 - The new Phase 9 source documents are present on `main`.
+
+
+### 2.6 Six Realms and Veil Accord — PASS
+- The six realms are distinct environments/layers, separate from the Seven Origins.
+- Realm crossings require an Origin Anchor, Destination Signature, and Threshold Window.
+- Ordinary travel does not create time travel or guarantee time dilation.
+- The Veil Accord is a post-Fracture compact coordinated by Accord Custodians and enforced through local authorities.
+- Human Realm concealment is evidence-aware and imperfect; routine mass memory alteration is prohibited.
+- Faction jurisdiction is bounded; no one organization commands all six realms.
 
 ## 3. Audit boundary
 This is a focused lore and source-link audit, not a full review of every line in all 36+ repository documents. It does not certify the Saga I 30-chapter outline, every episode script, generated artwork, or the final seven-saga chapter allocation.
