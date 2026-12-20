@@ -64,3 +64,11 @@
 - User designated two uploaded scenic anime illustrations as the primary art-style references for the entire comic.
 - Added the visual characteristics and consistency constraints to `11_VISUAL_BIBLE/primary_visual_validation.md`.
 - Apply the approved style to future panels and new artwork. Existing character sheets remain authoritative for character identity and costume; the new images are style references, not character/story references.
+
+
+## 2026-12-20 — PHASE 1 production foundation synchronized
+- Rewrote `11_VISUAL_BIBLE/art_direction.md` as an actionable comic-wide anime-stylized illustration standard consistent with the owner-approved visual references and anime-forward refinement.
+- Updated `12_AI_PRODUCTION/workflow.md` with explicit script, canon, reference, panel, episode, and localization acceptance gates.
+- Synchronized Chapter 001's target/style description and panel prompt language with the approved visual direction. No plot beats or dialogue were intentionally changed.
+- Reaffirmed English as the production master and Indonesian as a separate localization edition after English approval.
+- Updated AI handoff and task tracking. Chapter 001 remains DRAFT pending creator review; no generated artwork was promoted to canon.
