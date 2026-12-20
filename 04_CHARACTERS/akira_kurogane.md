@@ -247,3 +247,6 @@ The owner has approved all five looks on the latest turnaround sheet as Akira's 
 
 ### Visual consistency rule
 The outfit changes do not alter Akira's approved identity: messy layered black hair, deep-black eyes, refined sharp-featured face, and tall lean-athletic proportions. Do not change eye color to blue; blue is an outfit accent only.
+
+## Soul Covenant / Soul Rebellion — character application (PROPOSED)
+Akira's role is the witness and tactical ally, not the owner of another person's freedom. His first response to a forced Covenant is to search for a technical way to break it. Through the Bound Witness case study, he learns to recognize Resistance as the victim's own decision, coordinate around Reversal instead of taking control, and respect the person's choice after Sovereignty even when it conflicts with his rescue plan. NULL GENESIS must not function as an instant Covenant eraser. See `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`.
