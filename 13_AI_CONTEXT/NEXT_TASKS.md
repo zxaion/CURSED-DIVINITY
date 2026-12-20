@@ -217,3 +217,10 @@ Record the creator-approved conceptual progression: **Resistance → Reversal �
 
 ### D-20 — Soul Rebellion operating rules
 Implement the working rules: conscious self-determination against an imposed command triggers Resistance; Resistance briefly interrupts one command at the cost of soul-force fatigue and temporary ability instability. Reversal requires understanding a Covenant clause and can disrupt/turn back one identified influence once per focused confrontation, at substantial soul-force cost, temporarily suppressing one personal ability and leaving a detectable Rebellion Scar. Sovereignty is rare autonomy of will, not severance; it leaves a permanent scar and lasting soul-force burden, while non-volitional clauses may persist. Astaroth can exploit external conditions but cannot simply override Sovereignty. Progression is not guaranteed; severance requires a separate mechanism.
+
+## Soul Covenant / Soul Rebellion — next narrative tasks
+- [x] Create a character-driven case study linking Akira, Amaya, Astaroth, and a recurring Bound Witness placeholder to all three Soul Rebellion stages.
+- [ ] Decide whether the Bound Witness role should be assigned to an existing proposed supporting character or developed as a new character.
+- [ ] Define the specific Covenant clause used for Reversal and the non-volitional clause that may remain after Sovereignty.
+- [ ] Determine what the Stone records if a Covenant is resisted or interrupted; do not assume the Threefold Offering is automatically invalidated.
+- [ ] Place the three encounters only after the seven-saga dependency map and current chapter roadmap are reconciled.
