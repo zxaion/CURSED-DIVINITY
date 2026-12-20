@@ -51,7 +51,7 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 ## Confirmed causal fact — Broken Moon
 - **CONFIRMED (2026-12-20):** The Broken Moon is a consequence of the Celestial Fracture. The Fracture is the cause; the Broken Moon is its outcome.
 - **Resolved by Phase 9:** the Broken Moon is a cross-realm Lunar Continuity wound caused by the Celestial Fracture; the Human Realm's astronomical Moon was not physically split. Amaya's incomplete phase-imprint is preserved in the Moonveil Pendant. **Still OPEN:** exact dates, all participants, whether and how the wound can be healed, and the second presence interrupted in Amaya's imprint.
-- The old question “Exact cause of Broken Moon?” is resolved only at the high-level causal relationship. Replace it with the mechanism/detail questions above; do not treat the entire Broken Moon mystery as solved.
+- The high-level cause and operating mechanism are defined. Do not reopen them as if unknown; retain only the unresolved healing method, exact historical dates/participants, and the second presence interrupted in Amaya's imprint.
 
 ## Eternal Soul Stone — core purpose confirmed; mechanics open
 
