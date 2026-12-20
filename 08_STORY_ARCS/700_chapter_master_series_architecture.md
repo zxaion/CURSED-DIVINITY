@@ -24,22 +24,22 @@ The 700 main chapters form one continuous canon sequence. They are not seven ind
 | Saga | Main chapter range | Count | Primary narrative function |
 |---|---:|---:|---|
 | I — The Awakening | 001–060 | 60 | Break Akira's ordinary life; establish Amaya's abduction, first hidden-world contact, and the rescue commitment. |
-| II — Arcane Academy | 061–200 | 140 | Build competence, relationships, institutional conflict, field experience, and the first major transformation milestones. |
-| III — The Lost Kingdom | 201–300 | 100 | Explore ancient cultures and suppressed history; test inherited accounts against evidence and artifacts. |
-| IV — Abyssal Descent | 301–390 | 90 | Force survival, identity, moral choices, and persistent costs; deepen the Astaroth/cursed-entity conflict. |
-| V — The Divine War | 391–500 | 110 | Bring concealed systemic tensions into open conflict; fracture faction alliances and the Veil Accord order. |
-| VI — The Eternal Moon | 501–600 | 100 | Center Amaya's agency and Tsukuyomi legacy; confront the Stone's truth and the siblings' choices. |
-| VII — The Last Creation | 601–700 | 100 | Resolve the creation conflict, Astaroth's endgame, NULL GENESIS limits, and the bittersweet emotional arc. |
+| II — Arcane Academy | 061–100 | 40 | Establish academy life, training, rivalries, institutional pressures, and SOLARIUS's first awakening. |
+| III — The Lost Kingdom | 101–200 | 100 | Explore ancient cultures and suppressed history, then follow the lunar legacy thread and TSUKUYOMI's first awakening. |
+| IV — Abyssal Descent | 201–300 | 100 | Force survival, identity, moral choices, and persistent costs; deepen the Astaroth/cursed-entity conflict. |
+| V — The Divine War | 301–420 | 120 | Bring concealed systemic tensions into open conflict; fracture faction alliances and the Veil Accord order. |
+| VI — The Eternal Moon | 421–560 | 140 | Center Amaya's agency and Tsukuyomi legacy; confront the Stone's truth and the siblings' choices. |
+| VII — The Last Creation | 561–700 | 140 | Resolve the creation conflict, Astaroth's endgame, NULL GENESIS limits, and the bittersweet emotional arc. |
 | **Total** | **001–700** | **700** | **One continuous main story.** |
 
-These ranges are the working master allocation, not a chapter-by-chapter outline. They may be adjusted only with a documented reason and a complete downstream continuity update. Saga boundaries must be made legible through distinct dramatic questions, turning points, climaxes, and aftermaths.
+These ranges are the reconciled working master allocation, not a chapter-by-chapter outline. This revision supersedes the earlier assistant-authored allocation of Saga II 061–200 and Saga III 201–300 because the existing roadmap already places the Academy at 061–100, the Lost Kingdom at 101–145, and the Lunar Legacy thread at 146–200. The change preserves the established transformation windows and avoids forcing established material into a saga with a different dramatic identity. Future revisions require a documented reason and a complete downstream continuity update. Saga boundaries must be made legible through distinct dramatic questions, turning points, climaxes, and aftermaths.
 
 ## 3. Existing milestones preserved
 
 - Saga I's existing detailed outline for Chapters 001–030 remains the initial foundation; Chapters 031–060 must complete the first saga's emotional and plot contract.
-- The existing 001–200 roadmap remains the first 200-chapter planning tranche and is to be reconciled into Saga I and Saga II, not discarded.
+- The existing 001–200 roadmap is reconciled into Saga I (001–060), Saga II (061–100), and Saga III (101–200). Its Lost Kingdom expedition and Lunar Legacy material remain main-canon story material.
 - SOLARIUS remains targeted for its previously established Chapter 070–100 window.
-- TSUKUYOMI remains targeted for its previously established Chapter 150–200 window. Its exact chapter and conditions must be placed in the Saga II outline without treating the transformation as a shortcut to resolving the Stone or Amaya's agency.
+- TSUKUYOMI remains targeted for its previously established Chapter 150–200 window. Its exact chapter and conditions must be placed in the Saga III outline without treating the transformation as a shortcut to resolving the Stone or Amaya's agency.
 - No transformation, lore reveal, reunion, death, or ending outcome is added merely to fill a range.
 
 ## 4. Saga contracts
@@ -50,37 +50,37 @@ These ranges are the working master allocation, not a chapter-by-chapter outline
 **Requirements:** establish Akira and Amaya as people before the abduction; make Amaya's parallel thread active; reveal the hidden world through consequences; keep Akira inexperienced and vulnerable; end with a concrete path forward rather than a sudden mastery reveal.
 **Exit condition:** Akira has entered the hidden-world conflict by choice and understands that rescuing Amaya requires knowledge, allies, and growth.
 
-### II — Arcane Academy (061–200)
+### II — Arcane Academy (061–100)
 **Dramatic question:** Can Akira learn to use power responsibly inside institutions whose knowledge and motives are incomplete?
 **Emotional movement:** outsider → student under scrutiny → reliable but imperfect teammate → someone able to make independent strategic choices.
-**Requirements:** training with measurable gains and persistent weaknesses; distinct rivals and mentors; institutional politics; field missions with real consequences; parallel Amaya progression; SOLARIUS and TSUKUYOMI milestones retained in their target windows.
-**Exit condition:** Akira's competence and alliances have grown, but academy knowledge is shown to be insufficient for the historical and metaphysical conflict ahead.
+**Requirements:** training with measurable gains and persistent weaknesses; distinct rivals and mentors; institutional politics; field missions with real consequences; SOLARIUS awakens at Chapter 088 but is not mastered immediately.
+**Exit condition:** Akira earns a place in the academy community while learning that institutional knowledge is useful but incomplete.
 
-### III — The Lost Kingdom (201–300)
-**Dramatic question:** What happens when the history that shaped the present is revealed to be incomplete or contested?
-**Emotional movement:** confidence in learned rules → uncertainty → evidence-based judgment.
-**Requirements:** distinct regional cultures and political interests; exploration that changes relationships or choices; biased and partial records; artifact provenance and custody; convergence of family, Origin, and Stone clues without collapsing them into one answer.
-**Exit condition:** the party obtains consequential historical evidence whose interpretation changes the strategic stakes.
+### III — The Lost Kingdom (101–200)
+**Dramatic question:** What happens when the history that shaped the present is revealed to be incomplete, and its lunar legacy reaches into the present?
+**Emotional movement:** confidence in learned rules → uncertainty → evidence-based judgment → a more personal understanding of Amaya's inheritance.
+**Requirements:** distinct regional cultures and political interests; exploration that changes relationships or choices; biased and partial records; artifact provenance and custody; Amaya's independent captivity thread; the Lunar Legacy arc (146–200) and TSUKUYOMI awakening target at Chapter 180. The Stone's Threefold Offering must be described accurately; Akira is not established as a required vessel.
+**Exit condition:** the party obtains consequential historical and lunar evidence, while Akira and Amaya are positioned for the next stage of the conflict.
 
-### IV — Abyssal Descent (301–390)
+### IV — Abyssal Descent (201–300)
 **Dramatic question:** What remains of a person's identity when survival demands choices that cannot be undone?
 **Emotional movement:** resolve → pressure and compromise → accountability and changed priorities.
 **Requirements:** stable Abyss ecology and travel rules; scarcity and exit constraints; varied cursed entities; evidence-led Astaroth history; persistent costs that affect later chapters; no blanket moral simplification.
 **Exit condition:** the characters emerge with lasting costs and a more complex understanding of the conflict, not an excuse for Astaroth's actions.
 
-### V — The Divine War (391–500)
+### V — The Divine War (301–420)
 **Dramatic question:** What should be protected when the system built to contain conflict can no longer hold?
 **Emotional movement:** reactive survival → responsibility → leadership through trust and difficult decisions.
 **Requirements:** traceable Veil Accord failure; faction-specific motives and fractures; civilian and institutional consequences; distinction between power, legitimacy, and moral authority; Amaya's influence beyond being a target.
 **Exit condition:** the old order cannot simply be restored, and the route to the Divine Realm / central lunar truth becomes viable at a cost.
 
-### VI — The Eternal Moon (501–600)
+### VI — The Eternal Moon (421–560)
 **Dramatic question:** Can Akira and Amaya choose what to do with their inheritance without allowing others to define them?
 **Emotional movement:** reunion or renewed contact does not erase separation; trust must be rebuilt through choices and truth.
 **Requirements:** Amaya is a decision-maker and co-protagonist; Tsukuyomi's legacy is cultural and ethical as well as metaphysical; resolve the Stone's original function separately from Astaroth's repurposing; establish ritual failure states and consequences.
 **Exit condition:** the siblings understand the real final choice and the cost of each viable path.
 
-### VII — The Last Creation (601–700)
+### VII — The Last Creation (561–700)
 **Dramatic question:** Is existence worth preserving if preservation requires absolute control, and what can replace that bargain?
 **Emotional movement:** inherited conflict → independent moral choice → earned resolution and lasting consequence.
 **Requirements:** resolve the First Creator mystery through earlier evidence; keep NULL GENESIS bounded with cost, failure, and counterplay; make the Seven Origins matter as principles rather than a checklist; connect Astaroth's endgame to his history and choices; give Akira and Amaya distinct consequential decisions.
@@ -111,7 +111,7 @@ Development chapters are not automatically required viewing to understand the 70
 ## 7. Execution sequence
 
 1. Complete the broader repository continuity audit against Phase 9 canon.
-2. Reconcile the existing Chapters 001–200 roadmap into the 001–060 / 061–200 saga allocation.
+2. Reconcile the existing Chapters 001–200 roadmap into Saga I (001–060), Saga II (061–100), and Saga III (101–200).
 3. Expand the master roadmap to 001–700 in saga-sized batches, beginning with detailed arc architecture rather than writing 700 shallow summaries.
 4. Build the cross-saga character-state, mystery/payoff, artifact-custody, and chronology ledgers.
 5. Revise Saga I scripts against the completed canon and produce chapters in controlled batches.
