@@ -4,7 +4,7 @@ Status: **CORE CHARACTER / VISUAL DIRECTION APPROVED BY PROJECT OWNER — 2026-1
 
 ## 1. Identity
 - Name: Akira Kurogane.
-- Role: central protagonist of THE CURSED DIVINITY.
+- Role: central protagonist of SEVEN SAGA.
 - Gender: male.
 - Current working age: 17.
 - Narrative function: the apparently ordinary young man whose journey from powerless outsider to a being capable of challenging the laws of creation drives the main story.
