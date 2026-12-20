@@ -437,3 +437,11 @@
 - Checked relative Markdown links in 18 updated files against the current repository tree; no broken targets were found.
 - Rechecked all 58 Master Index Markdown links; no missing targets were found.
 - The repository-wide continuity audit remains in progress; link integrity does not certify unreviewed historical content.
+
+
+## 2026-12-21 — Phase 10 continuity audit Batch 2
+- Corrected the timeline's obsolete statement that saga boundaries were still awaiting Phase 10; it now references the reconciled 700-chapter allocation.
+- Reviewed Kael, supporting-cast, character relationships, Shadow Guild, Nameless Subject, visual direction, and production workflow sources.
+- Confirmed Kael's voluntary resignation and Soul Rebellion boundaries; the Shadow Guild's partial infiltration and decentralized governance; and Tessa Ruun/Iven Marr's missing-not-confirmed-dead status.
+- Confirmed the current visual authority is owner-approved anime-forward references and that generated art is not canon until accepted.
+- Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_2.md`. Remaining line-by-line audit work is still open.
