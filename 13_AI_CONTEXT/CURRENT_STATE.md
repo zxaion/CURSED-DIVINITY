@@ -281,3 +281,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Updated Eternal Soul Stone specification, Master Index, Open Mysteries, Project Context, Next Tasks, Continuity Log, and Changelog.
 - Stone history, ordinary offering catalogue, exact long-term costs, and final Subject outcome remain OPEN.
 \n\n## 2026-12-20 — First Stone Incident\n- Added `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md` as a canon story-arc blueprint.\n- Demonstrated one bounded ordinary Nullification with a specific memory offering; long-term fate of that memory remains unresolved.\n- Demonstrated all three awakening components distributed among participants, with the forced Covenant recognized but disrupted by Resistance.\n- Amaya altered the threshold phase and prevented Threshold Opening; she did not erase offerings or free the Bound Witness.\n- Malrec's evidence distinguishes the Stone's observed operation from Astaroth's interpretation.\n- Connected the chamber route to partial Shadow Guild compromise without faction-wide blame.\n- Kael's separate Forced Soul Covenant remains unchanged. Saga/chapter placement remains OPEN.\n
+
+## Delegated execution status — 2026-12-20
+- The owner delegated all remaining creative development phases to the assistant and assigned themselves the publisher role.
+- Routine unresolved story, lore, character, continuity, and production-planning decisions are to be authored without per-decision approval, subject to CANON_RULES.md.
+- The execution framework is recorded in 13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md.
+- This delegation does not mean the remaining phases are complete; work must be authored, integrated, and checked in repository batches.
+- Publisher-level matters remain separate: platform/account access, release schedule, commercial terms, monetization, and explicit changes to owner-established canon.
