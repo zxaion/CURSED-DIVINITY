@@ -250,3 +250,13 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - No Guild-wide purge, official bounty against Kael, universal anti-Covenant capability, or defeat of Astaroth's network is established.
 - Tessa Ruun and Iven Marr remain MISSING — NOT CONFIRMED DEAD. Veyr's whereabouts, the full compromised-broker list, and a separate Covenant-severance mechanism remain open.
 - Exact saga/chapter placement remains unassigned pending the seven-saga boundary and roadmap reconciliation.
+
+
+## 2026-12-20 — Black Seraphim faction canon lock
+- Added `06_FACTIONS/black_seraphim.md` as the authoritative faction dossier.
+- Established the Black Seraphim as Astaroth's organized cadre, distinct from all fallen beings, temporary associates, and people coerced into offerings.
+- Established the six-member Inner Choir: Vael Teryn (First Voice), Seris Vhal (Warden of Vows), Odran Kair (Ash Marshal), Elyra Sorn (Keeper of Names), Malrec Thane (Stone Theorist), and Caelis Ruun (Veil Envoy).
+- Defined distributed operational layers, command limits, recruitment, resources, internal ideological fractures, and faction relationships.
+- Updated Astaroth's character profile to align his objective with creator-approved canon and link the faction dossier.
+- Preserved all Eternal Soul Stone, Threefold Offering, Amaya/Lunar Anchor, and Soul Rebellion rules. No new Origin, Eidolon path, or universal ability was introduced.
+- The Nameless Subject's actual nature and controllability, Astaroth's curse history, and exact saga/chapter placement remain open.
