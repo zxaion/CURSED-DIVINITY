@@ -1,0 +1,154 @@
+# ETERNAL SOUL STONE — ARTIFACT SPECIFICATION
+
+**Status:** Core purpose CONFIRMED by creator; operating mechanics and expanded lore PROPOSED pending creator approval.  
+**Continuity scope:** SEVEN SAGA, all seven sagas and the continuing series beyond Chapter 200.
+
+## 1. Creator-approved core
+
+The Eternal Soul Stone exists to **awaken or grant access to a form of power outside the Seven Divine Origins**. It cannot be activated or used without a specific offering/tribute.
+
+This is not an eighth Divine Origin. The Stone is an artifact/interface or catalyst associated with an extra-Origin power category whose true nature remains to be defined.
+
+Astaroth's approved high-level objective is to rebuild the entire world's order according to his own will and awaken the entity referred to as **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
+
+## 2. Proposed metaphysical identity
+
+**Working designation:** The Unwritten Principle.
+
+The Seven Origins define and sustain the architecture of existence. The power reached through the Stone is proposed to exist outside that architecture: not a rival element, not an eighth Origin, and not simply a stronger version of Genesis.
+
+The Stone does not create this power from nothing. Proposed function:
+1. Detects a compatible point of contact between a living soul and the Unwritten Principle.
+2. Opens a temporary threshold beyond the Origin framework.
+3. Converts the required offering into a binding condition that allows the threshold to remain open.
+4. Allows a qualified bearer to channel a limited expression of the outside power.
+
+The Stone is therefore a key, threshold, and regulator—not an unlimited battery.
+
+## 3. Proposed capability model
+
+The power beyond the Origins should be qualitatively different, not merely larger in destructive scale.
+
+Potential capabilities:
+- **Law Negation:** temporarily suspend one defined rule within a bounded area.
+- **Unmaking:** return a constructed supernatural effect to an unformed state; it cannot casually erase any target from existence.
+- **Reconstitution:** rebuild a damaged structure or pattern from a valid remnant/record, with irreversible loss if the pattern is incomplete.
+- **Contradiction Field:** hold two incompatible states in tension for a short interval, creating tactical openings but destabilizing the user and environment.
+- **Boundary Passage:** interact with thresholds that the Seven Origins cannot normally cross or govern.
+
+These are proposed branches, not a confirmed complete ability list. Each use needs a target scope, duration, cost, countermeasure, and failure state. No ability should provide unrestricted omnipotence, effortless resurrection, unlimited reality rewriting, or automatic victory over an Origin.
+
+## 4. Proposed offering / tribute system
+
+**Confirmed requirement:** a specific offering is necessary.  
+**OPEN:** its exact nature and whether the Stone accepts one offering type or several.
+
+Recommended design: a **Threefold Offering**, with the Stone requiring a distinct price for each stage:
+1. **Memory:** a personally meaningful memory is surrendered and cannot be restored by ordinary memory magic.
+2. **Name:** the offerer's true name/identity becomes partially bound to the threshold, making them traceable or vulnerable to its influence.
+3. **Soul Covenant:** a willing participant binds a portion of their future agency/life-force to a defined condition. This is not automatically death; it is a continuing obligation with measurable limits.
+
+Not every activation must require all three stages. The creator should decide whether the ritual requires one, two, or all three, and whether the offering can be substituted. The offering must be consequential and non-repeatable; it must not become a cheap resource that characters can farm.
+
+**Design safeguard:** avoid treating unwilling victims as interchangeable fuel. If Astaroth uses coercion, that should be a deliberate moral violation with consequences, not a neutral ritual detail.
+
+## 5. Activation framework — proposed
+
+A complete activation may require:
+- The Stone itself, intact enough to form a threshold.
+- A bearer who can survive contact with the Unwritten Principle.
+- A specific offering that satisfies the Stone's condition.
+- A stable boundary or ritual location.
+- A precise intent; vague wishes do not produce controlled outcomes.
+
+Activation sequence:
+1. **Recognition:** the Stone identifies the offering and bearer.
+2. **Accounting:** the offering is permanently marked/consumed according to the selected condition.
+3. **Threshold:** a temporary aperture forms beyond the Origin framework.
+4. **Concordance:** bearer and outside power either align or reject one another.
+5. **Expression:** a limited effect manifests.
+6. **Closure or Breach:** the threshold closes safely, remains unstable, or becomes a breach if the process fails.
+
+## 6. Limits, counters, and failure states — proposed
+
+- The Stone cannot grant mastery simply because someone possesses it.
+- It cannot rewrite every law at once; effects must be narrow and bounded.
+- The offering cannot be refunded by destroying the Stone after activation.
+- Repeated use increases instability and makes the bearer more susceptible to the outside influence.
+- Origin authorities may resist, contain, or counter a specific effect within their own domains; no automatic hierarchy is assumed.
+- A broken or interrupted activation may leave a persistent anomaly, incomplete effect, or bound debt.
+- The Stone cannot guarantee resurrection or restore a person whose identity-pattern is irretrievably lost.
+- Astaroth may misunderstand the Nameless Subject; his theory and the artifact's actual nature must remain separate.
+
+## 7. Amaya dependency — unresolved interface
+
+The existing premise makes Amaya's Tsukuyomi lineage important to Astaroth's plan. The exact reason remains OPEN.
+
+Possible explanation to evaluate: lunar authority can perceive, preserve, or stabilize soul-patterns and memory across a threshold. This could make Amaya a living stabilizing key rather than a simple fuel source. This is only a proposal. Do not lock the multi-Origin vessel theory or make Amaya's consent irrelevant by default.
+
+## 8. The Nameless Subject — Ketiadaan dan Kesempurnaan (proposed dossier)
+
+**Working epithet:** The Nameless Subject.  
+**Conceptual duality:** Ketiadaan (Absence) and Kesempurnaan (Perfection).
+
+The entity is not proposed as an ordinary deity or eighth Origin. It represents a paradox outside the established cosmic taxonomy:
+- **Absence:** the state before distinctions, names, boundaries, and individual forms.
+- **Perfection:** a completed state in which nothing can deviate, decay, or become other than its assigned pattern.
+
+The paradox is that absolute absence removes all distinctions, while absolute perfection fixes every distinction permanently. The Subject may embody both poles without reconciling them in a way mortal minds can understand.
+
+Potential manifestations:
+- Places lose familiar rules or stable identities.
+- Names, memories, and records no longer agree.
+- Supernatural abilities become inconsistent because their underlying definitions are being overwritten.
+- People experience imposed "ideal" versions of their lives or roles, but lose the ability to choose differently.
+
+These are narrative symptoms, not confirmed powers. Avoid depicting the Subject as a generic dark monster or a simple final boss. Its presence should be expressed through conceptual and environmental consequences before its identity is understood.
+
+## 9. Astaroth's plan — proposed strategic model
+
+**Creator-approved goal:** rebuild the entire world's order according to Astaroth's will and awaken the Nameless Subject.
+
+Proposed stages:
+1. **Discovery:** Astaroth learns that the Stone reaches beyond the Seven Origins and that the old cosmological order is not the only possible structure.
+2. **Doctrine:** he concludes that the current order is inherently unjust because it assigns limits, roles, and outcomes without universal consent.
+3. **Preparation:** he gathers records, access conditions, ritual knowledge, and leverage over the people or bloodlines relevant to activation.
+4. **Lunar key:** he targets Amaya because her Tsukuyomi lineage may stabilize the soul/memory interface. The exact mechanism remains open.
+5. **Offering network:** he secures the required tribute. His coercive methods reveal the contradiction between his rhetoric of freedom and his willingness to take choice from others.
+6. **Threshold event:** he attempts to open the path to the Nameless Subject.
+7. **Reordering:** he intends to replace the current cosmic rules with a system reflecting his own definition of perfection and freedom.
+8. **The contradiction:** the Nameless Subject may not obey, understand, or even recognize Astaroth's intended new order. Awakening it may threaten the very individuality and choice he claims to defend.
+
+Astaroth must remain an intelligent antagonist with a coherent argument, not a villain whose plan is evil merely because it is large. His central flaw is the belief that his own answer can be imposed on everyone.
+
+## 10. Mystery and reveal controls
+
+Keep three truth layers separate:
+- **Artifact truth:** what the Stone can actually do and what it demands.
+- **Astaroth's model:** what he believes the Stone and Subject will do.
+- **Historical accounts:** what factions, Origins, and surviving witnesses claim happened before.
+
+Reveal order proposal:
+1. The Stone's existence and unusual response.
+2. Evidence that its power is outside the Seven Origins.
+3. Proof that activation requires an offering.
+4. Conflicting accounts of what the offering buys.
+5. Amaya's actual role in the ritual.
+6. The Nameless Subject's dual concept.
+7. The gap between Astaroth's intended outcome and the Subject's true nature.
+
+Do not reveal the full cosmological truth too early. Each reveal should change a character's decision, not merely add terminology.
+
+## 11. Creator decisions still required
+
+- What exactly is the offering: memory, true name, soul covenant, life-force, an artifact, or another defined tribute?
+- Is the offering voluntary, coercive, or dependent on the ritual stage?
+- Does the Stone grant access to the outside power, awaken a dormant bearer, or both?
+- Is the Threefold Offering retained, simplified, or replaced?
+- What is the Stone's origin and who created/left it?
+- What precisely can the Nameless Subject do, and what can it never do?
+- Is the Subject a single entity, a state, a force, or a paradoxical consciousness?
+- Why is Amaya specifically required, and can the ritual proceed without her?
+- What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
+
+**Canon rule:** Only the core in Section 1 is confirmed. Sections 2–10 are proposals until explicitly approved.
