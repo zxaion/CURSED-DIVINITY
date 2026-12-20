@@ -6,15 +6,16 @@ Status: **AUTHOR-SIDE CANON MODEL — PHASE 9 (2026-12-20)**
 Before ordinary space, time, life, and death, there was a state called the Primordial Silence. A first awareness, referred to as the First Creator, initiated existence.
 
 ## Seven Divine Origins
-1. **Solarius — Sun:** life, light, energy, renewal.
-2. **Tsukuyomi — Moon:** souls, memory, cycles, balance.
-3. **Terranus — Earth:** matter, nature, growth, foundations.
-4. **Aetherion — Space:** dimensions, distance, gravity, boundaries.
-5. **Chronos — Time:** time, causality, possibility.
-6. **Noxaris — Void:** darkness, death, absence.
-7. **Genesis — Origin:** laws and structure of existence.
+The Seven Origins are mutually dependent principles that make created existence coherent:
+1. **Solarius — Sun:** vitality, illumination, energy exchange, and renewal.
+2. **Tsukuyomi — Moon:** soul continuity, memory, cycles, reflection, and balance.
+3. **Terranus — Earth:** matter, growth, ecological systems, and stable foundations.
+4. **Aetherion — Space:** distance, spatial relation, dimensional separation, and gravity.
+5. **Chronos — Time:** sequence, duration, causality, and possibility through change.
+6. **Noxaris — Void:** endings, dissolution, darkness, and passage through absence.
+7. **Genesis — Origin:** the structural grammar by which the other six principles coexist as a coherent reality.
 
-These are more than elemental gods. They are personifications or custodians of fundamental principles. Their exact ontology and relationship to the First Creator remain OPEN.
+Genesis is not a monarch above the other six and cannot freely command their domains. No Origin is sufficient by itself to sustain the whole architecture. The six realms are environments and layers of existence, not additional Origins; Eidolon paths are expressions available to beings, not miniature Origins.
 
 ## The Celestial Fracture
 The Celestial Fracture was a cascading crisis caused by a coalition of celestial authorities attempting to make the created architecture permanently immutable. Their attempt to bind every realm to one unchanging interpretation of the Origins collided with principles that depend on relation and change. Astaroth initially opposed the proposal, then pursued his own coercive solution. Multiple participants acted; Astaroth did not cause every consequence alone. See the Phase 9 cosmology dossier for the author-side model.
