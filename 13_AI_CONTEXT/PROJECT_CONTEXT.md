@@ -143,3 +143,18 @@ Astaroth was the Seraph of Divergence and discovered the Immutable Concordance. 
 Amaya's Lunar Authority progresses through Lunar Echo → Moonlit Perception → Anchor Thread → Counterphase → Lunar Accord. Phase debt and Lunar Scar are defined costs. Her First Stone Incident intervention is an early Counterphase use, not full mastery. Full source: `04_CHARACTERS/amaya_lunar_authority_progression.md`.
 
 Phase 9's primary lore frameworks are now documented. It remains active pending the broader repository continuity audit and any required source corrections; Phase 10 seven-saga architecture follows that audit.
+
+
+## Creator requirement — 700 main chapters (2026-12-21)
+SEVEN SAGA has a creator-established target of **700 numbered main chapters (001–700)**. This count excludes development chapters, bonus/side stories, movie/animation adaptation material, and promotional specials. These use separate identifiers and cannot silently override main canon.
+
+Working allocation:
+- Saga I — The Awakening: 001–060
+- Saga II — Arcane Academy: 061–200
+- Saga III — The Lost Kingdom: 201–300
+- Saga IV — Abyssal Descent: 301–390
+- Saga V — The Divine War: 391–500
+- Saga VI — The Eternal Moon: 501–600
+- Saga VII — The Last Creation: 601–700
+
+SOLARIUS remains targeted for Chapters 070–100 and TSUKUYOMI for Chapters 150–200. The detailed structural contract and adaptation rules are in `08_STORY_ARCS/700_chapter_master_series_architecture.md`. The allocation is working master architecture under delegated creative authority; the 700-chapter target itself is creator-established.
