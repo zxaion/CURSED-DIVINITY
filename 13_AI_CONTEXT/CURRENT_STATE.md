@@ -153,3 +153,7 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - **CONFIRMED:** Astaroth aims to rebuild the world's order according to his will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
 - **PROPOSED:** detailed Stone abilities, Unwritten Principle model, Threefold Offering, ritual stages, Subject's Absence/Perfection paradox, and Astaroth's operational plan.
 - **OPEN:** exact offering, costs, limitations, counters, activation/failure, Amaya's precise role, Subject's ontology, and what Astaroth misunderstands.
+
+## Latest canon update — D-13: Amaya / The Lunar Anchor
+
+**CONFIRMED (2026-12-20):** Amaya is The Lunar Anchor. Her Lunar Authority can stabilize and influence the Eternal Soul Stone's threshold and can constrain, disrupt, or alter the Nameless Subject's awakening conditions. Astaroth needs her capability but cannot fully control her. Amaya is not simply ritual fuel or a mandatory offering. Exact mechanics and limits remain OPEN.
