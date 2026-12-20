@@ -98,3 +98,11 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Added a dedicated audit-report section to MASTER_INDEX.md.
 - Recorded final outstanding creator decisions and production blockers in 13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md.
 - Audit coverage is complete for the current repository snapshot; story approval, unresolved canon decisions, scripts beyond Chapter 001, and artwork production remain separate work.
+
+
+## 2026-12-20 PHASE 7 — Canon decision and story blueprint foundation
+- Created `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md` with a decision register, recommendations, dependencies, and downstream blueprint deliverables.
+- Recorded the creator clarification that Chapters 001–200 are the initial planning tranche only; the complete comic continues beyond Chapter 200. Chapter 200 is not the series ending by default.
+- Clarified that the seven-saga architecture applies to the complete long-running series; the five blocks are provisional groupings within the initial tranche.
+- Updated the roadmap, Project Context, and Master Index. The 245–310 episode figure remains an indicative estimate, not a fixed ceiling or approved final count.
+- No saga boundaries, chapter ranges, lore mechanics, character fates, or ending outcomes were promoted to canon. Creator decisions remain open.
