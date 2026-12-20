@@ -204,3 +204,7 @@ This decision resolves the high-level causal relation only. The exact mechanism,
 **Still OPEN:** exact offering and consent conditions; Stone origin, activation, costs, limits, counters, and failure states; Amaya's precise role; the Subject's ontology, agency, and actual capabilities; and the gap between Astaroth's expectation and objective truth. See 07_ARTIFACTS/eternal_soul_stone.md.
 
 The previous Phase 8 P0 package “Eternal Soul Stone” is partially resolved: core purpose, offering requirement, extra-Origin classification, and Astaroth's high-level objective are confirmed. Detailed operating specifications remain creator-dependent.
+
+
+## Phase 9 supersession note — 2026-12-21
+This report is a historical snapshot of the repository's status on 2026-12-20. Its statements that the Broken Moon mechanism, Moonveil Pendant clue, NULL GENESIS progression, Eternal Soul Stone history/offerings, Astaroth's curse, Amaya's Lunar Authority progression, and six-realm/Veil Accord rules remain OPEN have since been resolved or specified under delegated creative authority. Current source-of-truth documents are linked from `MASTER_INDEX.md` and summarized in `13_AI_CONTEXT/PROJECT_CONTEXT.md`. Use this Phase 8 report only to understand the earlier audit and decision history.
