@@ -152,3 +152,12 @@ Last updated: 2026-12-20
 - [x] Creator decision: Broken Moon is a consequence of the Celestial Fracture (Celestial Fracture → Broken Moon); synchronized to cosmology, timeline, mystery architecture, and handoff records.
 - [ ] Define the remaining Broken Moon mechanism and Amaya's clue/pendant function; causal direction is already confirmed and must not be reopened unless the creator revises it.
 - [ ] Continue with the next P0 decision package: Eternal Soul Stone original purpose, actual capabilities, activation requirements, costs, limits, failure/interruption, and whether a vessel condition exists.
+
+## Creator decision update — Eternal Soul Stone / Astaroth (2026-12-20)
+- [x] Record core purpose: Stone grants/awakens power outside the Seven Divine Origins and requires a specific offering.
+- [x] Record Astaroth's objective: rebuild the world's order according to his will and awaken the Nameless Subject — Ketiadaan dan Kesempurnaan.
+- [x] Create dedicated artifact specification separating confirmed canon from proposed mechanics.
+- [ ] Creator decision: define the exact offering and whether it must be voluntary, coerced, or varies by activation stage.
+- [ ] Creator decision: approve/revise the Stone's actual ability set, costs, limits, counters, and failure states.
+- [ ] Creator decision: define the Nameless Subject's ontology and true capabilities, and what Astaroth misunderstands.
+- [ ] Creator decision: define exactly why Amaya's Tsukuyomi lineage is required and whether the ritual can proceed without her.
