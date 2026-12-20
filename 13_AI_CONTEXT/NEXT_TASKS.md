@@ -220,7 +220,8 @@ Implement the working rules: conscious self-determination against an imposed com
 
 ## Soul Covenant / Soul Rebellion — next narrative tasks
 - [x] Create a character-driven case study linking Akira, Amaya, Astaroth, and a recurring Bound Witness placeholder to all three Soul Rebellion stages.
-- [ ] Decide whether the Bound Witness role should be assigned to an existing proposed supporting character or developed as a new character.
+- [x] Select Kael Veyron from the existing working supporting cast as the proposed Soul Rebellion case character.
+- [ ] Reconcile Kael's proposed sealed-record incident with the Shadow Guild's full faction history and his eventual character profile.
 - [ ] Define the specific Covenant clause used for Reversal and the non-volitional clause that may remain after Sovereignty.
 - [ ] Determine what the Stone records if a Covenant is resisted or interrupted; do not assume the Threefold Offering is automatically invalidated.
 - [ ] Place the three encounters only after the seven-saga dependency map and current chapter roadmap are reconciled.
