@@ -3,10 +3,10 @@
 Do not invent definitive answers without marking them PROPOSED and obtaining approval.
 
 ## Cosmology
-- What is the First Creator: person, force, system, or unreliable historical concept?
-- What exactly are the Seven Divine Origins?
-- Why does Genesis relate to the laws of the other Origins?
-- Is Celestial Fracture history accurate or written by victors?
+- What is the First Creator's present state and final motive for withdrawing from direct intervention?
+- What are the identities and individual histories of all seven Origin custodians?
+- What historical event first revealed Genesis's structural role to mortal or celestial observers?
+- Which records of the Celestial Fracture are incomplete, biased, or deliberately altered?
 
 ## Astaroth
 - What did he discover?
@@ -16,9 +16,9 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - What are the exact mechanics, limits, and costs of Amaya's Lunar Anchor role?
 
 ## Akira
-- What is NULL GENESIS and why does it exist?
+- What event in Akira's personal history produced his NULL GENESIS anomaly?
 - What is Akira's relationship to the Creator?
-- What is the full price of its use?
+- What final continuity cost, if any, will GENESIS NULL exact from Akira?
 - What are his fighting style and signature weapon?
 
 ## Amaya / Tsukuyomi
@@ -30,11 +30,11 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 
 ## Eternal Soul Stone
 - True original purpose?
-- What is the Stone's original history, and who created or repurposed it?
-- What additional offering categories, if any, apply to ordinary activations?
+- What is the Stone's original history and what later records or factions distorted it?
+- What are the exact offering categories and recovery rules for ordinary activations?
 - Can it be used without consuming or damaging a soul?
 - What happens if activation is interrupted?
-- What remains unknown about long-term offering persistence, recovery, and the Stone's historical design?
+- What long-term effects remain after an offering has been registered or a ritual has failed?
 
 ## World and factions
 - Who created/enforces the Veil Accord?
@@ -43,14 +43,14 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - Which factions are neutral, corrupt, divided, or misinformed?
 
 ## Story and ending
-- Exact cause of Broken Moon?
+- Can the Broken Moon's Lunar Continuity wound be healed, transformed, or only lived with?
 - What happened to Akira and Amaya's parents?
 - What is the final practical and moral resolution?
 - Is the proposed memory-loss ending retained, revised, or discarded?
 
 ## Confirmed causal fact — Broken Moon
 - **CONFIRMED (2026-12-20):** The Broken Moon is a consequence of the Celestial Fracture. The Fracture is the cause; the Broken Moon is its outcome.
-- **Still OPEN:** the mechanism, timing/interval, participants, physical versus symbolic meaning, scale, persistence, and any direct relationship to the pendant, Amaya's clue, or the Eternal Soul Stone.
+- **Resolved by Phase 9:** the Broken Moon is a cross-realm Lunar Continuity wound caused by the Celestial Fracture; the Human Realm's astronomical Moon was not physically split. Amaya's incomplete phase-imprint is preserved in the Moonveil Pendant. **Still OPEN:** exact dates, all participants, whether and how the wound can be healed, and the second presence interrupted in Amaya's imprint.
 - The old question “Exact cause of Broken Moon?” is resolved only at the high-level causal relationship. Replace it with the mechanism/detail questions above; do not treat the entire Broken Moon mystery as solved.
 
 ## Eternal Soul Stone — core purpose confirmed; mechanics open
@@ -58,7 +58,7 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - **CONFIRMED:** awakens/grants access to power outside the Seven Divine Origins; requires a specific offering. Not an eighth Origin.
 - **CONFIRMED:** Astaroth intends to use it to awaken the Nameless Subject and rebuild the world's order according to his will.
 - **CANON ARCHITECTURE:** three bounded expression classes (Nullification, Unmaking, Reconstitution); distinct ordinary activation and five-state awakening sequence; component validation; coercion and Soul Rebellion interactions; Amaya's threshold operations and counterplay. See `07_ARTIFACTS/eternal_soul_stone_architecture.md`.\n- **OPEN:** Stone's historical origin, complete ordinary-use offering catalogue, offering recovery/persistence, exact numeric ranges and long-term costs, and the Subject's final manifestation/outcome.
-- **PROPOSED:** the Stone is a threshold/interface to an Unwritten Principle. See `07_ARTIFACTS/eternal_soul_stone.md`; do not promote proposal mechanics to canon.
+- **CANON ARCHITECTURE:** the Stone is an interface and regulator for bounded extra-Origin expressions, not the source, owner, or prison of the Nameless Subject. See `07_ARTIFACTS/eternal_soul_stone_architecture.md`.
 
 ## The Nameless Subject — Ketiadaan dan Kesempurnaan
 
