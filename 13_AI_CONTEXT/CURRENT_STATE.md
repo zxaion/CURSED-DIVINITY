@@ -75,3 +75,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Recorded the unresolved architecture and character-arc dependencies in `13_AI_CONTEXT/PHASE_3_STORY_ARCHITECTURE_AUDIT.md`.
 - Corrected stale protagonist-power wording, Master Index visual direction, and Akira's handoff wardrobe summary without changing story events or unresolved lore.
 - No final chapter ranges, saga boundaries, character fates, or power mechanics were invented or promoted to canon.
+
+
+## 2026-12-20 PHASE 4 — Power, world rules, and factions audit
+- Audited the Eidolon framework, six paths, hybrid disciplines, ranks, domain rules, NULL GENESIS exception, Origin transformations, six realms, Veil Accord, factions, and central artifacts.
+- Confirmed the framework correctly distinguishes six Eidolon paths, seven Divine Origins, and six realms; these are separate classification layers.
+- Recorded unresolved mechanics for NULL GENESIS/Origin interactions, Amaya's Lunar Authority, ability-level balance sheets, realm travel, Veil enforcement, faction structures, and artifact operating conditions in `13_AI_CONTEXT/PHASE_4_POWER_WORLD_FACTION_AUDIT.md`.
+- No new ability, realm rule, faction hierarchy, or artifact requirement was invented or promoted to canon.
