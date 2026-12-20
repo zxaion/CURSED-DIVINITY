@@ -46,3 +46,8 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - What happened to Akira and Amaya's parents?
 - What is the final practical and moral resolution?
 - Is the proposed memory-loss ending retained, revised, or discarded?
+
+## Confirmed causal fact — Broken Moon
+- **CONFIRMED (2026-12-20):** The Broken Moon is a consequence of the Celestial Fracture. The Fracture is the cause; the Broken Moon is its outcome.
+- **Still OPEN:** the mechanism, timing/interval, participants, physical versus symbolic meaning, scale, persistence, and any direct relationship to the pendant, Amaya's clue, or the Eternal Soul Stone.
+- The old question “Exact cause of Broken Moon?” is resolved only at the high-level causal relationship. Replace it with the mechanism/detail questions above; do not treat the entire Broken Moon mystery as solved.
