@@ -100,24 +100,13 @@ Astaroth requires Amaya's capability, but cannot fully control her power or deci
 **Still OPEN:** exact mechanism, range, duration, costs, failure states, counters, awakening stages, and whether an alternative stabilizer exists. Do not infer that Amaya can freely control the Nameless Subject itself, defeat it unaided, or prevent every possible activation.
 
 
-## 8. The Nameless Subject — Ketiadaan dan Kesempurnaan (proposed dossier)
+## 8. The Nameless Subject — canon metaphysical identity
 
-**Working epithet:** The Nameless Subject.  
-**Conceptual duality:** Ketiadaan (Absence) and Kesempurnaan (Perfection).
+The core model is CANON: the Subject is neither an ordinary deity nor an eighth Origin. Its defining paradox is **Ketiadaan (Absence)** and **Kesempurnaan (Perfection)**: the absence of distinctions and the fixed completion of every distinction. It exists outside the Seven Origins' classification, but is not automatically stronger than or victorious over them. The term "Subject" does not prove human-like consciousness or obedience.
 
-The entity is not proposed as an ordinary deity or eighth Origin. It represents a paradox outside the established cosmic taxonomy:
-- **Absence:** the state before distinctions, names, boundaries, and individual forms.
-- **Perfection:** a completed state in which nothing can deviate, decay, or become other than its assigned pattern.
+Its complete nature, awareness, origin, capabilities, limits, manifestation stages, and response to Astaroth remain OPEN. Potential effects on identity, memory, boundaries, and fixed patterns must be treated as evidence or hypotheses until demonstrated in-story.
 
-The paradox is that absolute absence removes all distinctions, while absolute perfection fixes every distinction permanently. The Subject may embody both poles without reconciling them in a way mortal minds can understand.
-
-Potential manifestations:
-- Places lose familiar rules or stable identities.
-- Names, memories, and records no longer agree.
-- Supernatural abilities become inconsistent because their underlying definitions are being overwritten.
-- People experience imposed "ideal" versions of their lives or roles, but lose the ability to choose differently.
-
-These are narrative symptoms, not confirmed powers. Avoid depicting the Subject as a generic dark monster or a simple final boss. Its presence should be expressed through conceptual and environmental consequences before its identity is understood.
+See the authoritative [The Nameless Subject — Metaphysical Dossier](../02_MYTHOLOGY/nameless_subject.md).
 
 ## 9. Astaroth's plan — proposed strategic model
 
