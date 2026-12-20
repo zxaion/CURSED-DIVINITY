@@ -2,13 +2,13 @@
 
 Akira–Amaya sibling bond is established as the emotional spine of the story.
 
-Other proposed dynamics:
+Other character dynamics:
 - Akira ↔ Lucien: intellectual rivalry, dry humor, competitive problem-solving.
 - Akira ↔ Reina: combat rivalry growing into respect.
-- Akira ↔ Kael: guarded individuals learning to cooperate; the proposed Soul Rebellion arc tests whether Akira can respect Kael's independent choices rather than treating him as a rescue objective.
-- Amaya ↔ Kael: proposed evidence-based trust built through her Lunar Anchor investigation; she offers bounded information, not a promise to erase his Covenant.
-- Kael ↔ Astaroth: proposed coercive control conflict; Astaroth shifts from direct commands to external leverage as Kael advances toward Sovereignty.
-- Kael ↔ Shadow Guild: proposed unresolved relationship with a decentralized former network. Different brokers or cells may interpret Kael's final operation and sealed record differently; no Guild-wide position on him is established. See `06_FACTIONS/shadow_guild_profile_proposed.md`.
+- Akira ↔ Kael: guarded individuals learning to cooperate; Kael's Soul Rebellion arc tests whether Akira respects Kael's independent choices rather than treating him as a rescue objective.
+- Amaya ↔ Kael: evidence-based trust built through her Lunar Anchor investigation; she offers bounded information, not a promise to erase his Covenant.
+- Kael ↔ Astaroth: coercive control conflict; Astaroth shifts from direct commands to external leverage as Kael advances toward Sovereignty.
+- Kael ↔ Shadow Guild: divided relationship with his former network after Operation Glass Reliquary. Open Hand members protect endangered contacts, Ledger leaders seek a controlled inquiry, and Black Ledger operatives want the Ash Register contained or sold. Kael resigned voluntarily; the Guild has no official bounty against him. See `06_FACTIONS/shadow_guild.md`.
 - Akira ↔ Miko: comedy, unreliable ancient knowledge, unexpected loyalty.
 - Akira ↔ Seraphine: researcher/mentor tension and trust earned through evidence.
 
