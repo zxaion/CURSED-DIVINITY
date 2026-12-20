@@ -234,3 +234,12 @@
 - Added authoritative `04_CHARACTERS/kael_veyron_soul_rebellion_arc.md`; the former proposed arc file is SUPERSEDED.
 - Updated `06_FACTIONS/factions.md`, `MASTER_INDEX.md`, supporting cast, character index, relationships, Project Context, Current State, Next Tasks, and Changelog.
 - The ultimate fate of the two missing operatives and final disposition of the Ash Register remain future story outcomes, not contradictions to established canon.
+
+
+## 2026-12-20 — Shadow Guild leadership and operative roster canon lock
+- Added `06_FACTIONS/shadow_guild_character_dossier.md` with five current Convening Table seat-holders: Sera Venn (Routes), Dain Orrel (Contracts), Neris Quill (Archives), Maelin Rusk (Claims), and Corven Hale (External Relations/current convener).
+- Established Dain Orrel, Maelin Rusk, and Neris Quill as the principal voices of the Ledger, Open Hand, and Black Ledger respectively; Corven is Ledger-aligned and Sera is an independent Routes seat-holder.
+- Clarified that Dain, Corven, and Neris form a working majority for containment on the Ash Register inquiry; Neris's tactical vote does not change her Black Ledger affiliation.
+- Established Veyr Salk as a compromised broker who sold identity leads to an Astaroth-aligned intermediary, without making him the mastermind.
+- Named the two missing Open Hand operatives as Tessa Ruun and Iven Marr. Both remain MISSING — NOT CONFIRMED DEAD; their fate and location remain open.
+- Recorded operational skills as learned specialties only; no new Eidolon path, Origin, or universal supernatural technique was created.
