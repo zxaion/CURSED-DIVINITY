@@ -269,3 +269,14 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Clarified that the Stone is an interface/threshold, not the Subject itself; preserved Memory + True Name + Soul Covenant, distributed component allocation, forced offering uncertainty, and Amaya's Lunar Anchor authority.
 - Updated the Stone specification, cosmology, Master Index, Open Mysteries, Project Context, Next Tasks, and Continuity Log.
 - Origin, awareness, full capabilities, relationship to the First Creator, and final awakening outcome remain OPEN.
+
+
+## 2026-12-20 — Eternal Soul Stone operating architecture
+- Added `07_ARTIFACTS/eternal_soul_stone_architecture.md` as the authoritative operating specification.
+- Locked three bounded extra-Origin expression classes: Nullification, Unmaking, and Reconstitution; these are not Origins or Eidolon paths.
+- Separated limited ordinary activation from the Subject-awakening ritual and preserved the Threefold Offering as mandatory only for that awakening.
+- Defined Memory, True Name, and Soul Covenant validation roles; clarified that coercion may produce a recognized but unstable component and does not guarantee obedience.
+- Integrated Soul Rebellion as a possible disruption of Covenant support without automatic erasure of all ritual components.
+- Defined Amaya's Lunar Anchor threshold functions, the five-state awakening sequence, failure states, costs, and counterplay.
+- Updated Eternal Soul Stone specification, Master Index, Open Mysteries, Project Context, Next Tasks, Continuity Log, and Changelog.
+- Stone history, ordinary offering catalogue, exact long-term costs, and final Subject outcome remain OPEN.
