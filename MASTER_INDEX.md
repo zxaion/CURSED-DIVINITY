@@ -30,13 +30,13 @@
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
 - [Astaroth](04_CHARACTERS/astaroth.md)
 - [Supporting Cast](04_CHARACTERS/supporting_cast.md)
-- [Kael Veyron — Soul Rebellion Arc (Proposed)](04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md)
+- [Kael Veyron — Soul Rebellion Arc (Canon)](04_CHARACTERS/kael_veyron_soul_rebellion_arc.md)
 - [Relationships](04_CHARACTERS/relationships.md)
 
 ## Systems and organizations
 - [Eidolon Power System](05_POWER_SYSTEM/eidolon_system.md)
 - [Factions](06_FACTIONS/factions.md)
-- [Shadow Guild — Faction Profile (Proposed)](06_FACTIONS/shadow_guild_profile_proposed.md)
+- [Shadow Guild — Canon Faction Profile](06_FACTIONS/shadow_guild.md)
 
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
