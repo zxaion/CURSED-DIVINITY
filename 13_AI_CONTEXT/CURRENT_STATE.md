@@ -26,7 +26,7 @@ Last updated: 2026-12-21
 - [x] Added the Eternal Soul Stone history and offering ledger: Quiet Assembly origin, Astaroth's later repurposing, ordinary offering categories, persistence, and Ledger Release.
 - [x] Complete Astaroth's Closed-Gate Edict, Cinder Authority, and operational constraints.
 - [x] Complete Amaya's five-stage Lunar Authority progression, phase-debt costs, Lunar Scar limits, and First Stone Incident baseline.
-- [ ] Run cross-file continuity QA across all Phase 9 canon additions.
+- [x] Complete focused cross-file continuity QA across current Phase 9 canon additions; see `13_AI_CONTEXT/PHASE_9_CANON_INTEGRATION_QA.md`.
 
 ## Phase 9 — first integrated canon batch (2026-12-20)
 - [x] Author-side cosmology and interdependent Seven Origin functions documented.
@@ -55,7 +55,8 @@ Last updated: 2026-12-21
 - [x] Define Eternal Soul Stone history, ordinary offering categories, and Ledger Release constraints.
 - [x] Complete Astaroth's Closed-Gate Edict, Cinder Authority, and operational constraints.
 - [x] Complete Amaya's five-stage Lunar Authority progression, phase-debt costs, Lunar Scar limits, and First Stone Incident baseline.
-- [ ] Run repository-wide continuity and source-link QA before revising Saga I episode scripts.
+- [x] Verify all 55 Markdown links in Master Index and audit current Phase 9 source dependencies.
+- [ ] Complete the broader repository continuity audit and revise Saga I episode scripts against final world rules.
 
 ## 2026-12-19 production language decision
 - Chapter 001 artwork and production lettering are English-only for the current production pass.
