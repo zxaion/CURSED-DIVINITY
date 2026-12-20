@@ -187,3 +187,11 @@
 - It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
 - It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
 - **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
+
+
+## Creator decision D-19 — Soul Rebellion stages
+
+- **CONCEPT CONFIRMED (2026-12-20):** Soul Rebellion has three conceptual stages: **Resistance → Reversal → Sovereignty**.
+- Resistance is initial internal opposition to a forced Soul Covenant; Reversal can disrupt or turn back a limited part of its influence; Sovereignty means the Covenant can no longer directly govern the person's will.
+- **Important boundary:** Sovereignty is autonomy of will, not automatic severance or erasure of the Covenant or all residual consequences.
+- Progression is not guaranteed. Exact triggers, eligibility, mechanics, costs, duration, counters, and any separate severance condition remain OPEN.
