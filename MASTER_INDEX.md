@@ -55,6 +55,7 @@
 - [Phase 5 — Production Readiness & Episode QA Audit](13_AI_CONTEXT/PHASE_5_PRODUCTION_READINESS_AUDIT.md)
 - [Phase 6 — Repository Integration & Final Audit](13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md)
 - [Phase 7 — Canon Decision & Story Blueprint](13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md)
+- [Phase 8 — Canon Resolution & Story Architecture Integration](13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md)
 - [Seven Saga — Series Macro Blueprint (Proposed)](08_STORY_ARCS/series_macro_blueprint_proposed.md)
 - [Seven Saga Dependency Map (Proposed)](08_STORY_ARCS/saga_dependency_map_proposed.md)
 
