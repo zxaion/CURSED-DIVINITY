@@ -71,3 +71,7 @@ Creator-approved (2026-12-20): **The Broken Moon is a consequence of the Celesti
 **CONFIRMED:** The Eternal Soul Stone awakens/grants access to power outside the Seven Divine Origins and requires a specific offering. Astaroth intends to rebuild the entire world's order according to his will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
 
 **PROPOSED only:** the Stone as a threshold to an Unwritten Principle; bounded law-negation/unmaking/reconstitution/contradiction/boundary effects; a Threefold Offering concept; the Subject as a paradox of Absence and Perfection; and Astaroth's staged ritual strategy. Exact offering, mechanics, costs, limits, Amaya's role, and the Subject's true nature remain OPEN. See `07_ARTIFACTS/eternal_soul_stone.md`.
+
+## Latest creator canon decision — D-13: Amaya / The Lunar Anchor (2026-12-20)
+
+Amaya's Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the awakening of The Nameless Subject. She can also constrain, disrupt, or alter the awakening conditions. Astaroth needs her capability but cannot fully control her power or choices. She is not merely ritual fuel and is not established as a mandatory offering for every Stone activation. Exact mechanics, costs, limits, counters, and failure states remain OPEN. See 04_CHARACTERS/amaya_kurogane.md and Section 7 of 07_ARTIFACTS/eternal_soul_stone.md.
