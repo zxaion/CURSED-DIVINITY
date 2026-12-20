@@ -273,7 +273,7 @@ Last updated: 2026-12-21
 - Defined distributed operational layers, command limits, recruitment, resources, internal ideological fractures, and faction relationships.
 - Updated Astaroth's character profile to align his objective with creator-approved canon and link the faction dossier.
 - Preserved all Eternal Soul Stone, Threefold Offering, Amaya/Lunar Anchor, and Soul Rebellion rules. No new Origin, Eidolon path, or universal ability was introduced.
-- The Nameless Subject's actual nature and controllability, Astaroth's curse history, and exact saga/chapter placement remain open.
+- Historical status at this date: the Nameless Subject's actual nature and controllability, Astaroth's curse history, and exact saga/chapter placement remained open. Astaroth's curse history was resolved later in Phase 9 Batch 3; the Subject's actual nature and saga/chapter placement remain open.
 
 
 ## 2026-12-20 — Nameless Subject metaphysical foundation
