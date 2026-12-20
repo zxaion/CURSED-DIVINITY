@@ -32,9 +32,9 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - True original purpose?
 - What is the Stone's original history and what later records or factions distorted it?
 - What are the exact offering categories and recovery rules for ordinary activations?
-- Can it be used without consuming or damaging a soul?
-- What happens if activation is interrupted?
-- What long-term effects remain after an offering has been registered or a ritual has failed?
+- What lasting soul-force strain can repeated ordinary activations cause, and can that strain be fully recovered?
+- What are the exact long-term consequences of an interrupted awakening at each ritual state?
+- Which consequences persist after a failed awakening beyond the offering-specific rules in the Ledger Release ledger?
 
 ## World and factions
 - Who created/enforces the Veil Accord?
