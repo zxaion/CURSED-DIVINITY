@@ -80,11 +80,17 @@ Activation sequence:
 - The Stone cannot guarantee resurrection or restore a person whose identity-pattern is irretrievably lost.
 - Astaroth may misunderstand the Nameless Subject; his theory and the artifact's actual nature must remain separate.
 
-## 7. Amaya dependency — unresolved interface
 
-The existing premise makes Amaya's Tsukuyomi lineage important to Astaroth's plan. The exact reason remains OPEN.
+## 7. Amaya dependency — creator-approved role (D-13)
 
-Possible explanation to evaluate: lunar authority can perceive, preserve, or stabilize soul-patterns and memory across a threshold. This could make Amaya a living stabilizing key rather than a simple fuel source. This is only a proposal. Do not lock the multi-Origin vessel theory or make Amaya's consent irrelevant by default.
+**Status: CONFIRMED by creator, 2026-12-20.**
+
+Amaya Kurogane is **The Lunar Anchor**. Her Lunar Authority can stabilize and influence the threshold associated with the Stone and the Nameless Subject's awakening. The Stone opens access to extra-Origin power; Amaya can stabilize that boundary and can also constrain, disrupt, or alter the awakening conditions.
+
+Astaroth requires Amaya's capability, but cannot fully control her power or decisions. Amaya is not simply a fuel source, and this decision does not make her a mandatory offering for every activation.
+
+**Still OPEN:** exact mechanism, range, duration, costs, failure states, counters, awakening stages, and whether an alternative stabilizer exists. Do not infer that Amaya can freely control the Nameless Subject itself, defeat it unaided, or prevent every possible activation.
+
 
 ## 8. The Nameless Subject — Ketiadaan dan Kesempurnaan (proposed dossier)
 
@@ -148,7 +154,7 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 - What is the Stone's origin and who created/left it?
 - What precisely can the Nameless Subject do, and what can it never do?
 - Is the Subject a single entity, a state, a force, or a paradoxical consciousness?
-- Why is Amaya specifically required, and can the ritual proceed without her?
+- What are the exact operating limits and costs of Amaya's Lunar Anchor role?
 - What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
 
-**Canon rule:** Only the core in Section 1 is confirmed. Sections 2–10 are proposals until explicitly approved.
+**Canon rule:** The creator-confirmed material in Sections 1 and 7 is CANON. Other expanded mechanics and interpretations remain PROPOSED until explicitly approved.
