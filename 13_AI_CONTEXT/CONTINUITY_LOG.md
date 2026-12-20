@@ -195,3 +195,11 @@
 - Resistance is initial internal opposition to a forced Soul Covenant; Reversal can disrupt or turn back a limited part of its influence; Sovereignty means the Covenant can no longer directly govern the person's will.
 - **Important boundary:** Sovereignty is autonomy of will, not automatic severance or erasure of the Covenant or all residual consequences.
 - Progression is not guaranteed. Exact triggers, eligibility, mechanics, costs, duration, counters, and any separate severance condition remain OPEN.
+
+
+## D-20 — Soul Rebellion operating rules
+
+- Set the working trigger, stage effects, costs, and limits: conscious self-determination against an imposed command; Resistance briefly interrupts one command; Reversal disrupts/turns back one identified influence once per focused confrontation; Sovereignty prevents direct control of the person's will.
+- Recorded costs: soul-force fatigue and temporary ability instability (Resistance); substantial soul-force expenditure, temporary suppression of one personal ability, and a detectable Rebellion Scar (Reversal); permanent Sovereignty Scar and lasting soul-force burden (Sovereignty).
+- Clarified that Sovereignty does not sever the Covenant; non-volitional clauses and ritual accounting may remain. Astaroth can exploit external conditions but cannot simply override Sovereignty.
+- Progression is not guaranteed. Permanent severance requires a separate mechanism.
