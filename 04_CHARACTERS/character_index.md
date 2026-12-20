@@ -8,11 +8,11 @@
 ## Supporting cast — working concepts
 - **Lucien Valcrest** — arcane prodigy; competitive, perfectionistic mage.
 - **Reina Ashford** — martial-arts fighter from a hunter clan.
-- **Kael Veyron** — former Shadow Guild operative; stealth and soul-combat specialist; proposed central case character for the Soul Covenant / Soul Rebellion arc (not yet canon-locked).
+- **Kael Veyron** — former Night Thread operative; stealth and soul-combat specialist; canon central character for the Soul Covenant / Soul Rebellion arc.
 - **Miko** — ancient spirit in a small, mischievous form; potential lore source and comedy character.
 - **Seraphine Noctis** — curse researcher knowledgeable about the Abyss.
 
-Names and detailed profiles for supporting characters remain PROPOSED unless separately approved.
+Supporting-character status varies by entry; consult each character's authoritative profile. Kael's Shadow Guild history and Soul Rebellion arc are CANON.
 
 ## Antagonist cadre — working concepts
 A proposed group called **Black Seraphim** serves or aligns with Astaroth. Proposed members: Belial, Vesper, Malach, Nyxara, Azrael, and Samael. Their final identities, ranks, motives, and membership remain PROPOSED.
