@@ -73,3 +73,8 @@
 ## 2026-12-19 — English-only Chapter 001 production
 - Updated the Chapter 001 production script to use English-only dialogue and visible lettering.
 - Deferred Indonesian localization to a separate edition after the English master is completed and approved.
+
+
+## 2026-12-20 — Comic-wide visual style approved
+- Added user-approved scenic anime references as the primary art direction for all SEVEN SAGA comic artwork.
+- Documented palette, lighting, environment rendering, composition, and artifact-control constraints in the visual bible.
