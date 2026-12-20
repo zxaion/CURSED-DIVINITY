@@ -38,3 +38,11 @@ A proposed explanation says NULL GENESIS is connected to an unwritten principle 
 
 ## Seven Origin transformation connection — open mechanics
 The protagonist's seven-form combat concept references these seven Origins. This does not change the established count or turn NULL GENESIS into an eighth Origin. How a human/protagonist can access Origin-linked states, and whether the forms represent borrowed, resonant, inherited, or rewritten authority, remains OPEN.
+
+## Creator-approved canon decision — Broken Moon / Celestial Fracture
+
+**Status: CONFIRMED by creator (2026-12-20).**
+
+The Broken Moon is a consequence of the Celestial Fracture. The Celestial Fracture is the causal event; the Broken Moon is an outcome of that event. They are not the same event, and the causal direction must not be reversed.
+
+**Still OPEN:** the exact physical/cosmological mechanism, timing, location, participants, whether the Moon was literally fractured or the name describes a broader phenomenon, the scale and duration of the consequence, and how the event relates to Amaya's clue or the pendant. Do not infer these details from the causal decision.
