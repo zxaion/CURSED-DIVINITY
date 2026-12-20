@@ -9,11 +9,13 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - Which records of the Celestial Fracture are incomplete, biased, or deliberately altered?
 
 ## Astaroth
-- What did he discover?
-- Why was he cursed, and what is the nature of the curse?
-- Was his rebellion initially justified?
-- Does he seek to destroy the Creator, creation, or the binding system?
-- What are the exact mechanics, limits, and costs of Amaya's Lunar Anchor role?
+- Which surviving celestial authorities imposed the Closed-Gate Edict?
+- Can the Edict be lifted or reconfigured without awakening the Nameless Subject?
+- What did Astaroth omit from his account of the Celestial Fracture?
+- Are the surviving Immutable Concordance records complete, or were parts deliberately removed?
+- Which Black Seraphim members believe in Astaroth's original grievance, and which serve for power, protection, revenge, or access?
+
+**Resolved author-side canon:** Astaroth was the Seraph of Divergence, discovered the Immutable Concordance project, opposed its fixed cosmic order, then crossed a moral line by using Compulsory Oaths to force support. His counter-operation contributed to the Celestial Fracture. The Closed-Gate Edict severed his stable celestial channel, restricted major realm crossings, limited his authority to bounded Cinder Authority, and causes Cinder feedback/trace after major exertion. It does not control his thoughts or compel his later choices. See `02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md`.
 
 ## Akira
 - What event in Akira's personal history produced his NULL GENESIS anomaly?
