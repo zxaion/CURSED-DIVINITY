@@ -1,6 +1,6 @@
 # ETERNAL SOUL STONE — ARTIFACT SPECIFICATION
 
-**Status:** Core purpose CONFIRMED by creator; operating mechanics and expanded lore PROPOSED pending creator approval.  
+**Status:** Core purpose and Nameless Subject metaphysical model partly CANON; detailed Stone operating mechanics and expanded lore remain PROPOSED/OPEN pending creator approval.  
 **Continuity scope:** SEVEN SAGA, all seven sagas and the continuing series beyond Chapter 200.
 
 ## 1. Creator-approved core
