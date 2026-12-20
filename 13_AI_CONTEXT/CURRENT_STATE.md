@@ -113,3 +113,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - The blueprint explicitly treats Chapters 001–200 as the initial tranche and 201+ as future continuation; no final chapter count or saga chapter ranges were invented.
 - All newly developed saga beats remain PROPOSED pending creator review. Existing 146–200 lunar material is flagged for reconciliation rather than forcibly assigned to Saga VI.
 - Indexed the blueprint and synchronized Phase 7 handoff tasks.
+
+
+## 2026-12-20 — PHASE 7 Saga Dependency Mapping
+- Added `08_STORY_ARCS/saga_dependency_map_proposed.md` to map prerequisites, dramatic work, exit dependencies, and downstream requirements across all seven sagas.
+- Added causal chains for the Broken Moon/family clues, Akira's power progression, Amaya's independent arc, Astaroth's grievance and strategy, the Eternal Soul Stone, and the Veil Accord.
+- Added a Chapter 200 continuity handoff contract. The 001–200 roadmap remains only the initial tranche; the series continues beyond Chapter 200.
+- The dependency map is PROPOSED. No saga ranges, final chapter count, new lore mechanics, or character outcomes were approved.
