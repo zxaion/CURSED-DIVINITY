@@ -2,7 +2,7 @@
 
 Status: chronology framework; exact dates and historical spans remain OPEN.
 
-## Proposed cosmic order
+## Author-side cosmic order — Phase 9
 1. Primordial Silence.
 2. First Creator emerges or acts.
 3. Seven Divine Origins form.
@@ -21,4 +21,4 @@ Once episode drafting begins, maintain exact relative day count, travel time, re
 
 **CONFIRMED (2026-12-20):** The Broken Moon is an effect/consequence of the earlier Celestial Fracture. The Celestial Fracture precedes and causes the Broken Moon; do not list them as interchangeable names or as unrelated events.
 
-The exact interval, mechanism, cosmological sequence, and whether any intermediate events occur remain OPEN. Preserve the current relative chronology framework until those details are approved.
+The mechanism is now defined in the Phase 9 author-side dossier: the Broken Moon is a cross-realm Lunar Continuity wound caused by the Celestial Fracture, not a physically split Human Realm Moon. Exact dates, interval, and identities of all participants remain OPEN. Amaya's phase-imprint is preserved in the Moonveil Pendant before her abduction.
