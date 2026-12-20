@@ -53,3 +53,6 @@ Amaya is **The Lunar Anchor**: her Lunar Authority can stabilize and influence t
 - This role does not make her omnipotent or automatically stronger than the Stone, Astaroth, or the Nameless Subject.
 
 **Still OPEN:** the exact operating mechanism, range, duration, costs, failure states, counters, awakening stages, and whether the Stone's threshold can ever be stabilized by another means. Preserve Amaya's independent agency and meaningful choices throughout the captivity and escape storyline.
+
+## Soul Covenant / Soul Rebellion — parallel investigation (PROPOSED)
+Amaya investigates how the Eternal Soul Stone reacts when a forced Covenant is resisted. Using her Lunar Anchor perception, she studies a possible timing gap between the Stone's ritual accounting and a Covenant command. She may exploit a narrow interval to disrupt Astaroth's timing, but she does not create Soul Rebellion for another person, automatically cancel a Covenant, or become a mandatory offering. Her independent objective is to prevent Astaroth from turning her Lunar Authority into a permanent instrument. See `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`.
