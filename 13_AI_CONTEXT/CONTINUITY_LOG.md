@@ -79,3 +79,11 @@
 - Corrected stale documentation references in `04_CHARACTERS/amaya_kurogane.md` (visual style) and `04_CHARACTERS/akira_kurogane.md` (official title only).
 - Logged unresolved decisions and cross-document status mismatches in `13_AI_CONTEXT/PHASE_2_CANON_CONTINUITY_AUDIT.md`.
 - No unresolved lore was converted into canon; Chapter 001 remains DRAFT and Saga I outline remains PROPOSED.
+
+
+## 2026-12-20 — PHASE 7 series-scope clarification and blueprint foundation
+- Creator clarified that the 200-chapter roadmap is the initial tranche, not the complete comic; the series continues beyond Chapter 200.
+- Chapter 200 is not the series ending by default, and no final total chapter count is approved.
+- The seven-saga macro architecture remains the framework for the complete series; five blocks are provisional groupings within the initial 001–200 tranche.
+- Created `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md` to structure creator decisions and the order of future blueprint work.
+- No saga ranges, unresolved lore mechanics, character outcomes, or ending details were approved by implication.
