@@ -163,17 +163,9 @@ A failed ritual does not automatically return offerings, erase their consequence
 - **Exploit divided dependencies:** distributed offerings make the ritual harder to assemble but also create multiple points of failure.
 - **Preserve agency:** a participant at Sovereignty can no longer be directly governed by the forced Covenant, even if residual non-volitional traces remain.
 
-## 10. What this architecture does not decide
+## 10. History and offering ledger reference
+The Stone's author-side origin, post-Fracture construction, later repurposing by Astaroth, ordinary offering categories, persistence, and Ledger Release rules are defined in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`. That file extends this operating architecture.
 
-Still OPEN:
-- Who created the Stone, when, and for what original purpose.
-- Whether the Stone was designed specifically for the Subject or later repurposed.
-- The complete offering catalogue for ordinary activations.
-- The exact number of ordinary activations a bearer can survive.
-- Whether offerings can ever be recovered or substituted after a failed activation.
-- The Subject's consciousness, intention, complete power set, and ultimate manifestation.
-- Whether a stable threshold can exist without Amaya.
-- Whether the Subject can refuse, reinterpret, or ignore Astaroth.
-- The final fate of the Stone after a successful or failed awakening.
+Still OPEN: the individual identities of the Quiet Assembly, exact construction location, full archive trail, exact numerical endurance limits, the Subject's consciousness and ultimate manifestation, whether a stable threshold can exist without Amaya, whether the Subject can refuse Astaroth, and the Stone's final fate after the awakening attempt.
 
-Do not convert these unknowns into facts without later story evidence or a separate canon decision.
+Do not infer that a registered offering is automatically recoverable or permanently destroyed. Use the Ledger Release rules and state the demonstrated outcome in the story.
