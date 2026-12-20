@@ -131,7 +131,7 @@ The Black Seraphim's offices divide the work:
 
 This division is organizational, not a claim that any office can independently complete the ritual. Amaya's role as **The Lunar Anchor** remains governed by her character source and the Stone specification. The Black Seraphim cannot manufacture, duplicate, or command her Lunar Authority.
 
-## 6. Internal ideological fractures
+## 5A. First Stone Incident — operational record\n\nThe first verified Stone operation documented by the current story's principal investigators is recorded in `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md`. It is not established as the first activation in all history. During the incident:\n- Malrec observed one bounded Nullification during an ordinary activation and recorded the limits of what it proved.\n- Seris oversaw a forced Soul Covenant whose participant entered Resistance; the command did not execute as expected.\n- Elyra verified the True Name reference while preserving its identity confidentiality; she did not equate authenticity with consent.\n- Amaya altered the threshold phase, preventing progression to Threshold Opening.\n- Astaroth's awakening attempt failed to reach manifestation.\n\nThis incident changes the Inner Choir's operational knowledge, not its authority: no office can independently command the Stone, guarantee Covenant obedience, or certify the Nameless Subject's response.\n\n## 6. Internal ideological fractures
 
 The Inner Choir is not a united group of identical believers.
 
