@@ -163,3 +163,10 @@
 - Recorded the approved causal relationship: Celestial Fracture → Broken Moon; the Broken Moon is the consequence of the Fracture, not the same event.
 - Synchronized the cosmology, timeline, open mysteries, Phase 7 decision register, Phase 8 integration report, proposed mystery architecture, Project Context, Current State, Next Tasks, and Continuity Log.
 - Kept the exact mechanism, timing, participants, physical/cosmological meaning, scale/duration, and links to Amaya's clue/pendant/Eternal Soul Stone OPEN.
+
+## 2026-12-20 — Creator decision: Eternal Soul Stone and Astaroth's objective
+- Recorded the creator-confirmed Stone purpose: awaken/grant access to power outside the Seven Divine Origins, requiring a specific offering.
+- Recorded Astaroth's creator-confirmed objective: rebuild the world's order according to his will and awaken the Nameless Subject — Ketiadaan dan Kesempurnaan.
+- Added `07_ARTIFACTS/eternal_soul_stone.md` with a detailed proposed ability, offering, activation, limitation, failure, mystery, and antagonist-strategy framework.
+- Updated the artifact index, cosmology, Astaroth profile, Open Mysteries, Master Index, Project Context, Current State, Next Tasks, and Continuity Log.
+- Kept all unapproved mechanics and interpretations explicitly PROPOSED/OPEN.
