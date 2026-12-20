@@ -38,6 +38,7 @@
 - [Factions](06_FACTIONS/factions.md)
 - [Shadow Guild — Canon Faction Profile](06_FACTIONS/shadow_guild.md)
 - [Shadow Guild — Canon Character Dossier](06_FACTIONS/shadow_guild_character_dossier.md)
+- [The Ash Register Incident — Canon Story Arc](08_STORY_ARCS/shadow_guild_ash_register_incident.md)
 
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
