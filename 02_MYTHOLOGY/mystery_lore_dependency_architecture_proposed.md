@@ -434,7 +434,7 @@ Before approving a new reveal, check these collision points:
 2. **Pendant vs Eternal Soul Stone:** do they share a source or merely a symbol? Do not merge artifacts without a decision.
 3. **Kurogane lineage vs Amaya's Lunar Authority:** distinguish ancestry, inherited potential, learned control, and actual authority.
 4. **NULL GENESIS vs Genesis Origin:** similar names do not prove identical source or function.
-5. **NULL GENESIS vs multi-Origin vessel:** the proposed vessel condition is unconfirmed and must not be treated as a prerequisite.
+5. **NULL GENESIS vs multi-Origin vessel:** the former Akira vessel proposal is SUPERSEDED and is not a required Stone prerequisite. NULL GENESIS remains separate from Stone offering mechanics.
 6. **Astaroth's history vs First Creator truth:** one character's testimony cannot establish objective cosmology by itself.
 7. **Abyss vs Cursed Realm:** maintain six distinct realms; do not use the terms interchangeably.
 8. **Veil Accord vs faction secrecy:** define whether organizations enforce, exploit, evade, or oppose the Accord.
