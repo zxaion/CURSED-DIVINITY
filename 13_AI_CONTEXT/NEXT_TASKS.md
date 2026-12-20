@@ -1,5 +1,13 @@
 # NEXT TASKS
 
+Last updated: 2026-12-20
+
+## Completed in PHASE 1
+- [x] Align the visual bible with the approved anime-stylized illustration direction.
+- [x] Align the AI production workflow with English-master production and separate Indonesian localization.
+- [x] Synchronize Chapter 001's global visual direction and panel prompt wording without changing plot or dialogue.
+- [x] Update the AI handoff and continuity documentation.
+
 ## Priority 1 — Saga I review and scripting
 - [ ] Review and approve/revise the detailed Saga I outline: 08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md.
 - [ ] Resolve the Broken Moon incident and the pendant's role in it.
@@ -39,7 +47,8 @@
 ## Priority 5 — Production
 - [ ] Create prompt templates tied to approved reference IDs.
 - [ ] Define panel QC rubric.
-- [ ] Set EN/ID typography and lettering rules.
+- [ ] Define separate English-master and Indonesian-localization typography and lettering rules.
 
 
-- [ ] Apply the newly approved comic-wide art direction to all upcoming Chapter 001 panels; review earlier panels for style mismatch before final episode assembly.
+- [x] Synchronize the approved comic-wide anime-stylized art direction across the visual bible, production workflow, and Chapter 001 prompt language.
+- [ ] Review all 50 Chapter 001 panel prompts and generated artwork against the approved style and character/environment references before final assembly.
