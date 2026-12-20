@@ -132,3 +132,11 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Added `02_MYTHOLOGY/mystery_lore_dependency_architecture_proposed.md` with dossiers for the Broken Moon, pendant, Kurogane family, First Creator, Seven Origins, NULL GENESIS, Lunar Authority, Eternal Soul Stone, Astaroth, six realms/Veil Accord, factions, and Miko.
 - Added staged evidence/reveal ladders, cross-mystery collision checks, lore taxonomy safeguards, and creator approval gates.
 - All answers remain OPEN or PROPOSED. No lore mechanics or chapter placements were silently locked; Chapters 001–200 remain the initial tranche only.
+
+
+## 2026-12-20 PHASE 8 — Canon Resolution & Story Architecture Integration
+- Added `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md` with the repository source-of-truth hierarchy, integrated status register, cross-document findings, P0/P1/P2 creator decision queue, and acceptance criteria.
+- Clarified the distinction between established premise, owner-approved direction, working proposals, open mechanics, and production drafts.
+- Updated `CANON_RULES.md` with source ownership, status inheritance, decision-recording protocol, and the initial-tranche/continuation invariant.
+- Updated README fresh-conversation protocol, Master Index, and Project Context handoff.
+- No unresolved creative answer, chapter range, character fate, or ending was promoted to canon. Chapters 001–200 remain the initial tranche only; the series continues beyond Chapter 200.
