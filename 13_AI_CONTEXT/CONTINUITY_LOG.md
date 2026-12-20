@@ -329,3 +329,13 @@
 - Checked 55 Markdown links in Master Index against the repository tree; no missing targets were found.
 - Added `13_AI_CONTEXT/PHASE_9_CANON_INTEGRATION_QA.md` with results and explicit audit boundaries.
 - Phase 9 remains active; six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules are the next required workstream.
+
+
+## 2026-12-21 — PHASE 9 Batch 5: Six Realms and Veil Accord
+- Defined the six realms as distinct environments/layers, separate from the Seven Divine Origins.
+- Established the shared crossing requirements: Origin Anchor, Destination Signature, and Threshold Window.
+- Defined the Veil Accord as a post-Fracture compact signed by representatives of the six realms, coordinated by Accord Custodians and enforced through local authorities.
+- Defined breach categories, route suspension, jurisdiction boundaries, and the limited role of the Eclipse Order, Divine Watchers, Arcane Academy, Shadow Guild, Black Seraphim, and Abyss Cult.
+- Established that Human Realm concealment is evidence-aware and imperfect; routine mass memory alteration is prohibited.
+- Updated timeline, faction directory, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
+- Broader repository continuity QA remains before Phase 10 seven-saga architecture.
