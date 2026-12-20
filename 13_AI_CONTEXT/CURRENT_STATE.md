@@ -1,6 +1,6 @@
 # CURRENT STATE
 
-Last updated: 2026-12-18
+Last updated: 2026-12-20
 
 ## Repository
 - GitHub: https://github.com/zxaion/CURSED-DIVINITY
@@ -15,6 +15,8 @@ Last updated: 2026-12-18
 - [x] Proposed Chapter 001–200 roadmap.
 - [x] Detailed Saga I outline for Chapters 001–030, including conflicts, character development, key scenes, cliffhangers, mystery control, and production guidance.
 - [x] AI production workflow and continuity handoff.
+- [x] Comic-wide anime-stylized art direction synchronized across the visual bible and Chapter 001 prompt language.
+- [x] English-master / separate Indonesian-localization workflow documented.
 
 ## Still to do
 - [ ] Final canon lock for cosmology and chronology.
@@ -25,11 +27,12 @@ Last updated: 2026-12-18
 - [ ] Review and approve Saga I detailed outline.
 - [x] Chapter 001 50-panel production script drafted; creator review pending.
 - [x] Primary visual validation standard recorded for Akira, Amaya, and Kurogane Residence.
-- [ ] Complete room-by-room environment reference sheets and EN/ID lettering standards.
+- [ ] Complete room-by-room environment reference sheets and separate English/Indonesian lettering standards.
 
 ## Immediate priorities
 - [x] Establish primary visual validation rules for character identity and Chapter 001 home environment.
 - [ ] Create definitive room reference images and validate Chapter 001 panels against them.
+- [x] Synchronize the approved comic-wide anime visual direction across production documentation.
 1. Review Saga I's 30 chapter outlines and approve/revise major story beats.
 2. Resolve the Broken Moon incident and its causal relationship to the pendant.
 3. Decide what Amaya knows before the abduction and what clue she leaves Akira.
@@ -50,3 +53,9 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - The visual bible now defines the comic-wide cinematic, richly colored, painterly anime-background rendering direction.
 - This approval concerns art style only; established character designs, costumes, story canon, and panel actions remain unchanged.
 - English remains the sole production language for the current master.
+
+## 2026-12-20 PHASE 1 completion
+- Updated the primary art direction document to make the approved anime-stylized illustration direction explicit and actionable.
+- Updated the AI production workflow with script, reference, panel, episode, localization, and canon acceptance gates.
+- Synchronized Chapter 001's production style language and panel prompts with the approved visual direction without changing story beats or dialogue.
+- Updated this handoff and the next-task list. Chapter 001 remains DRAFT and still requires creator review.
