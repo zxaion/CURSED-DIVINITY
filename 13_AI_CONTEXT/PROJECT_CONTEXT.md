@@ -35,13 +35,13 @@ Eidolon relates body, mind, and soul. Six paths: Aura, Arcana, Soul, Curse, Divi
 The Celestial Fracture was a cascading crisis caused by attempts to impose immutable definitions on the Origin architecture. The Broken Moon is its persistent cross-realm Lunar Continuity wound; the Human Realm's astronomical Moon was not physically split. The Moonveil Pendant preserves Amaya's deliberately incomplete lunar phase-imprint clue. Akira's NULL GENESIS is a bounded anomaly with staged progression and explicit costs/counters, not an Origin, Eidolon path, Stone power, or guaranteed counter to the Nameless Subject. See `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md` for authoritative detail.
 
 ## Chapter roadmap
-The current proposed Chapter 001–200 roadmap is the **initial planning tranche only**, not the complete comic or a series endpoint. The story continues beyond Chapter 200; future chapter ranges (201+) remain to be developed. It includes five provisional planning blocks, which do not reduce or replace the seven-saga architecture for the complete series. Do not force the unallocated Abyssal Descent, Divine War, Eternal Moon, or Last Creation material into arbitrary ranges just to fit the first 200 chapters. The 245–310 episode figure below is an indicative planning estimate only, not a fixed ceiling or approved final count. See `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md`.
+The 700-chapter main narrative is allocated across seven sagas: I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700. The existing 001–200 roadmap is reconciled across Sagas I–III; its Lunar Legacy arc (146–200) belongs to Saga III, while Saga VI — The Eternal Moon is a later culmination. Development chapters and movie/animation adaptation material are outside the 700 count. The 700-chapter master architecture is `08_STORY_ARCS/700_chapter_master_series_architecture.md`.
 
 ## Artifact and factions
 The Eternal Soul Stone is a bounded interface to extra-Origin power and central to Astaroth's plan. Its ordinary uses require specific offerings; the Nameless Subject awakening attempt requires Memory + True Name + Soul Covenant. Amaya is the Lunar Anchor who can influence threshold conditions, not a mandatory offering for every Stone use. Factions: Eclipse Order, Arcane Academy, Shadow Guild, Divine Watchers, Abyss Cult, Black Seraphim.
 
 ## Seven planned sagas
-The Awakening; Arcane Academy; The Lost Kingdom; Abyssal Descent; The Divine War; The Eternal Moon; The Last Creation. Indicative planning estimate: 245–310 episodes (PROPOSED; not a fixed ceiling or approved final count). This macro structure remains the current series architecture until formally revised. The initial 001–200 roadmap is only the first planning tranche; the series continues beyond it.
+The seven saga titles and current main-chapter ranges are: The Awakening 001–060; Arcane Academy 061–100; The Lost Kingdom 101–200; Abyssal Descent 201–300; The Divine War 301–420; The Eternal Moon 421–560; The Last Creation 561–700. This allocation is assistant-authored working canon under delegated authority and supersedes the earlier 061–200 Academy allocation.
 
 ## Ending direction
 Bittersweet. One proposal has the realms stabilized at a permanent cost; Amaya survives with diminished lunar authority; Akira survives but loses NULL GENESIS and some memories. Exact outcome is PROPOSED, not locked.
@@ -63,7 +63,7 @@ The owner-designated Amaya reference image is the primary identity authority: lo
 
 
 ## Canon integration status — PHASE 8 (2026-12-20)
-The source-of-truth hierarchy and integrated canon status register are documented in `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md`. Domain source files own detailed facts; this context is a handoff summary only. Repeated proposals do not become canon. Working ages/heights, lore mechanics, saga boundaries, chapter ranges, the 245–310 episode estimate, and the proposed ending remain provisional unless explicitly approved. Chapters 001–200 are only the initial tranche; the story continues beyond Chapter 200.
+Domain source files own detailed facts; this context is a handoff summary only. Repeated proposals do not become canon. Working ages/heights and the proposed ending remain provisional unless explicitly approved or promoted under delegated authority. The 700 main-chapter target is owner-established; the current saga ranges are assistant-authored working canon.
 
 ## Phase 9 — current author-side canon summary (2026-12-21)
 
@@ -150,11 +150,11 @@ SEVEN SAGA has a creator-established target of **700 numbered main chapters (001
 
 Working allocation:
 - Saga I — The Awakening: 001–060
-- Saga II — Arcane Academy: 061–200
-- Saga III — The Lost Kingdom: 201–300
-- Saga IV — Abyssal Descent: 301–390
-- Saga V — The Divine War: 391–500
-- Saga VI — The Eternal Moon: 501–600
-- Saga VII — The Last Creation: 601–700
+- Saga II — Arcane Academy: 061–100
+- Saga III — The Lost Kingdom: 101–200
+- Saga IV — Abyssal Descent: 201–300
+- Saga V — The Divine War: 301–420
+- Saga VI — The Eternal Moon: 421–560
+- Saga VII — The Last Creation: 561–700
 
 SOLARIUS remains targeted for Chapters 070–100 and TSUKUYOMI for Chapters 150–200. The detailed structural contract and adaptation rules are in `08_STORY_ARCS/700_chapter_master_series_architecture.md`. The allocation is working master architecture under delegated creative authority; the 700-chapter target itself is creator-established.
