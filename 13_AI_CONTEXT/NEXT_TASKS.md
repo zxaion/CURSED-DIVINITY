@@ -52,3 +52,14 @@ Last updated: 2026-12-20
 
 - [x] Synchronize the approved comic-wide anime-stylized art direction across the visual bible, production workflow, and Chapter 001 prompt language.
 - [ ] Review all 50 Chapter 001 panel prompts and generated artwork against the approved style and character/environment references before final assembly.
+
+
+## PHASE 2 — Audit follow-up
+- [x] Audit core canon and continuity documents; record findings in `13_AI_CONTEXT/PHASE_2_CANON_CONTINUITY_AUDIT.md`.
+- [x] Align Amaya's character visual-style wording with the approved comic-wide art direction.
+- [x] Align Akira's character profile with the official SEVEN SAGA title.
+- [ ] Resolve the Amaya abduction clue: define whether the clue is a physical object, transferred lunar energy, or both, and document the exact transfer.
+- [ ] Confirm whether the Eternal Soul Stone ritual truly requires a multi-Origin vessel; reconcile artifact rules, Astaroth's knowledge, and the Chapter 190–191 outline beats.
+- [ ] Map the five provisional roadmap blocks (001–200) to the seven-saga master architecture and define the remaining 201+ range.
+- [ ] Define Amaya's lunar ability costs and the activation/limits/counterplay for each Origin transformation before scripting their major uses.
+- [ ] Confirm working ages and establish a relative chronology/day-count ledger for Saga I.
