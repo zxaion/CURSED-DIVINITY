@@ -46,3 +46,15 @@ The protagonist's seven-form combat concept references these seven Origins. This
 The Broken Moon is a consequence of the Celestial Fracture. The Celestial Fracture is the causal event; the Broken Moon is an outcome of that event. They are not the same event, and the causal direction must not be reversed.
 
 **Still OPEN:** the exact physical/cosmological mechanism, timing, location, participants, whether the Moon was literally fractured or the name describes a broader phenomenon, the scale and duration of the consequence, and how the event relates to Amaya's clue or the pendant. Do not infer these details from the causal decision.
+
+## The power beyond the Seven Origins — Eternal Soul Stone
+
+**Creator-confirmed core (2026-12-20):** The Eternal Soul Stone can awaken or grant access to power outside the Seven Divine Origins, and it requires a specific offering to be used. This power is not an eighth Origin. The Stone's exact origin, mechanism, and offering remain open.
+
+**Proposed metaphysical model:** the Stone acts as a threshold/interface to an Unwritten Principle outside the seven-Origin architecture. This should be categorically distinct from Genesis and from Akira's NULL GENESIS until their relationship is explicitly decided. The Stone may permit bounded law-negation, unmaking of supernatural constructs, reconstitution from valid remnants, contradiction effects, or passage across otherwise closed boundaries. These are possible abilities, not confirmed powers; each requires strict scope, cost, counterplay, and failure conditions.
+
+## The Nameless Subject — Ketiadaan dan Kesempurnaan
+
+**Creator-approved name/concept:** The Nameless Subject, described as **Ketiadaan dan Kesempurnaan**.
+
+**Proposed interpretation:** a paradoxical entity/state outside the Seven-Origin taxonomy, joining Absence (before names, distinctions, and boundaries) with Perfection (a fixed state in which nothing can deviate). It is not an eighth Origin by default. Its actual ontology, awareness, capabilities, limits, and relationship to the First Creator remain OPEN. Astaroth intends to awaken it, but his belief about what it will do must be kept separate from objective truth.
