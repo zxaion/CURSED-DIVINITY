@@ -213,3 +213,7 @@ Last updated: 2026-12-20
 
 ### D-19 — Soul Rebellion stages
 Record the creator-approved conceptual progression: **Resistance → Reversal → Sovereignty**. Sovereignty means the forced Covenant can no longer directly govern the person's will; it does not automatically sever or erase the bond or all its consequences. The stages are not guaranteed. Detailed mechanics, triggers, costs, and residual effects remain OPEN.
+
+
+### D-20 — Soul Rebellion operating rules
+Implement the working rules: conscious self-determination against an imposed command triggers Resistance; Resistance briefly interrupts one command at the cost of soul-force fatigue and temporary ability instability. Reversal requires understanding a Covenant clause and can disrupt/turn back one identified influence once per focused confrontation, at substantial soul-force cost, temporarily suppressing one personal ability and leaving a detectable Rebellion Scar. Sovereignty is rare autonomy of will, not severance; it leaves a permanent scar and lasting soul-force burden, while non-volitional clauses may persist. Astaroth can exploit external conditions but cannot simply override Sovereignty. Progression is not guaranteed; severance requires a separate mechanism.
