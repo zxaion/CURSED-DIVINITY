@@ -57,3 +57,7 @@ The official comic title is **SEVEN SAGA** (the repository URL/name remains CURS
 
 ## Amaya visual identity — owner-selected reference, 2026-12-19
 The owner-designated Amaya reference image is the primary identity authority: long flowing layered silver-lavender hair, luminous lavender-purple eyes, elegant facial design, dark-violet star-shaped dangling earrings with metallic details, and a black high-collar outfit with purple accents and restrained gold trim. The pictured outfit is one approved look, not automatically her only/everyday outfit. Adapt the design to premium anime-stylized illustration rendering while preserving her recognizable identity. Use the actual owner-supplied image as a visual reference when generating; this text is only a handoff summary.
+
+
+## Canon integration status — PHASE 8 (2026-12-20)
+The source-of-truth hierarchy and integrated canon status register are documented in `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md`. Domain source files own detailed facts; this context is a handoff summary only. Repeated proposals do not become canon. Working ages/heights, lore mechanics, saga boundaries, chapter ranges, the 245–310 episode estimate, and the proposed ending remain provisional unless explicitly approved. Chapters 001–200 are only the initial tranche; the story continues beyond Chapter 200.
