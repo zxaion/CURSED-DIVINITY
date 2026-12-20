@@ -1,0 +1,179 @@
+# PHASE 7 — CANON DECISION & STORY BLUEPRINT
+
+**Date:** 2026-12-20  
+**Repository:** `zxaion/CURSED-DIVINITY`  
+**Branch:** `main`  
+**Status:** Decision framework and blueprint foundation — creator decisions remain required.
+
+## 1. Purpose and decision boundary
+
+PHASE 7 converts the findings from Phases 2–6 into a controlled decision process for the long-running SEVEN SAGA story. It does not silently approve unresolved lore, rewrite plot events, or lock the final chapter count.
+
+Every item in this document is classified as one of:
+
+- **CONFIRMED** — explicitly approved or already established by the project owner.
+- **PROPOSED** — a working direction or recommendation that is not canon until approved.
+- **OPEN** — a decision or mechanism is not yet defined.
+- **DEPENDENCY** — cannot be finalized safely until another decision is made.
+
+A recommendation in this report is not canon. Source documents must retain their existing PROPOSED/OPEN labels until the creator explicitly approves a choice.
+
+## 2. Series length and roadmap scope
+
+### Confirmed clarification
+
+The existing **Chapter 001–200 roadmap is the initial planning tranche, not the complete comic and not a series endpoint**. The series is intended to continue beyond Chapter 200. No final total chapter count, final publication duration, or terminal chapter number is approved by this clarification.
+
+### Current planning layers
+
+| Layer | Current meaning | Status |
+|---|---|---|
+| Seven-saga architecture | Long-range macro architecture for the complete series | Established architecture; detailed boundaries open |
+| Chapters 001–200 | Initial roadmap tranche containing five provisional planning blocks | PROPOSED; not complete series |
+| Chapters 001–030 | Detailed Saga I outline | PROPOSED; creator review pending |
+| Chapter 001 | 50-panel episode script | DRAFT; creator approval pending |
+| Chapters 201+ | Future story territory after the initial tranche | OPEN; must be developed, not assumed empty or final |
+
+The current Project Context contains a **245–310 episode planning estimate**. Treat this as an indicative estimate only, not a fixed ceiling or approved final count. The series may require more chapters as the seven-saga structure, character arcs, and story consequences are developed.
+
+### Required roadmap policy
+
+1. Keep `chapter_roadmap_001-200.md` as the initial tranche; do not rename it as a complete-series roadmap.
+2. Create future roadmap documents in additional numbered ranges when the 001–200 tranche is mature enough to extend.
+3. Keep chapter numbering continuous across the series unless the creator explicitly approves a special format.
+4. Do not compress or force unresolved Saga IV, V, VI, or VII material into Chapters 146–200 merely to make the first tranche appear complete.
+5. Do not treat five planning blocks as five sagas. They remain provisional groupings inside the initial 200-chapter tranche.
+6. Do not assign a final ending chapter until all saga-level dependencies and the ending are approved.
+
+## 3. Seven-saga architecture: reconciliation blueprint
+
+The seven established saga names remain the macro framework:
+
+1. The Awakening
+2. Arcane Academy
+3. The Lost Kingdom
+4. Abyssal Descent
+5. The Divine War
+6. The Eternal Moon
+7. The Last Creation
+
+**OPEN:** exact chapter ranges, lengths, transition chapters, and endpoints.
+
+### Evidence-based alignment proposal (not canon)
+
+| Existing 001–200 material | Possible macro relationship | Status / caution |
+|---|---|---|
+| Block I — The Broken Moon (001–030) | Strongly aligns with Saga I — The Awakening | Proposed alignment; confirm title/endpoint |
+| Blocks II–III (031–100) | Academy and early Origin awakening material; likely Saga II — Arcane Academy | Proposed; exact split/transition open |
+| Block IV (101–145) | Strongly aligns with Saga III — The Lost Kingdom | Proposed alignment; endpoint open |
+| Block V (146–200) | Lunar records, Amaya captivity, TSUKUYOMI; likely contains material for Saga VI — The Eternal Moon | Cannot be locked as Saga VI without placing Sagas IV and V |
+| Future 201+ | Must provide room for remaining saga material, including Abyssal Descent, Divine War, and Last Creation | Open; do not force chapter ranges now |
+
+### Recommended structural rule
+
+Treat the seven sagas as the complete macro-arc sequence, while the 001–200 roadmap is an initial story tranche that may cross saga boundaries and may contain setup/foreshadowing for later sagas. A saga is defined by its central conflict, irreversible turning point, character-state change, and consequence—not merely by a convenient chapter block.
+
+Before finalizing ranges, build a saga matrix with: central dramatic question, primary antagonist/pressure, protagonist goal, Amaya's parallel goal, major revelations, power progression, realm scope, irreversible turning point, climax, aftermath, and handoff to the next saga.
+
+## 4. Creator decision register
+
+### D-01 — Saga boundaries and the complete series map
+- **Status:** OPEN / DEPENDENCY.
+- **Known:** Seven saga names exist. The initial 001–200 tranche has five provisional blocks.
+- **Recommendation:** preserve the seven-saga order; map the current blocks provisionally to Sagas I–III and treat Block V as lunar material that may be placed in Saga VI only after Sagas IV–V are designed.
+- **Creator must decide:** whether this order remains final; which events belong to each saga; whether any saga spans more than one roadmap tranche; saga endpoints and chapter ranges.
+- **Do not do:** assign arbitrary ranges for all seven sagas based only on the current 200 rows.
+
+### D-02 — Amaya's clue at the abduction
+- **Status:** OPEN.
+- **Known:** a clue connects Amaya, the pendant/family history, and Akira's search.
+- **Options to evaluate:** physical clue only; transferred lunar-energy trace only; a deliberate combination where the physical clue carries or records a limited trace.
+- **Recommendation:** if a combination is selected, make the physical clue independently discoverable and the energy trace limited, interpretable only under defined conditions. This can support both investigation and later power-system payoff without making the clue an unrestricted locator.
+- **Creator must decide:** exact object, transfer mechanism, timing, visibility, who can detect it, what it reveals, and why it does not immediately reveal Amaya's location.
+
+### D-03 — Eternal Soul Stone
+- **Status:** OPEN / HIGH-DEPENDENCY.
+- **Known:** the Stone is central to Astaroth's plan; Amaya's lunar bloodline is required by the current premise. A multi-Origin vessel condition is only proposed.
+- **Recommendation:** separate three truth layers in the lore: the Stone's original function, Astaroth's intended use, and what Astaroth believes it can do. Define capability boundaries before drafting its activation.
+- **Creator must decide:** original purpose, activation requirements, role of Amaya, whether a multi-Origin vessel is truly necessary, costs, failure states, interruption, limits, and irreversible consequences.
+- **Do not do:** treat the proposed vessel requirement as confirmed canon.
+
+### D-04 — NULL GENESIS and seven Origin transformations
+- **Status:** OPEN / HIGH-DEPENDENCY.
+- **Known:** NULL GENESIS is an anomaly outside the six ordinary Eidolon paths; seven Origin transformation concepts are established; the first 200 chapters plan only SOLARIUS and TSUKUYOMI.
+- **Recommendation:** keep NULL GENESIS and Origin transformations as distinct systems unless the creator explicitly chooses a defined interaction. Specify what each system can and cannot do, and avoid using NULL GENESIS as a universal explanation for every Origin effect.
+- **Creator must decide:** source, stages, access conditions, relation to Origins, shared or separate resources, costs, counters, failure states, and whether forms can be chained or combined.
+- **Continuity lock:** do not grant Akira access to all seven transformations at the start; preserve earned progression.
+
+### D-05 — Amaya's Lunar Authority
+- **Status:** OPEN.
+- **Known:** Amaya is a genuine Tsukuyomi descendant and must retain independent agency; bloodline does not equal automatic mastery.
+- **Recommendation:** define a resource model that interacts consistently with body/mind/soul and Eidolon limitations, even if lunar authority has a distinct inheritance component.
+- **Creator must decide:** source, inheritance constraints, activation, training, costs, limits, failure states, counters, awakening stages, and how captivity affects her choices and development.
+
+### D-06 — Chronology, ages, and parallel events
+- **Status:** OPEN.
+- **Known:** the story includes Akira's journey and Amaya's parallel captivity arc; travel and recovery times are not fully specified.
+- **Recommendation:** use a relative day-count ledger first, then assign calendar dates only where they add value. Track both timelines in parallel.
+- **Creator must decide:** working ages, family-history dates, abduction date, elapsed time between major events, travel durations, recovery windows, and whether any realm has time-dilation effects.
+- **Continuity requirement:** every episode records date/day index, time, location, injuries, possessions, power expenditure/recovery, and character knowledge.
+
+### D-07 — Six realms and Veil Accord
+- **Status:** OPEN.
+- **Known:** six realms are separate from the seven Origins; the Veil Accord is a proposed concealment/crossing framework.
+- **Recommendation:** define a realm-crossing matrix and a limited Veil Accord mandate. Avoid universal memory erasure as a default explanation for public incidents.
+- **Creator must decide:** crossing methods, permissions/keys, travel time, hazards, detection, communication, return conditions, Accord authorship, jurisdiction, enforcement, penalties, evidence containment, and failure conditions.
+
+### D-08 — Faction structures
+- **Status:** OPEN.
+- **Known:** Eclipse Order, Arcane Academy, Shadow Guild, Divine Watchers, Abyss Cult, and Black Seraphim are established faction concepts.
+- **Recommendation:** specify each faction's command, resources, jurisdiction, recruitment, intelligence, operational limits, internal divisions, allies/enemies, and relationship to the Veil Accord.
+- **Creator must decide:** leadership, membership, authority, ranks, internal schisms, and the Black Seraphim hierarchy. Existing proposed names/ranks must not be treated as approved by implication.
+
+### D-09 — Character arcs and Astaroth's plan
+- **Status:** OPEN.
+- **Known:** Akira's power progression must be earned; Amaya must have independent agency; Astaroth has an understandable grievance but destructive methods.
+- **Recommendation:** build separate character-state tracks for Akira, Amaya, Astaroth, and the supporting cast. For each milestone, record goal, belief, knowledge, relationship, capability, cost, and irreversible choice.
+- **Creator must decide:** Amaya's captivity/research/escape milestones, reunion timing, supporting-cast turning points, Astaroth's operational plan, faction escalation, and character outcomes.
+
+### D-10 — Ending and final-series endpoint
+- **Status:** PROPOSED / OPEN.
+- **Known:** a bittersweet emotional direction is recorded; one specific outcome proposal exists but is not locked.
+- **Recommendation:** approve the emotional thesis before choosing exact sacrifices or final mechanics. Ensure the ending resolves the central sibling relationship, Astaroth's conflict, the Seven Origins, NULL GENESIS, and the consequences for the realms.
+- **Creator must decide:** final character outcomes, what is lost or preserved, the status of the realms and power systems, and the final chapter only after the saga map is approved.
+- **Important:** Chapter 200 is not the ending by default.
+
+## 5. Blueprint work products required after creator decisions
+
+The following documents should be produced in dependency order:
+
+1. **Series Macro Blueprint** — seven saga summaries, central conflicts, character arcs, turning points, climax/aftermath, and links between sagas.
+2. **Saga Boundary Matrix** — approved chapter ranges and cross-saga transitions, including the 201+ continuation.
+3. **Master Chronology** — relative day-count, parallel character timelines, travel/recovery durations, and event dependencies.
+4. **Mystery and Payoff Ledger** — setup, clue, interpretation, reveal, payoff, responsible character, and latest safe reveal point.
+5. **Character Progression Matrix** — status and arc milestones for Akira, Amaya, Astaroth, and supporting cast.
+6. **Power and Ability Specification Set** — activation, scope, costs, limits, counters, failure states, and recovery.
+7. **World/Faction Operating Bible** — realm crossing, Veil Accord, faction operations, and artifact custody/activation rules.
+8. **Extended Roadmap 201+** — created only after the saga-level structure establishes which stories must continue beyond the initial tranche.
+
+## 6. Production and canon safeguards
+
+- No proposal in this report becomes canon without explicit creator approval.
+- Do not overwrite the existing 001–200 planning tranche; preserve it as a historical/versioned planning artifact as it evolves.
+- Do not draft later chapter scripts against unresolved mechanics that materially affect their outcomes.
+- Chapter 001 remains DRAFT until creator approval.
+- The 001–200 rows remain planning beats, not 200 approved production scripts.
+- Preserve the English master and separate Indonesian localization workflow.
+- Keep all seven Origin transformations distinct in identity; only SOLARIUS and TSUKUYOMI are planned in the first 200 chapters.
+- Akira's progression remains gradual and earned; Amaya remains an active character with her own choices.
+
+## 7. Phase 7 completion criteria
+
+PHASE 7's foundation is complete when:
+- the 200-chapter scope is explicitly recorded as an initial tranche;
+- the seven-saga architecture is preserved without fabricated ranges;
+- every unresolved creator decision has a status, evidence, recommendation, and approval requirement;
+- downstream blueprint deliverables are ordered by dependency;
+- repository handoff documents and navigation are synchronized.
+
+**This phase does not claim that all canon decisions are resolved.** Creator approvals are the next input required to lock story canon and produce the final detailed blueprint.
