@@ -91,3 +91,5 @@
 3. Treat PROPOSED and OPEN material as undecided unless superseded by a later recorded creator/delegated-authority decision.
 4. After an approved decision, update its source document, CHANGELOG.md, and CONTINUITY_LOG.md.
 5. Keep CURRENT_STATE.md and PROJECT_CONTEXT.md concise and current.
+
+- [Phase 10 Repository Continuity Audit — Batch 2](13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_2.md)
