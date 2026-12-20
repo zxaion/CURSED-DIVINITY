@@ -17,22 +17,22 @@ Before ordinary space, time, life, and death, there was a state called the Primo
 These are more than elemental gods. They are personifications or custodians of fundamental principles. Their exact ontology and relationship to the First Creator remain OPEN.
 
 ## The Celestial Fracture
-A primordial conflict, provisionally named the Celestial Fracture, divided celestial beings over limits imposed by creation. Astaroth became a central rebel figure. Exact events, sides, chronology, and judgment remain OPEN.
+The Celestial Fracture was a cascading crisis caused by a coalition of celestial authorities attempting to make the created architecture permanently immutable. Their attempt to bind every realm to one unchanging interpretation of the Origins collided with principles that depend on relation and change. Astaroth initially opposed the proposal, then pursued his own coercive solution. Multiple participants acted; Astaroth did not cause every consequence alone. See the Phase 9 cosmology dossier for the author-side model.
 
 ## Tsukuyomi and Lunar Bloodline
 Tsukuyomi is the Moon Origin, associated with souls, memory, lunar cycles, and balance. A rare human bloodline descended from Tsukuyomi is called the Pure Lunar Descendants. Amaya Kurogane is established as a genuine descendant of this line and one of its rare surviving heirs.
 
 Potential lunar abilities: lunar-energy manipulation, soul perception, memory restoration, gravity distortion, spiritual sealing, and lunar regeneration. Exact costs and stages require balancing.
 
-## NULL GENESIS / The Unwritten Law
-A proposed explanation says NULL GENESIS is connected to an unwritten principle capable of interacting with or rewriting laws established by the Origins. It is not an eighth Divine Origin. Its true origin remains OPEN; do not present this proposal as confirmed canon.
+## NULL GENESIS
+NULL GENESIS is Akira's bounded anomalous soul-expression, not an eighth Origin, not an Eidolon path, and not unrestricted law rewriting. It can perceive and, at later stages, briefly contest one local relation Akira genuinely understands. Its progression and limits are defined in `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
 
 ## Core mysteries
 - What does the First Creator want?
 - What are the Seven Origins?
 - Why was Astaroth cursed?
 - What is the true purpose of the Eternal Soul Stone?
-- Why does NULL GENESIS exist?
+- What event in Akira's personal history produced his NULL GENESIS anomaly?
 - What does Tsukuyomi know about Amaya's bloodline?
 
 
@@ -49,9 +49,7 @@ The Broken Moon is a consequence of the Celestial Fracture. The Celestial Fractu
 
 ## The power beyond the Seven Origins — Eternal Soul Stone
 
-**Creator-confirmed core (2026-12-20):** The Eternal Soul Stone can awaken or grant access to power outside the Seven Divine Origins, and it requires a specific offering to be used. This power is not an eighth Origin. The Stone's exact origin, mechanism, and offering remain open.
-
-**Proposed metaphysical model:** the Stone acts as a threshold/interface to an Unwritten Principle outside the seven-Origin architecture. This should be categorically distinct from Genesis and from Akira's NULL GENESIS until their relationship is explicitly decided. The Stone may permit bounded law-negation, unmaking of supernatural constructs, reconstitution from valid remnants, contradiction effects, or passage across otherwise closed boundaries. These are possible abilities, not confirmed powers; each requires strict scope, cost, counterplay, and failure conditions.
+**Creator-confirmed core (2026-12-20):** The Eternal Soul Stone accesses power outside the Seven Divine Origins and requires a specific offering. It is not an eighth Origin. Its canonical operating classes are Nullification, Unmaking, and Reconstitution, each bounded by target, cost, failure state, and counterplay. The Stone is an interface and regulator, not the source, owner, or prison of the Nameless Subject. Its author-side history and offering ledger are in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`.
 
 ## The Nameless Subject — Ketiadaan dan Kesempurnaan
 
@@ -63,4 +61,7 @@ The Broken Moon is a consequence of the Celestial Fracture. The Celestial Fractu
 ## The Nameless Subject — canon boundary (2026-12-20)
 
 The **Nameless Subject — Ketiadaan dan Kesempurnaan** is an extra-Origin metaphysical presence, not an eighth Divine Origin or conventional deity. Its defining paradox is Absence (the lack of distinctions) and Perfection (fixed completion). Existing beyond the Origins' classification does not make it automatically stronger than or victorious over them. Its origin, awareness, complete capabilities, and relationship to the First Creator remain OPEN. The authoritative definition and safeguards are in `02_MYTHOLOGY/nameless_subject.md`.
-\n\n## Phase 9 authority note\nThe detailed author-side definitions of the First Creator, Seven Origins, Celestial Fracture, Broken Moon, Moonveil Pendant, and NULL GENESIS are governed by `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`. Older exploratory wording in this file is superseded where it conflicts with that dossier.\n
+
+
+## Phase 9 authority note
+The detailed author-side definitions of the First Creator, Seven Origins, Celestial Fracture, Broken Moon, Moonveil Pendant, and NULL GENESIS are governed by `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`. Older exploratory wording in this file is superseded where it conflicts with that dossier.
