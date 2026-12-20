@@ -336,3 +336,14 @@ Last updated: 2026-12-21
 - [x] Added the Phase 10 Batch 1 audit report.
 - [ ] Continue full repository continuity audit: Saga I, character/faction files, proposed matrices, historical audit status, chronology, artifact custody, and links.
 - [ ] After the audit is clean, expand arc architecture for Chapters 201–700 and build the cross-saga continuity ledgers.
+
+
+## Phase 10 — Saga I and legacy planning-document continuity pass (2026-12-21)
+- [x] Corrected the Saga I outline's Chapter 007 Broken Moon visual to a cross-realm distortion, not a physically split Human Realm Moon.
+- [x] Corrected Chapter 013 pendant behavior: no voice, image, memory playback, or on-demand activation; the clue remains incomplete.
+- [x] Corrected Chapter 019: Amaya's phase-imprint is already preserved in the pendant before abduction; no new transfer is invented during capture.
+- [x] Removed the obsolete vessel language from Chapter 029 and the Saga I mystery ledger.
+- [x] Updated the Saga I outline's status and Chapter 030 completion condition under delegated creative authority.
+- [x] Added supersession/authority notes to proposed saga, lore, and character planning matrices; added a historical supersession note to the Phase 7 blueprint.
+- [x] Verified 58 Master Index Markdown links against the current repository tree; no missing targets were found.
+- [ ] Continue auditing supporting-cast, faction, chronology, visual, and production documents.
