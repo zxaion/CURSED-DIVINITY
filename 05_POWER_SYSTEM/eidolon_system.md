@@ -52,3 +52,18 @@ NULL GENESIS is not an ordinary Eidolon path and needs separate rules. Amaya's L
 
 ## Akira's Seven Origin Transformations — concept approved 2026-12-18
 Akira can access seven distinct transformations associated with the Seven Divine Origins: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. These are high-complexity combat states, not ordinary Eidolon paths and not simple costume changes. Their exact source, interaction with NULL GENESIS, activation conditions, duration, costs, counters, and whether forms can be combined or chained are OPEN and require a dedicated balance specification. Do not assume that Akira can freely use all seven from the beginning.
+
+
+## NULL GENESIS — separate anomalous soul-expression (Phase 9 canon)
+NULL GENESIS is not a seventh Eidolon path, not an Origin, and not an ordinary hybrid discipline. It is Akira's anomalous soul-expression: a rare capacity to perceive a local supernatural relation as a defined structure and, at later stages, briefly contest one narrow relation he genuinely understands.
+
+It does not grant general anti-magic, automatic adaptation, universal cancellation, or unrestricted law rewriting. Its progression is Dormant Irregularity → NULL SIGHT → NULL TRACE → NULL DOMAIN → GENESIS NULL. Each stage has distinct scope, cost, failure conditions, and counterplay.
+
+**System boundaries:**
+- Eidolon remains the body–mind–soul capacity used by ordinary supernatural practitioners.
+- NULL GENESIS may impose strain on Akira's Eidolon pathways, but is not powered by the Eternal Soul Stone.
+- It is categorically distinct from the Stone's Nullification, Unmaking, and Reconstitution expression classes.
+- It does not automatically unlock, fuel, combine with, or dominate Akira's seven Origin-associated transformations.
+- It is not proof that Akira is an eighth Origin, a direct vessel of Genesis, or a guaranteed counter to the Nameless Subject.
+
+See `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md` for the full author-side specification.
