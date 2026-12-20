@@ -271,3 +271,13 @@
 - Defined the distinction between the Subject's verified metaphysical model, Astaroth's assumptions, and faction interpretations.
 - Preserved the Eternal Soul Stone's confirmed awakening requirements and Amaya's Lunar Anchor role.
 - Left origin, awareness, complete capabilities, relationship to the First Creator, and final awakening consequences unresolved.
+
+
+## 2026-12-20 — Eternal Soul Stone power, ritual & awakening architecture
+- Added `07_ARTIFACTS/eternal_soul_stone_architecture.md` as the authoritative operating specification.
+- Established bounded expression classes: Nullification, Unmaking, and Reconstitution, with target limits, costs, counterplay, and failure states.
+- Distinguished ordinary activations from the mandatory Threefold Offering for Nameless Subject awakening.
+- Defined the complementary functions of Memory, True Name, and Soul Covenant and the consequences of distributed components.
+- Reconciled forced offerings with component validation and Soul Rebellion; neither automatic ritual success nor automatic invalidation is permitted.
+- Defined Amaya's Lunar Anchor threshold operations and five awakening states: Convergence, Inscription, Lunar Alignment, Threshold Opening, Manifestation/Collapse.
+- Preserved unresolved Stone history, ordinary offering catalogue, and final awakening outcome.
