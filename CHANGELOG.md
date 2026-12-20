@@ -313,3 +313,13 @@
 - Added 13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md.
 - Reframed NEXT_TASKS.md from creator-approval queues into active execution workstreams. Historical Phase 1–8 audit reports remain intact.
 - This commit records the mandate and plan; it does not claim all remaining creative and production work is complete.
+
+
+## 2026-12-20 — PHASE 9 integrated canon batch: cosmology, Broken Moon, pendant, NULL GENESIS
+- Added `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md` as the first integrated author-side canon dossier under delegated creative authority.
+- Defined the First Creator's foundational role and the interdependent functions of the Seven Origins while preserving the distinction between Origins, realms, and Eidolon paths.
+- Established the Celestial Fracture as a failed attempt to impose immutable cosmic definitions; the Broken Moon is its cross-realm Lunar Continuity wound, not a physically split astronomical Moon.
+- Defined the Moonveil Pendant as a limited lunar witness instrument and Amaya's deliberately incomplete phase-imprint clue; Chapter 001 remains a restrained passive glint only.
+- Defined NULL GENESIS as Akira's bounded anomaly with five progression states from Dormant Irregularity to the distant GENESIS NULL ceiling, each with costs, limits, failure states, and counterplay.
+- Preserved SOLARIUS (Ch. 70–100) and TSUKUYOMI (Ch. 150–200) targets and kept all other Origin transformations deferred beyond the initial 001–200 tranche.
+- Updated Master Index. Phase 9 remains active; saga boundaries, final Creator motive, Akira's anomaly origin, and several historical identities remain controlled mysteries.
