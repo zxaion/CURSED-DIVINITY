@@ -63,13 +63,13 @@ The audit checked the current source-of-truth documents and handoff references f
 
 ### 2.7 Roadmap and internal navigation — PASS
 - Updated the Chapter 001–200 roadmap's early NULL GENESIS milestones to use NULL SIGHT and NULL TRACE rather than superseded labels.
-- Checked relative Markdown links in nine changed source/index documents; no broken targets were found.
+- Checked relative Markdown links in ten changed source/index documents; no broken targets were found.
 - Rechecked all 57 Master Index Markdown links against the repository tree; no missing targets were found.
 
 ## 3. Audit boundary
-This is a focused lore and source-link audit, not a full review of every line in all 36+ repository documents. It does not certify the Saga I 30-chapter outline, every episode script, generated artwork, or the final seven-saga chapter allocation.
+This is a focused lore and source-link audit, not a full review of every line in all 62 repository Markdown documents. It does not certify the Saga I 30-chapter outline, every episode script, generated artwork, or the final seven-saga chapter allocation.
 
-Historical status entries in dated audit logs may retain statements that were OPEN at the time they were written. The current source-of-truth documents and the latest Current State take precedence.
+Historical status entries in dated audit logs may retain statements that were OPEN at the time they were written. Phase 8 now carries an explicit supersession note; proposed matrices and dependency maps also point to current Phase 9 sources. The current source-of-truth documents and the latest Current State take precedence.
 
 ## 4. Next work
 Phase 9 remains active. The next required workstream is the six-realm and Veil Accord architecture: realm identities, access and travel constraints, time/causality safeguards, secrecy governance, modern-world incident concealment, and faction jurisdiction. Phase 10 seven-saga master architecture begins after Phase 9 world rules and the remaining source audit are complete.
