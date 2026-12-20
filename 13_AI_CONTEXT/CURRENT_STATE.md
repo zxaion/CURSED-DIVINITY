@@ -43,3 +43,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 ## 2026-12-19 production language decision
 - Chapter 001 artwork and production lettering are English-only for the current production pass.
 - Indonesian localization is deferred to a separate edition after the English master is complete and approved.
+
+
+## 2026-12-20 visual direction decision
+- User approved two uploaded reference images as the primary art-style references for the entire SEVEN SAGA comic.
+- The visual bible now defines the comic-wide cinematic, richly colored, painterly anime-background rendering direction.
+- This approval concerns art style only; established character designs, costumes, story canon, and panel actions remain unchanged.
+- English remains the sole production language for the current master.
