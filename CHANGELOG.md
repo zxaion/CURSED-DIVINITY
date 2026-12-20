@@ -333,3 +333,12 @@
 - Added `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`: post-Fracture Quiet Assembly origin, Astaroth's later repurposing, ordinary offering categories, offering persistence, and Ledger Release.
 - Updated the Stone operating architecture, artifact overview, Master Index, Current State, and Next Tasks.
 - Preserved the unresolved identities of the Quiet Assembly, Astaroth's curse history, the final fate of the Stone, and the Nameless Subject's actual intention.
+
+
+## 2026-12-21 — PHASE 9 Batch 3: Astaroth's Closed-Gate Edict
+- Added `02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md` defining Astaroth's former office as Seraph of Divergence, discovery of the Immutable Concordance, coercive turn, contribution to the Celestial Fracture, and the Closed-Gate Edict.
+- Defined the Edict's celestial severance, realm-gate restriction, locality constraint, Cinder feedback, and Cinder Trace.
+- Defined Cinder Authority as the bounded remnant of Astaroth's former office; removed the unsupported Cursed Immortality claim.
+- Clarified why Astaroth needs the Eternal Soul Stone and Amaya's Lunar Anchor capability while preserving uncertainty about the Nameless Subject's response.
+- Updated Astaroth's character profile, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
+- Preserved the identities of the authorities who imposed the Edict, the full Immutable Concordance archive, and the Edict's possible removal as controlled mysteries.
