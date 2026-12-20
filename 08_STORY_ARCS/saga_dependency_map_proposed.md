@@ -95,7 +95,7 @@ A direct arrow does not mean the later saga must wait until every earlier myster
 5. The Lost Kingdom and/or Eternal Moon material tests those accounts against independent evidence.
 6. The eventual answer explains why the early clues mattered and clarifies the limits of the family's connection.
 
-**Open inputs:** exact cause of Broken Moon; pendant's physical/energetic mechanism; what Amaya knew before abduction; family history; what Tsukuyomi concealed.
+**Remaining open inputs after Phase 9:** exact historical dates and participants in the Celestial Fracture; the second presence interrupted in Amaya's phase-imprint; the Kurogane parents' fate and family history; what Tsukuyomi concealed; and whether the Broken Moon wound can be healed, transformed, or only lived with.
 
 **Failure to avoid:** making the pendant an unrestricted tracker, universal key, or convenient answer to unrelated mysteries.
 
