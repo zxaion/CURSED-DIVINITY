@@ -218,3 +218,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Selected Kael Veyron from the existing supporting-cast roster as the proposed character for the recurring Soul Covenant / Soul Rebellion case study.
 - Added `04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md` with a proposed prior Shadow Guild operation, independent objective, three staged encounters, relationship changes, costs, and continuity limits.
 - Replaced the unnamed Bound Witness placeholder in the case study with Kael. His expanded backstory, Covenant clause, exact operation, chapter placement, and final fate remain OPEN/PROPOSED.
+
+## 2026-12-20 — Shadow Guild faction development
+- Added `06_FACTIONS/shadow_guild_profile_proposed.md`, expanding the existing decentralized mercenary, information-broker, artifact-retrieval, and supernatural-operator network.
+- Proposed a rotating Convening Table, contract brokers, field cells, fragmented Archive Keepers, affiliate network, contract doctrine, operational specialties, internal ideological divisions, resource limits, and faction relationships.
+- Connected the proposed Astaroth infiltration risk to the Guild's compartmentalized structure without treating the whole Guild as his organization.
+- Connected Kael Veyron's proposed sealed-record history to a possible Guild operation while leaving his departure, the record's provenance, and the Guild's stance OPEN.
+- Updated the faction index, Master Index, and character relationship notes. All newly developed Guild details remain PROPOSED pending creator review.
