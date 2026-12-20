@@ -241,3 +241,12 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Established the current Ash Register inquiry alignment: Dain Orrel, Corven Hale, and Neris Quill form a working containment majority on this issue; Neris remains Black Ledger-aligned and this is tactical, not a permanent bloc pact.
 - Tessa and Iven remain MISSING — NOT CONFIRMED DEAD. Their location, condition, loyalties under pressure, and eventual outcomes remain open.
 - No new Eidolon path, Origin, universal technique, or Stone rule was introduced.
+
+
+## 2026-12-20 — The Ash Register Incident story arc canon lock
+- Added `08_STORY_ARCS/shadow_guild_ash_register_incident.md` as the canonical story-arc blueprint for the Shadow Guild's response to Operation Glass Reliquary.
+- Established five movements: renewed Claims discrepancy; Convening Table division; route inquiry into Tessa Ruun and Iven Marr; evidence-based confirmation of Veyr Salk's compromised broker channel; and a bounded confrontation around a prepared relay exploiting Kael's already-established conditional soul-signature trace.
+- The arc's limited outcome: Veyr's channel is formally recognized as a deliberate First Ledger Rule breach; Kael's report is recognized as credible; protected identities remain sealed; the Ash Register remains fragmented; the Guild's internal trust remains damaged.
+- No Guild-wide purge, official bounty against Kael, universal anti-Covenant capability, or defeat of Astaroth's network is established.
+- Tessa Ruun and Iven Marr remain MISSING — NOT CONFIRMED DEAD. Veyr's whereabouts, the full compromised-broker list, and a separate Covenant-severance mechanism remain open.
+- Exact saga/chapter placement remains unassigned pending the seven-saga boundary and roadmap reconciliation.
