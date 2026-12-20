@@ -281,3 +281,11 @@
 - Preserved Kael's conditional soul-signature trace and Soul Rebellion limitations; did not introduce a universal countermeasure or automatic Covenant severance.
 - Left saga/chapter placement open pending approved saga boundaries and roadmap reconciliation.
 - Updated Master Index and AI continuity handoffs.
+
+
+## 2026-12-20 — Black Seraphim faction and hierarchy (CANON)
+- Added `06_FACTIONS/black_seraphim.md` defining the cadre's purpose, command structure, six-member Inner Choir, operational layers, recruitment, resources, Stone responsibilities, and internal conflicts.
+- Established Vael Teryn, Seris Vhal, Odran Kair, Elyra Sorn, Malrec Thane, and Caelis Ruun as the current six senior office-holders.
+- Clarified that coerced offering participants are not automatically faction members and that no office can guarantee Stone validation or erase Soul Rebellion.
+- Updated Astaroth's profile to reflect the creator-approved objective and Black Seraphim command.
+- Updated faction directory, Master Index, Project Context, Current State, Next Tasks, and Continuity Log.
