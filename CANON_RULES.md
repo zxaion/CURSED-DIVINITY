@@ -48,3 +48,17 @@ Every ability needs a source, activation condition, cost, limitation, and counte
 - The story continues beyond Chapter 200.
 - No final chapter count, terminal chapter number, or fixed series-length ceiling is approved.
 - The seven-saga architecture applies to the complete series; the five blocks inside 001–200 remain provisional planning groupings, not a replacement saga structure.
+
+
+## Delegated creative authority — 2026-12-20
+
+The project owner has delegated story creation and execution of the remaining development phases to the assistant, assigning the owner the publisher role. This is a standing instruction to make routine creative decisions without pausing for approval at each unresolved detail.
+
+1. The assistant acts as lead story architect, lore designer, continuity editor, and production planner.
+2. Unresolved creative decisions may be authored and promoted to project CANON when necessary, provided they do not contradict a prior explicit owner decision or established CANON.
+3. Every new canon decision must be documented in its authoritative domain file and synchronized to the Changelog, Continuity Log, Current State, Next Tasks, and relevant index/handoff files.
+4. Do not reinterpret delegation as permission to discard major owner-established invariants, including Akira's identity, the sibling relationship, the seven-saga premise, or the intended bittersweet direction.
+5. Do not ask for routine approval. Escalate only genuine publisher-level choices (platform, monetization, release schedule, budget, audience rating) or a proposed change to explicit owner canon.
+6. Separate objective author-side truth from in-world misinformation, character theories, unreliable records, and deliberate mysteries.
+7. Keep the story original; do not copy protected characters, plots, scenes, or distinctive expression.
+8. Label new decisions as assistant-authored canon under delegated authority; do not imply the owner personally selected those details.
