@@ -23,6 +23,7 @@
 
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
+- [Character Arc Engineering Matrix (Proposed)](04_CHARACTERS/character_arc_engineering_proposed.md)
 - [Akira Kurogane — Main Protagonist](04_CHARACTERS/akira_kurogane.md)
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
 - [Astaroth](04_CHARACTERS/astaroth.md)
