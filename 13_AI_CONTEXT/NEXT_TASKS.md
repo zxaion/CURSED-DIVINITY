@@ -40,3 +40,6 @@
 - [ ] Create prompt templates tied to approved reference IDs.
 - [ ] Define panel QC rubric.
 - [ ] Set EN/ID typography and lettering rules.
+
+
+- [ ] Apply the newly approved comic-wide art direction to all upcoming Chapter 001 panels; review earlier panels for style mismatch before final episode assembly.
