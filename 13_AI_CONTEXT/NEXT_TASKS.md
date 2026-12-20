@@ -87,3 +87,15 @@ Last updated: 2026-12-20
 - [ ] Define Veil Accord governance, enforcement, cover-up procedures, and failure conditions.
 - [ ] Define faction leadership, jurisdiction, resources, internal divisions, and operational limits.
 - [ ] Create approved ability sheets for every plot-critical technique and relic.
+
+
+## PHASE 5 — Production readiness and episode QA
+- [x] Verify Chapter 001 panel sequence and image-prompt coverage.
+- [x] Verify 001–200 roadmap row coverage and sequence.
+- [x] Align episode-template and Chapter 001 localization QC wording with the separate-edition workflow.
+- [x] Record production-readiness gaps in `13_AI_CONTEXT/PHASE_5_PRODUCTION_READINESS_AUDIT.md`.
+- [ ] Creator review and approval of Chapter 001 script before final artwork generation.
+- [ ] Attach approved character and environment references to every production batch.
+- [ ] Generate and QC all Chapter 001 panel artwork; record accepted/rejected versions.
+- [ ] Create chapter continuity sheets for Chapters 001–030 before scripting the full batch.
+- [ ] Establish versioned prompt/reference IDs and final export/archive conventions.
