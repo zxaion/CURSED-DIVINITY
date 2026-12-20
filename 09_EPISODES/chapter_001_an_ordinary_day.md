@@ -65,49 +65,49 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Visual action:** One window is still dark while neighboring windows catch the sunlight.
 - **Text:** None.
 - **SFX:** City ambience softens.
-- **Image prompt:** Premium Korean manhwa exterior of a modest modern apartment building, camera visually descending toward one dark apartment window among sunlit windows, calm morning atmosphere, clean architectural details, soft blue and warm neutral palette, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration exterior of a modest modern apartment building, camera visually descending toward one dark apartment window among sunlit windows, calm morning atmosphere, clean architectural details, soft blue and warm neutral palette, no text.
 
 ### PANEL 03
 - **Shot / camera:** Interior wide shot from the bedroom doorway, eye level.
 - **Visual action:** Akira is asleep diagonally across his bed, blanket half on the floor. His phone alarm glows beside him.
 - **Text:** Phone UI may show simple alarm icon only; no readable generated text.
 - **SFX:** BEEP. BEEP. BEEP.
-- **Image prompt:** Premium Korean manhwa bedroom interior, Akira anchor asleep diagonally across a modest bed, blanket slipping to floor, smartphone vibrating on bedside table, lived-in but tidy small apartment bedroom, early morning light barely entering, comedic stillness, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration bedroom interior, Akira anchor asleep diagonally across a modest bed, blanket slipping to floor, smartphone vibrating on bedside table, lived-in but tidy small apartment bedroom, early morning light barely entering, comedic stillness, no text.
 
 ### PANEL 04
 - **Shot / camera:** Extreme close-up, low bedside angle.
 - **Visual action:** Akira's hand reaches blindly across the table, misses the phone, and knocks a pen to the floor.
 - **Text:** Akira (EN): “...Three more minutes.”  
 - **SFX:** TIK—CLATTER.
-- **Image prompt:** Premium Korean manhwa close-up of Akira's hand reaching sleepily across a bedside table and missing a vibrating phone, pen tipping off the edge, soft morning shadows, expressive hand acting, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira's hand reaching sleepily across a bedside table and missing a vibrating phone, pen tipping off the edge, soft morning shadows, expressive hand acting, no text.
 
 ### PANEL 05
 - **Shot / camera:** Close-up on phone and hand, slight top-down angle.
 - **Visual action:** Akira finally taps the alarm off without opening his eyes.
 - **Text:** None.
 - **SFX:** BEEP—click.
-- **Image prompt:** Premium Korean manhwa tight insert of a smartphone alarm being silenced by a sleepy hand, rumpled bedsheet and soft morning light, clean readable composition, no readable screen text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration tight insert of a smartphone alarm being silenced by a sleepy hand, rumpled bedsheet and soft morning light, clean readable composition, no readable screen text.
 
 ### PANEL 06
 - **Shot / camera:** Medium shot from foot of bed.
 - **Visual action:** Akira pulls the blanket over his head. Only his messy black hair remains visible.
 - **Text:** None.
 - **SFX:** FWUMP.
-- **Image prompt:** Premium Korean manhwa medium bedroom shot, Akira anchor hiding under blanket with only messy black hair visible, humorous quiet composition, pale morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium bedroom shot, Akira anchor hiding under blanket with only messy black hair visible, humorous quiet composition, pale morning light, no text.
 
 ### PANEL 07
 - **Shot / camera:** Doorway medium shot, slight low angle.
 - **Visual action:** Amaya stands at the open door, arms loosely folded, looking at the blanket-covered shape.
 - **Text:** Amaya (EN): “Akira. You have three minutes.”  
 - **SFX:** Door latch, soft.
-- **Image prompt:** Premium Korean manhwa medium shot from inside bedroom toward doorway, Amaya anchor standing with calm firm posture and one hand near the door, looking toward the bed, natural apartment hallway behind her, morning backlight, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium shot from inside bedroom toward doorway, Amaya anchor standing with calm firm posture and one hand near the door, looking toward the bed, natural apartment hallway behind her, morning backlight, no text.
 
 ### PANEL 08
 - **Shot / camera:** Close-up on Akira's face emerging from blanket, one eye barely open.
 - **Visual action:** His expression is flat, tired, faintly sarcastic.
 - **Text:** Akira (EN): “Until what?”  
 - **SFX:** Silence.
-- **Image prompt:** Premium Korean manhwa close-up of Akira anchor peeking from under blanket, one deep-black eye half-open, messy black fringe, deadpan sleepy expression, soft fabric framing his face, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor peeking from under blanket, one deep-black eye half-open, messy black fringe, deadpan sleepy expression, soft fabric framing his face, no text.
 
 ## Sequence B — Sibling routine / Development (Panels 09–18)
 
@@ -116,67 +116,67 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Visual action:** Amaya reaches for the curtain cord just outside the bedroom.
 - **Text:** Amaya (EN): “Until I open these.”  
 - **SFX:** None.
-- **Image prompt:** Premium Korean manhwa narrow vertical hallway-bedroom composition, Amaya anchor's hand reaching toward curtain cord, sunlight outlining her silhouette, anticipation before action, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration narrow vertical hallway-bedroom composition, Amaya anchor's hand reaching toward curtain cord, sunlight outlining her silhouette, anticipation before action, no text.
 
 ### PANEL 10
 - **Shot / camera:** Tall panel, backlit medium-wide.
 - **Visual action:** Curtains sweep open. A strong column of morning light floods the room and hits Akira's bed.
 - **Text:** None.
 - **SFX:** SHHK.
-- **Image prompt:** Premium Korean manhwa tall vertical panel, Amaya anchor pulling open bedroom curtains, bright morning sunlight flooding the modest room, dust motes in light, Akira's bed in foreground, cinematic contrast, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration tall vertical panel, Amaya anchor pulling open bedroom curtains, bright morning sunlight flooding the modest room, dust motes in light, Akira's bed in foreground, cinematic contrast, no text.
 
 ### PANEL 11
 - **Shot / camera:** Close-up, slightly overhead.
 - **Visual action:** Akira recoils and covers his face with a pillow.
 - **Text:** Akira (EN): “That's excessive.”  
 - **SFX:** POF.
-- **Image prompt:** Premium Korean manhwa close-up of Akira anchor shielding his face with pillow against sudden sunlight, dry comic reaction, soft detailed fabric, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor shielding his face with pillow against sudden sunlight, dry comic reaction, soft detailed fabric, no text.
 
 ### PANEL 12
 - **Shot / camera:** Medium two-shot at bedroom doorway.
 - **Visual action:** Amaya points toward the hallway; Akira sits up slowly, hair disheveled.
 - **Text:** Amaya (EN): “You promised to fix the kitchen light.”  
 - **Text 2:** Akira (EN): “I said I'd look at it.”  
-- **Image prompt:** Premium Korean manhwa medium two-shot, Amaya anchor standing firm at bedroom door, Akira anchor sitting on bed with messy hair and sleepy deadpan face, natural sibling dynamic, warm morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium two-shot, Amaya anchor standing firm at bedroom door, Akira anchor sitting on bed with messy hair and sleepy deadpan face, natural sibling dynamic, warm morning light, no text.
 
 ### PANEL 13
 - **Shot / camera:** Close-up on Amaya, eye level.
 - **Visual action:** She gives him a patient look that makes it clear she remembers the exact wording.
 - **Text:** Amaya (EN): “You looked at it yesterday.”  
-- **Image prompt:** Premium Korean manhwa close-up of Amaya anchor with a small knowing expression, calm eyes, subtle restrained smile, soft warm light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Amaya anchor with a small knowing expression, calm eyes, subtle restrained smile, soft warm light, no text.
 
 ### PANEL 14
 - **Shot / camera:** Close-up on Akira, slight low angle.
 - **Visual action:** Akira considers this, then looks away as if the distinction is legally significant.
 - **Text:** Akira (EN): “Then the inspection is complete.”  
-- **Image prompt:** Premium Korean manhwa close-up of Akira anchor looking aside with dry sarcastic expression, black fringe framing deep-black eyes, understated comedy, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor looking aside with dry sarcastic expression, black fringe framing deep-black eyes, understated comedy, no text.
 
 ### PANEL 15
 - **Shot / camera:** Medium-wide kitchen shot, eye level.
 - **Visual action:** Akira enters the small kitchen in his Standard Casual outfit. Amaya is preparing a simple breakfast. The ceiling light flickers.
 - **Text:** None.
 - **SFX:** TZZT.
-- **Image prompt:** Premium Korean manhwa modest apartment kitchen, Akira anchor in approved Standard Casual outfit entering frame, Amaya anchor preparing simple breakfast, ceiling light flickering, lived-in counters and morning sunlight, warm neutral palette, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration modest apartment kitchen, Akira anchor in approved Standard Casual outfit entering frame, Amaya anchor preparing simple breakfast, ceiling light flickering, lived-in counters and morning sunlight, warm neutral palette, no text.
 
 ### PANEL 16
 - **Shot / camera:** Insert close-up of ceiling light, slight upward angle.
 - **Visual action:** The bulb flickers twice. A loose connection is visible at the fixture, but no sparks or danger.
 - **Text:** None.
 - **SFX:** TZZT—TZZT.
-- **Image prompt:** Premium Korean manhwa close-up insert of a modest kitchen ceiling light flickering, simple fixture and visible loose fitting, illustrated domestic detail, no sparks, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up insert of a modest kitchen ceiling light flickering, simple fixture and visible loose fitting, illustrated domestic detail, no sparks, no text.
 
 ### PANEL 17
 - **Shot / camera:** Medium shot from counter height.
 - **Visual action:** Akira glances up, reaches for a chair, and checks the fixture. Amaya watches him while continuing breakfast.
 - **Text:** Amaya (EN): “Careful.”  
-- **Image prompt:** Premium Korean manhwa medium kitchen shot, Akira anchor carefully inspecting a ceiling light from a stable chair, Amaya anchor watching from counter, practical sibling familiarity, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium kitchen shot, Akira anchor carefully inspecting a ceiling light from a stable chair, Amaya anchor watching from counter, practical sibling familiarity, no text.
 
 ### PANEL 18
 - **Shot / camera:** Tight insert on Akira's hand and fixture.
 - **Visual action:** He adjusts the loose cover and checks the switch. The light steadies.
 - **Text:** Akira (EN): “It was loose.”  
 - **SFX:** CLICK.
-- **Image prompt:** Premium Korean manhwa detailed close-up of Akira's hand securing a simple ceiling light cover, practical careful movement, warm light becoming steady, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration detailed close-up of Akira's hand securing a simple ceiling light cover, practical careful movement, warm light becoming steady, no text.
 
 ## Sequence C — Breakfast / Character bond (Panels 19–29)
 
@@ -184,70 +184,70 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Wide kitchen table shot, eye level.
 - **Visual action:** They sit across from each other at a small table with a simple breakfast. Akira looks satisfied with the repair; Amaya looks unimpressed.
 - **Text:** Amaya (EN): “So you can finish a task.”  
-- **Image prompt:** Premium Korean manhwa wide two-shot at a small apartment breakfast table, Akira anchor and Amaya anchor seated opposite each other, simple home breakfast, relaxed everyday atmosphere, warm sunlight, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration wide two-shot at a small apartment breakfast table, Akira anchor and Amaya anchor seated opposite each other, simple home breakfast, relaxed everyday atmosphere, warm sunlight, no text.
 
 ### PANEL 20
 - **Shot / camera:** Close-up on Akira, three-quarter angle.
 - **Visual action:** He takes a bite, avoiding her eyes.
 - **Text:** Akira (EN): “When the task is interesting.”  
-- **Image prompt:** Premium Korean manhwa close-up of Akira anchor eating breakfast with a deadpan expression, gaze slightly averted, soft morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor eating breakfast with a deadpan expression, gaze slightly averted, soft morning light, no text.
 
 ### PANEL 21
 - **Shot / camera:** Close-up on Amaya's hand placing a small household bill or receipt on the table.
 - **Visual action:** The paper sits between them; do not show readable personal data or exact amounts.
 - **Text:** Amaya (EN): “And this is interesting?”  
-- **Image prompt:** Premium Korean manhwa insert of Amaya's hand placing a generic household bill or receipt on a small kitchen table beside breakfast, no legible numbers or personal information, warm light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration insert of Amaya's hand placing a generic household bill or receipt on a small kitchen table beside breakfast, no legible numbers or personal information, warm light, no text.
 
 ### PANEL 22
 - **Shot / camera:** Over-the-shoulder from Akira toward the bill.
 - **Visual action:** Akira studies the receipt, calculating mentally.
 - **Text:** Akira (EN): “The price went up again.”  
-- **Image prompt:** Premium Korean manhwa over-shoulder view of Akira anchor studying a generic household receipt, subtle focused eyes, kitchen table detail, no readable text or numbers.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration over-shoulder view of Akira anchor studying a generic household receipt, subtle focused eyes, kitchen table detail, no readable text or numbers.
 
 ### PANEL 23
 - **Shot / camera:** Close-up on Akira's fingers tapping the table beside the receipt.
 - **Visual action:** He calculates the difference with quiet concentration.
 - **Text:** Akira (EN): “We should switch brands.”  
-- **Image prompt:** Premium Korean manhwa close-up of Akira's fingers tapping thoughtfully beside a generic receipt, simple breakfast dishes nearby, small domestic detail, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira's fingers tapping thoughtfully beside a generic receipt, simple breakfast dishes nearby, small domestic detail, no text.
 
 ### PANEL 24
 - **Shot / camera:** Medium shot on Amaya.
 - **Visual action:** Amaya slides an extra portion of food toward him without making a show of it.
 - **Text:** Amaya (EN): “Eat first. Save the economy later.”  
-- **Image prompt:** Premium Korean manhwa medium shot of Amaya anchor casually sliding an extra breakfast portion across the table toward Akira, affectionate but matter-of-fact expression, warm home light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium shot of Amaya anchor casually sliding an extra breakfast portion across the table toward Akira, affectionate but matter-of-fact expression, warm home light, no text.
 
 ### PANEL 25
 - **Shot / camera:** Close-up on Akira's face and plate.
 - **Visual action:** He notices the extra food, pauses, then quietly accepts it.
 - **Text:** Akira (EN): “I wasn't complaining.”  
-- **Image prompt:** Premium Korean manhwa close-up of Akira anchor noticing an extra serving, restrained grateful expression quickly hidden behind a neutral face, breakfast plate foreground, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor noticing an extra serving, restrained grateful expression quickly hidden behind a neutral face, breakfast plate foreground, no text.
 
 ### PANEL 26
 - **Shot / camera:** Two-shot, slight high angle.
 - **Visual action:** Amaya gives him a look; Akira keeps eating as though nothing happened.
 - **Text:** Amaya (EN): “You were calculating out loud.”  
 - **Text 2:** Akira (EN): “Efficient use of time.”  
-- **Image prompt:** Premium Korean manhwa two-shot at breakfast, Amaya anchor amused and Akira anchor pretending to focus on his food, natural sibling chemistry, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration two-shot at breakfast, Amaya anchor amused and Akira anchor pretending to focus on his food, natural sibling chemistry, no text.
 
 ### PANEL 27
 - **Shot / camera:** Medium shot, side angle toward the apartment entrance.
 - **Visual action:** Akira puts on his bag and checks that he has his phone. Amaya tidies the table.
 - **Text:** Amaya (EN): “Don't forget your keys.”  
-- **Image prompt:** Premium Korean manhwa medium side view in apartment entryway, Akira anchor wearing approved Standard Casual outfit and shoulder bag, checking phone, Amaya anchor behind him tidying breakfast, domestic morning atmosphere, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium side view in apartment entryway, Akira anchor wearing approved Standard Casual outfit and shoulder bag, checking phone, Amaya anchor behind him tidying breakfast, domestic morning atmosphere, no text.
 
 ### PANEL 28
 - **Shot / camera:** Insert close-up of Akira's hand holding keys.
 - **Visual action:** He lifts the keys into view with a small, confident gesture.
 - **Text:** Akira (EN): “Already accounted for.”  
 - **SFX:** JINGLE.
-- **Image prompt:** Premium Korean manhwa close-up insert of Akira's hand holding a simple keyring, sleeve of black-white-blue jacket visible, clean composition, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up insert of Akira's hand holding a simple keyring, sleeve of black-white-blue jacket visible, clean composition, no text.
 
 ### PANEL 29
 - **Shot / camera:** Medium two-shot at the open apartment door.
 - **Visual action:** Akira steps out. Amaya remains in the doorway, watching him leave with a soft, familiar expression.
 - **Text:** Amaya (EN): “Have a good day.”  
 - **Text 2:** Akira (EN): “Try not to miss me.”  
-- **Image prompt:** Premium Korean manhwa medium two-shot at modest apartment doorway, Akira anchor stepping into hallway, Amaya anchor standing in doorway with subtle affectionate expression, natural morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium two-shot at modest apartment doorway, Akira anchor stepping into hallway, Amaya anchor standing in doorway with subtle affectionate expression, natural morning light, no text.
 
 ## Sequence D — The watcher / Mystery intrusion (Panels 30–38)
 
@@ -255,58 +255,58 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Exterior wide shot from across the street, eye level.
 - **Visual action:** Akira exits the apartment building and joins the morning foot traffic.
 - **Text:** Narration (EN): “The city kept moving.”  
-- **Image prompt:** Premium Korean manhwa wide street-level view of Akira anchor leaving a modest apartment building and joining ordinary commuters, contemporary urban neighborhood, bright morning, cinematic depth, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration wide street-level view of Akira anchor leaving a modest apartment building and joining ordinary commuters, contemporary urban neighborhood, bright morning, cinematic depth, no text.
 
 ### PANEL 31
 - **Shot / camera:** Long-lens view from across the road, foreground partially obscured by passing pedestrians.
 - **Visual action:** A distant, indistinct stranger stands near a wall, facing the apartment building. Keep face hidden by distance, shadow, or framing.
 - **Text:** None.
 - **SFX:** City ambience.
-- **Image prompt:** Premium Korean manhwa long-lens street view through passing pedestrians, an anonymous distant stranger standing still near a wall and looking toward the apartment building, face completely unidentifiable, natural urban morning, subtle unease, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration long-lens street view through passing pedestrians, an anonymous distant stranger standing still near a wall and looking toward the apartment building, face completely unidentifiable, natural urban morning, subtle unease, no text.
 
 ### PANEL 32
 - **Shot / camera:** Close-up on Akira's eye, three-quarter profile.
 - **Visual action:** Akira's gaze shifts slightly toward the opposite side of the street. He has noticed something without knowing what.
 - **Text:** None.
-- **Image prompt:** Premium Korean manhwa extreme close-up of Akira anchor's deep-black eye and partial face in three-quarter profile, subtle shift in gaze, black fringe, city reflections in eye, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration extreme close-up of Akira anchor's deep-black eye and partial face in three-quarter profile, subtle shift in gaze, black fringe, city reflections in eye, no text.
 
 ### PANEL 33
 - **Shot / camera:** Akira POV, medium-long shot across street.
 - **Visual action:** The stranger is partly blocked by a bus passing through frame.
 - **Text:** None.
 - **SFX:** BUS HISS.
-- **Image prompt:** Premium Korean manhwa point-of-view across a busy street as a city bus passes and briefly blocks a distant indistinct person near a wall, natural daylight, layered urban composition, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration point-of-view across a busy street as a city bus passes and briefly blocks a distant indistinct person near a wall, natural daylight, layered urban composition, no text.
 
 ### PANEL 34
 - **Shot / camera:** Same axis as Panel 33, slightly wider.
 - **Visual action:** The bus clears. The stranger is gone. The space where they stood is empty.
 - **Text:** Akira (EN): “...Huh.”  
-- **Image prompt:** Premium Korean manhwa street view after a bus has passed, empty patch of sidewalk where an indistinct stranger had been standing, Akira's point of view, quiet subtle mystery, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration street view after a bus has passed, empty patch of sidewalk where an indistinct stranger had been standing, Akira's point of view, quiet subtle mystery, no text.
 
 ### PANEL 35
 - **Shot / camera:** Medium close-up, eye level.
 - **Visual action:** Akira looks for one more beat, then shrugs and continues walking.
 - **Text:** Akira (EN): “Probably nothing.”  
-- **Image prompt:** Premium Korean manhwa medium close-up of Akira anchor glancing across the road, then turning away with restrained skepticism, morning street bokeh behind him, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium close-up of Akira anchor glancing across the road, then turning away with restrained skepticism, morning street bokeh behind him, no text.
 
 ### PANEL 36
 - **Shot / camera:** Wide horizontal-feeling vertical panel, street depth.
 - **Visual action:** Akira merges into the crowd and becomes one ordinary figure among many.
 - **Text:** None.
-- **Image prompt:** Premium Korean manhwa vertical city composition with commuters moving in different directions, Akira anchor identifiable by black-white-blue jacket among the crowd, ordinary life continuing, soft daylight, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration vertical city composition with commuters moving in different directions, Akira anchor identifiable by black-white-blue jacket among the crowd, ordinary life continuing, soft daylight, no text.
 
 ### PANEL 37
 - **Shot / camera:** Cut to apartment interior, static medium-wide.
 - **Visual action:** Amaya closes the apartment door. The room falls quiet after Akira leaves.
 - **Text:** None.
 - **SFX:** CLICK.
-- **Image prompt:** Premium Korean manhwa static medium-wide view of Amaya anchor closing the modest apartment door from inside, quiet hallway and soft domestic light, contemplative pause, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration static medium-wide view of Amaya anchor closing the modest apartment door from inside, quiet hallway and soft domestic light, contemplative pause, no text.
 
 ### PANEL 38
 - **Shot / camera:** Close-up on Amaya, profile.
 - **Visual action:** Her expression changes from ordinary warmth to a brief, guarded seriousness. She listens toward the closed door.
 - **Text:** None.
-- **Image prompt:** Premium Korean manhwa profile close-up of Amaya anchor, her warm expression fading into guarded concern, subtle tension in eyes, quiet apartment background, soft cool shadow, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration profile close-up of Amaya anchor, her warm expression fading into guarded concern, subtle tension in eyes, quiet apartment background, soft cool shadow, no text.
 
 ## Sequence E — Evening / Closing hook (Panels 39–50)
 
@@ -314,75 +314,75 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Shot / camera:** Tall exterior establishing shot, late afternoon transitioning to evening.
 - **Visual action:** The same apartment building under a blue-grey evening sky. Windows begin to glow.
 - **Text:** Narration (EN): “By evening, everything looked normal again.”  
-- **Image prompt:** Premium Korean manhwa tall vertical exterior of the same modest apartment building at blue-grey dusk, scattered warm windows lighting up, calm neighborhood, cinematic evening atmosphere, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration tall vertical exterior of the same modest apartment building at blue-grey dusk, scattered warm windows lighting up, calm neighborhood, cinematic evening atmosphere, no text.
 
 ### PANEL 40
 - **Shot / camera:** Interior medium shot, kitchen.
 - **Visual action:** Akira returns home, loosening his bag strap. Amaya is in the kitchen.
 - **Text:** Akira (EN): “I'm back.”  
-- **Image prompt:** Premium Korean manhwa medium shot inside modest apartment kitchen at evening, Akira anchor entering in the same Standard Casual outfit, bag over shoulder, Amaya anchor visible in background, warm practical lighting, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium shot inside modest apartment kitchen at evening, Akira anchor entering in the same Standard Casual outfit, bag over shoulder, Amaya anchor visible in background, warm practical lighting, no text.
 
 ### PANEL 41
 - **Shot / camera:** Medium close-up on Amaya.
 - **Visual action:** She answers without turning fully, keeping her tone casual.
 - **Text:** Amaya (EN): “There's food on the table.”  
-- **Image prompt:** Premium Korean manhwa medium close-up of Amaya anchor in kitchen at evening, glancing toward Akira with a calm familiar expression, warm light and domestic background, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium close-up of Amaya anchor in kitchen at evening, glancing toward Akira with a calm familiar expression, warm light and domestic background, no text.
 
 ### PANEL 42
 - **Shot / camera:** Insert of dinner on the table, then Akira's hand entering frame.
 - **Visual action:** Akira sets his bag down near the chair and reaches for the plate.
 - **Text:** Akira (EN): “You didn't have to wait.”  
-- **Image prompt:** Premium Korean manhwa close insert of a simple home-cooked dinner on a small table, Akira's jacket sleeve and hand entering frame to set down a bag and reach for a plate, warm evening light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close insert of a simple home-cooked dinner on a small table, Akira's jacket sleeve and hand entering frame to set down a bag and reach for a plate, warm evening light, no text.
 
 ### PANEL 43
 - **Shot / camera:** Two-shot at table, eye level.
 - **Visual action:** They eat quietly for a moment. The silence is comfortable, not strained.
 - **Text:** None.
 - **SFX:** Soft cutlery sounds.
-- **Image prompt:** Premium Korean manhwa quiet two-shot of Akira anchor and Amaya anchor eating dinner across a small table, comfortable silence, warm low evening light, intimate everyday atmosphere, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration quiet two-shot of Akira anchor and Amaya anchor eating dinner across a small table, comfortable silence, warm low evening light, intimate everyday atmosphere, no text.
 
 ### PANEL 44
 - **Shot / camera:** Close-up on Amaya, slight three-quarter angle.
 - **Visual action:** She looks at Akira more carefully than before, as if deciding whether to ask something.
 - **Text:** Amaya (EN): “Have you noticed anything strange lately?”  
-- **Image prompt:** Premium Korean manhwa close-up of Amaya anchor studying Akira with a careful, serious expression, warm light fading into cool shadow, intimate dinner background, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Amaya anchor studying Akira with a careful, serious expression, warm light fading into cool shadow, intimate dinner background, no text.
 
 ### PANEL 45
 - **Shot / camera:** Close-up on Akira, three-quarter angle.
 - **Visual action:** He pauses with his chopsticks or fork halfway to his mouth. His eyes lift toward her.
 - **Text:** Akira (EN): “Define strange.”  
-- **Image prompt:** Premium Korean manhwa close-up of Akira anchor pausing mid-meal and looking up, observant deep-black eyes, understated curiosity, soft cinematic lighting, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor pausing mid-meal and looking up, observant deep-black eyes, understated curiosity, soft cinematic lighting, no text.
 
 ### PANEL 46
 - **Shot / camera:** Medium two-shot, slight high angle.
 - **Visual action:** Amaya considers her words. Akira waits, expression neutral but attentive.
 - **Text:** Amaya (EN): “Around the building. On your way home. Anywhere.”  
-- **Image prompt:** Premium Korean manhwa medium two-shot at dinner, Amaya anchor choosing her words while Akira anchor listens, quiet tension beneath ordinary domestic setting, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium two-shot at dinner, Amaya anchor choosing her words while Akira anchor listens, quiet tension beneath ordinary domestic setting, no text.
 
 ### PANEL 47
 - **Shot / camera:** Close-up on Akira, eye level.
 - **Visual action:** He gives a small shrug, trying to turn the question into a joke.
 - **Text:** Akira (EN): “Only the usual. Bad traffic. Worse prices.”  
-- **Image prompt:** Premium Korean manhwa close-up of Akira anchor giving a small shrug and dry half-smirk, deep-black eyes, warm kitchen light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor giving a small shrug and dry half-smirk, deep-black eyes, warm kitchen light, no text.
 
 ### PANEL 48
 - **Shot / camera:** Close-up on Amaya's face, held beat.
 - **Visual action:** She does not laugh. Her eyes remain on him for a fraction too long, then she looks down.
 - **Text:** None.
-- **Image prompt:** Premium Korean manhwa close-up of Amaya anchor not quite smiling, concern held behind composed eyes, gaze lowering slightly, quiet emotional subtext, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Amaya anchor not quite smiling, concern held behind composed eyes, gaze lowering slightly, quiet emotional subtext, no text.
 
 ### PANEL 49
 - **Shot / camera:** Bedroom doorway / corridor, medium-long shot from behind Akira.
 - **Visual action:** Later that night, Akira walks into his room. The apartment is dim and quiet. Amaya remains alone in the living area.
 - **Text:** Narration (EN): “Some questions were easier to leave unanswered.”  
-- **Image prompt:** Premium Korean manhwa medium-long view down a dim apartment corridor at night, Akira anchor seen from behind walking into his bedroom, Amaya anchor a distant quiet silhouette in the living area, restrained blue-grey shadows and warm practical light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration medium-long view down a dim apartment corridor at night, Akira anchor seen from behind walking into his bedroom, Amaya anchor a distant quiet silhouette in the living area, restrained blue-grey shadows and warm practical light, no text.
 
 ### PANEL 50
 - **Shot / camera:** Final tall close-up, slow visual reveal from drawer to object.
 - **Visual action:** Amaya opens a drawer and lifts a small old pendant wrapped in dark cloth. The pendant catches a brief, cold silver glint. Do not show readable symbols or explain its design. End on the reflected light, not on a supernatural burst.
 - **Text:** None.
 - **SFX:** A faint, almost inaudible TINK.
-- **Image prompt:** Premium Korean manhwa final vertical close-up of Amaya's hands carefully opening a modest drawer and lifting a small old pendant wrapped in dark cloth, the pendant surface catching one brief cold silver glint, mysterious but restrained, intimate apartment night lighting, no visible magical blast, no readable symbols, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration final vertical close-up of Amaya's hands carefully opening a modest drawer and lifting a small old pendant wrapped in dark cloth, the pendant surface catching one brief cold silver glint, mysterious but restrained, intimate apartment night lighting, no visible magical blast, no readable symbols, no text.
 
 ---
 
