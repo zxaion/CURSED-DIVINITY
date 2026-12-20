@@ -190,3 +190,17 @@ This phase establishes the following repository rules:
 **Creator-approved canon:** The Broken Moon is a consequence of the Celestial Fracture. The Celestial Fracture is the cause; the Broken Moon is its outcome. They are distinct in a cause-and-effect relationship, not the same event and not unrelated events.
 
 This decision resolves the high-level causal relation only. The exact mechanism, interval, participants, physical/cosmological meaning, scale, duration, and links to Amaya's clue/pendant/Eternal Soul Stone remain OPEN. Update the P0 queue accordingly: the causal identity question is resolved; the remaining Broken Moon mechanism and clue package is still outstanding.
+
+## Decision update — Eternal Soul Stone and Astaroth (2026-12-20)
+
+**Creator-confirmed canon:**
+- The Eternal Soul Stone awakens or grants access to power outside the Seven Divine Origins.
+- Use of the Stone requires a specific offering.
+- This extra-Origin power is not an eighth Divine Origin.
+- Astaroth intends to rebuild the entire world's order according to his own will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
+
+**Proposed expansion, not canon:** the Stone as a threshold/interface to an Unwritten Principle; bounded law-negation, unmaking, reconstitution, contradiction, and boundary-passage effects; a Threefold Offering model; and the Nameless Subject as a paradox of Absence and Perfection. Astaroth's staged ritual strategy is also proposed.
+
+**Still OPEN:** exact offering and consent conditions; Stone origin, activation, costs, limits, counters, and failure states; Amaya's precise role; the Subject's ontology, agency, and actual capabilities; and the gap between Astaroth's expectation and objective truth. See 07_ARTIFACTS/eternal_soul_stone.md.
+
+The previous Phase 8 P0 package “Eternal Soul Stone” is partially resolved: core purpose, offering requirement, extra-Origin classification, and Astaroth's high-level objective are confirmed. Detailed operating specifications remain creator-dependent.
