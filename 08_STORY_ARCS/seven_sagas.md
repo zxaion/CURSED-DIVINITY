@@ -2,27 +2,25 @@
 
 **Main canon target:** 700 numbered chapters, 001–700. Development chapters and movie/animation adaptation material are excluded from this count.
 
-The following ranges are the working master allocation, detailed in `700_chapter_master_series_architecture.md`.
-
 ## I — The Awakening (001–060)
 Introduce Akira, Amaya, ordinary life, Broken Moon incident, abduction, Eclipse Order, and first perception of Eidolon. Develop Akira from an inexperienced protector into a committed seeker. Amaya's parallel thread must show independent decisions and resistance.
 
-## II — Arcane Academy (061–200)
-Training, Lucien, Reina, rivals, instructors, combat disciplines, school politics, field missions, and infiltration. SOLARIUS remains in the 070–100 target window; TSUKUYOMI remains in the 150–200 target window. Academy knowledge must prove useful but incomplete.
+## II — Arcane Academy (061–100)
+Training, Lucien, Reina, rivals, instructors, combat disciplines, school politics, field missions, and infiltration. SOLARIUS first awakens in the 070–100 target window (currently Chapter 088). Academy knowledge must prove useful but incomplete.
 
-## III — The Lost Kingdom (201–300)
-Adventure beyond the city; ancient clans, ruins, regional cultures, artifacts, and suppressed history. Records are partial and contested; discoveries must alter choices and relationships.
+## III — The Lost Kingdom (101–200)
+Ancient clans, ruins, regional cultures, suppressed history, and artifact clues (101–145), followed by the Lunar Legacy arc (146–200): Amaya's independent captivity thread, Tsukuyomi records, Stone research, and TSUKUYOMI's first awakening target at Chapter 180. The Lunar Legacy is an arc within Saga III, not Saga VI.
 
-## IV — Abyssal Descent (301–390)
-Survival, moral compromise, identity costs, and the origin/history of cursed entities. Astaroth becomes more understandable through evidence, but his destructive choices remain his responsibility.
+## IV — Abyssal Descent (201–300)
+Survival, moral compromise, identity costs, and the history of cursed entities. Astaroth becomes more understandable through evidence, but his destructive choices remain his responsibility.
 
-## V — The Divine War (391–500)
-Veil Accord breaks; factions split; humanity confronts the supernatural; divine and fallen forces clash. The conflict must have traceable causes and civilian, political, and institutional consequences.
+## V — The Divine War (301–420)
+Veil Accord fractures; factions split; humanity confronts the supernatural; divine and fallen forces clash. The conflict must have traceable causes and civilian, political, and institutional consequences.
 
-## VI — The Eternal Moon (501–600)
-Journey to the Divine Realm; explore Tsukuyomi's legacy; develop Amaya's agency and power; confront the Stone's truth and the consequences of the siblings' separation.
+## VI — The Eternal Moon (421–560)
+Journey into the Divine Realm; explore Tsukuyomi's legacy at its deeper scale; develop Amaya's agency and power; confront the Stone's truth and the consequences of the siblings' separation.
 
-## VII — The Last Creation (601–700)
+## VII — The Last Creation (561–700)
 Resolve the creator mystery, Astaroth's endgame, freedom-versus-control conflict, and NULL GENESIS costs. Ending direction remains emotional and bittersweet; exact fates must be earned by the story.
 
 ## Main canon versus adaptation material
