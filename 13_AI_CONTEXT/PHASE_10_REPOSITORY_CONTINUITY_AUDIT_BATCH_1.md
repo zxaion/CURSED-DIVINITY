@@ -88,6 +88,12 @@ Total: 700 chapters. The 146–200 material is renamed **The Lunar Legacy**, an 
 
 **Disposition:** No script change required in this batch. Chapter 001 remains DRAFT awaiting publisher review and production QA.
 
+### F10-09 — Character Index retained superseded Astaroth and Black Seraphim descriptions
+**Severity:** High  
+**Finding:** The Character Index still described Astaroth as seeking revenge and intending to destroy creation, and still labeled the Black Seraphim hierarchy as proposed with an outdated list of members. This contradicted the current Astaroth objective and the CANON six-member Inner Choir dossier.
+
+**Disposition:** Corrected. The index now states Astaroth's actual objective (awaken the Nameless Subject and rebuild the world's order according to his will) and lists the current Inner Choir. Earlier names such as Belial, Vesper, and Nyxara are not automatically assigned to the Inner Choir.
+
 ## Scope limitations and remaining audit work
 
 This batch did not certify every character, faction, timeline, visual, and episode file. The following checks remain active:
