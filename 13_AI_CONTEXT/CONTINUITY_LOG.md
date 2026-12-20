@@ -113,3 +113,12 @@
 - Added proposed mystery dossiers and evidence/reveal ladders for the Broken Moon, pendant, Kurogane history, First Creator, Seven Origins, NULL GENESIS, Amaya's Lunar Authority, Eternal Soul Stone, Astaroth, realms/Veil Accord, factions, and Miko.
 - Added taxonomy and collision safeguards so six Eidolon paths, seven Origins, six realms, and exceptional powers/artifacts are not conflated.
 - Added creator approval gates and a reusable evidence ledger schema. All answers remain OPEN/PROPOSED; no final lore or chapter placement was approved.
+
+
+## 2026-12-20 — PHASE 8 Canon Resolution & Story Architecture Integration
+- Established the canon source-of-truth hierarchy and status-inheritance rules in `CANON_RULES.md`.
+- Recorded an integrated status register separating established premise/owner-approved direction from PROPOSED, OPEN, and DRAFT material.
+- Flagged dependencies across cosmology, NULL GENESIS, Origin transformations, Lunar Authority, Eternal Soul Stone, six realms, Veil Accord, factions, chronology, and saga boundaries.
+- Confirmed working ages/heights, episode estimates, and the proposed ending are not locked unless explicitly approved.
+- Reaffirmed that Chapters 001–200 are the initial tranche only and the story continues beyond Chapter 200.
+- No new lore mechanics, character outcomes, saga ranges, or ending decisions were promoted to canon.
