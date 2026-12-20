@@ -15,8 +15,10 @@ Astaroth was once the Seraph of Divergence, an office that protected legitimate 
 “A world that never gave its children a choice does not deserve to exist.”
 Draft thematic expression, not necessarily final dialogue.
 
-## Proposed powers
-Fallen Divine Authority; Corrupted Light; Soul Corruption; Celestial Destruction; Abyssal Dominion; Cursed Immortality; Fallen Eden (proposed domain/ultimate technique destabilizing local laws).
+## Power framework
+**CANON:** Cinder Authority — the bounded, damaged remainder of Astaroth's former celestial office, restricted by the Closed-Gate Edict. Major exertion creates Cinder feedback and a detectable Cinder Trace. It is not a new Origin or Eidolon path.
+
+**PROPOSED techniques:** Corrupted Light, Soul Corruption, Celestial Destruction, Abyssal Dominion, and Fallen Eden (a bounded domain technique). These techniques must obey the Edict's locality constraint and require individual costs, counters, and failure states. Astaroth is not inherently immortal or invulnerable.
 
 ## Character requirements
 Astaroth is intelligent and strategically patient. His goal, means, and grievance are distinct. Use his presence sparingly enough to preserve menace. He has internal disagreements with followers. His ideology may be explored, but mass destruction is not morally equivalent to freedom.
