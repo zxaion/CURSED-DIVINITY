@@ -3,7 +3,7 @@
 **Date:** 2026-12-20  
 **Branch:** `main`  
 **Status:** PROPOSED structural planning document — creator review required.  
-**Scope:** Dependency logic across all seven sagas, including the initial Chapters 001–200 tranche and continuation beyond Chapter 200. This document assigns no final chapter ranges and approves no new canon.
+**Scope:** Dependency logic across all seven sagas, including the 001–200 tranche and continuation through Chapter 700. This remains a proposed planning instrument and is subordinate to the current 700-Chapter Master Series Architecture.
 
 ## 1. Purpose and operating rules
 
@@ -143,6 +143,8 @@ A direct arrow does not mean the later saga must wait until every earlier myster
 
 ### 5.5 Eternal Soul Stone → original purpose → intended misuse → final dilemma
 
+**Authority update (2026-12-21):** The Stone's history, Threefold Offering, Amaya's Lunar Anchor role, and operating constraints are defined by current canon source files. This matrix's earlier vessel-condition question is superseded; do not reintroduce an Akira vessel requirement.
+
 **Proposed chain**
 1. Early references establish that multiple groups want or fear the Stone.
 2. The Lost Kingdom provides provenance and competing interpretations.
@@ -150,7 +152,7 @@ A direct arrow does not mean the later saga must wait until every earlier myster
 4. Eternal Moon distinguishes the artifact's original function from Astaroth's intended use.
 5. The final saga uses only capabilities and costs established before the climax.
 
-**Open inputs:** origin; original purpose; activation conditions; Amaya's role; whether any vessel condition exists; costs; interruption/failure behavior; what Astaroth knows versus assumes.
+**Open inputs:** origin; original purpose; activation conditions; Amaya's role; costs; interruption/failure behavior; what Astaroth knows versus assumes. Current canon does not establish a required Akira or multi-Origin vessel.
 
 **Failure to avoid:** introducing a new activation requirement in the final conflict or changing the Stone's capabilities without earlier evidence.
 
@@ -223,7 +225,7 @@ Reject or revise a proposed beat if it:
 
 ## 10. Creator review checklist
 
-- [ ] Confirm or revise the seven saga order and dramatic functions.
+- [x] Seven-saga order and working chapter allocation are recorded in 08_STORY_ARCS/700_chapter_master_series_architecture.md; this proposed map must align its dependency rows to those ranges.
 - [ ] Confirm whether the proposed causal chain matches the intended story.
 - [ ] Approve/revise the dependency links among Sagas III–VII.
 - [ ] Decide the Broken Moon / pendant / family clue mechanism.
@@ -234,4 +236,4 @@ Reject or revise a proposed beat if it:
 - [ ] Define the minimum realm/Veil/faction rules required before outlining Sagas IV and V.
 - [ ] Approve how the 146–200 material is reconciled before the 201+ bridge is outlined.
 
-**Disposition:** This dependency map is a proposed planning instrument. It is not a canon lock, chapter schedule, final saga-boundary map, or series endpoint. All seven sagas remain part of the complete-series architecture; Chapters 001–200 remain only the initial planning tranche.
+**Disposition:** This dependency map remains a proposed planning instrument, not a canon lock. Its former statement that no saga chapter ranges were assigned is superseded. Current working ranges: I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700. Its former open question about a multi-Origin vessel is superseded: no required Akira vessel condition exists in current Stone canon. See 13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_1.md.
