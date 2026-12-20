@@ -119,3 +119,10 @@
 - Verified all existing Master Index relative links and added navigation to the Phase 2–6 audit reports.
 - Recorded the final audit boundary, outstanding creator decisions, and production blockers.
 - Confirmed the audit does not approve proposed lore, the Saga I outline, Chapter 001, or generated artwork.
+
+
+## 2026-12-20 — PHASE 7 canon decision and story blueprint foundation
+- Added a structured decision register and story-blueprint dependency plan without silently promoting proposals to canon.
+- Clarified that Chapters 001–200 are the initial planning tranche, not the complete comic or series endpoint; the story continues beyond Chapter 200.
+- Preserved the seven-saga architecture and marked the 245–310 episode figure as an indicative estimate rather than a fixed ceiling.
+- Updated the roadmap scope note, Project Context, Master Index, Current State, Next Tasks, and Continuity Log.
