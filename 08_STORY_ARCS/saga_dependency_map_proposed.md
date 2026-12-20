@@ -220,7 +220,7 @@ Reject or revise a proposed beat if it:
 - Treats Astaroth's grievance as proof that his methods are justified.
 - Causes a faction or the Veil Accord to change behavior without a traceable trigger.
 - Ends a saga without passing a concrete consequence into the next.
-- Treats Chapter 200 as the final chapter or treats 245–310 as a hard ceiling.
+- Treats Chapter 700 as optional, counts development/movie material inside the 700 main chapters, or treats the 001–200 tranche as the entire series.
 - Converts any proposal in this map into canon without creator approval.
 
 ## 10. Creator review checklist
