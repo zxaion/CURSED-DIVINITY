@@ -137,3 +137,12 @@
 - Developed a proposed interpretation of the Nameless Subject as a paradox of Absence and Perfection, explicitly not an eighth Origin by default.
 - Expanded Astaroth's proposed strategy while preserving the distinction between his beliefs and objective truth.
 - Exact offering, Stone mechanics, Amaya's ritual role, and the Subject's ontology/capabilities remain OPEN.
+
+## 2026-12-20 — Creator canon decision D-13: Amaya is The Lunar Anchor
+
+- Creator approved Amaya's role as **The Lunar Anchor**.
+- Her Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the Nameless Subject's awakening.
+- She can constrain, disrupt, or alter the awakening conditions; Astaroth needs her capability but cannot fully control her power or choices.
+- Amaya is not merely ritual fuel and is not established as a mandatory offering for every Stone activation.
+- Exact mechanism, range, duration, costs, limits, counters, failure states, and awakening stages remain OPEN.
+- Synchronized Amaya's character profile, Eternal Soul Stone specification, Open Mysteries, Project Context, Current State, Next Tasks, and decision register.
