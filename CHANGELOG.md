@@ -219,3 +219,10 @@
 - It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
 - It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
 - **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
+
+
+## 2026-12-20 — Creator canon decision D-19: Soul Rebellion stages
+- Recorded the creator-approved conceptual progression: **Resistance → Reversal → Sovereignty**.
+- Defined the conceptual distinction between initial resistance, limited disruption/reversal of Covenant influence, and autonomy of will.
+- Clarified that Sovereignty does not automatically sever or erase the Covenant or all residual consequences; progression is not guaranteed.
+- Kept triggers, eligibility, detailed mechanics, costs, duration, counters, and any separate severance condition OPEN.
