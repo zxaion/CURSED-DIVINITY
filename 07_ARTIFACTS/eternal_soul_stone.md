@@ -165,7 +165,7 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 - What are the exact operating limits and costs of Amaya's Lunar Anchor role?
 - What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
 
-**Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement and flexible participant allocation for the Nameless Subject's awakening ritual), 7 (Amaya's Lunar Anchor role), 12 (Astaroth can force offerings), and 13 (a forced Soul Covenant can be resisted from within) is CANON. The detailed mechanics and interpretations in other sections remain PROPOSED/OPEN until explicitly approved.
+**Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement and flexible participant allocation for the Nameless Subject's awakening ritual), 7 (Amaya's Lunar Anchor role), 12 (Astaroth can force offerings), 13 (a forced Soul Covenant can be resisted from within), and 14 (the Soul Rebellion concept and its boundaries) is CANON. The detailed mechanics and development proposals remain PROPOSED/OPEN until explicitly approved.
 
 ## 12. Creator decision D-16 — Forced offerings
 
@@ -186,4 +186,24 @@ A person whose **Soul Covenant** was imposed through Astaroth's coercion can sti
 **Scope boundary:** resistance is possible; automatic escape, successful severance, immunity to every covenant effect, or guaranteed control over the Stone is NOT established.
 
 **Still OPEN:** how resistance is expressed; what triggers or strengthens it; whether it can weaken, delay, redirect, or break a covenant; what it costs the resisting participant; whether resistance can be sustained; and how the Stone or Astaroth can detect and counter it. Do not decide these mechanics without further creator approval.
+
+
+
+## 14. Creator decision D-18 — Soul Rebellion
+
+**Status: CONCEPT CONFIRMED by creator, 2026-12-20.**
+
+The internal resistance that can emerge against a forced Soul Covenant is designated **Soul Rebellion**. It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
+
+**Confirmed concept boundaries:**
+- Soul Rebellion is specifically relevant to resisting a forced Soul Covenant; it is not a universal ability to cancel every contract, spell, curse, law, or supernatural bond.
+- It represents resistance against imposed control, not automatic freedom from every consequence of the Covenant.
+- Its existence does not guarantee that the Covenant will break. A person may resist while the bond remains partially or fully active.
+
+**Development proposals — NOT YET CANON:**
+- It may first appear as brief interruptions or reduced compliance before becoming deliberate resistance.
+- With development, it may weaken a specific command, delay its execution, or create a narrow opening to challenge the bond. Full severance should be rare and require a separate, costly condition if approved.
+- Possible costs include exhaustion, temporary loss of access to personal abilities, or damage to the stability of the resisting soul. These are options, not established facts.
+
+**Still OPEN:** whether Soul Rebellion is innate or awakened; its trigger; progression stages; costs; duration; whether it can weaken, delay, redirect, or sever a Covenant; who can learn or manifest it; and how Astaroth or the Stone can detect and counter it.
 
