@@ -318,7 +318,7 @@ Last updated: 2026-12-21
 ## Creator requirement — 700 main chapters (2026-12-21)
 - [x] Recorded the creator-established target of exactly 700 numbered main chapters, Chapters 001–700.
 - [x] Explicitly excluded development chapters, bonus/side stories, and movie/animation adaptation material from the 700 count.
-- [x] Added the working seven-saga allocation: I 001–060; II 061–200; III 201–300; IV 301–390; V 391–500; VI 501–600; VII 601–700.
+- [x] Added the initial assistant-authored seven-saga allocation on 2026-12-21; **SUPERSEDED** by the continuity-reconciled allocation recorded in the Phase 10 Batch 1 report.
 - [x] Preserved SOLARIUS 070–100 and TSUKUYOMI 150–200 target windows.
 - [x] Added the 700-Chapter Master Series Architecture and indexed it.
 - [ ] Reconcile the existing 001–200 roadmap with the new Saga I / Saga II boundaries.
