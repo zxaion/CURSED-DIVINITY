@@ -72,3 +72,10 @@
 - Synchronized Chapter 001's target/style description and panel prompt language with the approved visual direction. No plot beats or dialogue were intentionally changed.
 - Reaffirmed English as the production master and Indonesian as a separate localization edition after English approval.
 - Updated AI handoff and task tracking. Chapter 001 remains DRAFT pending creator review; no generated artwork was promoted to canon.
+
+
+## 2026-12-20 — PHASE 2 canon and continuity audit
+- Audited the current main-branch story bible, cosmology, six realms, character profiles, Eidolon system, factions, artifacts, saga architecture, 001–200 roadmap, Saga I outline, timeline, open mysteries, and Chapter 001 script.
+- Corrected stale documentation references in `04_CHARACTERS/amaya_kurogane.md` (visual style) and `04_CHARACTERS/akira_kurogane.md` (official title only).
+- Logged unresolved decisions and cross-document status mismatches in `13_AI_CONTEXT/PHASE_2_CANON_CONTINUITY_AUDIT.md`.
+- No unresolved lore was converted into canon; Chapter 001 remains DRAFT and Saga I outline remains PROPOSED.
