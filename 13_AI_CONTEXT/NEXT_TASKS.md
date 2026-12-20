@@ -237,3 +237,12 @@ Implement the working rules: conscious self-determination against an imposed com
 - [ ] Develop named Convening Table members and the identities of the Black Ledger brokers only when their story roles are needed.
 - [ ] Track the two missing Night Thread/Open Hand operatives as unresolved character-state threads; do not declare them dead without an on-page reveal.
 - [ ] Build the first Shadow Guild story arc after the seven-saga dependency and chapter roadmap reconciliation.
+
+
+## Shadow Guild character development — completed 2026-12-20
+- [x] Named and defined all five current Convening Table seat-holders: Sera Venn, Dain Orrel, Neris Quill, Maelin Rusk, and Corven Hale.
+- [x] Established the three principal bloc voices and their competing institutional priorities.
+- [x] Established Veyr Salk as a compromised broker in the Astaroth-linked contract channel without making him the mastermind.
+- [x] Named and characterized the two missing Open Hand operatives, Tessa Ruun and Iven Marr, while keeping both MISSING — NOT CONFIRMED DEAD.
+- [x] Added relationship dynamics, operational specialties, limitations, and canon boundaries in `06_FACTIONS/shadow_guild_character_dossier.md`.
+- [ ] Develop the first Shadow Guild story arc around the Ash Register inquiry, without resolving the missing operatives' fates before the planned reveal.
