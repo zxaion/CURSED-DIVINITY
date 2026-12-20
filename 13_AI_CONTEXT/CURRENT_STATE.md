@@ -157,3 +157,11 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 ## Latest canon update — D-13: Amaya / The Lunar Anchor
 
 **CONFIRMED (2026-12-20):** Amaya is The Lunar Anchor. Her Lunar Authority can stabilize and influence the Eternal Soul Stone's threshold and can constrain, disrupt, or alter the Nameless Subject's awakening conditions. Astaroth needs her capability but cannot fully control her. Amaya is not simply ritual fuel or a mandatory offering. Exact mechanics and limits remain OPEN.
+
+
+## Creator decision D-14 — Threefold Offering for the awakening ritual
+
+- **CONFIRMED (2026-12-20):** The ritual to awaken The Nameless Subject requires all three offerings together: **Memory + True Name + Soul Covenant**.
+- These are cumulative mandatory components of that specific awakening ritual, not mutually exclusive alternatives.
+- **Scope boundary:** this decision does not make all three offerings mandatory for every ordinary use of the Eternal Soul Stone. Requirements for other uses remain OPEN.
+- **Still OPEN:** who provides each component, consent/validity rules, exact metaphysical transaction, persistence or consumption, interruption, costs, and consequences.
