@@ -44,7 +44,7 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
-- [ ] Synchronize Akira's character profile and Eidolon system with the new NULL GENESIS progression dossier.
-- [ ] Synchronize cosmology, timeline, Amaya profile, and Chapter 001 clue language with the Broken Moon / Moonveil Pendant author-side truth.
-- [ ] Complete the Eternal Soul Stone history, offering costs, recovery rules, and long-term consequences.
-- [ ] Define the First Creator / Seven Origins historical chronology and Astaroth's curse without contradicting the new Fracture model.
+- [ ] Define Astaroth's curse origin, exact binding effect, limits, and why it does not simply erase his agency or powers.
+- [ ] Reconcile Astaroth's original objection to immutable cosmic order with the Celestial Fracture chronology and his later coercive ideology.
+- [ ] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
+- [ ] Run a cross-file continuity audit for the Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, and Eternal Soul Stone changes.
