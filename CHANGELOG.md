@@ -252,3 +252,13 @@
 - Preserved the original decentralized Guild foundation and avoided making the entire faction an Astaroth-aligned organization.
 - Connected the proposed sealed-record incident in Kael Veyron's arc to the Guild while leaving the operation's exact history and Kael's departure unresolved.
 - Updated the faction index, Master Index, and character relationship notes; all new details remain PROPOSED pending creator approval.
+
+
+## 2026-12-20 — Creator canon lock: Shadow Guild and Kael Veyron
+- Creator directed that the complete Shadow Guild expansion be canonized rather than left as a proposal.
+- Added authoritative `06_FACTIONS/shadow_guild.md` with the Night of Unclaimed Names, three founders, Lantern Quarter, five-seat Convening Table, First Ledger Rule, network-severance penalty, three internal blocs, current influence balance, and operational limits.
+- Canonized partial Astaroth infiltration through a Black Ledger-linked channel while preserving the Guild's independent identity.
+- Added authoritative `04_CHARACTERS/kael_veyron_soul_rebellion_arc.md` with Night Thread, Operation Glass Reliquary, the Ash Register, Kael's voluntary resignation, missing allies, forced Covenant clause, and residual conditional trace.
+- Marked the former proposed Shadow Guild and Kael arc documents SUPERSEDED.
+- Updated faction directory, Master Index, character index, supporting cast, relationships, Project Context, Current State, Next Tasks, and Continuity Log.
+- Kept only future outcomes (including the missing operatives' fate and the Ash Register's final disposition) open for later storytelling.
