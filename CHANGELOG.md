@@ -306,3 +306,10 @@
 - Updated the artifact specification, Master Index, Open Mysteries, Project Context, Current State, Next Tasks, and Continuity Log.
 - Left the Stone's historical origin, ordinary offering catalogue, long-term offering recovery, and final Subject outcome unresolved.
 \n\n## 2026-12-20 — The First Stone Incident (CANON STORY ARC)\n- Added `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md`.\n- Demonstrated one bounded ordinary Nullification and one specific memory offering without defining a universal offering catalogue.\n- Documented a failed Nameless Subject awakening attempt with all three mandatory components present; Soul Rebellion Resistance disrupts the forced Covenant's execution.\n- Amaya constrains and alters threshold phase, preventing Threshold Opening without erasing offerings or severing the Covenant.\n- Integrated consequences for Astaroth, Malrec, Seris, Elyra, Amaya, and the Bound Witness.\n- Linked the chamber route to partial Shadow Guild compromise while preserving the Guild's decentralized and divided status.\n- Preserved Kael's separate Covenant continuity and left saga/chapter placement and unresolved ritual consequences OPEN.\n
+
+## 2026-12-20 — Owner delegates remaining creative phases to assistant
+- Recorded the owner's standing instruction that the assistant is to create the story and execute remaining development phases without routine per-detail approval; the owner assumes the publisher role.
+- Added delegated creative authority rules to CANON_RULES.md, including continuity safeguards, source synchronization, and the distinction between assistant-authored canon and owner-selected canon.
+- Added 13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md.
+- Reframed NEXT_TASKS.md from creator-approval queues into active execution workstreams. Historical Phase 1–8 audit reports remain intact.
+- This commit records the mandate and plan; it does not claim all remaining creative and production work is complete.
