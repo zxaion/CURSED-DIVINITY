@@ -12,7 +12,7 @@ The owner delegated story creation and all remaining development phases to the a
 - [x] Complete NULL GENESIS source, stages, costs, hard limits, counters, and relationship to Eidolon/Origins.
 - [ ] Complete Amaya's Lunar Anchor progression, captivity knowledge, parallel investigation, and agency.
 - [ ] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
-- [ ] Complete Astaroth's curse history, motive, strategic plan, Black Seraphim objectives, and operational constraints.
+- [x] Complete Astaroth's curse history, motive, strategic plan, Black Seraphim objectives, and operational constraints.
 
 ### Workstream B — Seven-saga master architecture
 - [ ] Reconcile the provisional five-block 001–200 roadmap with all seven sagas.
@@ -44,7 +44,8 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
-- [ ] Define Astaroth's curse origin, exact binding effect, limits, and why it does not simply erase his agency or powers.
-- [ ] Reconcile Astaroth's original objection to immutable cosmic order with the Celestial Fracture chronology and his later coercive ideology.
+- [x] Define Astaroth's curse origin, exact binding effect, limits, and why it does not simply erase his agency or powers.
+- [x] Reconcile Astaroth's original objection to immutable cosmic order with the Celestial Fracture chronology and his later coercive ideology.
 - [ ] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
-- [ ] Run a cross-file continuity audit for the Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, and Eternal Soul Stone changes.
+- [ ] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
+- [ ] Run a full cross-file continuity audit for all Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, Eternal Soul Stone, and Astaroth changes.
