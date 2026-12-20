@@ -214,3 +214,13 @@ PHASE 7's foundation is complete when:
 - **Open dependencies:** exact offering; Stone origin and activation; actual abilities, limits, counters, costs, failure states; whether Amaya's lineage stabilizes the threshold and why; the Subject's ontology and true capabilities; what Astaroth misunderstands.
 - **Source specification:** 07_ARTIFACTS/eternal_soul_stone.md.
 - **Continuity rule:** separate creator-confirmed purpose and goal from all proposed explanations. Never present the Threefold Offering or proposed ability list as approved canon until the creator selects them.
+
+## Creator decision record — D-13: Amaya / The Lunar Anchor
+
+- **Status:** CONFIRMED by creator, 2026-12-20.
+- **Decision:** Amaya is **The Lunar Anchor**. Her Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the awakening of The Nameless Subject.
+- **Additional capability:** She can constrain, disrupt, or alter the conditions of the awakening; she is not only an enabling key.
+- **Astaroth dependency:** Astaroth needs her capability but cannot fully control her power or choices.
+- **Agency safeguard:** Amaya is not merely ritual fuel and is not established as a mandatory offering for every Stone activation.
+- **Still OPEN:** precise mechanism, range, duration, costs, limits, counters, failure states, awakening stages, and alternative stabilization methods.
+- **Source of truth:** 04_CHARACTERS/amaya_kurogane.md and 07_ARTIFACTS/eternal_soul_stone.md.
