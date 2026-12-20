@@ -239,3 +239,10 @@
 - Connected Akira's growth, Amaya's independent Lunar Anchor investigation, and Astaroth's evolving counter-strategy to a recurring Bound Witness placeholder.
 - Preserved the Witness's identity/casting, chapter placement, Covenant clause details, and effect on Threefold Offering validation as OPEN/PROPOSED.
 - Updated the affected character profiles, artifact specification, and AI continuity handoff documents.
+
+
+## 2026-12-20 — Kael Veyron Soul Rebellion character arc
+- Selected Kael Veyron from the existing supporting cast as the proposed recurring character for the Soul Covenant / Soul Rebellion case study.
+- Added `04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md` with his independent objective, proposed Shadow Guild incident, staged progression, costs, relationships, and limits.
+- Updated the supporting roster, character index, relationships, case study, character arc engineering, and continuity handoff.
+- Preserved PROPOSED status for expanded backstory, operation details, Covenant clause, chapter placement, and final fate.
