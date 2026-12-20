@@ -25,3 +25,11 @@ Astaroth is intelligent and strategically patient. His goal, means, and grievanc
 
 ## Open questions
 Source of curse; what he discovered; whether First Creator was unjust, mistaken, or misunderstood; why Amaya is required; true function of the Stone; which followers believe in his cause.
+
+## Creator-approved objective and proposed strategy
+
+**CONFIRMED:** Astaroth's goal is to rebuild the world's entire order according to his will and awaken the entity called **The Nameless Subject — Ketiadaan dan Kesempurnaan**. The Eternal Soul Stone is the means by which he seeks access to power beyond the Seven Divine Origins, and its use requires a specific offering.
+
+**PROPOSED interpretation:** Astaroth believes the current cosmic order is an imposed system that denies genuine choice. He intends to replace it with a new order he defines as perfect. His contradiction is central: to impose his vision universally, he is willing to take choice away from others. He may understand the Stone's promise but misunderstand the Nameless Subject's nature or willingness to obey.
+
+His strategy may involve discovering the Stone's extra-Origin function, acquiring the required offering, exploiting Amaya's Tsukuyomi lineage as a possible stabilizing key, opening a threshold, and attempting to impose a new cosmic order. These operational details are proposals, not locked canon.
