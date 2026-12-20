@@ -24,11 +24,13 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - What are his fighting style and signature weapon?
 
 ## Amaya / Tsukuyomi
-- What is the exact lineage?
-- What did Tsukuyomi conceal?
-- What did Amaya know before abduction?
-- How does her identity change as authority awakens?
-- What permanent cost accompanies her ultimate power?
+- What is the full historical lineage of the Pure Lunar Descendants?
+- What did Tsukuyomi conceal about the Broken Moon and the Lunar Continuity wound?
+- What is the maximum sustainable range and duration of Lunar Accord?
+- Can a permanent Lunar Scar be treated, transformed, or only accommodated?
+- What is the final fate of Amaya's Lunar Authority and whether she retains it after the central conflict?
+
+**Resolved author-side progression:** Lunar Echo → Moonlit Perception → Anchor Thread → Counterphase → Lunar Accord. The stages, costs, failure states, counterplay, and Amaya's independent captivity arc are defined in `04_CHARACTERS/amaya_lunar_authority_progression.md`. The First Stone Incident demonstrates an early Counterphase use; it does not establish full mastery.
 
 ## Eternal Soul Stone
 - True original purpose?
