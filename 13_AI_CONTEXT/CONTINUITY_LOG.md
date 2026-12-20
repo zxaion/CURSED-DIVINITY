@@ -93,3 +93,10 @@
 - Added a proposed macro blueprint for all seven sagas, with each saga assigned a distinct dramatic function and proposed exit condition.
 - Added independent continuity tracks for Akira, Amaya, Astaroth, and supporting cast; major mystery/payoff architecture; and tranche integration rules for Chapters 001–200 and 201+.
 - Saga boundaries, chapter ranges, mechanics, and outcomes remain unapproved. No final chapter count was set.
+
+
+## 2026-12-20 — PHASE 7 Saga Dependency Mapping
+- Added a proposed dependency map linking the seven sagas through causal prerequisites, character-state changes, mystery evidence, and saga exit consequences.
+- Added explicit dependency chains for Broken Moon/pendant/family history, Akira/NULL GENESIS, Amaya/Lunar Authority, Astaroth/Divine War, the Eternal Soul Stone, and the Veil Accord.
+- Defined the Chapter 200 handoff as a continuity checkpoint within the continuing series, not a final ending. Chapters 001–200 remain the initial planning tranche and 201+ remains open.
+- No new story facts, saga ranges, final chapter count, or canon outcomes were approved by this planning document.
