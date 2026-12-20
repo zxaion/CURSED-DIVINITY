@@ -259,3 +259,7 @@ Soul Rebellion is not a separate spell or an inherited combat technique. It emer
 - No stage automatically breaks the Covenant. **Permanent severance requires a separate mechanism and remains outside D-20.**
 - Do not equate the stages with universal ranks or raw combat strength. Their measure is autonomy against this specific imposed bond.
 
+## 17. Soul Covenant / Soul Rebellion — character-driven application (PROPOSED)
+The story application is documented in `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`. The Stone's reactions to Resistance, Reversal, and Sovereignty should be shown through a recurring bound character and the independent investigations of Akira and Amaya, not explained only in abstract rules.
+
+**Important boundary:** a person's Sovereignty does not automatically invalidate their Soul Covenant or erase the Stone's ritual accounting. The effect of resistance, interruption, or severance on the required Memory + True Name + Soul Covenant remains OPEN. Amaya's Lunar Anchor authority can influence threshold conditions but does not automatically cancel a bound Covenant.
