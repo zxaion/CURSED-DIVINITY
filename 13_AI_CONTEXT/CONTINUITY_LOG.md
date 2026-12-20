@@ -262,3 +262,12 @@
 - Updated `04_CHARACTERS/astaroth.md` to align the old revenge/destruction wording with the creator-approved objective: rebuild the world's order according to his will and awaken the Nameless Subject.
 - Preserved the Stone's confirmed Memory + True Name + Soul Covenant requirement for the Subject's awakening, flexible participant allocation, forced-offering possibility, validation uncertainty, Amaya's Lunar Anchor role, and Soul Rebellion limits.
 - Left the Subject's actual nature and controllability, Astaroth's curse history, and saga/chapter placement unresolved.
+
+
+## 2026-12-20 — The Nameless Subject metaphysical foundation
+- Added `02_MYTHOLOGY/nameless_subject.md` as the authoritative canon dossier.
+- Established the Subject's core duality: Ketiadaan (Absence) and Kesempurnaan (Perfection), a paradox beyond the Seven Origins' classification.
+- Explicitly prevented the mistaken inference that extra-Origin means eighth Origin, automatic superiority, omnipotence, or guaranteed victory over the Origins.
+- Defined the distinction between the Subject's verified metaphysical model, Astaroth's assumptions, and faction interpretations.
+- Preserved the Eternal Soul Stone's confirmed awakening requirements and Amaya's Lunar Anchor role.
+- Left origin, awareness, complete capabilities, relationship to the First Creator, and final awakening consequences unresolved.
