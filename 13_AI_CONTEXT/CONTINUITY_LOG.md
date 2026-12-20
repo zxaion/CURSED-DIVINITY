@@ -171,3 +171,11 @@
 - The Nameless Subject's awakening still requires all three components: **Memory + True Name + Soul Covenant**. Under D-15, the components may be supplied by one participant or distributed among multiple participants.
 - This confirms Astaroth's coercive method, not the complete metaphysical validation process.
 - **Still OPEN:** how the Stone validates coerced components, whether all three can be forced by identical means, and how resistance, interruption, and failed binding work. Coercion must carry narrative and moral consequences.
+
+
+## Creator decision D-17 — Forced Soul Covenant can be resisted
+
+- **CONFIRMED (2026-12-20):** A person whose Soul Covenant was forced by Astaroth can resist it from within after it has been bound.
+- Forced binding does not guarantee total obedience or erase the participant's agency.
+- Resistance is possible, but automatic escape, guaranteed severance, and immunity to every covenant effect are not established.
+- **Still OPEN:** triggers, methods, strength, duration, costs, possible outcomes, detectability, and countermeasures.
