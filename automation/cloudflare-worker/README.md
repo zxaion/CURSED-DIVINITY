@@ -58,7 +58,7 @@ Add:
 
 ## Execution
 
-GitHub Actions invokes the Worker daily at 01:00 UTC (08:00 WIB) and supports manual dispatch. The Worker reads the six required project context files, selects one bounded item from `13_AI_CONTEXT/NEXT_TASKS.md`, and creates at most four Markdown file edits in a draft PR.
+GitHub Actions invokes the Worker daily at 01:17 UTC (08:17 WIB) and supports manual dispatch. The Worker reads the six required project context files, selects one bounded item from `13_AI_CONTEXT/NEXT_TASKS.md`, and creates at most four Markdown file edits in a draft PR.
 
 The branch name is date-scoped in Asia/Jakarta. A second run on the same date will not create a duplicate branch. PRs require human/publisher review and merge.
 
