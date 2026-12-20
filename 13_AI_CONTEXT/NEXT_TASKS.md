@@ -44,6 +44,7 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
-- [ ] Establish author-side cosmology truth and the full Broken Moon / pendant clue chain.
-- [ ] Define NULL GENESIS as a bounded, earned progression system.
-- [ ] Produce the first integrated canon batch and synchronize affected files.
+- [ ] Synchronize Akira's character profile and Eidolon system with the new NULL GENESIS progression dossier.
+- [ ] Synchronize cosmology, timeline, Amaya profile, and Chapter 001 clue language with the Broken Moon / Moonveil Pendant author-side truth.
+- [ ] Complete the Eternal Soul Stone history, offering costs, recovery rules, and long-term consequences.
+- [ ] Define the First Creator / Seven Origins historical chronology and Astaroth's curse without contradicting the new Fracture model.
