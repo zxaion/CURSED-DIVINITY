@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2026-12-20
+Last updated: 2026-12-21
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute 13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
@@ -10,7 +10,7 @@ The owner delegated story creation and all remaining development phases to the a
 - [x] Complete author-side truth for the First Creator, Seven Origins, Celestial Fracture, Broken Moon mechanism, and Amaya's pendant/clue.
 - [x] Complete Eternal Soul Stone history, offering costs, limits, recovery rules, and long-term consequences without contradicting its operating architecture.
 - [x] Complete NULL GENESIS source, stages, costs, hard limits, counters, and relationship to Eidolon/Origins.
-- [ ] Complete Amaya's Lunar Anchor progression, captivity knowledge, parallel investigation, and agency.
+- [x] Complete Amaya's Lunar Anchor progression, captivity knowledge, parallel investigation, and agency.
 - [ ] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
 - [x] Complete Astaroth's curse history, motive, strategic plan, Black Seraphim objectives, and operational constraints.
 
@@ -47,6 +47,5 @@ Phases 1–8 are documented in their audit reports. Their remaining creator-appr
 - [x] Define Astaroth's curse origin, exact binding effect, limits, and why it does not simply erase his agency or powers.
 - [x] Reconcile Astaroth's original objection to immutable cosmic order with the Celestial Fracture chronology and his later coercive ideology.
 - [x] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
-- [ ] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
 - [ ] Run a full cross-file continuity audit for all Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, Eternal Soul Stone, Astaroth, and Amaya changes.
 - [ ] Begin Phase 10 seven-saga master architecture after the Phase 9 continuity audit is clean.
