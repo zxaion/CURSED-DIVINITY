@@ -18,6 +18,15 @@ const REQUIRED_CONTEXT = [
   "13_AI_CONTEXT/CURRENT_STATE.md",
   "13_AI_CONTEXT/NEXT_TASKS.md",
   "13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md",
+  "02_MYTHOLOGY/cosmology.md",
+  "02_MYTHOLOGY/nameless_subject.md",
+  "07_ARTIFACTS/eternal_soul_stone_architecture.md",
+  "04_CHARACTERS/akira_kurogane.md",
+  "04_CHARACTERS/amaya_kurogane.md",
+  "04_CHARACTERS/astaroth.md",
+  "05_POWER_SYSTEM/eidolon_system.md",
+  "08_STORY_ARCS/seven_sagas.md",
+  "08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md",
 ];
 
 const EDITABLE_ROOTS = [
