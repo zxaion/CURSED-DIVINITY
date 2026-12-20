@@ -11,7 +11,7 @@ The owner delegated story creation and all remaining development phases to the a
 - [x] Complete Eternal Soul Stone history, offering costs, limits, recovery rules, and long-term consequences without contradicting its operating architecture.
 - [x] Complete NULL GENESIS source, stages, costs, hard limits, counters, and relationship to Eidolon/Origins.
 - [x] Complete Amaya's Lunar Anchor progression, captivity knowledge, parallel investigation, and agency.
-- [ ] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
+- [x] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
 - [x] Complete Astaroth's curse history, motive, strategic plan, Black Seraphim objectives, and operational constraints.
 
 ### Workstream B — Seven-saga master architecture
@@ -48,6 +48,6 @@ Phases 1–8 are documented in their audit reports. Their remaining creator-appr
 - [x] Reconcile Astaroth's original objection to immutable cosmic order with the Celestial Fracture chronology and his later coercive ideology.
 - [x] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
 - [x] Run a focused cross-file continuity audit for Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, Eternal Soul Stone, Astaroth, and Amaya changes; see `13_AI_CONTEXT/PHASE_9_CANON_INTEGRATION_QA.md`.
-- [ ] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
+- [x] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
 - [ ] Complete the remaining repository-wide continuity audit.
-- [ ] Begin Phase 10 seven-saga master architecture after Phase 9 world rules and continuity QA are complete.
+- [ ] Begin Phase 10 seven-saga master architecture after the audit is clean.
