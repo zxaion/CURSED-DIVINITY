@@ -120,3 +120,9 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Added causal chains for the Broken Moon/family clues, Akira's power progression, Amaya's independent arc, Astaroth's grievance and strategy, the Eternal Soul Stone, and the Veil Accord.
 - Added a Chapter 200 continuity handoff contract. The 001–200 roadmap remains only the initial tranche; the series continues beyond Chapter 200.
 - The dependency map is PROPOSED. No saga ranges, final chapter count, new lore mechanics, or character outcomes were approved.
+
+
+## 2026-12-20 — PHASE 7 Character Arc Engineering
+- Added `04_CHARACTERS/character_arc_engineering_proposed.md` with saga-by-saga state tracks for Akira, Amaya, and Astaroth, plus independent arc contracts for Lucien, Reina, Kael, Miko, and Seraphine.
+- Added relationship continuity, knowledge-state tracking, power/progression constraints, and a reusable saga-boundary character-state sheet.
+- All character milestones and outcomes remain PROPOSED. No deaths, survivals, romantic outcomes, redemption, final power states, or chapter ranges were decided.
