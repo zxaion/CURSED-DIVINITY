@@ -149,49 +149,42 @@ All supporting-cast relationships remain subject to final character approval.
 
 He should retain humor and recognizable personality throughout; growth is not a transformation into a permanently grim character.
 
-## 11. Power journey — weak to extraordinary, with earned progression
-The power curve is intentionally gradual. Akira must face defeats, training, tactical setbacks, injuries, and consequences.
+## 11. Power journey — NULL GENESIS progression
+The power curve is intentionally gradual. Akira begins with no reliable supernatural combat ability. The following five-stage structure is authoritative and supersedes the older eight-label progression draft.
 
-### Stage 0 — Ordinary / unawakened
-- No reliable combat ability and no recognized Eidolon classification.
-- Vulnerable to ordinary trained fighters and supernatural threats.
-- Survives through observation, escape, improvisation, and help from others.
+### Stage 0 — Dormant Irregularity
+- Notices occasional seams or inconsistencies around supernatural effects, but cannot reliably interpret or use them.
+- No dependable combat benefit.
+- Costs: headaches, disorientation, and false pattern recognition.
+- Early Saga I is limited to foreshadowing; no deliberate technique is demonstrated.
 
-### Stage 1 — First perception
-- Begins to notice abnormal energy patterns and danger cues.
-- Cannot yet control or cancel powers.
-- Learns basic conditioning, defense, and weapon safety.
-- Must retreat from opponents who outclass him.
+### Stage I — NULL SIGHT
+- Perceives one active supernatural relation as a boundary involving trigger, anchor, and effect.
+- Can identify a dependency or weakness, but cannot cancel the technique.
+- Costs: intense concentration and sensory overload.
+- Counters: deceptive anchors, layered techniques, unfamiliar systems, feints, and attacks not dependent on a stable supernatural relation.
 
-### Stage 2 — Null Perception
-- Can identify parts of an ability's structure, energy flow, or activation pattern.
-- Understanding is incomplete; false readings and unfamiliar techniques can mislead him.
-- Gains tactical advantage, not raw invulnerability.
+### Stage II — NULL TRACE
+- After correctly identifying a relation, briefly interrupts one narrow connection between trigger and effect.
+- Can delay one activation, break one maintained link, or create a momentary opening.
+- Cannot erase a source, permanently disable an ability, or affect several unrelated targets.
+- Costs: substantial Eidolon strain, reduced fine control, and temporary weakening of Akira's own reinforcement.
+- Counters: independent anchors, redundant triggers, continuous pressure, and changing the relation after he reads it.
 
-### Stage 3 — Null Contact
-- Through direct contact and precise timing, can disrupt a limited energy flow.
-- Requires proximity, concentration, and a correct read.
-- Stronger opponents can overpower, interrupt, or punish contact attempts.
+### Stage III — NULL DOMAIN
+- Establishes a very small, short-lived field in which one clearly declared relation can be contested.
+- The opponent can resist, outlast, or break the boundary; it does not automatically override another domain.
+- Costs: severe exhaustion, temporary instability in Eidolon pathways, and risk of sensory desynchronization if repeatedly forced.
+- Counters: stronger anchors, competing domains, leaving the boundary, disrupting focus, or creating multiple simultaneous threats.
 
-### Stage 4 — Null Adaptation
-- Can adjust to specific patterns after exposure and analysis.
-- Adaptation is not instant immunity and does not make repeated attacks harmless.
-- Each adaptation has limits and may fail against a changed technique.
+### Stage IV — GENESIS NULL
+- Distant endgame-level precision state, not a permanent transformation.
+- Can temporarily restore a local relation to an earlier valid state or deny one imposed structural contradiction, only with a verifiable reference and a recoverable target.
+- Cannot rewrite history, resurrect the dead, recreate a lost soul, undo all consequences, or overrule the Nameless Subject by naming it.
+- Cost: profound and potentially permanent damage to Akira's own continuity; a memory, practiced skill, or stable part of identity may become inaccessible.
+- Counters and failure states include missing reference data, contradictory valid states, irreversible loss, interference from multiple Origins, and relations Akira does not truly understand.
 
-### Stage 5 — Null Severance
-- Can sever a defined connection between an ability and its source under strict conditions.
-- Requires a clear understanding of the connection and carries significant cost.
-- Cannot sever every power, concept, life, or law at will.
-
-### Stage 6 — Null Rewrite
-- Can alter a narrow rule or interaction within a limited target, duration, and scope.
-- Requires exceptional understanding and a substantial resource cost.
-- Errors may damage Akira's own memory, identity, or soul.
-
-### Stage 7 — Genesis Paradox
-- Can interact with creation-level structures in exceptional circumstances.
-- This is not limitless omnipotence. Conditions, opposition, and irreversible consequences remain.
-- The exact final form and its cost are OPEN.
+The authoritative full mechanics are in `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`. These stages are not guaranteed unlocks or fixed chapter rewards. No stage is available at will from the beginning.
 
 ## 12. Trials required for progression
 Every major advancement must be earned through some combination of:
