@@ -16,37 +16,37 @@ The conflict must never read as a simple power-up ladder. Every stage changes a 
 
 Akira initially approaches the Covenant as a tactical problem: identify its structure, find the control point, and break it. His early weakness is that he may treat another person's freedom as something he must personally deliver.
 
-A bound person's Resistance teaches him that the bound person is still an acting subject, not a device waiting for rescue. During a later Reversal, Akira must follow the person's chosen plan rather than seize control of the moment. His mature test is to respect a Sovereign person's decision even when it conflicts with his preferred rescue strategy.
+Kael's Resistance teaches Akira that a bound person is still an acting subject, not a device waiting for rescue. During Reversal, Akira must follow Kael's chosen plan rather than seize control of the moment. His mature test is to respect Kael's decision after Sovereignty even when it conflicts with Akira's preferred strategy.
 
-**Character payoff:** Akira learns that protecting someone is not the same as deciding for them. His NULL GENESIS must not automatically erase a Soul Covenant; understanding, trust, and the victim's own choices remain necessary.
+**Character payoff:** Akira learns that protecting someone is not the same as deciding for them. NULL GENESIS must not automatically erase a Soul Covenant.
 
 ### Amaya Kurogane — the Lunar Anchor who refuses to become a mechanism
 
 Astaroth needs Amaya's Lunar Authority to stabilize and influence the Stone's threshold. He therefore tries to frame cooperation as the only way to prevent uncontrolled catastrophe.
 
-Amaya studies the Covenant as evidence of how the Stone records agency. She discovers that Astaroth's control is powerful but not absolute. She uses observation, negotiation, concealment, and carefully bounded Lunar Authority to create opportunities for a bound person to act.
+Amaya studies the Covenant as evidence of how the Stone records agency. She uses observation, negotiation, concealment, and carefully bounded Lunar Authority to create opportunities for Kael to act.
 
-Amaya does not become the source of another person's rebellion. She can create a safer interval or interfere with a threshold condition, but the bound person must make their own choice. Her decisive contribution is to refuse Astaroth's attempt to turn her into a permanent stabilizing instrument.
+Amaya does not become the source of Kael's rebellion. She can create a safer interval or interfere with a threshold condition, but Kael must make his own choices. Her decisive contribution is to refuse Astaroth's attempt to turn her into a permanent stabilizing instrument.
 
-**Character payoff:** Amaya's Lunar Anchor role is active and strategic. She neither automatically frees every victim nor becomes a mandatory offering.
+**Character payoff:** Amaya remains strategically active without automatically freeing every victim or becoming a mandatory offering.
 
 ### Astaroth — the architect of imposed freedom
 
-Astaroth argues that the existing order denies choice, yet uses Forced Soul Covenants to compel people into his plan. He does not see this as hypocrisy: he believes temporary coercion is justified to establish the perfect order he intends to build.
+Astaroth argues that the existing order denies choice, yet uses Forced Soul Covenants to compel people into his plan. He believes temporary coercion is justified to establish the perfect order he intends to build.
 
-His methods are calculated. He distributes Memory, True Name, and Soul Covenant components across participants when useful, exploiting the D-15 allocation rule. He assumes that a bound person's future agency can be accounted for and directed. Soul Rebellion exposes the flaw: binding a person does not make their will his property.
+He assumes that a bound person's future agency can be accounted for and directed. Soul Rebellion exposes the flaw: binding a person does not make their will his property.
 
 Astaroth adapts by exploiting external circumstances, deadlines, non-volitional clauses, and the threat of ritual failure. He cannot simply issue a stronger command to override Sovereignty.
 
 **Character payoff:** Astaroth becomes more frightening because he adapts intelligently, but his central contradiction becomes harder to deny.
 
-## 3. Kael Veyron — The Silent Phantom as the Kael (PROPOSED)
+## 3. Kael Veyron — The Silent Phantom as the recurring case character (PROPOSED)
 
-Use **Kael Veyron**, already listed in the supporting roster as a former Shadow Guild operative and soul-combat specialist. This is a proposed expansion of an existing working character, not a newly invented cast member. His working age remains 19 as recorded in the roster; no additional biography, family history, or final fate is locked.
+Kael is already listed in the supporting roster as a former Shadow Guild operative and soul-combat specialist. This is a proposed expansion of an existing working character, not a newly invented cast member. His working age remains 19 as recorded in the roster; no additional biography, family history, or final fate is locked.
 
-**Why Kael fits:** his stealth and soul-combat background makes him capable of noticing patterns in a Covenant, while his guarded personality and unresolved past make the cost of forced control personal. His arc must not reduce him to a demonstration device.
+**Why Kael fits:** his stealth and soul-combat background makes him capable of noticing patterns in a Covenant, while his guarded personality and unresolved past make the cost of forced control personal. His training does not make him immune.
 
-**Independent objective proposal:** protect the identities and whereabouts of former Shadow Guild contacts whose safety depends on information he carries, while preserving evidence that Astaroth's network is coercing people. He wants to settle the consequences of his own past on his own terms, not become Akira's subordinate.
+**Independent objective proposal:** protect the identities and whereabouts of former Shadow Guild contacts whose safety depends on information he carries, while preserving evidence that Astaroth's network is coercing people. He does not seek to become Akira's subordinate.
 
 Astaroth's network forces a Covenant onto Kael after capturing him during an operation involving a sealed Shadow Guild record. The record contains evidence of the network's recruitment and coercion methods. The exact operation, location, and chapter placement remain OPEN. Kael's Soul Rebellion unfolds across separate encounters with recovery, setbacks, and lasting consequences.
 
@@ -56,27 +56,27 @@ Astaroth's network forces a Covenant onto Kael after capturing him during an ope
 
 **Placement:** early-to-middle story, after the audience understands that Amaya is being targeted; exact saga/chapter OPEN.
 
-Astaroth's agent orders the Kael to surrender a piece of information or carry out a task that would expose another captive. The Covenant exerts pressure, but Kael consciously chooses not to comply. The command falters only briefly.
+Astaroth's agent orders Kael to surrender a piece of information or carry out a task that would expose another captive. The Covenant exerts pressure, but Kael consciously chooses not to comply. The command falters only briefly.
 
 - Kael uses that interval to conceal or alter one piece of evidence, not to defeat the captor.
-- The effort leaves them exhausted and their own supernatural ability unstable.
+- The effort leaves him exhausted and his own supernatural ability unstable.
 - Akira witnesses the result and initially mistakes it for a technique that can be copied.
 - Amaya recognizes that the interruption came from Kael's decision, not from her Lunar Authority.
 - Astaroth learns that the bond is not producing perfectly reliable obedience.
 
-**Relationship change:** Akira begins to understand that Kael is already resisting before he arrives. Amaya chooses to protect Kael's agency rather than explain them as a ritual component.
+**Relationship change:** Akira begins to understand that Kael is already resisting before he arrives. Amaya chooses to protect Kael's agency rather than explain him as a ritual component.
 
 ### Encounter B — Reversal: the clause turned against its immediate purpose
 
 **Placement:** a later return, after Kael and Amaya have gathered enough evidence to identify one specific Covenant clause.
 
-Kael learns that the Covenant contains a defined command condition. During a focused confrontation, they trigger Reversal against that one identified influence. The effect creates a short opening; it does not rewrite the contract or transfer control to Kael.
+Kael learns that the Covenant contains a defined command condition. During a focused confrontation, he triggers Reversal against that one identified influence. The effect creates a short opening; it does not rewrite the contract or transfer control to him.
 
 - Kael uses the opening to prevent a specific action or expose the command's structure.
-- The cost is substantial soul-force expenditure, temporary suppression of one personal ability, and a visible Rebellion Scar.
+- The cost is substantial Soul Force expenditure, temporary suppression of one personal ability, and a visible Rebellion Scar.
 - Astaroth can now detect the rebellion more reliably and changes his operational plan.
 - Akira must follow Kael's timing rather than rush in and disrupt the only opening.
-- Amaya interferes with the surrounding threshold only enough to prevent the Stone's conditions from exploiting the opening; she does not perform the Reversal for them.
+- Amaya interferes with the surrounding threshold only enough to prevent the Stone's conditions from exploiting the opening; she does not perform Reversal for Kael.
 
 **Relationship change:** Akira learns to coordinate rather than take over. Amaya and Kael develop trust based on truthful information, not rescue promises.
 
@@ -87,7 +87,7 @@ Kael learns that the Covenant contains a defined command condition. During a foc
 Astaroth attempts to force Kael into a voluntary-looking action that would complete part of his plan. Kael reaches Sovereignty through accumulated choices, understanding, and cost—not a sudden surge of power.
 
 - The Covenant can no longer dictate Kael's decisions, intentions, or voluntary actions.
-- Kael still bears the permanent Sovereignty Scar and lasting soul-force burden.
+- Kael still bears the permanent Sovereignty Scar and lasting Soul Force burden.
 - Non-volitional clauses, traceability, and ritual accounting may remain active.
 - Astaroth cannot simply override Kael's will, so he turns to external pressure and the remaining clauses.
 - Kael chooses what to do next. The choice may be strategically inconvenient to Akira and must still be respected.
@@ -123,7 +123,7 @@ The Nameless Subject's awakening ritual still requires **Memory + True Name + So
 Recommended dramatic use:
 - One participant's Memory is targeted because it contains evidence of a past event.
 - A different participant's True Name is bound to the threshold.
-- The Kael is selected for the Soul Covenant component.
+- Kael is proposed as the participant associated with the Soul Covenant component.
 
 These are proposed allocations, not fixed canon. Do not make Amaya a mandatory offering by implication. Do not imply that a successful Soul Rebellion automatically invalidates the entire threefold ritual; its actual effect on ritual accounting remains a separate open mechanic.
 
@@ -133,7 +133,7 @@ These are proposed allocations, not fixed canon. Do not make Amaya a mandatory o
 - Resistance, Reversal, and Sovereignty must be shown through decisions and consequences, not exposition alone.
 - No character receives all stages without time, setbacks, and cost.
 - Sovereignty protects autonomy of will; it does not automatically sever the Covenant.
-- Kael remains a placeholder role until cast. Do not silently make them canon or assign a final fate.
+- Kael is an existing working-roster character; this expansion remains PROPOSED and does not assign his final fate.
 - Akira's NULL GENESIS is not an instant Covenant eraser.
 - Amaya's Lunar Authority can influence threshold conditions but does not grant universal control over the Stone or another person's soul.
 - Astaroth can adapt tactically but cannot simply override Sovereignty.
@@ -142,8 +142,8 @@ These are proposed allocations, not fixed canon. Do not make Amaya a mandatory o
 
 ## 9. Open decisions for later story work
 
-- Should the Kael be an existing proposed supporting character or a new character?
-- What is Kael's independent history and objective?
+- What specific prior Shadow Guild event best explains Kael's independent objective?
+- What does the sealed record reveal, and who would be endangered if it were exposed?
 - What specific Covenant clause creates the Reversal opportunity?
 - What non-volitional clause remains after Sovereignty?
 - Can Kael's Covenant ever be severed, and what separate mechanism would be required?
