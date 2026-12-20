@@ -107,3 +107,15 @@ Last updated: 2026-12-20
 - [x] Add links to all audit reports in MASTER_INDEX.md.
 - [x] Record final audit coverage and remaining creator decisions in 13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md.
 - [ ] Creator decisions and production tasks remain open; see the audit reports and priorities above.
+
+
+## PHASE 7 — Canon decision and story blueprint
+- [x] Create a creator decision register covering saga boundaries, Amaya's clue, Eternal Soul Stone, NULL GENESIS, Lunar Authority, chronology, realms/Veil Accord, factions, character arcs, and ending.
+- [x] Explicitly define Chapters 001–200 as the initial planning tranche, not the complete series; preserve continuation beyond Chapter 200.
+- [x] Preserve the seven-saga architecture without inventing final chapter ranges.
+- [ ] Creator approval: confirm the seven-saga order and define saga-level central conflicts before assigning chapter ranges.
+- [ ] Creator approval: decide D-02 through D-10 in `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md`.
+- [ ] Build the Series Macro Blueprint and Saga Boundary Matrix after the required decisions are approved.
+- [ ] Build the master chronology, character progression matrix, and mystery/payoff ledger.
+- [ ] Develop the extended roadmap for Chapters 201+ after saga-level dependencies are mapped.
+- [ ] Keep Chapter 001 DRAFT and all 001–200 roadmap beats PROPOSED until creator approval.
