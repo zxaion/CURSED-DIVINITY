@@ -120,3 +120,11 @@ Amaya's Lunar Authority can stabilize and influence the threshold associated wit
 
 ### Creator decision D-19 — Soul Rebellion stages (CONFIRMED CONCEPT)
 Soul Rebellion has three conceptual stages: **Resistance** (initial internal opposition), **Reversal** (limited disruption/turning back of Covenant influence), and **Sovereignty** (the Covenant can no longer directly govern the person's will). Sovereignty is autonomy of will, not automatic severance or erasure of the Covenant. Progression is not guaranteed; detailed mechanics and costs remain OPEN.
+
+
+### D-20 — Soul Rebellion mechanics (working canon)
+- Triggered when a person under a forced Soul Covenant consciously chooses against an imposed command; a self-defined conviction, promise, relationship, or remembered truth may act as an inner anchor.
+- Resistance briefly interrupts one direct command; costs soul-force fatigue and temporary ability instability.
+- Reversal requires understanding one Covenant clause; it can disrupt/turn back one identified command or influence once per focused confrontation. Costs substantial soul-force, temporary suppression of one personal ability, and leaves a detectable Rebellion Scar.
+- Sovereignty is rare autonomy of will against direct Covenant control, not severance. It leaves a permanent Sovereignty Scar and lasting soul-force burden; non-volitional clauses/ritual accounting may remain.
+- Astaroth may exploit external conditions and remaining clauses but cannot simply override Sovereignty. Progression is not guaranteed. Permanent severance requires a separate mechanism.
