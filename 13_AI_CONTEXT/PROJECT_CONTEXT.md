@@ -38,7 +38,7 @@ The Celestial Fracture was a cascading crisis caused by attempts to impose immut
 The current proposed Chapter 001–200 roadmap is the **initial planning tranche only**, not the complete comic or a series endpoint. The story continues beyond Chapter 200; future chapter ranges (201+) remain to be developed. It includes five provisional planning blocks, which do not reduce or replace the seven-saga architecture for the complete series. Do not force the unallocated Abyssal Descent, Divine War, Eternal Moon, or Last Creation material into arbitrary ranges just to fit the first 200 chapters. The 245–310 episode figure below is an indicative planning estimate only, not a fixed ceiling or approved final count. See `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md`.
 
 ## Artifact and factions
-Eternal Soul Stone connects to the Seven Origins and is central to Astaroth's plan. Amaya's pure lunar bloodline is required by the current premise; additional conditions and true purpose remain unsettled. Factions: Eclipse Order, Arcane Academy, Shadow Guild, Divine Watchers, Abyss Cult, Black Seraphim.
+The Eternal Soul Stone is a bounded interface to extra-Origin power and central to Astaroth's plan. Its ordinary uses require specific offerings; the Nameless Subject awakening attempt requires Memory + True Name + Soul Covenant. Amaya is the Lunar Anchor who can influence threshold conditions, not a mandatory offering for every Stone use. Factions: Eclipse Order, Arcane Academy, Shadow Guild, Divine Watchers, Abyss Cult, Black Seraphim.
 
 ## Seven planned sagas
 The Awakening; Arcane Academy; The Lost Kingdom; Abyssal Descent; The Divine War; The Eternal Moon; The Last Creation. Indicative planning estimate: 245–310 episodes (PROPOSED; not a fixed ceiling or approved final count). This macro structure remains the current series architecture until formally revised. The initial 001–200 roadmap is only the first planning tranche; the series continues beyond it.
@@ -55,7 +55,7 @@ Akira has five approved everyday outfits. Standard Casual (black-white-blue hood
 
 
 ## Official title and protagonist combat update — 2026-12-18
-The official comic title is **SEVEN SAGA** (the repository URL/name remains CURSED-DIVINITY). Akira uses his five approved everyday outfits for ordinary combat; he has no separate standard combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, weaknesses, and the exact relationship to NULL GENESIS remain to be developed.
+The official comic title is **SEVEN SAGA** (the repository URL/name remains CURSED-DIVINITY). Akira uses his five approved everyday outfits for ordinary combat; he has no separate standard combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, and weaknesses remain to be developed. NULL GENESIS is separate and does not automatically unlock, fuel, combine with, or dominate the forms.
 
 
 ## Amaya visual identity — owner-selected reference, 2026-12-19
@@ -65,73 +65,28 @@ The owner-designated Amaya reference image is the primary identity authority: lo
 ## Canon integration status — PHASE 8 (2026-12-20)
 The source-of-truth hierarchy and integrated canon status register are documented in `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md`. Domain source files own detailed facts; this context is a handoff summary only. Repeated proposals do not become canon. Working ages/heights, lore mechanics, saga boundaries, chapter ranges, the 245–310 episode estimate, and the proposed ending remain provisional unless explicitly approved. Chapters 001–200 are only the initial tranche; the story continues beyond Chapter 200.
 
-## Canon decision — Broken Moon
+## Phase 9 — current author-side canon summary (2026-12-21)
 
-Creator-approved (2026-12-20): **The Broken Moon is a consequence of the Celestial Fracture** (Celestial Fracture → Broken Moon). They are distinct cause and outcome, not the same event. Exact mechanism, timing, participants, scale, and relationship to Amaya's clue/pendant remain OPEN.
+### Cosmology and Broken Moon
+The Celestial Fracture was a cascading crisis caused by attempts to impose immutable definitions on the Origin architecture. The Broken Moon is its persistent cross-realm Lunar Continuity wound; the Human Realm's astronomical Moon was not physically split. The Seven Origins are mutually dependent principles, and Genesis is their structural grammar rather than a monarch above them. Full author-side model: `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
 
-## Creator decision — Eternal Soul Stone and Astaroth (2026-12-20)
+### Eternal Soul Stone
+The Stone was built after the Fracture by the Quiet Assembly as a bounded diagnostic/restorative interface. Astaroth later repurposed its Memory, True-Name, and Covenant registers for the Threefold Offering. The Stone is not the source, owner, or prison of the Nameless Subject. Operating mechanics: `07_ARTIFACTS/eternal_soul_stone_architecture.md`. Historical origin and ordinary offering ledger: `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`.
 
-**CONFIRMED:** The Eternal Soul Stone awakens/grants access to power outside the Seven Divine Origins and requires a specific offering. Astaroth intends to rebuild the entire world's order according to his will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
+Ordinary activation uses one specific offering appropriate to Nullification, Unmaking, or Reconstitution; it does not require the full Threefold Offering. Nullification uses a personally meaningful memory, Unmaking uses access to a practiced technique pattern, and Reconstitution uses an authentic remnant plus a participant's memory of the prior valid state. Registered offerings are not automatically refunded. A separate Ledger Release may recover a record with uncertain success and possible lasting damage. No character has yet demonstrated a successful Ledger Release.
 
-**PROPOSED only:** the Stone as a threshold to an Unwritten Principle; bounded law-negation/unmaking/reconstitution/contradiction/boundary effects; a Threefold Offering concept; the Subject as a paradox of Absence and Perfection; and Astaroth's staged ritual strategy. Exact offering, mechanics, costs, limits, Amaya's role, and the Subject's true nature remain OPEN. See `07_ARTIFACTS/eternal_soul_stone.md`.
+The Nameless Subject awakening attempt requires all three components: Memory + True Name + Soul Covenant. They may come from one participant or be distributed. Astaroth can force offerings, but coercion does not guarantee stable operation or obedience. Soul Rebellion has Resistance → Reversal → Sovereignty; Sovereignty blocks direct governance of a person's will but does not automatically sever the Covenant or erase its non-volitional traces.
 
-## Latest creator canon decision — D-13: Amaya / The Lunar Anchor (2026-12-20)
+### Amaya — Lunar Anchor and Moonveil Pendant
+Amaya can stabilize, constrain, disrupt, or alter the Stone's threshold conditions; she cannot create missing offerings or command the Subject. During the First Stone Incident, she altered phase alignment and stopped progression before Threshold Opening, at the cost of reduced precision for the rest of that confrontation. Her full progression and long-term costs remain under development.
 
-Amaya's Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the awakening of The Nameless Subject. She can also constrain, disrupt, or alter the awakening conditions. Astaroth needs her capability but cannot fully control her power or choices. She is not merely ritual fuel and is not established as a mandatory offering for every Stone activation. Exact mechanics, costs, limits, counters, and failure states remain OPEN. See 04_CHARACTERS/amaya_kurogane.md and Section 7 of 07_ARTIFACTS/eternal_soul_stone.md.
+Before her abduction, Amaya preserved an incomplete phase-imprint in the Moonveil Pendant. The imprint points to an older Broken Moon event but does not reveal the full history, identify the pursuer, or locate Amaya. Chapter 001 must show only the restrained silver glint and no explanation.
 
+### NULL GENESIS
+Akira's progression is Dormant Irregularity → NULL SIGHT → NULL TRACE → NULL DOMAIN → GENESIS NULL. It is a bounded anomaly, not an Origin, Eidolon path, Stone power, or guaranteed counter to the Nameless Subject. Each stage has costs, failure states, and counterplay. Full specification: `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
 
-## Creator decision D-14 — Threefold Offering for the awakening ritual
-
-- **CONFIRMED (2026-12-20):** The ritual to awaken The Nameless Subject requires all three offerings together: **Memory + True Name + Soul Covenant**.
-- These are cumulative mandatory components of that specific awakening ritual, not mutually exclusive alternatives.
-- **Scope boundary:** this decision does not make all three offerings mandatory for every ordinary use of the Eternal Soul Stone. Requirements for other uses remain OPEN.
-- **Still OPEN:** who provides each component, consent/validity rules, exact metaphysical transaction, persistence or consumption, interruption, costs, and consequences.
-
-
-## Creator decision D-15 — Offering components may come from different participants
-
-- **CONFIRMED (2026-12-20):** Memory, True Name, and Soul Covenant do not have to be supplied by the same individual.
-- The three components may come from one participant or be distributed among multiple participants.
-- **Invariant:** all three components remain mandatory for the Nameless Subject's awakening ritual. Distributing them among participants does not substitute for or reduce any component.
-- No fixed participant count or mandatory allocation pattern is established.
-- **Still OPEN:** how the Stone validates each component, consent requirements, exact consequences, whether coercion can produce a valid offering, and what happens if a participant withdraws or the ritual is interrupted.
-
-
-## Creator decision D-16 — Astaroth can force offerings
-
-- **CONFIRMED (2026-12-20):** Astaroth can force other people to provide offerings for the Eternal Soul Stone; offerings do not have to be voluntary.
-- The Nameless Subject's awakening still requires all three components: **Memory + True Name + Soul Covenant**. Under D-15, the components may be supplied by one participant or distributed among multiple participants.
-- This confirms Astaroth's coercive method, not the complete metaphysical validation process.
-- **Still OPEN:** how the Stone validates coerced components, whether all three can be forced by identical means, and how resistance, interruption, and failed binding work. Coercion must carry narrative and moral consequences.
-
-
-## Creator decision D-17 — Forced Soul Covenant can be resisted
-
-- **CONFIRMED (2026-12-20):** A person whose Soul Covenant was forced by Astaroth can resist it from within after it has been bound.
-- Forced binding does not guarantee total obedience or erase the participant's agency.
-- Resistance is possible, but automatic escape, guaranteed severance, and immunity to every covenant effect are not established.
-- **Still OPEN:** triggers, methods, strength, duration, costs, possible outcomes, detectability, and countermeasures.
-
-
-## Creator decision D-18 — Soul Rebellion concept
-
-- **CONCEPT CONFIRMED (2026-12-20):** the internal resistance against a forced Soul Covenant is named **Soul Rebellion**.
-- It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
-- It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
-- **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
-
-
-### Creator decision D-19 — Soul Rebellion stages (CONFIRMED CONCEPT)
-Soul Rebellion has three conceptual stages: **Resistance** (initial internal opposition), **Reversal** (limited disruption/turning back of Covenant influence), and **Sovereignty** (the Covenant can no longer directly govern the person's will). Sovereignty is autonomy of will, not automatic severance or erasure of the Covenant. Progression is not guaranteed; detailed mechanics and costs remain OPEN.
-
-
-### D-20 — Soul Rebellion mechanics (working canon)
-- Triggered when a person under a forced Soul Covenant consciously chooses against an imposed command; a self-defined conviction, promise, relationship, or remembered truth may act as an inner anchor.
-- Resistance briefly interrupts one direct command; costs soul-force fatigue and temporary ability instability.
-- Reversal requires understanding one Covenant clause; it can disrupt/turn back one identified command or influence once per focused confrontation. Costs substantial soul-force, temporary suppression of one personal ability, and leaves a detectable Rebellion Scar.
-- Sovereignty is rare autonomy of will against direct Covenant control, not severance. It leaves a permanent Sovereignty Scar and lasting soul-force burden; non-volitional clauses/ritual accounting may remain.
-- Astaroth may exploit external conditions and remaining clauses but cannot simply override Sovereignty. Progression is not guaranteed. Permanent severance requires a separate mechanism.
-
+### Remaining Phase 9 questions
+Astaroth's curse origin and exact binding effect; the First Creator's present state and final motive; the individual identities of the Quiet Assembly; Amaya's complete Lunar Anchor progression; the final fate of the Stone and the Nameless Subject; and whether the Broken Moon wound can be healed, transformed, or only lived with remain unresolved.
 
 ## Canon faction — Shadow Guild (2026-12-20)
 
