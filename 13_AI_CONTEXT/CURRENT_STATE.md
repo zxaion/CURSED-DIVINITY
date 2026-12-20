@@ -18,13 +18,14 @@ Last updated: 2026-12-21
 - [x] Comic-wide anime-stylized art direction synchronized across the visual bible and Chapter 001 prompt language.
 - [x] English-master / separate Indonesian-localization workflow documented.
 
-## Phase 9 — Batch 2 source synchronization (2026-12-21)
+## Phase 9 — integrated canon batches 2–4 (2026-12-21)
 - [x] Replaced Akira's conflicting legacy NULL GENESIS progression with the five-stage Phase 9 model.
 - [x] Synchronized the Eidolon framework to distinguish NULL GENESIS from Eidolon paths, Origin transformations, and the Eternal Soul Stone.
 - [x] Added Amaya's Moonveil Pendant clue and independent knowledge state to her character dossier.
 - [x] Synchronized cosmology, timeline, Chapter 001 continuity locks, and Open Mysteries with the Broken Moon author-side truth.
 - [x] Added the Eternal Soul Stone history and offering ledger: Quiet Assembly origin, Astaroth's later repurposing, ordinary offering categories, persistence, and Ledger Release.
-- [x] Complete the detailed Astaroth curse history and operational plan.
+- [x] Complete Astaroth's Closed-Gate Edict, Cinder Authority, and operational constraints.
+- [x] Complete Amaya's five-stage Lunar Authority progression, phase-debt costs, Lunar Scar limits, and First Stone Incident baseline.
 - [ ] Run cross-file continuity QA across all Phase 9 canon additions.
 
 ## Phase 9 — first integrated canon batch (2026-12-20)
