@@ -30,11 +30,11 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 
 ## Eternal Soul Stone
 - True original purpose?
-- Exact capabilities and impossibilities?
-- What are the activation requirements for uses other than the Nameless Subject's awakening ritual?
+- What is the Stone's original history, and who created or repurposed it?
+- What additional offering categories, if any, apply to ordinary activations?
 - Can it be used without consuming or damaging a soul?
 - What happens if activation is interrupted?
-- What validates each of the three mandatory offerings, and what are the consent, coercion, withdrawal, and interruption rules?
+- What remains unknown about long-term offering persistence, recovery, and the Stone's historical design?
 
 ## World and factions
 - Who created/enforces the Veil Accord?
@@ -57,7 +57,7 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 
 - **CONFIRMED:** awakens/grants access to power outside the Seven Divine Origins; requires a specific offering. Not an eighth Origin.
 - **CONFIRMED:** Astaroth intends to use it to awaken the Nameless Subject and rebuild the world's order according to his will.
-- **OPEN:** exact offering, voluntariness, activation, original origin, actual abilities, costs, limits, counters, interruption/failure, and Amaya's exact role.
+- **CANON ARCHITECTURE:** three bounded expression classes (Nullification, Unmaking, Reconstitution); distinct ordinary activation and five-state awakening sequence; component validation; coercion and Soul Rebellion interactions; Amaya's threshold operations and counterplay. See `07_ARTIFACTS/eternal_soul_stone_architecture.md`.\n- **OPEN:** Stone's historical origin, complete ordinary-use offering catalogue, offering recovery/persistence, exact numeric ranges and long-term costs, and the Subject's final manifestation/outcome.
 - **PROPOSED:** the Stone is a threshold/interface to an Unwritten Principle. See `07_ARTIFACTS/eternal_soul_stone.md`; do not promote proposal mechanics to canon.
 
 ## The Nameless Subject — Ketiadaan dan Kesempurnaan
