@@ -90,3 +90,11 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - **Invariant:** all three components remain mandatory for the Nameless Subject's awakening ritual. Distributing them among participants does not substitute for or reduce any component.
 - No fixed participant count or mandatory allocation pattern is established.
 - **Still OPEN:** how the Stone validates each component, consent requirements, exact consequences, whether coercion can produce a valid offering, and what happens if a participant withdraws or the ritual is interrupted.
+
+
+## Creator decision D-16 — Astaroth can force offerings
+
+- **CONFIRMED (2026-12-20):** Astaroth can force other people to provide offerings for the Eternal Soul Stone; offerings do not have to be voluntary.
+- This applies within the existing offering framework. For the Nameless Subject's awakening, all three components remain mandatory: Memory + True Name + Soul Covenant. Under D-15, they may be supplied by one participant or distributed among several.
+- **Still OPEN:** exact Stone validation of coerced components; whether all three components can be forced by the same means; how resistance, interruption, and failed binding work; and whether the Stone distinguishes coercion from consent at a metaphysical level.
+- Do not treat coercion as proof that every forced component automatically succeeds. Preserve these validation mechanics as unresolved.
