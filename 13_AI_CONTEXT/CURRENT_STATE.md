@@ -26,7 +26,15 @@ Last updated: 2026-12-20
 - [x] Added the Eternal Soul Stone history and offering ledger: Quiet Assembly origin, Astaroth's later repurposing, ordinary offering categories, persistence, and Ledger Release.
 - [ ] Complete the detailed Astaroth curse history and operational plan; then run cross-file continuity QA.
 
-## Phase 9 — first integrated canon batch (2026-12-20)\n- [x] Author-side cosmology and interdependent Seven Origin functions documented.\n- [x] Celestial Fracture and Broken Moon mechanism defined; Broken Moon remains a cross-realm Lunar Continuity wound.\n- [x] Moonveil Pendant and Amaya's incomplete phase-imprint clue defined without changing Chapter 001's restrained reveal.\n- [x] NULL GENESIS progression, costs, limits, failure states, and counterplay documented.\n- [ ] Synchronize the detailed character/system source files and test all downstream continuity references.\n\n## Still to do
+## Phase 9 — first integrated canon batch (2026-12-20)
+- [x] Author-side cosmology and interdependent Seven Origin functions documented.
+- [x] Celestial Fracture and Broken Moon mechanism defined; Broken Moon remains a cross-realm Lunar Continuity wound.
+- [x] Moonveil Pendant and Amaya's incomplete phase-imprint clue defined without changing Chapter 001's restrained reveal.
+- [x] NULL GENESIS progression, costs, limits, failure states, and counterplay documented.
+- [x] Synchronize the detailed character/system source files with the Phase 9 canon batch.
+- [ ] Test all downstream continuity references and resolve any remaining conflicts.
+
+## Still to do
 - [ ] Final canon lock for cosmology and chronology.
 - [ ] Final supporting cast approval and character sheets.
 - [ ] Full technique encyclopedia and balance audit.
@@ -42,8 +50,8 @@ Last updated: 2026-12-20
 - [ ] Create definitive room reference images and validate Chapter 001 panels against them.
 - [x] Synchronize the approved comic-wide anime visual direction across production documentation.
 1. Review Saga I's 30 chapter outlines and approve/revise major story beats.
-2. Resolve the Broken Moon incident and its causal relationship to the pendant.
-3. Decide what Amaya knows before the abduction and what clue she leaves Akira.
+2. Develop the consequences and potential remedies for the Broken Moon's Lunar Continuity wound.
+3. Continue Amaya's independent investigation and reveal the Moonveil Pendant clue gradually.
 4. Name and define the recurring Eclipse Order hunter.
 5. Confirm Akira and Amaya's family history.
 6. Convert Chapter 001 into a 40–60 panel production script.
@@ -287,8 +295,18 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Integrated Soul Rebellion as a possible disruption of Covenant support without automatic erasure of all ritual components.
 - Defined Amaya's Lunar Anchor threshold functions, the five-state awakening sequence, failure states, costs, and counterplay.
 - Updated Eternal Soul Stone specification, Master Index, Open Mysteries, Project Context, Next Tasks, Continuity Log, and Changelog.
-- Stone history, ordinary offering catalogue, exact long-term costs, and final Subject outcome remain OPEN.
-\n\n## 2026-12-20 — First Stone Incident\n- Added `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md` as a canon story-arc blueprint.\n- Demonstrated one bounded ordinary Nullification with a specific memory offering; long-term fate of that memory remains unresolved.\n- Demonstrated all three awakening components distributed among participants, with the forced Covenant recognized but disrupted by Resistance.\n- Amaya altered the threshold phase and prevented Threshold Opening; she did not erase offerings or free the Bound Witness.\n- Malrec's evidence distinguishes the Stone's observed operation from Astaroth's interpretation.\n- Connected the chamber route to partial Shadow Guild compromise without faction-wide blame.\n- Kael's separate Forced Soul Covenant remains unchanged. Saga/chapter placement remains OPEN.\n
+- Stone history and ordinary offering categories are documented in the Phase 9 ledger; individual Quiet Assembly identities, exact numerical endurance limits, and final Subject outcome remain OPEN.
+
+
+## 2026-12-20 — First Stone Incident
+- Added `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md` as a canon story-arc blueprint.
+- Demonstrated one bounded ordinary Nullification with a specific memory offering; long-term fate of that memory remains unresolved.
+- Demonstrated all three awakening components distributed among participants, with the forced Covenant recognized but disrupted by Resistance.
+- Amaya altered the threshold phase and prevented Threshold Opening; she did not erase offerings or free the Bound Witness.
+- Malrec's evidence distinguishes the Stone's observed operation from Astaroth's interpretation.
+- Connected the chamber route to partial Shadow Guild compromise without faction-wide blame.
+- Kael's separate Forced Soul Covenant remains unchanged. Saga/chapter placement remains OPEN.
+
 
 ## Delegated execution status — 2026-12-20
 - The owner delegated all remaining creative development phases to the assistant and assigned themselves the publisher role.
