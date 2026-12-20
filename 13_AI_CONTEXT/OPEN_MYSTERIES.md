@@ -1,6 +1,6 @@
 # OPEN MYSTERIES
 
-Do not invent definitive answers without marking them PROPOSED and obtaining approval.
+Do not invent definitive answers outside the delegated creative authority. Unresolved questions remain OPEN; any new author-side decisions must be recorded in their source files and changelog.
 
 ## Cosmology
 - What is the First Creator's present state and final motive for withdrawing from direct intervention?
@@ -57,7 +57,9 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 
 - **CONFIRMED:** awakens/grants access to power outside the Seven Divine Origins; requires a specific offering. Not an eighth Origin.
 - **CONFIRMED:** Astaroth intends to use it to awaken the Nameless Subject and rebuild the world's order according to his will.
-- **CANON ARCHITECTURE:** three bounded expression classes (Nullification, Unmaking, Reconstitution); distinct ordinary activation and five-state awakening sequence; component validation; coercion and Soul Rebellion interactions; Amaya's threshold operations and counterplay. See `07_ARTIFACTS/eternal_soul_stone_architecture.md`.\n- **CANON HISTORY & OFFERING LEDGER:** the Stone was built after the Celestial Fracture by the Quiet Assembly as a bounded diagnostic/restorative interface; Astaroth later repurposed its three registers for the Threefold Offering. Ordinary offering categories and Ledger Release limits are defined in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`.\n- **OPEN:** individual Quiet Assembly identities, exact construction location, full archive trail, exact numerical endurance limits, and the Subject's final manifestation/outcome.
+- **CANON ARCHITECTURE:** three bounded expression classes (Nullification, Unmaking, Reconstitution); distinct ordinary activation and five-state awakening sequence; component validation; coercion and Soul Rebellion interactions; Amaya's threshold operations and counterplay. See `07_ARTIFACTS/eternal_soul_stone_architecture.md`.
+- **CANON HISTORY & OFFERING LEDGER:** the Stone was built after the Celestial Fracture by the Quiet Assembly as a bounded diagnostic/restorative interface; Astaroth later repurposed its three registers for the Threefold Offering. Ordinary offering categories and Ledger Release limits are defined in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`.
+- **OPEN:** individual Quiet Assembly identities, exact construction location, full archive trail, exact numerical endurance limits, and the Subject's final manifestation/outcome.
 - **CANON ARCHITECTURE:** the Stone is an interface and regulator for bounded extra-Origin expressions, not the source, owner, or prison of the Nameless Subject. See `07_ARTIFACTS/eternal_soul_stone_architecture.md`.
 
 ## The Nameless Subject — Ketiadaan dan Kesempurnaan
