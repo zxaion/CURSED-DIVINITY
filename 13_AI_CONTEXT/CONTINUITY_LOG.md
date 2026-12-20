@@ -215,3 +215,11 @@
 - Selected existing roster character Kael Veyron rather than inventing a new supporting character for the Bound Witness role.
 - Added `04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md` and integrated his proposed arc into the character case study, supporting roster, index, relationships, and arc engineering.
 - His expanded backstory, sealed-record operation, exact Covenant clause, chapter placement, and final fate remain OPEN/PROPOSED.
+
+## 2026-12-20 — Shadow Guild faction profile (PROPOSED)
+- Added `06_FACTIONS/shadow_guild_profile_proposed.md`, preserving the established decentralized network of mercenaries, information brokers, artifact thieves, and supernatural operatives.
+- Proposed the Convening Table, contract brokers, field cells, fragmented Archive Keepers, independent affiliates, recruitment/training practices, operational specialties, resource model, contract ethics, and internal ideological divisions.
+- Added proposed relationships with the Eclipse Order, Arcane Academy, Divine Watchers, Abyss Cult, Black Seraphim, and independent communities.
+- Developed a bounded Astaroth infiltration model: compromised routes and intermediaries do not establish Guild-wide allegiance.
+- Connected Kael's proposed sealed-record incident to the faction while leaving his exact final operation, departure status, record provenance, and Guild response OPEN.
+- Updated `06_FACTIONS/factions.md`, `MASTER_INDEX.md`, and `04_CHARACTERS/relationships.md`. All new faction details remain PROPOSED.
