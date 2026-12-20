@@ -254,3 +254,12 @@ Implement the working rules: conscious self-determination against an imposed com
 - [x] Define operational layers, command limits, recruitment, resources, Stone-related responsibilities, and internal ideological fractures.
 - [x] Align Astaroth's character profile with the approved objective and link the authoritative faction dossier.
 - [ ] Develop the first Black Seraphim operational arc and its intersection with Amaya's captivity, the Eternal Soul Stone, and the Shadow Guild evidence trail. Keep exact saga/chapter placement open.
+
+
+## The Nameless Subject — metaphysical foundation completed 2026-12-20
+- [x] Lock the core duality of Ketiadaan (Absence) and Kesempurnaan (Perfection) as a paradox outside the Seven Origins' classification.
+- [x] Establish that extra-Origin status does not mean automatic superiority, victory over the Origins, omniscience, or omnipotence.
+- [x] Separate the Subject's verified metaphysical model from Astaroth's beliefs and other factions' interpretations.
+- [x] Define its relationship to the Eternal Soul Stone, Threefold Offering, and Amaya's Lunar Anchor without changing their confirmed mechanics.
+- [x] Add the authoritative dossier at `02_MYTHOLOGY/nameless_subject.md` and synchronize cosmology, Stone specification, index, and AI handoff.
+- [ ] Develop the first evidence-based manifestation sequence through character decisions; keep its full awareness, origin, capability set, and final outcome unresolved.
