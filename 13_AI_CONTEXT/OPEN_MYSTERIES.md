@@ -125,3 +125,12 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - **Sovereignty:** the Covenant can no longer directly govern the person's will. This means autonomy of will, **not automatic severance or erasure of the Covenant**; residual effects/consequences may remain.
 - The stages are conceptual, not guaranteed progression or universal power levels.
 - **Still OPEN:** triggers, eligibility, progression conditions, exact effects, costs, duration, residual bond effects, detection, counters, and any separate severance condition.
+
+
+## D-20 — Soul Rebellion mechanics and costs (design direction set)
+- **Trigger:** a person under a forced Soul Covenant consciously asserts a choice that contradicts its imposed will. A personal conviction, promise, relationship, or remembered truth may serve as an inner anchor; no one anchor is mandatory.
+- **Resistance:** interrupts/falters one direct command briefly. Cost: soul-force fatigue and temporary instability in the person's abilities. Reactive and momentary.
+- **Reversal:** after understanding one specific Covenant clause, the person can disrupt/turn back one identified command or influence for a short interval, once per focused confrontation. Cost: substantial soul-force expenditure, temporary suppression of one personal ability, and a detectable Rebellion Scar. It cannot rewrite the Covenant, control Astaroth, or redirect the bond onto another person.
+- **Sovereignty:** rare culmination in which the Covenant can no longer dictate the person's decisions, intentions, or voluntary actions. Cost: permanent Sovereignty Scar and a lasting soul-force burden that makes peak personal abilities more demanding. It does not sever the Covenant; non-volitional clauses, traceability, and ritual accounting may remain.
+- Astaroth can detect Rebellion more reliably after Reversal but cannot read thoughts or simply suppress Sovereignty. He may exploit external circumstances and remaining non-volitional clauses.
+- Stages are not guaranteed; no stage cancels unrelated magic or bonds. Permanent Covenant severance requires a separate mechanism and remains unresolved.
