@@ -262,3 +262,12 @@
 - Marked the former proposed Shadow Guild and Kael arc documents SUPERSEDED.
 - Updated faction directory, Master Index, character index, supporting cast, relationships, Project Context, Current State, Next Tasks, and Continuity Log.
 - Kept only future outcomes (including the missing operatives' fate and the Ash Register's final disposition) open for later storytelling.
+
+
+## 2026-12-20 — Shadow Guild named leadership and operative roster (CANON)
+- Added `06_FACTIONS/shadow_guild_character_dossier.md` with all five current Convening Table members, bloc leadership voices, and their political/ethical conflicts.
+- Established the current issue-specific containment majority: Dain Orrel, Corven Hale, and Neris Quill; Neris remains Black Ledger-aligned.
+- Added Veyr Salk as the compromised broker in the Astaroth-linked channel, without elevating him to mastermind.
+- Named and characterized the two missing Open Hand operatives: Tessa Ruun and Iven Marr. Their status remains missing, not confirmed dead.
+- Updated character index, relationships, Master Index, Project Context, Current State, and Next Tasks.
+- Preserved all unresolved outcomes and avoided adding new power-system categories or abilities.
