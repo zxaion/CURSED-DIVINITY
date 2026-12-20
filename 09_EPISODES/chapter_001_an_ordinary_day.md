@@ -411,7 +411,7 @@ All visible lettering in Chapter 001 artwork must be English only: dialogue, nar
 - [ ] Watcher remains anonymous and is not confirmed as supernatural.
 - [ ] Pendant remains unidentified; silver glint is brief and ambiguous.
 - [ ] Dialogue balloons have room; no generated text in art.
-- [ ] EN and ID dialogue carry the same intent.
+- [ ] English master dialogue is consistent; any later Indonesian localization preserves the same plot intent in a separate edition.
 - [ ] Panel order and visual direction read clearly on a narrow phone screen.
 - [ ] Chapter ends on mystery and emotional tension, not an action cliffhanger.
 
