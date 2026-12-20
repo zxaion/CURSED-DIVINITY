@@ -263,6 +263,6 @@ The detailed three-encounter sequence is maintained in `04_CHARACTERS/soul_coven
 - **Akira:** moves from trying to break the bond for another person toward respecting their agency and coordinating without taking control.
 - **Amaya:** independently investigates Stone/Covenant interactions as The Lunar Anchor and uses limited threshold interference to create opportunities, not automatic liberation.
 - **Astaroth:** adapts from command testing to clause containment and external leverage; his coercive method exposes the contradiction in his anti-coercion ideology.
-- **Bound Witness (placeholder):** recurring supporting-role slot demonstrates Resistance, Reversal, and Sovereignty across separate encounters. Their identity, background, and casting remain OPEN; do not silently canonize a new character.
+- **Kael Veyron:** existing working-roster character selected as the proposed recurring case character for Resistance, Reversal, and Sovereignty. His expanded backstory and arc remain PROPOSED; see `04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md`.
 
 The stages must change relationships and strategy, with persistent costs. Sovereignty does not sever the Covenant. Exact ritual validation and the effect of resistance on the Threefold Offering remain OPEN.
