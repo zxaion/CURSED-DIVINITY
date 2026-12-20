@@ -313,3 +313,15 @@ Last updated: 2026-12-21
 - The execution framework is recorded in 13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md.
 - This delegation does not mean the remaining phases are complete; work must be authored, integrated, and checked in repository batches.
 - Publisher-level matters remain separate: platform/account access, release schedule, commercial terms, monetization, and explicit changes to owner-established canon.
+
+
+## Creator requirement — 700 main chapters (2026-12-21)
+- [x] Recorded the creator-established target of exactly 700 numbered main chapters, Chapters 001–700.
+- [x] Explicitly excluded development chapters, bonus/side stories, and movie/animation adaptation material from the 700 count.
+- [x] Added the working seven-saga allocation: I 001–060; II 061–200; III 201–300; IV 301–390; V 391–500; VI 501–600; VII 601–700.
+- [x] Preserved SOLARIUS 070–100 and TSUKUYOMI 150–200 target windows.
+- [x] Added the 700-Chapter Master Series Architecture and indexed it.
+- [ ] Reconcile the existing 001–200 roadmap with the new Saga I / Saga II boundaries.
+- [ ] Complete broader repository continuity QA before expanding the roadmap to 001–700.
+- [ ] Build chapter-level arc architecture, character-state ledgers, and mystery/payoff ledgers for all seven sagas.
+- [ ] Build separate development and movie/animation adaptation dossiers after main-canon source material is stable.
