@@ -87,6 +87,9 @@ Akira's progression is Dormant Irregularity → NULL SIGHT → NULL TRACE → NU
 
 
 
+### Six realms and Veil Accord
+The six realms are the Human Realm, Spirit Realm, Cursed Realm, Divine Realm, Abyss, and Lost Dimension. They are distinct environments/layers, not additional Origins. Crossings require an Origin Anchor, a Destination Signature, and a Threshold Window; ordinary travel does not produce time travel. The Veil Accord is a post-Fracture political compact established by six realm representatives, coordinated by the Accord Custodians and enforced through local authorities. Its Human Realm concealment system preserves evidence and is imperfect; routine mass memory alteration is prohibited. Full sources: `03_WORLD_BUILDING/six_realms.md` and `03_WORLD_BUILDING/veil_accord_and_realm_travel.md`.
+
 ### Astaroth — Closed-Gate Edict
 Astaroth was the Seraph of Divergence and discovered the Immutable Concordance, a coalition project to impose one fixed interpretation of the Origin principles across all realms. He opposed it, then used Compulsory Oaths to force support for his counter-operation; his actions contributed to the Celestial Fracture. Surviving celestial authorities later imposed the Closed-Gate Edict, severing his stable celestial channel, restricting major realm crossings, and limiting his remaining Cinder Authority to bounded local effects and prepared anchors. Major exertion creates Cinder feedback and a detectable Cinder Trace. The Edict does not control his thoughts or compel his later choices. He needs the Stone and Amaya's Lunar Anchor capability to attempt a threshold opening beyond his restricted authority. Full source: `02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md`.
 
@@ -139,4 +142,4 @@ Astaroth was the Seraph of Divergence and discovered the Immutable Concordance. 
 
 Amaya's Lunar Authority progresses through Lunar Echo → Moonlit Perception → Anchor Thread → Counterphase → Lunar Accord. Phase debt and Lunar Scar are defined costs. Her First Stone Incident intervention is an early Counterphase use, not full mastery. Full source: `04_CHARACTERS/amaya_lunar_authority_progression.md`.
 
-Phase 9 remains active until six-realm/Veil Accord rules and the remaining historical mysteries are integrated and the full continuity audit is clean. Phase 10 seven-saga architecture follows that audit.
+Phase 9's primary lore frameworks are now documented. It remains active pending the broader repository continuity audit and any required source corrections; Phase 10 seven-saga architecture follows that audit.
