@@ -137,7 +137,7 @@ These are proposed scene allocations, not fixed saga placement or final outcomes
 - Akira's NULL GENESIS is not an instant Covenant eraser.
 - Amaya's Lunar Authority can influence threshold conditions but does not grant universal control over the Stone or another person's soul.
 - Astaroth can adapt tactically but cannot simply override Sovereignty.
-- Keep the Stone's actual validation rules for coerced Memory, True Name, and Soul Covenant OPEN.
+- Use the current Stone validation rules for coerced Memory, True Name, and Soul Covenant; the First Stone Incident is the demonstrated baseline. Do not reopen resolved component roles as a free-standing proposal.
 - Do not assign exact chapter numbers until the seven-saga boundaries and existing roadmap are reconciled.
 
 ## 9. Open decisions for later story work
@@ -147,7 +147,7 @@ These are proposed scene allocations, not fixed saga placement or final outcomes
 - What specific Covenant clause creates the Reversal opportunity?
 - What non-volitional clause remains after Sovereignty?
 - Can Kael's Covenant ever be severed, and what separate mechanism would be required?
-- What does the Stone record when one component is resisted or interrupted?
+- How do later characters interpret and respond to the First Stone Incident's demonstrated distinction between component registration and stable Covenant execution?
 - How much of Amaya's threshold discovery is known to Astaroth?
 
 ## 10. Production acceptance checklist
