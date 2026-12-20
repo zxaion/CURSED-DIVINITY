@@ -16,7 +16,7 @@ The conflict must never read as a simple power-up ladder. Every stage changes a 
 
 Akira initially approaches the Covenant as a tactical problem: identify its structure, find the control point, and break it. His early weakness is that he may treat another person's freedom as something he must personally deliver.
 
-A bound person's Resistance teaches him that the victim is still an acting subject, not a device waiting for rescue. During a later Reversal, Akira must follow the person's chosen plan rather than seize control of the moment. His mature test is to respect a Sovereign person's decision even when it conflicts with his preferred rescue strategy.
+A bound person's Resistance teaches him that the bound person is still an acting subject, not a device waiting for rescue. During a later Reversal, Akira must follow the person's chosen plan rather than seize control of the moment. His mature test is to respect a Sovereign person's decision even when it conflicts with his preferred rescue strategy.
 
 **Character payoff:** Akira learns that protecting someone is not the same as deciding for them. His NULL GENESIS must not automatically erase a Soul Covenant; understanding, trust, and the victim's own choices remain necessary.
 
@@ -40,15 +40,15 @@ Astaroth adapts by exploiting external circumstances, deadlines, non-volitional 
 
 **Character payoff:** Astaroth becomes more frightening because he adapts intelligently, but his central contradiction becomes harder to deny.
 
-## 3. Recurring case character — The Bound Witness (placeholder)
+## 3. Kael Veyron — The Silent Phantom as the Kael (PROPOSED)
 
-Use one recurring, currently unnamed supporting character as the clearest on-page demonstration of the three stages. This is a casting slot, not a finalized new character identity. Their name, background, faction, age, and ultimate fate remain OPEN until matched to an existing approved profile or separately approved.
+Use **Kael Veyron**, already listed in the supporting roster as a former Shadow Guild operative and soul-combat specialist. This is a proposed expansion of an existing working character, not a newly invented cast member. His working age remains 19 as recorded in the roster; no additional biography, family history, or final fate is locked.
 
-The Witness is forced into a Soul Covenant by Astaroth's network and becomes a source of evidence about how the Covenant behaves. They are not a disposable victim and must have a personal objective unrelated to helping Akira.
+**Why Kael fits:** his stealth and soul-combat background makes him capable of noticing patterns in a Covenant, while his guarded personality and unresolved past make the cost of forced control personal. His arc must not reduce him to a demonstration device.
 
-**Personal objective proposal:** preserve proof that Astaroth's operation is coercive and prevent other captives from being used as interchangeable ritual components.
+**Independent objective proposal:** protect the identities and whereabouts of former Shadow Guild contacts whose safety depends on information he carries, while preserving evidence that Astaroth's network is coercing people. He wants to settle the consequences of his own past on his own terms, not become Akira's subordinate.
 
-Do not give the Witness all three stages in one confrontation. Their progress must be distributed across separate encounters with meaningful recovery and setbacks.
+Astaroth's network forces a Covenant onto Kael after capturing him during an operation involving a sealed Shadow Guild record. The record contains evidence of the network's recruitment and coercion methods. The exact operation, location, and chapter placement remain OPEN. Kael's Soul Rebellion unfolds across separate encounters with recovery, setbacks, and lasting consequences.
 
 ## 4. Story sequence — three encounters, three choices
 
@@ -56,47 +56,47 @@ Do not give the Witness all three stages in one confrontation. Their progress mu
 
 **Placement:** early-to-middle story, after the audience understands that Amaya is being targeted; exact saga/chapter OPEN.
 
-Astaroth's agent orders the Bound Witness to surrender a piece of information or carry out a task that would expose another captive. The Covenant exerts pressure, but the Witness consciously chooses not to comply. The command falters only briefly.
+Astaroth's agent orders the Kael to surrender a piece of information or carry out a task that would expose another captive. The Covenant exerts pressure, but Kael consciously chooses not to comply. The command falters only briefly.
 
-- The Witness uses that interval to conceal or alter one piece of evidence, not to defeat the captor.
+- Kael uses that interval to conceal or alter one piece of evidence, not to defeat the captor.
 - The effort leaves them exhausted and their own supernatural ability unstable.
 - Akira witnesses the result and initially mistakes it for a technique that can be copied.
-- Amaya recognizes that the interruption came from the Witness's decision, not from her Lunar Authority.
+- Amaya recognizes that the interruption came from Kael's decision, not from her Lunar Authority.
 - Astaroth learns that the bond is not producing perfectly reliable obedience.
 
-**Relationship change:** Akira begins to understand that the Witness is already resisting before he arrives. Amaya chooses to protect the Witness's agency rather than explain them as a ritual component.
+**Relationship change:** Akira begins to understand that Kael is already resisting before he arrives. Amaya chooses to protect Kael's agency rather than explain them as a ritual component.
 
 ### Encounter B — Reversal: the clause turned against its immediate purpose
 
-**Placement:** a later return, after the Witness and Amaya have gathered enough evidence to identify one specific Covenant clause.
+**Placement:** a later return, after Kael and Amaya have gathered enough evidence to identify one specific Covenant clause.
 
-The Witness learns that the Covenant contains a defined command condition. During a focused confrontation, they trigger Reversal against that one identified influence. The effect creates a short opening; it does not rewrite the contract or transfer control to the Witness.
+Kael learns that the Covenant contains a defined command condition. During a focused confrontation, they trigger Reversal against that one identified influence. The effect creates a short opening; it does not rewrite the contract or transfer control to Kael.
 
-- The Witness uses the opening to prevent a specific action or expose the command's structure.
+- Kael uses the opening to prevent a specific action or expose the command's structure.
 - The cost is substantial soul-force expenditure, temporary suppression of one personal ability, and a visible Rebellion Scar.
 - Astaroth can now detect the rebellion more reliably and changes his operational plan.
-- Akira must follow the Witness's timing rather than rush in and disrupt the only opening.
+- Akira must follow Kael's timing rather than rush in and disrupt the only opening.
 - Amaya interferes with the surrounding threshold only enough to prevent the Stone's conditions from exploiting the opening; she does not perform the Reversal for them.
 
-**Relationship change:** Akira learns to coordinate rather than take over. Amaya and the Witness develop trust based on truthful information, not rescue promises.
+**Relationship change:** Akira learns to coordinate rather than take over. Amaya and Kael develop trust based on truthful information, not rescue promises.
 
 ### Encounter C — Sovereignty: the command loses its authority
 
 **Placement:** late in the Stone conflict, not necessarily the final confrontation.
 
-Astaroth attempts to force the Witness into a voluntary-looking action that would complete part of his plan. The Witness reaches Sovereignty through accumulated choices, understanding, and cost—not a sudden surge of power.
+Astaroth attempts to force Kael into a voluntary-looking action that would complete part of his plan. Kael reaches Sovereignty through accumulated choices, understanding, and cost—not a sudden surge of power.
 
-- The Covenant can no longer dictate the Witness's decisions, intentions, or voluntary actions.
-- The Witness still bears the permanent Sovereignty Scar and lasting soul-force burden.
+- The Covenant can no longer dictate Kael's decisions, intentions, or voluntary actions.
+- Kael still bears the permanent Sovereignty Scar and lasting soul-force burden.
 - Non-volitional clauses, traceability, and ritual accounting may remain active.
-- Astaroth cannot simply override the Witness's will, so he turns to external pressure and the remaining clauses.
-- The Witness chooses what to do next. The choice may be strategically inconvenient to Akira and must still be respected.
+- Astaroth cannot simply override Kael's will, so he turns to external pressure and the remaining clauses.
+- Kael chooses what to do next. The choice may be strategically inconvenient to Akira and must still be respected.
 
-**Relationship change:** Akira's final proof of growth is allowing the Witness to make a decision he would not have chosen. Amaya supports that decision without claiming ownership over its outcome.
+**Relationship change:** Akira's final proof of growth is allowing Kael to make a decision he would not have chosen. Amaya supports that decision without claiming ownership over its outcome.
 
 ## 5. Amaya's parallel operation
 
-While the Witness progresses, Amaya pursues a separate objective:
+While Kael progresses, Amaya pursues a separate objective:
 
 1. She observes which Stone reactions occur when a Covenant command is resisted.
 2. She compares those reactions with the threshold behavior she can perceive as The Lunar Anchor.
@@ -114,7 +114,7 @@ Astaroth's response escalates through information and circumstance rather than s
 - After Reversal, he identifies the Covenant clause that was challenged, increases surveillance, and removes easy opportunities for focused confrontation.
 - After Sovereignty, he stops relying on direct voluntary control and exploits remaining non-volitional clauses, deadlines, access restrictions, and other people's choices.
 
-His critical mistake is assuming that a person who can no longer be directly controlled can still be reduced to a predictable variable. The Witness's independent objective repeatedly invalidates his calculations.
+His critical mistake is assuming that a person who can no longer be directly controlled can still be reduced to a predictable variable. Kael's independent objective repeatedly invalidates his calculations.
 
 ## 7. Threefold Offering integration
 
@@ -123,7 +123,7 @@ The Nameless Subject's awakening ritual still requires **Memory + True Name + So
 Recommended dramatic use:
 - One participant's Memory is targeted because it contains evidence of a past event.
 - A different participant's True Name is bound to the threshold.
-- The Bound Witness is selected for the Soul Covenant component.
+- The Kael is selected for the Soul Covenant component.
 
 These are proposed allocations, not fixed canon. Do not make Amaya a mandatory offering by implication. Do not imply that a successful Soul Rebellion automatically invalidates the entire threefold ritual; its actual effect on ritual accounting remains a separate open mechanic.
 
@@ -133,7 +133,7 @@ These are proposed allocations, not fixed canon. Do not make Amaya a mandatory o
 - Resistance, Reversal, and Sovereignty must be shown through decisions and consequences, not exposition alone.
 - No character receives all stages without time, setbacks, and cost.
 - Sovereignty protects autonomy of will; it does not automatically sever the Covenant.
-- The Witness remains a placeholder role until cast. Do not silently make them canon or assign a final fate.
+- Kael remains a placeholder role until cast. Do not silently make them canon or assign a final fate.
 - Akira's NULL GENESIS is not an instant Covenant eraser.
 - Amaya's Lunar Authority can influence threshold conditions but does not grant universal control over the Stone or another person's soul.
 - Astaroth can adapt tactically but cannot simply override Sovereignty.
@@ -142,19 +142,19 @@ These are proposed allocations, not fixed canon. Do not make Amaya a mandatory o
 
 ## 9. Open decisions for later story work
 
-- Should the Bound Witness be an existing proposed supporting character or a new character?
-- What is the Witness's independent history and objective?
+- Should the Kael be an existing proposed supporting character or a new character?
+- What is Kael's independent history and objective?
 - What specific Covenant clause creates the Reversal opportunity?
 - What non-volitional clause remains after Sovereignty?
-- Can the Witness's Covenant ever be severed, and what separate mechanism would be required?
+- Can Kael's Covenant ever be severed, and what separate mechanism would be required?
 - What does the Stone record when one component is resisted or interrupted?
 - How much of Amaya's threshold discovery is known to Astaroth?
 
 ## 10. Production acceptance checklist
 
 - [ ] Each encounter changes at least one relationship.
-- [ ] The Witness makes the decisive choice at each Soul Rebellion stage.
-- [ ] Akira's involvement does not erase the Witness's agency.
+- [ ] Kael makes the decisive choice at each Soul Rebellion stage.
+- [ ] Akira's involvement does not erase Kael's agency.
 - [ ] Amaya performs an independent action with a measurable consequence.
 - [ ] Astaroth's counter-strategy follows evidence from the previous encounter.
 - [ ] Costs persist into later scenes.
