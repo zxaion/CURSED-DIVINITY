@@ -1,13 +1,13 @@
 # ETERNAL SOUL STONE — ARTIFACT SPECIFICATION
 
-**Status:** Core purpose and Nameless Subject metaphysical model partly CANON; detailed Stone operating mechanics and expanded lore remain PROPOSED/OPEN pending creator approval.  
+**Status:** Core purpose, Nameless Subject metaphysical model, and operating architecture CANON under creator-directed development, 2026-12-20; historical origin, ordinary-use offering catalogue, and final awakening outcome remain OPEN.  
 **Continuity scope:** SEVEN SAGA, all seven sagas and the continuing series beyond Chapter 200.
 
 ## 1. Creator-approved core
 
 The Eternal Soul Stone exists to **awaken or grant access to a form of power outside the Seven Divine Origins**. It cannot be activated or used without a specific offering/tribute.
 
-This is not an eighth Divine Origin. The Stone is an artifact/interface or catalyst associated with an extra-Origin power category whose true nature remains to be defined.
+This is not an eighth Divine Origin. The Stone is an interface, catalyst, and regulator for bounded expressions beyond the Seven Origins. Its operating architecture is defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`.
 
 Astaroth's approved high-level objective is to rebuild the entire world's order according to his own will and awaken the entity referred to as **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
 
@@ -25,7 +25,7 @@ The Stone does not create this power from nothing. Proposed function:
 
 The Stone is therefore a key, threshold, and regulator—not an unlimited battery.
 
-## 3. Proposed capability model
+## 3. Capability model — see canonical architecture\n\nThe three canonical expression classes are Nullification, Unmaking, and Reconstitution. They are bounded Stone-mediated expressions, not new Origins or Eidolon paths. Full activation rules, costs, counters, failure states, and the distinction between ordinary use and Subject-awakening are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The older exploratory capability list below is superseded by that architecture.\n\n## 3A. Superseded exploratory capability notes
 
 The power beyond the Origins should be qualitatively different, not merely larger in destructive scale.
 
@@ -60,7 +60,7 @@ The three components form one combined requirement: **Memory + True Name + Soul 
 
 **Design safeguard:** do not treat unwilling people as interchangeable fuel. If Astaroth coerces participants, frame that as a deliberate moral violation with consequences, not a neutral ritual detail.
 
-## 5. Activation framework — proposed
+## 5. Activation framework — canonical architecture\n\nUse `07_ARTIFACTS/eternal_soul_stone_architecture.md` as the source of truth. Ordinary bounded activation and the Nameless Subject's five-state awakening sequence are distinct processes. Do not apply the Threefold Offering to every ordinary activation.
 
 A complete activation may require:
 - The Stone itself, intact enough to form a threshold.
@@ -77,7 +77,7 @@ Activation sequence:
 5. **Expression:** a limited effect manifests.
 6. **Closure or Breach:** the threshold closes safely, remains unstable, or becomes a breach if the process fails.
 
-## 6. Limits, counters, and failure states — proposed
+## 6. Limits, counters, and failure states — canonical architecture\n\nThe binding limits and counterplay are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The bullets below are supplemental safeguards:
 
 - The Stone cannot grant mastery simply because someone possesses it.
 - It cannot rewrite every law at once; effects must be narrow and bounded.
@@ -97,7 +97,7 @@ Amaya Kurogane is **The Lunar Anchor**. Her Lunar Authority can stabilize and in
 
 Astaroth requires Amaya's capability, but cannot fully control her power or decisions. Amaya is not simply a fuel source, and this decision does not make her a mandatory offering for every activation.
 
-**Still OPEN:** exact mechanism, range, duration, costs, failure states, counters, awakening stages, and whether an alternative stabilizer exists. Do not infer that Amaya can freely control the Nameless Subject itself, defeat it unaided, or prevent every possible activation.
+**CANON operating model:** Amaya's Lunar Authority interacts with threshold continuity and phase stability through stabilization, constraint, disruption, and alteration. It does not replace offerings or command the Subject. See `07_ARTIFACTS/eternal_soul_stone_architecture.md`. Exact numeric range, duration, and long-term cost remain OPEN. Do not infer that Amaya can freely control the Nameless Subject itself, defeat it unaided, or prevent every possible activation.
 
 
 ## 8. The Nameless Subject — canon metaphysical identity
@@ -144,12 +144,12 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 
 ## 11. Creator decisions still required
 
-- What are the exact consequences, validation rules, and costs for each of the three confirmed offerings?
+- What is the Stone's original history, and who created or repurposed it?
 - Is the offering voluntary, coercive, or dependent on the ritual stage?
 - Does the Stone grant access to the outside power, awaken a dormant bearer, or both?
 - How do ordinary Stone uses differ from the confirmed three-part awakening ritual?
 - What is the Stone's origin and who created/left it?
-- What precisely can the Nameless Subject do, and what can it never do?
+- What precisely can the Nameless Subject do beyond the safeguards already established?
 - Is the Subject a single entity, a state, a force, or a paradoxical consciousness?
 - What are the exact operating limits and costs of Amaya's Lunar Anchor role?
 - What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
