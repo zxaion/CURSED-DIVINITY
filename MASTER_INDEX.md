@@ -24,6 +24,7 @@
 - [Artifacts](07_ARTIFACTS/artifacts.md)
 - [Eternal Soul Stone — Artifact Specification](07_ARTIFACTS/eternal_soul_stone.md)
 - [Eternal Soul Stone — Power, Ritual & Awakening Architecture](07_ARTIFACTS/eternal_soul_stone_architecture.md)
+- [The First Stone Incident — Nullification & Failed Awakening](08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md)
 
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
