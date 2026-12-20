@@ -212,3 +212,9 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Connected Akira's growth, Amaya's independent Lunar Anchor investigation, and Astaroth's evolving counter-strategy to a recurring Bound Witness placeholder.
 - Structured three separate encounters for Resistance, Reversal, and Sovereignty, each with persistent costs and relationship changes.
 - The Bound Witness identity/casting, chapter placements, exact Covenant clause, and effect on ritual accounting remain PROPOSED/OPEN. No chapter range or final fate was locked.
+
+
+## Kael Veyron — Soul Rebellion casting decision (PROPOSED)
+- Selected Kael Veyron from the existing supporting-cast roster as the proposed character for the recurring Soul Covenant / Soul Rebellion case study.
+- Added `04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md` with a proposed prior Shadow Guild operation, independent objective, three staged encounters, relationship changes, costs, and continuity limits.
+- Replaced the unnamed Bound Witness placeholder in the case study with Kael. His expanded backstory, Covenant clause, exact operation, chapter placement, and final fate remain OPEN/PROPOSED.
