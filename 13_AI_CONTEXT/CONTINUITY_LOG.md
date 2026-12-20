@@ -321,3 +321,11 @@
 - Anchored the First Stone Incident to an early Counterphase use with a defined cost and no second intervention during that confrontation.
 - Preserved Amaya's independent investigation and choices throughout captivity.
 - Updated Amaya's dossier, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
+
+
+## 2026-12-21 — PHASE 9 focused canon integration QA
+- Audited current source-of-truth files for cosmology/Broken Moon, NULL GENESIS, Eternal Soul Stone, Astaroth's Closed-Gate Edict, and Amaya's Lunar Authority.
+- Verified that Chapter 001 preserves the restrained Moonveil Pendant reveal and the First Stone Incident remains consistent with the offering and Counterphase rules.
+- Checked 55 Markdown links in Master Index against the repository tree; no missing targets were found.
+- Added `13_AI_CONTEXT/PHASE_9_CANON_INTEGRATION_QA.md` with results and explicit audit boundaries.
+- Phase 9 remains active; six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules are the next required workstream.
