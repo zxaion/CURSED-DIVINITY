@@ -96,5 +96,13 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 
 - **CONFIRMED (2026-12-20):** Astaroth can force other people to provide offerings for the Eternal Soul Stone; offerings do not have to be voluntary.
 - This applies within the existing offering framework. For the Nameless Subject's awakening, all three components remain mandatory: Memory + True Name + Soul Covenant. Under D-15, they may be supplied by one participant or distributed among several.
-- **Still OPEN:** exact Stone validation of coerced components; whether all three components can be forced by the same means; how resistance, interruption, and failed binding work; and whether the Stone distinguishes coercion from consent at a metaphysical level.
+- **Still OPEN:** exact Stone validation of coerced components; whether all three components can be forced by the same means; how resistance affects a forced Soul Covenant; and what interruption or failed binding causes.
 - Do not treat coercion as proof that every forced component automatically succeeds. Preserve these validation mechanics as unresolved.
+
+
+## Creator decision D-17 — A forced Soul Covenant can be resisted
+
+- **CONFIRMED (2026-12-20):** A person subjected to a forced Soul Covenant can resist it from within after it has been bound.
+- A forced covenant does not guarantee total obedience or erase the participant's agency.
+- **Not confirmed:** that resistance automatically breaks the covenant, prevents every effect, or guarantees escape.
+- **Still OPEN:** resistance triggers, methods, strength, duration, costs, possible outcomes (weaken/delay/redirect/sever), detectability, and countermeasures by Astaroth or the Stone.
