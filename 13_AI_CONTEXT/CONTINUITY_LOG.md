@@ -122,3 +122,10 @@
 - Confirmed working ages/heights, episode estimates, and the proposed ending are not locked unless explicitly approved.
 - Reaffirmed that Chapters 001–200 are the initial tranche only and the story continues beyond Chapter 200.
 - No new lore mechanics, character outcomes, saga ranges, or ending decisions were promoted to canon.
+
+## 2026-12-20 — Creator decision: Broken Moon is caused by the Celestial Fracture
+- Creator selected the cause-and-effect relationship: **Celestial Fracture → Broken Moon**.
+- Recorded as confirmed canon in `02_MYTHOLOGY/cosmology.md` and `10_TIMELINE/timeline.md`.
+- Clarified that the two are distinct: the Fracture is the causal event and the Broken Moon is its consequence.
+- Kept mechanism, interval, participants, physical/cosmological meaning, scale/duration, and connections to Amaya's clue/pendant/Eternal Soul Stone OPEN.
+- Updated the open-mystery and lore dependency records without treating the full mystery as solved.
