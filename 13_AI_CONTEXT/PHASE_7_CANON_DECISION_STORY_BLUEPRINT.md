@@ -143,7 +143,11 @@ Before finalizing ranges, build a saga matrix with: central dramatic question, p
 - **Creator must decide:** final character outcomes, what is lost or preserved, the status of the realms and power systems, and the final chapter only after the saga map is approved.
 - **Important:** Chapter 200 is not the ending by default.
 
-## 5. Blueprint work products required after creator decisions
+## 5. Expanded macro blueprint
+
+A first structural expansion is now recorded in [`08_STORY_ARCS/series_macro_blueprint_proposed.md`](../08_STORY_ARCS/series_macro_blueprint_proposed.md). It defines the narrative contract, seven-saga dramatic functions, character continuity tracks, mystery/payoff architecture, tranche integration for 001–200 and 201+, pacing standards, approval gates, and structural risks. It remains PROPOSED and does not lock saga ranges or unresolved canon.
+
+## 6. Blueprint work products required after creator decisions
 
 The following documents should be produced in dependency order:
 
@@ -156,7 +160,7 @@ The following documents should be produced in dependency order:
 7. **World/Faction Operating Bible** — realm crossing, Veil Accord, faction operations, and artifact custody/activation rules.
 8. **Extended Roadmap 201+** — created only after the saga-level structure establishes which stories must continue beyond the initial tranche.
 
-## 6. Production and canon safeguards
+## 7. Production and canon safeguards
 
 - No proposal in this report becomes canon without explicit creator approval.
 - Do not overwrite the existing 001–200 planning tranche; preserve it as a historical/versioned planning artifact as it evolves.
@@ -167,7 +171,7 @@ The following documents should be produced in dependency order:
 - Keep all seven Origin transformations distinct in identity; only SOLARIUS and TSUKUYOMI are planned in the first 200 chapters.
 - Akira's progression remains gradual and earned; Amaya remains an active character with her own choices.
 
-## 7. Phase 7 completion criteria
+## 8. Phase 7 completion criteria
 
 PHASE 7's foundation is complete when:
 - the 200-chapter scope is explicitly recorded as an initial tranche;
