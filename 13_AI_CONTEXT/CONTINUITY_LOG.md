@@ -58,3 +58,9 @@
 - Owner requested consistent English first.
 - Updated `09_EPISODES/chapter_001_an_ordinary_day.md` to remove Indonesian dialogue translations from the current production master.
 - All Chapter 001 visible text and generated artwork lettering must be English only; Indonesian localization is deferred to a separate edition.
+
+
+## 2026-12-20 — Comic-wide art style approved
+- User designated two uploaded scenic anime illustrations as the primary art-style references for the entire comic.
+- Added the visual characteristics and consistency constraints to `11_VISUAL_BIBLE/primary_visual_validation.md`.
+- Apply the approved style to future panels and new artwork. Existing character sheets remain authoritative for character identity and costume; the new images are style references, not character/story references.
