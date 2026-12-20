@@ -17,7 +17,7 @@
 
 ## Selected direction
 - Modern Earth with a hidden supernatural world.
-- Protagonist: calm, intelligent, sarcastic, secretly overpowered.
+- Protagonist: calm, intelligent, sarcastic, with anomalous potential; he begins weak and earns power through trials, training, and meaningful costs.
 - Tone balances serious action and natural comedy.
 - Older sister: mysterious captive who gradually awakens divine power.
 - Integrate martial arts, magic, spiritual abilities, curses, divine and abyssal powers into one coherent system.
