@@ -107,3 +107,9 @@
 - Required independent objectives and consequential choices for Amaya and supporting characters; separated Astaroth's grievance from his operational plan and responsibility.
 - Added relationship persistence, knowledge-state categories, and saga-boundary state tracking.
 - All arcs remain PROPOSED. No character fate, romantic outcome, redemption, or final power state was approved.
+
+
+## 2026-12-20 — PHASE 7 Mystery & Lore Dependency Architecture
+- Added proposed mystery dossiers and evidence/reveal ladders for the Broken Moon, pendant, Kurogane history, First Creator, Seven Origins, NULL GENESIS, Amaya's Lunar Authority, Eternal Soul Stone, Astaroth, realms/Veil Accord, factions, and Miko.
+- Added taxonomy and collision safeguards so six Eidolon paths, seven Origins, six realms, and exceptional powers/artifacts are not conflated.
+- Added creator approval gates and a reusable evidence ledger schema. All answers remain OPEN/PROPOSED; no final lore or chapter placement was approved.
