@@ -118,7 +118,9 @@ Last updated: 2026-12-20
 - [x] Create a proposed Series Macro Blueprint covering all seven saga functions, character continuity tracks, mystery/payoff architecture, and 001–200/201+ integration: `08_STORY_ARCS/series_macro_blueprint_proposed.md`.
 - [x] Create a proposed Saga Dependency Map covering causal prerequisites, cross-saga handoffs, character dependencies, and the Chapter 200 continuity checkpoint: `08_STORY_ARCS/saga_dependency_map_proposed.md`.
 - [ ] Creator review and revision of the proposed Saga Dependency Map.
-- [ ] Build the character progression matrix after reviewing the dependency map; keep Akira, Amaya, and Astaroth's knowledge/state tracks separate.
+- [x] Create a proposed character progression matrix for Akira, Amaya, Astaroth, and the supporting cast: `04_CHARACTERS/character_arc_engineering_proposed.md`.
+- [ ] Creator review and revision of the proposed character arc matrix.
+- [ ] Build the mystery/lore dependency ledger after creator decisions on the Broken Moon, Eternal Soul Stone, NULL GENESIS, Lunar Authority, realms, and Veil Accord.
 - [ ] Build the mystery/lore dependency ledger after creator decisions on the Broken Moon, Eternal Soul Stone, NULL GENESIS, Lunar Authority, realms, and Veil Accord.
 - [ ] Creator review and approval/revision of the proposed Series Macro Blueprint.
 - [ ] Build the approved Saga Boundary Matrix after the required decisions are approved.
