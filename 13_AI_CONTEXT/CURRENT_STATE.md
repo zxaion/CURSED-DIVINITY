@@ -198,3 +198,7 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
 - It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
 - **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
+
+
+### D-19 — Soul Rebellion stages
+**CONFIRMED CONCEPT:** Resistance → Reversal → Sovereignty. Resistance is initial internal opposition; Reversal can disrupt/turn back a limited part of Covenant influence; Sovereignty protects the person's will from direct Covenant control but does not automatically sever or erase the Covenant. Progression is not guaranteed. Detailed triggers, mechanics, costs, limits, and residual effects remain OPEN.
