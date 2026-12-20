@@ -325,3 +325,14 @@ Last updated: 2026-12-21
 - [ ] Complete broader repository continuity QA before expanding the roadmap to 001–700.
 - [ ] Build chapter-level arc architecture, character-state ledgers, and mystery/payoff ledgers for all seven sagas.
 - [ ] Build separate development and movie/animation adaptation dossiers after main-canon source material is stable.
+
+
+## Phase 10 — repository continuity audit Batch 1 integrated (2026-12-21)
+- [x] Reconciled the seven-saga ranges against the existing Chapters 001–200 roadmap.
+- [x] Corrected the 700-chapter allocation to I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700.
+- [x] Reclassified Chapters 146–200 as the Lunar Legacy arc within Saga III.
+- [x] Removed the unsupported Akira-as-required-vessel claim from Chapters 190–191 and aligned those beats with the Threefold Offering and Amaya's Lunar Anchor role.
+- [x] Updated delegated canon governance and Project Context.
+- [x] Added the Phase 10 Batch 1 audit report.
+- [ ] Continue full repository continuity audit: Saga I, character/faction files, proposed matrices, historical audit status, chronology, artifact custody, and links.
+- [ ] After the audit is clean, expand arc architecture for Chapters 201–700 and build the cross-saga continuity ledgers.
