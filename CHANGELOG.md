@@ -158,3 +158,8 @@
 - Updated `CANON_RULES.md` to prevent repeated proposals or stale handoff summaries from being mistaken for approved canon.
 - Synchronized README fresh-conversation protocol, Master Index, Project Context, Current State, and Next Tasks.
 - Preserved all unresolved creative decisions as OPEN/PROPOSED; Chapters 001–200 remain the initial planning tranche and no final series endpoint or chapter count was set.
+
+## 2026-12-20 — Creator canon decision: Broken Moon follows the Celestial Fracture
+- Recorded the approved causal relationship: Celestial Fracture → Broken Moon; the Broken Moon is the consequence of the Fracture, not the same event.
+- Synchronized the cosmology, timeline, open mysteries, Phase 7 decision register, Phase 8 integration report, proposed mystery architecture, Project Context, Current State, Next Tasks, and Continuity Log.
+- Kept the exact mechanism, timing, participants, physical/cosmological meaning, scale/duration, and links to Amaya's clue/pendant/Eternal Soul Stone OPEN.
