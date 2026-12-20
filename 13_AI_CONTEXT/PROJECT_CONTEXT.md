@@ -32,13 +32,13 @@ Eidolon relates body, mind, and soul. Six paths: Aura, Arcana, Soul, Curse, Divi
 - Akira uses his approved everyday wardrobe for ordinary combat; there is no separate default combat outfit.
 
 ## Chapter roadmap
-The current proposed Chapter 001–200 roadmap is stored in 08_STORY_ARCS/chapter_roadmap_001-200.md. It includes five provisional planning blocks and proposed chapter beats. Important: the master story architecture still plans seven major sagas. The five blocks in the 200-chapter roadmap are provisional groupings, not a decision to reduce the series to five sagas. Reconcile before locking final saga/chapter boundaries.
+The current proposed Chapter 001–200 roadmap is the **initial planning tranche only**, not the complete comic or a series endpoint. The story continues beyond Chapter 200; future chapter ranges (201+) remain to be developed. It includes five provisional planning blocks, which do not reduce or replace the seven-saga architecture for the complete series. Do not force the unallocated Abyssal Descent, Divine War, Eternal Moon, or Last Creation material into arbitrary ranges just to fit the first 200 chapters. The 245–310 episode figure below is an indicative planning estimate only, not a fixed ceiling or approved final count. See `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md`.
 
 ## Artifact and factions
 Eternal Soul Stone connects to the Seven Origins and is central to Astaroth's plan. Amaya's pure lunar bloodline is required by the current premise; additional conditions and true purpose remain unsettled. Factions: Eclipse Order, Arcane Academy, Shadow Guild, Divine Watchers, Abyss Cult, Black Seraphim.
 
 ## Seven planned sagas
-The Awakening; Arcane Academy; The Lost Kingdom; Abyssal Descent; The Divine War; The Eternal Moon; The Last Creation. Planning estimate: 245–310 episodes. This macro structure remains the current series architecture until formally revised.
+The Awakening; Arcane Academy; The Lost Kingdom; Abyssal Descent; The Divine War; The Eternal Moon; The Last Creation. Indicative planning estimate: 245–310 episodes (PROPOSED; not a fixed ceiling or approved final count). This macro structure remains the current series architecture until formally revised. The initial 001–200 roadmap is only the first planning tranche; the series continues beyond it.
 
 ## Ending direction
 Bittersweet. One proposal has the realms stabilized at a permanent cost; Amaya survives with diminished lunar authority; Akira survives but loses NULL GENESIS and some memories. Exact outcome is PROPOSED, not locked.
