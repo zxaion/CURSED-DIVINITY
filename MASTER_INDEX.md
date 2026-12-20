@@ -33,6 +33,7 @@
 - [Character Arc Engineering Matrix (Proposed)](04_CHARACTERS/character_arc_engineering_proposed.md)
 - [Akira Kurogane — Main Protagonist](04_CHARACTERS/akira_kurogane.md)
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
+- [Amaya — Lunar Authority Progression](04_CHARACTERS/amaya_lunar_authority_progression.md)
 - [Astaroth](04_CHARACTERS/astaroth.md)
 - [Astaroth — Closed-Gate Edict & Fallen Authority](02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md)
 - [Supporting Cast](04_CHARACTERS/supporting_cast.md)
