@@ -103,3 +103,16 @@ The two user-provided images are the **primary visual-style references for the e
 - Avoid muddy colors, plastic skin, excessive bloom, oversharpening, random detail, malformed hands, duplicated objects, and AI texture artifacts.
 - Do not place generated dialogue or narration inside the artwork; add English lettering separately during layout.
 - Maintain continuity between adjacent panels while varying shot scale and camera angle according to the script.
+
+
+## 8. Anime-forward rendering refinement — user-approved (2026-12-20)
+
+The user clarified that the comic should lean more strongly toward **stylized anime illustration**, not photorealism. This refinement applies across all SEVEN SAGA artwork and takes precedence over any wording that could push generation toward realistic or photorealistic rendering.
+
+- Use clearly anime-stylized character faces, expressive eyes, simplified yet elegant facial planes, clean intentional linework, and illustrated hair shapes with detailed strands.
+- Use painterly anime backgrounds with rich color, atmospheric perspective, layered environmental detail, and cinematic light.
+- Keep skin, fabric, food, and materials illustrated rather than photorealistically textured.
+- Aim for premium anime film / high-end illustrated anime background quality: detailed, polished, expressive, and visually coherent.
+- Avoid photorealism, live-action appearance, realistic cosplay/CGI rendering, hyperreal skin pores, and photographic lens simulation.
+- Preserve the approved palette and environment direction from the two primary reference images.
+- Character identity and approved costume sheets remain the source of truth; this style refinement does not change canon designs.
