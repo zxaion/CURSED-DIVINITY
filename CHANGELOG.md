@@ -358,3 +358,12 @@
 - Confirmed the current Phase 9 source documents use one consistent progression and operating model for NULL GENESIS, the Stone, Astaroth's curse, and Amaya's Lunar Authority.
 - Recorded audit limits: this is not a full line-by-line audit of every repository document or a final Saga I script/artwork approval.
 - Updated Master Index, Current State, and Next Tasks. Phase 9 remains active pending six-realm/Veil Accord architecture and broader continuity QA.
+
+
+## 2026-12-21 — PHASE 9 Batch 5: Six Realms, Veil Accord, and realm travel
+- Replaced the proposed six-realm summary with a canonical framework defining the Human, Spirit, Cursed, Divine, Abyss, and Lost Dimension realms.
+- Established shared realm laws, ecological/ontological distinctions, risks, and the boundary between realms and the Seven Origins.
+- Added `03_WORLD_BUILDING/veil_accord_and_realm_travel.md` defining the Sixfold Compact, Accord Custodians, decentralized enforcement, breach categories, Human Realm concealment limits, and three-part crossing requirements.
+- Established that ordinary realm travel does not create time travel and that public evidence cannot be erased by a universal cover-up mechanism.
+- Updated the timeline, faction directory, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
+- Phase 9 primary lore frameworks are documented; broader repository continuity QA remains active before Phase 10.
