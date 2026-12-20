@@ -61,3 +61,7 @@ The owner-designated Amaya reference image is the primary identity authority: lo
 
 ## Canon integration status — PHASE 8 (2026-12-20)
 The source-of-truth hierarchy and integrated canon status register are documented in `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md`. Domain source files own detailed facts; this context is a handoff summary only. Repeated proposals do not become canon. Working ages/heights, lore mechanics, saga boundaries, chapter ranges, the 245–310 episode estimate, and the proposed ending remain provisional unless explicitly approved. Chapters 001–200 are only the initial tranche; the story continues beyond Chapter 200.
+
+## Canon decision — Broken Moon
+
+Creator-approved (2026-12-20): **The Broken Moon is a consequence of the Celestial Fracture** (Celestial Fracture → Broken Moon). They are distinct cause and outcome, not the same event. Exact mechanism, timing, participants, scale, and relationship to Amaya's clue/pendant remain OPEN.
