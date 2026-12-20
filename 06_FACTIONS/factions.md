@@ -18,7 +18,7 @@ Observers charged with preserving balance between realms. Their neutrality and d
 Movement worshipping or seeking access to the Abyss. Some members see the collapse of existing laws as liberation.
 
 ## Black Seraphim
-Astaroth's proposed cadre of fallen celestial followers. It gathers artifacts and advances the Eternal Soul Stone plan. Membership and hierarchy are not locked.
+Astaroth's organized cadre of fallen celestial followers, now CANON. Its six-member Inner Choir, operational layers, recruitment, resources, internal ideological fractures, and relationship to the Eternal Soul Stone are defined in [Black Seraphim — Canon Faction Dossier](black_seraphim.md).
 
 ## Faction design checklist
 Define public identity, secret purpose, origin, leadership, recruitment, resources, territory, laws, internal schisms, allies, enemies, reputation, and relationship to the Veil Accord.
