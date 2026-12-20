@@ -85,8 +85,13 @@ Before her abduction, Amaya preserved an incomplete phase-imprint in the Moonvei
 ### NULL GENESIS
 Akira's progression is Dormant Irregularity → NULL SIGHT → NULL TRACE → NULL DOMAIN → GENESIS NULL. It is a bounded anomaly, not an Origin, Eidolon path, Stone power, or guaranteed counter to the Nameless Subject. Each stage has costs, failure states, and counterplay. Full specification: `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
 
+
+
+### Astaroth — Closed-Gate Edict
+Astaroth was the Seraph of Divergence and discovered the Immutable Concordance, a coalition project to impose one fixed interpretation of the Origin principles across all realms. He opposed it, then used Compulsory Oaths to force support for his counter-operation; his actions contributed to the Celestial Fracture. Surviving celestial authorities later imposed the Closed-Gate Edict, severing his stable celestial channel, restricting major realm crossings, and limiting his remaining Cinder Authority to bounded local effects and prepared anchors. Major exertion creates Cinder feedback and a detectable Cinder Trace. The Edict does not control his thoughts or compel his later choices. He needs the Stone and Amaya's Lunar Anchor capability to attempt a threshold opening beyond his restricted authority. Full source: `02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md`.
+
 ### Remaining Phase 9 questions
-Astaroth's curse origin and exact binding effect; the First Creator's present state and final motive; the individual identities of the Quiet Assembly; Amaya's complete Lunar Anchor progression; the final fate of the Stone and the Nameless Subject; and whether the Broken Moon wound can be healed, transformed, or only lived with remain unresolved.
+The identities of the authorities who imposed the Closed-Gate Edict; whether it can be lifted without the Nameless Subject; the First Creator's present state and final motive; the individual identities of the Quiet Assembly; Amaya's complete Lunar Anchor progression; the final fate of the Stone and the Nameless Subject; and whether the Broken Moon wound can be healed, transformed, or only lived with remain unresolved.
 
 ## Canon faction — Shadow Guild (2026-12-20)
 
