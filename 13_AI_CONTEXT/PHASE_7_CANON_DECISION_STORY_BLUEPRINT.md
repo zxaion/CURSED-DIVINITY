@@ -201,3 +201,16 @@ PHASE 7's foundation is complete when:
 - **Resolved:** whether they are the same event, unrelated events, or cause/effect; cause/effect is selected.
 - **Still OPEN:** mechanism, timing/interval, participants, physical/cosmological meaning, duration/scale, and connection (if any) to Amaya's clue, pendant, and Eternal Soul Stone.
 - **Continuity rule:** never use “Broken Moon” as a synonym for the Celestial Fracture. Preserve this causal direction in outlines, timeline, lore, and dialogue unless the creator explicitly revises it.
+
+## Creator decision record — D-12: Eternal Soul Stone and Astaroth's objective
+
+- **Status:** Core premise CONFIRMED by creator, 2026-12-20; operating mechanics PROPOSED/OPEN.
+- **Stone purpose:** awakens or grants access to power outside the Seven Divine Origins.
+- **Activation condition:** the Stone requires a specific offering. Exact offering and its conditions remain OPEN.
+- **Taxonomy safeguard:** this power is not an eighth Divine Origin.
+- **Astaroth's objective:** rebuild the entire world's order according to his own will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
+- **Proposed development:** the Stone may function as a threshold/interface to an Unwritten Principle; possible bounded effects include law-negation, unmaking, reconstitution, contradiction, and boundary passage. A Threefold Offering (memory, true name, soul covenant) is a design proposal only.
+- **Proposed Subject interpretation:** a paradox of Absence and Perfection, not an ordinary deity and not automatically an eighth Origin.
+- **Open dependencies:** exact offering; Stone origin and activation; actual abilities, limits, counters, costs, failure states; whether Amaya's lineage stabilizes the threshold and why; the Subject's ontology and true capabilities; what Astaroth misunderstands.
+- **Source specification:** 07_ARTIFACTS/eternal_soul_stone.md.
+- **Continuity rule:** separate creator-confirmed purpose and goal from all proposed explanations. Never present the Threefold Offering or proposed ability list as approved canon until the creator selects them.
