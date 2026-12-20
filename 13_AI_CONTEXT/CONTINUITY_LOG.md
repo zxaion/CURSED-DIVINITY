@@ -406,3 +406,13 @@
 - Checked relative Markdown links in 18 updated files against the current repository tree; no broken targets were found.
 - Rechecked all 58 Master Index Markdown links; no missing targets were found.
 - The repository-wide continuity audit remains in progress; link integrity does not certify unreviewed historical content.
+
+
+## 2026-12-21 — Phase 10 continuity audit Batch 2
+- Reviewed supporting-cast, character relationships, Kael's Soul Rebellion dossier, Shadow Guild profile and character dossier, Nameless Subject, timeline, visual bible, and AI production workflow.
+- Corrected the stale timeline statement about saga boundaries and linked it to the 700-Chapter Master Series Architecture.
+- Verified Kael's age and voluntary resignation, Covenant limits, and independent objective remain aligned across reviewed files.
+- Verified the Shadow Guild remains decentralized and partially infiltrated; the Ash Register remains fragmented; Tessa Ruun and Iven Marr remain missing, not confirmed dead.
+- Verified the Nameless Subject is not an eighth Origin and is not guaranteed to obey Astaroth.
+- Verified anime-forward owner-approved visual references govern production; generated details do not become canon automatically.
+- Full repository audit remains in progress.
