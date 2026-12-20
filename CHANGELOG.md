@@ -170,3 +170,11 @@
 - Added `07_ARTIFACTS/eternal_soul_stone.md` with a detailed proposed ability, offering, activation, limitation, failure, mystery, and antagonist-strategy framework.
 - Updated the artifact index, cosmology, Astaroth profile, Open Mysteries, Master Index, Project Context, Current State, Next Tasks, and Continuity Log.
 - Kept all unapproved mechanics and interpretations explicitly PROPOSED/OPEN.
+
+## 2026-12-20 — Creator canon decision D-13: Amaya is The Lunar Anchor
+
+- Approved Amaya's role as The Lunar Anchor: her Lunar Authority can stabilize and influence the Eternal Soul Stone threshold and the Nameless Subject's awakening.
+- Established that she can constrain, disrupt, or alter awakening conditions; Astaroth needs her capability but cannot fully control her power or choices.
+- Clarified that Amaya is not merely ritual fuel and is not a mandatory offering for every Stone activation.
+- Synchronized the Amaya profile, Eternal Soul Stone specification, Open Mysteries, Phase 7 decision register, Project Context, Current State, Next Tasks, and Continuity Log.
+- Kept exact mechanics, costs, limits, counters, and failure states OPEN.
