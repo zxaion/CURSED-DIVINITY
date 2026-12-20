@@ -6,7 +6,7 @@
 **Chapter:** 001  
 **Script status:** DRAFT — awaiting creator review  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
-**Target:** 50 panels · vertical scrolling · premium Korean manhwa  
+**Target:** 50 panels · vertical scrolling · premium anime-stylized WEBTOON illustration  
 **Dialogue and on-art text:** English only (Indonesian localization deferred)  
 **Genre and tone:** Contemporary slice-of-life, sibling comedy, restrained supernatural mystery
 
@@ -33,7 +33,7 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 ## 3. Visual production language
 
 - Canvas: vertical scroll, mobile-first. Vary panel heights; use narrow atmospheric panels between larger emotional beats.
-- Style: premium Korean manhwa, clean expressive linework, cinematic but restrained lighting, detailed modern environments, readable facial acting.
+- Style: premium anime-stylized illustration with clean intentional linework, expressive anime character design, painterly detailed environments, cinematic scene-appropriate lighting, and readable facial acting. Follow the comic-wide visual bible; avoid photorealism and live-action/CGI rendering.
 - Palette: natural morning neutrals, cool city blues, warm breakfast amber, then quiet evening blue-grey. Silver glint is the only unusual visual accent.
 - Camera: deliberate changes between establishing wides, medium two-shots, close-ups, inserts, and a few narrow vertical panels to control scroll rhythm.
 - Lettering: keep dialogue concise. Leave clean negative space for speech balloons; do not bake text into generated art.
@@ -58,7 +58,7 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Visual action:** Apartment blocks rise behind a street beginning to wake. A bus moves through the lower frame; a few pedestrians cross under soft morning light.
 - **Text:** Narration (EN): “Another ordinary morning.”  
 - **SFX:** Distant traffic, birds.
-- **Image prompt:** Premium Korean manhwa vertical establishing illustration of a contemporary Indonesian-inspired urban neighborhood at early morning, modest apartment buildings, quiet street, first commuters and a passing bus, pale blue sky, soft natural sunlight, cinematic atmospheric depth, grounded everyday realism, no recognizable real-world signage, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration vertical establishing illustration of a contemporary Indonesian-inspired urban neighborhood at early morning, modest apartment buildings, quiet street, first commuters and a passing bus, pale blue sky, soft natural sunlight, cinematic atmospheric depth, believable illustrated everyday atmosphere, no recognizable real-world signage, no text.
 
 ### PANEL 02
 - **Shot / camera:** Vertical downward drift toward one apartment window; medium-wide exterior.
@@ -163,7 +163,7 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - **Visual action:** The bulb flickers twice. A loose connection is visible at the fixture, but no sparks or danger.
 - **Text:** None.
 - **SFX:** TZZT—TZZT.
-- **Image prompt:** Premium Korean manhwa close-up insert of a modest kitchen ceiling light flickering, simple fixture and visible loose fitting, realistic domestic detail, no sparks, no text.
+- **Image prompt:** Premium Korean manhwa close-up insert of a modest kitchen ceiling light flickering, simple fixture and visible loose fitting, illustrated domestic detail, no sparks, no text.
 
 ### PANEL 17
 - **Shot / camera:** Medium shot from counter height.
