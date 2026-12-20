@@ -120,7 +120,9 @@ Last updated: 2026-12-20
 - [ ] Creator review and revision of the proposed Saga Dependency Map.
 - [x] Create a proposed character progression matrix for Akira, Amaya, Astaroth, and the supporting cast: `04_CHARACTERS/character_arc_engineering_proposed.md`.
 - [ ] Creator review and revision of the proposed character arc matrix.
-- [ ] Build the mystery/lore dependency ledger after creator decisions on the Broken Moon, Eternal Soul Stone, NULL GENESIS, Lunar Authority, realms, and Veil Accord.
+- [x] Create a proposed Mystery & Lore Dependency Architecture with evidence ladders, reveal prerequisites, collision checks, and approval gates: `02_MYTHOLOGY/mystery_lore_dependency_architecture_proposed.md`.
+- [ ] Creator review and revision of the proposed mystery/lore architecture.
+- [ ] Convert creator-approved mystery decisions into source canon documents and a versioned evidence/payoff ledger.
 - [ ] Build the mystery/lore dependency ledger after creator decisions on the Broken Moon, Eternal Soul Stone, NULL GENESIS, Lunar Authority, realms, and Veil Accord.
 - [ ] Creator review and approval/revision of the proposed Series Macro Blueprint.
 - [ ] Build the approved Saga Boundary Matrix after the required decisions are approved.
