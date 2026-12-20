@@ -1,7 +1,7 @@
 # CANON RULES
 
 ## Status labels
-- **CANON** — explicitly selected or confirmed by the project owner.
+- **CANON** — either explicitly selected/confirmed by the project owner, or authored and promoted by the assistant under the owner's recorded delegated creative authority. Assistant-authored canon must be labeled as such and must not be attributed to the owner.
 - **PROPOSED** — an authored direction that has not yet been explicitly approved.
 - **OPEN** — unresolved by design.
 - **SUPERSEDED** — replaced by a documented revision.
@@ -12,7 +12,7 @@
 2. Approved canon files take precedence over summaries and brainstorms.
 3. If records conflict, log the conflict; do not guess.
 4. Do not silently change established names, relationships, power rules, chronology, or ending.
-5. New ideas remain PROPOSED until approved.
+5. New ideas remain PROPOSED until explicitly selected by the owner or authored/promoted under the documented delegated creative authority. Promotion requires a source-of-truth entry and synchronized continuity records.
 6. English and Indonesian editions share one canon.
 
 ## Selected direction
@@ -38,16 +38,17 @@ Every ability needs a source, activation condition, cost, limitation, and counte
 
 ### Status inheritance
 - A fact repeated across multiple documents does not become CANON through repetition.
-- A proposal remains PROPOSED until the creator explicitly approves it.
+- A proposal remains PROPOSED until the creator explicitly approves it or it is promoted under the documented delegated creative authority. Delegated promotion must be labeled assistant-authored and recorded in the authoritative domain file.
 - Working ages, heights, chapter windows, episode estimates, and suggested endings remain provisional unless their source explicitly records creator approval.
 - If a summary conflicts with a domain source, correct the summary; do not silently rewrite the domain source.
 - Record creator decisions in the authoritative domain file first, then synchronize dependent files, handoffs, continuity log, and changelog.
 
-### Series-scope invariant
-- Chapters 001–200 are the initial planning tranche only.
-- The story continues beyond Chapter 200.
-- No final chapter count, terminal chapter number, or fixed series-length ceiling is approved.
-- The seven-saga architecture applies to the complete series; the five blocks inside 001–200 remain provisional planning groupings, not a replacement saga structure.
+### Series-scope invariant — updated 2026-12-21
+- The owner established a target of exactly 700 numbered main chapters, Chapters 001–700.
+- Development chapters, bonus/side stories, movie/animation adaptation material, and promotional specials are separately identified and excluded from the 700 count.
+- Current working saga allocation: I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700.
+- The 001–200 roadmap is reconciled across Sagas I–III; the 146–200 Lunar Legacy is an arc within Saga III, not Saga VI.
+- Saga allocations are assistant-authored working canon under delegated authority and may be revised only through a documented continuity-preserving update.
 
 
 ## Delegated creative authority — 2026-12-20
