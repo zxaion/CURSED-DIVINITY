@@ -271,3 +271,13 @@
 - Named and characterized the two missing Open Hand operatives: Tessa Ruun and Iven Marr. Their status remains missing, not confirmed dead.
 - Updated character index, relationships, Master Index, Project Context, Current State, and Next Tasks.
 - Preserved all unresolved outcomes and avoided adding new power-system categories or abilities.
+
+
+## 2026-12-20 — The Ash Register Incident story arc (CANON)
+- Added `08_STORY_ARCS/shadow_guild_ash_register_incident.md`, a five-movement canonical story arc for the Shadow Guild's response to Operation Glass Reliquary.
+- Defined the renewed Claims discrepancy, Convening Table conflict, missing-operative route inquiry, Veyr Salk evidence chain, and bounded relay confrontation.
+- Established a limited institutional outcome: Veyr's channel is recognized as a deliberate First Ledger Rule breach; Kael's report is credible; protected identities remain sealed; the Ash Register remains fragmented.
+- Preserved the unresolved status of Tessa Ruun and Iven Marr, Veyr's whereabouts, the full compromised channel, and the final disposition of the Ash Register.
+- Preserved Kael's conditional soul-signature trace and Soul Rebellion limitations; did not introduce a universal countermeasure or automatic Covenant severance.
+- Left saga/chapter placement open pending approved saga boundaries and roadmap reconciliation.
+- Updated Master Index and AI continuity handoffs.
