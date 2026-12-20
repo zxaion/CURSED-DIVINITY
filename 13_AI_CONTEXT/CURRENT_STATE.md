@@ -202,3 +202,7 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 
 ### D-19 — Soul Rebellion stages
 **CONFIRMED CONCEPT:** Resistance → Reversal → Sovereignty. Resistance is initial internal opposition; Reversal can disrupt/turn back a limited part of Covenant influence; Sovereignty protects the person's will from direct Covenant control but does not automatically sever or erase the Covenant. Progression is not guaranteed. Detailed triggers, mechanics, costs, limits, and residual effects remain OPEN.
+
+
+### D-20 — Soul Rebellion mechanics
+**Working canon:** Rebellion begins when a forced-Covenant victim consciously chooses against an imposed command, supported by an inner anchor such as a conviction, promise, relationship, or remembered truth. Resistance briefly interrupts one command (soul-force fatigue, temporary ability instability). Reversal requires understanding one Covenant clause and can disrupt/turn back one identified command or influence once per focused confrontation (substantial soul-force cost, temporary suppression of one personal ability, detectable Rebellion Scar). Sovereignty is rare autonomy of will against direct Covenant control, not bond severance; it leaves a permanent Sovereignty Scar and lasting soul-force burden, while non-volitional clauses may remain. Astaroth can exploit external conditions but cannot simply override Sovereignty. Progression is not guaranteed; permanent severance needs a separate mechanism.
