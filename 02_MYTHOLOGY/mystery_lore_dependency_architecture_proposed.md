@@ -5,6 +5,18 @@
 **Companion documents:** `series_macro_blueprint_proposed.md`, `saga_dependency_map_proposed.md`, `character_arc_engineering_proposed.md`.  
 **Scope:** Major mysteries, evidence chains, lore prerequisites, reveal order, and continuity safeguards across all seven sagas. No definitive lore answer, chapter range, or final-series length is approved here.
 
+## Phase 9 authority note — 2026-12-21
+This document remains a PROPOSED reveal-planning framework. Its earlier OPEN/PROPOSED lore answers are superseded wherever they conflict with current author-side canon in:
+- `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`
+- `07_ARTIFACTS/eternal_soul_stone_architecture.md`
+- `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`
+- `02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md`
+- `04_CHARACTERS/amaya_lunar_authority_progression.md`
+- `03_WORLD_BUILDING/six_realms.md`
+- `03_WORLD_BUILDING/veil_accord_and_realm_travel.md`
+
+Use this file for reveal order, evidence staging, and payoff planning only. Do not reopen resolved source facts as if they were undecided.
+
 ## 1. Purpose
 
 This document prevents lore from becoming a collection of disconnected twists. Each major mystery needs:
