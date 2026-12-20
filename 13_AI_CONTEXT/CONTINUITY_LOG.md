@@ -154,3 +154,12 @@
 - These are cumulative mandatory components of that specific awakening ritual, not mutually exclusive alternatives.
 - **Scope boundary:** this decision does not make all three offerings mandatory for every ordinary use of the Eternal Soul Stone. Requirements for other uses remain OPEN.
 - **Still OPEN:** who provides each component, consent/validity rules, exact metaphysical transaction, persistence or consumption, interruption, costs, and consequences.
+
+
+## Creator decision D-15 — Offering components may come from different participants
+
+- **CONFIRMED (2026-12-20):** Memory, True Name, and Soul Covenant do not have to be supplied by the same individual.
+- The three components may come from one participant or be distributed among multiple participants.
+- **Invariant:** all three components remain mandatory for the Nameless Subject's awakening ritual. Distributing them among participants does not substitute for or reduce any component.
+- No fixed participant count or mandatory allocation pattern is established.
+- **Still OPEN:** how the Stone validates each component, consent requirements, exact consequences, whether coercion can produce a valid offering, and what happens if a participant withdraws or the ritual is interrupted.
