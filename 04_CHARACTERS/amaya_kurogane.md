@@ -27,9 +27,11 @@ The image supplied by the project owner on 2026-12-19 is Amaya Kurogane's primar
 ## Narrative agency
 Amaya must not exist only as a captive waiting for rescue. While imprisoned, she investigates the Eternal Soul Stone, resists Astaroth's agenda, learns the constraints of her bloodline, identifies weaknesses in the enemy's plan, and pursues her own way to stop the catastrophe.
 
-## Potential lunar abilities
-Lunar Sight; Moonlight Control; Soul Perception; Memory Restoration; Gravity Distortion; Spiritual Sealing; Lunar Domain; Eternal Lunar Authority; Moonfall: Celestial Requiem (proposed ultimate technique).
-Final set, names, stages, conditions, and costs remain to be balanced.
+## Lunar Authority — progression source
+The authoritative progression and limits are defined in `04_CHARACTERS/amaya_lunar_authority_progression.md`: Lunar Echo → Moonlit Perception → Anchor Thread → Counterphase → Lunar Accord. These are earned states of control, not automatic chapter unlocks. The First Stone Incident demonstrates an early Counterphase use with a specific cost and no automatic Covenant severance.
+
+## Reserved lunar technique concepts
+Moonlight Control; broad Soul Perception; Memory Restoration; Gravity Distortion; Spiritual Sealing; large-scale Lunar Domain; Eternal Lunar Authority; and Moonfall: Celestial Requiem remain reserved concepts, not automatically confirmed abilities. Any technique adopted later must obey the Lunar Authority operating law, define costs and counterplay, and remain distinct from the Eternal Soul Stone and NULL GENESIS.
 
 ## Central conflict
 Her bloodline makes her valuable to Astaroth, but her choices must determine whether the Stone is activated, sealed, altered, or destroyed.
@@ -71,3 +73,7 @@ Amaya leaves the imprint incomplete because a complete record could expose her p
 At abduction, Amaya knows her lunar sensitivity is inherited and unusual, that someone is searching for Broken Moon evidence, and that the pursuer wants access to her Lunar Anchor capability. She does not know the full Celestial Fracture history, the Nameless Subject's true nature, or every condition of Astaroth's plan.
 
 Her captivity storyline must preserve independent investigation, resistance, and decisions. The pendant is not a universal key, a Stone component, a weapon, or a remote locator. Full details and reveal controls are in `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
+
+
+## Phase 9 Lunar Authority source note
+Amaya's Lunar Authority is an inherited Divine expression from her genuine Tsukuyomi descent, not full possession of Tsukuyomi's authority. Its core function is to influence continuity and phase relationships through authentic references. It cannot command the Nameless Subject, create missing ritual offerings, or automatically sever a forced Soul Covenant. See `04_CHARACTERS/amaya_lunar_authority_progression.md` for the complete staged model and narrative safeguards.
