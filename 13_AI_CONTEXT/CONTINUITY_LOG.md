@@ -301,3 +301,13 @@
 - Eternal Soul Stone history now identifies the Quiet Assembly as its post-Fracture builders and Astaroth as its later repurposer. Ordinary offerings and Ledger Release are specified in the new history ledger.
 - The operating architecture, artifact overview, Master Index, Open Mysteries, Current State, and Next Tasks were synchronized.
 - Astaroth's curse history, Amaya's full Lunar Anchor progression, and final cross-file QA remain active.
+
+
+## 2026-12-21 — PHASE 9 Batch 3: Astaroth's curse and fallen authority
+- Established Astaroth's former office as Seraph of Divergence and his discovery of the Immutable Concordance project.
+- Established that his opposition began with a legitimate concern but became coercive when he used Compulsory Oaths to force support for his counter-operation.
+- Established his contribution to, but not sole responsibility for, the Celestial Fracture.
+- Defined the Closed-Gate Edict: celestial severance, prepared-gate requirement for major realm crossings, bounded locality of Cinder Authority, and Cinder feedback/trace after major exertion.
+- Clarified that the curse does not control Astaroth's thoughts, compel evil, or make him immortal/invulnerable.
+- Linked the Edict's limitations to Astaroth's need for the Eternal Soul Stone and Amaya's Lunar Anchor role without guaranteeing the Subject's obedience.
+- Updated Astaroth's character profile, Project Context, Open Mysteries, Current State, Next Tasks, and Master Index.
