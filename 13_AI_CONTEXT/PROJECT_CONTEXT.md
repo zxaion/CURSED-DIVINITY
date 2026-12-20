@@ -116,3 +116,7 @@ Amaya's Lunar Authority can stabilize and influence the threshold associated wit
 - It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
 - It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
 - **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
+
+
+### Creator decision D-19 — Soul Rebellion stages (CONFIRMED CONCEPT)
+Soul Rebellion has three conceptual stages: **Resistance** (initial internal opposition), **Reversal** (limited disruption/turning back of Covenant influence), and **Sovereignty** (the Covenant can no longer directly govern the person's will). Sovereignty is autonomy of will, not automatic severance or erasure of the Covenant. Progression is not guaranteed; detailed mechanics and costs remain OPEN.
