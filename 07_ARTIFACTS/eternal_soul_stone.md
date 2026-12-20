@@ -222,3 +222,40 @@ Soul Rebellion has three conceptual stages:
 **Progression boundary:** these are conceptual stages, not a guaranteed path every victim follows. Reaching a later stage is not automatic, and the stages do not establish fixed power levels or universal outcomes.
 
 **Still OPEN:** triggers, eligibility, whether progression is earned/awakened, time and conditions between stages, exact scope of Reversal, how Sovereignty blocks control, costs, duration, residual Covenant effects, detection, countermeasures, and whether/what separate condition can sever the Covenant. Do not treat Sovereignty as full freedom from every consequence.
+
+
+## 16. D-20 — Soul Rebellion: operating rules and costs
+
+**Status: DESIGN DIRECTION SET under the creator's delegation, 2026-12-20.** These rules are the working canon for Soul Rebellion unless the creator later revises them.
+
+### A. Core principle and trigger
+Soul Rebellion is not a separate spell or an inherited combat technique. It emerges when a person under a **forced Soul Covenant** consciously asserts a choice that contradicts the Covenant's imposed will. The first spark requires an act of genuine self-determination; anger alone, physical strength, or simply wishing to be free is insufficient. A personal conviction, promise, relationship, or remembered truth can serve as an **inner anchor**, but no single anchor is mandatory and it cannot be manufactured by Astaroth.
+
+### B. Stage mechanics
+
+1. **Resistance — interruption**
+   - Trigger: the bound person consciously refuses one direct Covenant command and holds to that choice long enough for their inner anchor to answer the bond.
+   - Effect: the command's influence falters briefly. The person may delay, partially refuse, or regain a short interval of control; this does not cancel the command permanently.
+   - Cost: severe fatigue in the person's soul-force and temporary instability in their own supernatural abilities. Repeated attempts before recovery become progressively less reliable.
+   - Limit: Resistance is momentary and reactive. It cannot freely choose which Covenant clauses remain active.
+
+2. **Reversal — limited counter-influence**
+   - Advancement condition: the person must recognize at least one specific mechanism or clause of their Covenant and deliberately oppose it through a meaningful choice, rather than merely endure it.
+   - Effect: once per focused confrontation, they can disrupt or turn back **one clearly identified command or influence** for a short interval. Reversal may create an opening, interrupt execution, or return a portion of the imposed pressure to the bond as feedback. It cannot redirect the Covenant onto an unrelated victim, seize control of Astaroth, or rewrite the contract.
+   - Cost: consumes a substantial portion of the person's available soul-force and temporarily suppresses one of their own supernatural abilities. A visible or detectable **Rebellion Scar** remains as evidence of the clash and may help Astaroth or the Stone identify the resistance.
+   - Limit: Reversal is narrow, costly, and cannot be chained repeatedly in the same confrontation.
+
+3. **Sovereignty — autonomy of will**
+   - Advancement condition: the person must establish a stable self-defined will that no longer depends on the Covenant's approval or opposition. This is a rare culmination of repeated choices and self-understanding, not a reward for raw power or a technique that can be forced on command.
+   - Effect: the Covenant can no longer directly dictate the person's decisions, intentions, or voluntary actions. Direct commands and coercive impulses lose authority over their will.
+   - Cost: the Covenant leaves a permanent **Sovereignty Scar**. The person retains a lasting soul-force burden: using their own highest abilities becomes more demanding, especially when acting against the Covenant's original purpose. The burden is a continuing limitation, not a means for the Covenant to regain direct control.
+   - Limit: Sovereignty does **not** erase, sever, or refund the Covenant. Its non-volitional clauses may remain: the bond can still be detected, its ritual contribution may remain accounted for, and conditions that do not require control of the person's will may still apply. Sovereignty does not grant control over the Stone, Astaroth, other Covenants, or another person's will.
+
+### C. Shared rules, counters, and narrative safeguards
+- Soul Rebellion applies only to a **forced Soul Covenant**. It does not cancel voluntary covenants or unrelated spells, curses, contracts, laws, or supernatural bonds.
+- The stages are sequential in concept, but progression is not guaranteed. A person may remain at Resistance or Reversal indefinitely; Sovereignty is exceptionally rare.
+- Astaroth can detect signs of Rebellion more reliably after Reversal because of the Rebellion Scar. Detection does not automatically reveal the person's thoughts or let him suppress the rebellion at will.
+- Astaroth may respond by changing external circumstances, exploiting remaining Covenant clauses, or interrupting the person's opportunity to act. He cannot simply issue a stronger command that nullifies Sovereignty.
+- No stage automatically breaks the Covenant. **Permanent severance requires a separate mechanism and remains outside D-20.**
+- Do not equate the stages with universal ranks or raw combat strength. Their measure is autonomy against this specific imposed bond.
+
