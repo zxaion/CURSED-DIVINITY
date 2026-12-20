@@ -1,6 +1,6 @@
 # ETERNAL SOUL STONE — POWER, RITUAL & AWAKENING ARCHITECTURE
 
-**Status:** Core operating architecture CANON under creator-directed development, 2026-12-20. Individual techniques, historical origin, and final awakening outcome remain OPEN.  
+**Status:** Core operating architecture CANON under delegated creative development, 2026-12-21. Historical construction and ordinary offering rules are specified in the companion history ledger; individual Quiet Assembly identities, exact endurance limits, and final awakening outcome remain OPEN.  
 **Authority:** This file governs the Stone's operating model. `07_ARTIFACTS/eternal_soul_stone.md` remains the artifact overview; `02_MYTHOLOGY/nameless_subject.md` governs the Subject's metaphysical identity.
 
 ## 1. Design laws
