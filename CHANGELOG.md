@@ -375,3 +375,12 @@
 - Checked relative Markdown links in nine changed source/index documents; no broken targets were found.
 - Rechecked all 57 Master Index Markdown links against the repository tree; no missing targets were found.
 - Updated the Phase 9 integration QA report and Current State.
+
+
+## 2026-12-21 — Phase 9 handoff and legacy planning-document synchronization
+- Updated `07_ARTIFACTS/artifacts.md` to reflect the canonical Eternal Soul Stone and Moonveil Pendant functions.
+- Added Phase 9 authority notes to proposed mystery and character-arc planning matrices so earlier OPEN notes cannot override current source documents.
+- Updated the saga dependency map's remaining Broken Moon/pendant inputs and the Black Seraphim dossier's Astaroth history reference.
+- Added a Phase 9 supersession note to the historical Phase 8 audit.
+- Updated the README fresh-conversation protocol to use the current Phase 9 QA and delegated creative authority rather than the superseded Phase 8 snapshot.
+- Kept historical audit statements as dated snapshots instead of silently rewriting their original findings.
