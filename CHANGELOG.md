@@ -394,3 +394,13 @@
 - Created `08_STORY_ARCS/700_chapter_master_series_architecture.md` with saga contracts, long-form pacing and continuity controls, and a separate movie/adaptation architecture.
 - Updated saga overview, seven-saga map, Master Index, Project Context, Current State, and Next Tasks.
 - Next: broader continuity audit, reconcile the 001–200 roadmap, then expand the full 001–700 arc architecture.
+
+
+## Phase 10 — Repository continuity audit Batch 1 (2026-12-21)
+- Reconciled the seven-saga chapter allocation with the established 001–200 roadmap. Current ranges: I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700.
+- Reclassified Chapters 146–200 as the Lunar Legacy arc within Saga III, preserving the later Saga VI — The Eternal Moon as a separate culmination.
+- Corrected Chapters 190–191: removed the unsupported Akira vessel requirement and aligned the Stone revelation with Memory + True Name + Soul Covenant and Amaya's Lunar Anchor role.
+- Updated CANON_RULES to express the documented delegated creative authority consistently with the CANON / PROPOSED status definitions.
+- Updated Project Context to remove the obsolete 245–310 episode estimate and superseded Saga II 061–200 allocation.
+- Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_1.md`.
+- Remaining audit work includes Saga I script/outline knowledge boundaries, character and faction dossiers, historical planning documents, chronology, artifact custody, and final link/index checks.
