@@ -26,7 +26,7 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - Amaya: use her approved character reference if available. Do not invent a distinctive permanent hairstyle, eye color, or detailed outfit as canon; keep her appearance consistent with the owner-approved reference.
 - No Origin transformation, no visible combat, no explained NULL GENESIS, no explicit supernatural attack.
 - The watcher is unnamed and visually indistinct. Do not reveal identity, faction, motive, or supernatural nature.
-- The pendant is only an old family object in this chapter. Its true function and family history remain OPEN.
+- The pendant is an old family object later catalogued by investigators as the Moonveil Pendant. Amaya has already placed an incomplete lunar phase-imprint inside it before the chapter begins. The reader must not learn this function in Chapter 001; the final silver glint remains a passive, restrained visual response with no readable symbols, memory playback, or exposition.
 - Do not establish the parents' fate or invent a definitive childhood tragedy.
 - The ordinary home and city should feel contemporary, modest, and inhabited.
 
