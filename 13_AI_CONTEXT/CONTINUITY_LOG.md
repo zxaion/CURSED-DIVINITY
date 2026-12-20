@@ -203,3 +203,9 @@
 - Recorded costs: soul-force fatigue and temporary ability instability (Resistance); substantial soul-force expenditure, temporary suppression of one personal ability, and a detectable Rebellion Scar (Reversal); permanent Sovereignty Scar and lasting soul-force burden (Sovereignty).
 - Clarified that Sovereignty does not sever the Covenant; non-volitional clauses and ritual accounting may remain. Astaroth can exploit external conditions but cannot simply override Sovereignty.
 - Progression is not guaranteed. Permanent severance requires a separate mechanism.
+
+## 2026-12-20 — Soul Covenant / Soul Rebellion character-story development
+- Added a proposed character case study connecting Akira's agency arc, Amaya's Lunar Anchor investigation, and Astaroth's coercive operational strategy.
+- Added a recurring Bound Witness placeholder to demonstrate Resistance, Reversal, and Sovereignty through three separate encounters with persistent costs and relationship consequences.
+- Kept the Witness's identity/casting, chapter placements, Covenant clauses, ritual-accounting effects, and severance mechanism OPEN/PROPOSED.
+- Reaffirmed that Sovereignty does not sever the Covenant and that Akira's NULL GENESIS and Amaya's Lunar Authority are not universal cancellation mechanisms.
