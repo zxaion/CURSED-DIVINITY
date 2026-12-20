@@ -350,3 +350,11 @@
 - Established the First Stone Incident as an early Counterphase demonstration, not full mastery or automatic Covenant severance.
 - Clarified that Amaya is not a mandatory offering for ordinary Stone use and cannot create missing Threefold Offering components or command the Nameless Subject.
 - Updated Amaya's character dossier, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
+
+
+## 2026-12-21 — PHASE 9 focused canon integration QA
+- Added `13_AI_CONTEXT/PHASE_9_CANON_INTEGRATION_QA.md` documenting cross-file checks for cosmology, NULL GENESIS, Eternal Soul Stone, Astaroth, Amaya, and continuity handoffs.
+- Verified 55 Markdown links in Master Index against the repository tree; no missing targets were found.
+- Confirmed the current Phase 9 source documents use one consistent progression and operating model for NULL GENESIS, the Stone, Astaroth's curse, and Amaya's Lunar Authority.
+- Recorded audit limits: this is not a full line-by-line audit of every repository document or a final Saga I script/artwork approval.
+- Updated Master Index, Current State, and Next Tasks. Phase 9 remains active pending six-realm/Veil Accord architecture and broader continuity QA.
