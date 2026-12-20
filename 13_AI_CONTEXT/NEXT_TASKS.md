@@ -99,3 +99,11 @@ Last updated: 2026-12-20
 - [ ] Generate and QC all Chapter 001 panel artwork; record accepted/rejected versions.
 - [ ] Create chapter continuity sheets for Chapters 001–030 before scripting the full batch.
 - [ ] Establish versioned prompt/reference IDs and final export/archive conventions.
+
+
+## PHASE 6 — Repository integration and final audit
+- [x] Scan all 36 Markdown files for stale active terminology and cross-document status drift.
+- [x] Verify all existing relative links in MASTER_INDEX.md; no broken links were found.
+- [x] Add links to all audit reports in MASTER_INDEX.md.
+- [x] Record final audit coverage and remaining creator decisions in 13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md.
+- [ ] Creator decisions and production tasks remain open; see the audit reports and priorities above.
