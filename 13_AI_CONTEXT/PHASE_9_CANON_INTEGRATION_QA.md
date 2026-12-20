@@ -47,7 +47,7 @@ The audit checked the current source-of-truth documents and handoff references f
 - Her independent investigation and choices remain part of the captivity arc.
 
 ### 2.6 Repository navigation — PASS
-- Checked 55 Markdown links in `MASTER_INDEX.md` against the repository tree.
+- Checked 56 Markdown links in `MASTER_INDEX.md` against the repository tree.
 - No missing Master Index targets were found.
 - The new Phase 9 source documents are present on `main`.
 
