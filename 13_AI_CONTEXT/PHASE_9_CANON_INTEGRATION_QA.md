@@ -61,6 +61,11 @@ The audit checked the current source-of-truth documents and handoff references f
 - Human Realm concealment is evidence-aware and imperfect; routine mass memory alteration is prohibited.
 - Faction jurisdiction is bounded; no one organization commands all six realms.
 
+### 2.7 Roadmap and internal navigation — PASS
+- Updated the Chapter 001–200 roadmap's early NULL GENESIS milestones to use NULL SIGHT and NULL TRACE rather than superseded labels.
+- Checked relative Markdown links in nine changed source/index documents; no broken targets were found.
+- Rechecked all 57 Master Index Markdown links against the repository tree; no missing targets were found.
+
 ## 3. Audit boundary
 This is a focused lore and source-link audit, not a full review of every line in all 36+ repository documents. It does not certify the Saga I 30-chapter outline, every episode script, generated artwork, or the final seven-saga chapter allocation.
 
