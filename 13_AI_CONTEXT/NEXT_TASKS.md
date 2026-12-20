@@ -147,3 +147,8 @@ Last updated: 2026-12-20
 - [ ] Extend the roadmap beyond Chapter 200 only after saga dependencies and the current 146–200 material are reconciled.
 
 **Phase 8 status:** documentation integration complete; creator-dependent canon resolution remains open. See `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md`.
+
+## Latest canon update — 2026-12-20
+- [x] Creator decision: Broken Moon is a consequence of the Celestial Fracture (Celestial Fracture → Broken Moon); synchronized to cosmology, timeline, mystery architecture, and handoff records.
+- [ ] Define the remaining Broken Moon mechanism and Amaya's clue/pendant function; causal direction is already confirmed and must not be reopened unless the creator revises it.
+- [ ] Continue with the next P0 decision package: Eternal Soul Stone original purpose, actual capabilities, activation requirements, costs, limits, failure/interruption, and whether a vessel condition exists.
