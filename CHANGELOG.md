@@ -151,3 +151,10 @@
 - Added `02_MYTHOLOGY/mystery_lore_dependency_architecture_proposed.md` to organize the series' major mysteries by prerequisites, evidence quality, staged reveals, consequences, and approval gates.
 - Added collision checks to keep the Seven Origins, six realms, six Eidolon paths, NULL GENESIS, Lunar Authority, and artifacts conceptually distinct until their relationships are approved.
 - Preserved all definitive lore answers and chapter placements as OPEN/PROPOSED.
+
+
+## 2026-12-20 — PHASE 8 Canon Resolution & Story Architecture Integration
+- Added `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md` with the integrated canon status register, source-of-truth hierarchy, cross-document dependency findings, and prioritized creator decision queue.
+- Updated `CANON_RULES.md` to prevent repeated proposals or stale handoff summaries from being mistaken for approved canon.
+- Synchronized README fresh-conversation protocol, Master Index, Project Context, Current State, and Next Tasks.
+- Preserved all unresolved creative decisions as OPEN/PROPOSED; Chapters 001–200 remain the initial planning tranche and no final series endpoint or chapter count was set.
