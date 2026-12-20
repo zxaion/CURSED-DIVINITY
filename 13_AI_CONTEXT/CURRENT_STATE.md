@@ -225,3 +225,12 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Connected the proposed Astaroth infiltration risk to the Guild's compartmentalized structure without treating the whole Guild as his organization.
 - Connected Kael Veyron's proposed sealed-record history to a possible Guild operation while leaving his departure, the record's provenance, and the Guild's stance OPEN.
 - Updated the faction index, Master Index, and character relationship notes. All newly developed Guild details remain PROPOSED pending creator review.
+
+
+## 2026-12-20 — Shadow Guild and Kael Veyron canon lock
+- Creator instructed that the complete Shadow Guild expansion be treated as CANON; all formerly proposed faction structures and operating rules were reconciled into `06_FACTIONS/shadow_guild.md`.
+- Canonized the Night of Unclaimed Names, founders Ilyra Venn/Tarin Edev/Orren Vale, the Lantern Quarter, five-seat Convening Table, First Ledger Rule, network-severance penalty, and current Ledger/Open Hand/Black Ledger influence balance.
+- Canonized the Guild's partial Astaroth infiltration without making the whole Guild his organization.
+- Canonized Kael's Night Thread service, Operation Glass Reliquary, Ash Register, voluntary resignation, two missing Open Hand operatives, false compromised-operative notice, forced direct-transfer Covenant, and conditional soul-signature trace.
+- Added authoritative Kael arc at `04_CHARACTERS/kael_veyron_soul_rebellion_arc.md`; former proposal files are marked SUPERSEDED.
+- Updated faction directory, character index, supporting cast, relationships, Master Index, Project Context, Next Tasks, Continuity Log, and Changelog.
