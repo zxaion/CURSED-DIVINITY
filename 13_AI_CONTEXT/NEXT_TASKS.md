@@ -221,16 +221,19 @@ Implement the working rules: conscious self-determination against an imposed com
 ## Soul Covenant / Soul Rebellion — next narrative tasks
 - [x] Create a character-driven case study linking Akira, Amaya, Astaroth, and a recurring Bound Witness placeholder to all three Soul Rebellion stages.
 - [x] Select Kael Veyron from the existing working supporting cast as the proposed Soul Rebellion case character.
-- [ ] Reconcile Kael's proposed sealed-record incident with the Shadow Guild's full faction history and his eventual character profile.
-- [ ] Define the specific Covenant clause used for Reversal and the non-volitional clause that may remain after Sovereignty.
+- [x] Reconcile Kael's sealed-record incident with the canon Shadow Guild history and authoritative character profile.
+- [x] Define Kael's direct-transfer Covenant clause and conditional non-volitional soul-signature trace.
 - [ ] Determine what the Stone records if a Covenant is resisted or interrupted; do not assume the Threefold Offering is automatically invalidated.
 - [ ] Place the three encounters only after the seven-saga dependency map and current chapter roadmap are reconciled.
 
-## Shadow Guild — proposed faction package
-- [x] Expand the existing Shadow Guild foundation into a structured proposed faction profile: `06_FACTIONS/shadow_guild_profile_proposed.md`.
-- [x] Define proposed network structure, contract doctrine, recruitment, operational specialties, resources, internal ideological divisions, faction relationships, limits, and Astaroth infiltration risks.
-- [x] Connect Kael's proposed sealed-record incident to the Guild without locking his exact departure or the record's contents.
-- [ ] Creator review: approve, revise, or reject the Convening Table and decentralized cell model.
-- [ ] Decide the Guild's origin, first operating center, most important internal law, and current dominant division.
-- [ ] Reconcile Kael's last operation, departure status, sealed-record provenance, and the different Guild cells' positions.
-- [ ] Define which Guild actors knowingly cooperate with Astaroth, are deceived/coerced, oppose him, or remain neutral.
+## Shadow Guild — canon integration complete
+- [x] Canonize the full Shadow Guild faction profile in `06_FACTIONS/shadow_guild.md`.
+- [x] Establish the founding event, founders, original operating center, five-seat Convening Table, First Ledger Rule, enforcement, internal blocs, and influence balance.
+- [x] Canonize partial Astaroth infiltration while preserving the Guild's independent identity.
+- [x] Canonize Kael's Operation Glass Reliquary, Ash Register, voluntary resignation, missing allies, and Forced Soul Covenant continuity.
+- [x] Supersede former proposal files and synchronize all faction, character, index, and AI handoff sources.
+
+## Next Shadow Guild development
+- [ ] Develop named Convening Table members and the identities of the Black Ledger brokers only when their story roles are needed.
+- [ ] Track the two missing Night Thread/Open Hand operatives as unresolved character-state threads; do not declare them dead without an on-page reveal.
+- [ ] Build the first Shadow Guild story arc after the seven-saga dependency and chapter roadmap reconciliation.
