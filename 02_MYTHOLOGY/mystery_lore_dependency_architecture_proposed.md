@@ -82,7 +82,7 @@ flowchart TD
     MIKO -.-> FC
 ```
 
-Dashed conceptual links (Miko) indicate possible evidence access, not confirmed knowledge or causal origin. The graph is provisional; it does not assert that the Broken Moon directly caused the pendant reaction, that the Stone requires a multi-Origin vessel, or that Miko knows the First Creator's truth.
+Dashed conceptual links (Miko) indicate possible evidence access, not confirmed knowledge or causal origin. The graph is provisional; it does not assert that the Broken Moon directly caused the pendant reaction, that the Stone requires a multi-Origin vessel, or that Miko knows the First Creator's truth. The previously proposed multi-Origin vessel condition involving Akira is now explicitly SUPERSEDED as a required Stone condition; Chapters 190–191 have been revised to the Threefold Offering and Lunar Anchor rules.
 
 ## 4. Mystery dossiers and reveal architecture
 
@@ -237,7 +237,7 @@ Dashed conceptual links (Miko) indicate possible evidence access, not confirmed 
 
 **Required payoff:** the final use follows rules already shown and requires character judgment, teamwork, or sacrifice; it cannot erase the need for choices.
 
-**Open decisions:** source; stages; activation; relationship to body/mind/soul; costs; duration; counters; failure; relation to Genesis; relation to a proposed vessel condition.
+**Open decisions:** source; ultimate ceiling; remaining costs; counters; failure states; relation to Genesis Origin. The relationship to a proposed Akira vessel condition is closed: no required vessel condition is established in current canon.
 
 **Do not:** make NULL GENESIS a universal nullification, a power that copies all abilities without cost, or an unlimited reset button.
 
@@ -270,7 +270,7 @@ Dashed conceptual links (Miko) indicate possible evidence access, not confirmed 
 **Current source framework**
 - It is a central artifact connected to the Seven Origins.
 - Astaroth seeks it and the current premise ties Amaya's pure Tsukuyomi bloodline to his plan.
-- A proposed multi-Origin vessel condition involving Akira is explicitly unconfirmed.
+- The former proposed multi-Origin vessel condition involving Akira is SUPERSEDED; current canon does not require Akira as a vessel.
 - Potential functions in source material are possibilities, not approved mechanics.
 
 **Prerequisites**
@@ -279,7 +279,7 @@ Dashed conceptual links (Miko) indicate possible evidence access, not confirmed 
 - Define activation conditions, resource cost, and failure/interruption.
 - Define what can and cannot be done with it.
 - Define what Astaroth knows versus assumes.
-- Decide whether the vessel proposal is retained, revised, or discarded.
+- [x] Supersede the former Akira vessel proposal; align the Stone reveal with Memory + True Name + Soul Covenant and Amaya's Lunar Anchor role.
 
 **Proposed reveal ladder**
 1. Different factions refer to the Stone with conflicting names or purposes.
@@ -291,7 +291,7 @@ Dashed conceptual links (Miko) indicate possible evidence access, not confirmed 
 
 **Required payoff:** the Stone's final use or refusal follows rules the audience has seen; its outcome must depend on character choices, not an unintroduced ritual clause.
 
-**Open decisions:** original purpose; source; activation; Amaya's role; any vessel requirement; costs; interruption; destruction/sealing/alteration possibilities; Astaroth's knowledge.
+**Open decisions:** final outcome; exact endurance limits; unresolved Stone history details; destruction/sealing/alteration possibilities; Astaroth's remaining knowledge gaps. No required Akira vessel condition is established.
 
 ### M-09 — Astaroth's curse, grievance, and plan
 
