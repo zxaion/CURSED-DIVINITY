@@ -289,3 +289,11 @@
 - Clarified that coerced offering participants are not automatically faction members and that no office can guarantee Stone validation or erase Soul Rebellion.
 - Updated Astaroth's profile to reflect the creator-approved objective and Black Seraphim command.
 - Updated faction directory, Master Index, Project Context, Current State, Next Tasks, and Continuity Log.
+
+
+## 2026-12-20 — The Nameless Subject metaphysical foundation (CANON)
+- Added `02_MYTHOLOGY/nameless_subject.md` defining the Subject's core metaphysical identity, relationship to the Seven Origins, manifestation safeguards, Stone interface, Amaya's Lunar Anchor role, and canon boundaries.
+- Locked the duality of Ketiadaan (Absence) and Kesempurnaan (Perfection) as a paradox outside the Seven Origins' classification.
+- Clarified that extra-Origin status does not mean an eighth Origin, automatic superiority, omniscience, omnipotence, or guaranteed obedience to Astaroth.
+- Updated the Eternal Soul Stone specification, cosmology, Master Index, Open Mysteries, Project Context, Current State, Next Tasks, and Continuity Log.
+- Preserved unresolved questions about the Subject's origin, awareness, full capabilities, relationship to the First Creator, and final awakening outcome.
