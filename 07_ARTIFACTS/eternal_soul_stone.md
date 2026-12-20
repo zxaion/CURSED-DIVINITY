@@ -54,7 +54,9 @@ The three components form one combined requirement: **Memory + True Name + Soul 
 
 **Creator-approved allocation rule (D-15):** the three components do not have to come from the same individual. They may be supplied by one participant or distributed among multiple participants. The ritual still requires all three components; distributing them does not remove, weaken, or substitute for any requirement. No fixed number of participants is established.
 
-**Mechanics still PROPOSED / OPEN:** what exactly is surrendered or bound; how the Stone validates each component; whether consent is a metaphysical requirement for each component; whether the components are consumed, persist as bonds, or can be interrupted; and the precise consequences, duration, reversibility, and failure states.
+**Creator decision D-16 — coercion (CONFIRMED):** Astaroth can force other people to provide offerings; they do not have to be voluntary. This is an established method available to him. The three-part requirement and flexible participant allocation remain unchanged.
+
+**Mechanics still PROPOSED / OPEN:** what exactly is surrendered or bound; how the Stone validates each component when coerced; whether it distinguishes coercion from consent at a metaphysical level; whether all three components can be forced by the same means; whether components are consumed, persist as bonds, or can be interrupted; and the precise consequences, duration, reversibility, resistance, and failure states.
 
 **Design safeguard:** do not treat unwilling people as interchangeable fuel. If Astaroth coerces participants, frame that as a deliberate moral violation with consequences, not a neutral ritual detail.
 
@@ -164,3 +166,12 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 - What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
 
 **Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement and flexible participant allocation for the Nameless Subject's awakening ritual), and 7 is CANON. The detailed mechanics and interpretations in other sections remain PROPOSED/OPEN until explicitly approved.
+
+## 12. Creator decision D-16 — Forced offerings
+
+**Status: CONFIRMED by creator, 2026-12-20.**
+
+Astaroth can force other people to provide offerings for the Eternal Soul Stone. This establishes coercion as part of his available methods; the offerings need not be obtained voluntarily. In the Nameless Subject's awakening ritual, the three required components remain **Memory + True Name + Soul Covenant**, and D-15 still allows those components to be distributed among different participants.
+
+**Scope and unresolved mechanics:** this decision confirms Astaroth's ability to impose the provision of offerings, but does not yet define the Stone's exact validation rules for coerced components, the metaphysical distinction between force and genuine consent, whether every form of coercion works equally on all three components, or the consequences of resistance, interruption, and failed binding. Do not assume these details. Coercion should be portrayed as a deliberate violation of agency, with meaningful consequences and possible resistance—not as a morally neutral shortcut.
+
