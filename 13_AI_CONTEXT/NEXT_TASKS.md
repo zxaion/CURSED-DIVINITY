@@ -60,8 +60,8 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
-1. Continue the broader repository continuity audit, preserving historical audit reports as dated snapshots.
-2. Audit Saga I Chapters 001–030 and revise reader/character knowledge boundaries against Phase 9 canon.
-3. Audit character, faction, artifact, and proposed planning files for stale references and status conflicts.
-4. Build the saga/arc dependency, character-state, mystery/payoff, chronology, and artifact-custody ledgers.
-5. Expand the 700-chapter master architecture in structured batches after the audit is clean.
+1. Continue the repository continuity audit, preserving historical audit reports as dated snapshots.
+2. Complete line-by-line review of remaining character, faction, artifact, episode, and historical planning documents.
+3. Audit relative chronology, character knowledge, realm travel, recovery time, and artifact custody across the current 001–200 roadmap.
+4. Recheck repository links and Master Index entries after remaining corrections.
+5. Once continuity QA is clean, build the saga/arc dependency, character-state, mystery/payoff, chronology, and artifact-custody ledgers, then expand the 700-chapter architecture in structured batches.
