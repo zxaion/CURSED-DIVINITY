@@ -225,3 +225,12 @@ Implement the working rules: conscious self-determination against an imposed com
 - [ ] Define the specific Covenant clause used for Reversal and the non-volitional clause that may remain after Sovereignty.
 - [ ] Determine what the Stone records if a Covenant is resisted or interrupted; do not assume the Threefold Offering is automatically invalidated.
 - [ ] Place the three encounters only after the seven-saga dependency map and current chapter roadmap are reconciled.
+
+## Shadow Guild — proposed faction package
+- [x] Expand the existing Shadow Guild foundation into a structured proposed faction profile: `06_FACTIONS/shadow_guild_profile_proposed.md`.
+- [x] Define proposed network structure, contract doctrine, recruitment, operational specialties, resources, internal ideological divisions, faction relationships, limits, and Astaroth infiltration risks.
+- [x] Connect Kael's proposed sealed-record incident to the Guild without locking his exact departure or the record's contents.
+- [ ] Creator review: approve, revise, or reject the Convening Table and decentralized cell model.
+- [ ] Decide the Guild's origin, first operating center, most important internal law, and current dominant division.
+- [ ] Reconcile Kael's last operation, departure status, sealed-record provenance, and the different Guild cells' positions.
+- [ ] Define which Guild actors knowingly cooperate with Astaroth, are deceived/coerced, oppose him, or remain neutral.
