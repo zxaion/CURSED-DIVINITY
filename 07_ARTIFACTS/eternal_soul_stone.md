@@ -1,6 +1,6 @@
 # ETERNAL SOUL STONE — ARTIFACT SPECIFICATION
 
-**Status:** Core purpose, Nameless Subject metaphysical model, and operating architecture CANON under creator-directed development, 2026-12-20; historical origin, ordinary-use offering catalogue, and final awakening outcome remain OPEN.  
+**Status:** Core purpose, Nameless Subject metaphysical model, operating architecture, author-side history, and ordinary offering ledger CANON under delegated creative development (2026-12-21). Individual historical identities and final awakening outcome remain OPEN.  
 **Continuity scope:** SEVEN SAGA, all seven sagas and the continuing series beyond Chapter 200.
 
 ## 1. Creator-approved core
@@ -239,4 +239,7 @@ Soul Rebellion is not a separate spell or an inherited combat technique. It emer
 The story application is documented in `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`. The Stone's reactions to Resistance, Reversal, and Sovereignty should be shown through a recurring bound character and the independent investigations of Akira and Amaya, not explained only in abstract rules.
 
 **Important boundary:** a person's Sovereignty does not automatically invalidate their Soul Covenant or erase the Stone's ritual accounting. The effect of resistance, interruption, or severance on the required Memory + True Name + Soul Covenant remains OPEN. Amaya's Lunar Anchor authority can influence threshold conditions but does not automatically cancel a bound Covenant.
-\n\n## Phase 9 authority and source hierarchy\nThe authoritative operating mechanics are in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The author-side historical origin, Quiet Assembly, Astaroth's repurposing, ordinary offering categories, offering persistence, and Ledger Release rules are in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`. Earlier exploratory proposals in this overview are superseded wherever they conflict with those two files.\n
+
+
+## Phase 9 authority and source hierarchy
+The authoritative operating mechanics are in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The author-side historical origin, Quiet Assembly, Astaroth's repurposing, ordinary offering categories, offering persistence, and Ledger Release rules are in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`. Earlier exploratory proposals in this overview are superseded wherever they conflict with those two files.
