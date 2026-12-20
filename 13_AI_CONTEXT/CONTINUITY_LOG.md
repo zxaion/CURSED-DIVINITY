@@ -87,3 +87,9 @@
 - The seven-saga macro architecture remains the framework for the complete series; five blocks are provisional groupings within the initial 001–200 tranche.
 - Created `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md` to structure creator decisions and the order of future blueprint work.
 - No saga ranges, unresolved lore mechanics, character outcomes, or ending details were approved by implication.
+
+
+## 2026-12-20 — PHASE 7 macro blueprint expansion
+- Added a proposed macro blueprint for all seven sagas, with each saga assigned a distinct dramatic function and proposed exit condition.
+- Added independent continuity tracks for Akira, Amaya, Astaroth, and supporting cast; major mystery/payoff architecture; and tranche integration rules for Chapters 001–200 and 201+.
+- Saga boundaries, chapter ranges, mechanics, and outcomes remain unapproved. No final chapter count was set.
