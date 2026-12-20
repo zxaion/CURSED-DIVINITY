@@ -165,7 +165,7 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 - What are the exact operating limits and costs of Amaya's Lunar Anchor role?
 - What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
 
-**Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement and flexible participant allocation for the Nameless Subject's awakening ritual), and 7 is CANON. The detailed mechanics and interpretations in other sections remain PROPOSED/OPEN until explicitly approved.
+**Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement and flexible participant allocation for the Nameless Subject's awakening ritual), 7 (Amaya's Lunar Anchor role), 12 (Astaroth can force offerings), and 13 (a forced Soul Covenant can be resisted from within) is CANON. The detailed mechanics and interpretations in other sections remain PROPOSED/OPEN until explicitly approved.
 
 ## 12. Creator decision D-16 — Forced offerings
 
@@ -174,4 +174,16 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 Astaroth can force other people to provide offerings for the Eternal Soul Stone. This establishes coercion as part of his available methods; the offerings need not be obtained voluntarily. In the Nameless Subject's awakening ritual, the three required components remain **Memory + True Name + Soul Covenant**, and D-15 still allows those components to be distributed among different participants.
 
 **Scope and unresolved mechanics:** this decision confirms Astaroth's ability to impose the provision of offerings, but does not yet define the Stone's exact validation rules for coerced components, the metaphysical distinction between force and genuine consent, whether every form of coercion works equally on all three components, or the consequences of resistance, interruption, and failed binding. Do not assume these details. Coercion should be portrayed as a deliberate violation of agency, with meaningful consequences and possible resistance—not as a morally neutral shortcut.
+
+
+
+## 13. Creator decision D-17 — Resistance against a forced Soul Covenant
+
+**Status: CONFIRMED by creator, 2026-12-20.**
+
+A person whose **Soul Covenant** was imposed through Astaroth's coercion can still resist the covenant from within after it has been bound. Forced binding therefore does not guarantee complete obedience or erase the participant's agency.
+
+**Scope boundary:** resistance is possible; automatic escape, successful severance, immunity to every covenant effect, or guaranteed control over the Stone is NOT established.
+
+**Still OPEN:** how resistance is expressed; what triggers or strengthens it; whether it can weaken, delay, redirect, or break a covenant; what it costs the resisting participant; whether resistance can be sustained; and how the Stone or Astaroth can detect and counter it. Do not decide these mechanics without further creator approval.
 
