@@ -246,3 +246,9 @@
 - Added `04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md` with his independent objective, proposed Shadow Guild incident, staged progression, costs, relationships, and limits.
 - Updated the supporting roster, character index, relationships, case study, character arc engineering, and continuity handoff.
 - Preserved PROPOSED status for expanded backstory, operation details, Covenant clause, chapter placement, and final fate.
+
+## 2026-12-20 — Shadow Guild faction blueprint (PROPOSED)
+- Added `06_FACTIONS/shadow_guild_profile_proposed.md` with a detailed faction operating model, proposed network governance, contract systems, field cells, resources, internal divisions, operational limits, and faction relationships.
+- Preserved the original decentralized Guild foundation and avoided making the entire faction an Astaroth-aligned organization.
+- Connected the proposed sealed-record incident in Kael Veyron's arc to the Guild while leaving the operation's exact history and Kael's departure unresolved.
+- Updated the faction index, Master Index, and character relationship notes; all new details remain PROPOSED pending creator approval.
