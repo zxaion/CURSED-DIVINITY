@@ -146,3 +146,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - **CONFIRMED:** Broken Moon is a consequence of the Celestial Fracture. Causal direction: Celestial Fracture → Broken Moon.
 - **OPEN:** exact mechanism, timing/interval, participants, physical/cosmological meaning, scale/duration, and relationship to Amaya's clue/pendant/Eternal Soul Stone.
 - This decision does not lock the remaining lore mechanics or the full Broken Moon mystery.
+
+## Latest creator decision — Eternal Soul Stone (2026-12-20)
+
+- **CONFIRMED:** The Stone awakens/grants access to power beyond the Seven Divine Origins and requires a specific offering.
+- **CONFIRMED:** Astaroth aims to rebuild the world's order according to his will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
+- **PROPOSED:** detailed Stone abilities, Unwritten Principle model, Threefold Offering, ritual stages, Subject's Absence/Perfection paradox, and Astaroth's operational plan.
+- **OPEN:** exact offering, costs, limitations, counters, activation/failure, Amaya's precise role, Subject's ontology, and what Astaroth misunderstands.
