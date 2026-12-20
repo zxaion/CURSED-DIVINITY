@@ -41,10 +41,14 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - Which consequences persist after a failed awakening beyond the offering-specific rules in the Ledger Release ledger?
 
 ## World and factions
-- Who created/enforces the Veil Accord?
-- How do organizations conceal supernatural incidents in a modern information environment?
-- What are realm-travel rules?
-- Which factions are neutral, corrupt, divided, or misinformed?
+- What were the individual names and political compromises of the six original Veil Accord signatories?
+- Who were the first Accord Custodians, and what was the full text of the Sixfold Compact?
+- Which realm communities reject or seek to reform the Accord, and why?
+- What specific routes connect the six realms, and which routes have been lost, damaged, or deliberately concealed?
+- What is the complete afterlife process, and what happens to souls that do not remain in the Spirit Realm?
+- How do public institutions and independent journalists respond if repeated supernatural incidents defeat the Veil's containment measures?
+
+**Resolved author-side framework:** the six realms have distinct environmental laws and risks; realm crossing requires an Origin Anchor, Destination Signature, and Threshold Window; ordinary travel does not create time travel. The Veil Accord is a post-Fracture compact signed by six realm representatives, coordinated by the Accord Custodians and enforced through local authorities. Human Realm concealment is evidence-aware and imperfect; routine mass memory alteration is prohibited. See `03_WORLD_BUILDING/six_realms.md` and `03_WORLD_BUILDING/veil_accord_and_realm_travel.md`.
 
 ## Story and ending
 - Can the Broken Moon's Lunar Continuity wound be healed, transformed, or only lived with?
