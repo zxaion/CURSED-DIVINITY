@@ -140,3 +140,9 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Updated `CANON_RULES.md` with source ownership, status inheritance, decision-recording protocol, and the initial-tranche/continuation invariant.
 - Updated README fresh-conversation protocol, Master Index, and Project Context handoff.
 - No unresolved creative answer, chapter range, character fate, or ending was promoted to canon. Chapters 001–200 remain the initial tranche only; the series continues beyond Chapter 200.
+
+## Latest creator canon decision — 2026-12-20
+
+- **CONFIRMED:** Broken Moon is a consequence of the Celestial Fracture. Causal direction: Celestial Fracture → Broken Moon.
+- **OPEN:** exact mechanism, timing/interval, participants, physical/cosmological meaning, scale/duration, and relationship to Amaya's clue/pendant/Eternal Soul Stone.
+- This decision does not lock the remaining lore mechanics or the full Broken Moon mystery.
