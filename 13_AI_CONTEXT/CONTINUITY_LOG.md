@@ -252,3 +252,13 @@
 - Preserved the conditional, proximity-based nature of Kael's soul-signature trace and the established limits of Soul Rebellion. No universal tracking or automatic Covenant severance was added.
 - Tessa Ruun and Iven Marr remain missing, not confirmed dead. Veyr's location, the full compromised channel, the complete Ash Register, and the missing operatives' fate remain open.
 - Saga and chapter placement remain unassigned pending the seven-saga architecture and roadmap reconciliation.
+
+
+## 2026-12-20 — Black Seraphim hierarchy canon lock
+- Added `06_FACTIONS/black_seraphim.md` as the authoritative faction dossier.
+- Established the Black Seraphim as Astaroth's organized cadre, distinct from all fallen celestial beings, temporary associates, and people coerced into ritual offerings.
+- Established six Inner Choir offices and current holders: Vael Teryn (First Voice), Seris Vhal (Warden of Vows), Odran Kair (Ash Marshal), Elyra Sorn (Keeper of Names), Malrec Thane (Stone Theorist), and Caelis Ruun (Veil Envoy).
+- Defined command structure, operational layers, recruitment, resources, decision-making, internal ideological fractures, and relationships with other factions.
+- Updated `04_CHARACTERS/astaroth.md` to align the old revenge/destruction wording with the creator-approved objective: rebuild the world's order according to his will and awaken the Nameless Subject.
+- Preserved the Stone's confirmed Memory + True Name + Soul Covenant requirement for the Subject's awakening, flexible participant allocation, forced-offering possibility, validation uncertainty, Amaya's Lunar Anchor role, and Soul Rebellion limits.
+- Left the Subject's actual nature and controllability, Astaroth's curse history, and saga/chapter placement unresolved.
