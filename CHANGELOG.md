@@ -233,3 +233,9 @@
 - Established Rebellion/Sovereignty scars and a lasting soul-force burden to prevent the stages from becoming cost-free immunity.
 - Clarified that Sovereignty protects autonomy of will but does not sever the Covenant or erase non-volitional clauses and ritual accounting.
 - Preserved progression as rare/non-guaranteed and permanent severance as a separate unresolved mechanism.
+
+## 2026-12-20 — Soul Covenant / Soul Rebellion character-driven story blueprint
+- Added `04_CHARACTERS/soul_covenant_character_case_study_proposed.md` with three linked encounters demonstrating Resistance, Reversal, and Sovereignty through character choices, costs, and relationship changes.
+- Connected Akira's growth, Amaya's independent Lunar Anchor investigation, and Astaroth's evolving counter-strategy to a recurring Bound Witness placeholder.
+- Preserved the Witness's identity/casting, chapter placement, Covenant clause details, and effect on Threefold Offering validation as OPEN/PROPOSED.
+- Updated the affected character profiles, artifact specification, and AI continuity handoff documents.
