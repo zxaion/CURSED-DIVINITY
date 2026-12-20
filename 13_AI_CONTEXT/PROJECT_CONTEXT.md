@@ -75,3 +75,11 @@ Creator-approved (2026-12-20): **The Broken Moon is a consequence of the Celesti
 ## Latest creator canon decision — D-13: Amaya / The Lunar Anchor (2026-12-20)
 
 Amaya's Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the awakening of The Nameless Subject. She can also constrain, disrupt, or alter the awakening conditions. Astaroth needs her capability but cannot fully control her power or choices. She is not merely ritual fuel and is not established as a mandatory offering for every Stone activation. Exact mechanics, costs, limits, counters, and failure states remain OPEN. See 04_CHARACTERS/amaya_kurogane.md and Section 7 of 07_ARTIFACTS/eternal_soul_stone.md.
+
+
+## Creator decision D-14 — Threefold Offering for the awakening ritual
+
+- **CONFIRMED (2026-12-20):** The ritual to awaken The Nameless Subject requires all three offerings together: **Memory + True Name + Soul Covenant**.
+- These are cumulative mandatory components of that specific awakening ritual, not mutually exclusive alternatives.
+- **Scope boundary:** this decision does not make all three offerings mandatory for every ordinary use of the Eternal Soul Stone. Requirements for other uses remain OPEN.
+- **Still OPEN:** who provides each component, consent/validity rules, exact metaphysical transaction, persistence or consumption, interruption, costs, and consequences.
