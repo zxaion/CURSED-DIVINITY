@@ -23,6 +23,7 @@
 - [Timeline](10_TIMELINE/timeline.md)
 - [Artifacts](07_ARTIFACTS/artifacts.md)
 - [Eternal Soul Stone — Artifact Specification](07_ARTIFACTS/eternal_soul_stone.md)
+- [Eternal Soul Stone — Power, Ritual & Awakening Architecture](07_ARTIFACTS/eternal_soul_stone_architecture.md)
 
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
