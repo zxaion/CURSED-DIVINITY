@@ -100,3 +100,10 @@
 - Added explicit dependency chains for Broken Moon/pendant/family history, Akira/NULL GENESIS, Amaya/Lunar Authority, Astaroth/Divine War, the Eternal Soul Stone, and the Veil Accord.
 - Defined the Chapter 200 handoff as a continuity checkpoint within the continuing series, not a final ending. Chapters 001–200 remain the initial planning tranche and 201+ remains open.
 - No new story facts, saga ranges, final chapter count, or canon outcomes were approved by this planning document.
+
+
+## 2026-12-20 — PHASE 7 Character Arc Engineering
+- Added a proposed saga-by-saga character-state framework for Akira, Amaya, Astaroth, and the supporting cast.
+- Required independent objectives and consequential choices for Amaya and supporting characters; separated Astaroth's grievance from his operational plan and responsibility.
+- Added relationship persistence, knowledge-state categories, and saga-boundary state tracking.
+- All arcs remain PROPOSED. No character fate, romantic outcome, redemption, or final power state was approved.
