@@ -297,3 +297,11 @@
 - Clarified that extra-Origin status does not mean an eighth Origin, automatic superiority, omniscience, omnipotence, or guaranteed obedience to Astaroth.
 - Updated the Eternal Soul Stone specification, cosmology, Master Index, Open Mysteries, Project Context, Current State, Next Tasks, and Continuity Log.
 - Preserved unresolved questions about the Subject's origin, awareness, full capabilities, relationship to the First Creator, and final awakening outcome.
+
+
+## 2026-12-20 — Eternal Soul Stone operating architecture (CANON)
+- Added `07_ARTIFACTS/eternal_soul_stone_architecture.md` defining the Stone's operating model, three bounded extra-Origin expression classes, activation requirements, offering validation, coercion/Soul Rebellion interaction, Amaya's Lunar Anchor functions, awakening sequence, failure states, and counterplay.
+- Separated ordinary Stone use from the Nameless Subject's mandatory Memory + True Name + Soul Covenant ritual.
+- Defined Convergence → Inscription → Lunar Alignment → Threshold Opening → Manifestation/Collapse as the five ritual states.
+- Updated the artifact specification, Master Index, Open Mysteries, Project Context, Current State, Next Tasks, and Continuity Log.
+- Left the Stone's historical origin, ordinary offering catalogue, long-term offering recovery, and final Subject outcome unresolved.
