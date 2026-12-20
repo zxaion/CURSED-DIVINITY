@@ -241,3 +241,11 @@ PHASE 7's foundation is complete when:
 - **Invariant:** all three components remain mandatory for the Nameless Subject's awakening ritual. Distributing them among participants does not substitute for or reduce any component.
 - No fixed participant count or mandatory allocation pattern is established.
 - **Still OPEN:** how the Stone validates each component, consent requirements, exact consequences, whether coercion can produce a valid offering, and what happens if a participant withdraws or the ritual is interrupted.
+
+
+## Creator decision D-16 — Astaroth can force offerings
+
+- **CONFIRMED (2026-12-20):** Astaroth can force other people to provide offerings for the Eternal Soul Stone; offerings do not have to be voluntary.
+- The Nameless Subject's awakening still requires all three components: **Memory + True Name + Soul Covenant**. Under D-15, the components may be supplied by one participant or distributed among multiple participants.
+- This confirms Astaroth's coercive method, not the complete metaphysical validation process.
+- **Still OPEN:** how the Stone validates coerced components, whether all three can be forced by identical means, and how resistance, interruption, and failed binding work. Coercion must carry narrative and moral consequences.
