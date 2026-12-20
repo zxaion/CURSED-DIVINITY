@@ -58,3 +58,8 @@ The Broken Moon is a consequence of the Celestial Fracture. The Celestial Fractu
 **Creator-approved name/concept:** The Nameless Subject, described as **Ketiadaan dan Kesempurnaan**.
 
 **Proposed interpretation:** a paradoxical entity/state outside the Seven-Origin taxonomy, joining Absence (before names, distinctions, and boundaries) with Perfection (a fixed state in which nothing can deviate). It is not an eighth Origin by default. Its actual ontology, awareness, capabilities, limits, and relationship to the First Creator remain OPEN. Astaroth intends to awaken it, but his belief about what it will do must be kept separate from objective truth.
+
+
+## The Nameless Subject — canon boundary (2026-12-20)
+
+The **Nameless Subject — Ketiadaan dan Kesempurnaan** is an extra-Origin metaphysical presence, not an eighth Divine Origin or conventional deity. Its defining paradox is Absence (the lack of distinctions) and Perfection (fixed completion). Existing beyond the Origins' classification does not make it automatically stronger than or victorious over them. Its origin, awareness, complete capabilities, and relationship to the First Creator remain OPEN. The authoritative definition and safeguards are in `02_MYTHOLOGY/nameless_subject.md`.
