@@ -353,3 +353,13 @@
 - Clarified the Astaroth curse reference in the Black Seraphim dossier.
 - Marked Phase 8 as a historical snapshot superseded by Phase 9 for the newly resolved lore.
 - Updated the README fresh-conversation protocol to point to current Phase 9 handoff documents.
+
+
+## 2026-12-21 — Creator requirement: 700 main chapters
+- Recorded the creator-established SEVEN SAGA target of 700 numbered main chapters, Chapters 001–700.
+- Explicitly separated the main narrative count from development chapters, bonus/side stories, movie/animation adaptation material, and promotional specials.
+- Added the working seven-saga allocation: I 001–060; II 061–200; III 201–300; IV 301–390; V 391–500; VI 501–600; VII 601–700.
+- Preserved the SOLARIUS 070–100 and TSUKUYOMI 150–200 target windows.
+- Created `08_STORY_ARCS/700_chapter_master_series_architecture.md` with saga contracts, long-form pacing and continuity controls, and a separate movie/adaptation architecture.
+- Updated saga overview, seven-saga map, Master Index, Project Context, Current State, and Next Tasks.
+- Next: broader continuity audit, reconcile the 001–200 roadmap, then expand the full 001–700 arc architecture.
