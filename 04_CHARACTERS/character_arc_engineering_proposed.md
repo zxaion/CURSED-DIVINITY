@@ -64,7 +64,7 @@ A character arc is not a list of emotions or power upgrades. It is a chain of ch
 | Teamwork | Reluctant dependence | Tactical trust and conflict resolution | Shared agency; does not dominate every decision |
 | Emotional state | Avoids vulnerability | Learns to name guilt, fear, and need without becoming passive | Makes a deliberate choice that reflects growth rather than a sudden personality reversal |
 
-**Guardrails:** Akira cannot be secretly overpowered at the start. SOLARIUS and TSUKUYOMI target windows are provisional roadmap constraints, not mandatory deadlines. The planned Chapter 088 and 180 placements remain proposed. The proposed multi-Origin vessel condition in Chapters 190–191 is not confirmed canon.
+**Guardrails:** Akira cannot be secretly overpowered at the start. SOLARIUS and TSUKUYOMI target windows are provisional roadmap constraints, not mandatory deadlines. The planned Chapter 088 and 180 placements remain proposed. The former multi-Origin vessel condition in Chapters 190–191 is SUPERSEDED; the current roadmap aligns those chapters with the Threefold Offering and Amaya's Lunar Anchor role. Akira is not a required vessel.
 
 ## 4. Amaya Kurogane — parallel protagonist arc
 
