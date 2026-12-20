@@ -129,3 +129,21 @@ Last updated: 2026-12-20
 - [ ] Build the master chronology, character progression matrix, and mystery/payoff ledger.
 - [ ] Develop the extended roadmap for Chapters 201+ after saga-level dependencies are mapped and the current 146–200 material is reconciled.
 - [ ] Keep Chapter 001 DRAFT and all 001–200 roadmap beats PROPOSED until creator approval.
+
+
+## PHASE 8 — Canon resolution and story architecture integration
+
+- [x] Inspect current domain sources and reconcile their status with the Phase 7 architecture.
+- [x] Establish the canon source-of-truth hierarchy and status-inheritance rules in `CANON_RULES.md`.
+- [x] Create `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md` with the integrated status register, dependency findings, and creator decision queue.
+- [x] Synchronize README, Master Index, Project Context, Current State, and Changelog handoffs.
+- [ ] Creator decision P0: Broken Moon and Amaya's clue mechanism.
+- [ ] Creator decision P0: Eternal Soul Stone original function, activation, costs, limits, and any vessel requirement.
+- [ ] Creator decision P0: NULL GENESIS source, limits, costs, counters, and relationship to Origin transformations.
+- [ ] Creator decision P0: confirm seven-saga order and central dramatic question/turning point for each saga.
+- [ ] Creator decision P1: Amaya's Lunar Authority, Kurogane family history, confirmed ages, First Creator/Celestial Fracture, realms/Veil Accord, and Astaroth/Black Seraphim operations.
+- [ ] After P0 decisions: create the approved Saga Boundary Matrix and relative Master Chronology.
+- [ ] After system decisions: create approved power/artifact specifications and continuity/mystery-payoff ledgers.
+- [ ] Extend the roadmap beyond Chapter 200 only after saga dependencies and the current 146–200 material are reconciled.
+
+**Phase 8 status:** documentation integration complete; creator-dependent canon resolution remains open. See `13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md`.
