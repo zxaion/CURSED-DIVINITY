@@ -147,6 +147,17 @@ Before finalizing ranges, build a saga matrix with: central dramatic question, p
 
 A first structural expansion is now recorded in [`08_STORY_ARCS/series_macro_blueprint_proposed.md`](../08_STORY_ARCS/series_macro_blueprint_proposed.md). It defines the narrative contract, seven-saga dramatic functions, character continuity tracks, mystery/payoff architecture, tranche integration for 001–200 and 201+, pacing standards, approval gates, and structural risks. It remains PROPOSED and does not lock saga ranges or unresolved canon.
 
+## 5.1 Completed proposed architecture work products
+
+The following proposed planning documents have now been created and indexed:
+
+- [Series Macro Blueprint](../08_STORY_ARCS/series_macro_blueprint_proposed.md) — seven-saga dramatic functions, continuity tracks, mystery/payoff architecture, and tranche integration.
+- [Saga Dependency Map](../08_STORY_ARCS/saga_dependency_map_proposed.md) — causal prerequisites, saga handoffs, cross-saga dependency chains, and the Chapter 200 continuity checkpoint.
+- [Character Arc Engineering Matrix](../04_CHARACTERS/character_arc_engineering_proposed.md) — progression requirements for Akira, Amaya, Astaroth, and supporting cast; relationship and knowledge-state tracking.
+- [Mystery & Lore Dependency Architecture](../02_MYTHOLOGY/mystery_lore_dependency_architecture_proposed.md) — mystery dossiers, evidence/reveal ladders, taxonomy safeguards, collision checks, and creator approval gates.
+
+These are structural proposals, not creator-approved canon. They intentionally do not set final chapter ranges, final series length, character fates, or definitive answers to open mysteries.
+
 ## 6. Blueprint work products required after creator decisions
 
 The following documents should be produced in dependency order:
