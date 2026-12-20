@@ -27,4 +27,4 @@ Adjust for rhythm; quiet episodes and emotional sequences may use different paci
 Panel number; shot size and angle; character, pose, expression and action; environment and lighting; dialogue/narration/SFX; visual effects and power path; reference IDs; continuity notes.
 
 ## QC
-Check character identity, hair, outfit, proportions, injuries, location, props, time and weather, power costs, dialogue voice, EN/ID plot equivalence, and story-driven cliffhanger.
+Check character identity, hair, outfit, proportions, injuries, location, props, time and weather, power costs, dialogue voice, English-master consistency, and story-driven cliffhanger. Any Indonesian localization must preserve plot equivalence in a separate edition.
