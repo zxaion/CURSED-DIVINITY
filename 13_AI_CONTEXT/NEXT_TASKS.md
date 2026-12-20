@@ -246,3 +246,11 @@ Implement the working rules: conscious self-determination against an imposed com
 - [x] Named and characterized the two missing Open Hand operatives, Tessa Ruun and Iven Marr, while keeping both MISSING — NOT CONFIRMED DEAD.
 - [x] Added relationship dynamics, operational specialties, limitations, and canon boundaries in `06_FACTIONS/shadow_guild_character_dossier.md`.
 - [x] Develop the canon Shadow Guild story arc around the Ash Register inquiry in `08_STORY_ARCS/shadow_guild_ash_register_incident.md`; preserve the missing operatives' unresolved fates and avoid unapproved chapter placement.
+
+
+## Black Seraphim faction development — completed 2026-12-20
+- [x] Establish the Black Seraphim as Astaroth's organized cadre and define its distinction from all fallen beings, temporary associates, and coerced offering participants.
+- [x] Define the six-member Inner Choir: Vael Teryn, Seris Vhal, Odran Kair, Elyra Sorn, Malrec Thane, and Caelis Ruun.
+- [x] Define operational layers, command limits, recruitment, resources, Stone-related responsibilities, and internal ideological fractures.
+- [x] Align Astaroth's character profile with the approved objective and link the authoritative faction dossier.
+- [ ] Develop the first Black Seraphim operational arc and its intersection with Amaya's captivity, the Eternal Soul Stone, and the Shadow Guild evidence trail. Keep exact saga/chapter placement open.
