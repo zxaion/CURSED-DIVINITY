@@ -345,3 +345,11 @@
 - Aligned the Chapter 001–200 roadmap's NULL GENESIS milestones with NULL SIGHT and NULL TRACE.
 - Checked relative links in nine changed source/index documents and all 57 Master Index links; no broken targets were found.
 - Added the results to the Phase 9 canon integration QA report.
+
+
+## 2026-12-21 — Phase 9 handoff and legacy planning-document synchronization
+- Updated the artifact directory with current Stone and Moonveil Pendant canon.
+- Added current-source authority notes to proposed lore/character planning documents and updated saga dependency inputs.
+- Clarified the Astaroth curse reference in the Black Seraphim dossier.
+- Marked Phase 8 as a historical snapshot superseded by Phase 9 for the newly resolved lore.
+- Updated the README fresh-conversation protocol to point to current Phase 9 handoff documents.
