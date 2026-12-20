@@ -34,6 +34,7 @@
 - [Akira Kurogane — Main Protagonist](04_CHARACTERS/akira_kurogane.md)
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
 - [Astaroth](04_CHARACTERS/astaroth.md)
+- [Astaroth — Closed-Gate Edict & Fallen Authority](02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md)
 - [Supporting Cast](04_CHARACTERS/supporting_cast.md)
 - [Kael Veyron — Soul Rebellion Arc (Canon)](04_CHARACTERS/kael_veyron_soul_rebellion_arc.md)
 - [Relationships](04_CHARACTERS/relationships.md)
