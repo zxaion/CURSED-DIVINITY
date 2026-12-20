@@ -57,3 +57,17 @@ Amaya is **The Lunar Anchor**: her Lunar Authority can stabilize and influence t
 ## Soul Covenant / Soul Rebellion — parallel investigation (PROPOSED)
 Amaya investigates how the Eternal Soul Stone reacts when a forced Covenant is resisted. Using her Lunar Anchor perception, she studies a possible timing gap between the Stone's ritual accounting and a Covenant command. She may exploit a narrow interval to disrupt Astaroth's timing, but she does not create Soul Rebellion for another person, automatically cancel a Covenant, or become a mandatory offering. Her independent objective is to prevent Astaroth from turning her Lunar Authority into a permanent instrument. See `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`.
 \n\n## First Stone Incident — threshold discovery (CANON story event)\nDuring the first verified Stone operation documented by the current story, Amaya identifies a phase discrepancy between the registered offerings and the forced Soul Covenant's execution. She uses Lunar Authority to constrain and alter the threshold phase, preventing the ritual from progressing to Threshold Opening. The intervention does not erase the offerings, sever the Covenant, or free the Bound Witness. It costs her precision in Lunar Authority for the remainder of that confrontation and prevents a second threshold intervention during the same operation. This is a demonstrated, bounded application of her Lunar Anchor role, not a universal guarantee against future activations. See `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md`.\n
+
+## Moonveil Pendant and Broken Moon clue — Phase 9 canon
+Before her abduction, Amaya deliberately places an incomplete lunar phase-imprint into the siblings' old pendant. Investigators refer to the object as the **Moonveil Pendant**; this is a research designation, not its original maker's name.
+
+The imprint preserves:
+- a sensory memory of the Moon appearing whole in a place where it should not;
+- a directional lunar cadence that can be recognized near a related Lunar Continuity wound;
+- an intentional interruption at the moment a second presence enters the memory.
+
+Amaya leaves the imprint incomplete because a complete record could expose her precise lunar resonance to anyone able to read it. She intends Akira to find evidence of an older event, not to receive an instant explanation or a direct route to her.
+
+At abduction, Amaya knows her lunar sensitivity is inherited and unusual, that someone is searching for Broken Moon evidence, and that the pursuer wants access to her Lunar Anchor capability. She does not know the full Celestial Fracture history, the Nameless Subject's true nature, or every condition of Astaroth's plan.
+
+Her captivity storyline must preserve independent investigation, resistance, and decisions. The pendant is not a universal key, a Stone component, a weapon, or a remote locator. Full details and reveal controls are in `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
