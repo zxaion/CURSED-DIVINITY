@@ -245,4 +245,4 @@ Implement the working rules: conscious self-determination against an imposed com
 - [x] Established Veyr Salk as a compromised broker in the Astaroth-linked contract channel without making him the mastermind.
 - [x] Named and characterized the two missing Open Hand operatives, Tessa Ruun and Iven Marr, while keeping both MISSING — NOT CONFIRMED DEAD.
 - [x] Added relationship dynamics, operational specialties, limitations, and canon boundaries in `06_FACTIONS/shadow_guild_character_dossier.md`.
-- [ ] Develop the first Shadow Guild story arc around the Ash Register inquiry, without resolving the missing operatives' fates before the planned reveal.
+- [x] Develop the canon Shadow Guild story arc around the Ash Register inquiry in `08_STORY_ARCS/shadow_guild_ash_register_incident.md`; preserve the missing operatives' unresolved fates and avoid unapproved chapter placement.
