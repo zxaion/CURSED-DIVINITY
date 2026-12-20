@@ -5,7 +5,7 @@
 - Format: long-running vertical WEBTOON.
 - Setting: modern Earth + hidden supernatural world.
 - Tone: serious action balanced with natural comedy.
-- Visual direction: premium Korean manhwa.
+- Visual direction: premium anime-stylized WEBTOON illustration with expressive anime character design, clean intentional linework, and painterly cinematic environments.
 - Target: 40–60 panels per episode.
 - Languages: English and Indonesian, same canon.
 - Ending direction: emotional bittersweet.
