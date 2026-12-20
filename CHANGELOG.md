@@ -226,3 +226,10 @@
 - Defined the conceptual distinction between initial resistance, limited disruption/reversal of Covenant influence, and autonomy of will.
 - Clarified that Sovereignty does not automatically sever or erase the Covenant or all residual consequences; progression is not guaranteed.
 - Kept triggers, eligibility, detailed mechanics, costs, duration, counters, and any separate severance condition OPEN.
+
+
+## 2026-12-20 — Soul Rebellion mechanics established by creator delegation (D-20)
+- Set a coherent trigger and operating rules for Resistance, Reversal, and Sovereignty, including stage advancement conditions, limited effects, costs, and counters.
+- Established Rebellion/Sovereignty scars and a lasting soul-force burden to prevent the stages from becoming cost-free immunity.
+- Clarified that Sovereignty protects autonomy of will but does not sever the Covenant or erase non-volitional clauses and ritual accounting.
+- Preserved progression as rare/non-guaranteed and permanent severance as a separate unresolved mechanism.
