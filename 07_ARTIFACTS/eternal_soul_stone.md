@@ -25,7 +25,15 @@ The Stone does not create this power from nothing. Proposed function:
 
 The Stone is therefore a key, threshold, and regulator—not an unlimited battery.
 
-## 3. Capability model — see canonical architecture\n\nThe three canonical expression classes are Nullification, Unmaking, and Reconstitution. They are bounded Stone-mediated expressions, not new Origins or Eidolon paths. Full activation rules, costs, counters, failure states, and the distinction between ordinary use and Subject-awakening are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The older exploratory capability list below is superseded by that architecture.\n\n## 3A. Superseded exploratory notes\n\nEarlier brainstorms such as Contradiction Field and broad Boundary Passage are not active capability classes. The canonical expression classes are only Nullification, Unmaking, and Reconstitution, as specified in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. Threshold passage is an activation behavior, not a fourth general power.\n\n## 4. Offering / tribute system — creator-approved structure (D-14)
+## 3. Capability model — see canonical architecture
+
+The three canonical expression classes are Nullification, Unmaking, and Reconstitution. They are bounded Stone-mediated expressions, not new Origins or Eidolon paths. Full activation rules, costs, counters, failure states, and the distinction between ordinary use and Subject-awakening are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The older exploratory capability list below is superseded by that architecture.
+
+## 3A. Superseded exploratory notes
+
+Earlier brainstorms such as Contradiction Field and broad Boundary Passage are not active capability classes. The canonical expression classes are only Nullification, Unmaking, and Reconstitution, as specified in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. Threshold passage is an activation behavior, not a fourth general power.
+
+## 4. Offering / tribute system — creator-approved structure (D-14)
 
 **Status: The ritual requirement is CONFIRMED by the creator, 2026-12-20.**
 
@@ -47,7 +55,9 @@ The three components form one combined requirement: **Memory + True Name + Soul 
 
 **Design safeguard:** do not treat unwilling people as interchangeable fuel. If Astaroth coerces participants, frame that as a deliberate moral violation with consequences, not a neutral ritual detail.
 
-## 5. Activation framework — canonical architecture\n\nUse `07_ARTIFACTS/eternal_soul_stone_architecture.md` as the source of truth. Ordinary bounded activation and the Nameless Subject's five-state awakening sequence are distinct processes. Do not apply the Threefold Offering to every ordinary activation.
+## 5. Activation framework — canonical architecture
+
+Use `07_ARTIFACTS/eternal_soul_stone_architecture.md` as the source of truth. Ordinary bounded activation and the Nameless Subject's five-state awakening sequence are distinct processes. Do not apply the Threefold Offering to every ordinary activation.
 
 A complete activation may require:
 - The Stone itself, intact enough to form a threshold.
@@ -64,7 +74,9 @@ Activation sequence:
 5. **Expression:** a limited effect manifests.
 6. **Closure or Breach:** the threshold closes safely, remains unstable, or becomes a breach if the process fails.
 
-## 6. Limits, counters, and failure states — canonical architecture\n\nThe binding limits and counterplay are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The bullets below are supplemental safeguards:
+## 6. Limits, counters, and failure states — canonical architecture
+
+The binding limits and counterplay are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The bullets below are supplemental safeguards:
 
 - The Stone cannot grant mastery simply because someone possesses it.
 - It cannot rewrite every law at once; effects must be narrow and bounded.
