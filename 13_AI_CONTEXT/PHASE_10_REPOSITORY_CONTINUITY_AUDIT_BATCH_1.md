@@ -1,4 +1,4 @@
-# PHASE 10 — REPOSITORY CONTINUITY AUDIT (BATCH 1)
+# PHASE 10 — REPOSITORY CONTINUITY AUDIT (BATCHES 1–3)
 
 **Date:** 2026-12-21  
 **Scope:** Seven-saga allocation, Chapters 001–200 roadmap, Eternal Soul Stone ritual dependencies, delegated canon governance, and handoff consistency.  
