@@ -100,3 +100,9 @@
 - Recorded missing allocations for Abyssal Descent, Divine War, and The Last Creation, plus unresolved character progression and payoff dependencies.
 - Aligned protagonist wording with the gradual, earned power progression; updated the Master Index art direction and Akira's project-context wardrobe summary.
 - Preserved all unapproved saga boundaries, character outcomes, and lore mechanics as open decisions.
+
+
+## 2026-12-20 — PHASE 4 power, world rules, and faction audit
+- Added an audit report for the Eidolon framework, Origin transformations, NULL GENESIS, six realms, Veil Accord, factions, and artifacts.
+- Confirmed category separation between six Eidolon paths, seven Divine Origins, and six realms.
+- Recorded missing mechanical and operational specifications without inventing or promoting new canon.
