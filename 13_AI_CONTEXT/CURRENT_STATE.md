@@ -53,7 +53,7 @@ Last updated: 2026-12-21
 - [x] Synchronize Akira, Amaya, Eidolon, cosmology, timeline, and Chapter 001 continuity.
 - [x] Define Eternal Soul Stone history, ordinary offering categories, and Ledger Release constraints.
 - [x] Complete Astaroth's Closed-Gate Edict, Cinder Authority, and operational constraints.
-- [ ] Complete Amaya's Lunar Anchor progression.
+- [x] Complete Amaya's five-stage Lunar Authority progression, phase-debt costs, Lunar Scar limits, and First Stone Incident baseline.
 - [ ] Run repository-wide continuity and source-link QA before revising Saga I episode scripts.
 
 ## 2026-12-19 production language decision
