@@ -60,6 +60,34 @@ Total: 700 chapters. The 146–200 material is renamed **The Lunar Legacy**, an 
 - Astaroth's Closed-Gate Edict restricts his former celestial authority; it does not compel his morality or guarantee the Subject's obedience.
 - Chapter 001 must retain only the restrained Moonveil Pendant glint, without explaining its function.
 
+### F10-05 — Saga I outline contained stale Broken Moon and pendant depictions
+**Severity:** High  
+**Finding:** The detailed Chapters 001–030 outline described the Human Realm Moon as visibly fractured, implied a hidden pendant response with voice/image/memory playback, and suggested Amaya transferred a new lunar clue during the abduction. These details were not aligned with the Phase 9 author-side model: the astronomical Moon is not physically split, the pendant carries an incomplete phase-imprint, and Chapter 001 must show only a restrained glint.
+
+**Disposition:** Corrected in the Saga I outline.
+- Chapter 007 now depicts a fracture-like cross-realm distortion, not physical lunar damage.
+- Chapter 013 no longer uses voice, image, memory playback, or an on-demand activation; Akira sees only an incomplete visual pattern.
+- Chapter 019 now states that the imprint was already preserved in the pendant before the abduction; no new clue transfer is invented during the capture.
+- Chapter 030's completion condition now distinguishes the known target (Amaya's lunar inheritance/capability) from the still-concealed full ritual purpose.
+
+### F10-06 — Saga I antagonist communication repeated the superseded vessel hypothesis
+**Severity:** High  
+**Finding:** Chapter 029 and the mystery ledger implied that the Black Seraphim were tracking an unconfirmed ritual vessel, reviving the obsolete multi-Origin vessel proposal.
+
+**Disposition:** Corrected. The report now says Akira's anomaly remains unclassified. The outline's mystery ledger tracks Astaroth's intelligence about Akira without asserting a vessel requirement.
+
+### F10-07 — Proposed planning matrices retained outdated open questions
+**Severity:** Medium  
+**Finding:** The series macro blueprint, saga dependency map, mystery/lore dependency matrix, character arc matrix, and Soul Covenant case study contained stale tranche notes or unresolved questions already answered by current canon.
+
+**Disposition:** Added authority/supersession notes and corrected the most consequential vessel and Stone-validation statements. These files remain PROPOSED planning instruments; current domain source files and the 700-Chapter Master Series Architecture take precedence.
+
+### F10-08 — Chapter 001 script checked against the Phase 9 reveal boundary
+**Severity:** Low / verification  
+**Finding:** The current Chapter 001 script identifies the pendant as carrying an incomplete imprint in author-side notes but explicitly prohibits the reader from learning that function. It also prohibits readable symbols, memory playback, and exposition.
+
+**Disposition:** No script change required in this batch. Chapter 001 remains DRAFT awaiting publisher review and production QA.
+
 ## Scope limitations and remaining audit work
 
 This batch did not certify every character, faction, timeline, visual, and episode file. The following checks remain active:
