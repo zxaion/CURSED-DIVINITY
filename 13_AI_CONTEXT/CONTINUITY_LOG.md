@@ -209,3 +209,9 @@
 - Added a recurring Bound Witness placeholder to demonstrate Resistance, Reversal, and Sovereignty through three separate encounters with persistent costs and relationship consequences.
 - Kept the Witness's identity/casting, chapter placements, Covenant clauses, ritual-accounting effects, and severance mechanism OPEN/PROPOSED.
 - Reaffirmed that Sovereignty does not sever the Covenant and that Akira's NULL GENESIS and Amaya's Lunar Authority are not universal cancellation mechanisms.
+
+
+## 2026-12-20 — Kael Veyron selected for Soul Rebellion case study (PROPOSED)
+- Selected existing roster character Kael Veyron rather than inventing a new supporting character for the Bound Witness role.
+- Added `04_CHARACTERS/kael_veyron_soul_rebellion_arc_proposed.md` and integrated his proposed arc into the character case study, supporting roster, index, relationships, and arc engineering.
+- His expanded backstory, sealed-record operation, exact Covenant clause, chapter placement, and final fate remain OPEN/PROPOSED.
