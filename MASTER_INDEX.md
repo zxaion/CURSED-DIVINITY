@@ -46,6 +46,13 @@
 - [Primary Visual Validation — Characters & Kurogane Residence](11_VISUAL_BIBLE/primary_visual_validation.md)
 - [AI Production Workflow](12_AI_PRODUCTION/workflow.md)
 
+## Audit reports
+- [Phase 2 — Canon & Continuity Audit](13_AI_CONTEXT/PHASE_2_CANON_CONTINUITY_AUDIT.md)
+- [Phase 3 — Story Architecture & Character Progression Audit](13_AI_CONTEXT/PHASE_3_STORY_ARCHITECTURE_AUDIT.md)
+- [Phase 4 — Power System, World Rules & Faction Audit](13_AI_CONTEXT/PHASE_4_POWER_WORLD_FACTION_AUDIT.md)
+- [Phase 5 — Production Readiness & Episode QA Audit](13_AI_CONTEXT/PHASE_5_PRODUCTION_READINESS_AUDIT.md)
+- [Phase 6 — Repository Integration & Final Audit](13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md)
+
 ## AI continuity handoff
 - [Project Context](13_AI_CONTEXT/PROJECT_CONTEXT.md)
 - [Current State](13_AI_CONTEXT/CURRENT_STATE.md)
