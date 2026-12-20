@@ -146,3 +146,11 @@
 - Amaya is not merely ritual fuel and is not established as a mandatory offering for every Stone activation.
 - Exact mechanism, range, duration, costs, limits, counters, failure states, and awakening stages remain OPEN.
 - Synchronized Amaya's character profile, Eternal Soul Stone specification, Open Mysteries, Project Context, Current State, Next Tasks, and decision register.
+
+
+## Creator decision D-14 — Threefold Offering for the awakening ritual
+
+- **CONFIRMED (2026-12-20):** The ritual to awaken The Nameless Subject requires all three offerings together: **Memory + True Name + Soul Covenant**.
+- These are cumulative mandatory components of that specific awakening ritual, not mutually exclusive alternatives.
+- **Scope boundary:** this decision does not make all three offerings mandatory for every ordinary use of the Eternal Soul Stone. Requirements for other uses remain OPEN.
+- **Still OPEN:** who provides each component, consent/validity rules, exact metaphysical transaction, persistence or consumption, interruption, costs, and consequences.
