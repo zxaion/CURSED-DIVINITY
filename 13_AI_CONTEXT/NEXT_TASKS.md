@@ -75,3 +75,15 @@ Last updated: 2026-12-20
 - [ ] Creator approval required: decide Amaya's captivity/research/escape milestones and reunion timing.
 - [ ] Define and approve Astaroth's operational plan, faction hierarchy, and major escalation beats.
 - [ ] Build a chapter-by-chapter character status and foreshadowing/payoff ledger before scripting beyond Chapter 001.
+
+
+## PHASE 4 — Power, world rules, and faction audit
+- [x] Audit six Eidolon paths, hybrid disciplines, ranks, domains, and exception handling.
+- [x] Audit seven Origin transformations against NULL GENESIS and Eidolon.
+- [x] Audit six realms, Veil Accord, faction framework, and central artifacts.
+- [x] Record unresolved rules and required specification fields in `13_AI_CONTEXT/PHASE_4_POWER_WORLD_FACTION_AUDIT.md`.
+- [ ] Approve NULL GENESIS and Origin transformation interaction rules, including costs and counters.
+- [ ] Define realm-crossing conditions, travel time, detection, risks, and return constraints.
+- [ ] Define Veil Accord governance, enforcement, cover-up procedures, and failure conditions.
+- [ ] Define faction leadership, jurisdiction, resources, internal divisions, and operational limits.
+- [ ] Create approved ability sheets for every plot-critical technique and relic.
