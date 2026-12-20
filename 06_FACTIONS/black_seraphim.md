@@ -172,4 +172,4 @@ These fractures do not make the Inner Choir a benevolent resistance. Each member
 7. Forced offering participants are not automatically Black Seraphim members.
 8. The Black Seraphim have no universal control over the Shadow Guild or other factions.
 9. The Nameless Subject's actual nature, degree of consciousness, capabilities, and response to awakening remain unresolved.
-10. Astaroth's historical grievance, the source of his curse, and the exact history of the Celestial Fracture remain governed by their existing open status.
+10. Astaroth's grievance, former office as Seraph of Divergence, discovery of the Immutable Concordance, coercive counter-operation, and Closed-Gate Edict are defined in `02_MYTHOLOGY/astaroth_curse_and_fallen_authority.md`. The identities of the authorities who imposed the Edict, complete Fracture chronology, and omitted details in Astaroth's account remain OPEN.
