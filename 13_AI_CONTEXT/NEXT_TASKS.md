@@ -161,3 +161,10 @@ Last updated: 2026-12-20
 - [ ] Creator decision: approve/revise the Stone's actual ability set, costs, limits, counters, and failure states.
 - [ ] Creator decision: define the Nameless Subject's ontology and true capabilities, and what Astaroth misunderstands.
 - [ ] Creator decision: define exactly why Amaya's Tsukuyomi lineage is required and whether the ritual can proceed without her.
+
+## Newly resolved creator decision — D-13
+
+- [x] Record Amaya as **The Lunar Anchor**: stabilizes and influences the Stone/Subject threshold, and can constrain, disrupt, or alter awakening conditions.
+- [x] Preserve her independent agency; Astaroth cannot fully control her power or choices.
+- [ ] Specify Lunar Anchor mechanics: activation, scope, duration, cost, limits, counters, failure states, and awakening stages.
+- [ ] Determine whether any alternative stabilizer exists without weakening Amaya's narrative importance.
