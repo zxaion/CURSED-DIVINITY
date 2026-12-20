@@ -139,3 +139,9 @@
 - Added `08_STORY_ARCS/saga_dependency_map_proposed.md` with the causal dependency chain across all seven sagas.
 - Documented critical mystery, power-system, character, faction, and realm dependencies, plus a Chapter 200 continuity handoff for the ongoing 201+ series.
 - Kept all new structural links PROPOSED; no chapter ranges, final series length, or unresolved canon details were locked.
+
+
+## 2026-12-20 — PHASE 7 Character Arc Engineering
+- Added `04_CHARACTERS/character_arc_engineering_proposed.md` with saga-level character progression for the principal cast.
+- Added independent agency requirements for Amaya and supporting characters, Astaroth's operational/knowledge tracking, relationship continuity, and a reusable character-state sheet.
+- Preserved all milestones and outcomes as PROPOSED; no character fate or relationship outcome was locked.
