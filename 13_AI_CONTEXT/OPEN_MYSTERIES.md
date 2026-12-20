@@ -51,3 +51,17 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - **CONFIRMED (2026-12-20):** The Broken Moon is a consequence of the Celestial Fracture. The Fracture is the cause; the Broken Moon is its outcome.
 - **Still OPEN:** the mechanism, timing/interval, participants, physical versus symbolic meaning, scale, persistence, and any direct relationship to the pendant, Amaya's clue, or the Eternal Soul Stone.
 - The old question “Exact cause of Broken Moon?” is resolved only at the high-level causal relationship. Replace it with the mechanism/detail questions above; do not treat the entire Broken Moon mystery as solved.
+
+## Eternal Soul Stone — core purpose confirmed; mechanics open
+
+- **CONFIRMED:** awakens/grants access to power outside the Seven Divine Origins; requires a specific offering. Not an eighth Origin.
+- **CONFIRMED:** Astaroth intends to use it to awaken the Nameless Subject and rebuild the world's order according to his will.
+- **OPEN:** exact offering, voluntariness, activation, original origin, actual abilities, costs, limits, counters, interruption/failure, and Amaya's exact role.
+- **PROPOSED:** the Stone is a threshold/interface to an Unwritten Principle. See `07_ARTIFACTS/eternal_soul_stone.md`; do not promote proposal mechanics to canon.
+
+## The Nameless Subject — Ketiadaan dan Kesempurnaan
+
+- **Creator-approved concept/name:** The Nameless Subject — Ketiadaan dan Kesempurnaan.
+- **OPEN:** whether it is an entity, consciousness, state, force, or paradox; its origin, awareness, capabilities, limits, and relationship to the First Creator.
+- **PROPOSED:** dual principle of Absence (no distinctions or boundaries) and Perfection (fixed, deviation-free completion). This interpretation is not yet canon.
+- What does Astaroth misunderstand about it, and can it refuse or reinterpret his intended purpose?
