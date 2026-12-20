@@ -184,3 +184,9 @@ This phase establishes the following repository rules:
 - [ ] Review Chapter 001 and the Saga I outline before production artwork.
 
 **Phase 8 disposition:** Documentation integration is complete. Canon is not fully locked because the P0/P1 creative decisions require the creator's explicit choices. No final chapter count, saga chapter ranges, character fates, or ending have been set.
+
+## Decision update — Broken Moon / Celestial Fracture (2026-12-20)
+
+**Creator-approved canon:** The Broken Moon is a consequence of the Celestial Fracture. The Celestial Fracture is the cause; the Broken Moon is its outcome. They are distinct in a cause-and-effect relationship, not the same event and not unrelated events.
+
+This decision resolves the high-level causal relation only. The exact mechanism, interval, participants, physical/cosmological meaning, scale, duration, and links to Amaya's clue/pendant/Eternal Soul Stone remain OPEN. Update the P0 queue accordingly: the causal identity question is resolved; the remaining Broken Moon mechanism and clue package is still outstanding.
