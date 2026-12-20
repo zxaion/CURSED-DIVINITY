@@ -4,7 +4,7 @@
 **Recorded:** 2026-12-18  
 **Language editions:** English and Indonesian share one plot canon.
 
-This document records the current 200-chapter planning pass. It is a working macro-to-mid-level roadmap, not 200 finalized scripts. Chapter titles, scene order, supporting-cast beats, antagonists, and exact awakening events may be revised during detailed outlining.
+This document records the **initial Chapters 001–200 planning tranche** for the long-running SEVEN SAGA series. It is not the complete comic, not a final-series roadmap, and not an endpoint at Chapter 200. The story is intended to continue beyond Chapter 200; later chapter ranges will be planned as the seven-saga architecture is reconciled. The current 200 entries are working macro-to-mid-level planning beats, not 200 finalized scripts. Chapter titles, scene order, supporting-cast beats, antagonists, and exact awakening events may be revised during detailed outlining.
 
 ## Critical continuity note
 
@@ -343,3 +343,12 @@ These are proposed setup/payoff placements, not immutable answers. Keep a separa
 - Exact chapter-level scene details, dialogue, and final titles.
 
 Do not silently promote these open questions to canon.
+
+
+## Series scope clarification — 2026-12-20
+
+- Chapters 001–200 are the initial planning tranche only; the complete series continues beyond Chapter 200.
+- Chapter 200 is not the planned series ending by default.
+- The seven-saga architecture applies to the long-running complete series; the five blocks below are provisional groupings within this initial tranche.
+- The existing 245–310 episode figure elsewhere in project context is an indicative planning estimate only, not an approved final count or upper limit.
+- Future chapter ranges (201+) remain open and must be developed without forcing unresolved sagas into the current tranche.
