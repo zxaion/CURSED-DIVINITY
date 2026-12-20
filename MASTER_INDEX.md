@@ -37,6 +37,7 @@
 - [Eidolon Power System](05_POWER_SYSTEM/eidolon_system.md)
 - [Factions](06_FACTIONS/factions.md)
 - [Shadow Guild — Canon Faction Profile](06_FACTIONS/shadow_guild.md)
+- [Black Seraphim — Canon Faction Dossier](06_FACTIONS/black_seraphim.md)
 - [Shadow Guild — Canon Character Dossier](06_FACTIONS/shadow_guild_character_dossier.md)
 - [The Ash Register Incident — Canon Story Arc](08_STORY_ARCS/shadow_guild_ash_register_incident.md)
 
