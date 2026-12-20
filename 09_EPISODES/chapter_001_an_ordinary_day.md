@@ -51,6 +51,8 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 
 # 5. PANEL-BY-PANEL SCRIPT
 
+**Global panel-art instruction:** Every panel prompt in this chapter must use the comic-wide premium anime-stylized illustration direction: expressive anime character design, clean intentional linework, painterly environmental detail, coherent perspective, and cinematic but scene-appropriate lighting. Use the approved character references for identity. Do not introduce photorealistic textures, live-action/CGI rendering, or visual details that are not supported by the script. Keep all generated artwork free of lettering, logos, and watermarks.
+
 ## Sequence A — Morning / Opening hook (Panels 01–08)
 
 ### PANEL 01
