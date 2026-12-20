@@ -209,3 +209,7 @@ Last updated: 2026-12-20
 - It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
 - It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
 - **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
+
+
+### D-19 — Soul Rebellion stages
+Record the creator-approved conceptual progression: **Resistance → Reversal → Sovereignty**. Sovereignty means the forced Covenant can no longer directly govern the person's will; it does not automatically sever or erase the bond or all its consequences. The stages are not guaranteed. Detailed mechanics, triggers, costs, and residual effects remain OPEN.
