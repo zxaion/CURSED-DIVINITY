@@ -192,3 +192,12 @@ PHASE 7's foundation is complete when:
 - repository handoff documents and navigation are synchronized.
 
 **This phase does not claim that all canon decisions are resolved.** Creator approvals are the next input required to lock story canon and produce the final detailed blueprint.
+
+## Creator decision record — D-11: Broken Moon / Celestial Fracture causal relationship
+
+- **Status:** CONFIRMED — creator decision, 2026-12-20.
+- **Decision:** Broken Moon is the consequence of the Celestial Fracture.
+- **Causal direction:** Celestial Fracture → Broken Moon.
+- **Resolved:** whether they are the same event, unrelated events, or cause/effect; cause/effect is selected.
+- **Still OPEN:** mechanism, timing/interval, participants, physical/cosmological meaning, duration/scale, and connection (if any) to Amaya's clue, pendant, and Eternal Soul Stone.
+- **Continuity rule:** never use “Broken Moon” as a synonym for the Celestial Fracture. Preserve this causal direction in outlines, timeline, lore, and dialogue unless the creator explicitly revises it.
