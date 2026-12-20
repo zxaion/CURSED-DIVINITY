@@ -5,6 +5,9 @@
 **Companion documents:** `series_macro_blueprint_proposed.md`, `saga_dependency_map_proposed.md`.  
 **Scope:** Character-state progression across the complete seven-saga series. No final chapter ranges, deaths, relationship outcomes, or ending fates are established here.
 
+## Phase 9 authority note — 2026-12-21
+This remains a PROPOSED character-arc planning matrix. Current ability and lore facts are governed by the latest source dossiers, including the Phase 9 cosmology/NULL GENESIS file, Amaya's Lunar Authority progression, Astaroth's Closed-Gate Edict, and the Eternal Soul Stone architecture/history. Earlier OPEN notes in this matrix are historical planning notes and must not override those current sources. Character fates, relationship outcomes, saga placements, and individual supporting-character arcs remain proposed unless their domain files state otherwise.
+
 ## 1. Purpose
 
 This matrix converts broad character descriptions into trackable dramatic progression. Each major character must have:
