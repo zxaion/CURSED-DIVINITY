@@ -53,6 +53,7 @@
 - [Chapter 001 — An Ordinary Day (50-panel production draft)](09_EPISODES/chapter_001_an_ordinary_day.md)
 
 ## Visual and AI production
+- [Autonomous Story Agent — Cloudflare Worker Setup](automation/cloudflare-worker/README.md)
 - [Art Direction](11_VISUAL_BIBLE/art_direction.md)
 - [Primary Visual Validation — Characters & Kurogane Residence](11_VISUAL_BIBLE/primary_visual_validation.md)
 - [AI Production Workflow](12_AI_PRODUCTION/workflow.md)
