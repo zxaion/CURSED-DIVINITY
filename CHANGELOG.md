@@ -126,3 +126,10 @@
 - Clarified that Chapters 001–200 are the initial planning tranche, not the complete comic or series endpoint; the story continues beyond Chapter 200.
 - Preserved the seven-saga architecture and marked the 245–310 episode figure as an indicative estimate rather than a fixed ceiling.
 - Updated the roadmap scope note, Project Context, Master Index, Current State, Next Tasks, and Continuity Log.
+
+
+## 2026-12-20 — PHASE 7 macro blueprint expansion
+- Added `08_STORY_ARCS/series_macro_blueprint_proposed.md` as a proposed seven-saga narrative architecture for the complete long-running series.
+- Added saga-level dramatic functions, character-state continuity tracks, mystery/payoff planning, pacing standards, approval gates, and risk safeguards.
+- Clarified how the initial 001–200 tranche and future 201+ continuation fit without assigning final saga ranges or a series endpoint.
+- Linked the macro blueprint from Master Index and Phase 7 handoff documentation.
