@@ -44,15 +44,17 @@ These are proposed branches, not a confirmed complete ability list. Each use nee
 
 The ritual specifically intended to awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan** requires all three offerings together. They are not alternatives and cannot be substituted for one another within this awakening ritual:
 
-1. **Memory:** a personally meaningful memory is surrendered as part of the ritual.
-2. **True Name:** the offerer's true name/identity is bound to the threshold as part of the ritual.
-3. **Soul Covenant:** a willing participant enters a binding covenant that commits a defined portion of their future agency or soul-force to a stated condition.
+1. **Memory:** a participant surrenders a personally meaningful memory as part of the ritual.
+2. **True Name:** a participant's true name/identity is bound to the threshold as part of the ritual.
+3. **Soul Covenant:** a participant enters a binding covenant that commits a defined portion of their future agency or soul-force to a stated condition.
 
 The three components form one combined requirement: **Memory + True Name + Soul Covenant**. Omitting any one means the required offering for this specific awakening ritual is incomplete.
 
 **Scope boundary:** D-14 confirms the combined requirement for the Nameless Subject's awakening ritual only. It does not establish that every ordinary use of the Eternal Soul Stone requires all three offerings. The offering requirements for other uses, powers, and activation tiers remain OPEN.
 
-**Mechanics still PROPOSED / OPEN:** what exactly is surrendered or bound; whether each component must come from one person or may involve multiple participants; whether consent is a metaphysical requirement for each component; how the Stone validates the offering; whether the components are consumed, persist as bonds, or can be interrupted; and the precise consequences, duration, reversibility, and failure states.
+**Creator-approved allocation rule (D-15):** the three components do not have to come from the same individual. They may be supplied by one participant or distributed among multiple participants. The ritual still requires all three components; distributing them does not remove, weaken, or substitute for any requirement. No fixed number of participants is established.
+
+**Mechanics still PROPOSED / OPEN:** what exactly is surrendered or bound; how the Stone validates each component; whether consent is a metaphysical requirement for each component; whether the components are consumed, persist as bonds, or can be interrupted; and the precise consequences, duration, reversibility, and failure states.
 
 **Design safeguard:** do not treat unwilling people as interchangeable fuel. If Astaroth coerces participants, frame that as a deliberate moral violation with consequences, not a neutral ritual detail.
 
@@ -151,7 +153,7 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 
 ## 11. Creator decisions still required
 
-- What exactly is the offering: memory, true name, soul covenant, life-force, an artifact, or another defined tribute?
+- What are the exact consequences, validation rules, and costs for each of the three confirmed offerings?
 - Is the offering voluntary, coercive, or dependent on the ritual stage?
 - Does the Stone grant access to the outside power, awaken a dormant bearer, or both?
 - How do ordinary Stone uses differ from the confirmed three-part awakening ritual?
@@ -161,4 +163,4 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 - What are the exact operating limits and costs of Amaya's Lunar Anchor role?
 - What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
 
-**Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement for the Nameless Subject's awakening ritual), and 7 is CANON. The detailed mechanics and interpretations in other sections remain PROPOSED/OPEN until explicitly approved.
+**Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement and flexible participant allocation for the Nameless Subject's awakening ritual), and 7 is CANON. The detailed mechanics and interpretations in other sections remain PROPOSED/OPEN until explicitly approved.
