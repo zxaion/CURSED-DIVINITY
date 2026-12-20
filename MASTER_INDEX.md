@@ -37,6 +37,7 @@
 - [Eidolon Power System](05_POWER_SYSTEM/eidolon_system.md)
 - [Factions](06_FACTIONS/factions.md)
 - [Shadow Guild — Canon Faction Profile](06_FACTIONS/shadow_guild.md)
+- [Shadow Guild — Canon Character Dossier](06_FACTIONS/shadow_guild_character_dossier.md)
 
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
