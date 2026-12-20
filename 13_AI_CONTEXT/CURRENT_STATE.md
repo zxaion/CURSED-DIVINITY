@@ -234,3 +234,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Canonized Kael's Night Thread service, Operation Glass Reliquary, Ash Register, voluntary resignation, two missing Open Hand operatives, false compromised-operative notice, forced direct-transfer Covenant, and conditional soul-signature trace.
 - Added authoritative Kael arc at `04_CHARACTERS/kael_veyron_soul_rebellion_arc.md`; former proposal files are marked SUPERSEDED.
 - Updated faction directory, character index, supporting cast, relationships, Master Index, Project Context, Next Tasks, Continuity Log, and Changelog.
+
+
+## 2026-12-20 — Shadow Guild character roster canon lock
+- Added `06_FACTIONS/shadow_guild_character_dossier.md` as the authoritative canon dossier for the five current Convening Table seat-holders, three bloc voices, compromised broker Veyr Salk, and missing Open Hand operatives Tessa Ruun and Iven Marr.
+- Established the current Ash Register inquiry alignment: Dain Orrel, Corven Hale, and Neris Quill form a working containment majority on this issue; Neris remains Black Ledger-aligned and this is tactical, not a permanent bloc pact.
+- Tessa and Iven remain MISSING — NOT CONFIRMED DEAD. Their location, condition, loyalties under pressure, and eventual outcomes remain open.
+- No new Eidolon path, Origin, universal technique, or Stone rule was introduced.
