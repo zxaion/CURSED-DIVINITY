@@ -82,3 +82,24 @@ The following remain open unless separately approved:
 - The current Chapter 001 production master is English-only.
 - All visible lettering in generated panels and final lettering must be English; do not mix Indonesian captions or dialogue into the English artwork.
 - Indonesian localization is a separate future edition, produced only after the English master is approved.
+
+
+## 7. Primary comic-wide art direction — user-approved reference (2026-12-20)
+
+The two user-provided images are the **primary visual-style references for the entire SEVEN SAGA comic**, superseding the previously used generic polished manhwa look where they conflict. Apply this direction consistently to every chapter, panel, environment, character illustration, establishing shot, and promotional comic artwork.
+
+### Style characteristics
+- Cinematic, richly rendered Japanese/Korean anime-background aesthetic with painterly environmental detail.
+- Highly saturated but controlled color palettes; vivid cobalt and azure skies, luminous whites, rich foliage greens, warm amber light, and intense vermilion/red where the scene calls for it.
+- Elaborate natural environments: layered clouds, distant mountains, reflective water, foliage, architecture, atmospheric perspective, and carefully composed depth.
+- Strong directional sunlight, luminous rim light, expressive shadows, subtle atmospheric haze, and volumetric light where appropriate.
+- Fine, deliberate detail across vegetation, clouds, fabric, wood, stone, water, and architecture; avoid noisy over-rendering.
+- Cinematic wide compositions and strong perspective for establishing shots; intimate character framing for dialogue scenes while retaining the same color, lighting, and rendering language.
+- Characters must remain faithful to their approved character sheets. The reference images establish the **art style**, not new character canon, outfits, locations, or story events.
+
+### Consistency and quality constraints
+- Do not default every scene to blue skies, red autumn leaves, shrine imagery, or rural scenery. Match environment, season, weather, palette, and time of day to the script.
+- Preserve readable silhouettes, correct perspective, coherent object geometry, natural anatomy, and stable character identity.
+- Avoid muddy colors, plastic skin, excessive bloom, oversharpening, random detail, malformed hands, duplicated objects, and AI texture artifacts.
+- Do not place generated dialogue or narration inside the artwork; add English lettering separately during layout.
+- Maintain continuity between adjacent panels while varying shot scale and camera angle according to the script.
