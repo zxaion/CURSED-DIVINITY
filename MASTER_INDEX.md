@@ -24,7 +24,7 @@
 - [Timeline](10_TIMELINE/timeline.md)
 - [Artifacts](07_ARTIFACTS/artifacts.md)
 - [Eternal Soul Stone — Artifact Specification](07_ARTIFACTS/eternal_soul_stone.md)
-- [Eternal Soul Stone — Power, Ritual & Awakening Architecture](07_ARTIFACTS/eternal_soul_stone_architecture.md)
+- [Eternal Soul Stone — Power, Ritual & Awakening Architecture](07_ARTIFACTS/eternal_soul_stone_architecture.md)\n- [Eternal Soul Stone — History & Offering Ledger](07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md)
 - [The First Stone Incident — Nullification & Failed Awakening](08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md)
 
 ## Characters
