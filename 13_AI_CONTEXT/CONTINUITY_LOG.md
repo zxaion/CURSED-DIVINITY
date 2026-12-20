@@ -339,3 +339,9 @@
 - Established that Human Realm concealment is evidence-aware and imperfect; routine mass memory alteration is prohibited.
 - Updated timeline, faction directory, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
 - Broader repository continuity QA remains before Phase 10 seven-saga architecture.
+
+
+## 2026-12-21 — PHASE 9 continuity refinement: roadmap and internal links
+- Aligned the Chapter 001–200 roadmap's NULL GENESIS milestones with NULL SIGHT and NULL TRACE.
+- Checked relative links in nine changed source/index documents and all 57 Master Index links; no broken targets were found.
+- Added the results to the Phase 9 canon integration QA report.
