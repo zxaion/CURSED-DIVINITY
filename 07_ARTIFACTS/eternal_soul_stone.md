@@ -25,20 +25,7 @@ The Stone does not create this power from nothing. Proposed function:
 
 The Stone is therefore a key, threshold, and regulator—not an unlimited battery.
 
-## 3. Capability model — see canonical architecture\n\nThe three canonical expression classes are Nullification, Unmaking, and Reconstitution. They are bounded Stone-mediated expressions, not new Origins or Eidolon paths. Full activation rules, costs, counters, failure states, and the distinction between ordinary use and Subject-awakening are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The older exploratory capability list below is superseded by that architecture.\n\n## 3A. Superseded exploratory capability notes
-
-The power beyond the Origins should be qualitatively different, not merely larger in destructive scale.
-
-Potential capabilities:
-- **Law Negation:** temporarily suspend one defined rule within a bounded area.
-- **Unmaking:** return a constructed supernatural effect to an unformed state; it cannot casually erase any target from existence.
-- **Reconstitution:** rebuild a damaged structure or pattern from a valid remnant/record, with irreversible loss if the pattern is incomplete.
-- **Contradiction Field:** hold two incompatible states in tension for a short interval, creating tactical openings but destabilizing the user and environment.
-- **Boundary Passage:** interact with thresholds that the Seven Origins cannot normally cross or govern.
-
-These are proposed branches, not a confirmed complete ability list. Each use needs a target scope, duration, cost, countermeasure, and failure state. No ability should provide unrestricted omnipotence, effortless resurrection, unlimited reality rewriting, or automatic victory over an Origin.
-
-## 4. Offering / tribute system — creator-approved structure (D-14)
+## 3. Capability model — see canonical architecture\n\nThe three canonical expression classes are Nullification, Unmaking, and Reconstitution. They are bounded Stone-mediated expressions, not new Origins or Eidolon paths. Full activation rules, costs, counters, failure states, and the distinction between ordinary use and Subject-awakening are defined in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. The older exploratory capability list below is superseded by that architecture.\n\n## 3A. Superseded exploratory notes\n\nEarlier brainstorms such as Contradiction Field and broad Boundary Passage are not active capability classes. The canonical expression classes are only Nullification, Unmaking, and Reconstitution, as specified in `07_ARTIFACTS/eternal_soul_stone_architecture.md`. Threshold passage is an activation behavior, not a fourth general power.\n\n## 4. Offering / tribute system — creator-approved structure (D-14)
 
 **Status: The ritual requirement is CONFIRMED by the creator, 2026-12-20.**
 
