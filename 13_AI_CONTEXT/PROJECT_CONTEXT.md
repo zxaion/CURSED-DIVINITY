@@ -31,7 +31,7 @@ Eidolon relates body, mind, and soul. Six paths: Aura, Arcana, Soul, Curse, Divi
 - Only these two transformations are planned for the first 200 chapters. The other five Origins are postponed until later story development.
 - Akira uses his approved everyday wardrobe for ordinary combat; there is no separate default combat outfit.
 
-## Chapter roadmap
+## Phase 9 canon additions — 2026-12-20\nThe Celestial Fracture was a cascading crisis caused by attempts to impose immutable definitions on the Origin architecture. The Broken Moon is its persistent cross-realm Lunar Continuity wound; the Human Realm's astronomical Moon was not physically split. The Moonveil Pendant preserves Amaya's deliberately incomplete lunar phase-imprint clue. Akira's NULL GENESIS is a bounded anomaly with staged progression and explicit costs/counters, not an Origin, Eidolon path, Stone power, or guaranteed counter to the Nameless Subject. See `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md` for authoritative detail.\n\n## Chapter roadmap
 The current proposed Chapter 001–200 roadmap is the **initial planning tranche only**, not the complete comic or a series endpoint. The story continues beyond Chapter 200; future chapter ranges (201+) remain to be developed. It includes five provisional planning blocks, which do not reduce or replace the seven-saga architecture for the complete series. Do not force the unallocated Abyssal Descent, Divine War, Eternal Moon, or Last Creation material into arbitrary ranges just to fit the first 200 chapters. The 245–310 episode figure below is an indicative planning estimate only, not a fixed ceiling or approved final count. See `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md`.
 
 ## Artifact and factions
