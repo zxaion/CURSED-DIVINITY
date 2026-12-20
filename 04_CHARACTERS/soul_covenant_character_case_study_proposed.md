@@ -160,3 +160,4 @@ These are proposed allocations, not fixed canon. Do not make Amaya a mandatory o
 - [ ] Costs persist into later scenes.
 - [ ] The threefold ritual remains complete as a requirement; no component is silently removed.
 - [ ] All unapproved events and chapter placements remain PROPOSED.
+\n\n## Canon event cross-reference — First Stone Incident\nThe first verified Stone operation is now documented in `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md`. It demonstrates a Bound Witness entering Resistance during a forced Covenant and Amaya interrupting threshold progression through Lunar Anchor phase control. This does not lock the proposed allocation of Kael as the Threefold Offering's Soul Covenant participant, does not change Kael's existing Covenant terms, and does not resolve the proposed later Reversal/Sovereignty scenes. This dossier remains a proposed character-story implementation; the incident file governs the established event.\n
