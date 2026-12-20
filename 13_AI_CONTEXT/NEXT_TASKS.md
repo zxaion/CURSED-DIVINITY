@@ -8,7 +8,7 @@ The owner delegated story creation and all remaining development phases to the a
 ## Fixed series requirement
 - Main narrative target: **700 numbered chapters (001–700)**.
 - Development chapters, bonus/side stories, movie/animation adaptation chapters, and promotional specials are separate and do not count toward the 700.
-- Working saga allocation: I 001–060; II 061–200; III 201–300; IV 301–390; V 391–500; VI 501–600; VII 601–700.
+- Working saga allocation: I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700. Chapters 146–200 are the Lunar Legacy arc within Saga III.
 - SOLARIUS target remains 070–100; TSUKUYOMI target remains 150–200.
 - Full structural contract: `08_STORY_ARCS/700_chapter_master_series_architecture.md`.
 
@@ -20,12 +20,12 @@ The owner delegated story creation and all remaining development phases to the a
 - [x] Complete Amaya's Lunar Anchor progression, captivity knowledge, parallel investigation, and agency.
 - [x] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
 - [x] Complete Astaroth's curse history, motive, strategic plan, Black Seraphim objectives, and operational constraints.
-- [ ] Complete broader repository continuity QA and resolve stale or conflicting active references.
+- [ ] Complete broader repository continuity QA and resolve stale or conflicting active references. Batch 1 findings and corrections are documented in `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_1.md`.
 
 ### Workstream B — Seven-saga / 700-chapter architecture
 - [x] Establish the 700-main-chapter target and separate adaptation/development count.
 - [x] Establish working saga ranges and contracts in the 700-Chapter Master Series Architecture.
-- [ ] Reconcile the existing 001–200 roadmap into Saga I (001–060) and Saga II (061–200).
+- [x] Reconcile the existing 001–200 roadmap into Saga I (001–060), Saga II (061–100), and Saga III (101–200).
 - [ ] Build arc-by-arc architecture for all seven sagas, including midpoint turns, climaxes, aftermaths, and handoffs.
 - [ ] Build master chronology and chapter/character-state continuity ledgers.
 - [ ] Build foreshadowing, evidence, reveal, and payoff ledger across all seven sagas.
@@ -60,7 +60,8 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
-1. Finish broader repository continuity audit, preserving historical audit reports as dated snapshots.
-2. Reconcile the 001–200 roadmap with the 700-chapter allocation and the Phase 9 source canon.
-3. Create the saga/arc dependency and character-state ledgers.
-4. Continue the 700-chapter master architecture in structured batches.
+1. Continue the broader repository continuity audit, preserving historical audit reports as dated snapshots.
+2. Audit Saga I Chapters 001–030 and revise reader/character knowledge boundaries against Phase 9 canon.
+3. Audit character, faction, artifact, and proposed planning files for stale references and status conflicts.
+4. Build the saga/arc dependency, character-state, mystery/payoff, chronology, and artifact-custody ledgers.
+5. Expand the 700-chapter master architecture in structured batches after the audit is clean.
