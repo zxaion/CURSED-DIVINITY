@@ -106,3 +106,10 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Clarified that the seven-saga architecture applies to the complete long-running series; the five blocks are provisional groupings within the initial tranche.
 - Updated the roadmap, Project Context, and Master Index. The 245–310 episode figure remains an indicative estimate, not a fixed ceiling or approved final count.
 - No saga boundaries, chapter ranges, lore mechanics, character fates, or ending outcomes were promoted to canon. Creator decisions remain open.
+
+
+## 2026-12-20 — PHASE 7 macro blueprint expansion
+- Added `08_STORY_ARCS/series_macro_blueprint_proposed.md`, expanding the seven-saga architecture into saga functions, dramatic engines, character continuity tracks, mystery/payoff architecture, tranche integration, pacing standards, approval gates, and risk controls.
+- The blueprint explicitly treats Chapters 001–200 as the initial tranche and 201+ as future continuation; no final chapter count or saga chapter ranges were invented.
+- All newly developed saga beats remain PROPOSED pending creator review. Existing 146–200 lunar material is flagged for reconciliation rather than forcibly assigned to Saga VI.
+- Indexed the blueprint and synchronized Phase 7 handoff tasks.
