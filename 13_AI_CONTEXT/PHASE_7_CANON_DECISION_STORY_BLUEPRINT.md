@@ -257,3 +257,11 @@ PHASE 7's foundation is complete when:
 - Forced binding does not guarantee total obedience or erase the participant's agency.
 - Resistance is possible, but automatic escape, guaranteed severance, and immunity to every covenant effect are not established.
 - **Still OPEN:** triggers, methods, strength, duration, costs, possible outcomes, detectability, and countermeasures.
+
+
+## Creator decision D-18 — Soul Rebellion concept
+
+- **CONCEPT CONFIRMED (2026-12-20):** the internal resistance against a forced Soul Covenant is named **Soul Rebellion**.
+- It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
+- It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
+- **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
