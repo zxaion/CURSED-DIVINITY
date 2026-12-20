@@ -1,0 +1,122 @@
+# SEVEN SAGA — 700-CHAPTER MASTER SERIES ARCHITECTURE
+
+**Status:** AUTHORITATIVE SERIES-SCOPE DECISION; saga allocations are assistant-authored working canon under the creator's delegated mandate and remain adjustable only through an explicit continuity-preserving revision.
+**Main-series target:** exactly 700 numbered main chapters (001–700).
+**Excluded from this count:** development chapters, bonus chapters, side stories, adaptation-only material, movie/animation bridge chapters, promotional specials, and production drafts.
+**Master language:** English.
+
+## 1. Series-length rule
+
+SEVEN SAGA is designed as a 700-chapter main narrative. The number is a structural target, not permission to pad. Every main chapter must change at least one meaningful story state: objective, relationship, knowledge, faction position, power mastery/cost, threat, or consequence. Chapters may breathe, but they must earn their place.
+
+The 700 main chapters form one continuous canon sequence. They are not seven independent reboots. Each saga inherits consequences from the prior saga and establishes necessary conditions for the next.
+
+### 1.1 Main canon versus development/adaptation material
+
+- **Main chapters:** numbered 001–700; carry the primary causal plot and definitive character outcomes.
+- **Development chapters:** separately labeled with a non-main identifier (for example DEV-S2-01); used for character studies, missing moments, cultural/worldbuilding stories, and writing-room exploration. They do not increment the 700 count.
+- **Movie/animation adaptation material:** separately labeled (for example FILM-01 or ADAPT-S3-01); may restructure, compress, expand, or visualize events for screen. It must not silently change main-canon facts.
+- **Canon hierarchy:** main chapters and authoritative domain files control continuity. Adaptation-only changes are adaptation continuity unless deliberately promoted through a recorded canon revision.
+- A development chapter may become a source for a future main-chapter scene only after its facts are checked against current canon and integrated into the relevant source files.
+
+## 2. Provisional chapter allocation
+
+| Saga | Main chapter range | Count | Primary narrative function |
+|---|---:|---:|---|
+| I — The Awakening | 001–060 | 60 | Break Akira's ordinary life; establish Amaya's abduction, first hidden-world contact, and the rescue commitment. |
+| II — Arcane Academy | 061–200 | 140 | Build competence, relationships, institutional conflict, field experience, and the first major transformation milestones. |
+| III — The Lost Kingdom | 201–300 | 100 | Explore ancient cultures and suppressed history; test inherited accounts against evidence and artifacts. |
+| IV — Abyssal Descent | 301–390 | 90 | Force survival, identity, moral choices, and persistent costs; deepen the Astaroth/cursed-entity conflict. |
+| V — The Divine War | 391–500 | 110 | Bring concealed systemic tensions into open conflict; fracture faction alliances and the Veil Accord order. |
+| VI — The Eternal Moon | 501–600 | 100 | Center Amaya's agency and Tsukuyomi legacy; confront the Stone's truth and the siblings' choices. |
+| VII — The Last Creation | 601–700 | 100 | Resolve the creation conflict, Astaroth's endgame, NULL GENESIS limits, and the bittersweet emotional arc. |
+| **Total** | **001–700** | **700** | **One continuous main story.** |
+
+These ranges are the working master allocation, not a chapter-by-chapter outline. They may be adjusted only with a documented reason and a complete downstream continuity update. Saga boundaries must be made legible through distinct dramatic questions, turning points, climaxes, and aftermaths.
+
+## 3. Existing milestones preserved
+
+- Saga I's existing detailed outline for Chapters 001–030 remains the initial foundation; Chapters 031–060 must complete the first saga's emotional and plot contract.
+- The existing 001–200 roadmap remains the first 200-chapter planning tranche and is to be reconciled into Saga I and Saga II, not discarded.
+- SOLARIUS remains targeted for its previously established Chapter 070–100 window.
+- TSUKUYOMI remains targeted for its previously established Chapter 150–200 window. Its exact chapter and conditions must be placed in the Saga II outline without treating the transformation as a shortcut to resolving the Stone or Amaya's agency.
+- No transformation, lore reveal, reunion, death, or ending outcome is added merely to fill a range.
+
+## 4. Saga contracts
+
+### I — The Awakening (001–060)
+**Dramatic question:** What can Akira do when the person he wants to protect is taken into a world he cannot yet understand?
+**Emotional movement:** ordinary sibling intimacy → rupture → fear and anger → a deliberate, costly commitment.
+**Requirements:** establish Akira and Amaya as people before the abduction; make Amaya's parallel thread active; reveal the hidden world through consequences; keep Akira inexperienced and vulnerable; end with a concrete path forward rather than a sudden mastery reveal.
+**Exit condition:** Akira has entered the hidden-world conflict by choice and understands that rescuing Amaya requires knowledge, allies, and growth.
+
+### II — Arcane Academy (061–200)
+**Dramatic question:** Can Akira learn to use power responsibly inside institutions whose knowledge and motives are incomplete?
+**Emotional movement:** outsider → student under scrutiny → reliable but imperfect teammate → someone able to make independent strategic choices.
+**Requirements:** training with measurable gains and persistent weaknesses; distinct rivals and mentors; institutional politics; field missions with real consequences; parallel Amaya progression; SOLARIUS and TSUKUYOMI milestones retained in their target windows.
+**Exit condition:** Akira's competence and alliances have grown, but academy knowledge is shown to be insufficient for the historical and metaphysical conflict ahead.
+
+### III — The Lost Kingdom (201–300)
+**Dramatic question:** What happens when the history that shaped the present is revealed to be incomplete or contested?
+**Emotional movement:** confidence in learned rules → uncertainty → evidence-based judgment.
+**Requirements:** distinct regional cultures and political interests; exploration that changes relationships or choices; biased and partial records; artifact provenance and custody; convergence of family, Origin, and Stone clues without collapsing them into one answer.
+**Exit condition:** the party obtains consequential historical evidence whose interpretation changes the strategic stakes.
+
+### IV — Abyssal Descent (301–390)
+**Dramatic question:** What remains of a person's identity when survival demands choices that cannot be undone?
+**Emotional movement:** resolve → pressure and compromise → accountability and changed priorities.
+**Requirements:** stable Abyss ecology and travel rules; scarcity and exit constraints; varied cursed entities; evidence-led Astaroth history; persistent costs that affect later chapters; no blanket moral simplification.
+**Exit condition:** the characters emerge with lasting costs and a more complex understanding of the conflict, not an excuse for Astaroth's actions.
+
+### V — The Divine War (391–500)
+**Dramatic question:** What should be protected when the system built to contain conflict can no longer hold?
+**Emotional movement:** reactive survival → responsibility → leadership through trust and difficult decisions.
+**Requirements:** traceable Veil Accord failure; faction-specific motives and fractures; civilian and institutional consequences; distinction between power, legitimacy, and moral authority; Amaya's influence beyond being a target.
+**Exit condition:** the old order cannot simply be restored, and the route to the Divine Realm / central lunar truth becomes viable at a cost.
+
+### VI — The Eternal Moon (501–600)
+**Dramatic question:** Can Akira and Amaya choose what to do with their inheritance without allowing others to define them?
+**Emotional movement:** reunion or renewed contact does not erase separation; trust must be rebuilt through choices and truth.
+**Requirements:** Amaya is a decision-maker and co-protagonist; Tsukuyomi's legacy is cultural and ethical as well as metaphysical; resolve the Stone's original function separately from Astaroth's repurposing; establish ritual failure states and consequences.
+**Exit condition:** the siblings understand the real final choice and the cost of each viable path.
+
+### VII — The Last Creation (601–700)
+**Dramatic question:** Is existence worth preserving if preservation requires absolute control, and what can replace that bargain?
+**Emotional movement:** inherited conflict → independent moral choice → earned resolution and lasting consequence.
+**Requirements:** resolve the First Creator mystery through earlier evidence; keep NULL GENESIS bounded with cost, failure, and counterplay; make the Seven Origins matter as principles rather than a checklist; connect Astaroth's endgame to his history and choices; give Akira and Amaya distinct consequential decisions.
+**Exit condition:** the central conflict and sibling/emotional arc reach a lasting bittersweet resolution. Exact fates and final mechanics must be earned by prior setup, not preselected here.
+
+## 5. Long-form pacing and continuity controls
+
+- Each saga is divided into multiple arcs; each arc has an objective, opposition, escalation, turning point, climax, aftermath, and carry-forward consequence.
+- Avoid repeating the same training, tournament, rescue, betrayal, or villain-reveal pattern without a changed thematic or strategic function.
+- Every major power gain must be foreshadowed, demonstrated, limited, and paid for. Transformations cannot replace character decisions.
+- Track Akira, Amaya, Astaroth, and recurring cast at every saga boundary: location, health/condition, knowledge, beliefs, relationships, abilities, costs, equipment, resources, and current objective.
+- Track every major mystery with evidence planted, competing interpretations, reveal point, payoff, and any deliberate misdirection.
+- Maintain a chapter ledger with: chapter number/title, arc/saga, POV focus, A/B/C plot, character-state delta, canon facts introduced, setups/payoffs, cost/consequence, cliffhanger, and continuity dependencies.
+- Preserve 40–60 panels per main episode as the current production target; panel count is not a substitute for narrative function.
+
+## 6. Movie / serial adaptation architecture
+
+Movie or animation projects are planned as a separate adaptation layer. They may adapt a selected saga, arc, character thread, or sequence of main chapters. Each adaptation package should include:
+- source main-chapter range;
+- adaptation-only scenes or development chapters, clearly labeled;
+- changes made for runtime and visual storytelling;
+- facts that must remain canon-compatible;
+- adaptation-only deviations, if any;
+- continuity classification and approval status.
+
+Development chapters are not automatically required viewing to understand the 700-chapter main story. A viewer or reader should be able to follow the main narrative without consuming adaptation-only material.
+
+## 7. Execution sequence
+
+1. Complete the broader repository continuity audit against Phase 9 canon.
+2. Reconcile the existing Chapters 001–200 roadmap into the 001–060 / 061–200 saga allocation.
+3. Expand the master roadmap to 001–700 in saga-sized batches, beginning with detailed arc architecture rather than writing 700 shallow summaries.
+4. Build the cross-saga character-state, mystery/payoff, artifact-custody, and chronology ledgers.
+5. Revise Saga I scripts against the completed canon and produce chapters in controlled batches.
+6. Create separate development/adaptation dossiers only after their source canon is stable.
+
+## 8. Authority and revision
+
+The 700-main-chapter target is a creator-established project requirement. The saga allocation and structural contracts above are assistant-authored working canon under delegated creative authority. The owner retains publisher authority and may explicitly revise the target. Any revision must update this file, saga overview, roadmap, Project Context, Current State, Next Tasks, Master Index, Changelog, and Continuity Log together.
