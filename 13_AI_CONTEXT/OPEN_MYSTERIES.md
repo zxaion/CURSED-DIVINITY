@@ -13,7 +13,7 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - Why was he cursed, and what is the nature of the curse?
 - Was his rebellion initially justified?
 - Does he seek to destroy the Creator, creation, or the binding system?
-- Why does the plan require Amaya?
+- What are the exact mechanics, limits, and costs of Amaya's Lunar Anchor role?
 
 ## Akira
 - What is NULL GENESIS and why does it exist?
@@ -65,3 +65,10 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - **OPEN:** whether it is an entity, consciousness, state, force, or paradox; its origin, awareness, capabilities, limits, and relationship to the First Creator.
 - **PROPOSED:** dual principle of Absence (no distinctions or boundaries) and Perfection (fixed, deviation-free completion). This interpretation is not yet canon.
 - What does Astaroth misunderstand about it, and can it refuse or reinterpret his intended purpose?
+
+## Creator decision D-13 — Amaya: The Lunar Anchor
+
+- **CONFIRMED (2026-12-20):** Amaya's role is The Lunar Anchor. Her Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the Nameless Subject's awakening.
+- **CONFIRMED:** She can also constrain, disrupt, or alter the awakening conditions; Astaroth needs her capability but cannot fully control her power or choices.
+- **CONFIRMED boundary:** Amaya is not merely ritual fuel and is not established as a mandatory offering for every Stone activation.
+- **Still OPEN:** exact mechanism, range, duration, costs, counters, failure states, awakening stages, and alternative stabilization methods. Her ability does not imply unrestricted control over the Subject.
