@@ -367,3 +367,11 @@
 - Established that ordinary realm travel does not create time travel and that public evidence cannot be erased by a universal cover-up mechanism.
 - Updated the timeline, faction directory, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
 - Phase 9 primary lore frameworks are documented; broader repository continuity QA remains active before Phase 10.
+
+
+## 2026-12-21 — PHASE 9 continuity refinement: roadmap and internal links
+- Updated Chapter 053 and 072–073 milestone wording in the 001–200 roadmap to align with NULL SIGHT and NULL TRACE.
+- Updated progression summary rows to use the authoritative five-stage NULL GENESIS model.
+- Checked relative Markdown links in nine changed source/index documents; no broken targets were found.
+- Rechecked all 57 Master Index Markdown links against the repository tree; no missing targets were found.
+- Updated the Phase 9 integration QA report and Current State.
