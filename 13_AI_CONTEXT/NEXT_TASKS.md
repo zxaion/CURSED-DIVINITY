@@ -7,9 +7,9 @@ The owner delegated story creation and all remaining development phases to the a
 
 ## Active execution queue
 ### Workstream A — Canon and mystery architecture
-- [ ] Complete author-side truth for the First Creator, Seven Origins, Celestial Fracture, Broken Moon mechanism, and Amaya's pendant/clue.
-- [ ] Complete Eternal Soul Stone history, offering costs, limits, recovery rules, and long-term consequences without contradicting its operating architecture.
-- [ ] Complete NULL GENESIS source, stages, costs, hard limits, counters, and relationship to Eidolon/Origins.
+- [x] Complete author-side truth for the First Creator, Seven Origins, Celestial Fracture, Broken Moon mechanism, and Amaya's pendant/clue.
+- [x] Complete Eternal Soul Stone history, offering costs, limits, recovery rules, and long-term consequences without contradicting its operating architecture.
+- [x] Complete NULL GENESIS source, stages, costs, hard limits, counters, and relationship to Eidolon/Origins.
 - [ ] Complete Amaya's Lunar Anchor progression, captivity knowledge, parallel investigation, and agency.
 - [ ] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
 - [ ] Complete Astaroth's curse history, motive, strategic plan, Black Seraphim objectives, and operational constraints.
