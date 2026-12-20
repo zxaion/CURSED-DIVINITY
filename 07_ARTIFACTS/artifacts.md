@@ -1,20 +1,25 @@
 # ARTIFACTS AND RELICS
 
-Eternal Soul Stone is a central story element; detailed mechanics below are proposals.
+## Eternal Soul Stone — CANON
+The Eternal Soul Stone is a bounded interface and regulator for extra-Origin expressions. It was constructed after the Celestial Fracture by the Quiet Assembly as a diagnostic/restorative instrument for unstable continuity and threshold conditions. Astaroth later repurposed its Memory, True-Name, and Covenant registers for the Threefold Offering.
 
-## Eternal Soul Stone
-A primordial artifact connected to the Seven Divine Origins and central to Astaroth's plan. Astaroth needs the Stone and Amaya's pure Tsukuyomi bloodline under the current premise. A third requirement involving a vessel compatible with multiple Origins has been proposed and may connect to Akira, but is unconfirmed.
+- **Ordinary activation:** one specific offering appropriate to Nullification, Unmaking, or Reconstitution. It does not require the full Threefold Offering.
+- **Nameless Subject awakening:** requires Memory + True Name + Soul Covenant, which may be distributed among participants.
+- **Amaya:** The Lunar Anchor can stabilize, constrain, disrupt, or alter threshold conditions. She is not a mandatory offering for every Stone use and cannot command the Subject.
+- **Recovery:** registered ordinary offerings are not automatically refunded. Ledger Release is a separate procedure with uncertain outcomes; no successful release has been demonstrated.
+- **Limits:** the Stone cannot perform unrestricted reality rewriting, effortless resurrection, automatic Origin suppression, or guarantee the Subject's obedience.
 
-Potential functions:
-- Preserve or anchor souls.
-- Connect the Seven Divine Origins.
-- Open or maintain ancient seals.
-- Interact with laws of life and death.
+Authoritative sources:
+- [Eternal Soul Stone — Operating Architecture](eternal_soul_stone_architecture.md)
+- [Eternal Soul Stone — History & Offering Ledger](eternal_soul_stone_history_and_offerings.md)
+- [First Stone Incident — Nullification & Failed Awakening](../08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md)
 
-Its true original purpose may differ from Astaroth's intended use. Define capability boundaries, origin, conditions, and cost before plot-critical use.
+## Moonveil Pendant — CANON FUNCTION / HIDDEN REVEAL
+The siblings' old pendant is a limited lunar witness instrument that preserves one authentic phase-imprint. Amaya deliberately leaves an incomplete imprint connected to the Broken Moon before her abduction. Its name and function remain unrevealed to the reader in Chapter 001. It is not a universal key, weapon, Stone component, or remote locator.
+
+Full details: `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
 
 ## Other proposed relics
-- **Moonveil Pendant:** carries a trace of Tsukuyomi's energy; associated with Akira and Amaya.
 - **Chronos Fragment:** relic showing glimpses of past possibilities.
 - **Solarius Core:** source/container of primordial solar energy.
 - **Abyssal Crown:** controls or negotiates with certain Abyssal entities.
@@ -22,10 +27,4 @@ Its true original purpose may differ from Astaroth's intended use. Define capabi
 - **Divine Chains:** restraints sealing divine authority.
 - **Void Mirror:** reveals aspects of soul structure.
 
-Each relic needs an origin, prior owner, function, cost, limitation, and plot purpose.
-
-## Eternal Soul Stone — creator-approved purpose
-
-**CONFIRMED:** The Stone can awaken or grant access to power outside the Seven Divine Origins, and it requires a specific offering. It is not an eighth Origin. Astaroth intends to use it to awaken the Nameless Subject and rebuild the world's order according to his will. Amaya's Tsukuyomi lineage is important to the current premise, but its precise ritual role remains OPEN.
-
-See [Eternal Soul Stone — Artifact Specification](eternal_soul_stone.md) for proposed abilities, offering models, activation stages, limits, counters, and failure states.
+Each proposed relic requires an origin, prior owner, function, cost, limitation, and plot purpose before it can become canon.
