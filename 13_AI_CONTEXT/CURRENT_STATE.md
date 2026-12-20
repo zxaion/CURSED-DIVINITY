@@ -119,7 +119,7 @@ Last updated: 2026-12-21
 - Created `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md` with a decision register, recommendations, dependencies, and downstream blueprint deliverables.
 - Recorded the creator clarification that Chapters 001–200 are the initial planning tranche only; the complete comic continues beyond Chapter 200. Chapter 200 is not the series ending by default.
 - Clarified that the seven-saga architecture applies to the complete long-running series; the five blocks are provisional groupings within the initial tranche.
-- Updated the roadmap, Project Context, and Master Index. The 245–310 episode figure remains an indicative estimate, not a fixed ceiling or approved final count.
+- Updated the roadmap, Project Context, and Master Index. The 245–310 episode figure was an indicative estimate at that historical date; it is SUPERSEDED by the owner-established 700 numbered main-chapter target recorded on 2026-12-21.
 - No saga boundaries, chapter ranges, lore mechanics, character fates, or ending outcomes were promoted to canon. Creator decisions remain open.
 
 
