@@ -115,3 +115,13 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - **Boundary:** it is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
 - **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures.
 - Proposed progression and costs in the Eternal Soul Stone specification are development options only, not canon.
+
+
+## Creator decision D-19 — Soul Rebellion stages
+
+- **CONCEPT CONFIRMED (2026-12-20):** Soul Rebellion has three conceptual stages: **Resistance → Reversal → Sovereignty**.
+- **Resistance:** initial internal opposition to commands or pressure from a forced Soul Covenant.
+- **Reversal:** ability to disrupt or turn back a limited part of the Covenant's influence.
+- **Sovereignty:** the Covenant can no longer directly govern the person's will. This means autonomy of will, **not automatic severance or erasure of the Covenant**; residual effects/consequences may remain.
+- The stages are conceptual, not guaranteed progression or universal power levels.
+- **Still OPEN:** triggers, eligibility, progression conditions, exact effects, costs, duration, residual bond effects, detection, counters, and any separate severance condition.
