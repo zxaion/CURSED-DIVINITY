@@ -20,7 +20,7 @@ The image supplied by the project owner on 2026-12-19 is Amaya Kurogane's primar
 - **Reference outfit:** a fitted, high-collar black outfit with deep-purple accents and restrained gold/metallic trim, including a small geometric chest ornament. Treat this as an approved visual look from the reference, not proof that it is her only or everyday outfit.
 - **Overall impression:** graceful, composed, refined, and quietly confident. Keep her recognizable silhouette and color identity even when changing clothing for a specific story situation.
 
-**Style adaptation:** translate the reference design into the project's premium Korean manhwa visual direction. Do not change her core hair color, eye color, facial identity, or signature earring design without the owner's instruction. Do not add lunar powers, glowing markings, or transformation effects to ordinary scenes unless the script calls for them.
+**Style adaptation:** translate the reference design into the project's premium anime-stylized WEBTOON illustration direction defined in `11_VISUAL_BIBLE/art_direction.md`. Do not change her core hair color, eye color, facial identity, or signature earring design without the owner's instruction. Do not add lunar powers, glowing markings, or transformation effects to ordinary scenes unless the script calls for them.
 
 **Reference handling:** the owner-supplied image is the visual authority for Amaya's identity. Use it as an image reference when generating artwork; do not treat this written description as a substitute for the actual image reference.
 
