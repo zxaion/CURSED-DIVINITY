@@ -64,7 +64,7 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 
 - **Creator-approved concept/name:** The Nameless Subject — Ketiadaan dan Kesempurnaan.
 - **OPEN:** whether it is an entity, consciousness, state, force, or paradox; its origin, awareness, capabilities, limits, and relationship to the First Creator.
-- **PROPOSED:** dual principle of Absence (no distinctions or boundaries) and Perfection (fixed, deviation-free completion). This interpretation is not yet canon.
+- **CANON MODEL:** its defining paradox is Ketiadaan (Absence: lack of distinctions) and Kesempurnaan (Perfection: fixed completion). It exists outside the Seven Origins' classification but is not automatically stronger than or victorious over them. See `02_MYTHOLOGY/nameless_subject.md`.
 - What does Astaroth misunderstand about it, and can it refuse or reinterpret his intended purpose?
 
 ## Creator decision D-13 — Amaya: The Lunar Anchor
