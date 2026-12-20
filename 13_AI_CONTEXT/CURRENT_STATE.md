@@ -260,3 +260,12 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 - Updated Astaroth's character profile to align his objective with creator-approved canon and link the faction dossier.
 - Preserved all Eternal Soul Stone, Threefold Offering, Amaya/Lunar Anchor, and Soul Rebellion rules. No new Origin, Eidolon path, or universal ability was introduced.
 - The Nameless Subject's actual nature and controllability, Astaroth's curse history, and exact saga/chapter placement remain open.
+
+
+## 2026-12-20 — Nameless Subject metaphysical foundation
+- Added `02_MYTHOLOGY/nameless_subject.md` as the authoritative metaphysical dossier.
+- Locked the core model: Ketiadaan (Absence) and Kesempurnaan (Perfection) form a paradox outside the Seven Origins' classification; the Subject is not an eighth Origin and is not automatically superior to the Origins.
+- Defined narrative safeguards against unsupported omnipotence, omniscience, effortless resurrection, unrestricted rewriting, and guaranteed obedience to Astaroth.
+- Clarified that the Stone is an interface/threshold, not the Subject itself; preserved Memory + True Name + Soul Covenant, distributed component allocation, forced offering uncertainty, and Amaya's Lunar Anchor authority.
+- Updated the Stone specification, cosmology, Master Index, Open Mysteries, Project Context, Next Tasks, and Continuity Log.
+- Origin, awareness, full capabilities, relationship to the First Creator, and final awakening outcome remain OPEN.
