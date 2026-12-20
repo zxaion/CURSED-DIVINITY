@@ -347,3 +347,11 @@ Last updated: 2026-12-21
 - [x] Added supersession/authority notes to proposed saga, lore, and character planning matrices; added a historical supersession note to the Phase 7 blueprint.
 - [x] Verified 58 Master Index Markdown links against the current repository tree; no missing targets were found.
 - [ ] Continue auditing supporting-cast, faction, chronology, visual, and production documents.
+
+
+## Phase 10 — Character index and legacy-matrix corrections (2026-12-21)
+- [x] Updated Character Index to match Astaroth's current objective and Black Seraphim's CANON Inner Choir.
+- [x] Clarified that earlier named antagonists are not automatically members of the Inner Choir.
+- [x] Removed residual Akira vessel-condition language from proposed character/lore matrices.
+- [x] Updated saga dependency risks to reflect the 700 main-chapter target and separate adaptation count.
+- [ ] Continue the remaining repository-wide continuity audit.
