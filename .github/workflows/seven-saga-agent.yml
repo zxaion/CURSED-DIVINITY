@@ -1,0 +1,82 @@
+name: SEVEN SAGA Autonomous Story Agent
+
+on:
+  schedule:
+    - cron: "0 1 * * *" # 08:00 Asia/Jakarta
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "01_STORY_BIBLE/**"
+      - "02_MYTHOLOGY/**"
+      - "03_WORLD_BUILDING/**"
+      - "04_CHARACTERS/**"
+      - "05_POWER_SYSTEM/**"
+      - "06_FACTIONS/**"
+      - "07_ARTIFACTS/**"
+      - "08_STORY_ARCS/**"
+      - "09_EPISODES/**"
+      - "10_TIMELINE/**"
+      - "11_VISUAL_BIBLE/**"
+      - "12_AI_PRODUCTION/**"
+      - "13_AI_CONTEXT/**"
+      - "CANON_RULES.md"
+      - "CHANGELOG.md"
+      - "MASTER_INDEX.md"
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: seven-saga-agent-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run-agent:
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check required configuration
+        env:
+          WORKER_URL: ${{ secrets.SEVEN_SAGA_WORKER_URL }}
+          CRON_SECRET: ${{ secrets.SEVEN_SAGA_CRON_SECRET }}
+        run: |
+          test -n "$WORKER_URL" || { echo "::error::Missing repository secret SEVEN_SAGA_WORKER_URL"; exit 1; }
+          test -n "$CRON_SECRET" || { echo "::error::Missing repository secret SEVEN_SAGA_CRON_SECRET"; exit 1; }
+      - name: Invoke story orchestrator
+        env:
+          WORKER_URL: ${{ secrets.SEVEN_SAGA_WORKER_URL }}
+          CRON_SECRET: ${{ secrets.SEVEN_SAGA_CRON_SECRET }}
+        run: |
+          curl --fail-with-body --silent --show-error \
+            --max-time 240 \
+            -X POST "${WORKER_URL%/}/run" \
+            -H "Authorization: Bearer $CRON_SECRET" \
+            -H "Content-Type: application/json" \
+            -d '{"source":"github-actions","repository":"${{ github.repository }}","run_id":"${{ github.run_id }}"}'
+
+  validate-proposal:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Validate patch hygiene
+        env:
+          BASE_REF: ${{ github.event.pull_request.base.ref }}
+        run: |
+          git diff --check "origin/$BASE_REF...HEAD"
+          changed="$(git diff --name-only "origin/$BASE_REF...HEAD")"
+          test -n "$changed" || { echo "::error::No changed files found"; exit 1; }
+          while IFS= read -r file; do
+            case "$file" in
+              01_STORY_BIBLE/*.md|02_MYTHOLOGY/*.md|03_WORLD_BUILDING/*.md|04_CHARACTERS/*.md|05_POWER_SYSTEM/*.md|06_FACTIONS/*.md|07_ARTIFACTS/*.md|08_STORY_ARCS/*.md|09_EPISODES/*.md|10_TIMELINE/*.md|11_VISUAL_BIBLE/*.md|12_AI_PRODUCTION/*.md|13_AI_CONTEXT/*.md|CANON_RULES.md|CHANGELOG.md|MASTER_INDEX.md) ;;
+              *) echo "::error::Disallowed path in agent proposal: $file"; exit 1 ;;
+            esac
+          done <<< "$changed"
+          count="$(printf '%s\n' "$changed" | wc -l)"
+          test "$count" -le 4 || { echo "::error::Agent proposal exceeds four changed files"; exit 1; }
+          echo "Patch hygiene passed for $count file(s)."
