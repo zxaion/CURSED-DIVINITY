@@ -16,7 +16,7 @@ A long-form original fantasy action-adventure WEBTOON set on modern Earth with a
 Selected creative direction and core premise are recorded. Detailed lore, supporting character profiles, mechanics, and ending elements may still be proposals. See CANON_RULES.md and status labels in each document.
 
 ## Fresh-conversation protocol
-Read MASTER_INDEX.md, CANON_RULES.md, 13_AI_CONTEXT/PROJECT_CONTEXT.md, 13_AI_CONTEXT/CURRENT_STATE.md, and 13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md before continuing. Then inspect the relevant domain files. Never assume a brainstorm is canon; repeated proposals do not become approved canon.
+Read MASTER_INDEX.md, CANON_RULES.md, 13_AI_CONTEXT/PROJECT_CONTEXT.md, 13_AI_CONTEXT/CURRENT_STATE.md, 13_AI_CONTEXT/NEXT_TASKS.md, and the latest Phase 9 QA report before continuing. Then inspect the relevant domain files. Never assume a brainstorm is canon; under the documented delegated creative authority, new canon decisions must be recorded in authoritative domain files and synchronized to the Changelog and Continuity Log.
 
 ## Languages
 English and Indonesian editions share one canon. Localization can change wording, never plot facts.
