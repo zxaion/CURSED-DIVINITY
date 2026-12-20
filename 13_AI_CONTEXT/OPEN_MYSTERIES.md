@@ -106,3 +106,12 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - A forced covenant does not guarantee total obedience or erase the participant's agency.
 - **Not confirmed:** that resistance automatically breaks the covenant, prevents every effect, or guarantees escape.
 - **Still OPEN:** resistance triggers, methods, strength, duration, costs, possible outcomes (weaken/delay/redirect/sever), detectability, and countermeasures by Astaroth or the Stone.
+
+
+## Creator decision D-18 — Soul Rebellion concept
+
+- **CONCEPT CONFIRMED (2026-12-20):** the internal resistance against a forced Soul Covenant is named **Soul Rebellion**.
+- It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
+- **Boundary:** it is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
+- **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures.
+- Proposed progression and costs in the Eternal Soul Stone specification are development options only, not canon.
