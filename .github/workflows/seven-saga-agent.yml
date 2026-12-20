@@ -2,7 +2,7 @@ name: SEVEN SAGA Autonomous Story Agent
 
 on:
   schedule:
-    - cron: "0 1 * * *" # 08:00 Asia/Jakarta
+    - cron: "17 1 * * *" # 08:17 Asia/Jakarta
   workflow_dispatch:
   pull_request:
     paths:
