@@ -22,6 +22,7 @@
 - [Phase 9 — Cosmology, Broken Moon & NULL GENESIS](13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md)
 - [Phase 9 — Canon Integration QA](13_AI_CONTEXT/PHASE_9_CANON_INTEGRATION_QA.md)
 - [Six Realms](03_WORLD_BUILDING/six_realms.md)
+- [Veil Accord & Realm Travel](03_WORLD_BUILDING/veil_accord_and_realm_travel.md)
 - [Timeline](10_TIMELINE/timeline.md)
 - [Artifacts](07_ARTIFACTS/artifacts.md)
 - [Eternal Soul Stone — Artifact Specification](07_ARTIFACTS/eternal_soul_stone.md)
