@@ -145,3 +145,9 @@
 - Added `04_CHARACTERS/character_arc_engineering_proposed.md` with saga-level character progression for the principal cast.
 - Added independent agency requirements for Amaya and supporting characters, Astaroth's operational/knowledge tracking, relationship continuity, and a reusable character-state sheet.
 - Preserved all milestones and outcomes as PROPOSED; no character fate or relationship outcome was locked.
+
+
+## 2026-12-20 — PHASE 7 Mystery & Lore Dependency Architecture
+- Added `02_MYTHOLOGY/mystery_lore_dependency_architecture_proposed.md` to organize the series' major mysteries by prerequisites, evidence quality, staged reveals, consequences, and approval gates.
+- Added collision checks to keep the Seven Origins, six realms, six Eidolon paths, NULL GENESIS, Lunar Authority, and artifacts conceptually distinct until their relationships are approved.
+- Preserved all definitive lore answers and chapter placements as OPEN/PROPOSED.
