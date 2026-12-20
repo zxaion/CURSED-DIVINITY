@@ -52,6 +52,7 @@
 - [Phase 4 — Power System, World Rules & Faction Audit](13_AI_CONTEXT/PHASE_4_POWER_WORLD_FACTION_AUDIT.md)
 - [Phase 5 — Production Readiness & Episode QA Audit](13_AI_CONTEXT/PHASE_5_PRODUCTION_READINESS_AUDIT.md)
 - [Phase 6 — Repository Integration & Final Audit](13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md)
+- [Phase 7 — Canon Decision & Story Blueprint](13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md)
 
 ## AI continuity handoff
 - [Project Context](13_AI_CONTEXT/PROJECT_CONTEXT.md)
