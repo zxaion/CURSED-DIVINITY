@@ -133,3 +133,9 @@
 - Added saga-level dramatic functions, character-state continuity tracks, mystery/payoff planning, pacing standards, approval gates, and risk safeguards.
 - Clarified how the initial 001–200 tranche and future 201+ continuation fit without assigning final saga ranges or a series endpoint.
 - Linked the macro blueprint from Master Index and Phase 7 handoff documentation.
+
+
+## 2026-12-20 — PHASE 7 Saga Dependency Mapping
+- Added `08_STORY_ARCS/saga_dependency_map_proposed.md` with the causal dependency chain across all seven sagas.
+- Documented critical mystery, power-system, character, faction, and realm dependencies, plus a Chapter 200 continuity handoff for the ongoing 201+ series.
+- Kept all new structural links PROPOSED; no chapter ranges, final series length, or unresolved canon details were locked.
