@@ -65,3 +65,9 @@ The source-of-truth hierarchy and integrated canon status register are documente
 ## Canon decision — Broken Moon
 
 Creator-approved (2026-12-20): **The Broken Moon is a consequence of the Celestial Fracture** (Celestial Fracture → Broken Moon). They are distinct cause and outcome, not the same event. Exact mechanism, timing, participants, scale, and relationship to Amaya's clue/pendant remain OPEN.
+
+## Creator decision — Eternal Soul Stone and Astaroth (2026-12-20)
+
+**CONFIRMED:** The Eternal Soul Stone awakens/grants access to power outside the Seven Divine Origins and requires a specific offering. Astaroth intends to rebuild the entire world's order according to his will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**.
+
+**PROPOSED only:** the Stone as a threshold to an Unwritten Principle; bounded law-negation/unmaking/reconstitution/contradiction/boundary effects; a Threefold Offering concept; the Subject as a paradox of Absence and Perfection; and Astaroth's staged ritual strategy. Exact offering, mechanics, costs, limits, Amaya's role, and the Subject's true nature remain OPEN. See `07_ARTIFACTS/eternal_soul_stone.md`.
