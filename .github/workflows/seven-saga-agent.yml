@@ -1,4 +1,4 @@
-name: SEVEN SAGA Autonomous Story Agent
+name: SEVEN SAGA Zero-Budget Story Assistant
 
 on:
   schedule:
@@ -6,6 +6,8 @@ on:
   workflow_dispatch:
   pull_request:
     paths:
+      - ".github/workflows/**"
+      - "automation/**"
       - "01_STORY_BIBLE/**"
       - "02_MYTHOLOGY/**"
       - "03_WORLD_BUILDING/**"
@@ -28,33 +30,52 @@ permissions:
   pull-requests: read
 
 concurrency:
-  group: seven-saga-agent-${{ github.event_name }}-${{ github.ref }}
+  group: seven-saga-zero-budget-${{ github.event_name }}-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
-  run-agent:
+  build-task-packet:
     if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      - name: Check required configuration
-        env:
-          WORKER_URL: ${{ secrets.SEVEN_SAGA_WORKER_URL }}
-          CRON_SECRET: ${{ secrets.SEVEN_SAGA_CRON_SECRET }}
+      - uses: actions/checkout@v4
+      - name: Build daily editorial task packet
         run: |
-          test -n "$WORKER_URL" || { echo "::error::Missing repository secret SEVEN_SAGA_WORKER_URL"; exit 1; }
-          test -n "$CRON_SECRET" || { echo "::error::Missing repository secret SEVEN_SAGA_CRON_SECRET"; exit 1; }
-      - name: Invoke story orchestrator
-        env:
-          WORKER_URL: ${{ secrets.SEVEN_SAGA_WORKER_URL }}
-          CRON_SECRET: ${{ secrets.SEVEN_SAGA_CRON_SECRET }}
-        run: |
-          curl --fail-with-body --silent --show-error \
-            --max-time 240 \
-            -X POST "${WORKER_URL%/}/run" \
-            -H "Authorization: Bearer $CRON_SECRET" \
-            -H "Content-Type: application/json" \
-            -d '{"source":"github-actions","repository":"${{ github.repository }}","run_id":"${{ github.run_id }}"}'
+          {
+            echo "# SEVEN SAGA — Daily Editorial Task Packet"
+            echo
+            echo "- Generated: $(date -u '+%Y-%m-%d %H:%M UTC')"
+            echo "- Repository: $GITHUB_REPOSITORY"
+            echo "- Run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo
+            for file in CANON_RULES.md 13_AI_CONTEXT/PROJECT_CONTEXT.md 13_AI_CONTEXT/CURRENT_STATE.md 13_AI_CONTEXT/NEXT_TASKS.md 13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md; do
+              if [ -f "$file" ]; then
+                echo
+                echo "---"
+                echo
+                echo "## Source: $file"
+                echo
+                cat "$file"
+                echo
+              else
+                echo "## Missing source: $file"
+                echo "This file was not found in the current default branch. Do not invent its contents."
+              fi
+            done
+            echo
+            echo "---"
+            echo
+            echo "## Instructions for the writing session"
+            echo "Use the repository canon as the source of truth. Select one bounded unfinished task from NEXT_TASKS.md. Preserve explicit creator decisions. Clearly label assistant-authored proposals. Return complete Markdown files and a concise change summary. Do not claim that this workflow generated story content; it only assembled this task packet."
+          } > seven-saga-task-packet.md
+      - name: Upload task packet
+        uses: actions/upload-artifact@v4
+        with:
+          name: seven-saga-task-packet-${{ github.run_id }}
+          path: seven-saga-task-packet.md
+          if-no-files-found: error
+          retention-days: 7
 
   validate-proposal:
     if: github.event_name == 'pull_request'
@@ -73,10 +94,10 @@ jobs:
           test -n "$changed" || { echo "::error::No changed files found"; exit 1; }
           while IFS= read -r file; do
             case "$file" in
-              01_STORY_BIBLE/*.md|02_MYTHOLOGY/*.md|03_WORLD_BUILDING/*.md|04_CHARACTERS/*.md|05_POWER_SYSTEM/*.md|06_FACTIONS/*.md|07_ARTIFACTS/*.md|08_STORY_ARCS/*.md|09_EPISODES/*.md|10_TIMELINE/*.md|11_VISUAL_BIBLE/*.md|12_AI_PRODUCTION/*.md|13_AI_CONTEXT/*.md|CANON_RULES.md|CHANGELOG.md|MASTER_INDEX.md) ;;
-              *) echo "::error::Disallowed path in agent proposal: $file"; exit 1 ;;
+              .github/workflows/*.yml|automation/*.md|automation/*/*.md|automation/*/*/*.md|01_STORY_BIBLE/*.md|02_MYTHOLOGY/*.md|03_WORLD_BUILDING/*.md|04_CHARACTERS/*.md|05_POWER_SYSTEM/*.md|06_FACTIONS/*.md|07_ARTIFACTS/*.md|08_STORY_ARCS/*.md|09_EPISODES/*.md|10_TIMELINE/*.md|11_VISUAL_BIBLE/*.md|12_AI_PRODUCTION/*.md|13_AI_CONTEXT/*.md|CANON_RULES.md|CHANGELOG.md|MASTER_INDEX.md) ;;
+              *) echo "::error::Disallowed path in proposal: $file"; exit 1 ;;
             esac
           done <<< "$changed"
           count="$(printf '%s\n' "$changed" | wc -l)"
-          test "$count" -le 4 || { echo "::error::Agent proposal exceeds four changed files"; exit 1; }
+          test "$count" -le 10 || { echo "::error::Proposal exceeds ten changed files"; exit 1; }
           echo "Patch hygiene passed for $count file(s)."
