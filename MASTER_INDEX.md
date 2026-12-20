@@ -54,6 +54,7 @@
 - [Phase 6 — Repository Integration & Final Audit](13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md)
 - [Phase 7 — Canon Decision & Story Blueprint](13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md)
 - [Seven Saga — Series Macro Blueprint (Proposed)](08_STORY_ARCS/series_macro_blueprint_proposed.md)
+- [Seven Saga Dependency Map (Proposed)](08_STORY_ARCS/saga_dependency_map_proposed.md)
 
 ## AI continuity handoff
 - [Project Context](13_AI_CONTEXT/PROJECT_CONTEXT.md)
