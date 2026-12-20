@@ -263,3 +263,15 @@ Implement the working rules: conscious self-determination against an imposed com
 - [x] Define its relationship to the Eternal Soul Stone, Threefold Offering, and Amaya's Lunar Anchor without changing their confirmed mechanics.
 - [x] Add the authoritative dossier at `02_MYTHOLOGY/nameless_subject.md` and synchronize cosmology, Stone specification, index, and AI handoff.
 - [ ] Develop the first evidence-based manifestation sequence through character decisions; keep its full awareness, origin, capability set, and final outcome unresolved.
+
+
+## Eternal Soul Stone — power, ritual & awakening architecture completed 2026-12-20
+- [x] Define three bounded extra-Origin expression classes: Nullification, Unmaking, and Reconstitution.
+- [x] Separate ordinary Stone activation from the Nameless Subject's Threefold Offering awakening ritual.
+- [x] Define component functions and validation: Memory (continuity), True Name (identity), Soul Covenant (relational binding).
+- [x] Reconcile coercion with validation and Soul Rebellion without making forced offerings automatically valid, useless, or obedient.
+- [x] Define Amaya's Lunar Anchor threshold operations and limits without making her a ritual fuel source or Subject controller.
+- [x] Define the five awakening states, failure conditions, costs, counterplay, and continuity safeguards.
+- [x] Add `07_ARTIFACTS/eternal_soul_stone_architecture.md` and synchronize artifact, index, and AI handoff.
+- [ ] Develop the first character-driven Stone incident demonstrating one ordinary expression and one ritual failure/interruption; preserve exact saga/chapter placement as OPEN.
+- [ ] Determine the Stone's historical origin only after the incident establishes the evidence needed.
