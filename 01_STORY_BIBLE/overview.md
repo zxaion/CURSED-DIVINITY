@@ -9,7 +9,7 @@ Akira enters the hidden world to find and rescue Amaya. He gradually discovers t
 
 ## Selected creative direction
 - Setting: Modern Earth + Hidden Supernatural World.
-- Protagonist: calm, intelligent, sarcastic, secretly overpowered.
+- Protagonist: calm, intelligent, sarcastic, and anomalous in potential; he begins weak and earns power through training, setbacks, and meaningful costs.
 - Tone: serious action balanced with natural comedy.
 - Sister: mysterious captive who gradually awakens divine power.
 - Power system: integrate all systems into one coherent universe.
