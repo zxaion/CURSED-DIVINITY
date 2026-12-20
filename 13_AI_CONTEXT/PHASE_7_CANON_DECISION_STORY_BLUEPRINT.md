@@ -265,3 +265,13 @@ PHASE 7's foundation is complete when:
 - It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
 - It is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
 - **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures. Proposed mechanics remain non-canon until separately approved.
+
+
+## Creator decision D-19 — Soul Rebellion progression model
+
+**CONCEPT CONFIRMED:** Soul Rebellion follows three conceptual stages: **Resistance → Reversal → Sovereignty**.
+- Resistance: initial internal opposition to a forced Soul Covenant.
+- Reversal: limited disruption or turning back of part of the Covenant's influence.
+- Sovereignty: the Covenant can no longer directly govern the person's will. It does **not** automatically sever or erase the Covenant; residual effects may remain.
+
+These are conceptual stages, not guaranteed progression. Triggers, eligibility, exact mechanics, costs, duration, counters, and any separate severance condition remain OPEN.
