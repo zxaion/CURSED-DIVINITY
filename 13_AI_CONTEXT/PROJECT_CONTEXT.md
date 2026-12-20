@@ -17,7 +17,7 @@ Working height 182 cm is proposed pending owner confirmation. Character-specific
 - Akira: calm, intelligent, sarcastic, observant; NULL GENESIS; begins weak and earns each stage through trials.
 - Amaya: older sister; pure Tsukuyomi bloodline; captive gradually awakening lunar authority; must retain independent agency.
 - Astaroth: cursed fallen angel, central antagonist; understandable grievance, destructive methods.
-- Proposed supporting cast: Lucien Valcrest (mage), Reina Ashford (martial artist), Kael Veyron (former guild operative), Miko (ancient spirit), Seraphine Noctis (curse researcher). Details remain proposed.
+- Supporting cast: Lucien Valcrest (mage), Reina Ashford (martial artist), Kael Veyron (former Shadow Guild operative; his Glass Reliquary history and Soul Rebellion arc are CANON), Miko (ancient spirit), Seraphine Noctis (curse researcher). Other supporting-cast details retain their individual status.
 
 ## Cosmology
 Seven Divine Origins: Solarius (Sun), Tsukuyomi (Moon), Terranus (Earth), Aetherion (Space), Chronos (Time), Noxaris (Void), Genesis (Origin). Six realms: Human, Spirit, Cursed, Divine, Abyss, Lost Dimension. Origins are principles, not extra realms.
@@ -128,3 +128,10 @@ Soul Rebellion has three conceptual stages: **Resistance** (initial internal opp
 - Reversal requires understanding one Covenant clause; it can disrupt/turn back one identified command or influence once per focused confrontation. Costs substantial soul-force, temporary suppression of one personal ability, and leaves a detectable Rebellion Scar.
 - Sovereignty is rare autonomy of will against direct Covenant control, not severance. It leaves a permanent Sovereignty Scar and lasting soul-force burden; non-volitional clauses/ritual accounting may remain.
 - Astaroth may exploit external conditions and remaining clauses but cannot simply override Sovereignty. Progression is not guaranteed. Permanent severance requires a separate mechanism.
+
+
+## Canon faction — Shadow Guild (2026-12-20)
+
+The Shadow Guild is a CANON decentralized transregional contract network. It was founded after the Night of Unclaimed Names by Ilyra Venn, Tarin Edev, and Orren Vale; its first operating center was the Lantern Quarter. Its five-seat Convening Table governs Routes, Contracts, Archives, Claims, and External Relations but cannot command every cell. The First Ledger Rule forbids selling or disclosing an entrusted protected identity without authorization; confirmed violators are severed from Guild membership, routes, escrow, and charter protection. The Ledger bloc currently holds the strongest formal influence, Open Hand is strongest among field cells and safe routes, and Black Ledger has covert archive/contract penetration. A small Black Ledger-linked channel knowingly served Astaroth; other Guild actors were deceived or resist him. The Guild as a whole is not Astaroth's organization.
+
+Kael Veyron served in Night Thread. Operation Glass Reliquary exposed the Ash Register, evidence of Astaroth-linked coercive recruitment and partial Guild complicity. Kael resigned voluntarily after the Claims inquiry chose containment; two Open Hand operatives who aided his extraction remain missing. Astaroth's agents later forced a Soul Covenant with a direct-transfer clause and a conditional soul-signature trace. Sovereignty prevents direct control of Kael's will but does not remove the trace. Authoritative sources: `06_FACTIONS/shadow_guild.md` and `04_CHARACTERS/kael_veyron_soul_rebellion_arc.md`.
