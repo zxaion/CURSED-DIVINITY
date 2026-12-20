@@ -21,6 +21,7 @@
 - [Six Realms](03_WORLD_BUILDING/six_realms.md)
 - [Timeline](10_TIMELINE/timeline.md)
 - [Artifacts](07_ARTIFACTS/artifacts.md)
+- [Eternal Soul Stone — Artifact Specification](07_ARTIFACTS/eternal_soul_stone.md)
 
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
