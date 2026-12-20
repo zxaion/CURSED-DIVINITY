@@ -1,6 +1,6 @@
 # SEVEN SAGA — CHAPTER ROADMAP 001–200
 
-**Status: PROPOSED ROADMAP — NOT YET LOCKED AS FINAL CANON**  
+**Status:** Reconciled working main-canon roadmap under delegated creative authority; individual chapter beats remain subject to detailed scripting.  
 **Recorded:** 2026-12-18  
 **Language editions:** English and Indonesian share one plot canon.
 
@@ -8,7 +8,7 @@ This document records the **initial Chapters 001–200 planning tranche** for th
 
 ## Critical continuity note
 
-The repository's existing master architecture plans **seven major sagas** (see [saga_overview.md](saga_overview.md) and [seven_sagas.md](seven_sagas.md)). This 200-chapter roadmap currently groups the first planned story stretch into **five provisional planning blocks**. Those five blocks are not a decision to reduce the overall series to five sagas and do not replace the seven-saga architecture. Reconcile the chapter ranges with the seven-saga structure during the next macro-outline revision.
+The 200-chapter tranche now maps directly to three of the seven major sagas: Saga I — The Awakening (001–060), Saga II — Arcane Academy (061–100), and Saga III — The Lost Kingdom (101–200). The Lunar Legacy material at 146–200 is an arc within Saga III, not Saga VI — The Eternal Moon. Saga VI remains a later, separate culmination of Amaya's lunar inheritance and the siblings' choices.
 
 ## Fixed owner-approved planning constraints
 
@@ -23,13 +23,12 @@ The repository's existing master architecture plans **seven major sagas** (see [
 
 ## Major structure
 
-| Provisional block | Chapters | Main focus |
-|---|---:|---|
-| I — The Broken Moon | 001–030 | Ordinary life, Amaya's abduction, hidden supernatural world |
-| II — The Hidden World | 031–060 | Eclipse Order, Eidolon, allies, first missions |
-| III — The First Sun | 061–100 | Academy, conflicts, first SOLARIUS awakening |
-| IV — The Lost Kingdom | 101–145 | Ancient civilization, NULL GENESIS clues, lunar bloodline |
-| V — The Eternal Moon | 146–200 | Amaya's parallel story, Tsukuyomi mysteries, second awakening |
+| Planning arc | Chapters | Saga | Main focus |
+|---|---:|---|---|
+| The Broken Moon / Hidden World | 001–060 | I — The Awakening | Ordinary life, Amaya's abduction, hidden supernatural world, Eclipse Order, Eidolon, allies, first missions |
+| The First Sun | 061–100 | II — Arcane Academy | Academy entry, training, rivalries, first SOLARIUS awakening |
+| The Lost Kingdom | 101–145 | III — The Lost Kingdom | Ancient civilization, NULL GENESIS clues, lunar bloodline, evidence Amaya is alive |
+| The Lunar Legacy | 146–200 | III — The Lost Kingdom | Amaya's parallel story, Tsukuyomi mysteries, Stone research, TSUKUYOMI awakening |
 
 ---
 
@@ -218,10 +217,10 @@ The repository's existing master architecture plans **seven major sagas** (see [
 
 **Block endpoint:** Akira discovers evidence that Amaya is alive and that her bloodline is tied to Tsukuyomi. He still does not know the complete truth about her captivity or the Stone.
 
-# BLOCK V — THE ETERNAL MOON (146–200)
+# ARC — THE LUNAR LEGACY (146–200)
 
 **Theme:** Some powers preserve what would otherwise be lost.  
-**Purpose:** Interweave Amaya's independent storyline with Akira's journey, explore Tsukuyomi's legacy, reveal more of Astaroth's motive, and awaken TSUKUYOMI.
+**Purpose:** Interweave Amaya's independent storyline with Akira's journey, explore Tsukuyomi's legacy, reveal more of Astaroth's motive, and awaken TSUKUYOMI. This is a Saga III arc, not the later Saga VI — The Eternal Moon.
 
 | Chapter | Working title | Planned story beat |
 |---:|---|---|
@@ -269,8 +268,8 @@ The repository's existing master architecture plans **seven major sagas** (see [
 | 187 | The Silver Thread | Akira discovers a way to connect lunar energy with soul structures. |
 | 188 | The Last Guardian | A lunar guardian warns him about the Eternal Soul Stone. |
 | 189 | The Truth of the Stone | The artifact's true function becomes clearer. |
-| 190 | The Vessel | Akira learns the ritual requires a vessel able to contain the Seven Origins. |
-| 191 | The Unwritten Vessel | Clues point toward Akira as a possible vessel. |
+| 190 | The Threefold Offering | Records reveal that the Nameless Subject awakening attempt requires Memory, True Name, and Soul Covenant; the three components may be distributed among different participants. |
+| 191 | The Lunar Anchor | Akira learns that Amaya's role concerns threshold alignment, not serving as an offering or replacing any of the three required components. No evidence establishes Akira as a required vessel. |
 | 192 | The Fallen Truth | A deeper account of Astaroth's past is revealed. |
 | 193 | Freedom or Destruction | Astaroth's followers begin questioning his philosophy and methods. |
 | 194 | The Moon's Last Trial | Akira faces an enemy with soul-manipulation abilities. |
@@ -279,7 +278,7 @@ The repository's existing master architecture plans **seven major sagas** (see [
 | 197 | The Sister's Signal | Akira receives a signal originating from Amaya. |
 | 198 | Beyond the Moon | Akira finds a path toward Amaya's location. |
 | 199 | The Distance Between Us | The siblings come close to reuniting. |
-| 200 | The Eternal Moon | The block ends with Akira and Amaya near one another as Astaroth's threat escalates. |
+| 200 | The Moon Between Us | The arc ends with Akira and Amaya near one another as Astaroth's threat escalates, without forcing a reunion or resolving the Stone. |
 
 **Milestone — TSUKUYOMI:** Target window Chapters 150–200; current planned first awakening Chapter 180. Its control, soul, memory, perception, and balance mechanics must differ substantially from SOLARIUS's direct offensive solar style.
 
@@ -295,7 +294,7 @@ The repository's existing master architecture plans **seven major sagas** (see [
 | 088–100 | Faces responsibility for newly awakened power | SOLARIUS: Classic Radiance |
 | 101–145 | More strategic and willing to accept risk | SOLARIUS development; Solar Armor begins |
 | 146–179 | Introspective; confronts regret, fear, and memory | Lunar clues and preparation |
-| 180–200 | Learns balance and a different way to fight | TSUKUYOMI awakening and early mastery |
+| 180–200 | Learns balance and a different way to fight | TSUKUYOMI awakening and early, limited control |
 
 ## Supporting-cast development requirements
 
@@ -317,7 +316,7 @@ Supporting characters must have independent goals, conflicts, relationships, and
 | Miko's true identity | 044 | Later saga; not resolved in this roadmap |
 | Astaroth's history | 018 | 153 and 192 |
 | Eternal Soul Stone | 155 | 189 |
-| Akira as a possible vessel | 190 | 191 and later |
+| Threefold Offering configuration | 155, 189–191 | Later ritual investigations; exact participants and outcome remain open |
 | Relationship between NULL GENESIS and Seven Origins | 059 | Gradual reveal from 122 onward |
 
 These are proposed setup/payoff placements, not immutable answers. Keep a separate continuity ledger when the exact answers are approved.
@@ -339,7 +338,7 @@ These are proposed setup/payoff placements, not immutable answers. Keep a separa
 - Astaroth's ultimate fate and whether redemption is possible.
 - Amaya's final fate and the exact terms of her reunion with Akira.
 - The full price and final limits of NULL GENESIS.
-- The final reconciliation of this 200-chapter plan with the seven major sagas.
+- Detailed arc-to-saga transition beats beyond Chapter 200.
 - Exact chapter-level scene details, dialogue, and final titles.
 
 Do not silently promote these open questions to canon.
@@ -349,6 +348,6 @@ Do not silently promote these open questions to canon.
 
 - Chapters 001–200 are the initial planning tranche only; the complete series continues beyond Chapter 200.
 - Chapter 200 is not the planned series ending by default.
-- The seven-saga architecture applies to the long-running complete series; the five blocks below are provisional groupings within this initial tranche.
-- The existing 245–310 episode figure elsewhere in project context is an indicative planning estimate only, not an approved final count or upper limit.
-- Future chapter ranges (201+) remain open and must be developed without forcing unresolved sagas into the current tranche.
+- The 700-chapter allocation is: Saga I 001–060; Saga II 061–100; Saga III 101–200; Saga IV 201–300; Saga V 301–420; Saga VI 421–560; Saga VII 561–700.
+- Chapters 201–700 remain to be expanded in the master roadmap; their story material is not yet a finalized chapter list.
+- Development chapters, bonus/side stories, and movie/animation adaptation material use separate identifiers and do not count toward the 700 main chapters.
