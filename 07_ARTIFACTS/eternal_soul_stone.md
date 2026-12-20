@@ -207,3 +207,18 @@ The internal resistance that can emerge against a forced Soul Covenant is design
 
 **Still OPEN:** whether Soul Rebellion is innate or awakened; its trigger; progression stages; costs; duration; whether it can weaken, delay, redirect, or sever a Covenant; who can learn or manifest it; and how Astaroth or the Stone can detect and counter it.
 
+
+
+## 15. Creator decision D-19 — Soul Rebellion progression
+
+**Status: THREE-STAGE CONCEPT CONFIRMED by creator, 2026-12-20.**
+
+Soul Rebellion has three conceptual stages:
+
+1. **Resistance** — the person's will and soul begin opposing commands or pressure imposed through the forced Soul Covenant. This is the first expression of internal agency, not automatic escape.
+2. **Reversal** — the person can disrupt or turn back a limited part of the Covenant's influence. This does not imply unrestricted control over the Covenant, the Stone, or Astaroth.
+3. **Sovereignty** — the person's will can no longer be directly governed or dictated by the Covenant. This is autonomy of will, **not automatic severance, erasure, or cancellation of the Covenant itself**; any remaining bond effects and consequences are still possible.
+
+**Progression boundary:** these are conceptual stages, not a guaranteed path every victim follows. Reaching a later stage is not automatic, and the stages do not establish fixed power levels or universal outcomes.
+
+**Still OPEN:** triggers, eligibility, whether progression is earned/awakened, time and conditions between stages, exact scope of Reversal, how Sovereignty blocks control, costs, duration, residual Covenant effects, detection, countermeasures, and whether/what separate condition can sever the Covenant. Do not treat Sovereignty as full freedom from every consequence.
