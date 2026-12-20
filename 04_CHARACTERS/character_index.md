@@ -8,7 +8,7 @@
 ## Supporting cast — working concepts
 - **Lucien Valcrest** — arcane prodigy; competitive, perfectionistic mage.
 - **Reina Ashford** — martial-arts fighter from a hunter clan.
-- **Kael Veyron** — former Shadow Guild operative; stealth and soul-combat specialist.
+- **Kael Veyron** — former Shadow Guild operative; stealth and soul-combat specialist; proposed central case character for the Soul Covenant / Soul Rebellion arc (not yet canon-locked).
 - **Miko** — ancient spirit in a small, mischievous form; potential lore source and comedy character.
 - **Seraphine Noctis** — curse researcher knowledgeable about the Abyss.
 
