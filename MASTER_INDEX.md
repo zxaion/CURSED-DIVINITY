@@ -3,6 +3,7 @@
 ## Project overview
 - Title: **SEVEN SAGA**
 - Format: long-running vertical WEBTOON.
+- Main-series target: **700 chapters (001–700)**, excluding development chapters and movie/animation adaptation material.
 - Setting: modern Earth + hidden supernatural world.
 - Tone: serious action balanced with natural comedy.
 - Visual direction: premium anime-stylized WEBTOON illustration with expressive anime character design, clean intentional linework, and painterly cinematic environments.
@@ -53,6 +54,7 @@
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
 - [Seven Sagas](08_STORY_ARCS/seven_sagas.md)
+- [700-Chapter Master Series Architecture](08_STORY_ARCS/700_chapter_master_series_architecture.md)
 - [Proposed Chapter Roadmap 001–200](08_STORY_ARCS/chapter_roadmap_001-200.md)
 - [Saga I — The Broken Moon: Detailed Chapters 001–030](08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md)
 - [Episode Script Template](09_EPISODES/episode_template.md)
@@ -72,7 +74,6 @@
 - [Phase 6 — Repository Integration & Final Audit](13_AI_CONTEXT/PHASE_6_REPOSITORY_INTEGRATION_AUDIT.md)
 - [Phase 7 — Canon Decision & Story Blueprint](13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md)
 - [Phase 8 — Canon Resolution & Story Architecture Integration](13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md)
-- [Seven Saga — Series Macro Blueprint (Proposed)](08_STORY_ARCS/series_macro_blueprint_proposed.md)
 - [Seven Saga Dependency Map (Proposed)](08_STORY_ARCS/saga_dependency_map_proposed.md)
 
 ## AI continuity handoff
@@ -86,6 +87,6 @@
 ## Protocol for a fresh conversation
 1. Read this index, CANON_RULES.md, PROJECT_CONTEXT.md, and CURRENT_STATE.md.
 2. Consult relevant character, lore, system, or saga files before writing.
-3. Treat PROPOSED and OPEN material as undecided.
+3. Treat PROPOSED and OPEN material as undecided unless superseded by a later recorded creator/delegated-authority decision.
 4. After an approved decision, update its source document, CHANGELOG.md, and CONTINUITY_LOG.md.
 5. Keep CURRENT_STATE.md and PROJECT_CONTEXT.md concise and current.
