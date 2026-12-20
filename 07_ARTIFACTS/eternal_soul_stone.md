@@ -38,19 +38,23 @@ Potential capabilities:
 
 These are proposed branches, not a confirmed complete ability list. Each use needs a target scope, duration, cost, countermeasure, and failure state. No ability should provide unrestricted omnipotence, effortless resurrection, unlimited reality rewriting, or automatic victory over an Origin.
 
-## 4. Proposed offering / tribute system
+## 4. Offering / tribute system — creator-approved structure (D-14)
 
-**Confirmed requirement:** a specific offering is necessary.  
-**OPEN:** its exact nature and whether the Stone accepts one offering type or several.
+**Status: The ritual requirement is CONFIRMED by the creator, 2026-12-20.**
 
-Recommended design: a **Threefold Offering**, with the Stone requiring a distinct price for each stage:
-1. **Memory:** a personally meaningful memory is surrendered and cannot be restored by ordinary memory magic.
-2. **Name:** the offerer's true name/identity becomes partially bound to the threshold, making them traceable or vulnerable to its influence.
-3. **Soul Covenant:** a willing participant binds a portion of their future agency/life-force to a defined condition. This is not automatically death; it is a continuing obligation with measurable limits.
+The ritual specifically intended to awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan** requires all three offerings together. They are not alternatives and cannot be substituted for one another within this awakening ritual:
 
-Not every activation must require all three stages. The creator should decide whether the ritual requires one, two, or all three, and whether the offering can be substituted. The offering must be consequential and non-repeatable; it must not become a cheap resource that characters can farm.
+1. **Memory:** a personally meaningful memory is surrendered as part of the ritual.
+2. **True Name:** the offerer's true name/identity is bound to the threshold as part of the ritual.
+3. **Soul Covenant:** a willing participant enters a binding covenant that commits a defined portion of their future agency or soul-force to a stated condition.
 
-**Design safeguard:** avoid treating unwilling victims as interchangeable fuel. If Astaroth uses coercion, that should be a deliberate moral violation with consequences, not a neutral ritual detail.
+The three components form one combined requirement: **Memory + True Name + Soul Covenant**. Omitting any one means the required offering for this specific awakening ritual is incomplete.
+
+**Scope boundary:** D-14 confirms the combined requirement for the Nameless Subject's awakening ritual only. It does not establish that every ordinary use of the Eternal Soul Stone requires all three offerings. The offering requirements for other uses, powers, and activation tiers remain OPEN.
+
+**Mechanics still PROPOSED / OPEN:** what exactly is surrendered or bound; whether each component must come from one person or may involve multiple participants; whether consent is a metaphysical requirement for each component; how the Stone validates the offering; whether the components are consumed, persist as bonds, or can be interrupted; and the precise consequences, duration, reversibility, and failure states.
+
+**Design safeguard:** do not treat unwilling people as interchangeable fuel. If Astaroth coerces participants, frame that as a deliberate moral violation with consequences, not a neutral ritual detail.
 
 ## 5. Activation framework — proposed
 
@@ -150,11 +154,11 @@ Do not reveal the full cosmological truth too early. Each reveal should change a
 - What exactly is the offering: memory, true name, soul covenant, life-force, an artifact, or another defined tribute?
 - Is the offering voluntary, coercive, or dependent on the ritual stage?
 - Does the Stone grant access to the outside power, awaken a dormant bearer, or both?
-- Is the Threefold Offering retained, simplified, or replaced?
+- How do ordinary Stone uses differ from the confirmed three-part awakening ritual?
 - What is the Stone's origin and who created/left it?
 - What precisely can the Nameless Subject do, and what can it never do?
 - Is the Subject a single entity, a state, a force, or a paradoxical consciousness?
 - What are the exact operating limits and costs of Amaya's Lunar Anchor role?
 - What does Astaroth misunderstand, and what is the irreversible consequence of awakening the Subject?
 
-**Canon rule:** The creator-confirmed material in Sections 1 and 7 is CANON. Other expanded mechanics and interpretations remain PROPOSED until explicitly approved.
+**Canon rule:** Creator-confirmed material in Sections 1, 4 (the combined offering requirement for the Nameless Subject's awakening ritual), and 7 is CANON. The detailed mechanics and interpretations in other sections remain PROPOSED/OPEN until explicitly approved.
