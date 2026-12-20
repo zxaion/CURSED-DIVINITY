@@ -3,7 +3,14 @@
 Last updated: 2026-12-21
 
 ## Operating mode — publisher / delegated creative production
-The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute 13_AI_CONTEXT/PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
+The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
+
+## Fixed series requirement
+- Main narrative target: **700 numbered chapters (001–700)**.
+- Development chapters, bonus/side stories, movie/animation adaptation chapters, and promotional specials are separate and do not count toward the 700.
+- Working saga allocation: I 001–060; II 061–200; III 201–300; IV 301–390; V 391–500; VI 501–600; VII 601–700.
+- SOLARIUS target remains 070–100; TSUKUYOMI target remains 150–200.
+- Full structural contract: `08_STORY_ARCS/700_chapter_master_series_architecture.md`.
 
 ## Active execution queue
 ### Workstream A — Canon and mystery architecture
@@ -13,13 +20,16 @@ The owner delegated story creation and all remaining development phases to the a
 - [x] Complete Amaya's Lunar Anchor progression, captivity knowledge, parallel investigation, and agency.
 - [x] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
 - [x] Complete Astaroth's curse history, motive, strategic plan, Black Seraphim objectives, and operational constraints.
+- [ ] Complete broader repository continuity QA and resolve stale or conflicting active references.
 
-### Workstream B — Seven-saga master architecture
-- [ ] Reconcile the provisional five-block 001–200 roadmap with all seven sagas.
-- [ ] Establish saga boundaries, central dramatic questions, midpoint turns, climaxes, aftermaths, and cross-saga handoffs.
-- [ ] Build master chronology and chapter/character-state continuity ledger.
+### Workstream B — Seven-saga / 700-chapter architecture
+- [x] Establish the 700-main-chapter target and separate adaptation/development count.
+- [x] Establish working saga ranges and contracts in the 700-Chapter Master Series Architecture.
+- [ ] Reconcile the existing 001–200 roadmap into Saga I (001–060) and Saga II (061–200).
+- [ ] Build arc-by-arc architecture for all seven sagas, including midpoint turns, climaxes, aftermaths, and handoffs.
+- [ ] Build master chronology and chapter/character-state continuity ledgers.
 - [ ] Build foreshadowing, evidence, reveal, and payoff ledger across all seven sagas.
-- [ ] Extend roadmap beyond Chapter 200 after saga dependencies are coherent.
+- [ ] Expand the roadmap from 201 to 700 in coherent batches after the broader audit.
 
 ### Workstream C — Character and visual bible
 - [ ] Complete Akira, Amaya, Astaroth, and supporting-cast psychological, relationship, and knowledge arcs.
@@ -29,13 +39,19 @@ The owner delegated story creation and all remaining development phases to the a
 
 ### Workstream D — Saga I and episode production
 - [ ] Audit and revise Saga I Chapters 001–030 against completed master canon.
+- [ ] Extend Saga I architecture through Chapter 060.
 - [ ] Review Chapter 001's 50-panel script for continuity, dialogue, pacing, and visual beats.
-- [ ] Create continuity sheets for Chapters 001–030.
+- [ ] Create continuity sheets for Chapters 001–060.
 - [ ] Script subsequent chapters in production batches using 40–60 panels per episode.
 - [ ] Generate and QC artwork against approved identity and environment references.
 - [ ] Establish English-master lettering and separate Indonesian localization standards.
 
-### Workstream E — Publisher readiness
+### Workstream E — Movie / animation adaptation
+- [ ] Define adaptation package templates with source chapter ranges, adaptation-only identifiers, runtime structure, and canon-compatibility notes.
+- [ ] Keep development chapters and adaptation-only scenes outside the main 700 count.
+- [ ] Create adaptation material only after the relevant main-canon arc is sufficiently stable.
+
+### Workstream F — Publisher readiness
 - [ ] Prepare series pitch, synopsis, episode descriptions, tags, content notes, and season launch plan.
 - [ ] Prepare production calendar and sustainable episode buffer.
 - [ ] Prepare platform-specific publishing checklist after platform and schedule are selected.
@@ -44,10 +60,7 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
-- [x] Define Astaroth's curse origin, exact binding effect, limits, and why it does not simply erase his agency or powers.
-- [x] Reconcile Astaroth's original objection to immutable cosmic order with the Celestial Fracture chronology and his later coercive ideology.
-- [x] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
-- [x] Run a focused cross-file continuity audit for Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, Eternal Soul Stone, Astaroth, and Amaya changes; see `13_AI_CONTEXT/PHASE_9_CANON_INTEGRATION_QA.md`.
-- [x] Complete six realms, Veil Accord, realm travel, secrecy, and modern-world cover-up rules.
-- [ ] Complete the remaining repository-wide continuity audit.
-- [ ] Begin Phase 10 seven-saga master architecture after the audit is clean.
+1. Finish broader repository continuity audit, preserving historical audit reports as dated snapshots.
+2. Reconcile the 001–200 roadmap with the 700-chapter allocation and the Phase 9 source canon.
+3. Create the saga/arc dependency and character-state ledgers.
+4. Continue the 700-chapter master architecture in structured batches.
