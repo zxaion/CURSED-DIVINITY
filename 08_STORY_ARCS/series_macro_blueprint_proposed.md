@@ -153,7 +153,7 @@ Before any saga is locked, its blueprint must specify:
 - Tsukuyomi's legacy should be explored through culture, records, people, and consequences—not only through a power upgrade.
 - Distinguish Amaya's inherited potential from training, control, and personal choice.
 - Resolve the Eternal Soul Stone's original purpose separately from Astaroth's intended use and his possibly mistaken assumptions.
-- Any ritual or vessel condition must have previously established rules, costs, and failure states.
+- Any additional ritual condition must have previously established rules, costs, and failure states; current Stone canon does not require Akira as a multi-Origin vessel.
 - The saga's climax should create the final dilemma rather than solve the entire series conflict prematurely.
 
 **Do not resolve here:** the full Last Creation outcome or all remaining Origin transformations.
@@ -175,6 +175,8 @@ Before any saga is locked, its blueprint must specify:
 **Do not do:** choose the final chapter number or exact ending mechanics before the prior saga architecture and dependencies are approved.
 
 ## 4. Continuity tracks across all seven sagas
+
+**Authority update (2026-12-21):** This is a historical proposed planning blueprint. Its older five-block tranche note is superseded by the current 001–200 roadmap reconciliation. The current saga ranges are defined in 08_STORY_ARCS/700_chapter_master_series_architecture.md.
 
 ### 4.1 Akira state track
 
@@ -241,7 +243,7 @@ The table is a planning scaffold. It does not approve any exact reveal, cause, o
 
 ## 6. Tranche integration: 001–200 and 201+
 
-The existing roadmap should be treated as an initial tranche with five provisional blocks. The seven sagas remain the macro architecture for the complete series.
+The existing 001–200 roadmap is reconciled across Sagas I–III: I 001–060, II 061–100, III 101–200. The 146–200 Lunar Legacy is an arc within Saga III. The current complete-series allocation is I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700. This proposed blueprint remains subordinate to the 700-Chapter Master Series Architecture and current domain canon.
 
 ### Current material alignment
 
