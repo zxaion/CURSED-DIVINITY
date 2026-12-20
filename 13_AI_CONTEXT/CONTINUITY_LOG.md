@@ -311,3 +311,13 @@
 - Clarified that the curse does not control Astaroth's thoughts, compel evil, or make him immortal/invulnerable.
 - Linked the Edict's limitations to Astaroth's need for the Eternal Soul Stone and Amaya's Lunar Anchor role without guaranteeing the Subject's obedience.
 - Updated Astaroth's character profile, Project Context, Open Mysteries, Current State, Next Tasks, and Master Index.
+
+
+## 2026-12-21 — PHASE 9 Batch 4: Amaya's Lunar Authority
+- Defined Lunar Authority as an inherited Divine expression from Tsukuyomi descent, focused on continuity and phase relationships rather than unrestricted moon or soul control.
+- Established five stages: Lunar Echo → Moonlit Perception → Anchor Thread → Counterphase → Lunar Accord.
+- Defined phase debt and Lunar Scar as costs, including reduced precision, temporary technique inaccessibility, and possible lasting limits after overextension.
+- Defined Amaya's threshold operations and limits: she can stabilize, constrain, disrupt, or alter a threshold but cannot create offerings, command the Subject, or automatically sever a Covenant.
+- Anchored the First Stone Incident to an early Counterphase use with a defined cost and no second intervention during that confrontation.
+- Preserved Amaya's independent investigation and choices throughout captivity.
+- Updated Amaya's dossier, Open Mysteries, Project Context, Current State, Next Tasks, and Master Index.
