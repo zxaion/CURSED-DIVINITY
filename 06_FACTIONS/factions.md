@@ -1,6 +1,6 @@
 # FACTIONS
 
-This is the current working framework. Leaders, internal structures, jurisdictions, and alliances remain to be detailed. Expanded profiles must preserve their stated status and must not silently establish canon.
+This is the faction directory. Each faction's status is defined by its authoritative profile; the Shadow Guild profile linked below is CANON.
 
 ## Eclipse Order
 International organization hunting cursed entities, managing supernatural threats, and training Eidolon users. It protects humans but may use morally questionable containment policies.
@@ -9,7 +9,7 @@ International organization hunting cursed entities, managing supernatural threat
 Institution teaching Eidolon control, martial arts, magic, tactics, supernatural history, and field safety. It has potential rival schools, instructors, politics, and institutional flaws.
 
 ## Shadow Guild
-Decentralized network of mercenaries, information brokers, artifact thieves, and supernatural operatives serving clients across faction lines. Its expanded operating model, proposed Convening Table, contract brokers, field cells, internal ideological divisions, Astaroth infiltration risks, and Kael Veyron continuity are documented in [Shadow Guild — Faction Profile (Proposed)](shadow_guild_profile_proposed.md). All expansions remain PROPOSED.
+A decentralized network of mercenaries, information brokers, artifact thieves, and supernatural operatives serving clients across faction lines. Its founding, five-seat Convening Table, First Ledger Rule, contract brokers, field cells, Archive Keepers, internal blocs, Astaroth infiltration, and Kael Veyron's Glass Reliquary history are CANON. See [Shadow Guild — Canon Profile](shadow_guild.md).
 
 ## Divine Watchers
 Observers charged with preserving balance between realms. Their neutrality and definition of balance may conflict with human interests.
