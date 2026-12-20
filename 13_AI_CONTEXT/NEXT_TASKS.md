@@ -46,6 +46,7 @@ Phases 1–8 are documented in their audit reports. Their remaining creator-appr
 ## Immediate next batch
 - [x] Define Astaroth's curse origin, exact binding effect, limits, and why it does not simply erase his agency or powers.
 - [x] Reconcile Astaroth's original objection to immutable cosmic order with the Celestial Fracture chronology and his later coercive ideology.
+- [x] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
 - [ ] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
-- [ ] Complete Amaya's Lunar Anchor progression and costs using the First Stone Incident as the demonstrated baseline.
-- [ ] Run a full cross-file continuity audit for all Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, Eternal Soul Stone, and Astaroth changes.
+- [ ] Run a full cross-file continuity audit for all Phase 9 cosmology, NULL GENESIS, Moonveil Pendant, Eternal Soul Stone, Astaroth, and Amaya changes.
+- [ ] Begin Phase 10 seven-saga master architecture after the Phase 9 continuity audit is clean.
