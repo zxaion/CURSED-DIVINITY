@@ -115,7 +115,9 @@ Last updated: 2026-12-20
 - [x] Preserve the seven-saga architecture without inventing final chapter ranges.
 - [ ] Creator approval: confirm the seven-saga order and define saga-level central conflicts before assigning chapter ranges.
 - [ ] Creator approval: decide D-02 through D-10 in `13_AI_CONTEXT/PHASE_7_CANON_DECISION_STORY_BLUEPRINT.md`.
-- [ ] Build the Series Macro Blueprint and Saga Boundary Matrix after the required decisions are approved.
+- [x] Create a proposed Series Macro Blueprint covering all seven saga functions, character continuity tracks, mystery/payoff architecture, and 001–200/201+ integration: `08_STORY_ARCS/series_macro_blueprint_proposed.md`.
+- [ ] Creator review and approval/revision of the proposed Series Macro Blueprint.
+- [ ] Build the approved Saga Boundary Matrix after the required decisions are approved.
 - [ ] Build the master chronology, character progression matrix, and mystery/payoff ledger.
-- [ ] Develop the extended roadmap for Chapters 201+ after saga-level dependencies are mapped.
+- [ ] Develop the extended roadmap for Chapters 201+ after saga-level dependencies are mapped and the current 146–200 material is reconciled.
 - [ ] Keep Chapter 001 DRAFT and all 001–200 roadmap beats PROPOSED until creator approval.
