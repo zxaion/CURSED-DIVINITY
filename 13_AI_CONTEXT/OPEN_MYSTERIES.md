@@ -31,9 +31,10 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 ## Eternal Soul Stone
 - True original purpose?
 - Exact capabilities and impossibilities?
-- Activation requirements?
+- What are the activation requirements for uses other than the Nameless Subject's awakening ritual?
 - Can it be used without consuming or damaging a soul?
 - What happens if activation is interrupted?
+- Who supplies each of the three mandatory offerings, and what validates them?
 
 ## World and factions
 - Who created/enforces the Veil Accord?
@@ -72,3 +73,11 @@ Do not invent definitive answers without marking them PROPOSED and obtaining app
 - **CONFIRMED:** She can also constrain, disrupt, or alter the awakening conditions; Astaroth needs her capability but cannot fully control her power or choices.
 - **CONFIRMED boundary:** Amaya is not merely ritual fuel and is not established as a mandatory offering for every Stone activation.
 - **Still OPEN:** exact mechanism, range, duration, costs, counters, failure states, awakening stages, and alternative stabilization methods. Her ability does not imply unrestricted control over the Subject.
+
+
+## Creator decision D-14 — Threefold Offering for the awakening ritual
+
+- **CONFIRMED (2026-12-20):** The ritual to awaken The Nameless Subject requires all three offerings together: **Memory + True Name + Soul Covenant**.
+- These are cumulative mandatory components of that specific awakening ritual, not mutually exclusive alternatives.
+- **Scope boundary:** this decision does not make all three offerings mandatory for every ordinary use of the Eternal Soul Stone. Requirements for other uses remain OPEN.
+- **Still OPEN:** who provides each component, consent/validity rules, exact metaphysical transaction, persistence or consumption, interruption, costs, and consequences.
