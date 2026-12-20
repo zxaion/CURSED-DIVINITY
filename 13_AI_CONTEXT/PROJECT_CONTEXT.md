@@ -159,3 +159,13 @@ Authoritative mechanics: `07_ARTIFACTS/eternal_soul_stone_architecture.md`. Thre
 
 ## Delegated authoring mandate — 2026-12-20
 The owner has delegated remaining creative development and story execution to the assistant and assumes the publisher role. Routine open story decisions should be authored without per-detail approval, while preserving all explicit owner-established canon. See CANON_RULES.md and PHASE_9_CREATIVE_DELEGATION_AND_EXECUTION_PLAN.md. This is an execution mandate, not a claim that all phases are complete. Publisher-level decisions such as platform, release cadence, monetization, budget, and account access remain with the owner.
+
+
+## Phase 9 — integrated lore status (2026-12-21)
+The author-side cosmology dossier defines the Celestial Fracture as a failed attempt to impose immutable cosmic definitions. The Broken Moon is its persistent cross-realm Lunar Continuity wound; the Human Realm's astronomical Moon was not physically split. Amaya preserved an incomplete phase-imprint in the Moonveil Pendant before her abduction. Chapter 001 must show only the restrained glint and no explanation.
+
+Akira's NULL GENESIS progression is Dormant Irregularity → NULL SIGHT → NULL TRACE → NULL DOMAIN → GENESIS NULL. It is a bounded anomaly, not an Eidolon path, Origin, Stone power, or guaranteed counter to the Nameless Subject. See `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md`.
+
+The Eternal Soul Stone was built after the Fracture by the Quiet Assembly as a bounded diagnostic/restorative interface. Astaroth later repurposed its Memory, True-Name, and Covenant registers for the Threefold Offering. Ordinary offering categories and the Ledger Release recovery limits are defined in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`; the operating architecture remains in `07_ARTIFACTS/eternal_soul_stone_architecture.md`.
+
+Phase 9 remains active. Astaroth's curse history, Amaya's full Lunar Anchor progression, and the integrated seven-saga dependency audit are not yet complete.
