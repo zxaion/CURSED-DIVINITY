@@ -51,7 +51,7 @@ NULL GENESIS is not an ordinary Eidolon path and needs separate rules. Amaya's L
 
 
 ## Akira's Seven Origin Transformations — concept approved 2026-12-18
-Akira can access seven distinct transformations associated with the Seven Divine Origins: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. These are high-complexity combat states, not ordinary Eidolon paths and not simple costume changes. Their exact source, interaction with NULL GENESIS, activation conditions, duration, costs, counters, and whether forms can be combined or chained are OPEN and require a dedicated balance specification. Do not assume that Akira can freely use all seven from the beginning.
+Akira can access seven distinct transformations associated with the Seven Divine Origins: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. These are high-complexity combat states, not ordinary Eidolon paths and not simple costume changes. Their exact source, activation conditions, duration, costs, counters, and whether forms can be combined or chained remain OPEN and require a dedicated balance specification. NULL GENESIS is a separate anomalous soul-expression and does not automatically unlock, fuel, combine with, or dominate the transformations. Do not assume that Akira can freely use all seven from the beginning.
 
 
 ## NULL GENESIS — separate anomalous soul-expression (Phase 9 canon)
