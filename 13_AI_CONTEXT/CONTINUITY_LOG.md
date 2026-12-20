@@ -243,3 +243,12 @@
 - Established Veyr Salk as a compromised broker who sold identity leads to an Astaroth-aligned intermediary, without making him the mastermind.
 - Named the two missing Open Hand operatives as Tessa Ruun and Iven Marr. Both remain MISSING — NOT CONFIRMED DEAD; their fate and location remain open.
 - Recorded operational skills as learned specialties only; no new Eidolon path, Origin, or universal supernatural technique was created.
+
+
+## 2026-12-20 — The Ash Register Incident story arc canon lock
+- Added `08_STORY_ARCS/shadow_guild_ash_register_incident.md` as the canonical five-movement arc blueprint.
+- Established renewed Claims scrutiny through a specific route-record discrepancy, a bounded Convening Table inquiry, independent Open Hand route verification, evidence-based confirmation of Veyr Salk's deliberate broker-channel breach, and a limited confrontation with an Astaroth-aligned prepared relay.
+- The arc outcome is deliberately bounded: Kael's original report is recognized as credible; Veyr's channel is formally identified as a First Ledger Rule breach; protected identities remain sealed; the Ash Register remains fragmented; and the Guild's trust and political balance remain unsettled.
+- Preserved the conditional, proximity-based nature of Kael's soul-signature trace and the established limits of Soul Rebellion. No universal tracking or automatic Covenant severance was added.
+- Tessa Ruun and Iven Marr remain missing, not confirmed dead. Veyr's location, the full compromised channel, the complete Ash Register, and the missing operatives' fate remain open.
+- Saga and chapter placement remain unassigned pending the seven-saga architecture and roadmap reconciliation.
