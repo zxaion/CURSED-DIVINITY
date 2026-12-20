@@ -64,7 +64,7 @@ These are seven Origin-linked combat transformations, not seven everyday outfits
 - Transformation may alter or manifest parts of clothing/armor, but should not erase his recognizable base silhouette without a story reason.
 - Transformations are for complex/high-level combat; routine fights remain in his selected everyday outfit.
 - Do not treat the seven forms as automatically mastered or freely switchable at the beginning. Unlocking and controlling them must be earned through story trials and carry meaningful limits/costs.
-- NULL GENESIS remains Akira's anomalous core ability; the exact relationship between it and the seven Origin transformations must be developed consistently with the cosmology.
+- NULL GENESIS remains Akira's anomalous core ability. It is separate from the seven Origin transformations and does not automatically unlock, fuel, combine with, or dominate them. The source and activation mechanics of the transformations remain a separate design task.
 
 ## 4. Weapons and fighting style
 
