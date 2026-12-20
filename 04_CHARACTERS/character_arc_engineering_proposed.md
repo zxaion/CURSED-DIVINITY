@@ -256,3 +256,13 @@ Use this template at every saga boundary:
 - [ ] Keep all deaths, survivals, romantic outcomes, redemption, and final power outcomes open until explicitly decided.
 
 **Disposition:** This is a proposed character-engineering framework. It does not lock canon, chronology, chapter ranges, relationships, or character fates. The story continues beyond Chapter 200; this matrix applies to the complete series, not only the initial tranche.
+
+## 7. Soul Covenant / Soul Rebellion — integrated character case study (PROPOSED)
+The detailed three-encounter sequence is maintained in `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`.
+
+- **Akira:** moves from trying to break the bond for another person toward respecting their agency and coordinating without taking control.
+- **Amaya:** independently investigates Stone/Covenant interactions as The Lunar Anchor and uses limited threshold interference to create opportunities, not automatic liberation.
+- **Astaroth:** adapts from command testing to clause containment and external leverage; his coercive method exposes the contradiction in his anti-coercion ideology.
+- **Bound Witness (placeholder):** recurring supporting-role slot demonstrates Resistance, Reversal, and Sovereignty across separate encounters. Their identity, background, and casting remain OPEN; do not silently canonize a new character.
+
+The stages must change relationships and strategy, with persistent costs. Sovereignty does not sever the Covenant. Exact ritual validation and the effect of resistance on the Threefold Offering remain OPEN.
