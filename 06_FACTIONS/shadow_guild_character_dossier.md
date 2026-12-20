@@ -53,7 +53,7 @@ These five people are the current office-holders at the time of the Ash Register
 - **Position on the Ash Register:** Supports quiet containment while the compromised channel is identified. He fears that an uncontrolled disclosure would trigger reprisals against protected contacts.
 - **Conflict:** He is blamed by Open Hand members for allowing the inquiry to stall, although the Table's decision was collective and contested.
 
-**Governance note:** The current balance is three Ledger-aligned or Ledger-supported seats (Dain, Corven, and Neris's procedural cooperation on selected matters), with Maelin aligned to Open Hand and Sera often voting independently. Neris's Black Ledger affiliation is not counted as a reliable Ledger vote. The Table's formal majority is issue-dependent; no permanent bloc allocation is created by this roster.
+**Governance note:** The current working majority on the Ash Register containment agenda is Dain, Corven, and Neris. Neris remains Black Ledger-aligned, but she has supported the Ledger's procedural-containment position on this issue; this is a tactical alignment, not a transfer of affiliation or a permanent voting pact. Maelin is aligned with Open Hand, while Sera often votes independently. The Table's majority is issue-dependent; no permanent bloc allocation is created by this roster.
 
 ## 2. The three bloc voices
 
