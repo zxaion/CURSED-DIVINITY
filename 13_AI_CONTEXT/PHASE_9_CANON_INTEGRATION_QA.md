@@ -4,7 +4,8 @@
 
 ## 1. Audit scope
 The audit checked the current source-of-truth documents and handoff references for:
-- First Creator, Seven Origins, Celestial Fracture, Broken Moon, and Moonveil Pendant;\n- six-realm identities, Veil Accord governance, realm-travel rules, and Human Realm concealment limits;
+- First Creator, Seven Origins, Celestial Fracture, Broken Moon, and Moonveil Pendant;
+- six-realm identities, Veil Accord governance, realm-travel rules, and Human Realm concealment limits;
 - Akira's NULL GENESIS progression and its separation from Eidolon, Origin transformations, and the Eternal Soul Stone;
 - Eternal Soul Stone operating classes, ordinary offerings, Threefold Offering, Ledger Release, and First Stone Incident;
 - Astaroth's Closed-Gate Edict, Cinder Authority, Cinder Trace, and strategic limitations;
