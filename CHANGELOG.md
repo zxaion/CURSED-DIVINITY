@@ -384,3 +384,13 @@
 - Added a Phase 9 supersession note to the historical Phase 8 audit.
 - Updated the README fresh-conversation protocol to use the current Phase 9 QA and delegated creative authority rather than the superseded Phase 8 snapshot.
 - Kept historical audit statements as dated snapshots instead of silently rewriting their original findings.
+
+
+## 2026-12-21 — Creator requirement: 700 main chapters
+- Recorded the creator-established SEVEN SAGA target of 700 numbered main chapters, Chapters 001–700.
+- Explicitly separated the main narrative count from development chapters, bonus/side stories, movie/animation adaptation material, and promotional specials.
+- Added the working seven-saga allocation: I 001–060; II 061–200; III 201–300; IV 301–390; V 391–500; VI 501–600; VII 601–700.
+- Preserved the SOLARIUS 070–100 and TSUKUYOMI 150–200 target windows.
+- Created `08_STORY_ARCS/700_chapter_master_series_architecture.md` with saga contracts, long-form pacing and continuity controls, and a separate movie/adaptation architecture.
+- Updated saga overview, seven-saga map, Master Index, Project Context, Current State, and Next Tasks.
+- Next: broader continuity audit, reconcile the 001–200 roadmap, then expand the full 001–700 arc architecture.
