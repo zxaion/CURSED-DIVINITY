@@ -323,3 +323,13 @@
 - Defined NULL GENESIS as Akira's bounded anomaly with five progression states from Dormant Irregularity to the distant GENESIS NULL ceiling, each with costs, limits, failure states, and counterplay.
 - Preserved SOLARIUS (Ch. 70–100) and TSUKUYOMI (Ch. 150–200) targets and kept all other Origin transformations deferred beyond the initial 001–200 tranche.
 - Updated Master Index. Phase 9 remains active; saga boundaries, final Creator motive, Akira's anomaly origin, and several historical identities remain controlled mysteries.
+
+
+## 2026-12-21 — PHASE 9 Batch 2: NULL GENESIS, Moonveil Pendant, and Eternal Soul Stone synchronization
+- Replaced Akira's legacy NULL GENESIS eight-label progression with the authoritative five-stage model: Dormant Irregularity, NULL SIGHT, NULL TRACE, NULL DOMAIN, and GENESIS NULL.
+- Synchronized the Eidolon framework to keep NULL GENESIS distinct from the six Eidolon paths, seven Origin transformations, and Eternal Soul Stone expressions.
+- Added Amaya's Moonveil Pendant phase-imprint and independent knowledge state while preserving her agency during captivity.
+- Updated cosmology, timeline, Chapter 001 continuity locks, and Open Mysteries to reflect the Broken Moon as a cross-realm Lunar Continuity wound caused by the Celestial Fracture.
+- Added `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md`: post-Fracture Quiet Assembly origin, Astaroth's later repurposing, ordinary offering categories, offering persistence, and Ledger Release.
+- Updated the Stone operating architecture, artifact overview, Master Index, Current State, and Next Tasks.
+- Preserved the unresolved identities of the Quiet Assembly, Astaroth's curse history, the final fate of the Stone, and the Nameless Subject's actual intention.
