@@ -18,7 +18,7 @@ Last updated: 2026-12-20
 - [x] Comic-wide anime-stylized art direction synchronized across the visual bible and Chapter 001 prompt language.
 - [x] English-master / separate Indonesian-localization workflow documented.
 
-## Still to do
+## Phase 9 — first integrated canon batch (2026-12-20)\n- [x] Author-side cosmology and interdependent Seven Origin functions documented.\n- [x] Celestial Fracture and Broken Moon mechanism defined; Broken Moon remains a cross-realm Lunar Continuity wound.\n- [x] Moonveil Pendant and Amaya's incomplete phase-imprint clue defined without changing Chapter 001's restrained reveal.\n- [x] NULL GENESIS progression, costs, limits, failure states, and counterplay documented.\n- [ ] Synchronize the detailed character/system source files and test all downstream continuity references.\n\n## Still to do
 - [ ] Final canon lock for cosmology and chronology.
 - [ ] Final supporting cast approval and character sheets.
 - [ ] Full technique encyclopedia and balance audit.
