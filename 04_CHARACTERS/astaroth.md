@@ -1,12 +1,12 @@
 # ASTAROTH — THE CURSED SERAPH
 
-Status: central antagonist concept established; detailed backstory partly PROPOSED.
+Status: central antagonist; core objective CANON; detailed backstory and personal power mechanics partly PROPOSED.
 
 ## Role
 Cursed fallen angel and central antagonist.
 
 ## Core objective
-Astaroth seeks the Eternal Soul Stone and intends to use it in a revenge campaign against the First Creator, ultimately destroying Earth and the wider created order.
+Astaroth seeks to use the Eternal Soul Stone to access power beyond the Seven Divine Origins, awaken The Nameless Subject — Ketiadaan dan Kesempurnaan, and rebuild the world's entire order according to his will. The exact outcome of awakening the Subject remains uncertain.
 
 ## Motivation
 Astaroth once held a high celestial position. He came to reject limits and injustices he perceived in the system of creation. His rebellion and methods grew increasingly destructive, resulting in a curse and loss of celestial status.
@@ -28,11 +28,11 @@ Source of curse; what he discovered; whether First Creator was unjust, mistaken,
 
 ## Creator-approved objective and proposed strategy
 
-**CONFIRMED:** Astaroth's goal is to rebuild the world's entire order according to his will and awaken the entity called **The Nameless Subject — Ketiadaan dan Kesempurnaan**. The Eternal Soul Stone is the means by which he seeks access to power beyond the Seven Divine Origins, and its use requires a specific offering.
+**CONFIRMED:** Astaroth's goal is to rebuild the world's entire order according to his will and awaken **The Nameless Subject — Ketiadaan dan Kesempurnaan**. The Eternal Soul Stone is the means by which he seeks access to power beyond the Seven Divine Origins, and its use requires a specific offering. He commands the Black Seraphim, whose current hierarchy and internal conflicts are defined in `06_FACTIONS/black_seraphim.md`.
 
 **PROPOSED interpretation:** Astaroth believes the current cosmic order is an imposed system that denies genuine choice. He intends to replace it with a new order he defines as perfect. His contradiction is central: to impose his vision universally, he is willing to take choice away from others. He may understand the Stone's promise but misunderstand the Nameless Subject's nature or willingness to obey.
 
-His strategy may involve discovering the Stone's extra-Origin function, acquiring the required offering, exploiting Amaya's Tsukuyomi lineage as a possible stabilizing key, opening a threshold, and attempting to impose a new cosmic order. These operational details are proposals, not locked canon.
+His campaign uses the Black Seraphim's specialized offices to pursue Stone research, offering operations, identity intelligence, field security, and access networks. Amaya is The Lunar Anchor: her Lunar Authority can stabilize, influence, constrain, disrupt, or alter the relevant threshold conditions, but Astaroth cannot fully control her power or decisions. Exact ritual mechanics and operational stages remain governed by the Stone specification.
 
 ## Forced Soul Covenant and Soul Rebellion — operational application (PROPOSED)
 Astaroth uses Forced Soul Covenants as instruments of imposed order, contradicting his stated opposition to a world without choice. His operational response evolves: test and condition commands after Resistance; identify and contain the challenged clause after Reversal; then rely on external pressure and remaining non-volitional clauses after Sovereignty. He cannot simply overpower Sovereignty with a stronger command. The recurring Bound Witness case study exposes the limit of treating people as predictable ritual variables. See `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`.
