@@ -479,3 +479,9 @@ For each mystery, record:
 - [ ] Approve a reveal order that preserves evidence and character consequences.
 
 **Disposition:** This document is a proposed mystery and lore dependency architecture. It does not approve any definitive answer, new power, artifact rule, realm mechanic, faction hierarchy, character fate, chapter range, or series endpoint. Chapters 001–200 remain the initial tranche only; the story continues beyond Chapter 200.
+
+## Creator-approved update — Broken Moon / Celestial Fracture
+
+**Causal relationship: CONFIRMED (2026-12-20).** The Broken Moon is the consequence of the Celestial Fracture. The Fracture is the cause; the Broken Moon is the resulting event/state/outcome. They are not interchangeable labels.
+
+This resolves only the top-level causal relationship. The mystery dossier remains PROPOSED for its evidence and reveal design, while the following lore details remain OPEN: exact mechanism, chronology/interval, participants, literal versus symbolic lunar damage, scale and duration, surviving records/witnesses, and any connection to the pendant, Amaya's clue, or the Eternal Soul Stone. Future clues must be compatible with the confirmed causal direction.
