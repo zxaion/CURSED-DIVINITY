@@ -22,7 +22,7 @@ Three people organized the first safe routes: **Ilyra Venn**, a field medic who 
 
 The Guild's first operating center was **the Lantern Quarter**, a concealed market-and-safehouse district inside a major Human Realm city. It was never a sovereign territory. The original district was eventually abandoned after its routes were compromised; the name survives as the Guild's historical origin and as the title of its oldest charter. The Guild has no permanent global headquarters today.
 
-### Proposed doctrine
+### Guild doctrine
 
 1. **Compartmentalization:** members receive only the information needed for their assigned role.
 2. **Verifiable contracts:** scope, payment, deadline, and completion conditions must be recorded through a broker.
@@ -33,7 +33,7 @@ The Guild's first operating center was **the Lantern Quarter**, a concealed mark
 
 These principles form the Guild's charter. Individual members can violate them, but violations carry enforceable consequences.
 
-## 3. Proposed organization
+## 3. Organization
 
 The Guild is structured as a network of semi-autonomous cells rather than a strict vertical hierarchy.
 
@@ -146,7 +146,7 @@ These are established patterns of contact, not formal alliances or guarantees of
 - **Arcane Academy:** specialist sourcing, restricted-text recovery, and occasional recruitment of graduates; the Academy may condemn the Guild's methods.
 - **Divine Watchers:** wary transactional contact where the Guild's information can clarify events, but the Watchers distrust private control of sensitive knowledge.
 - **Abyss Cult:** dangerous client and infiltration risk; some cells may accept work without understanding the larger agenda.
-- **Black Seraphim:** proposed covert penetration of broker routes and artifact contracts. This does not mean the entire Shadow Guild serves Astaroth.
+- **Black Seraphim:** covert penetration of broker routes and artifact contracts. This does not mean the entire Shadow Guild serves Astaroth.
 - **Independent communities:** the Guild can be a source of protection, exploitation, or both depending on the cell and contract.
 
 ## 10. Astaroth and the Eternal Soul Stone conflict
