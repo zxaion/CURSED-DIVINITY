@@ -206,3 +206,9 @@ Important: the Saga I outline is PROPOSED. Specific scene details, supporting ca
 
 ### D-20 — Soul Rebellion mechanics
 **Working canon:** Rebellion begins when a forced-Covenant victim consciously chooses against an imposed command, supported by an inner anchor such as a conviction, promise, relationship, or remembered truth. Resistance briefly interrupts one command (soul-force fatigue, temporary ability instability). Reversal requires understanding one Covenant clause and can disrupt/turn back one identified command or influence once per focused confrontation (substantial soul-force cost, temporary suppression of one personal ability, detectable Rebellion Scar). Sovereignty is rare autonomy of will against direct Covenant control, not bond severance; it leaves a permanent Sovereignty Scar and lasting soul-force burden, while non-volitional clauses may remain. Astaroth can exploit external conditions but cannot simply override Sovereignty. Progression is not guaranteed; permanent severance needs a separate mechanism.
+
+## Soul Covenant / Soul Rebellion story development — 2026-12-20
+- Added `04_CHARACTERS/soul_covenant_character_case_study_proposed.md` as a character-driven narrative blueprint.
+- Connected Akira's growth, Amaya's independent Lunar Anchor investigation, and Astaroth's evolving counter-strategy to a recurring Bound Witness placeholder.
+- Structured three separate encounters for Resistance, Reversal, and Sovereignty, each with persistent costs and relationship changes.
+- The Bound Witness identity/casting, chapter placements, exact Covenant clause, and effect on ritual accounting remain PROPOSED/OPEN. No chapter range or final fate was locked.
