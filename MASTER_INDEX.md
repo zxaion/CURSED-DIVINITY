@@ -18,6 +18,7 @@
 ## World and mythology
 - [Mystery & Lore Dependency Architecture (Proposed)](02_MYTHOLOGY/mystery_lore_dependency_architecture_proposed.md)
 - [Cosmology and Seven Divine Origins](02_MYTHOLOGY/cosmology.md)
+- [The Nameless Subject — Canon Metaphysical Dossier](02_MYTHOLOGY/nameless_subject.md)
 - [Six Realms](03_WORLD_BUILDING/six_realms.md)
 - [Timeline](10_TIMELINE/timeline.md)
 - [Artifacts](07_ARTIFACTS/artifacts.md)
