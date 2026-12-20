@@ -24,7 +24,8 @@ Last updated: 2026-12-21
 - [x] Added Amaya's Moonveil Pendant clue and independent knowledge state to her character dossier.
 - [x] Synchronized cosmology, timeline, Chapter 001 continuity locks, and Open Mysteries with the Broken Moon author-side truth.
 - [x] Added the Eternal Soul Stone history and offering ledger: Quiet Assembly origin, Astaroth's later repurposing, ordinary offering categories, persistence, and Ledger Release.
-- [ ] Complete the detailed Astaroth curse history and operational plan; then run cross-file continuity QA.
+- [x] Complete the detailed Astaroth curse history and operational plan.
+- [ ] Run cross-file continuity QA across all Phase 9 canon additions.
 
 ## Phase 9 — first integrated canon batch (2026-12-20)
 - [x] Author-side cosmology and interdependent Seven Origin functions documented.
@@ -51,7 +52,8 @@ Last updated: 2026-12-21
 - [x] Complete first Phase 9 canon batch for cosmology, Broken Moon, Moonveil Pendant, and NULL GENESIS.
 - [x] Synchronize Akira, Amaya, Eidolon, cosmology, timeline, and Chapter 001 continuity.
 - [x] Define Eternal Soul Stone history, ordinary offering categories, and Ledger Release constraints.
-- [ ] Complete Astaroth's curse history and Amaya's Lunar Anchor progression.
+- [x] Complete Astaroth's Closed-Gate Edict, Cinder Authority, and operational constraints.
+- [ ] Complete Amaya's Lunar Anchor progression.
 - [ ] Run repository-wide continuity and source-link QA before revising Saga I episode scripts.
 
 ## 2026-12-19 production language decision
