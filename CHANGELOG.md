@@ -627,3 +627,9 @@
 - Added `09_EPISODES/chapter_009_the_red_eyed_stranger.md` with 50 numbered panels, English dialogue, camera/action direction, SFX, and panel image prompts.
 - Preserved the outline's hostile encounter and capability gap: Akira escapes through improvised use of an ordinary fire alarm and public-space visual clutter, not a new power.
 - Kept the entity's identity, faction, information source, and “moon-blood” meaning unresolved. Chapter remains DRAFT; no artwork is claimed as complete.
+
+
+## 2026-12-21 — Chapter 010 production script
+- Added `09_EPISODES/chapter_010_dont_touch_my_sister.md` with 50 numbered panels, English dialogue, camera/action direction, SFX, and panel image prompts.
+- Amaya's defensive silver pulse is explicitly constrained to an involuntary Stage 0 Lunar Echo expression; it does not defeat the entity or constitute a full awakening.
+- Akira remains physically outmatched and gains no new ability. Chapter remains DRAFT; artwork is not claimed as complete.
