@@ -559,3 +559,12 @@
 - Kept the watcher unidentified and ended with a red circle around Amaya in a photograph.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Updated the Master Index and production handoff documents.
+
+
+## 2026-12-21 — Chapter 003 English-master production script draft
+- Added `09_EPISODES/chapter_003_breakfast_war.md` as a 50-panel vertical WEBTOON script.
+- Developed Akira and Amaya's sibling bond through breakfast, bathroom, household tasks, and grocery-list comedy.
+- Added a restrained money/pride beat: Akira dislikes feeling financially dependent; Amaya offers practical care without defining exact finances.
+- Amaya leaves for an unexplained appointment. The same unidentified watcher from Chapter 002 raises a phone to scan the concealed pendant; the scan result and device capability remain unknown.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Updated the Master Index and production handoff documents.
