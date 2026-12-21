@@ -4,7 +4,7 @@
 **Recorded:** 2026-12-18  
 **Language editions:** English and Indonesian share one plot canon.
 
-This document records the **initial Chapters 001–200 planning tranche** for the long-running SEVEN SAGA series. It is not the complete comic, not a final-series roadmap, and not an endpoint at Chapter 200. The story is intended to continue beyond Chapter 200; later chapter ranges will be planned as the seven-saga architecture is reconciled. The current 200 entries are working macro-to-mid-level planning beats, not 200 finalized scripts. Chapter titles, scene order, supporting-cast beats, antagonists, and exact awakening events may be revised during detailed outlining.
+This document records the **initial Chapters 001–200 planning tranche** for the long-running SEVEN SAGA series. It is not the complete comic, not a final-series roadmap, and not an endpoint at Chapter 200. The story is intended to continue beyond Chapter 200; later chapter ranges are governed by the reconciled 700-Chapter Master Series Architecture. The current 200 entries are working macro-to-mid-level planning beats, not 200 finalized scripts. Chapter titles, scene order, supporting-cast beats, antagonists, and exact awakening events may be revised during detailed outlining.
 
 ## Critical continuity note
 
@@ -233,10 +233,10 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 152 | The Prison of Stars | Amaya is held in Astaroth's secret facility. |
 | 153 | The Fallen Seraph | Astaroth reveals part of his history. |
 | 154 | The Moon's Refusal | Amaya refuses to cooperate with Astaroth. |
-| 155 | The Eternal Soul Stone | Amaya learns the artifact's apparent purpose. |
-| 156 | The Memory Keeper | Amaya discovers records left by Tsukuyomi. |
-| 157 | The Bloodline's Secret | The truth of her lunar heritage becomes clearer. |
-| 158 | A Voice from the Past | Amaya hears a voice through a lunar relic. |
+| 155 | The Eternal Soul Stone | Amaya learns the artifact's apparent purpose; the first verified Stone operation is unfolding in her captivity thread. |
+| 156 | The Memory Keeper | Amaya discovers records left by Tsukuyomi while assessing what the Stone operation revealed. |
+| 157 | The Bloodline's Secret | The truth of her lunar heritage becomes clearer; the operation's threshold consequences become harder to conceal. |
+| 158 | A Voice from the Past | Amaya hears a voice through a separate lunar relic; this is not Moonveil Pendant playback. The first Stone operation's immediate aftermath closes its initial sequence. |
 | 159 | The Forgotten Sister | Return to Akira as he begins losing certain memories. |
 | 160 | The Lunar Anomaly | Seraphine detects changes in Akira's soul. |
 | 161 | The Second Origin | Evidence suggests a second transformation may be possible. |
@@ -268,8 +268,8 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 187 | The Silver Thread | Akira discovers a way to connect lunar energy with soul structures. |
 | 188 | The Last Guardian | A lunar guardian warns him about the Eternal Soul Stone. |
 | 189 | The Truth of the Stone | The artifact's true function becomes clearer. |
-| 190 | The Threefold Offering | Records reveal that the Nameless Subject awakening attempt requires Memory, True Name, and Soul Covenant; the three components may be distributed among different participants. |
-| 191 | The Lunar Anchor | Akira learns that Amaya's role concerns threshold alignment, not serving as an offering or replacing any of the three required components. No evidence establishes Akira as a required vessel. |
+| 190 | The Threefold Offering | Akira's group finds records explaining the Threefold Offering—Memory, True Name, and Soul Covenant—and learns the components may be distributed among participants. These are later disclosures about the Stone operation, not the operation's first occurrence. |
+| 191 | The Lunar Anchor | Akira learns that Amaya's role concerns threshold alignment, not serving as an offering or replacing any required component. No evidence establishes Akira as a required vessel; the records connect back to the earlier failed awakening attempt. |
 | 192 | The Fallen Truth | A deeper account of Astaroth's past is revealed. |
 | 193 | Freedom or Destruction | Astaroth's followers begin questioning his philosophy and methods. |
 | 194 | The Moon's Last Trial | Akira faces an enemy with soul-manipulation abilities. |
