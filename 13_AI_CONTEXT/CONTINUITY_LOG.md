@@ -481,3 +481,12 @@
 - Checked macro progression and dependencies for SOLARIUS, TSUKUYOMI, Lunar Accord, GENESIS NULL, Eternal Soul Stone, Threefold Offering, and the Nameless Subject.
 - Verified the saga handoffs at Chapters 200, 300, 420, 560, and 700 at planning level.
 - Added the cross-saga QA report and retained unresolved production risks as OPEN.
+
+
+## 2026-12-21 — Phase 11 Batch 1: Chapter 001 production reconciliation
+- Chapter 001 remains a 50-panel DRAFT; no publisher approval or completed panel artwork is implied.
+- Updated Amaya's script identity anchor to match the owner-approved visual reference and selected everyday outfit.
+- Preserved the anonymous watcher and the restricted Moonveil Pendant reveal: the reader is not told about the phase-imprint, and the glint remains passive and unexplained.
+- Confirmed Akira's opening state remains ordinary human capability with no transformation or reliable supernatural combat ability.
+- Replaced the episode template with expanded production and continuity gates.
+- Chapter 001 exact calendar date, district, and other unestablished chronology details remain OPEN.
