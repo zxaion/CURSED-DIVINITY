@@ -4,7 +4,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 001  
-**Script status:** DRAFT — awaiting creator review  
+**Script status:** DRAFT — assistant-authored production revision under delegated creative authority; pending publisher sign-off and artwork QC  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scrolling · premium anime-stylized WEBTOON illustration  
 **Dialogue and on-art text:** English only (Indonesian localization deferred)  
@@ -23,7 +23,7 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 - Akira is 17; Amaya is his older sister, 21 (Amaya's exact age remains a working profile).
 - Akira's primary outfit: approved Standard Casual — black-white-blue hooded jacket, plain white shirt, dark trousers, blue accent/strap, black-white-blue sneakers. Use the supplied approved character sheets as identity references.
 - Akira: medium-length layered messy black hair, irregular fringe, deep-black eyes, refined young face, tall lean-athletic proportions. Keep the same face and silhouette in every panel.
-- Amaya: use her approved character reference if available. Do not invent a distinctive permanent hairstyle, eye color, or detailed outfit as canon; keep her appearance consistent with the owner-approved reference.
+- Amaya: use the owner-approved 2026-12-19 character reference as the identity authority. Preserve her long, voluminous, flowing silver-lavender layered hair; luminous lavender-purple eyes; elegant mature-young facial design; and dark-violet star-shaped dangling earrings with metallic details. Her default everyday outfit is Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots, and signature violet star earrings. Preserve these details whenever visible; do not treat the reference smile as her permanent expression.
 - No Origin transformation, no visible combat, no explained NULL GENESIS, no explicit supernatural attack.
 - The watcher is unnamed and visually indistinct. Do not reveal identity, faction, motive, or supernatural nature.
 - The pendant is an old family object later catalogued by investigators as the Moonveil Pendant. Amaya has already placed an incomplete lunar phase-imprint inside it before the chapter begins. The reader must not learn this function in Chapter 001; the final silver glint remains a passive, restrained visual response with no readable symbols, memory playback, or exposition.
@@ -43,7 +43,7 @@ Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary mornin
 
 **AKIRA ANCHOR:** Original 17-year-old young man; same identity as approved SEVEN SAGA reference sheet; medium-length layered messy deep-black hair with irregular fringe; deep-black eyes; refined handsome youthful face; tall lean-athletic proportions; Standard Casual outfit: black-white-blue hooded jacket over plain white T-shirt, dark casual trousers, blue accent/strap, black-white-blue sneakers. Calm observant gaze, understated expressions. Never change face, hair, eye color, proportions, or outfit within this chapter.
 
-**AMAYA ANCHOR:** Original 21-year-old older sister; use approved Amaya reference sheet as the sole identity authority when supplied; mature and composed presence, warm but firm expression, practical modern home clothing appropriate to her approved design. Preserve the same face, hair, eye color, proportions, and outfit throughout the chapter. Do not add fantasy costume elements.
+**AMAYA ANCHOR:** Original 21-year-old older sister; match the owner-approved Amaya reference exactly: long, voluminous silver-lavender layered hair, luminous lavender-purple eyes, elegant mature-young facial identity, and dark-violet star-shaped dangling earrings with metallic details. Everyday outfit: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots. Preserve face, hair silhouette/color, eye color, proportions, earrings, and outfit throughout the chapter. Her expression is scene-dependent; do not keep a fixed smile. No fantasy costume elements.
 
 **GENERAL NEGATIVE:** no anime-to-live-action shift, no photorealistic live-action, no 3D game render, no chibi, no exaggerated comedy distortion, no extra fingers, no malformed hands, no duplicate people, no inconsistent face, no outfit changes, no text, no watermark, no logo, no speech balloons.
 
@@ -405,7 +405,7 @@ All visible lettering in Chapter 001 artwork must be English only: dialogue, nar
 ## 8. Production QC checklist
 
 - [ ] Akira's face, black layered hair, deep-black eyes, height/build silhouette, and Standard Casual outfit match approved references in every panel.
-- [ ] Amaya's appearance matches her approved reference; no new permanent design features are invented.
+- [ ] Amaya's silver-lavender hair, lavender-purple eyes, violet star earrings, approved facial identity, and Elegant Casual Design 01 outfit match the owner-approved reference whenever visible.
 - [ ] No unexplained outfit, hair, eye-color, or body-proportion changes.
 - [ ] No Origin transformation, combat costume, weapon, or overt power use.
 - [ ] Watcher remains anonymous and is not confirmed as supernatural.
@@ -422,7 +422,7 @@ The following remain **PROPOSED / OPEN**, not canon-locked by this script:
 2. Whether Akira's daytime routine is explicitly school or another ordinary setting; this chapter keeps the school sequence off-panel to avoid inventing classmate identities.
 3. Exact pendant design, provenance, and function.
 4. Identity and motive of the watcher.
-5. Amaya's precise knowledge of the watcher and pendant at this point.
+5. Amaya's precise knowledge of the watcher at this point; the pendant's hidden function remains author-side information and is not disclosed to the reader.
 6. Final dialogue wording and localization.
 
 **End of Chapter 001 production draft.**
@@ -431,3 +431,8 @@ The following remain **PROPOSED / OPEN**, not canon-locked by this script:
 ## 10. Language lock for current production
 
 The current production master is **English-only**. Every generated panel and any lettering added in post-production must use English consistently. Do not place Indonesian text in the image. Indonesian localization can be prepared separately after the English chapter is complete and approved.
+
+
+## 11. Production revision note
+
+This revision synchronizes Amaya's on-page visual anchor with the owner-approved identity and selected everyday outfit in 11_VISUAL_BIBLE/primary_visual_validation.md. It does not alter the 50-panel story structure, the anonymous watcher, or the restricted Moonveil Pendant reveal. The chapter remains a draft until the publisher accepts the script and the generated panels pass visual QC.
