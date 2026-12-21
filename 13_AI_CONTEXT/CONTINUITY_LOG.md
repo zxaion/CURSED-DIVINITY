@@ -593,3 +593,11 @@
 - Final panel reveals only one eye with a brief unnatural red pupil contraction. No full face, species, faction, or identity is revealed.
 - Akira remains Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS activation, Eidolon path, transformation, or combat ability.
 - Watcher identity, motive, capabilities, disappearance mechanism, and connections to Chapters 002, 006, and 007 remain OPEN.
+
+
+## 2026-12-21 — Chapter 009 production script drafted
+- Added `09_EPISODES/chapter_009_the_red_eyed_stranger.md` as a 50-panel English-master vertical WEBTOON script.
+- The disguised entity repeats Amaya's earlier warning, reveals unnatural red eyes, briefly overpowers Akira, and withdraws after Akira triggers an ordinary fire alarm and uses the resulting distraction to escape.
+- The entity says Akira is not the intended target and refers to Amaya as “the moon-blood.” These are entity claims; identity, faction, information source, and meaning remain OPEN.
+- Akira remains Stage 0; no NULL GENESIS, Eidolon path, Origin transformation, pendant activation, or lunar ability is introduced.
+- Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
