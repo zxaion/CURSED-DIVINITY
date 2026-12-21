@@ -65,6 +65,10 @@
 - [Saga IV — Detailed Architecture](08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md)
 - [Saga IV — Chapter Roadmap 201–300](08_STORY_ARCS/saga_04_abyssal_descent_roadmap_201-300.md)
 
+## Saga V — The Divine War (301–420)
+- [Saga V — Detailed Architecture](08_STORY_ARCS/saga_05_the_divine_war_detailed_architecture.md)
+- [Saga V — Chapter Roadmap 301–420](08_STORY_ARCS/saga_05_the_divine_war_roadmap_301-420.md)
+
 ## Visual and AI production
 - [Art Direction](11_VISUAL_BIBLE/art_direction.md)
 - [Primary Visual Validation — Characters & Kurogane Residence](11_VISUAL_BIBLE/primary_visual_validation.md)
