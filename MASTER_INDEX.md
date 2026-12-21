@@ -54,6 +54,7 @@
 
 ## Episode scripts
 - [Chapter 009 — The Red-Eyed Stranger](09_EPISODES/chapter_009_the_red_eyed_stranger.md)
+- [Chapter 010 — Don't Touch My Sister](09_EPISODES/chapter_010_dont_touch_my_sister.md)
 
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
