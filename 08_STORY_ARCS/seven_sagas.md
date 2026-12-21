@@ -41,6 +41,18 @@ See [Saga V Detailed Architecture](saga_05_the_divine_war_detailed_architecture.
 ## VI — The Eternal Moon (421–560)
 Journey into the Divine Realm; explore Tsukuyomi's legacy at its deeper scale; develop Amaya's agency and power; confront the Stone's truth and the consequences of the siblings' separation.
 
+## VI — The Eternal Moon (421–560) — detailed arc structure
+
+- The Archive Beyond the Court (421–440): Divine Realm institutions and Tsukuyomi records.
+- The Custodian's Silence (441–460): suppressed lunar history and Amaya's independent route.
+- The Distance Between Us (461–480): earned sibling reunion and trust rebuilding.
+- The Lunar Accord (481–500): Amaya's costly, bounded progression.
+- The Stone Before the War (501–520): the Stone's original diagnostic/restorative purpose.
+- The Subject's Answer (521–540): ambiguous evidence without prematurely defining the Subject.
+- The Eternal Moon (541–560): sibling choice and final-saga handoff.
+
+See [Saga VI Detailed Architecture](saga_06_the_eternal_moon_detailed_architecture.md) and [Saga VI Chapter Roadmap 421–560](saga_06_the_eternal_moon_roadmap_421-560.md).
+
 ## VII — The Last Creation (561–700)
 Resolve the creator mystery, Astaroth's endgame, freedom-versus-control conflict, and NULL GENESIS costs. Ending direction remains emotional and bittersweet; exact fates must be earned by the story.
 
