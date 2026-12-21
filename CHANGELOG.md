@@ -452,3 +452,10 @@
 - Rebuilt CHARACTER_STATUS.md as a pre-episode baseline: Akira Stage 0, Amaya Lunar Echo (latent), Astaroth bounded Cinder Authority, and a clear distinction between author-side canon and character knowledge.
 - Clarified Kael's established dossier/arc status while preserving the open question of his first episode appearance.
 - Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_3.md`; broader audit and chapter-level continuity checks remain active.
+
+
+## 2026-12-21 — Phase 10 continuity audit Batch 4
+- Assigned the First Stone Incident to Saga III's Lunar Legacy arc, with its principal Amaya-captivity sequence in working Chapters 154–158 and later Akira-side disclosures in Chapters 189–191.
+- Clarified the Ash Register as a recurring sub-arc seeded by Kael's Chapter 039 introduction; Operation Glass Reliquary remains pre-story backstory and its major inquiry/payoff placement remains open.
+- Removed obsolete saga-boundary-pending language from the 001–200 roadmap and story-arc placement notes.
+- Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_4.md`.
