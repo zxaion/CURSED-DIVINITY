@@ -1,0 +1,77 @@
+# CHRONOLOGY LEDGER — SEVEN SAGA
+
+**Status:** Initial continuity ledger; author-side working record under delegated creative authority.  
+**Last updated:** 2026-12-21  
+**Rule:** Record only established order. Do not invent calendar dates, elapsed days, travel durations, or simultaneous timing. Use OPEN where the script has not fixed a value.
+
+## 1. Chronology rules
+- The cosmic sequence in `10_TIMELINE/timeline.md` is authoritative for pre-story causality.
+- Main-series chapter numbers establish publication order, not necessarily consecutive in-world days.
+- Track parallel threads separately and mark synchronization points only when the script establishes them.
+- Every scripted episode should add relative day, time of day, location, preceding event, elapsed time, and travel duration.
+- Ordinary realm travel does not create time travel or guarantee time dilation.
+
+## 2. Established author-side sequence
+
+| Sequence | Event | Relative placement | Exact date / elapsed time |
+|---|---|---|---|
+| C-01 | Celestial Fracture | Before the Broken Moon | OPEN |
+| C-02 | Broken Moon emerges as a cross-realm Lunar Continuity wound | After the Celestial Fracture | OPEN |
+| C-03 | Closed-Gate Edict imposed on Astaroth | After the Fracture | OPEN |
+| C-04 | Sixfold Compact / Veil Accord established | Post-Fracture | OPEN |
+| C-05 | Akira and Amaya grow up in the Human Realm | Before main story | OPEN |
+| C-06 | Amaya places incomplete phase-imprint in Moonveil Pendant | Before her abduction | OPEN |
+| C-07 | Amaya abducted by forces serving Astaroth | Before / at opening of main story; Chapter 019 is the roadmap's on-page abduction chapter | Exact relation between opening scenes and abduction needs script-level lock |
+| C-08 | Chapter 001 ordinary-life opening | Main-series opening | Day/time OPEN |
+| C-09 | Chapter 019 abduction | Saga I | Day/time OPEN |
+| C-10 | Chapter 039 Kael's planned on-page debut | Saga I | Day/time OPEN |
+| C-11 | Chapter 053 NULL SIGHT | Saga I | Day/time OPEN |
+| C-12 | Chapters 072–073 NULL TRACE and instability | Saga II | Day/time and recovery interval OPEN |
+| C-13 | Chapter 085 serious injury; Chapter 094 aftermath/recovery beat | Saga II | Treatment, elapsed recovery, and residual limits OPEN |
+| C-14 | Chapter 088 first SOLARIUS awakening | Saga II | Day/time OPEN |
+| C-15 | Chapters 140–142 lunar bloodline reveal and evidence Amaya is alive | Saga III | Day/time OPEN |
+| C-16 | Chapters 154–158 Amaya captivity / First Stone Incident sequence | Parallel Amaya thread, Saga III | Synchronization against Akira's thread OPEN |
+| C-17 | Chapters 189–191 later Akira-side evidence/disclosures | Saga III | Must remain later than C-16; exact elapsed time OPEN |
+| C-18 | Chapter 180 first TSUKUYOMI awakening | Saga III | Day/time OPEN |
+
+## 3. Parallel-thread control
+### Akira thread
+- Chapter 001 begins the main on-page narrative.
+- Chapters 019, 039, 053, 072–073, 085–094, 088, 140–150, and 159–191 contain major known milestones.
+- Exact day/time continuity between these milestones is not yet fixed.
+
+### Amaya thread
+- Amaya's captivity and independent resistance begin before the explicit perspective shift at Chapter 151.
+- Chapters 151–158 reveal/interweave a segment of an ongoing thread; they are not the start of her captivity or activity.
+- The First Stone Incident occurs in this thread at Chapters 154–158.
+- Exact elapsed time from Chapter 019 to 151, and synchronization with Akira's chapters, remain OPEN.
+
+### Other character threads
+- Kael's Operation Glass Reliquary is pre-story backstory.
+- Chapter 039 is his planned first on-page appearance.
+- The Ash Register inquiry is recurring/interwoven; no contiguous chapter range is assigned.
+
+## 4. Mandatory per-episode fields
+| Field | Required entry |
+|---|---|
+| Chapter / scene ID | Exact episode and scene |
+| Relative day | D+0, D+1, etc.; define anchor event |
+| Time | Morning / afternoon / evening / night, or exact clock if script needs it |
+| Location / realm | Named location and confirmed realm |
+| POV character | Whose knowledge controls the scene |
+| Previous event | Direct causal predecessor |
+| Elapsed time | Confirmed duration or OPEN |
+| Travel | Departure, route, arrival, duration, return plan |
+| Parallel sync | Linked event ID or not synchronized |
+| Evidence | Source that establishes the timing |
+
+## 5. Unresolved chronology questions
+- What is the exact Day 0 anchor for the main story?
+- How much time passes between Chapter 001 and Chapter 019?
+- How long is Amaya held before Chapters 151–158?
+- How do Chapters 154–158 synchronize with Akira's Chapters 154–158 scenes?
+- How much time passes between the First Stone Incident and Chapters 189–191?
+- What are the travel and recovery intervals around Chapters 101–145 and 162–180?
+- What recovery time and residual impairment follow the Chapter 085 injury and SOLARIUS awakening?
+
+Do not resolve these questions by assumption. Update this ledger only when a script, approved scene sequence, or explicit canon decision establishes the answer.
