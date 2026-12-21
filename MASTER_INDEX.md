@@ -69,6 +69,10 @@
 - [Saga V — Detailed Architecture](08_STORY_ARCS/saga_05_the_divine_war_detailed_architecture.md)
 - [Saga V — Chapter Roadmap 301–420](08_STORY_ARCS/saga_05_the_divine_war_roadmap_301-420.md)
 
+## Saga VI — The Eternal Moon (421–560)
+- [Saga VI — Detailed Architecture](08_STORY_ARCS/saga_06_the_eternal_moon_detailed_architecture.md)
+- [Saga VI — Chapter Roadmap 421–560](08_STORY_ARCS/saga_06_the_eternal_moon_roadmap_421-560.md)
+
 ## Visual and AI production
 - [Art Direction](11_VISUAL_BIBLE/art_direction.md)
 - [Primary Visual Validation — Characters & Kurogane Residence](11_VISUAL_BIBLE/primary_visual_validation.md)
