@@ -454,3 +454,10 @@
 - Five arcs are defined across the saga; each has a distinct objective, conflict, turn, and carry-forward consequence.
 - Preserved the Abyss realm rules, realm-travel requirements, power limits, Astaroth's moral accountability, Amaya's agency, and unresolved Stone custody.
 - Planning beats do not count as completed in-world events; chronology and character-state ledgers must be updated when scripts lock the events.
+
+## 2026-12-21 — Saga V planning architecture
+- Added the detailed Saga V architecture and 120-chapter roadmap for Chapters 301–420.
+- Defined six arcs with a causal escalation from evidence disputes to a fractured Accord enforcement structure and limited Divine Realm access.
+- Preserved six-realm plurality, imperfect Human Realm concealment, faction-specific responsibility, and Amaya's independent threshold agency.
+- Added focused Saga V roadmap QA; chapter numbering and selected canon safeguards passed.
+- Planning beats do not count as completed in-world events; update chronology, character-state, route, and evidence-custody ledgers when scripts lock events.
