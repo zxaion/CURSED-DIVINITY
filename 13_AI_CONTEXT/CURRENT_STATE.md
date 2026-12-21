@@ -550,3 +550,10 @@ Last updated: 2026-12-21
 - Watcher identity, faction, species, motive, disappearance mechanism, and connection to earlier sightings remain OPEN.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Next script in order: Chapter 009 — The Red-Eyed Stranger.
+
+
+## Saga I episode scripting — Chapter 009
+- [x] Added `09_EPISODES/chapter_009_the_red_eyed_stranger.md` with 50 English-master panels.
+- [x] Chapter 009 script checked against the Saga I detailed outline and current continuity locks.
+- [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
+- Current script batch: Chapters 001–009 drafted; this is not an artwork completion count.
