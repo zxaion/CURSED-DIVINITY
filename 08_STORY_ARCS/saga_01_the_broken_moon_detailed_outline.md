@@ -71,7 +71,7 @@
 - A friend asks him to join an activity or help with a problem; he declines with a dry excuse.
 - He sees someone being unfairly blamed and quietly reconstructs what happened.
 - Amaya calls him out: he claims not to care, but always notices when someone is being cornered.
-- At home, Akira asks about the pendant. Amaya changes the subject and says it belonged to their mother.
+- At home, Akira asks about the pendant. Amaya changes the subject and says it is an old family object. Its exact provenance remains unconfirmed.
 
 **Cliffhanger:** A short, silent panel sequence shows a figure viewing a photograph of the Kurogane siblings. A red mark has been drawn around Amaya.
 
@@ -320,8 +320,8 @@
 
 **Key scenes:**
 - The operative says “Tsukuyomi” as if identifying a bloodline.
-- The name causes the pendant to resonate.
-- A brief flash shows a pale moon over an unfamiliar ancient landscape.
+- Amaya reacts to the name with unmistakable recognition, but refuses to explain it.
+- The operative's own insignia or carried record briefly reveals a pale moon over an unfamiliar ancient landscape; the pendant does not produce an image or memory.
 - Amaya denies being a chosen one and insists she is simply herself.
 - The operative explains that bloodlines can carry obligations whether descendants accept them or not.
 - Akira asks why the family was never told. Amaya has no answer she is willing to give.
@@ -402,7 +402,7 @@
 - Police or emergency services arrive and classify the event as a break-in or suspected abduction.
 - Akira gives a statement but withholds supernatural details because he knows he will not be believed.
 - Alone, he replays the moment he failed to reach her.
-- He finds the clue Amaya left, which reacts faintly when held under moonlight.
+- He finds the clue Amaya left. Under moonlight, its surface catches a brief silver glint, but it produces no image, message, or directional signal.
 
 **Cliffhanger:** A message appears on Akira's phone from an unknown sender: “If you want your sister alive, stop looking.”
 
@@ -435,7 +435,7 @@
 **Key scenes:**
 - Akira compares the symbol with public records and finds no match.
 - He notices it appears on old utility maps near places where unexplained incidents occurred.
-- At the site, he finds a sealed door that seems ordinary until viewed through the pendant's reflected light.
+- At the site, he finds a sealed door with a partial mark matching the sketch. The pendant provides no special viewing effect; Akira relies on ordinary observation and comparison.
 - A hostile creature patrols the area. Akira avoids direct confrontation.
 - He overhears two figures discussing a “lunar extraction” and a “failed perimeter.”
 - Before he can get closer, the figures detect him.
