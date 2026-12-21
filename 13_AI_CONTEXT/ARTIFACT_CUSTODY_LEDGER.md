@@ -1,0 +1,52 @@
+# ARTIFACT CUSTODY LEDGER — SEVEN SAGA
+
+**Status:** Initial custody ledger; confirmed holders and transfers only.  
+**Last updated:** 2026-12-21  
+**Rule:** A character's knowledge of an artifact is not proof of physical possession. Do not infer transfer, destruction, recovery, or final location.
+
+## 1. Custody terminology
+- **Confirmed holder:** physical possession is explicitly shown or recorded.
+- **Confirmed location:** a scene or reliable record identifies where the object is.
+- **Access:** a character can inspect or operate the object without owning it.
+- **Custody gap:** transfer or location is unknown.
+- **Evidence-only reference:** a record describes the artifact but does not establish physical custody.
+
+## 2. Eternal Soul Stone
+
+| Event | Confirmed information | Custody status | Unresolved |
+|---|---|---|---|
+| Post-Fracture construction | Built by the Quiet Assembly as a bounded diagnostic/restorative interface | Original custodianship not identified | Exact maker, location, transfer chain |
+| Astaroth's acquisition | Astaroth identifies and repurposes the Stone through records and intermediaries | Physical acquisition route and holder chain not fully documented | Who held it immediately before Astaroth; how it was moved |
+| Chapters 154–158 | Used in the First Stone Incident in a concealed chamber reached through an obsolete route tied to compromised infrastructure | Stone is present at the operation; exact custodian before/during/after each phase is not specified in the roadmap | Who physically carries it, where it is stored after the interrupted awakening, whether it is moved |
+| Chapters 189–191 | Later Akira-side evidence/disclosures concern the operation and its ritual meaning | Evidence access does not prove Stone possession | Whether the group sees the physical Stone or only records / testimony |
+
+**Hard locks**
+- Do not claim the Stone was destroyed, recovered, transferred, neutralized, or safely secured after the incident unless a later scene establishes it.
+- The failed awakening does not automatically release the Memory or True Name components.
+- Malrec's observation record is preserved outside the central ritual ledger; this does not establish custody of the physical Stone.
+- Kael is not the source of the Bound Witness's Covenant component.
+
+## 3. Moonveil Pendant
+
+| Event | Confirmed information | Custody status | Unresolved |
+|---|---|---|---|
+| Before Amaya's abduction | Amaya deliberately places an incomplete lunar phase-imprint in the siblings' old pendant | The object is associated with the siblings; exact physical holder at imprinting is not fixed | Who wears / stores it and when |
+| Chapter 001 | Restrained silver glint appears; function is not revealed to reader | Physical custody is not explicitly established by this visual alone | Exact location and holder |
+| Chapter 013 | Akira discovers a clue connected to the pendant; the drawer has been disturbed in the detailed outline | Discovery does not by itself establish a transfer or ownership change | Whether Akira takes it, leaves it, or secures it |
+| Later chapters | Pendant is not a universal key, weapon, Stone component, or remote locator | No later custody chain is locked here | Any transfer, loss, recovery, or examination must be scripted |
+
+## 4. Other relics
+Chronos Fragment, Solarius Core, Abyssal Crown, Genesis Scripture, Divine Chains, and Void Mirror remain proposed relic concepts unless their source documents promote them to canon and establish custody.
+
+## 5. Mandatory custody update
+For every artifact scene, record:
+- artifact ID and physical description;
+- confirmed holder and location;
+- previous holder / next holder;
+- transfer method and witness/evidence;
+- access versus ownership distinction;
+- condition, damage, seal, and security;
+- date / relative day and chapter-scene;
+- unresolved custody gap.
+
+No transfer is valid merely because a character refers to, studies, or recognizes an artifact.
