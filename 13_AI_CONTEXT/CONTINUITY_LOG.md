@@ -558,3 +558,13 @@
 - Akira touches the damaged surface and notices a tiny matte charcoal-dark residue on his fingertips. It briefly moves upward against gravity at home and disappears beneath intact skin without a wound.
 - Akira remains Stage 0. This is not NULL SIGHT, NULL TRACE, an Origin-path awakening, or a controlled ability.
 - The distortion's cause, impacts, residue identity, and relationship (if any) to Akira's anomaly remain OPEN.
+
+
+## 2026-12-21 — Chapter 006 production script draft
+- Created the 50-panel English-master script `09_EPISODES/chapter_006_the_invisible_world.md`.
+- Akira searches public posts about similar incidents, records approximate times and locations, and notices several posts becoming unavailable. No faction, institution, or individual is identified as responsible.
+- A generic public-safety notice describes road and utility disruptions as infrastructure failures.
+- Amaya catches Akira researching and asks him to stop. She admits only that some things exist beyond ordinary human perception; she does not explain realms, Origins, Eidolons, the pendant, or the watcher.
+- Akira hears a brief distant bell-like sound at night. No visible source is shown and no other household occupant reacts.
+- Akira sees a tall humanlike silhouette standing on a distant rooftop and facing the ordinary Moon. Identity, faction, species, motive, and connection to previous watchers remain OPEN.
+- Akira remains Stage 0. The Chapter 005 residue is not active or visible; no NULL SIGHT, NULL TRACE, or new ability is introduced.
