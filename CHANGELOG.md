@@ -493,3 +493,11 @@
 - Preserved plural realm interests, civilian agency, Amaya's independent threshold decision, and the Divine Realm's institutional fallibility.
 - Added `13_AI_CONTEXT/PHASE_10_SAGA_V_ROADMAP_QA.md`; 120 sequential chapter rows and selected canon safeguards passed.
 - Saga V remains a planning roadmap, not 120 finalized scripts; open production locks are documented.
+
+## 2026-12-21 — Saga VI initial architecture
+- Created `08_STORY_ARCS/saga_06_the_eternal_moon_detailed_architecture.md` and `08_STORY_ARCS/saga_06_the_eternal_moon_roadmap_421-560.md`.
+- Allocated Chapters 421–560 into seven 20-chapter arcs: The Archive Beyond the Court, The Custodian's Silence, The Distance Between Us, The Lunar Accord, The Stone Before the War, The Subject's Answer, and The Eternal Moon.
+- Centered Amaya's independent agency, earned sibling reunion, bounded Lunar Accord progression, and the Stone's original diagnostic/restorative purpose.
+- Preserved the Threefold Offering, Stone custody uncertainty, and the Nameless Subject's unresolved nature.
+- Added `13_AI_CONTEXT/PHASE_10_SAGA_VI_ROADMAP_QA.md`; 140 sequential chapter rows and selected canon safeguards passed.
+- Saga VI remains a planning roadmap, not 140 finalized scripts; open production locks are documented.
