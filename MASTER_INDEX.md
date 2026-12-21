@@ -136,3 +136,6 @@
 
 ## Phase 11 — Saga I production readiness
 - [Phase 11 Saga I Production Readiness Audit — Batch 1](13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_1.md)
+
+
+- [Phase 11 Saga I Production Readiness Audit — Batch 2](13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md)
