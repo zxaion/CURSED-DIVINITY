@@ -523,3 +523,13 @@
 - Reconciled Amaya's Chapter 001 visual anchor with the owner-approved silver-lavender hair, lavender-purple eyes, violet star earrings, and selected Elegant Casual Design 01 outfit.
 - Expanded the episode template with chronology, POV and knowledge boundaries, evidence provenance, panel production fields, continuity updates, and release gates.
 - Added the Phase 11 Batch 1 audit report. Publisher sign-off and panel artwork QC remain outstanding.
+
+
+## 2026-12-21 — Phase 11 Saga I production readiness, Batch 2
+- Audited the detailed Chapters 001–030 Saga I outline and the Chapters 001–060 roadmap against Phase 9 canon and the current reveal boundaries.
+- Corrected Chapter 002's unconfirmed pendant provenance; it is now described only as an old family object.
+- Removed the pendant as the source of an ancient-landscape image in Chapter 016; the visual clue is now carried by an operative insignia/record.
+- Replaced Chapter 020's active pendant response with a passive silver glint under moonlight.
+- Replaced Chapter 021's projected symbol and Chapter 022's special reflected-light viewing effect with Akira's ordinary observation, sketching, and comparison.
+- Confirmed Chapters 002–030 remain detailed outline beats and Chapters 031–060 remain roadmap beats; neither range is complete panel scripting.
+- Added `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md` and synchronized Current State, Next Tasks, and Continuity Log.
