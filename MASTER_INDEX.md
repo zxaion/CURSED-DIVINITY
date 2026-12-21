@@ -73,6 +73,10 @@
 - [Saga VI — Detailed Architecture](08_STORY_ARCS/saga_06_the_eternal_moon_detailed_architecture.md)
 - [Saga VI — Chapter Roadmap 421–560](08_STORY_ARCS/saga_06_the_eternal_moon_roadmap_421-560.md)
 
+## Saga VII — The Last Creation (561–700)
+- [Saga VII — Detailed Architecture](08_STORY_ARCS/saga_07_the_last_creation_detailed_architecture.md)
+- [Saga VII — Chapter Roadmap 561–700](08_STORY_ARCS/saga_07_the_last_creation_roadmap_561-700.md)
+
 ## Visual and AI production
 - [Art Direction](11_VISUAL_BIBLE/art_direction.md)
 - [Primary Visual Validation — Characters & Kurogane Residence](11_VISUAL_BIBLE/primary_visual_validation.md)
