@@ -65,3 +65,20 @@ Phases 1–8 are documented in their audit reports. Their remaining creator-appr
 3. Integrate the First Stone Incident's 154–158 event sequence with the 189–191 later disclosures.
 4. Place the Ash Register recurring arc against Kael's character-state and faction evidence timeline without forcing a contiguous block.
 5. Recheck repository links and Master Index entries; then build cross-saga continuity ledgers before expanding the chapter architecture.
+
+## Phase 10 — Batch 5 handoff (2026-12-21)
+Batch 5 is complete as a focused audit. See `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_5.md`.
+
+### Confirmed correction
+- Kael's planned first on-page appearance is Chapter 039, “The Silent Observer.” His Operation Glass Reliquary history remains pre-story.
+
+### Open continuity work — do not guess missing values
+1. Build the Chronology Ledger with relative day/time, parallel threads, travel duration, and elapsed time.
+2. Build the Character State Ledger with location, knowledge, injuries, recovery, power stage, fatigue, and active objective.
+3. Build the Artifact Custody Ledger, especially the Eternal Soul Stone before/during/after Chapters 154–158.
+4. Build the Mystery & Payoff Ledger, preserving the difference between author-side truth and character knowledge.
+5. Build the Realm Route Ledger using the Veil Accord's three crossing requirements and recording return routes.
+6. Keep Amaya's captivity as an ongoing parallel thread from the Chapter 019 abduction; Chapters 151–158 are a revealed/interwoven segment, not the start of her activity.
+7. Preserve Chapters 189–191 as later evidence/disclosure beats for the First Stone Incident, not the first occurrence.
+
+Do not assign exact dates, travel durations, injury recovery times, or Stone custody transfers until supported by a scripted event.
