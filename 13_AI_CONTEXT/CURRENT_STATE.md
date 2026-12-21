@@ -483,3 +483,15 @@ Last updated: 2026-12-21
 - [x] The same unidentified watcher from Chapter 002 raises a phone to scan the concealed pendant; no result, device capability, or faction is revealed.
 - Script remains DRAFT. Artwork, artwork QC, and publisher approval remain separate pending stages.
 - Next script in order: Chapter 004 — The Unusual Visitor.
+
+
+## Phase 11 — Chapter 004 production script draft
+- [x] Created `09_EPISODES/chapter_004_the_unusual_visitor.md` as a complete 50-panel English-master vertical WEBTOON script.
+- [x] Akira notices an unfamiliar shoe mark, an open cupboard, and a disturbed pendant drawer; no item is confirmed missing.
+- [x] The apartment camera has a brief corrupted interval, but it does not identify an intruder or establish the cause.
+- [x] A polite unidentified visitor asks for “Miss Amahara,” leaves a plain unmarked card, and departs without threatening or entering.
+- [x] Amaya returns and warns Akira not to disclose anything about their family.
+- [x] Akira remains Stage 0; no supernatural ability or NULL GENESIS use occurs.
+- The meaning of “Miss Amahara,” visitor identity/faction, camera gap cause, and relationship to the Chapter 002 watcher remain OPEN.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Next script in order: Chapter 005 — A Strange Incident.
