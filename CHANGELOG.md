@@ -485,3 +485,11 @@
 - Saga IV is a planning roadmap, not 100 finalized episode scripts; unresolved route, injury, custody, and synchronization details remain open until scripted.
 
 - Added `13_AI_CONTEXT/PHASE_10_SAGA_IV_ROADMAP_QA.md`: verified 100 sequential chapter rows, five 20-chapter arcs, and key realm-travel, power, Amaya-agency, and artifact-custody safeguards. Open production locks remain documented.
+
+## 2026-12-21 — Saga V initial architecture
+- Created `08_STORY_ARCS/saga_05_the_divine_war_detailed_architecture.md` and `08_STORY_ARCS/saga_05_the_divine_war_roadmap_301-420.md`.
+- Allocated Chapters 301–420 into six 20-chapter arcs: Evidence of Breach, Sixfold Dissent, The Human Witness, The Broken Compact, War of Thresholds, and The Divine Gate.
+- Built the Veil Accord crisis as a traceable chain of route compromise, oversight failures, coercive exploitation, evidence manipulation, and incompatible jurisdiction claims.
+- Preserved plural realm interests, civilian agency, Amaya's independent threshold decision, and the Divine Realm's institutional fallibility.
+- Added `13_AI_CONTEXT/PHASE_10_SAGA_V_ROADMAP_QA.md`; 120 sequential chapter rows and selected canon safeguards passed.
+- Saga V remains a planning roadmap, not 120 finalized scripts; open production locks are documented.
