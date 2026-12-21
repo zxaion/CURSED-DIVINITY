@@ -184,3 +184,11 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Review Chapter 002 script for panel rhythm, dialogue, continuity, and visual references; then record publisher feedback.
 - [ ] Continue with Chapter 003 in production order after the Chapter 002 draft review.
 - [ ] Generate panel artwork only after the script and character/environment references are ready; track artwork QC separately.
+
+
+## Phase 11 — Chapter 003 script draft completed
+- [x] Create Chapter 003 as a 50-panel English-master script: `09_EPISODES/chapter_003_breakfast_war.md`.
+- [ ] Review Chapter 003 script for panel rhythm, dialogue, continuity, and visual references; record publisher feedback.
+- [ ] Write Chapter 004 — The Unusual Visitor as the next production script.
+- [ ] Track Amaya's departure and the unidentified watcher's scan as unresolved events; do not invent scan results or appointment details.
+- [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
