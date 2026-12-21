@@ -518,3 +518,12 @@
 - Confirmed Chapter 019 as Amaya's abduction, Chapter 039 as Kael's first on-page appearance, and Chapter 053 as the first bounded NULL SIGHT manifestation after Akira remains Stage 0 through Chapter 052.
 - Recorded injury/recovery, evidence custody, faction knowledge, exact chronology, and Amaya parallel-thread synchronization gaps as OPEN pending scripts.
 - Added the Batch 4 audit report and set Chapter 002 as the next production script.
+
+
+## 2026-12-21 — Chapter 002 production script draft
+- Created the 50-panel English-master script `09_EPISODES/chapter_002_the_lazy_genius.md`.
+- Akira's school deduction is an ordinary mechanical explanation, not a supernatural perception or NULL GENESIS use.
+- Amaya calls the pendant only an old family object; exact provenance and function remain OPEN.
+- The pendant remains wrapped and in Amaya's possession in the Chapter 002 home scene; Akira does not handle or take it.
+- The unidentified observer's photograph and red circle are not known to Akira or Amaya.
+- Script remains DRAFT; no artwork or publisher approval is implied.
