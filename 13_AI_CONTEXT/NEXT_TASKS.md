@@ -138,3 +138,11 @@ All 700 main chapters now have planning-level roadmap coverage across seven saga
 2. Resolve Amaya's parallel chronology, Stone custody, evidence provenance, travel durations, injury/recovery intervals, and final power costs through explicit scenes.
 3. Start detailed production scripting in order, beginning with Saga I and the existing Chapter 001 draft, then proceed episode by episode.
 4. Keep development and movie/animation adaptation chapters separately numbered outside the 700 main chapters.
+
+
+## Phase 11 — next production tasks
+1. Continue the Saga I production-readiness audit across Chapters 002–060, checking each existing script/outline against canon, chronology, character knowledge, visual references, and the 40–60 panel target.
+2. Complete Chapter 001 chronology and opening character-state ledger entries without inventing a calendar date or district.
+3. Resolve high-severity continuity findings before locking scripts.
+4. Begin detailed episode scripting in chapter order after the audit establishes the correct source material.
+5. Generate and QC Chapter 001 artwork panel-by-panel only after script and reference readiness; do not equate prompts with finished art.
