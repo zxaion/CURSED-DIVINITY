@@ -464,3 +464,12 @@ Last updated: 2026-12-21
 - [x] Recorded unresolved dates, travel durations, injury selections, recovery intervals, evidence custody, and Amaya parallel chronology as OPEN rather than inventing values.
 - Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - Next production item: write Chapter 002 as a complete English-master script, 40–60 panels.
+
+
+## Phase 11 — Chapter 002 production script draft
+- [x] Created `09_EPISODES/chapter_002_the_lazy_genius.md` as a complete 50-panel English-master vertical WEBTOON script.
+- [x] Kept the Chapter 002 pendant provenance limited to Amaya's statement that it is an old family object; no maker, date, function, or supernatural response is revealed.
+- [x] Kept the school incident ordinary and mechanically explainable; Akira uses observation and reasoning, not NULL GENESIS or supernatural perception.
+- [x] Preserved the final surveillance hook: an unidentified observer marks Amaya in a photograph without revealing identity or faction.
+- Script status remains DRAFT. Artwork, artwork QC, and publisher approval have not been completed.
+- Next script in order: Chapter 003.
