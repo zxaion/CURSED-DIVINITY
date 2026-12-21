@@ -500,3 +500,13 @@
 - Preserved the rule that the Moonveil Pendant does not speak, replay memories, project symbols, provide coordinates, or reliably respond to Akira.
 - Confirmed the 40–60 panel requirement applies to episode scripts; Chapters 002–060 are not yet complete scripts or finished artwork.
 - Added the Phase 11 Batch 2 audit report. Scene-level chronology, character knowledge, injury/recovery, and clue-custody locks remain active.
+
+
+## 2026-12-21 — Phase 11 Batch 3: Saga I Chapters 031–060 detailed outline
+- Expanded the Hidden World block into 30 chapter-level outlines with purpose, conflict, character development, key scenes, and cliffhanger.
+- Preserved Akira's no-path/Stage 0 status through Chapter 052 and bounded NULL SIGHT onset at Chapter 053; it identifies one active relation but does not cancel it.
+- Defined a supervised investigation/containment mission at Chapters 048–055. The local curse relay is encounter-specific and not a universal weakness of cursed entities.
+- Introduced Kael at Chapter 039 and maintained his independent evidence-protection agenda; his full history and Covenant clauses remain concealed from the audience at this stage.
+- Introduced Reina, Lucien, Miko, and Seraphine through separate story functions and preserved their knowledge limits.
+- Chapter 060 transitions to Arcane Academy without implying that Saga I ends before Chapter 060.
+- Exact calendar dates, travel durations, recovery intervals, and Amaya-thread synchronization remain OPEN until scripts establish them.
