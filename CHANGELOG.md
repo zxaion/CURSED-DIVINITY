@@ -610,3 +610,14 @@
 - The final seam briefly resembles the pendant's engraved symbol, without proving pendant causation.
 - Akira remains Stage 0. Script remains DRAFT; artwork and approval are separate.
 - Updated Master Index and production handoff documents.
+
+
+## 2026-12-21 — Chapter 008 English-master production script draft
+- Added `09_EPISODES/chapter_008_someone_is_watching.md` as a 50-panel vertical WEBTOON script.
+- Akira compares earlier sightings and notices the unidentified figure has appeared near Amaya, then follows it after school using ordinary reflections.
+- The figure appears to anticipate Akira's route and disappears from an alley ending at a continuous locked wall; no mechanism is shown.
+- Akira feels a brief unexplained chill and hears his name spoken from behind while no one is visible.
+- Amaya warns him to stop following strangers without identifying the watcher.
+- Final panel shows one eye with a brief unnatural red pupil contraction; no full face reveal.
+- Akira remains Stage 0. Script remains DRAFT; artwork and approval are separate.
+- Updated Master Index and production handoff documents.
