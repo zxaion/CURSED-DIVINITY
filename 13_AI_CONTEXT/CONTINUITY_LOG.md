@@ -547,3 +547,14 @@
 - The visitor leaves a plain unmarked card. Amaya handles it with a tissue and stores it in an envelope; card origin and function remain OPEN.
 - Amaya returns unharmed and warns Akira not to disclose anything about their family. Akira learns only that the visitor's request matters to her; he does not learn the hidden-world explanation.
 - Akira remains Stage 0 and uses ordinary observation only; no supernatural ability or NULL GENESIS activation.
+
+
+## 2026-12-21 — Chapter 005 production script draft
+- Created the 50-panel English-master script `09_EPISODES/chapter_005_a_strange_incident.md`.
+- Akira sees a localized air distortion around an ordinary pedestrian at a crossing. Other civilians do not visibly react to the distortion.
+- An unexplained impact knocks the pedestrian off balance. Akira pulls them clear before a second impact cracks the empty pavement.
+- Bystanders speculate about a vehicle, falling object, or infrastructure fault. None is confirmed.
+- A bystander's phone recording shows ordinary traffic and pedestrians but not the cause of the incident.
+- Akira touches the damaged surface and notices a tiny matte charcoal-dark residue on his fingertips. It briefly moves upward against gravity at home and disappears beneath intact skin without a wound.
+- Akira remains Stage 0. This is not NULL SIGHT, NULL TRACE, an Origin-path awakening, or a controlled ability.
+- The distortion's cause, impacts, residue identity, and relationship (if any) to Akira's anomaly remain OPEN.
