@@ -533,3 +533,12 @@
 - Replaced Chapter 021's projected symbol and Chapter 022's special reflected-light viewing effect with Akira's ordinary observation, sketching, and comparison.
 - Confirmed Chapters 002–030 remain detailed outline beats and Chapters 031–060 remain roadmap beats; neither range is complete panel scripting.
 - Added `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md` and synchronized Current State, Next Tasks, and Continuity Log.
+
+
+## 2026-12-21 — Phase 11 Saga I production readiness, Batch 3
+- Created `08_STORY_ARCS/saga_01_the_hidden_world_detailed_outline_031-060.md`, expanding all 30 chapters into purpose, conflict, character development, key scenes, and cliffhanger.
+- Introduced the Eclipse Order, six Eidolon paths, candidate evaluation, physical training, and supporting cast through distinct scene functions.
+- Preserved Kael's Chapter 039 debut and independent objective without prematurely exposing his full Shadow Guild history or Forced Soul Covenant.
+- Defined the first supervised field mission across Chapters 048–055 and kept its resolution dependent on teamwork and evidence.
+- Locked Akira at Stage 0 through Chapter 052; Chapter 053 introduces only bounded NULL SIGHT perception of one trigger-anchor-effect relation, with no cancellation.
+- Established Chapter 060 as the Saga I handoff to Arcane Academy; scripts, artwork, and publisher approval remain outstanding.
