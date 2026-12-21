@@ -32,13 +32,14 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 
 **Resolved author-side progression:** Lunar Echo → Moonlit Perception → Anchor Thread → Counterphase → Lunar Accord. The stages, costs, failure states, counterplay, and Amaya's independent captivity arc are defined in `04_CHARACTERS/amaya_lunar_authority_progression.md`. The First Stone Incident demonstrates an early Counterphase use; it does not establish full mastery.
 
-## Eternal Soul Stone
-- True original purpose?
-- What is the Stone's original history and what later records or factions distorted it?
-- What are the exact offering categories and recovery rules for ordinary activations?
-- What lasting soul-force strain can repeated ordinary activations cause, and can that strain be fully recovered?
-- What are the exact long-term consequences of an interrupted awakening at each ritual state?
-- Which consequences persist after a failed awakening beyond the offering-specific rules in the Ledger Release ledger?
+## Eternal Soul Stone — remaining open questions
+**Resolved canon:** The Stone was built by the Quiet Assembly after the Celestial Fracture as a bounded diagnostic/restorative interface. Astaroth later repurposed its three registers into the Threefold Offering. Ordinary Nullification, Unmaking, and Reconstitution each require one specific authentic offering appropriate to the expression; the Nameless Subject awakening requires Memory + True Name + Soul Covenant. Offering categories, Ledger Release limits, and the distinction between ordinary activation and awakening are documented in `07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md` and `07_ARTIFACTS/eternal_soul_stone_architecture.md`.
+
+Still open:
+- Individual identities and realm affiliations of the Quiet Assembly, the Stone's exact construction location, and the complete surviving archive trail.
+- Exact numerical endurance limits and long-term cumulative strain from repeated ordinary activations.
+- Full consequences of interruption at each awakening state beyond the established offering-specific rules.
+- Whether a successful Ledger Release can ever be demonstrated, and what additional conditions it would require.
 
 ## World and factions
 - What were the individual names and political compromises of the six original Veil Accord signatories?
@@ -82,7 +83,8 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - **CONFIRMED (2026-12-20):** Amaya's role is The Lunar Anchor. Her Lunar Authority can stabilize and influence the threshold associated with the Eternal Soul Stone and the Nameless Subject's awakening.
 - **CONFIRMED:** She can also constrain, disrupt, or alter the awakening conditions; Astaroth needs her capability but cannot fully control her power or choices.
 - **CONFIRMED boundary:** Amaya is not merely ritual fuel and is not established as a mandatory offering for every Stone activation.
-- **Still OPEN:** exact mechanism, range, duration, costs, counters, failure states, awakening stages, and alternative stabilization methods. Her ability does not imply unrestricted control over the Subject.
+- **Resolved author-side canon:** her five-stage progression, operating law, costs, failure states, and counterplay are defined in `04_CHARACTERS/amaya_lunar_authority_progression.md`. The First Stone Incident demonstrates an early Counterphase expression with a defined cost.
+- **Still OPEN:** exact maximum sustainable range and duration at the upper end of Lunar Accord, treatment or accommodation of a permanent Lunar Scar, alternative stabilization methods, and Amaya's final fate/retained authority. Her ability does not imply unrestricted control over the Subject.
 
 
 ## Creator decision D-14 — Threefold Offering for the awakening ritual
@@ -90,7 +92,8 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - **CONFIRMED (2026-12-20):** The ritual to awaken The Nameless Subject requires all three offerings together: **Memory + True Name + Soul Covenant**.
 - These are cumulative mandatory components of that specific awakening ritual, not mutually exclusive alternatives.
 - **Scope boundary:** this decision does not make all three offerings mandatory for every ordinary use of the Eternal Soul Stone. Requirements for other uses remain OPEN.
-- **Still OPEN:** who provides each component, consent/validity rules, exact metaphysical transaction, persistence or consumption, interruption, costs, and consequences.
+- **Resolved author-side canon:** the Stone validates Memory, True Name, and Soul Covenant through distinct registers; the components can be distributed among participants; coercion can produce a registered but unstable component; Resistance can disrupt Covenant support; and Amaya can alter threshold alignment without replacing an offering. The First Stone Incident demonstrates a failed Threshold Opening.
+- **Still OPEN:** final consequences of a complete successful awakening, the Subject's response, and unobserved outcomes beyond the demonstrated interrupted attempt.
 
 
 ## Creator decision D-15 — Offering components may come from different participants
@@ -99,15 +102,16 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - The three components may come from one participant or be distributed among multiple participants.
 - **Invariant:** all three components remain mandatory for the Nameless Subject's awakening ritual. Distributing them among participants does not substitute for or reduce any component.
 - No fixed participant count or mandatory allocation pattern is established.
-- **Still OPEN:** how the Stone validates each component, consent requirements, exact consequences, whether coercion can produce a valid offering, and what happens if a participant withdraws or the ritual is interrupted.
+- **Resolved author-side canon:** the Stone's Recognition function tests genuine metaphysical connection, not a participant's claim alone. Coercion may produce a recognized but unstable component; recognition does not guarantee stable operation or obedience. Interruption and withdrawal outcomes remain bounded by the operating architecture and the specific state reached.
+- **Still OPEN:** the full range of participant withdrawal outcomes in ritual states not yet demonstrated.
 
 
 ## Creator decision D-16 — Astaroth can force offerings
 
 - **CONFIRMED (2026-12-20):** Astaroth can force other people to provide offerings for the Eternal Soul Stone; offerings do not have to be voluntary.
 - This applies within the existing offering framework. For the Nameless Subject's awakening, all three components remain mandatory: Memory + True Name + Soul Covenant. Under D-15, they may be supplied by one participant or distributed among several.
-- **Still OPEN:** exact Stone validation of coerced components; whether all three components can be forced by the same means; how resistance affects a forced Soul Covenant; and what interruption or failed binding causes.
-- Do not treat coercion as proof that every forced component automatically succeeds. Preserve these validation mechanics as unresolved.
+- **Resolved author-side canon:** coercion can supply an offering attempt, but it does not guarantee clean validation, stable operation, or obedience. A forced Soul Covenant can be registered yet remain vulnerable to internal Resistance. The Stone's Recognition, Translation, and Regulation functions constrain the result.
+- **Still OPEN:** whether every component can be forced through the same method and the exact outcomes of unobserved coercion configurations.
 
 
 ## Creator decision D-17 — A forced Soul Covenant can be resisted
@@ -115,7 +119,8 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - **CONFIRMED (2026-12-20):** A person subjected to a forced Soul Covenant can resist it from within after it has been bound.
 - A forced covenant does not guarantee total obedience or erase the participant's agency.
 - **Not confirmed:** that resistance automatically breaks the covenant, prevents every effect, or guarantees escape.
-- **Still OPEN:** resistance triggers, methods, strength, duration, costs, possible outcomes (weaken/delay/redirect/sever), detectability, and countermeasures by Astaroth or the Stone.
+- **Resolved author-side canon:** the three-stage Soul Rebellion model and its triggers, effects, costs, detectability, and limitations are recorded in the Phase 9 operating architecture and Kael's character application. Resistance is not automatic severance; Sovereignty protects volitional autonomy while non-volitional clauses and traceability may remain.
+- **Still OPEN:** a separate permanent Covenant-severance mechanism and its conditions.
 
 
 ## Creator decision D-18 — Soul Rebellion concept
@@ -123,8 +128,8 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - **CONCEPT CONFIRMED (2026-12-20):** the internal resistance against a forced Soul Covenant is named **Soul Rebellion**.
 - It is a potential manifestation of a person's will and soul resisting a supernatural bond imposed against them.
 - **Boundary:** it is not a universal cancellation ability and does not automatically break the Covenant or erase all its effects.
-- **Still OPEN:** origin, trigger, progression, costs, duration, possible effects, eligibility, detection, and countermeasures.
-- Proposed progression and costs in the Eternal Soul Stone specification are development options only, not canon.
+- **Resolved author-side canon:** Soul Rebellion is a bounded response to a forced Soul Covenant, with the stages Resistance → Reversal → Sovereignty. Its detailed progression, costs, counters, and residual effects are documented in the current Stone architecture and character case study. It is not a universal cancellation ability.
+- **Still OPEN:** whether any separate severance mechanism can permanently remove a Covenant.
 
 
 ## Creator decision D-19 — Soul Rebellion stages
@@ -134,10 +139,10 @@ Do not invent definitive answers outside the delegated creative authority. Unres
 - **Reversal:** ability to disrupt or turn back a limited part of the Covenant's influence.
 - **Sovereignty:** the Covenant can no longer directly govern the person's will. This means autonomy of will, **not automatic severance or erasure of the Covenant**; residual effects/consequences may remain.
 - The stages are conceptual, not guaranteed progression or universal power levels.
-- **Still OPEN:** triggers, eligibility, progression conditions, exact effects, costs, duration, residual bond effects, detection, counters, and any separate severance condition.
+- **Resolved author-side canon:** the stages are not guaranteed power levels; Resistance disrupts one direct command briefly, Reversal contests one understood clause at a significant cost, and Sovereignty prevents the Covenant from governing voluntary decisions while leaving possible non-volitional effects and traceability. Permanent severance remains a separate unresolved mechanism.
 
 
-## D-20 — Soul Rebellion mechanics and costs (design direction set)
+## D-20 — Soul Rebellion mechanics and costs (CANON under delegated authority, 2026-12-21)
 - **Trigger:** a person under a forced Soul Covenant consciously asserts a choice that contradicts its imposed will. A personal conviction, promise, relationship, or remembered truth may serve as an inner anchor; no one anchor is mandatory.
 - **Resistance:** interrupts/falters one direct command briefly. Cost: soul-force fatigue and temporary instability in the person's abilities. Reactive and momentary.
 - **Reversal:** after understanding one specific Covenant clause, the person can disrupt/turn back one identified command or influence for a short interval, once per focused confrontation. Cost: substantial soul-force expenditure, temporary suppression of one personal ability, and a detectable Rebellion Scar. It cannot rewrite the Covenant, control Astaroth, or redirect the bond onto another person.
