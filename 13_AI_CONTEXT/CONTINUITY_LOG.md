@@ -475,3 +475,9 @@
 - Preserved the Stone's bounded role, Threefold Offering, Amaya's non-mandatory-offering status, and the Nameless Subject's unresolved nature.
 - Added focused Saga VII roadmap QA; chapter numbering and selected canon safeguards passed.
 - Initial planning-level roadmaps now cover Chapters 001–700 across all seven sagas. Detailed scripts, panel production, and final outcome verification remain future work.
+
+## 2026-12-21 — Cross-saga 700-chapter architecture QA
+- Verified the initial 001–200 roadmap and Saga IV–VII roadmaps cover exactly 700 sequential main chapters.
+- Checked macro progression and dependencies for SOLARIUS, TSUKUYOMI, Lunar Accord, GENESIS NULL, Eternal Soul Stone, Threefold Offering, and the Nameless Subject.
+- Verified the saga handoffs at Chapters 200, 300, 420, 560, and 700 at planning level.
+- Added the cross-saga QA report and retained unresolved production risks as OPEN.
