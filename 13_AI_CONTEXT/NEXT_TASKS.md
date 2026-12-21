@@ -172,8 +172,15 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
 - [x] Complete focused continuity audit across Saga I Chapters 001–060.
 - [x] Correct the Chapter 021 pendant-projection contradiction; the operative insignia/incident-record evidence chain is now explicit.
 - [x] Preserve OPEN status for unsupported dates, travel durations, injury selections, recovery intervals, evidence custody details, and Amaya's parallel chronology.
-- [ ] Write Chapter 002 as the next complete English-master episode script (40–60 panels), using the corrected Chapter 002 outline and current canon.
+- [x] Write Chapter 002 as the next complete English-master episode script (50 panels): `09_EPISODES/chapter_002_the_lazy_genius.md`.
 - [ ] Continue scripting in chapter order; update character-state, chronology, and evidence ledgers only when scripts establish concrete events.
 - [ ] Keep prompts, generated panels, artwork QC, and publisher approval as distinct production states.
 
 Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
+
+
+## Phase 11 — Chapter 002 script draft completed
+- [x] Create Chapter 002 as a 50-panel English-master script, preserving current canon and reader-knowledge limits.
+- [ ] Review Chapter 002 script for panel rhythm, dialogue, continuity, and visual references; then record publisher feedback.
+- [ ] Continue with Chapter 003 in production order after the Chapter 002 draft review.
+- [ ] Generate panel artwork only after the script and character/environment references are ready; track artwork QC separately.
