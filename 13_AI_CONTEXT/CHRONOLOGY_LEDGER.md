@@ -21,7 +21,7 @@
 | C-04 | Sixfold Compact / Veil Accord established | Post-Fracture | OPEN |
 | C-05 | Akira and Amaya grow up in the Human Realm | Before main story | OPEN |
 | C-06 | Amaya places incomplete phase-imprint in Moonveil Pendant | Before her abduction | OPEN |
-| C-07 | Amaya abducted by forces serving Astaroth | Before / at opening of main story; Chapter 019 is the roadmap's on-page abduction chapter | Exact relation between opening scenes and abduction needs script-level lock |
+| C-07 | Amaya abducted by forces serving Astaroth | On-page event in Chapter 019, after the Chapter 001 opening | Exact day/time and elapsed time from Chapter 001 remain OPEN |
 | C-08 | Chapter 001 ordinary-life opening | Main-series opening | Day/time OPEN |
 | C-09 | Chapter 019 abduction | Saga I | Day/time OPEN |
 | C-10 | Chapter 039 Kael's planned on-page debut | Saga I | Day/time OPEN |
