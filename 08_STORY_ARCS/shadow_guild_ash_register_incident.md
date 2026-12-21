@@ -1,7 +1,7 @@
 # THE ASH REGISTER INCIDENT — SHADOW GUILD STORY ARC
 
 **Status:** CANON STORY-ARC BLUEPRINT  
-**Placement:** Interwoven recurring arc; exact saga and chapter placement remain unassigned until the seven-saga boundary map is approved.  
+**Placement:** Interwoven recurring sub-arc seeded by Kael's on-page introduction in Chapter 039 (Saga I). Operation Glass Reliquary itself is pre-story backstory. The inquiry and its consequences recur across the early series; the major investigation/payoff chapter range remains OPEN pending detailed integration into the 700-chapter roadmap.  
 **Primary continuity sources:** `06_FACTIONS/shadow_guild.md`, `06_FACTIONS/shadow_guild_character_dossier.md`, and `04_CHARACTERS/kael_veyron_soul_rebellion_arc.md`.
 
 ## 1. Dramatic premise
@@ -161,7 +161,7 @@ Remain active absences in the narrative. Their prior choices affect the investig
 
 ## 8. Continuity and production rules
 
-1. Do not assign chapter numbers or saga placement until the seven-saga architecture and existing roadmap are reconciled.
+1. The seven-saga architecture and 001–200 boundaries are now reconciled. Do not invent a contiguous chapter block for this recurring arc; assign later beats only when they fit the character-state, evidence, and faction chronology ledgers.
 2. Do not turn the Shadow Guild into a centralized army or a uniformly villainous faction.
 3. Do not give the Guild a universal tracking, anti-Covenant, anti-Eidolon, or anti-artifact ability.
 4. Keep the Ash Register fragmented: identity key, event evidence, and location references remain separated.
@@ -181,4 +181,4 @@ The arc is successful when:
 - Kael retains agency over the identity key;
 - Astaroth's network remains dangerous without becoming omnipotent;
 - the two missing operatives remain unresolved;
-- the arc creates future story hooks without assigning unapproved chapter ranges or changing the Seven Sagas structure.
+- the arc creates future story hooks without forcing the recurring sub-arc into an artificial contiguous block or changing the Seven Sagas structure.
