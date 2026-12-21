@@ -422,7 +422,7 @@
 - Akira nearly lashes out at an innocent person who cannot help him, then catches himself.
 - He returns home and packs essentials, including Amaya's clue.
 
-**Cliffhanger:** The clue projects a faint symbol onto a wall. The symbol matches a mark seen on the intruders.
+**Cliffhanger:** Akira compares the sketch he made from the operative insignia and the surviving incident record. The same incomplete mark appears in both sources. The pendant does not project or reveal the symbol; the lead comes from Akira's ordinary observation and recorded evidence.
 
 ## CHAPTER 022 — THE UNKNOWN SYMBOL
 
