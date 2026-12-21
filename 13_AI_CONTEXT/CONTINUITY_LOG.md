@@ -536,3 +536,14 @@
 - Amaya leaves for an appointment whose purpose and destination remain OPEN.
 - The same unidentified watcher from Chapter 002 attempts an unexplained phone scan of the pendant concealed beneath Amaya's clothing. No successful readout or result is shown; Akira and Amaya remain unaware.
 - Pendant provenance, function, attachment method, watcher identity/faction, and scan capability remain OPEN.
+
+
+## 2026-12-21 — Chapter 004 production script draft
+- Created the 50-panel English-master script `09_EPISODES/chapter_004_the_unusual_visitor.md`.
+- Akira finds a mismatched shoe mark, an ajar cupboard, and a disturbed wrapping in the drawer associated with Amaya's old family pendant. The pendant remains wrapped, inactive, and in Amaya's custody; no item is confirmed missing.
+- The apartment camera contains a short corrupted interval with no identifiable image, voice, or silhouette. Its cause and timing remain OPEN.
+- The visitor uses the address “Miss Amahara.” It is an episode-level clue, not confirmation of a legal name, alias, lineage, or faction.
+- Visitor identity, faction, species, motive, method of locating the apartment, and connection (if any) to the Chapter 002 watcher remain OPEN.
+- The visitor leaves a plain unmarked card. Amaya handles it with a tissue and stores it in an envelope; card origin and function remain OPEN.
+- Amaya returns unharmed and warns Akira not to disclose anything about their family. Akira learns only that the visitor's request matters to her; he does not learn the hidden-world explanation.
+- Akira remains Stage 0 and uses ordinary observation only; no supernatural ability or NULL GENESIS activation.
