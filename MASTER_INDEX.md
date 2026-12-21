@@ -61,6 +61,7 @@
 - [Episode Script Template](09_EPISODES/episode_template.md)
 - [Chapter 001 — An Ordinary Day (50-panel production draft)](09_EPISODES/chapter_001_an_ordinary_day.md)
 - [Chapter 002 — The Lazy Genius (50-panel production draft)](09_EPISODES/chapter_002_the_lazy_genius.md)
+- [Chapter 003 — Breakfast War (50-panel production draft)](09_EPISODES/chapter_003_breakfast_war.md)
 
 ## Saga IV — Abyssal Descent (201–300)
 - [Saga IV — Detailed Architecture](08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md)
