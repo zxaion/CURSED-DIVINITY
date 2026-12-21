@@ -119,6 +119,18 @@ Detailed chapter beats and continuity controls: [Saga VI Detailed Architecture](
 **Requirements:** resolve the First Creator mystery through earlier evidence; keep NULL GENESIS bounded with cost, failure, and counterplay; make the Seven Origins matter as principles rather than a checklist; connect Astaroth's endgame to his history and choices; give Akira and Amaya distinct consequential decisions.
 **Exit condition:** the central conflict and sibling/emotional arc reach a lasting bittersweet resolution. Exact fates and final mechanics must be earned by prior setup, not preselected here.
 
+### VII — The Last Creation (561–700) — arc map
+
+- 561–580: The First Creator's Trail
+- 581–600: The Law Beneath Creation
+- 601–620: Astaroth's Last Covenant
+- 621–640: Seven Origins, One Choice
+- 641–660: Genesis Null
+- 661–680: The Last Creation
+- 681–700: The Morning After
+
+Detailed chapter beats and continuity controls: [Saga VII Detailed Architecture](saga_07_the_last_creation_detailed_architecture.md) and [Saga VII Chapter Roadmap 561–700](saga_07_the_last_creation_roadmap_561-700.md).
+
 ## 5. Long-form pacing and continuity controls
 
 - Each saga is divided into multiple arcs; each arc has an objective, opposition, escalation, turning point, climax, aftermath, and carry-forward consequence.
