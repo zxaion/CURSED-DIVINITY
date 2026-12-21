@@ -535,3 +535,18 @@ Last updated: 2026-12-21
 - Observer identity, faction, recipient, pendant provenance/function, and the cause of the event remain OPEN.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Next script in order: Chapter 008 — Someone Is Watching.
+
+
+## Phase 11 — Chapter 008 production script draft
+- [x] Created `09_EPISODES/chapter_008_someone_is_watching.md` as a complete 50-panel English-master vertical WEBTOON script.
+- [x] Akira reviews earlier sightings and forms a tentative pattern: the unidentified figure has appeared near Amaya.
+- [x] After school, Akira follows the figure at a distance and uses ordinary storefront and vehicle-window reflections.
+- [x] The figure appears to anticipate Akira's route choices; the mechanism remains unexplained.
+- [x] The figure disappears from view in a narrow alley ending at a continuous locked wall and gate.
+- [x] Akira experiences a brief unexplained cold sensation and hears his name spoken from behind while no one is visible.
+- [x] Akira tells Amaya what happened; she warns him to stop following strangers without identifying the watcher.
+- [x] Final panel reveals only one eye with a brief unnatural red pupil contraction; no full face reveal.
+- Akira remains Stage 0; no NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, or combat ability.
+- Watcher identity, faction, species, motive, disappearance mechanism, and connection to earlier sightings remain OPEN.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Next script in order: Chapter 009 — The Red-Eyed Stranger.
