@@ -90,6 +90,6 @@ Initial architecture and 100-chapter roadmap are drafted:
 - `08_STORY_ARCS/saga_04_abyssal_descent_roadmap_201-300.md`
 
 Next:
-1. Run focused continuity QA on all 100 Saga IV beats against the six-realm rules, Veil Accord travel requirements, character power costs, Amaya's parallel captivity thread, and artifact custody.
-2. Resolve any roadmap-level contradictions and synchronize the relevant ledgers without treating planned beats as completed events.
-3. After Saga IV QA, build Saga V — The Divine War (301–420) arc architecture, including a traceable Veil Accord crisis and faction-specific motivations.
+1. [x] Run focused continuity QA on all 100 Saga IV beats; see `13_AI_CONTEXT/PHASE_10_SAGA_IV_ROADMAP_QA.md`.
+2. [ ] During detailed scripting, resolve the open route, injury, evidence-custody, Amaya synchronization, and Chapter 300 state fields; do not treat planned beats as completed events.
+3. [ ] Build Saga V — The Divine War (301–420) arc architecture, including a traceable Veil Accord crisis and faction-specific motivations.
