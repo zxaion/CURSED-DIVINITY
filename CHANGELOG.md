@@ -568,3 +568,14 @@
 - Amaya leaves for an unexplained appointment. The same unidentified watcher from Chapter 002 raises a phone to scan the concealed pendant; the scan result and device capability remain unknown.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Updated the Master Index and production handoff documents.
+
+
+## 2026-12-21 — Chapter 004 English-master production script draft
+- Added `09_EPISODES/chapter_004_the_unusual_visitor.md` as a 50-panel vertical WEBTOON script.
+- Akira notices an unfamiliar shoe mark, an open cupboard, and a disturbed pendant drawer; no object is confirmed missing.
+- A short corrupted interval appears in the ordinary apartment security-camera timeline, without identifying an intruder or cause.
+- An unidentified formally dressed visitor politely asks for “Miss Amahara,” leaves a plain unmarked card, and departs without threat or forced entry.
+- Amaya returns and tells Akira not to reveal anything about their family if questioned.
+- Kept Akira at Stage 0 and introduced no supernatural ability or confirmed faction.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Updated the Master Index and production handoff documents.
