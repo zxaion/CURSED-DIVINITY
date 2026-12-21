@@ -466,3 +466,10 @@
 - Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_5.md`.
 - Kept unknown dates, travel durations, recovery intervals, and Stone custody transfers explicitly OPEN rather than inventing continuity facts.
 - Next: build Chronology, Character State, Artifact Custody, Mystery & Payoff, and Realm Route ledgers.
+
+
+## 2026-12-21 — Phase 10 continuity ledgers initialized
+- Created Chronology, Character State, Artifact Custody, Mystery & Payoff, and Realm Route ledgers under `13_AI_CONTEXT/`.
+- Seeded each ledger only with established source facts and marked missing dates, durations, route details, and custody intervals OPEN.
+- Corrected an additional contradiction: Amaya is with Akira at the Chapter 001 opening and is abducted on-page in Chapter 019; updated Character Status and the new Chronology and Character State ledgers.
+- Added finding F10-18 to the Phase 10 Batch 5 audit report.
