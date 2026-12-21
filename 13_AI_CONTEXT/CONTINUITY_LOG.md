@@ -580,3 +580,16 @@
 - Amaya touches the pendant she carries. The pendant remains a static, inactive physical object; it does not glow, speak, project, or independently activate. Amaya whispers a name indistinctly; the name is not revealed.
 - A distant unidentified observer says, “The lunar seal has reacted.” Identity, faction, recipient, and connection to earlier watchers remain OPEN.
 - The final sky seam briefly resembles the pendant's engraved symbol. This is visual resemblance only and does not establish that the pendant caused or projected the event.
+
+
+## 2026-12-21 — Chapter 008 production script draft
+- Created the 50-panel English-master script `09_EPISODES/chapter_008_someone_is_watching.md`.
+- Akira's notebook compares earlier sightings and suggests the unidentified figure has appeared near Amaya. This remains Akira's hypothesis, not proof of motive or surveillance.
+- Akira follows the figure after school at a distance, using ordinary shop-window and vehicle-window reflections. No supernatural reflection effect is used.
+- The figure appears to anticipate Akira's route choices. The mechanism is not shown or explained; do not infer teleportation.
+- The figure disappears from view in a narrow alley ending at a continuous locked wall and gate. Akira finds no visible exit.
+- A brief unexplained cold sensation passes through the alley. Akira hears his name, “Akira,” spoken from behind while no speaker is visible.
+- Akira reports the encounter to Amaya. She warns him to stop following strangers but does not identify the watcher or explain its behavior.
+- Final panel reveals only one eye with a brief unnatural red pupil contraction. No full face, species, faction, or identity is revealed.
+- Akira remains Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS activation, Eidolon path, transformation, or combat ability.
+- Watcher identity, motive, capabilities, disappearance mechanism, and connections to Chapters 002, 006, and 007 remain OPEN.
