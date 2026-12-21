@@ -60,8 +60,8 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
-1. Continue the repository continuity audit, preserving historical audit reports as dated snapshots.
-2. Complete line-by-line review of remaining episode, faction, artifact, and historical planning documents.
-3. Audit relative chronology, character knowledge, realm travel, recovery time, and artifact custody across the current 001–200 roadmap.
-4. Recheck repository links and Master Index entries after remaining corrections.
-5. Once continuity QA is clean, build the saga/arc dependency, character-state, mystery/payoff, chronology, and artifact-custody ledgers, then expand the 700-chapter architecture in structured batches.
+1. Continue line-by-line review of remaining episode, faction, artifact, and historical planning documents.
+2. Audit relative chronology, character knowledge, realm travel, recovery time, and artifact custody across Chapters 001–200.
+3. Integrate the First Stone Incident's 154–158 event sequence with the 189–191 later disclosures.
+4. Place the Ash Register recurring arc against Kael's character-state and faction evidence timeline without forcing a contiguous block.
+5. Recheck repository links and Master Index entries; then build cross-saga continuity ledgers before expanding the chapter architecture.
