@@ -139,3 +139,5 @@
 
 
 - [Phase 11 Saga I Production Readiness Audit — Batch 2](13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md)
+
+- [Saga I — The Hidden World: Detailed Chapters 031–060](08_STORY_ARCS/saga_01_the_hidden_world_detailed_outline_031-060.md)
