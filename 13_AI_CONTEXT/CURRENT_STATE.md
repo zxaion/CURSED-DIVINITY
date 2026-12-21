@@ -387,3 +387,11 @@ Last updated: 2026-12-21
 - [x] Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_5.md`.
 - [ ] Build the Chronology, Character State, Artifact Custody, Mystery & Payoff, and Realm Route ledgers. Exact dates, durations, and unresolved custody intervals remain OPEN rather than invented.
 - [ ] Continue the full repository audit and chapter-level verification; Batch 5 is a focused audit, not full repository certification.
+
+
+## Saga IV architecture — initial chapter roadmap completed (2026-12-21)
+- [x] Created `08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md`.
+- [x] Created `08_STORY_ARCS/saga_04_abyssal_descent_roadmap_201-300.md` with 100 sequential chapter beats in five 20-chapter arcs.
+- [x] Integrated the arc structure into the Saga Overview, Seven Sagas map, 700-Chapter Master Architecture, and Master Index.
+- [ ] Perform focused continuity QA of Saga IV beats against Abyss ecology, Veil Accord travel, NULL GENESIS, SOLARIUS, TSUKUYOMI, Amaya's parallel thread, and the Astaroth/Stone canon.
+- [ ] Lock Saga IV's final route, exact injuries, evidence custody, and Amaya synchronization only when detailed scripts establish them.
