@@ -27,6 +27,10 @@ Saga V — The Divine War (301–420) is structured into six arcs: Evidence of B
 
 Saga VI — The Eternal Moon (421–560) is structured into seven arcs: The Archive Beyond the Court (421–440), The Custodian's Silence (441–460), The Distance Between Us (461–480), The Lunar Accord (481–500), The Stone Before the War (501–520), The Subject's Answer (521–540), and The Eternal Moon (541–560). See [Saga VI Detailed Architecture](saga_06_the_eternal_moon_detailed_architecture.md) and [Saga VI Chapter Roadmap 421–560](saga_06_the_eternal_moon_roadmap_421-560.md).
 
+## Saga VII detailed development
+
+Saga VII — The Last Creation (561–700) is structured into seven arcs: The First Creator's Trail (561–580), The Law Beneath Creation (581–600), Astaroth's Last Covenant (601–620), Seven Origins, One Choice (621–640), Genesis Null (641–660), The Last Creation (661–680), and The Morning After (681–700). See [Saga VII Detailed Architecture](saga_07_the_last_creation_detailed_architecture.md) and [Saga VII Chapter Roadmap 561–700](saga_07_the_last_creation_roadmap_561-700.md).
+
 ## Counting and adaptation rule
 
 Only the numbered main narrative Chapters 001–700 count toward the 700-chapter target. Development chapters, bonus stories, side stories, movie/animation adaptation chapters, and promotional specials are separately identified and do not increase the main count. Adaptation-only material cannot silently override main canon.
