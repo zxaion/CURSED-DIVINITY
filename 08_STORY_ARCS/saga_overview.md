@@ -19,6 +19,10 @@ The seven sagas form one continuous main narrative. The first 200 chapters are a
 
 Saga IV — Abyssal Descent (201–300) is structured into five arcs: The Threshold Below (201–220), The Quiet Country (221–240), Names Under Pressure (241–260), The Cinder Testament (261–280), and The Cost of Return (281–300). See [Saga IV Detailed Architecture](saga_04_abyssal_descent_detailed_architecture.md) and [Saga IV Chapter Roadmap 201–300](saga_04_abyssal_descent_roadmap_201-300.md).
 
+## Saga V detailed development
+
+Saga V — The Divine War (301–420) is structured into six arcs: Evidence of Breach (301–320), Sixfold Dissent (321–340), The Human Witness (341–360), The Broken Compact (361–380), War of Thresholds (381–400), and The Divine Gate (401–420). See [Saga V Detailed Architecture](saga_05_the_divine_war_detailed_architecture.md) and [Saga V Chapter Roadmap 301–420](saga_05_the_divine_war_roadmap_301-420.md).
+
 ## Counting and adaptation rule
 
 Only the numbered main narrative Chapters 001–700 count toward the 700-chapter target. Development chapters, bonus stories, side stories, movie/animation adaptation chapters, and promotional specials are separately identified and do not increase the main count. Adaptation-only material cannot silently override main canon.
