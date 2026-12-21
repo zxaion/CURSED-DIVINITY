@@ -461,3 +461,10 @@
 - Preserved six-realm plurality, imperfect Human Realm concealment, faction-specific responsibility, and Amaya's independent threshold agency.
 - Added focused Saga V roadmap QA; chapter numbering and selected canon safeguards passed.
 - Planning beats do not count as completed in-world events; update chronology, character-state, route, and evidence-custody ledgers when scripts lock events.
+
+## 2026-12-21 — Saga VI planning architecture
+- Added the detailed Saga VI architecture and 140-chapter roadmap for Chapters 421–560.
+- Defined seven arcs covering Divine Realm archives, Amaya's independent lunar decisions, earned sibling reunion, Lunar Accord, Stone history, and the unresolved Subject response.
+- Preserved bounded powers, the Threefold Offering, Stone custody uncertainty, and the distinction between author-side truth and character knowledge.
+- Added focused Saga VI roadmap QA; chapter numbering and selected canon safeguards passed.
+- Planning beats do not count as completed in-world events; update continuity ledgers when scripts lock events.
