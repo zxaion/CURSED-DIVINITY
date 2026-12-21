@@ -601,3 +601,12 @@
 - The entity says Akira is not the intended target and refers to Amaya as “the moon-blood.” These are entity claims; identity, faction, information source, and meaning remain OPEN.
 - Akira remains Stage 0; no NULL GENESIS, Eidolon path, Origin transformation, pendant activation, or lunar ability is introduced.
 - Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-21 — Chapter 010 production script drafted
+- Added `09_EPISODES/chapter_010_dont_touch_my_sister.md` as a 50-panel English-master vertical WEBTOON script.
+- Akira confronts the red-eyed entity near the Kurogane residence and is physically overpowered; he remains Stage 0.
+- Amaya releases a brief, involuntary silver pulse consistent with Stage 0 Lunar Echo. It only makes the entity recoil; it is not a deliberate technique or full awakening.
+- The entity identifies Amaya as belonging to a lunar bloodline and withdraws. Identity, faction, and exact knowledge remain OPEN.
+- A faint crescent afterimage appears beneath Amaya's skin and fades; no permanent Lunar Scar is established.
+- Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
