@@ -229,3 +229,14 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Preserve the pendant as a static, inactive object; the sky resemblance is not proof of causation.
 - [ ] Keep Akira at Stage 0 and do not introduce NULL SIGHT or a new Origin path.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
+
+
+## Phase 11 — Chapter 008 script draft completed
+- [x] Create Chapter 008 as a 50-panel English-master script: `09_EPISODES/chapter_008_someone_is_watching.md`.
+- [ ] Review Chapter 008 for pursuit readability, reflection continuity, alley geography, dialogue, and final eye close-up.
+- [ ] Write Chapter 009 — The Red-Eyed Stranger as the next production script.
+- [ ] Keep the watcher unidentified; do not infer teleportation or a named supernatural ability.
+- [ ] Preserve the alley's continuous locked wall and the unexplained voice saying only “Akira.”
+- [ ] Keep the red pupil anomaly brief; no full face reveal before the next chapter.
+- [ ] Keep Akira at Stage 0 and do not introduce NULL SIGHT or an Origin path.
+- [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
