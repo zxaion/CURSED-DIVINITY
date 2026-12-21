@@ -447,3 +447,10 @@
 - Seeded known milestone events from the 001–200 roadmap and authoritative source documents; unknown values remain OPEN.
 - Corrected the Character Status opening baseline for Amaya: she is with Akira at Chapter 001 and is abducted on-page in Chapter 019.
 - Added audit finding F10-18 and synchronized Character Status, Chronology Ledger, and Character State Ledger.
+
+
+## 2026-12-21 — Saga IV planning architecture
+- Added the detailed Saga IV architecture and 100-chapter roadmap for Chapters 201–300.
+- Five arcs are defined across the saga; each has a distinct objective, conflict, turn, and carry-forward consequence.
+- Preserved the Abyss realm rules, realm-travel requirements, power limits, Astaroth's moral accountability, Amaya's agency, and unresolved Stone custody.
+- Planning beats do not count as completed in-world events; chronology and character-state ledgers must be updated when scripts lock the events.
