@@ -424,3 +424,10 @@
 - Rewrote CHARACTER_STATUS as a pre-episode baseline with opening power states and character-knowledge boundaries.
 - Confirmed Akira's NULL GENESIS remains distinct from Origin transformations; Amaya is not a mandatory offering; Astaroth's Cinder Authority is bounded; the Threefold Offering is specific to the Subject-awakening ritual.
 - Remaining repository and chapter-level audit work is open.
+
+
+## 2026-12-21 — Phase 10 continuity audit Batch 4
+- Reconciled First Stone Incident placement with the current 700-chapter architecture and Lunar Legacy roadmap: working event sequence 154–158, later evidence/disclosures 189–191.
+- Clarified the Ash Register recurring sub-arc: seeded by Kael's Chapter 039 introduction; Glass Reliquary is pre-story backstory; major investigation/payoff range remains open pending continuity-ledger integration.
+- Updated the roadmap introduction and placement notes so they no longer imply that the seven-saga map is awaiting approval.
+- Chapter-by-chapter chronology, knowledge, and artifact-custody checks remain in progress.
