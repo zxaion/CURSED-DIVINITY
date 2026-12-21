@@ -589,3 +589,13 @@
 - Akira remains Stage 0; no conscious ability, NULL SIGHT, NULL TRACE, or Eidolon classification is introduced.
 - Cause and meaning of the incident remain OPEN. Script remains DRAFT; artwork, artwork QC, and publisher approval are separate.
 - Updated Master Index and production handoff documents.
+
+
+## 2026-12-21 — Chapter 006 English-master production script draft
+- Added `09_EPISODES/chapter_006_the_invisible_world.md` as a 50-panel vertical WEBTOON script.
+- Akira compares public reports, approximate timestamps, and locations; several similar posts become unavailable, with no responsible party identified.
+- A generic public-safety notice describes infrastructure failures.
+- Amaya asks Akira to stop and admits only that some things exist beyond ordinary human perception.
+- A brief distant bell-like sound and a tall unidentified rooftop silhouette facing the ordinary Moon form the cliffhanger.
+- Akira remains Stage 0; no new ability or supernatural residue effect is shown. Script remains DRAFT; artwork and approval are separate.
+- Updated Master Index and production handoff documents.
