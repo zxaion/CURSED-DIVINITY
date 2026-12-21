@@ -63,6 +63,7 @@
 - [Chapter 002 — The Lazy Genius (50-panel production draft)](09_EPISODES/chapter_002_the_lazy_genius.md)
 - [Chapter 003 — Breakfast War (50-panel production draft)](09_EPISODES/chapter_003_breakfast_war.md)
 - [Chapter 004 — The Unusual Visitor (50-panel production draft)](09_EPISODES/chapter_004_the_unusual_visitor.md)
+- [Chapter 005 — A Strange Incident (50-panel production draft)](09_EPISODES/chapter_005_a_strange_incident.md)
 
 ## Saga IV — Abyssal Descent (201–300)
 - [Saga IV — Detailed Architecture](08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md)
