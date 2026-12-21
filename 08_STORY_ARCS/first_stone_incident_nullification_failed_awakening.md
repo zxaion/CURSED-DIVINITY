@@ -1,7 +1,7 @@
 # THE FIRST STONE INCIDENT — NULLIFICATION & THE FAILED AWAKENING
 
 **Status:** CANON STORY-ARC BLUEPRINT, 2026-12-20. The incident is the first verified Stone operation documented by the current story's principal investigators; it is not established as the first activation in all history.  
-**Placement:** Saga and chapter placement OPEN. Do not assign chapter numbers until the seven-saga structure and current 001–200 planning tranche are reconciled.  
+**Placement:** Saga III — The Lost Kingdom, Lunar Legacy arc. Working integration: the principal Amaya-captivity operation is embedded in the parallel thread across Chapters 154–158; the later Akira-side evidence/reveal is reflected in Chapters 189–191. This is an interwoven event sequence, not an extra chapter block and not a separate chapter count.  
 **Authority:** Eternal Soul Stone mechanics are governed by `07_ARTIFACTS/eternal_soul_stone_architecture.md`; Nameless Subject identity by `02_MYTHOLOGY/nameless_subject.md`; Soul Rebellion stages by the canon character and power-system records.
 
 ## 1. Dramatic premise
@@ -188,4 +188,4 @@ She becomes more exacting about the difference between identity verification and
 7. No full Nameless Subject manifestation occurs, and Astaroth does not achieve his world-reordering objective.
 8. Malrec's theory remains an interpretation; the observed result does not reveal the Subject's complete nature.
 9. Kael's established Covenant clause and Soul Rebellion progression are not altered by this incident.
-10. Saga and chapter placement remain OPEN.
+10. Preserve the Saga III integration: the operation belongs to Amaya's captivity thread in the Lunar Legacy arc (working placement Chapters 154–158); Chapters 189–191 carry later information about the Threefold Offering and Amaya's threshold role. Do not depict the later record reveal as the first occurrence of the operation.
