@@ -129,3 +129,12 @@ Next:
 2. Reconcile the final ending direction with the earlier PROPOSED ending note; do not promote a specific irreversible fate until its setup and mechanics are verified.
 3. Begin detailed episode scripting in production order after the cross-saga audit, starting with Saga I and the current Chapter 001 draft.
 4. Continue to update all continuity ledgers when script events become locked.
+
+## Cross-saga architecture QA — complete
+See `13_AI_CONTEXT/PHASE_10_CROSS_SAGA_ARCHITECTURE_QA.md`.
+
+All 700 main chapters now have planning-level roadmap coverage across seven sagas. Next production priority:
+1. Extend the continuity ledgers with scene-level facts as scripts are written; do not promote roadmap beats to completed events.
+2. Resolve Amaya's parallel chronology, Stone custody, evidence provenance, travel durations, injury/recovery intervals, and final power costs through explicit scenes.
+3. Start detailed production scripting in order, beginning with Saga I and the existing Chapter 001 draft, then proceed episode by episode.
+4. Keep development and movie/animation adaptation chapters separately numbered outside the 700 main chapters.
