@@ -1,0 +1,54 @@
+# MYSTERY, EVIDENCE & PAYOFF LEDGER — SEVEN SAGA
+
+**Status:** Initial cross-series control ledger.  
+**Last updated:** 2026-12-21  
+**Purpose:** Control setup, evidence, reveal timing, character knowledge, and payoff across the 700-chapter series.
+
+## 1. Reveal rules
+- Author-side truth is not character knowledge.
+- A reveal requires an evidence path: observation, record, testimony, inference, or direct experience.
+- Distinguish confirmed fact from a character's interpretation.
+- Preserve the reader-reveal boundary specified by the source dossiers.
+- A mystery remains OPEN until its source file records a resolution; a planned reveal chapter is not proof the reveal has been scripted.
+
+## 2. Seeded mysteries and evidence
+
+| ID | Mystery | Existing setup / evidence | Planned reveal or payoff | Status / safeguard |
+|---|---|---|---|---|
+| M-01 | Broken Moon nature | Chapter 007 inconsistent lunar distortion; cosmology source defines cross-realm Lunar Continuity wound | Later cosmology / realm investigations; exact reader reveal OPEN | Human Realm Moon is not physically split |
+| M-02 | Moonveil Pendant function | Restrained glint Chapter 001; clue Chapter 013; pre-abduction imprint by Amaya | Reveal timing OPEN | No voice, image, memory playback, universal key, or remote locator |
+| M-03 | Amaya's lunar bloodline | Tsukuyomi name seeded early; Chapters 140–142 reveal lineage and evidence she is alive | Later captivity / lunar authority arc | Akira does not know complete captivity or Stone plan at this point |
+| M-04 | Akira's anomaly | Chapter 025 unclassified; NULL SIGHT Chapter 053; NULL TRACE Chapters 072–073 | Later NULL GENESIS stages; exact milestone gates governed by source | Not an Origin, Eidolon path, or Stone power |
+| M-05 | SOLARIUS | First Origin clues before Chapter 088 | First awakening Chapter 088; later control earned | Classic Radiance first; Solar Armor imperfect and costly |
+| M-06 | TSUKUYOMI | Lunar records and dream arc Chapters 146–177 | First awakening Chapter 180 | Not full mastery; costs and limitations persist |
+| M-07 | Eternal Soul Stone | Amaya's captivity investigation; First Stone Incident Chapters 154–158 | Later evidence/disclosures Chapters 189–191 | First verified current-story operation, not necessarily first in all history |
+| M-08 | Threefold Offering | Stone registers and First Stone Incident evidence | Chapters 189–191 later Akira-side disclosure | Memory + True Name + Soul Covenant; distribution across participants allowed |
+| M-09 | Bound Witness | Role and Resistance in First Stone Incident | Identity and later fate OPEN | Do not reveal True Name or conflate with Kael |
+| M-10 | Ash Register | Kael's Chapter 039 debut; pre-story Glass Reliquary; partial route evidence | Recurring inquiry; major payoff chapter range OPEN | Tessa Ruun and Iven Marr remain missing, not confirmed dead |
+| M-11 | Astaroth's past / curse | Fallen Seraph and Cinder Authority clues; source dossier defines Closed-Gate Edict | Staged disclosures; exact scene placement OPEN | Curse does not compel evil or make him immortal |
+| M-12 | Nameless Subject | Cosmology and Stone architecture establish extra-Origin status | Full nature, awareness, willingness, response OPEN | Not an eighth Origin; not guaranteed to obey Astaroth |
+
+## 3. Evidence classification
+- **Direct observation:** a character personally witnesses an event.
+- **Primary record:** authenticated artifact, ledger, or contemporaneous report.
+- **Testimony:** statement from a participant; assess coercion and reliability.
+- **Inference:** plausible conclusion, not confirmed fact.
+- **Disinformation:** deliberately false or manipulated claim.
+- **Author-side truth:** available to the writer, not automatically available to characters.
+
+## 4. Reveal gate
+Before scripting a reveal, verify:
+1. Who knows the information?
+2. How did they obtain it?
+3. Is the evidence authentic, partial, or manipulated?
+4. What alternative interpretation remains plausible?
+5. What does the reveal change in the character's objective?
+6. What later payoff is required?
+7. Does the reveal contradict an earlier reader-facing boundary?
+
+## 5. Open ledger work
+- Add chapter/scene-level evidence IDs once episodes are scripted.
+- Map all Seven Origin and transformation reveals across 001–700.
+- Assign the Ash Register major investigation/payoff range only after chronology and character-state integration.
+- Track which characters know the Stone's ordinary activation rules versus the Threefold Offering.
+- Track the Nameless Subject mystery without prematurely defining its final response.
