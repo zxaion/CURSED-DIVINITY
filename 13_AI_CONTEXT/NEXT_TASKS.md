@@ -162,7 +162,18 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
 
 ## Phase 11 — Batch 3 completed; production queue
 - [x] Expand Saga I Chapters 031–060 into a detailed outline: `08_STORY_ARCS/saga_01_the_hidden_world_detailed_outline_031-060.md`.
-- [ ] Audit Chapters 001–060 as one continuous block for chronology, character knowledge, injury/recovery, clue/evidence custody, and faction awareness.
+- [x] Audit Chapters 001–060 as one continuous planning block for chronology, character knowledge, injury/recovery, clue/evidence custody, and faction awareness; see `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Create or update scene-level ledger entries only when scripts establish exact events; keep unsupported dates, durations, routes, and recovery intervals OPEN.
 - [ ] Write Chapter 002 as a complete English master script with 40–60 panels, then proceed in chapter order.
 - [ ] Keep prompts, generated panels, artwork QC, and publisher approval as distinct production states.
+
+
+## Phase 11 — Batch 4 completed; current production queue
+- [x] Complete focused continuity audit across Saga I Chapters 001–060.
+- [x] Correct the Chapter 021 pendant-projection contradiction; the operative insignia/incident-record evidence chain is now explicit.
+- [x] Preserve OPEN status for unsupported dates, travel durations, injury selections, recovery intervals, evidence custody details, and Amaya's parallel chronology.
+- [ ] Write Chapter 002 as the next complete English-master episode script (40–60 panels), using the corrected Chapter 002 outline and current canon.
+- [ ] Continue scripting in chapter order; update character-state, chronology, and evidence ledgers only when scripts establish concrete events.
+- [ ] Keep prompts, generated panels, artwork QC, and publisher approval as distinct production states.
+
+Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
