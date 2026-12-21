@@ -10,7 +10,7 @@
 
 ## Supporting-cast status
 
-- **Kael Veyron:** established character dossier and authored Soul Rebellion arc; exact first appearance and chapter placement remain to be assigned in the episode roadmap.
+- **Kael Veyron:** first on-page appearance is planned for Chapter 039, “The Silent Observer.” His pre-story Operation Glass Reliquary and later Ash Register inquiry remain separate from that debut; update his exact location, knowledge, Covenant stage, and objective when the chapter is scripted.
 - **Lucien Valcrest, Reina Ashford, Miko, and Seraphine Noctis:** proposed supporting characters; do not treat them as introduced or as having completed arcs until their episode entries are locked.
 - **Tessa Ruun and Iven Marr:** missing, not confirmed dead, in the Shadow Guild continuity. Their fate remains unresolved.
 
