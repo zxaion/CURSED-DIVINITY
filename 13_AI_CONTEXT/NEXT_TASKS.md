@@ -247,3 +247,9 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Next script: Chapter 010 — Don't Touch My Sister.
 - [ ] Continue script QA before beginning the planned initial artwork batch (Chapters 001–010).
 - [ ] Do not mark artwork as generated, reviewed, or approved until those steps actually occur.
+
+
+## Immediate episode-script queue
+- [x] Chapter 010 — Don't Touch My Sister: 50-panel English-master DRAFT created and continuity-checked.
+- [ ] Next script: Chapter 011 — The First Wound.
+- [ ] Begin focused script QA for Chapters 001–010 before artwork production; artwork must not be marked complete until generated and reviewed.
