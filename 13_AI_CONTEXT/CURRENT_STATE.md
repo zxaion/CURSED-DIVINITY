@@ -383,6 +383,7 @@ Last updated: 2026-12-21
 ## Phase 10 — continuity audit Batch 5 (2026-12-21)
 - [x] Audited relative chronology, parallel Amaya captivity thread, realm-travel requirements, injury/recovery tracking, Stone custody, and character-knowledge boundaries across selected 001–200 sources.
 - [x] Corrected Kael's Character Status entry: planned first on-page appearance is Chapter 039, “The Silent Observer”; Operation Glass Reliquary remains pre-story backstory.
+- [x] Corrected Amaya's opening baseline: she is with Akira at Chapter 001 and is abducted on-page in Chapter 019.
 - [x] Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_5.md`.
 - [ ] Build the Chronology, Character State, Artifact Custody, Mystery & Payoff, and Realm Route ledgers. Exact dates, durations, and unresolved custody intervals remain OPEN rather than invented.
 - [ ] Continue the full repository audit and chapter-level verification; Batch 5 is a focused audit, not full repository certification.
