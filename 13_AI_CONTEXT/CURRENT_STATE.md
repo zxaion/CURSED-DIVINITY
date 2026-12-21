@@ -473,3 +473,13 @@ Last updated: 2026-12-21
 - [x] Preserved the final surveillance hook: an unidentified observer marks Amaya in a photograph without revealing identity or faction.
 - Script status remains DRAFT. Artwork, artwork QC, and publisher approval have not been completed.
 - Next script in order: Chapter 003.
+
+
+## Phase 11 — Chapter 003 production script draft
+- [x] Created `09_EPISODES/chapter_003_breakfast_war.md` as a complete 50-panel English-master vertical WEBTOON script.
+- [x] Built sibling comedy around breakfast, bathroom time, chores, and groceries.
+- [x] Established Akira's discomfort with financial dependence and Amaya's practical, nonjudgmental care without inventing exact family finances.
+- [x] Amaya leaves for an unexplained appointment; destination and purpose remain OPEN.
+- [x] The same unidentified watcher from Chapter 002 raises a phone to scan the concealed pendant; no result, device capability, or faction is revealed.
+- Script remains DRAFT. Artwork, artwork QC, and publisher approval remain separate pending stages.
+- Next script in order: Chapter 004 — The Unusual Visitor.
