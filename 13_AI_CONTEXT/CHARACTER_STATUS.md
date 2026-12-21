@@ -1,13 +1,28 @@
 # CHARACTER STATUS SNAPSHOT
 
-Update once episode production begins. Do not leave stale values after a major scene.
+**Status:** Pre-episode baseline for continuity planning. This is not a live in-story location tracker; update it after every produced episode and major scene.
 
-| Character | Current location | Condition | Power state | Knowledge/secrets | Relationships |
-|---|---|---|---|---|---|
-| Akira Kurogane | Not episode-locked | Not episode-locked | NULL GENESIS; stage TBD | As defined by current outline | TBD |
-| Amaya Kurogane | Captive in Astaroth's custody in opening premise | TBD | Lunar awakening begins during story | Tsukuyomi/Stone knowledge TBD | Separated from Akira |
-| Astaroth | TBD | TBD | Fallen Divine Authority; exact mechanics proposed | Motives and knowledge partly concealed | Antagonist to Akira/Amaya |
+| Character | Opening-story position | Opening power/condition | Knowledge boundary | Relationship / active objective |
+|---|---|---|---|---|
+| Akira Kurogane | Human Realm; exact opening location is set by Chapter 001 | Stage 0 — Dormant Irregularity. No reliable supernatural combat ability at the opening. | Does not understand NULL GENESIS, the Seven Origins, the Stone's purpose, or the full reason Amaya was targeted. | Amaya is his emotional anchor; initial objective is to find and rescue her. |
+| Amaya Kurogane | Abducted by forces serving Astaroth before the main story begins; held within the antagonist's operation. | Lunar Echo (latent) at baseline; later progression is earned and tracked in the Lunar Authority dossier. | Knows more about her lunar inheritance than Akira, but her exact pre-abduction knowledge and discoveries must be revealed only at their assigned story points. | Separated from Akira; investigates the Stone and resists Astaroth's plan while preserving her agency. |
+| Astaroth | Operates through prepared anchors, relays, and intermediaries under the Closed-Gate Edict. | Bounded Cinder Authority; major exertion creates Cinder feedback and a detectable Cinder Trace. | Knows the Threefold Offering configuration he intends to use, but does not possess complete knowledge of the Nameless Subject or guarantee its obedience. | Central antagonist; seeks to awaken the Subject and rebuild the world's order according to his will. |
 
-Supporting cast (Lucien, Reina, Kael, Miko, Seraphine): proposed, not yet introduced.
+## Supporting-cast status
 
-At every episode end update location/time, injuries/recovery, power unlocks/costs/cooldowns, item transfers, knowledge/reveals, relationship/allegiance changes, and active objectives.
+- **Kael Veyron:** established character dossier and authored Soul Rebellion arc; exact first appearance and chapter placement remain to be assigned in the episode roadmap.
+- **Lucien Valcrest, Reina Ashford, Miko, and Seraphine Noctis:** proposed supporting characters; do not treat them as introduced or as having completed arcs until their episode entries are locked.
+- **Tessa Ruun and Iven Marr:** missing, not confirmed dead, in the Shadow Guild continuity. Their fate remains unresolved.
+
+## Episode update protocol
+
+At every episode end, update:
+- exact location and relative day/time;
+- injuries, recovery, fatigue, and lasting consequences;
+- power stage, activation conditions, costs, cooldowns, and counters;
+- artifact custody and transfers;
+- what each character personally knows, suspects, or falsely believes;
+- relationship and allegiance changes;
+- active objectives and unresolved immediate threats.
+
+Do not let a character know information merely because it exists in the author-side canon.
