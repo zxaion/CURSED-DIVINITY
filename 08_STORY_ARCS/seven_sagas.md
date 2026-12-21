@@ -56,6 +56,18 @@ See [Saga VI Detailed Architecture](saga_06_the_eternal_moon_detailed_architectu
 ## VII — The Last Creation (561–700)
 Resolve the creator mystery, Astaroth's endgame, freedom-versus-control conflict, and NULL GENESIS costs. Ending direction remains emotional and bittersweet; exact fates must be earned by the story.
 
+## VII — The Last Creation (561–700) — detailed arc structure
+
+- The First Creator's Trail (561–580): evidence of the Creator's withdrawal.
+- The Law Beneath Creation (581–600): limits and interdependence of the Seven Origins.
+- Astaroth's Last Covenant (601–620): final coercive ritual configuration.
+- Seven Origins, One Choice (621–640): decentralized cooperation.
+- Genesis Null (641–660): Akira's final bounded NULL stage and irreversible cost.
+- The Last Creation (661–680): stop the imposed threshold pattern.
+- The Morning After (681–700): accountability and bittersweet resolution.
+
+See [Saga VII Detailed Architecture](saga_07_the_last_creation_detailed_architecture.md) and [Saga VII Chapter Roadmap 561–700](saga_07_the_last_creation_roadmap_561-700.md).
+
 ## Main canon versus adaptation material
 The main narrative is exactly the 700-chapter numbered sequence. Development chapters, bonus chapters, side stories, and movie/animation adaptation chapters use separate identifiers and do not count toward the 700. See the master architecture for the adaptation continuity contract.
 
