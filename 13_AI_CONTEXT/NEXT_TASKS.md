@@ -73,11 +73,11 @@ Batch 5 is complete as a focused audit. See `13_AI_CONTEXT/PHASE_10_REPOSITORY_C
 - Kael's planned first on-page appearance is Chapter 039, “The Silent Observer.” His Operation Glass Reliquary history remains pre-story.
 
 ### Open continuity work — do not guess missing values
-1. Build the Chronology Ledger with relative day/time, parallel threads, travel duration, and elapsed time.
-2. Build the Character State Ledger with location, knowledge, injuries, recovery, power stage, fatigue, and active objective.
-3. Build the Artifact Custody Ledger, especially the Eternal Soul Stone before/during/after Chapters 154–158.
-4. Build the Mystery & Payoff Ledger, preserving the difference between author-side truth and character knowledge.
-5. Build the Realm Route Ledger using the Veil Accord's three crossing requirements and recording return routes.
+1. Expand the initial Chronology Ledger with chapter/scene-level relative day/time, parallel-thread synchronization, travel duration, and elapsed time as scripts are written.
+2. Expand the Character State Ledger after each episode with location, knowledge, injuries, recovery, power stage, fatigue, and active objective.
+3. Resolve the Artifact Custody Ledger's OPEN intervals, especially the Eternal Soul Stone before/during/after Chapters 154–158.
+4. Expand the Mystery & Payoff Ledger with scene-level evidence IDs and character-specific knowledge.
+5. Expand the Realm Route Ledger when crossings are scripted, recording all three Veil Accord requirements and return routes.
 6. Keep Amaya's captivity as an ongoing parallel thread from the Chapter 019 abduction; Chapters 151–158 are a revealed/interwoven segment, not the start of her activity.
 7. Preserve Chapters 189–191 as later evidence/disclosure beats for the First Stone Incident, not the first occurrence.
 
