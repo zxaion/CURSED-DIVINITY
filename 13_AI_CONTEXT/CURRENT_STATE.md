@@ -444,3 +444,12 @@ Last updated: 2026-12-21
 - [ ] Extend the detailed outline through Chapters 031–060; current material for this range is roadmap-level only.
 - [ ] Script Chapters 002–060 sequentially at 40–60 panels each, with justified exceptions only when approved by production review.
 - [ ] Complete scene-level continuity ledgers and panel artwork QC. Chapter 001 remains a draft, not publisher-approved artwork.
+
+
+## Phase 11 — Saga I production readiness, Batch 3
+- [x] Created `08_STORY_ARCS/saga_01_the_hidden_world_detailed_outline_031-060.md`, expanding the Chapter 031–060 roadmap into detailed chapter purposes, conflicts, character development, key scenes, and cliffhangers.
+- [x] Preserved Akira's Stage 0 baseline through Chapter 052 and introduced bounded NULL SIGHT in Chapter 053 only.
+- [x] Established the first supervised field mission as investigation/containment, resolved through team coordination rather than an Akira power-up.
+- [x] Integrated Kael's Chapter 039 debut, distinct supporting-cast introductions, and the Chapter 060 Arcane Academy handoff.
+- [ ] Run a full Saga I 001–060 knowledge, chronology, injury/recovery, evidence-custody, and faction-awareness audit.
+- [ ] Script Chapter 002 next in production order; Chapters 002–060 remain unproduced scripts.
