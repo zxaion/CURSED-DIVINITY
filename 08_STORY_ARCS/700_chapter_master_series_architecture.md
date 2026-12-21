@@ -84,6 +84,17 @@ Detailed chapter beats and continuity controls: [Saga IV Detailed Architecture](
 **Requirements:** traceable Veil Accord failure; faction-specific motives and fractures; civilian and institutional consequences; distinction between power, legitimacy, and moral authority; Amaya's influence beyond being a target.
 **Exit condition:** the old order cannot simply be restored, and the route to the Divine Realm / central lunar truth becomes viable at a cost.
 
+### V — The Divine War (301–420) — arc map
+
+- 301–320: Evidence of Breach
+- 321–340: Sixfold Dissent
+- 341–360: The Human Witness
+- 361–380: The Broken Compact
+- 381–400: War of Thresholds
+- 401–420: The Divine Gate
+
+Detailed chapter beats and continuity controls: [Saga V Detailed Architecture](saga_05_the_divine_war_detailed_architecture.md) and [Saga V Chapter Roadmap 301–420](saga_05_the_divine_war_roadmap_301-420.md).
+
 ### VI — The Eternal Moon (421–560)
 **Dramatic question:** Can Akira and Amaya choose what to do with their inheritance without allowing others to define them?
 **Emotional movement:** reunion or renewed contact does not erase separation; trust must be rebuilt through choices and truth.
