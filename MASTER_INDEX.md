@@ -65,6 +65,7 @@
 - [Chapter 004 — The Unusual Visitor (50-panel production draft)](09_EPISODES/chapter_004_the_unusual_visitor.md)
 - [Chapter 005 — A Strange Incident (50-panel production draft)](09_EPISODES/chapter_005_a_strange_incident.md)
 - [Chapter 006 — The Invisible World (50-panel production draft)](09_EPISODES/chapter_006_the_invisible_world.md)
+- [Chapter 007 — The Broken Moon (50-panel production draft)](09_EPISODES/chapter_007_the_broken_moon.md)
 
 ## Saga IV — Abyssal Descent (201–300)
 - [Saga IV — Detailed Architecture](08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md)
