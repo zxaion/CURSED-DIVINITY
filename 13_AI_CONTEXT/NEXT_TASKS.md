@@ -82,3 +82,14 @@ Batch 5 is complete as a focused audit. See `13_AI_CONTEXT/PHASE_10_REPOSITORY_C
 7. Preserve Chapters 189–191 as later evidence/disclosure beats for the First Stone Incident, not the first occurrence.
 
 Do not assign exact dates, travel durations, injury recovery times, or Stone custody transfers until supported by a scripted event.
+
+
+## Saga IV — Abyssal Descent (201–300)
+Initial architecture and 100-chapter roadmap are drafted:
+- `08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md`
+- `08_STORY_ARCS/saga_04_abyssal_descent_roadmap_201-300.md`
+
+Next:
+1. Run focused continuity QA on all 100 Saga IV beats against the six-realm rules, Veil Accord travel requirements, character power costs, Amaya's parallel captivity thread, and artifact custody.
+2. Resolve any roadmap-level contradictions and synchronize the relevant ledgers without treating planned beats as completed events.
+3. After Saga IV QA, build Saga V — The Divine War (301–420) arc architecture, including a traceable Veil Accord crisis and faction-specific motivations.
