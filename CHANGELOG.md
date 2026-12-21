@@ -459,3 +459,10 @@
 - Clarified the Ash Register as a recurring sub-arc seeded by Kael's Chapter 039 introduction; Operation Glass Reliquary remains pre-story backstory and its major inquiry/payoff placement remains open.
 - Removed obsolete saga-boundary-pending language from the 001–200 roadmap and story-arc placement notes.
 - Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_4.md`.
+
+## 2026-12-21 — Phase 10 continuity audit Batch 5
+- Audited selected 001–200 roadmap and source files for relative chronology, Amaya's parallel captivity thread, realm-travel constraints, injury/recovery tracking, Eternal Soul Stone custody, and character-knowledge boundaries.
+- Corrected Character Status to record Kael's planned first on-page appearance at Chapter 039, “The Silent Observer”; Operation Glass Reliquary remains pre-story backstory.
+- Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_5.md`.
+- Kept unknown dates, travel durations, recovery intervals, and Stone custody transfers explicitly OPEN rather than inventing continuity facts.
+- Next: build Chronology, Character State, Artifact Custody, Mystery & Payoff, and Realm Route ledgers.
