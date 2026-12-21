@@ -68,6 +68,16 @@ These ranges are the reconciled working master allocation, not a chapter-by-chap
 **Requirements:** stable Abyss ecology and travel rules; scarcity and exit constraints; varied cursed entities; evidence-led Astaroth history; persistent costs that affect later chapters; no blanket moral simplification.
 **Exit condition:** the characters emerge with lasting costs and a more complex understanding of the conflict, not an excuse for Astaroth's actions.
 
+### IV — Abyssal Descent (201–300) — arc map
+
+- 201–220: The Threshold Below
+- 221–240: The Quiet Country
+- 241–260: Names Under Pressure
+- 261–280: The Cinder Testament
+- 281–300: The Cost of Return
+
+Detailed chapter beats and continuity controls: [Saga IV Detailed Architecture](saga_04_abyssal_descent_detailed_architecture.md) and [Saga IV Chapter Roadmap 201–300](saga_04_abyssal_descent_roadmap_201-300.md).
+
 ### V — The Divine War (301–420)
 **Dramatic question:** What should be protected when the system built to contain conflict can no longer hold?
 **Emotional movement:** reactive survival → responsibility → leadership through trust and difficult decisions.
