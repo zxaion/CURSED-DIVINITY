@@ -431,3 +431,12 @@
 - Clarified the Ash Register recurring sub-arc: seeded by Kael's Chapter 039 introduction; Glass Reliquary is pre-story backstory; major investigation/payoff range remains open pending continuity-ledger integration.
 - Updated the roadmap introduction and placement notes so they no longer imply that the seven-saga map is awaiting approval.
 - Chapter-by-chapter chronology, knowledge, and artifact-custody checks remain in progress.
+
+## 2026-12-21 — Phase 10 continuity audit Batch 5
+- Verified the Chapter 039 planned debut for Kael and corrected the stale Character Status entry.
+- Confirmed that Amaya's Chapter 151–158 captivity perspective is an interwoven/revealed segment of an ongoing thread following her Chapter 019 abduction; exact intervening chronology remains OPEN.
+- Reaffirmed the Veil Accord's Origin Anchor, Destination Signature, and Threshold Window requirements; individual route details and travel durations remain OPEN until scripted.
+- Identified the need to track injuries, treatment, recovery, fatigue, and power restrictions between episodes.
+- Preserved the First Stone Incident sequence at Chapters 154–158 and later evidence/disclosures at Chapters 189–191.
+- Identified unresolved Eternal Soul Stone custody intervals; no destruction, recovery, transfer, or final location is presumed.
+- Added the focused findings and next-ledger requirements to the Phase 10 Batch 5 audit report.
