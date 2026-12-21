@@ -15,6 +15,10 @@ The seven sagas form one continuous main narrative. The first 200 chapters are a
 | VII — The Last Creation | 561–700 | 140 | Resolve the creator mystery, Astaroth's endgame, freedom-versus-control conflict, and NULL GENESIS costs. |
 | **Total** | **001–700** | **700** | |
 
+## Saga IV detailed development
+
+Saga IV — Abyssal Descent (201–300) is structured into five arcs: The Threshold Below (201–220), The Quiet Country (221–240), Names Under Pressure (241–260), The Cinder Testament (261–280), and The Cost of Return (281–300). See [Saga IV Detailed Architecture](saga_04_abyssal_descent_detailed_architecture.md) and [Saga IV Chapter Roadmap 201–300](saga_04_abyssal_descent_roadmap_201-300.md).
+
 ## Counting and adaptation rule
 
 Only the numbered main narrative Chapters 001–700 count toward the 700-chapter target. Development chapters, bonus stories, side stories, movie/animation adaptation chapters, and promotional specials are separately identified and do not increase the main count. Adaptation-only material cannot silently override main canon.
