@@ -372,3 +372,10 @@ Last updated: 2026-12-21
 - [x] Set Akira's opening NULL GENESIS state to Stage 0 — Dormant Irregularity; Amaya's baseline to Lunar Echo (latent); and Astaroth's authority to bounded Cinder Authority.
 - [x] Clarified Kael's established dossier/arc status while leaving first appearance placement open.
 - [ ] Continue the full line-by-line audit and 001–200 chapter continuity checks.
+
+
+## Phase 10 — repository continuity audit Batch 4 (2026-12-21)
+- [x] Integrated the First Stone Incident into Saga III's Lunar Legacy arc: working operation sequence in Chapters 154–158, later evidence/disclosures in Chapters 189–191.
+- [x] Clarified that the Ash Register is a recurring sub-arc seeded by Kael's Chapter 039 introduction; Operation Glass Reliquary is pre-story backstory, and major inquiry/payoff placement remains open pending ledger integration.
+- [x] Removed obsolete saga-map-not-yet-approved language from the 001–200 roadmap introduction and arc placement notes.
+- [ ] Continue chapter-by-chapter chronology, knowledge, artifact custody, and faction continuity audit.
