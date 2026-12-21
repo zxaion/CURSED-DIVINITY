@@ -550,3 +550,12 @@
 - Confirmed Amaya's on-page abduction in Chapter 019, Kael's first on-page appearance in Chapter 039, Akira's Stage 0 status through Chapter 052, and first bounded NULL SIGHT in Chapter 053.
 - Kept unsupported dates, travel durations, injury selections, recovery intervals, evidence custody details, and Amaya's parallel captivity chronology OPEN.
 - Added `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md` and synchronized the Master Index and AI handoff documents.
+
+
+## 2026-12-21 — Chapter 002 English-master production script draft
+- Added `09_EPISODES/chapter_002_the_lazy_genius.md` as a 50-panel vertical WEBTOON script.
+- Demonstrated Akira's intelligence through an ordinary school incident and his decision to intervene when another student is unfairly blamed.
+- Preserved Amaya's limited Chapter 002 pendant statement: only that it is an old family object; exact provenance and function remain OPEN.
+- Kept the watcher unidentified and ended with a red circle around Amaya in a photograph.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Updated the Master Index and production handoff documents.
