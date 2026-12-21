@@ -101,6 +101,18 @@ Detailed chapter beats and continuity controls: [Saga V Detailed Architecture](s
 **Requirements:** Amaya is a decision-maker and co-protagonist; Tsukuyomi's legacy is cultural and ethical as well as metaphysical; resolve the Stone's original function separately from Astaroth's repurposing; establish ritual failure states and consequences.
 **Exit condition:** the siblings understand the real final choice and the cost of each viable path.
 
+### VI — The Eternal Moon (421–560) — arc map
+
+- 421–440: The Archive Beyond the Court
+- 441–460: The Custodian's Silence
+- 461–480: The Distance Between Us
+- 481–500: The Lunar Accord
+- 501–520: The Stone Before the War
+- 521–540: The Subject's Answer
+- 541–560: The Eternal Moon
+
+Detailed chapter beats and continuity controls: [Saga VI Detailed Architecture](saga_06_the_eternal_moon_detailed_architecture.md) and [Saga VI Chapter Roadmap 421–560](saga_06_the_eternal_moon_roadmap_421-560.md).
+
 ### VII — The Last Creation (561–700)
 **Dramatic question:** Is existence worth preserving if preservation requires absolute control, and what can replace that bargain?
 **Emotional movement:** inherited conflict → independent moral choice → earned resolution and lasting consequence.
