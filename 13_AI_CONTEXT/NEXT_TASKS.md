@@ -219,3 +219,13 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Preserve the rooftop silhouette, bell-like sound, and removed-post pattern as unresolved clues.
 - [ ] Do not introduce the Broken Moon lunar distortion before Chapter 007.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
+
+
+## Phase 11 — Chapter 007 script draft completed
+- [x] Create Chapter 007 as a 50-panel English-master script: `09_EPISODES/chapter_007_the_broken_moon.md`.
+- [ ] Review Chapter 007 for lunar-distortion clarity, panel readability, dialogue, pacing, and pendant continuity.
+- [ ] Write Chapter 008 — Someone Is Watching as the next production script.
+- [ ] Keep the rooftop observer's identity and relationship to earlier watchers unconfirmed.
+- [ ] Preserve the pendant as a static, inactive object; the sky resemblance is not proof of causation.
+- [ ] Keep Akira at Stage 0 and do not introduce NULL SIGHT or a new Origin path.
+- [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
