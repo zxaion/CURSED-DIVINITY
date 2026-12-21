@@ -77,6 +77,13 @@
 - [Phase 8 — Canon Resolution & Story Architecture Integration](13_AI_CONTEXT/PHASE_8_CANON_RESOLUTION_INTEGRATION.md)
 - [Seven Saga Dependency Map (Proposed)](08_STORY_ARCS/saga_dependency_map_proposed.md)
 
+## Continuity ledgers
+- [Chronology Ledger](13_AI_CONTEXT/CHRONOLOGY_LEDGER.md)
+- [Character State Ledger](13_AI_CONTEXT/CHARACTER_STATE_LEDGER.md)
+- [Artifact Custody Ledger](13_AI_CONTEXT/ARTIFACT_CUSTODY_LEDGER.md)
+- [Mystery, Evidence & Payoff Ledger](13_AI_CONTEXT/MYSTERY_PAYOFF_LEDGER.md)
+- [Realm Route Ledger](13_AI_CONTEXT/REALM_ROUTE_LEDGER.md)
+
 ## AI continuity handoff
 - [Project Context](13_AI_CONTEXT/PROJECT_CONTEXT.md)
 - [Current State](13_AI_CONTEXT/CURRENT_STATE.md)
