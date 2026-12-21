@@ -520,3 +520,18 @@ Last updated: 2026-12-21
 - The source of removed posts, bell-like sound, and rooftop silhouette remains OPEN.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Next script in order: Chapter 007 — The Broken Moon.
+
+
+## Phase 11 — Chapter 007 production script draft
+- [x] Created `09_EPISODES/chapter_007_the_broken_moon.md` as a complete 50-panel English-master vertical WEBTOON script.
+- [x] Established the angle-dependent dark lunar seam as a cross-realm Lunar Continuity distortion; the Human Realm's astronomical Moon remains physically whole.
+- [x] Phone recordings capture inconsistent versions; streetlights flicker, a few shadows point incorrectly, and a few civilians experience brief disorientation.
+- [x] Akira and Amaya encounter a localized fold in the air; Amaya pulls Akira away before he reaches it.
+- [x] Akira briefly sees pale abstract symbols but cannot remember their exact shapes.
+- [x] Amaya touches the inactive pendant and whispers an indistinct name; no pendant projection or independent activation occurs.
+- [x] A distant unidentified observer reports: “The lunar seal has reacted.”
+- [x] The final lunar seam briefly resembles the pendant's engraved symbol.
+- Akira remains Stage 0; no new power, NULL SIGHT, NULL TRACE, or Eidolon path.
+- Observer identity, faction, recipient, pendant provenance/function, and the cause of the event remain OPEN.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Next script in order: Chapter 008 — Someone Is Watching.
