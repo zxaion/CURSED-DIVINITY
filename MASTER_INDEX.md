@@ -122,3 +122,5 @@
 - [Phase 10 — Saga IV Roadmap QA](13_AI_CONTEXT/PHASE_10_SAGA_IV_ROADMAP_QA.md)
 
 - [Phase 10 — Saga V Roadmap QA](13_AI_CONTEXT/PHASE_10_SAGA_V_ROADMAP_QA.md)
+
+- [Phase 10 — Saga VI Roadmap QA](13_AI_CONTEXT/PHASE_10_SAGA_VI_ROADMAP_QA.md)
