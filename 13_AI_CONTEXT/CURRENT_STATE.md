@@ -404,3 +404,10 @@ Last updated: 2026-12-21
 - [x] Integrated Saga V into the Saga Overview, Seven Sagas map, 700-Chapter Master Architecture, and Master Index.
 - [x] Focused roadmap QA passed; report: `13_AI_CONTEXT/PHASE_10_SAGA_V_ROADMAP_QA.md`.
 - [ ] Lock exact route, evidence custody, coalition membership, Amaya synchronization, Phase Debt, and Chapter 420 state during detailed scripting.
+
+## Saga VI architecture — initial chapter roadmap completed (2026-12-21)
+- [x] Created `08_STORY_ARCS/saga_06_the_eternal_moon_detailed_architecture.md`.
+- [x] Created `08_STORY_ARCS/saga_06_the_eternal_moon_roadmap_421-560.md` with 140 sequential chapter beats in seven 20-chapter arcs.
+- [x] Integrated Saga VI into the Saga Overview, Seven Sagas map, 700-Chapter Master Architecture, and Master Index.
+- [x] Focused roadmap QA passed; report: `13_AI_CONTEXT/PHASE_10_SAGA_VI_ROADMAP_QA.md`.
+- [ ] Lock Divine Realm archive provenance, sibling state, Amaya's Lunar Accord limits, Stone custody, Subject anomaly scope, and Chapter 560 state during detailed scripting.
