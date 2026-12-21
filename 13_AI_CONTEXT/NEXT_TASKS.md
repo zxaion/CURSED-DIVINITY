@@ -93,3 +93,14 @@ Next:
 1. [x] Run focused continuity QA on all 100 Saga IV beats; see `13_AI_CONTEXT/PHASE_10_SAGA_IV_ROADMAP_QA.md`.
 2. [ ] During detailed scripting, resolve the open route, injury, evidence-custody, Amaya synchronization, and Chapter 300 state fields; do not treat planned beats as completed events.
 3. [ ] Build Saga V — The Divine War (301–420) arc architecture, including a traceable Veil Accord crisis and faction-specific motivations.
+
+## Saga V — The Divine War (301–420)
+Initial architecture and roadmap are drafted and structurally checked:
+- `08_STORY_ARCS/saga_05_the_divine_war_detailed_architecture.md`
+- `08_STORY_ARCS/saga_05_the_divine_war_roadmap_301-420.md`
+- QA: `13_AI_CONTEXT/PHASE_10_SAGA_V_ROADMAP_QA.md`
+
+Next:
+1. During scripting, lock evidence custody, witness protection, coalition mandates, route conditions, Amaya's parallel-thread actions and Phase Debt, and Chapter 420 state.
+2. Build Saga VI — The Eternal Moon (421–560) around Amaya's agency, deeper Tsukuyomi legacy, the Stone's original purpose, and the siblings' choices.
+3. Preserve the distinction between the old Veil Accord enforcement arrangement (fractured in Saga V) and any later reform or replacement; do not restore it by fiat.
