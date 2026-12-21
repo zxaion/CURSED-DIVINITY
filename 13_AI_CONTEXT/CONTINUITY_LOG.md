@@ -490,3 +490,13 @@
 - Confirmed Akira's opening state remains ordinary human capability with no transformation or reliable supernatural combat ability.
 - Replaced the episode template with expanded production and continuity gates.
 - Chapter 001 exact calendar date, district, and other unestablished chronology details remain OPEN.
+
+
+## 2026-12-21 — Phase 11 Batch 2: Saga I outline and roadmap audit
+- Reviewed the detailed Saga I outline for Chapters 001–030 and the roadmap for Chapters 031–060 against the current canon and Chapter 001 production draft.
+- Corrected unsupported Chapter 002 pendant provenance; its exact family history remains OPEN.
+- Removed pendant-generated image/flash behavior from Chapter 016 and replaced it with a visual clue on the operative's insignia/record.
+- Changed Chapter 020 to a passive moonlight glint only; removed projected-symbol and special reflected-light behavior from Chapters 021–022.
+- Preserved the rule that the Moonveil Pendant does not speak, replay memories, project symbols, provide coordinates, or reliably respond to Akira.
+- Confirmed the 40–60 panel requirement applies to episode scripts; Chapters 002–060 are not yet complete scripts or finished artwork.
+- Added the Phase 11 Batch 2 audit report. Scene-level chronology, character knowledge, injury/recovery, and clue-custody locks remain active.
