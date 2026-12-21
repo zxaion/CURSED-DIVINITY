@@ -473,3 +473,13 @@
 - Seeded each ledger only with established source facts and marked missing dates, durations, route details, and custody intervals OPEN.
 - Corrected an additional contradiction: Amaya is with Akira at the Chapter 001 opening and is abducted on-page in Chapter 019; updated Character Status and the new Chronology and Character State ledgers.
 - Added finding F10-18 to the Phase 10 Batch 5 audit report.
+
+
+## 2026-12-21 — Saga IV initial architecture
+- Created `08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md` and `08_STORY_ARCS/saga_04_abyssal_descent_roadmap_201-300.md`.
+- Allocated Chapters 201–300 into five 20-chapter arcs: The Threshold Below, The Quiet Country, Names Under Pressure, The Cinder Testament, and The Cost of Return.
+- Established the Abyss as a realm with conditional boundary/identity pressure and independent communities, not a generic evil realm or instant-erasure zone.
+- Preserved the Veil Accord's three crossing requirements, the distinction between evidence and character knowledge, and the bounded costs of NULL GENESIS, SOLARIUS, and TSUKUYOMI.
+- Preserved Amaya's independent parallel thread and avoided forcing a reunion or resolving the Stone's post-incident custody.
+- Integrated the new Saga IV files into the Saga Overview, Seven Sagas map, 700-Chapter Master Architecture, and Master Index.
+- Saga IV is a planning roadmap, not 100 finalized episode scripts; unresolved route, injury, custody, and synchronization details remain open until scripted.
