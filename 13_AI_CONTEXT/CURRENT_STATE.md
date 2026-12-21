@@ -434,3 +434,13 @@ Last updated: 2026-12-21
 - Amaya's script visual anchor now matches the owner-approved silver-lavender hair, lavender-purple eyes, violet star earrings, and selected Elegant Casual Design 01 outfit.
 - Episode template expanded to cover chronology, POV/knowledge boundaries, evidence, panel composition, continuity updates, and release gates.
 - Audit report: 13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_1.md.
+
+
+## Phase 11 — Saga I production readiness (active)
+- [x] Batch 1: Chapter 001 production reconciliation; 50-panel draft confirmed, Amaya visual anchor synchronized, template expanded.
+- [x] Batch 2: audited Chapters 002–030 detailed outline and Chapters 031–060 roadmap against current canon and reveal boundaries.
+- [x] Corrected unsupported pendant provenance and prohibited active image/projection/reflection behavior in Chapters 002, 016, 020–022.
+- [x] Added `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
+- [ ] Extend the detailed outline through Chapters 031–060; current material for this range is roadmap-level only.
+- [ ] Script Chapters 002–060 sequentially at 40–60 panels each, with justified exceptions only when approved by production review.
+- [ ] Complete scene-level continuity ledgers and panel artwork QC. Chapter 001 remains a draft, not publisher-approved artwork.
