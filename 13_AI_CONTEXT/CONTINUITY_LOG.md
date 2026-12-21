@@ -416,3 +416,11 @@
 - Verified the Nameless Subject is not an eighth Origin and is not guaranteed to obey Astaroth.
 - Verified anime-forward owner-approved visual references govern production; generated details do not become canon automatically.
 - Full repository audit remains in progress.
+
+
+## 2026-12-21 — Phase 10 continuity audit Batch 3
+- Audited Akira, Amaya, Astaroth, Black Seraphim, Stone, First Stone Incident, Shadow Guild Ash Register, character/faction planning, and status/mystery handoff files.
+- Corrected OPEN_MYSTERIES so resolved Stone history, offering rules, Lunar Authority progression, and Soul Rebellion mechanics are not presented as unknown.
+- Rewrote CHARACTER_STATUS as a pre-episode baseline with opening power states and character-knowledge boundaries.
+- Confirmed Akira's NULL GENESIS remains distinct from Origin transformations; Amaya is not a mandatory offering; Astaroth's Cinder Authority is bounded; the Threefold Offering is specific to the Subject-awakening ritual.
+- Remaining repository and chapter-level audit work is open.
