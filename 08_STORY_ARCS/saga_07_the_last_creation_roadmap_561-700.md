@@ -235,7 +235,7 @@
 - GENESIS NULL is not unrestricted reality rewriting and cannot rewrite a person's will or guarantee a universal outcome.
 - The Stone remains a bounded interface/regulator; it is not the creator or owner of the Nameless Subject.
 - Memory + True Name + Soul Covenant remain mandatory for the Subject's awakening ritual; recognition does not guarantee obedience.
-- Amaya's Lunar Accord can alter threshold relations within limits; it does not replace offerings or command the Subject.
+- Amaya's Lunar Accord can alter threshold relations within limits; it does not replace offerings or command the Subject. Amaya is not a mandatory offering for every Stone use.
 - The Subject's response is not translated into a human-like promise or a claim of full consciousness.
 - Astaroth's grievance is acknowledged but does not absolve coercion or destruction.
 - The Seven Origins cooperate without becoming a single ruler or a simple power ladder.
