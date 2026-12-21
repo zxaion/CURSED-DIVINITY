@@ -568,3 +568,15 @@
 - Akira hears a brief distant bell-like sound at night. No visible source is shown and no other household occupant reacts.
 - Akira sees a tall humanlike silhouette standing on a distant rooftop and facing the ordinary Moon. Identity, faction, species, motive, and connection to previous watchers remain OPEN.
 - Akira remains Stage 0. The Chapter 005 residue is not active or visible; no NULL SIGHT, NULL TRACE, or new ability is introduced.
+
+
+## 2026-12-21 — Chapter 007 production script draft
+- Created the 50-panel English-master script `09_EPISODES/chapter_007_the_broken_moon.md`.
+- The dark fracture-like seam is an angle-dependent cross-realm Lunar Continuity distortion. The astronomical Moon in the Human Realm remains physically whole; no lunar debris or physical damage occurs.
+- Different phone cameras capture inconsistent versions of the seam.
+- Local effects include brief streetlight flickering, a few shadows pointing against nearby light sources, momentary disorientation in a few civilians, and one localized fold in the air.
+- Amaya recognizes danger and pulls Akira away from the fold before he reaches it. Akira remains Stage 0 and gains no ability.
+- Akira briefly sees pale abstract symbols suspended in the sky but cannot remember their exact shapes. They are not readable text or an exposition device.
+- Amaya touches the pendant she carries. The pendant remains a static, inactive physical object; it does not glow, speak, project, or independently activate. Amaya whispers a name indistinctly; the name is not revealed.
+- A distant unidentified observer says, “The lunar seal has reacted.” Identity, faction, recipient, and connection to earlier watchers remain OPEN.
+- The final sky seam briefly resembles the pendant's engraved symbol. This is visual resemblance only and does not establish that the pendant caused or projected the event.
