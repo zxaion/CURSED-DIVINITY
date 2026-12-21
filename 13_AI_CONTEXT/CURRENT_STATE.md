@@ -411,3 +411,11 @@ Last updated: 2026-12-21
 - [x] Integrated Saga VI into the Saga Overview, Seven Sagas map, 700-Chapter Master Architecture, and Master Index.
 - [x] Focused roadmap QA passed; report: `13_AI_CONTEXT/PHASE_10_SAGA_VI_ROADMAP_QA.md`.
 - [ ] Lock Divine Realm archive provenance, sibling state, Amaya's Lunar Accord limits, Stone custody, Subject anomaly scope, and Chapter 560 state during detailed scripting.
+
+## Saga VII architecture — initial chapter roadmap completed (2026-12-21)
+- [x] Created `08_STORY_ARCS/saga_07_the_last_creation_detailed_architecture.md`.
+- [x] Created `08_STORY_ARCS/saga_07_the_last_creation_roadmap_561-700.md` with 140 sequential chapter beats in seven 20-chapter arcs.
+- [x] Integrated Saga VII into the Saga Overview, Seven Sagas map, 700-Chapter Master Architecture, and Master Index.
+- [x] Focused roadmap QA passed; report: `13_AI_CONTEXT/PHASE_10_SAGA_VII_ROADMAP_QA.md`.
+- [ ] Lock First Creator evidence, final ritual participants, GENESIS NULL operation limits/cost, Amaya's final authority, Astaroth's outcome, Subject response, and final character states during detailed scripting.
+- [x] Initial planning-level roadmaps now cover all 700 main chapters (001–700); these are not 700 finalized episode scripts.
