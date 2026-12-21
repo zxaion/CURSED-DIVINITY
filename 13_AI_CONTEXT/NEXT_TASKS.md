@@ -146,3 +146,15 @@ All 700 main chapters now have planning-level roadmap coverage across seven saga
 3. Resolve high-severity continuity findings before locking scripts.
 4. Begin detailed episode scripting in chapter order after the audit establishes the correct source material.
 5. Generate and QC Chapter 001 artwork panel-by-panel only after script and reference readiness; do not equate prompts with finished art.
+
+
+## Phase 11 — current production queue
+1. [x] Audit the Saga I Chapters 001–030 detailed outline against current canon and reader-reveal boundaries.
+2. [x] Audit the Chapters 031–060 roadmap and confirm it is macro-beat material, not a set of episode scripts.
+3. [x] Correct the unsupported Chapter 002 pendant provenance and the Chapter 016/020–022 pendant image, projection, and special-viewing implications.
+4. [ ] Extend the detailed Saga I outline through Chapters 031–060, using the roadmap as a planning source.
+5. [ ] Build scene-level continuity for Chapters 001–030: relative chronology, character knowledge, injury/recovery, clue custody, and faction knowledge.
+6. [ ] Write Chapter 002 as the next complete English-master episode script (40–60 panels), then proceed in chapter order.
+7. [ ] Keep panel prompts, generated artwork, artwork QC, and publisher approval as separate status gates.
+
+Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
