@@ -557,3 +557,10 @@ Last updated: 2026-12-21
 - [x] Chapter 009 script checked against the Saga I detailed outline and current continuity locks.
 - [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
 - Current script batch: Chapters 001–009 drafted; this is not an artwork completion count.
+
+
+## Saga I episode scripting — Chapter 010
+- [x] Added `09_EPISODES/chapter_010_dont_touch_my_sister.md` with 50 English-master panels.
+- [x] Reconciled Amaya's brief silver pulse with her Stage 0 Lunar Echo limits: involuntary, unstable, defensive, and not a full awakening.
+- [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
+- Current script batch: Chapters 001–010 drafted; this is not an artwork completion count.
