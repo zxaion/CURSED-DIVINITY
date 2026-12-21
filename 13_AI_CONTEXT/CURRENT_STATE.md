@@ -507,3 +507,16 @@ Last updated: 2026-12-21
 - The cause of the distortion, impacts, recording gap, and residue remains OPEN.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Next script in order: Chapter 006 — The Invisible World.
+
+
+## Phase 11 — Chapter 006 production script draft
+- [x] Created `09_EPISODES/chapter_006_the_invisible_world.md` as a complete 50-panel English-master vertical WEBTOON script.
+- [x] Akira finds multiple public reports of similar incidents and compares approximate times and locations.
+- [x] Similar public posts become unavailable; the cause and responsible party remain unknown.
+- [x] A generic public-safety notice describes infrastructure failures.
+- [x] Amaya asks Akira to stop researching and admits only that some things exist beyond ordinary human perception.
+- [x] At night Akira hears a brief distant bell-like sound and sees a tall unidentified silhouette on a rooftop facing the ordinary Moon.
+- [x] Akira remains Stage 0; no new power, residue effect, NULL SIGHT, NULL TRACE, or Eidolon path.
+- The source of removed posts, bell-like sound, and rooftop silhouette remains OPEN.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Next script in order: Chapter 007 — The Broken Moon.
