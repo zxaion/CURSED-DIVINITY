@@ -527,3 +527,12 @@
 - The pendant remains wrapped and in Amaya's possession in the Chapter 002 home scene; Akira does not handle or take it.
 - The unidentified observer's photograph and red circle are not known to Akira or Amaya.
 - Script remains DRAFT; no artwork or publisher approval is implied.
+
+
+## 2026-12-21 — Chapter 003 production script draft
+- Created the 50-panel English-master script `09_EPISODES/chapter_003_breakfast_war.md`.
+- Akira and Amaya's domestic contest remains affectionate and grounded; no supernatural ability is used.
+- Akira's money sensitivity is shown without establishing exact income, debt, or family financial history.
+- Amaya leaves for an appointment whose purpose and destination remain OPEN.
+- The same unidentified watcher from Chapter 002 attempts an unexplained phone scan of the pendant concealed beneath Amaya's clothing. No successful readout or result is shown; Akira and Amaya remain unaware.
+- Pendant provenance, function, attachment method, watcher identity/faction, and scan capability remain OPEN.
