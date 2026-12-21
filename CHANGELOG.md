@@ -542,3 +542,11 @@
 - Defined the first supervised field mission across Chapters 048–055 and kept its resolution dependent on teamwork and evidence.
 - Locked Akira at Stage 0 through Chapter 052; Chapter 053 introduces only bounded NULL SIGHT perception of one trigger-anchor-effect relation, with no cancellation.
 - Established Chapter 060 as the Saga I handoff to Arcane Academy; scripts, artwork, and publisher approval remain outstanding.
+
+
+## 2026-12-21 — Phase 11 Saga I continuity audit, Batch 4
+- Audited the Chapter 001–060 planning block for relative chronology, character knowledge boundaries, injury/recovery continuity, clue and evidence custody, and faction awareness.
+- Corrected Chapter 021: removed the Moonveil Pendant's projected-symbol behavior; Akira now compares a sketch based on the operative insignia with a separate incident record.
+- Confirmed Amaya's on-page abduction in Chapter 019, Kael's first on-page appearance in Chapter 039, Akira's Stage 0 status through Chapter 052, and first bounded NULL SIGHT in Chapter 053.
+- Kept unsupported dates, travel durations, injury selections, recovery intervals, evidence custody details, and Amaya's parallel captivity chronology OPEN.
+- Added `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md` and synchronized the Master Index and AI handoff documents.
