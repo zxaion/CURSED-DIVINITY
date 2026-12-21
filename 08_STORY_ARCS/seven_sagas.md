@@ -27,6 +27,17 @@ See [Saga IV Detailed Architecture](saga_04_abyssal_descent_detailed_architectur
 ## V — The Divine War (301–420)
 Veil Accord fractures; factions split; humanity confronts the supernatural; divine and fallen forces clash. The conflict must have traceable causes and civilian, political, and institutional consequences.
 
+## V — The Divine War (301–420) — detailed arc structure
+
+- Evidence of Breach (301–320): authenticate archive evidence and trace the Accord failure chain.
+- Sixfold Dissent (321–340): six realm interests and a limited protection coalition.
+- The Human Witness (341–360): civilian consequences and the limits of concealment.
+- The Broken Compact (361–380): reform attempts and fracture of the old enforcement arrangement.
+- War of Thresholds (381–400): route conflict, evacuation, and false-flag operations.
+- The Divine Gate (401–420): authorized, limited entry into the Divine Realm.
+
+See [Saga V Detailed Architecture](saga_05_the_divine_war_detailed_architecture.md) and [Saga V Chapter Roadmap 301–420](saga_05_the_divine_war_roadmap_301-420.md).
+
 ## VI — The Eternal Moon (421–560)
 Journey into the Divine Realm; explore Tsukuyomi's legacy at its deeper scale; develop Amaya's agency and power; confront the Stone's truth and the consequences of the siblings' separation.
 
