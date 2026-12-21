@@ -58,6 +58,11 @@
 
 **Disposition:** VERIFIED AS A RULE; per-chapter application remains OPEN — record what each character knows, suspects, misunderstands, or has not yet learned. Do not let a character act on information merely because it appears in the author-side canon.
 
+### F10-18 — Amaya's opening status contradicted the Chapter 019 abduction
+**Finding:** The roadmap and Saga I outline place Amaya on-page with Akira during Chapters 001–018 and depict her abduction in Chapter 019. The previous Character Status snapshot incorrectly described her as already abducted before the main story opened.
+
+**Disposition:** RESOLVED — Character Status, Chronology Ledger, and Character State Ledger now record Amaya in the Human Realm with Akira at the Chapter 001 opening and abducted on-page in Chapter 019. Her captivity and independent activity continue after that event; exact elapsed time remains OPEN.
+
 ## 3. Continuity locks retained
 - The Human Realm's astronomical Moon is not physically split; the Broken Moon is a cross-realm Lunar Continuity wound.
 - Moonveil Pendant holds an incomplete pre-abduction phase-imprint; it is not a remote locator, Stone component, playback device, or universal key.
