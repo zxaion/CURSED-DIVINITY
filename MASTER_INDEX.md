@@ -110,3 +110,5 @@
 - [Phase 10 Repository Continuity Audit — Batch 4](13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_4.md)
 
 - [Phase 10 Repository Continuity Audit — Batch 5](13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_5.md)
+
+- [Phase 10 — Saga IV Roadmap QA](13_AI_CONTEXT/PHASE_10_SAGA_IV_ROADMAP_QA.md)
