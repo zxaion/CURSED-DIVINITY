@@ -579,3 +579,13 @@
 - Kept Akira at Stage 0 and introduced no supernatural ability or confirmed faction.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Updated the Master Index and production handoff documents.
+
+
+## 2026-12-21 — Chapter 005 English-master production script draft
+- Added `09_EPISODES/chapter_005_a_strange_incident.md` as a 50-panel vertical WEBTOON script.
+- Akira witnesses a subtle air distortion around a pedestrian, helps them avoid a second unexplained impact, and observes a crack in empty pavement.
+- Bystanders offer ordinary explanations; a phone recording does not show the cause.
+- A tiny matte dark residue appears after Akira touches the damaged surface. At home it briefly moves against gravity and disappears beneath intact skin.
+- Akira remains Stage 0; no conscious ability, NULL SIGHT, NULL TRACE, or Eidolon classification is introduced.
+- Cause and meaning of the incident remain OPEN. Script remains DRAFT; artwork, artwork QC, and publisher approval are separate.
+- Updated Master Index and production handoff documents.
