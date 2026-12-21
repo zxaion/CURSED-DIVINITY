@@ -495,3 +495,15 @@ Last updated: 2026-12-21
 - The meaning of “Miss Amahara,” visitor identity/faction, camera gap cause, and relationship to the Chapter 002 watcher remain OPEN.
 - Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
 - Next script in order: Chapter 005 — A Strange Incident.
+
+
+## Phase 11 — Chapter 005 production script draft
+- [x] Created `09_EPISODES/chapter_005_a_strange_incident.md` as a complete 50-panel English-master vertical WEBTOON script.
+- [x] Akira witnesses a subtle air distortion around a pedestrian during an ordinary crossing.
+- [x] An unexplained impact knocks the pedestrian off balance; Akira pulls them clear before a second impact cracks the empty pavement.
+- [x] Bystanders offer ordinary explanations; a phone recording does not show the cause.
+- [x] A tiny matte dark residue appears after Akira touches the damaged surface. At home it briefly moves against gravity and disappears beneath intact skin.
+- [x] Akira remains Stage 0; no conscious power use, NULL SIGHT, NULL TRACE, or Eidolon classification.
+- The cause of the distortion, impacts, recording gap, and residue remains OPEN.
+- Script remains DRAFT; artwork, artwork QC, and publisher approval are separate pending stages.
+- Next script in order: Chapter 006 — The Invisible World.
