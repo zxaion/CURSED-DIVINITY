@@ -621,3 +621,9 @@
 - Final panel shows one eye with a brief unnatural red pupil contraction; no full face reveal.
 - Akira remains Stage 0. Script remains DRAFT; artwork and approval are separate.
 - Updated Master Index and production handoff documents.
+
+
+## 2026-12-21 — Chapter 009 production script
+- Added `09_EPISODES/chapter_009_the_red_eyed_stranger.md` with 50 numbered panels, English dialogue, camera/action direction, SFX, and panel image prompts.
+- Preserved the outline's hostile encounter and capability gap: Akira escapes through improvised use of an ordinary fire alarm and public-space visual clutter, not a new power.
+- Kept the entity's identity, faction, information source, and “moon-blood” meaning unresolved. Chapter remains DRAFT; no artwork is claimed as complete.
