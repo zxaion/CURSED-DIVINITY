@@ -397,3 +397,10 @@ Last updated: 2026-12-21
 - [ ] Lock Saga IV's final route, exact injuries, evidence custody, and Amaya synchronization only when detailed scripts establish them.
 
 - [x] Focused Saga IV roadmap QA passed: 100 sequential chapter rows (201–300), five 20-chapter arcs, and selected canon safeguards verified. Report: `13_AI_CONTEXT/PHASE_10_SAGA_IV_ROADMAP_QA.md`.
+
+## Saga V architecture — initial chapter roadmap completed (2026-12-21)
+- [x] Created `08_STORY_ARCS/saga_05_the_divine_war_detailed_architecture.md`.
+- [x] Created `08_STORY_ARCS/saga_05_the_divine_war_roadmap_301-420.md` with 120 sequential chapter beats in six 20-chapter arcs.
+- [x] Integrated Saga V into the Saga Overview, Seven Sagas map, 700-Chapter Master Architecture, and Master Index.
+- [x] Focused roadmap QA passed; report: `13_AI_CONTEXT/PHASE_10_SAGA_V_ROADMAP_QA.md`.
+- [ ] Lock exact route, evidence custody, coalition membership, Amaya synchronization, Phase Debt, and Chapter 420 state during detailed scripting.
