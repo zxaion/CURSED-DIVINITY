@@ -599,3 +599,14 @@
 - A brief distant bell-like sound and a tall unidentified rooftop silhouette facing the ordinary Moon form the cliffhanger.
 - Akira remains Stage 0; no new ability or supernatural residue effect is shown. Script remains DRAFT; artwork and approval are separate.
 - Updated Master Index and production handoff documents.
+
+
+## 2026-12-21 — Chapter 007 English-master production script draft
+- Added `09_EPISODES/chapter_007_the_broken_moon.md` as a 50-panel vertical WEBTOON script.
+- Established the angle-dependent lunar seam as a cross-realm Lunar Continuity distortion; the Human Realm Moon remains physically whole.
+- Added inconsistent phone captures, localized streetlight/shadow anomalies, brief civilian disorientation, and a localized air fold.
+- Amaya pulls Akira away from the fold; Akira briefly sees pale abstract sky symbols but cannot recall them.
+- Amaya touches the inactive pendant and whispers an indistinct name. The distant unidentified observer reports, “The lunar seal has reacted.”
+- The final seam briefly resembles the pendant's engraved symbol, without proving pendant causation.
+- Akira remains Stage 0. Script remains DRAFT; artwork and approval are separate.
+- Updated Master Index and production handoff documents.
