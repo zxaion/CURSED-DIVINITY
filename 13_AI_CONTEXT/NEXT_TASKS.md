@@ -158,3 +158,11 @@ All 700 main chapters now have planning-level roadmap coverage across seven saga
 7. [ ] Keep panel prompts, generated artwork, artwork QC, and publisher approval as separate status gates.
 
 Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
+
+
+## Phase 11 — Batch 3 completed; production queue
+- [x] Expand Saga I Chapters 031–060 into a detailed outline: `08_STORY_ARCS/saga_01_the_hidden_world_detailed_outline_031-060.md`.
+- [ ] Audit Chapters 001–060 as one continuous block for chronology, character knowledge, injury/recovery, clue/evidence custody, and faction awareness.
+- [ ] Create or update scene-level ledger entries only when scripts establish exact events; keep unsupported dates, durations, routes, and recovery intervals OPEN.
+- [ ] Write Chapter 002 as a complete English master script with 40–60 panels, then proceed in chapter order.
+- [ ] Keep prompts, generated panels, artwork QC, and publisher approval as distinct production states.
