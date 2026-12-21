@@ -210,3 +210,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Keep the cause of the air distortion, impacts, and dark residue unresolved until their planned reveals.
 - [ ] Do not treat the residue event as an awakening or a controlled ability.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
+
+
+## Phase 11 — Chapter 006 script draft completed
+- [x] Create Chapter 006 as a 50-panel English-master script: `09_EPISODES/chapter_006_the_invisible_world.md`.
+- [ ] Review Chapter 006 for research-sequence clarity, dialogue, pacing, continuity, and visual references.
+- [ ] Write Chapter 007 — The Broken Moon as the next production script.
+- [ ] Preserve the rooftop silhouette, bell-like sound, and removed-post pattern as unresolved clues.
+- [ ] Do not introduce the Broken Moon lunar distortion before Chapter 007.
+- [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
