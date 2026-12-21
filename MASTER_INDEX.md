@@ -61,6 +61,10 @@
 - [Episode Script Template](09_EPISODES/episode_template.md)
 - [Chapter 001 — An Ordinary Day (50-panel production draft)](09_EPISODES/chapter_001_an_ordinary_day.md)
 
+## Saga IV — Abyssal Descent (201–300)
+- [Saga IV — Detailed Architecture](08_STORY_ARCS/saga_04_abyssal_descent_detailed_architecture.md)
+- [Saga IV — Chapter Roadmap 201–300](08_STORY_ARCS/saga_04_abyssal_descent_roadmap_201-300.md)
+
 ## Visual and AI production
 - [Art Direction](11_VISUAL_BIBLE/art_direction.md)
 - [Primary Visual Validation — Characters & Kurogane Residence](11_VISUAL_BIBLE/primary_visual_validation.md)
