@@ -104,3 +104,14 @@ Next:
 1. During scripting, lock evidence custody, witness protection, coalition mandates, route conditions, Amaya's parallel-thread actions and Phase Debt, and Chapter 420 state.
 2. Build Saga VI — The Eternal Moon (421–560) around Amaya's agency, deeper Tsukuyomi legacy, the Stone's original purpose, and the siblings' choices.
 3. Preserve the distinction between the old Veil Accord enforcement arrangement (fractured in Saga V) and any later reform or replacement; do not restore it by fiat.
+
+## Saga VI — The Eternal Moon (421–560)
+Initial architecture and roadmap are drafted and structurally checked:
+- `08_STORY_ARCS/saga_06_the_eternal_moon_detailed_architecture.md`
+- `08_STORY_ARCS/saga_06_the_eternal_moon_roadmap_421-560.md`
+- QA: `13_AI_CONTEXT/PHASE_10_SAGA_VI_ROADMAP_QA.md`
+
+Next:
+1. During scripting, lock Divine Realm archive provenance, sibling trust state, Amaya's Lunar Accord limits and Phase Debt, Stone custody, Subject anomaly scope, and Chapter 560 state.
+2. Build Saga VII — The Last Creation (561–700) with a final conflict that resolves the creation mystery and Astaroth's endgame without granting unrestricted power or predetermining character fates.
+3. Keep the proposed ending in `seven_sagas.md` PROPOSED until the final saga architecture earns and resolves it.
