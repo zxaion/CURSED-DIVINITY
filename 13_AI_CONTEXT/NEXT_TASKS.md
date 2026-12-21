@@ -201,3 +201,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Preserve “Miss Amahara,” the visitor's identity, the corrupted camera interval, and any connection to the Chapter 002 watcher as unresolved until their planned reveal.
 - [ ] Track the disturbed pendant drawer and plain card without assigning unsupported origin or function.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
+
+
+## Phase 11 — Chapter 005 script draft completed
+- [x] Create Chapter 005 as a 50-panel English-master script: `09_EPISODES/chapter_005_a_strange_incident.md`.
+- [ ] Review Chapter 005 for action readability, panel rhythm, dialogue, continuity, and visual references.
+- [ ] Write Chapter 006 — The Invisible World as the next production script.
+- [ ] Keep the cause of the air distortion, impacts, and dark residue unresolved until their planned reveals.
+- [ ] Do not treat the residue event as an awakening or a controlled ability.
+- [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
