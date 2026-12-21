@@ -23,6 +23,10 @@ Saga IV — Abyssal Descent (201–300) is structured into five arcs: The Thresh
 
 Saga V — The Divine War (301–420) is structured into six arcs: Evidence of Breach (301–320), Sixfold Dissent (321–340), The Human Witness (341–360), The Broken Compact (361–380), War of Thresholds (381–400), and The Divine Gate (401–420). See [Saga V Detailed Architecture](saga_05_the_divine_war_detailed_architecture.md) and [Saga V Chapter Roadmap 301–420](saga_05_the_divine_war_roadmap_301-420.md).
 
+## Saga VI detailed development
+
+Saga VI — The Eternal Moon (421–560) is structured into seven arcs: The Archive Beyond the Court (421–440), The Custodian's Silence (441–460), The Distance Between Us (461–480), The Lunar Accord (481–500), The Stone Before the War (501–520), The Subject's Answer (521–540), and The Eternal Moon (541–560). See [Saga VI Detailed Architecture](saga_06_the_eternal_moon_detailed_architecture.md) and [Saga VI Chapter Roadmap 421–560](saga_06_the_eternal_moon_roadmap_421-560.md).
+
 ## Counting and adaptation rule
 
 Only the numbered main narrative Chapters 001–700 count toward the 700-chapter target. Development chapters, bonus stories, side stories, movie/animation adaptation chapters, and promotional specials are separately identified and do not increase the main count. Adaptation-only material cannot silently override main canon.
