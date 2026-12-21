@@ -97,3 +97,5 @@
 - [Phase 10 Repository Continuity Audit — Batch 3](13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_3.md)
 
 - [Phase 10 Repository Continuity Audit — Batch 4](13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_4.md)
+
+- [Phase 10 Repository Continuity Audit — Batch 5](13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_5.md)
