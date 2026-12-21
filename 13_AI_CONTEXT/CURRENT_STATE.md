@@ -364,3 +364,11 @@ Last updated: 2026-12-21
 - [x] Confirmed the Shadow Guild remains decentralized and only partially infiltrated; Tessa Ruun and Iven Marr remain missing, not confirmed dead.
 - [x] Confirmed visual authority remains owner-approved anime-forward references; generated art is not canon until accepted.
 - [ ] Continue line-by-line audit of remaining character, faction, artifact, episode, and historical planning documents.
+
+
+## Phase 10 — repository continuity audit Batch 3 (2026-12-21)
+- [x] Corrected stale OPEN_MYSTERIES entries for Eternal Soul Stone history, offering rules, Amaya's Lunar Authority, and Soul Rebellion.
+- [x] Replaced the stale Character Status snapshot with a pre-episode baseline and explicit character-knowledge boundaries.
+- [x] Set Akira's opening NULL GENESIS state to Stage 0 — Dormant Irregularity; Amaya's baseline to Lunar Echo (latent); and Astaroth's authority to bounded Cinder Authority.
+- [x] Clarified Kael's established dossier/arc status while leaving first appearance placement open.
+- [ ] Continue the full line-by-line audit and 001–200 chapter continuity checks.
