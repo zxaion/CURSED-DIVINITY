@@ -1,0 +1,744 @@
+# SEVEN SAGA — SAGA I: THE HIDDEN WORLD
+## Detailed Chapter Outline — Chapters 031–060
+
+**Status:** Assistant-authored detailed planning outline under delegated creative authority; individual scripts remain unproduced and publisher approval remains outstanding.  
+**Saga:** I — The Awakening  
+**Chapter range:** 031–060  
+**Language master:** English  
+**Production target:** 40–60 panels per episode  
+**Visual direction:** Premium anime-stylized Korean WEBTOON, following the approved Visual Bible and character references.
+
+## 1. Block purpose
+
+This block moves Akira from a civilian who has entered the hidden world into a supervised, unproven candidate of the Eclipse Order. He learns the social and institutional rules of supernatural life, meets the first members of his future circle, and experiences a first field operation in which his lack of conventional Eidolon ability becomes a real tactical liability.
+
+The block must not turn Akira into a competent hunter overnight. His progress is observational, physical, and relational before it becomes supernatural. His first deliberate, narrowly useful anomaly expression is **NULL SIGHT in Chapter 053**. NULL SIGHT identifies one active relation through trigger, anchor, and effect; it does not cancel the relation or automatically win the encounter.
+
+## 2. Continuity and reveal locks
+
+- Akira remains Stage 0 — Dormant Irregularity through Chapter 052. He has no reliable supernatural combat ability and is not assigned an ordinary Eidolon path.
+- NULL SIGHT first manifests in Chapter 053. It is brief, difficult, and costly; it gives information, not direct destructive power.
+- NULL GENESIS is not a seventh Eidolon path, not an Origin, and not a transformation.
+- The six Eidolon paths are Aura, Arcana, Soul, Curse, Divine, and Abyssal. Their institutional explanations must be introductory, not exhaustive encyclopedic lectures.
+- The Eclipse Order is useful but imperfect. It protects people while also prioritizing containment, procedure, and risk management.
+- Kael's first on-page appearance is Chapter 039. His Glass Reliquary history, Ash Register, and Forced Soul Covenant must not be fully disclosed at introduction.
+- Reina, Lucien, Miko, and Seraphine enter through distinct story functions. Do not introduce the entire supporting cast in one exposition scene.
+- Amaya remains an independent off-page captivity thread after Chapter 019. Do not imply that she is inactive or that Akira's progress is the only story movement.
+- Do not assign exact calendar dates, travel durations, injuries, recovery times, or artifact custody without a scripted event establishing them.
+- The Black Seraphim's presence should be shown through evidence, operatives, and consequences; do not reveal Astaroth's complete plan.
+- The first field mission is a supervised investigation with a defined containment objective, not a full-scale war.
+- Every chapter is planned for 40–60 panels. A final script may vary only with a clear pacing rationale.
+
+## 3. Detailed chapter outlines
+
+## CHAPTER 031 — THE ECLIPSE ORDER
+
+**Purpose:** Introduce the Eclipse Order as an operating institution with responsibilities, rules, and internal tensions.
+
+**Conflict:** Akira expects direct answers about Amaya. The Order's intake officer insists on a medical check, identity verification, and a preliminary incident statement before discussing restricted records.
+
+**Character development:** Akira learns that entering the hidden world does not grant him immediate access to its secrets. He pushes back, but begins to understand that information has security consequences.
+
+**Key scenes:**
+- Open on the underground concourse from Chapter 028–030, then follow Akira into an administrative and medical wing.
+- Show practical institutional activity: incident boards, field dispatch staff, sealed evidence lockers, medical personnel, and supervised training rooms.
+- Akira is asked to recount the Kurogane residence incident. He distinguishes what he saw from what he assumes.
+- An officer explains the Order's public-facing mission: investigate supernatural threats, protect civilians, and contain dangerous incidents.
+- Akira notices that some files are redacted even from junior staff.
+- The hunter who brought him in argues for supervised cooperation rather than detention.
+- Akira negotiates for access to verified information concerning Amaya, not unrestricted access to every classified file.
+
+**Cliffhanger:** The intake officer opens Akira's assessment record. Its Eidolon-path field is blank.
+
+## CHAPTER 032 — SIX PATHS
+
+**Purpose:** Explain the six recognized Eidolon paths through a visual demonstration.
+
+**Conflict:** Akira assumes every supernatural ability is a variation of the same energy. An instructor challenges that assumption and refuses to simplify distinct disciplines into a single ranking.
+
+**Character development:** Akira begins to replace vague fear with structured observation. He realizes that he lacks even the vocabulary needed to understand the people around him.
+
+**Key scenes:**
+- A short guided tour of a demonstration hall, with six controlled stations.
+- Aura demonstration: reinforcement of body, speed, and defense.
+- Arcana demonstration: a formula-based rune construct with visible setup and concentration.
+- Soul demonstration: controlled interaction with a harmless spirit-signature or perception exercise.
+- Curse demonstration: a supervised binding/debuff construct shown on an inert target.
+- Divine demonstration: a limited blessing or inherited authority effect, clearly distinct from ordinary spellcraft.
+- Abyssal demonstration: a sealed, tightly bounded distortion effect under strict safety controls.
+- The instructor explains that hybrids require compatibility and training; they are not automatically superior.
+- Akira asks which path suits someone who has no measurable affinity. The instructor answers that the assessment must come first.
+
+**Cliffhanger:** Akira's temporary evaluation band fails to display any path indicator.
+
+## CHAPTER 033 — THE AWAKENED
+
+**Purpose:** Show the daily reality of young Eidolon users and establish that talent creates social pressure.
+
+**Conflict:** Akira is placed in a supervised candidate group. Several candidates question why an unclassified civilian is allowed to observe their training.
+
+**Character development:** Akira learns to read the room without immediately turning every insult into a fight. His dry humor makes one person laugh and another more irritated.
+
+**Key scenes:**
+- Introduce a mixed group of candidates practicing basic control and safety procedures.
+- Akira watches how each trainee's path affects stance, preparation, and energy management.
+- A candidate's uncontrolled technique is stopped by an instructor before it becomes dangerous.
+- Akira asks practical questions about equipment costs, repair responsibility, and field compensation.
+- A candidate mocks his lack of a path. Akira answers calmly rather than posturing.
+- The hunter explains that awakened status does not equal field readiness.
+- Akira sees a notice listing injuries and suspensions from previous training cycles.
+
+**Cliffhanger:** A candidate asks Akira to demonstrate his ability. He has nothing reliable to show.
+
+## CHAPTER 034 — THE EVALUATION
+
+**Purpose:** Establish the assessment protocol and the difference between a measured result and a complete identity.
+
+**Conflict:** Akira undergoes physical, mental-focus, and Eidolon-response tests. The ordinary instruments return inconsistent or incomplete readings.
+
+**Character development:** Akira is forced to admit that intelligence and observation cannot substitute for physical conditioning or an established power path.
+
+**Key scenes:**
+- Baseline medical and movement checks establish his current civilian conditioning.
+- A focus test measures his ability to maintain attention under distraction.
+- A controlled Eidolon-response instrument is activated by an instructor; Akira produces no stable path signature.
+- One instrument registers a brief irregular reading, then resets before staff can reproduce it.
+- Akira refuses to exaggerate the result or claim an ability he cannot repeat.
+- The hunter requests that the irregular reading be preserved rather than discarded.
+- The evaluator marks the result inconclusive, not proof of a hidden combat power.
+
+**Cliffhanger:** A sealed diagnostic copy is automatically routed to a restricted research desk.
+
+## CHAPTER 035 — NO CLASSIFICATION
+
+**Purpose:** Confirm that Akira does not fit the standard six-path classification.
+
+**Conflict:** The assessment committee disagrees over whether Akira should remain a candidate, be treated as a civilian witness, or be placed under observation.
+
+**Character development:** Akira recognizes that being unusual does not make him valuable or safe. He insists on being judged by what he can actually do.
+
+**Key scenes:**
+- A restrained review meeting examines the incomplete diagnostic.
+- One official argues that an unclassified person should not enter field training.
+- Another notes that Akira was directly exposed to an active supernatural incident and may hold relevant evidence.
+- The hunter argues for basic supervised instruction, not unrestricted field deployment.
+- Akira is invited to state his objective. He says he wants to find Amaya, not become a weapon.
+- The committee approves a provisional candidate status with strict supervision and no independent missions.
+- The irregular diagnostic is stored separately from ordinary path records.
+
+**Cliffhanger:** A research annotation appears on the restricted copy: “No recognized path signature. Re-test under controlled conditions.”
+
+## CHAPTER 036 — THE WEAKEST CANDIDATE
+
+**Purpose:** Make Akira's physical and technical limitations visible in a fair comparison.
+
+**Conflict:** During a basic candidate exercise, Akira cannot match the speed, reinforcement, or reaction time of awakened trainees.
+
+**Character development:** He stops pretending that clever observations alone will protect him. He accepts that he must build fundamentals.
+
+**Key scenes:**
+- Candidates complete a simple obstacle and response course.
+- Akira misjudges the speed of an Aura-enhanced trainee and loses the first exchange.
+- He attempts to compensate with prediction but is caught by a feint.
+- The instructor explains that reading an opponent is useless if the body cannot respond in time.
+- Akira notices a repeated footwork error in one trainee but cannot exploit it physically.
+- A candidate offers unsolicited advice; Akira initially rejects it, then asks one specific follow-up question.
+- The board places him at the bottom of the provisional group, with the result marked as a baseline rather than a permanent rank.
+
+**Cliffhanger:** Akira signs up for the earliest available fundamentals session.
+
+## CHAPTER 037 — THE FIRST TRAINING
+
+**Purpose:** Begin Akira's physical and tactical training without granting supernatural shortcuts.
+
+**Conflict:** Akira's first session focuses on balance, footwork, falling safely, and defensive positioning. He wants to move on to weapon training, but the instructor refuses.
+
+**Character development:** He learns that discipline is repetitive and often unglamorous. His motivation is tested by small failures rather than one dramatic defeat.
+
+**Key scenes:**
+- Warm-up and movement screening reveal uneven conditioning and inefficient habits.
+- The instructor demonstrates stance, distance management, and safe disengagement.
+- Akira repeatedly steps too far forward when trying to counter.
+- A paired drill exposes his habit of staring at an opponent's hands instead of reading the whole body.
+- He asks to use a katana; the instructor explains that weapon training comes after safe movement and supervised fundamentals.
+- Akira records three corrections in a small notebook.
+- A quiet end beat shows him practicing one footwork sequence alone after the session.
+
+**Cliffhanger:** The instructor adds a new rule to Akira's training card: “No weapon until control is consistent.”
+
+## CHAPTER 038 — THE PAIN OF WEAKNESS
+
+**Purpose:** Show the emotional cost of slow progress and the danger of overcompensation.
+
+**Conflict:** Akira tries to train beyond the assigned limit after watching stronger candidates. Fatigue ruins his technique and he fails a simple defensive drill.
+
+**Character development:** He recognizes that impatience is another form of poor judgment. He must learn to ask for help before a mistake becomes an injury.
+
+**Key scenes:**
+- Akira arrives early and repeats the drill without supervision.
+- He ignores the planned rest interval and begins making avoidable errors.
+- During the formal session, his timing collapses under pressure.
+- The instructor stops the drill before a preventable injury occurs.
+- Akira snaps that he cannot afford to waste time while Amaya is missing.
+- The hunter reminds him that a reckless trainee is one more person someone else must rescue.
+- Akira reluctantly accepts a modified training schedule and a recovery check.
+- A small, quiet beat shows him crossing out an unrealistic training target in his notebook.
+
+**Cliffhanger:** From an upper observation level, an unseen observer watches Akira's session and records his name.
+
+## CHAPTER 039 — THE SILENT OBSERVER
+
+**Purpose:** Introduce Kael through behavior, not exposition, and establish his independent agenda.
+
+**Conflict:** Akira notices that someone has been observing the candidate floor. When he follows the figure, he finds Kael near a restricted corridor. Kael refuses to explain what he is investigating.
+
+**Character development:** Akira encounters someone whose silence is deliberate rather than dismissive. He learns that not every potential ally will explain themselves.
+
+**Key scenes:**
+- Kael observes a security route and the movement of sealed evidence containers.
+- Akira catches a small inconsistency in Kael's route and follows at a distance.
+- Kael notices him immediately and asks why he is there.
+- Akira answers with a dry remark about being watched by people who dislike being watched.
+- Kael studies Akira's provisional file without revealing how he obtained access.
+- A brief exchange shows Kael knows the name Black Seraphim, but he does not explain his past.
+- Kael warns Akira that the Order's records are not the same thing as the truth.
+- A conditional truce forms: Akira will not expose Kael's presence if Kael shares only information he can verify.
+
+**Cliffhanger:** Kael notices a faint trace pattern on a sealed document case and quietly changes his route.
+
+## CHAPTER 040 — THE CRIMSON FIST
+
+**Purpose:** Introduce Reina Ashford through a practical training conflict and establish her disciplined approach.
+
+**Conflict:** Akira is assigned to a paired movement drill with Reina. She objects to being paired with someone who lacks basic conditioning and treats the exercise as a waste of time.
+
+**Character development:** Akira discovers that Reina's bluntness comes from a serious commitment to safety and competence, not simple arrogance.
+
+**Key scenes:**
+- Reina demonstrates controlled Aura reinforcement and precise martial footwork.
+- Akira fails to maintain distance during their first drill.
+- Reina stops the exchange before he is hurt and criticizes his refusal to protect his balance.
+- Akira responds that she telegraphs her opening stance; she challenges him to prove it.
+- He identifies the pattern but cannot physically exploit it.
+- The instructor explains that seeing a weakness and reaching it are separate skills.
+- Reina accepts that Akira's observation has value, though his delivery irritates her.
+- They agree to repeat the drill under stricter conditions.
+
+**Cliffhanger:** Reina tells Akira that if he wants to survive outside the facility, he must stop treating training like an argument.
+
+## CHAPTER 041 — A BAD FIRST IMPRESSION
+
+**Purpose:** Turn Akira and Reina's friction into the beginning of mutual respect.
+
+**Conflict:** A controlled team exercise pairs Akira with Reina. Akira improvises without communicating; Reina follows the agreed formation and the pair loses the objective.
+
+**Character development:** Akira learns that being clever in isolation can endanger a teammate. Reina learns that strict plans must account for unexpected information.
+
+**Key scenes:**
+- The exercise uses a moving target and a harmless capture marker.
+- Akira spots a shortcut and leaves the assigned position without warning.
+- Reina commits to the original plan and is forced to cover the gap.
+- The pair loses the marker and receives a clear breakdown of their errors.
+- Akira admits he should have communicated before changing the plan.
+- Reina acknowledges that she ignored a valid observation because she disliked his attitude.
+- They repeat a simplified drill, this time using a clear signal before changing positions.
+- Neither calls the other a friend; the change is practical, not sentimental.
+
+**Cliffhanger:** An instructor announces that the next candidate demonstration will be led by an academy-affiliated prodigy.
+
+## CHAPTER 042 — THE ARCANE PRODIGY
+
+**Purpose:** Introduce Lucien Valcrest and contrast formal mastery with Akira's improvisational observation.
+
+**Conflict:** Lucien demonstrates a complex Arcana construct and dismisses Akira's questions as the curiosity of someone who cannot use Eidolon.
+
+**Character development:** Akira recognizes that Lucien's skill is real, but so is his insecurity about being challenged.
+
+**Key scenes:**
+- Lucien performs a precise rune sequence with controlled elemental output.
+- The demonstration emphasizes preparation, geometry, and concentration rather than spectacle alone.
+- Akira asks why one rune is redundant in the sequence.
+- Lucien explains that the extra rune stabilizes the construct under variable conditions.
+- Akira points out that the demonstration environment is unusually stable.
+- Lucien takes the observation as an insult and invites Akira to attempt the exercise.
+- Akira cannot activate the construct, but correctly identifies one setup dependency.
+- Lucien ends the demonstration and tells Akira that analysis without capability is incomplete.
+
+**Cliffhanger:** Lucien's instructor assigns him to observe the provisional candidate group for an upcoming assessment.
+
+## CHAPTER 043 — THE PERFECT FAILURE
+
+**Purpose:** Let Lucien's perfectionism collide with Akira's incomplete but useful perspective.
+
+**Conflict:** Lucien supervises a low-risk rune calibration exercise. A minor instability appears, and Lucien initially insists the setup is correct.
+
+**Character development:** Akira learns not to confuse being right about one detail with understanding the whole system. Lucien receives a first, small challenge to his certainty.
+
+**Key scenes:**
+- Lucien explains the calibration sequence and safety boundary.
+- Akira notices that a surface marker has shifted from its reference position.
+- Lucien dismisses the warning because the rune pattern itself is correct.
+- The construct begins to drift; the instructor shuts it down before it escalates.
+- The failure is traced to the shifted marker, not Lucien's core formula.
+- Lucien is embarrassed and blames the room setup.
+- Akira points out that checking the environment is part of a perfect procedure.
+- Lucien refuses an apology but privately reviews the calibration record.
+
+**Cliffhanger:** Lucien sees Akira's name on the first field-assignment candidate list and objects.
+
+## CHAPTER 044 — A STRANGE LITTLE SPIRIT
+
+**Purpose:** Introduce Miko as an ancient but incomplete source of knowledge and a source of natural comedy.
+
+**Conflict:** A small spirit slips into a supervised storage area and begins eating a ration packet. Akira is blamed because he is the newest candidate nearby.
+
+**Character development:** Akira discovers that the hidden world contains personalities and ordinary annoyances, not just threats. Miko discovers that Akira is difficult to impress.
+
+**Key scenes:**
+- A storage clerk finds an opened food container and follows a trail of crumbs.
+- Akira denies taking it; the denial is interrupted by Miko chewing behind a stack of supplies.
+- Miko introduces itself with exaggerated dignity, then immediately asks whether there is more food.
+- Akira questions Miko's age and receives an evasive, contradictory answer.
+- Miko recognizes a fragment of an old symbol in an unrelated training text but cannot identify its full meaning.
+- A staff member confirms that Miko is a known, supervised spirit visitor, not a captured specimen.
+- Akira negotiates repayment for the missing ration because the clerk intends to charge the candidate group.
+- Miko agrees to help identify the symbol in exchange for food, but the deal is deliberately modest.
+
+**Cliffhanger:** Miko recognizes a second mark in the archive and becomes unusually quiet.
+
+## CHAPTER 045 — THE HUNGRY SPIRIT
+
+**Purpose:** Develop Akira and Miko's comic rhythm while establishing the limits of Miko's memory.
+
+**Conflict:** Miko claims to know where a related record is stored but leads Akira through the wrong archive aisle. A staff attendant catches them in a restricted section.
+
+**Character development:** Akira learns that Miko's knowledge is fragmented and biased. Miko learns that Akira will not accept confident claims without evidence.
+
+**Key scenes:**
+- Miko insists that it remembers the archive layout, then takes a wrong turn.
+- Akira points out that Miko's directions are based on a version of the building that no longer exists.
+- They find a damaged index rather than the expected record.
+- Miko recognizes an old script fragment but cannot translate the missing section.
+- Akira records the visible symbols without filling in the gaps.
+- The attendant explains that the archive's restricted levels contain evidence under review, not a public library.
+- Miko is permitted to consult the accessible fragment under supervision.
+- A brief comedy beat has Miko attempt to negotiate a snack allowance as a research fee.
+
+**Cliffhanger:** The fragment references an old incident category associated with curse contamination.
+
+## CHAPTER 046 — THE FORBIDDEN SCHOLAR
+
+**Purpose:** Introduce Seraphine Noctis as a pragmatic researcher whose knowledge carries ethical concerns.
+
+**Conflict:** Akira is brought to a controlled research room to review a curse-contamination record. Seraphine refuses to provide unrestricted access because the material can be misused.
+
+**Character development:** Akira begins to understand that knowledge can be dangerous even when it is accurate. Seraphine recognizes that he asks questions about consequences, not just power.
+
+**Key scenes:**
+- Seraphine reviews a sealed sample through a protective barrier.
+- She explains the difference between a curse signature, a cursed entity, and a contaminated environment.
+- Akira asks how researchers determine whether a person can be safely treated.
+- Seraphine describes containment, observation, and consent safeguards in practical terms.
+- Miko recognizes a term but admits it remembers only part of the context.
+- Seraphine notices Akira's diagnostic irregularity in the file and requests permission for a non-invasive follow-up test.
+- Akira agrees only after the procedure and limits are explained.
+- Seraphine warns him that curiosity is not a substitute for informed consent.
+
+**Cliffhanger:** Seraphine receives a field report about a district where curse readings are appearing without a confirmed source.
+
+## CHAPTER 047 — THE CURSED LABORATORY
+
+**Purpose:** Show the Order's research and containment process, including its limits and potential ethical failures.
+
+**Conflict:** A routine observation session is interrupted by a containment alarm. Akira wants to help, but staff order all unqualified candidates behind the safety line.
+
+**Character development:** Akira learns that restraint can be a responsible action. He also sees how quickly an institution can become vulnerable when a system fails.
+
+**Key scenes:**
+- Establish the laboratory's layered barriers, sample labels, monitoring stations, and emergency shutdown controls.
+- A contained curse sample reacts to a change in the monitoring field.
+- Researchers follow a staged containment protocol; no one improvises a dangerous experiment.
+- Akira notices that one warning indicator is inconsistent with the others and alerts a technician.
+- The technician verifies the discrepancy and isolates the affected station.
+- Seraphine explains that the sample is not a complete living entity and should not be treated as one.
+- Akira asks whether the field report from the abandoned district could involve the same signature.
+- Seraphine says the connection is possible but unverified.
+
+**Cliffhanger:** The field report is upgraded from routine anomaly to supervised investigation.
+
+## CHAPTER 048 — FIELD ASSIGNMENT
+
+**Purpose:** Assemble the first field team and establish clear objectives, roles, and safety limits.
+
+**Conflict:** Akira is added as an observer and evidence recorder, not a frontline fighter. He objects because he wants to find a lead on Amaya, but the team leader refuses to let him exceed his authorization.
+
+**Character development:** Akira accepts a limited role because it gives him a legitimate way to gather information and learn.
+
+**Key scenes:**
+- The team briefing identifies an abandoned district with recurring curse contamination and missing maintenance reports.
+- Objectives: map the affected perimeter, locate the source of the readings, protect any civilians, and withdraw if the threat exceeds the team's rating.
+- Reina is assigned a defensive/frontline role; Lucien handles controlled Arcana analysis; Seraphine provides curse research oversight.
+- Akira is assigned observation, route notes, and evidence logging under direct supervision.
+- The team reviews communication signals, retreat conditions, and prohibited actions.
+- Akira asks whether any report mentions the Black Seraphim. The briefing contains no verified connection.
+- Miko is not authorized as a combat asset; it may identify old script only if the team leader permits.
+- Kael appears briefly at the edge of the briefing room, watching the route map but not joining the mission.
+
+**Cliffhanger:** The district map shows a gap where several surveillance records have been removed.
+
+## CHAPTER 049 — THE ABANDONED DISTRICT
+
+**Purpose:** Build suspense through environmental evidence before revealing the enemy.
+
+**Conflict:** The team enters the district and finds signs of recent activity despite its official abandonment. Akira notices that the contamination readings cluster around a route rather than a single building.
+
+**Character development:** Akira begins contributing through careful observation, but he must report what he sees instead of acting alone.
+
+**Key scenes:**
+- Establish the district with quiet streets, shuttered shops, maintenance barriers, and signs of hurried evacuation.
+- The team confirms there are no civilians in the immediate search zone; the perimeter remains under observation.
+- Lucien maps the visible residue with a controlled Arcana marker.
+- Reina checks physical access points and keeps the team formation intact.
+- Seraphine compares the readings to the laboratory sample and finds a partial match, not an exact identity.
+- Akira notices that the residue is strongest near a sequence of service conduits and access covers.
+- The team finds evidence that someone has recently moved equipment through the area.
+- A distant sound draws the team toward an underground maintenance passage.
+
+**Cliffhanger:** A sealed access door is found ajar from the inside.
+
+## CHAPTER 050 — CURSED SPIRIT
+
+**Purpose:** Introduce the mission's active threat and demonstrate the team's different capabilities.
+
+**Conflict:** A Cursed Spirit emerges from the maintenance passage. The team must contain it without letting it reach the district perimeter.
+
+**Character development:** Akira learns that witnessing a technique from a safe distance is very different from facing a hostile entity in the field.
+
+**Key scenes:**
+- The entity appears in broken, incomplete form, with curse residue trailing from the passage.
+- Reina holds the front line using controlled Aura reinforcement and disciplined movement.
+- Lucien places a limited Arcana barrier to restrict the spirit's movement.
+- Seraphine identifies the curse pattern but warns that the source is not yet located.
+- Akira records the entity's movement and notices it returns to the same patch of ground after each forced displacement.
+- The team leader orders Akira to remain behind the marked line.
+- The spirit strikes the barrier; its pattern changes, and the team must adjust.
+- The fight ends unresolved as the entity slips through a gap in the formation.
+
+**Cliffhanger:** The team realizes the spirit is not simply attacking at random; it is protecting or returning to something below the street.
+
+## CHAPTER 051 — THE WRONG MOVE
+
+**Purpose:** Give Akira a consequential tactical mistake that comes from incomplete understanding.
+
+**Conflict:** Akira believes the spirit's repeated movement reveals a predictable opening. He calls out a route change too late, and the team formation breaks.
+
+**Character development:** Akira confronts the difference between a plausible theory and verified field information. His mistake has consequences for others.
+
+**Key scenes:**
+- Akira tracks the spirit's repeated return path and identifies what appears to be a stable interval.
+- He calls for Reina to shift position without confirming the change with the team leader.
+- The spirit changes its approach and strikes the newly exposed side of the formation.
+- Reina blocks the attack but is forced out of position.
+- Lucien's barrier loses one anchor point and becomes unstable.
+- The team leader orders an immediate fallback to a defensible corridor.
+- Akira admits that he acted on an assumption and did not verify the pattern.
+- Seraphine notices that the spirit's movement is tied to a fixed curse anchor, but the anchor's exact location remains unclear.
+
+**Cliffhanger:** The retreat corridor begins to distort as the curse anchor activates again.
+
+## CHAPTER 052 — BROKEN FORMATION
+
+**Purpose:** Push the team into a losing position and force coordinated recovery rather than an individual power-up.
+
+**Conflict:** The team is split by the corridor's curse effect. Reina is separated from the others, Lucien's barrier is failing, and Akira is trapped near the edge of the active zone.
+
+**Character development:** Akira stops trying to solve the entire encounter alone. He follows the team's signals and communicates only what he can verify.
+
+**Key scenes:**
+- The corridor's geometry appears to repeat, but the effect is a localized curse distortion, not realm travel.
+- Reina holds a narrow passage while avoiding unnecessary engagement.
+- Lucien tries to stabilize the barrier but cannot maintain it and defend at once.
+- Seraphine identifies that the anchor is connected to a physical object hidden beneath the street.
+- Akira observes the spirit's repeated return and compares it with the timing of the corridor's distortion.
+- He reports one consistent detail: the distortion begins after a particular mark flashes, not before.
+- The team leader uses that information to coordinate a temporary retreat position.
+- The spirit closes the remaining route, leaving the team with one immediate defensive option.
+
+**Cliffhanger:** Akira sees the mark flash again and, for the first time, perceives a faint relationship between the mark, the spirit's movement, and the distortion.
+
+## CHAPTER 053 — NULL SIGHT
+
+**Purpose:** Introduce Stage I of NULL GENESIS as a limited perception event, not a combat ability.
+
+**Conflict:** The team is pinned near the curse anchor. Akira's brief perception reveals a relation between trigger, anchor, and effect, but he cannot stop it or fully understand the structure.
+
+**Character development:** Akira learns that his anomaly may provide information, but it does not make him safe or powerful. He must communicate the observation and let the team act.
+
+**Key scenes:**
+- Akira's perception narrows under stress; the scene uses restrained negative space and pale structural lines consistent with the NULL GENESIS visual motif.
+- He perceives one active relation: a trigger mark activates the buried anchor, which sustains the spirit's return path and corridor distortion.
+- The perception lasts only briefly and does not reveal the spirit's origin, full technique, or hidden motives.
+- Akira struggles to describe what he sees in ordinary language.
+- Seraphine asks for the observable sequence, not a speculative explanation.
+- Akira identifies the trigger, the anchor's likely location, and the resulting effect.
+- The team adjusts its plan around that information; Akira does not cancel the curse.
+- The perception ends with sensory overload and a severe headache.
+
+**Cliffhanger:** The team leader asks Akira whether he can see the relation again. Akira cannot.
+
+## CHAPTER 054 — ONE OPENING
+
+**Purpose:** Convert the information from NULL SIGHT into a team tactic without repeating the power.
+
+**Conflict:** The team has one opportunity to reach the physical anchor while the spirit is distracted. The route is narrow and the timing uncertain.
+
+**Character development:** Akira begins to trust coordinated action. He contributes a useful observation without claiming control over the outcome.
+
+**Key scenes:**
+- Akira sketches the trigger-anchor-effect sequence from memory, marking uncertainty clearly.
+- Seraphine confirms the physical anchor hypothesis through the environmental readings.
+- Lucien prepares a short-lived barrier to divert the spirit, not defeat it.
+- Reina volunteers to create a safe opening but requires a clear retreat signal.
+- Akira spots that the spirit's return path leaves one brief interval after the trigger mark dims.
+- The team leader authorizes one coordinated attempt.
+- Akira calls the timing based on ordinary observation; he does not activate NULL SIGHT again.
+- The team reaches the anchor chamber but finds the anchor protected by a secondary layer.
+
+**Cliffhanger:** The anchor is not the source of the curse; it is a relay connected to something deeper.
+
+## CHAPTER 055 — THE FIRST COUNTER
+
+**Purpose:** Give Akira a small, earned tactical contribution and resolve the immediate field encounter through teamwork.
+
+**Conflict:** The relay begins to overload. The team must disable its local effect while keeping the Cursed Spirit contained.
+
+**Character development:** Akira learns that a counter can be a precise, limited action rather than a dramatic finishing move.
+
+**Key scenes:**
+- Seraphine identifies the relay as a local curse-support mechanism; its origin remains unknown.
+- Lucien stabilizes one side of the chamber with a carefully limited Arcana structure.
+- Reina draws the spirit away from the relay without pursuing it recklessly.
+- Akira notices a physical locking sequence on the relay casing and identifies which latch is already under strain.
+- The team leader confirms the action and assigns Akira to operate the mechanical release from a safe position.
+- The relay's local effect collapses; the spirit weakens but is not erased.
+- The team contains the remaining entity using the established procedure.
+- Akira's contribution is recorded as tactical observation and safe mechanical intervention, not supernatural victory.
+
+**Cliffhanger:** Seraphine finds a trace pattern on the relay casing that does not match the known local curse signature.
+
+## CHAPTER 056 — SOMETHING IS WRONG
+
+**Purpose:** Let Seraphine identify a real anomaly without explaining it prematurely.
+
+**Conflict:** Post-mission tests show that Akira's response during Chapter 053 does not match any of the six Eidolon paths. Seraphine wants further observation; the Order's security office wants the record sealed.
+
+**Character development:** Akira resists being treated as a specimen. He agrees to a limited test only after its scope and purpose are explained.
+
+**Key scenes:**
+- Medical staff check Akira for lingering sensory overload; the exact recovery interval remains OPEN until the script defines it.
+- Seraphine compares the field recording with the evaluation data from Chapter 034.
+- The two readings share an irregular feature but are not identical enough to establish a mechanism.
+- Akira asks whether the result means he can use the ability again. Seraphine says no reliable repeatability has been demonstrated.
+- A security officer requests that the report be classified due to unknown risk.
+- Seraphine argues for preserving the evidence and recording uncertainty instead of assigning a speculative label.
+- Akira sets a boundary: no invasive testing and no fabricated claims about what he can do.
+- The report is stored as an unresolved anomaly with restricted access.
+
+**Cliffhanger:** A second copy of the report is requested by an office outside the research department.
+
+## CHAPTER 057 — THE HIDDEN REPORT
+
+**Purpose:** Connect the Kurogane family to a broader institutional mystery while keeping evidence provenance clear.
+
+**Conflict:** A junior records clerk discovers a restricted report referencing the Kurogane surname. The clerk must decide whether to follow the access protocol or alert the investigator who has been tracking related incidents.
+
+**Character development:** The story briefly shifts away from Akira to show that information can move through institutions without any one person controlling the whole picture.
+
+**Key scenes:**
+- Establish the records office and its access logging system.
+- The clerk notices a cross-reference between the Kurogane incident and an older sealed case.
+- The report contains partial family references but no complete explanation of the parents or lineage.
+- A second document has been removed from the expected archive location.
+- The clerk records the missing item rather than copying restricted information.
+- The hunter receives a formal notice that the Kurogane case has been escalated.
+- Akira asks whether the report mentions Amaya; the hunter confirms only that the family name appears, not what it proves.
+- The Order opens an internal review into the missing document.
+
+**Cliffhanger:** The access log shows that the restricted file was opened before the Kurogane residence incident was formally entered into the Order's system.
+
+## CHAPTER 058 — THE BLACK SERAPHIM
+
+**Purpose:** Establish the antagonist faction's operational reach through a concrete, limited action.
+
+**Conflict:** The Eclipse Order investigates the irregular file access and discovers that a courier route was compromised. The evidence points toward an operative using a Black Seraphim marker, but the identity is uncertain.
+
+**Character development:** Akira begins to see that Amaya's abduction may involve a network, not one attacker. He must resist treating every clue as proof.
+
+**Key scenes:**
+- The Order compares the compromised access log with the relay trace from the field mission.
+- A courier's statement establishes that someone requested a copy of the Kurogane file under a false authorization.
+- The Black Seraphim insignia appears on a recovered token or document seal; its chain of custody is recorded.
+- A senior officer explains that the insignia identifies a faction connection, not the identity or rank of the individual.
+- Akira asks whether the faction took Amaya. The officer says the evidence is consistent with the known abduction, but does not prove every detail.
+- The hunter shares a verified lead with Akira while withholding unrelated protected identities.
+- Elsewhere, a Black Seraphim intermediary reports that the Order has noticed the relay trace.
+- The intermediary is instructed to preserve distance and avoid a direct confrontation.
+
+**Cliffhanger:** The operative receives a new assignment involving the ancient record fragment.
+
+## CHAPTER 059 — THE UNWRITTEN SYMBOL
+
+**Purpose:** Introduce an ancient symbol as a research mystery and connect it to Akira's anomaly without explaining either.
+
+**Conflict:** Miko and Seraphine examine the symbol recovered from the relay record. Their interpretations differ, and the available fragment is too incomplete for a reliable translation.
+
+**Character development:** Akira learns to distinguish a resemblance from proof. He refuses to let the team turn an intriguing symbol into a convenient answer.
+
+**Key scenes:**
+- The recovered symbol is placed beside the incomplete mark from the earlier Kurogane evidence.
+- Miko recognizes a structural resemblance but cannot identify the full script or its original context.
+- Seraphine notes that the symbol is not one of the six Eidolon path marks.
+- Akira compares the symbol's geometry with his Chapter 053 sketch; the similarities are partial and not sufficient to establish identity.
+- A researcher explains that the symbol may be a notation, seal, name fragment, or archival classification.
+- The group records competing hypotheses and marks all as unconfirmed.
+- Akira asks that the original evidence be preserved rather than overwritten by a cleaner reconstruction.
+- The file is assigned a restricted research reference.
+
+**Cliffhanger:** A final annotation appears beneath the symbol: “Unwritten classification — origin unknown.”
+
+## CHAPTER 060 — INVITATION TO THE ACADEMY
+
+**Purpose:** Close Saga I's opening journey with a credible next step and transition to Saga II.
+
+**Conflict:** The Eclipse Order offers Akira a place in a supervised academy intake program. The offer comes with restrictions, observation, and no guarantee of access to Amaya's full case file.
+
+**Character development:** Akira chooses structured training because he now understands the cost of being unprepared. He does not mistake the invitation for acceptance, power, or a rescue guarantee.
+
+**Key scenes:**
+- The hunter presents the academy intake recommendation and explains its conditions.
+- Akira asks whether the academy can help him understand the anomaly. The answer is that it can provide assessment and training, not a guaranteed explanation.
+- Reina acknowledges that Akira has improved at communicating during team exercises, though he still needs fundamentals.
+- Lucien considers the invitation premature but agrees that the academy can test Akira under controlled conditions.
+- Miko asks whether the academy has a food hall; Akira immediately asks whether meals are included in the intake costs.
+- Seraphine submits the unresolved anomaly report for supervised academic review.
+- Akira accepts the invitation with two conditions: preserve verified evidence about Amaya, and do not claim that he has a power he cannot reliably use.
+- In a separate scene, Kael sees the Black Seraphim-related report and recognizes that the investigation is touching a network he has reason to distrust. He does not reveal the Ash Register.
+- The final scene shows Akira looking toward the academy transport route, carrying his notebook rather than a new weapon or power.
+
+**Cliffhanger / Saga transition:** The academy's admission record is created. Beside Akira's name, the classification field remains blank. A new file is opened: **ARCANE ACADEMY — PROVISIONAL OBSERVATION**.
+
+## 4. Character progression checkpoints
+
+### Akira Kurogane
+- **031–035:** Learns the institution's rules; is classified as an unresolved candidate, not a hidden powerhouse.
+- **036–038:** Confronts physical weakness and overtraining; accepts structured fundamentals.
+- **039–043:** Meets Kael, Reina, and Lucien; learns that trust and teamwork require communication.
+- **044–047:** Encounters Miko and Seraphine; learns to separate partial knowledge from verified evidence.
+- **048–052:** Joins a supervised field mission as observer; makes a consequential mistake and accepts responsibility.
+- **053–055:** Experiences NULL SIGHT once, identifies a relation, and helps the team act; he cannot cancel the curse or repeat the perception at will.
+- **056–060:** Becomes the subject of cautious research and chooses formal training without abandoning his rescue objective.
+
+**End-state:** Akira is still physically inexperienced and has no standard Eidolon path. He has made one limited NULL SIGHT observation, gained conditional allies, and earned access to the next stage of training.
+
+### Kael Veyron
+- First on-page appearance in Chapter 039.
+- Remains guarded, observant, and motivated by his own evidence-protection objective.
+- His Shadow Guild history and Forced Soul Covenant are not fully explained in this block.
+- His brief Chapter 048 presence and Chapter 060 reaction should imply an independent investigation, not establish him as Akira's subordinate or automatic mentor.
+
+### Reina Ashford
+- Introduced through disciplined martial training in Chapter 040.
+- Her friction with Akira becomes practical mutual respect through communication and safety.
+- She is not reduced to a rival who exists only to lose to Akira.
+
+### Lucien Valcrest
+- Introduced through an Arcana demonstration in Chapter 042.
+- His skill is genuine; his weakness is perfectionism and defensiveness.
+- The calibration failure challenges his certainty without humiliating or defeating him.
+
+### Miko
+- Introduced in Chapter 044 as a small, mischievous spirit with incomplete ancient knowledge.
+- Comedy should arise from appetite, evasive answers, and friction with Akira.
+- Miko is not an all-knowing exposition device.
+
+### Seraphine Noctis
+- Introduced in Chapter 046 as a pragmatic curse researcher.
+- Emphasizes evidence, safety, and informed consent.
+- She detects the anomaly but does not name or explain its full mechanism.
+
+### Amaya Kurogane
+- Remains in the independent captivity thread after Chapter 019.
+- Her off-page absence must not be treated as inactivity.
+- Do not use this block to reveal the full Stone plan, her complete Lunar Authority, or all details of her captivity.
+
+## 5. Mystery and evidence control
+
+| Mystery / evidence | First use in this block | What may be inferred | What remains concealed |
+|---|---:|---|---|
+| Akira's blank path record | 031–035 | He does not fit standard classification | Full NULL GENESIS source and mechanism |
+| Restricted Kurogane report | 034, 057 | The family has prior institutional relevance | Parents' fate and full family history |
+| Kael's surveillance and route changes | 039, 048, 060 | He has an independent investigation | Ash Register details and Covenant clauses |
+| Black Seraphim marker | 058 | A faction network is active | Full hierarchy, Astaroth's complete plan |
+| Relay trace | 055–058 | Field curse mechanism may be connected to wider operations | Who built the relay and its full network |
+| Unwritten symbol | 059 | An old classification or notation exists | Meaning, origin, and relation to NULL GENESIS |
+| NULL SIGHT | 053 | Akira can briefly perceive one active relation | Later stages, costs beyond the immediate overload, origin |
+
+## 6. Field mission logic and safety
+
+- The mission's objective is investigation, containment, and civilian protection.
+- The team is supervised; Akira is an observer/evidence recorder, not a frontline combatant.
+- The Cursed Spirit's repeated movement is tied to a local curse anchor and relay. This is specific to the encounter, not a universal weakness of cursed entities.
+- Chapter 051's formation break results from Akira acting on an unverified inference.
+- Chapter 052's corridor distortion is a localized curse effect, not realm crossing or time manipulation.
+- Chapter 053's NULL SIGHT reveals one relation only. Akira cannot cancel, rewrite, or command the effect.
+- The resolution in Chapters 054–055 depends on Seraphine's analysis, Lucien's controlled barrier, Reina's defense, the team leader's decisions, and Akira's mechanical observation.
+- The relay's Black Seraphim connection remains an evidence lead, not a complete attribution.
+
+## 7. Pacing and panel rhythm
+
+| Chapter range | Panel target | Rhythm |
+|---|---:|---|
+| 031–035 | 45–55 | Institutional discovery, controlled demonstrations, assessment tension |
+| 036–038 | 40–50 | Physical training, repeated failure, character-focused beats |
+| 039–043 | 45–55 | Supporting-cast introductions and interpersonal friction |
+| 044–047 | 45–55 | Spirit comedy, archive mystery, research ethics |
+| 048–052 | 50–60 | Mission briefing, environmental suspense, escalating field action |
+| 053 | 45–55 | Restrained perceptual reveal, clarity over spectacle |
+| 054–055 | 50–60 | Coordinated tactical counter and contained resolution |
+| 056–060 | 45–55 | Evidence review, faction pressure, academy transition |
+
+The visual high point of this block is Chapter 053's brief NULL SIGHT perception. Do not use the same negative-space motif as a generic aura effect in surrounding chapters. The Chapter 055 resolution should feel earned through teamwork, not a large finishing blast.
+
+## 8. Script-readiness checklist
+
+Before each chapter is promoted from outline to script, add:
+- POV and scene locations;
+- relative chronology and any parallel-thread synchronization;
+- 40–60 numbered panels with a justified scene allocation;
+- dialogue, narration, SFX, and lettering notes;
+- camera distance, angle, screen direction, and vertical-scroll reveal;
+- exact character expressions, movement, and action choreography;
+- Eidolon technique activation, range, duration, cost, and counter where relevant;
+- injuries, fatigue, treatment, and recovery consequences;
+- evidence source, custody, and which characters know each fact;
+- clothing, props, equipment, and environment continuity;
+- final panel composition and chapter hook.
+
+## 9. Block acceptance criteria
+
+- [x] All Chapters 031–060 have a purpose, conflict, character development, key scenes, and cliffhanger.
+- [x] Kael's Chapter 039 debut and independent objective are preserved.
+- [x] Supporting cast are introduced through distinct functions rather than one exposition dump.
+- [x] Akira remains weak and unclassified through Chapter 052.
+- [x] NULL SIGHT first appears in Chapter 053 with bounded perception and no cancellation.
+- [x] The first field mission is resolved through team coordination and evidence-based action.
+- [x] Amaya's independent captivity thread remains active without an unsupported synchronization claim.
+- [x] Saga I closes at Chapter 060 and hands off to Arcane Academy.
+- [ ] Chapter scripts, artwork, panel QC, and publisher approval remain outstanding.
+
+## 10. Next production stage
+
+1. Build a scene-level continuity ledger for Chapters 031–060 from the eventual scripts, keeping exact dates and durations OPEN until established.
+2. Audit Chapters 001–060 as one continuous saga for character knowledge, injury/recovery, evidence custody, and faction awareness.
+3. Write Chapter 002 as the next complete English master episode script, 40–60 panels, then continue sequentially.
+4. Do not treat this outline as completed episode scripts or finished artwork.
