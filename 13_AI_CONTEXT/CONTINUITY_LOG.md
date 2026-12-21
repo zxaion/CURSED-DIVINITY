@@ -510,3 +510,11 @@
 - Introduced Reina, Lucien, Miko, and Seraphine through separate story functions and preserved their knowledge limits.
 - Chapter 060 transitions to Arcane Academy without implying that Saga I ends before Chapter 060.
 - Exact calendar dates, travel durations, recovery intervals, and Amaya-thread synchronization remain OPEN until scripts establish them.
+
+
+## 2026-12-21 — Phase 11 Batch 4: Saga I Chapters 001–060 continuity audit
+- Completed a focused cross-block audit of the 001–030 and 031–060 detailed outlines.
+- Corrected Chapter 021 so the symbol clue comes from Akira's sketch of the operative insignia and comparison with a separate incident record; the Moonveil Pendant remains passive.
+- Confirmed Chapter 019 as Amaya's abduction, Chapter 039 as Kael's first on-page appearance, and Chapter 053 as the first bounded NULL SIGHT manifestation after Akira remains Stage 0 through Chapter 052.
+- Recorded injury/recovery, evidence custody, faction knowledge, exact chronology, and Amaya parallel-thread synchronization gaps as OPEN pending scripts.
+- Added the Batch 4 audit report and set Chapter 002 as the next production script.
