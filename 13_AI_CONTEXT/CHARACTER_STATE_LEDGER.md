@@ -16,7 +16,7 @@
 | Character | Opening position | Power / condition | Knowledge boundary | Active objective |
 |---|---|---|---|---|
 | Akira Kurogane | Human Realm; exact opening location follows Chapter 001 | Stage 0 — Dormant Irregularity; no reliable supernatural combat ability | Does not understand NULL GENESIS, Seven Origins, Stone purpose, or full reason Amaya was targeted | Find and rescue Amaya |
-| Amaya Kurogane | Captive under Astaroth-aligned operation before main-story opening | Lunar Echo (latent) | Knows more about inherited lunar sensitivity than Akira; exact knowledge is revealed at assigned points | Investigate the Stone, resist Astaroth, preserve agency |
+| Amaya Kurogane | Human Realm with Akira at Chapter 001 opening; abducted on-page in Chapter 019 | Lunar Echo (latent) | Knows more about inherited lunar sensitivity than Akira; exact knowledge is revealed at assigned points | At opening, protect Akira while concealing what she knows; after Chapter 019, investigate the Stone and resist Astaroth |
 | Astaroth | Works through prepared anchors, relays, and intermediaries | Bounded Cinder Authority under Closed-Gate Edict | Does not possess complete knowledge of the Nameless Subject or guarantee its obedience | Awaken the Subject and impose his intended world order |
 | Kael Veyron | Exact Chapter 039 scene location OPEN | Forced Soul Covenant; initial Soul Rebellion stage is Resistance only when demonstrated | Knows his own Glass Reliquary history and Covenant clauses; does not automatically know the Stone's ritual accounting | Protect exposed contacts and preserve evidence |
 
