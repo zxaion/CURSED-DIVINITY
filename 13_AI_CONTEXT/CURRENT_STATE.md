@@ -441,7 +441,7 @@ Last updated: 2026-12-21
 - [x] Batch 2: audited Chapters 002–030 detailed outline and Chapters 031–060 roadmap against current canon and reveal boundaries.
 - [x] Corrected unsupported pendant provenance and prohibited active image/projection/reflection behavior in Chapters 002, 016, 020–022.
 - [x] Added `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
-- [ ] Extend the detailed outline through Chapters 031–060; current material for this range is roadmap-level only.
+- [x] Extend the detailed outline through Chapters 031–060; completed in Phase 11 Batch 3. This supersedes the earlier roadmap-only status.
 - [ ] Script Chapters 002–060 sequentially at 40–60 panels each, with justified exceptions only when approved by production review.
 - [ ] Complete scene-level continuity ledgers and panel artwork QC. Chapter 001 remains a draft, not publisher-approved artwork.
 
@@ -451,6 +451,16 @@ Last updated: 2026-12-21
 - [x] Preserved Akira's Stage 0 baseline through Chapter 052 and introduced bounded NULL SIGHT in Chapter 053 only.
 - [x] Established the first supervised field mission as investigation/containment, resolved through team coordination rather than an Akira power-up.
 - [x] Integrated Kael's Chapter 039 debut, distinct supporting-cast introductions, and the Chapter 060 Arcane Academy handoff.
-- [ ] Run a full Saga I 001–060 knowledge, chronology, injury/recovery, evidence-custody, and faction-awareness audit.
+- [x] Run the focused Saga I 001–060 knowledge, chronology, injury/recovery, evidence-custody, and faction-awareness audit; see `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Script Chapter 002 next in production order; Chapters 002–060 remain unproduced scripts.
 - Structural verification: 30 chapter sections, sequential 031–060; report: `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_3.md`.
+
+
+## Phase 11 — Saga I continuity audit, Batch 4
+- [x] Audited Chapters 001–060 as one continuous planning block across chronology, character knowledge, injury/recovery, clue/evidence custody, and faction awareness.
+- [x] Corrected the stale Chapter 021 pendant-projection cliffhanger: Akira's clue now comes from an ordinary sketch/comparison of the operative insignia and incident record.
+- [x] Preserved Chapter 019 as Amaya's on-page abduction and Chapter 039 as Kael's first on-page appearance.
+- [x] Preserved Stage 0 through Chapter 052 and first bounded NULL SIGHT at Chapter 053.
+- [x] Recorded unresolved dates, travel durations, injury selections, recovery intervals, evidence custody, and Amaya parallel chronology as OPEN rather than inventing values.
+- Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
+- Next production item: write Chapter 002 as a complete English-master script, 40–60 panels.
