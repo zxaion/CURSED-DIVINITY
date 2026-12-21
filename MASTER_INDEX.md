@@ -52,6 +52,9 @@
 - [Shadow Guild — Canon Character Dossier](06_FACTIONS/shadow_guild_character_dossier.md)
 - [The Ash Register Incident — Canon Story Arc](08_STORY_ARCS/shadow_guild_ash_register_incident.md)
 
+## Episode scripts
+- [Chapter 009 — The Red-Eyed Stranger](09_EPISODES/chapter_009_the_red_eyed_stranger.md)
+
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
 - [Seven Sagas](08_STORY_ARCS/seven_sagas.md)
