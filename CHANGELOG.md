@@ -445,3 +445,10 @@
 - Confirmed Kael's voluntary resignation and Soul Rebellion boundaries; the Shadow Guild's partial infiltration and decentralized governance; and Tessa Ruun/Iven Marr's missing-not-confirmed-dead status.
 - Confirmed the current visual authority is owner-approved anime-forward references and that generated art is not canon until accepted.
 - Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_2.md`. Remaining line-by-line audit work is still open.
+
+
+## 2026-12-21 — Phase 10 continuity audit Batch 3
+- Corrected stale OPEN_MYSTERIES entries that still treated Eternal Soul Stone history/offering rules, Amaya's Lunar Authority progression, and Soul Rebellion mechanics as unresolved after Phase 9.
+- Rebuilt CHARACTER_STATUS.md as a pre-episode baseline: Akira Stage 0, Amaya Lunar Echo (latent), Astaroth bounded Cinder Authority, and a clear distinction between author-side canon and character knowledge.
+- Clarified Kael's established dossier/arc status while preserving the open question of his first episode appearance.
+- Added `13_AI_CONTEXT/PHASE_10_REPOSITORY_CONTINUITY_AUDIT_BATCH_3.md`; broader audit and chapter-level continuity checks remain active.
