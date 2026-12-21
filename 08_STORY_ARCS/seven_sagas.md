@@ -14,6 +14,16 @@ Ancient clans, ruins, regional cultures, suppressed history, and artifact clues 
 ## IV — Abyssal Descent (201–300)
 Survival, moral compromise, identity costs, and the history of cursed entities. Astaroth becomes more understandable through evidence, but his destructive choices remain his responsibility.
 
+## IV — Abyssal Descent (201–300) — detailed arc structure
+
+- The Threshold Below (201–220): crossing, arrival, and Abyssal boundary pressure.
+- The Quiet Country (221–240): independent community, survival customs, and political disagreement.
+- Names Under Pressure (241–260): identity evidence, false records, and a costly moral choice.
+- The Cinder Testament (261–280): corroborated evidence of Astaroth's history and the Closed-Gate Edict.
+- The Cost of Return (281–300): exit route, lasting costs, evidence preservation, and Saga V handoff.
+
+See [Saga IV Detailed Architecture](saga_04_abyssal_descent_detailed_architecture.md) and [Saga IV Chapter Roadmap 201–300](saga_04_abyssal_descent_roadmap_201-300.md).
+
 ## V — The Divine War (301–420)
 Veil Accord fractures; factions split; humanity confronts the supernatural; divine and fallen forces clash. The conflict must have traceable causes and civilian, political, and institutional consequences.
 
