@@ -394,6 +394,14 @@ The chapter ends privately with Amaya's hand trembling and a faint crescent-shap
 - **SFX:** —
 - **Image prompt:** Vertical cinematic final panel, Amaya alone in dim kitchen studying her trembling hand, Akira blurred in doorway, quiet cliffhanger.
 
+
+### PANEL 50
+- **Camera:** Final vertical close-up.
+- **Visual:** Amaya closes her hand and turns away from the kitchen light. The crescent afterimage is gone, but her expression shows that she understands the danger has changed.
+- **Dialogue:** Amaya (thought): “I can't keep him outside this.”
+- **SFX:** —
+- **Image prompt:** Final vertical close-up of Amaya Kurogane with silver-lavender hair and violet eyes in a dim apartment kitchen, hand closed at her side, quiet resolve mixed with fear, premium anime manhwa cinematic lighting, no visible magical glow, no text.
+
 ## 5. End state
 
 - Akira has directly confronted the hostile entity and been physically overpowered.
