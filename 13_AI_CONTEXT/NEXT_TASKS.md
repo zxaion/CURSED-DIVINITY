@@ -192,3 +192,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Write Chapter 004 — The Unusual Visitor as the next production script.
 - [ ] Track Amaya's departure and the unidentified watcher's scan as unresolved events; do not invent scan results or appointment details.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
+
+
+## Phase 11 — Chapter 004 script draft completed
+- [x] Create Chapter 004 as a 50-panel English-master script: `09_EPISODES/chapter_004_the_unusual_visitor.md`.
+- [ ] Review Chapter 004 script for panel rhythm, dialogue, continuity, and visual references; record publisher feedback.
+- [ ] Write Chapter 005 — A Strange Incident as the next production script.
+- [ ] Preserve “Miss Amahara,” the visitor's identity, the corrupted camera interval, and any connection to the Chapter 002 watcher as unresolved until their planned reveal.
+- [ ] Track the disturbed pendant drawer and plain card without assigning unsupported origin or function.
+- [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
