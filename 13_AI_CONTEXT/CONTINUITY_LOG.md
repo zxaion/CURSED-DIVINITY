@@ -440,3 +440,10 @@
 - Preserved the First Stone Incident sequence at Chapters 154–158 and later evidence/disclosures at Chapters 189–191.
 - Identified unresolved Eternal Soul Stone custody intervals; no destruction, recovery, transfer, or final location is presumed.
 - Added the focused findings and next-ledger requirements to the Phase 10 Batch 5 audit report.
+
+
+## 2026-12-21 — Initial cross-series continuity ledgers
+- Created the Chronology Ledger, Character State Ledger, Artifact Custody Ledger, Mystery & Payoff Ledger, and Realm Route Ledger.
+- Seeded known milestone events from the 001–200 roadmap and authoritative source documents; unknown values remain OPEN.
+- Corrected the Character Status opening baseline for Amaya: she is with Akira at Chapter 001 and is abducted on-page in Chapter 019.
+- Added audit finding F10-18 and synchronized Character Status, Chronology Ledger, and Character State Ledger.
