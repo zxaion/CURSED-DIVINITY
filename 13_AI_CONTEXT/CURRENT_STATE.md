@@ -836,3 +836,11 @@ Last updated: 2026-12-23
 - Kept the second hostile presence unidentified and unlinked to the Red-Eyed Stranger or any named faction. Akira remains Stage 0; Amaya uses ordinary first aid only.
 - Preserved the final silent, localized disappearance of the residue after contact with Akira's blood as an unexplained observation.
 - Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 012 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_012_a_normal_lie.md` with a 50-panel visual execution pass while preserving the original story panels, dialogue, SFX, and sequence.
+- [x] Added panel-specific camera, composition, blocking, facial acting, prop placement, apartment geography, lighting, lettering space, and anatomy controls.
+- [x] Preserved Akira's continuing injury and Stage 0 status; the residue event, family surveillance, parents' deaths, pendant, and extraction details remain within their established mystery boundaries.
+- [x] Added global identity, prop, mystery, lineart/color matching, and production acceptance locks.
+- [ ] Chapter 012 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 013 — The Old Pendant after inspecting its current script and continuity dependencies.
