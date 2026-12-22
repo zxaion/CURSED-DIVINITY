@@ -305,3 +305,13 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Astaroth orders extraction and warns that the boy must not be killed without cause; ends with the exact line: “Bring me the moon. Let the boy choose what he becomes.”
 - [ ] Next production script: Chapter 019 — The Abduction. Follow the coordinated breach and Amaya's deliberate sacrifice; preserve Akira's Stage 0 status and the existing pendant clue.
 - [ ] Chapter 018 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Chapter 019 production handoff — 2026-12-22
+- [x] Added `09_EPISODES/chapter_019_the_abduction.md` as a 50-panel English-master production draft.
+- [x] Scripted the coordinated breach, escape attempt, Akira's improvised trolley diversion, the Envoy's separating barrier, and Amaya's costly stronger silver seal.
+- [x] Amaya deliberately lowers the failing defense to keep Akira out of the backlash and allows herself to be captured.
+- [x] The passive Moonveil Pendant is left behind with only its pre-existing incomplete phase-imprint; no new transfer or activation occurs.
+- [x] The kidnappers depart through a prepared spatial threshold. Akira is left holding the pendant as the broken moon briefly brightens.
+- [ ] Next production script: Chapter 020 — Empty Room. Follow the aftermath outline; do not rush into a new action scene. Keep the pendant passive and its incomplete phase-imprint non-readable/non-directional.
+- [ ] Chapter 019 artwork, lettering, visual QC, and publisher approval remain pending.
