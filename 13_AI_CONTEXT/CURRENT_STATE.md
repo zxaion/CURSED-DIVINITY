@@ -1,6 +1,6 @@
 # CURRENT STATE
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Repository
 - GitHub: https://github.com/zxaion/CURSED-DIVINITY
@@ -583,3 +583,13 @@ Last updated: 2026-12-21
 - [ ] Continue Chapter 013 with the pendant's incomplete surface pattern; no memory playback, voice, or activation.
 - [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
 - Current script batch: Chapters 001–012 drafted; this is not an artwork completion count.
+
+
+## 2026-12-22 — Chapter 013 production script drafted
+- Added `09_EPISODES/chapter_013_the_old_pendant.md` as a 50-panel English-master vertical WEBTOON script.
+- Akira secretly examines the Moonveil Pendant while Amaya is away and observes only a faint, incomplete subsurface pattern visible at one particular moonlight angle.
+- The pattern remains unreadable and is not a complete symbol, message, map, or instruction. The pendant does not glow, open, speak, project imagery, replay memories, provide a location signal, or respond to Akira's touch.
+- Amaya returns, recognizes that Akira handled the pendant, retrieves it, and says: “It was never meant to answer you.”
+- Akira remains Stage 0. His Chapter 011 injury continues without a new diagnosis or exact recovery interval.
+- The Chapter 012 extraction message, family history, watcher identities, and pendant provenance remain unresolved.
+- Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
