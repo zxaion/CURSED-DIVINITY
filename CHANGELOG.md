@@ -727,3 +727,13 @@
 - Akira overhears two unidentified figures discussing “the lunar extraction” and a “failed perimeter,” without learning their identities or the phrases' exact meanings.
 - An unidentified person catches Akira from behind and says: “If I wanted you dead, you wouldn't have heard me.”
 - Preserved Akira's Stage 0 status and injury, Amaya's missing status, and the passive pendant. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 023 production script
+- Added `09_EPISODES/chapter_023_the_first_hunter.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Introduced Soren Vale as an Eclipse Order field hunter, without disclosing the Order's full hierarchy or making Soren automatically trustworthy.
+- Soren disarms Akira without injury, recognizes the incomplete mark, and warns that the sealed site is dangerous.
+- Soren has heard a report about Amaya but does not claim that he knows her or can locate her.
+- A concealed Eidolon perception test surprises Soren when Akira notices a subtle distortion; Akira gains no ability and remains Stage 0.
+- The chapter ends with an alert that a cursed entity has detected the same unexplained energy signature Akira carries.
+- Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
