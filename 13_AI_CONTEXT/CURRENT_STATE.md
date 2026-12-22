@@ -815,3 +815,9 @@ Last updated: 2026-12-23
 - Preserved the unidentified watcher, Akira's tentative surveillance hypothesis, ordinary reflections, unexplained route anticipation, continuous locked alley end, brief cold sensation, off-panel use of Akira's name, Amaya's warning, and the final red-pupil anomaly.
 - No watcher identity, faction, species, motive, disappearance mechanism, telepathy, or connection to earlier observers was confirmed.
 - Akira remains Stage 0. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 009 detailed production revision
+- Expanded `09_EPISODES/chapter_009_the_red_eyed_stranger.md` with panel-level camera, composition, blocking, acting, location, reflection, action, anatomy, and generation controls for all 50 panels.
+- Applied the canonical internal design dossier for The Red-Eyed Stranger — The Crimson Observer: silver-white layered hair, concentric crimson irises, restrained neck marking, crimson ear ornament, and asymmetrical black high-neck outfit.
+- Preserved uncertainty around the Chapter 008 watcher connection, entity species/faction/name/motive, the source of Amaya's quoted warning, and the phrase “moon-blood.”
+- Akira remains Stage 0 and escapes through an improvised environmental response. Artwork, lettering, visual QC, and publisher approval remain pending.
