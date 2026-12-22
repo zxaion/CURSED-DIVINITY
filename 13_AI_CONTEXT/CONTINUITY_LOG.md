@@ -660,3 +660,11 @@
 - Amaya negotiates briefly and signals Akira toward a service exit. The Envoy notices; Amaya's brief silver defense delays him but cannot defeat him and further exhausts her.
 - Final line: “Lunar Heir.” The title is introduced without naming Tsukuyomi; Chapter 016 retains the explicit name reveal.
 - Preserved Akira's Stage 0 status and injury, the active barrier, and the passive Moonveil Pendant. Artwork and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 016 — The Forgotten Name
+- Added `09_EPISODES/chapter_016_the_forgotten_name.md` with 50 sequential panels, English dialogue, camera direction, visuals, SFX, and panel-specific image prompts.
+- The Envoy names Tsukuyomi as Amaya's bloodline. Amaya recognizes the name but refuses to explain and rejects being framed as a chosen one.
+- The Envoy briefly shows a physical carried record depicting a pale moon above an unfamiliar ancient landscape; this is not a pendant projection or memory playback.
+- The barrier begins destabilizing under pressure from an unidentified outside force. The Envoy identifies his order as coming from “the Fallen Seraph” and names Astaroth at the cliffhanger.
+- Preserved Akira's Stage 0 status and injury, Amaya's exhaustion, and the passive Moonveil Pendant. Artwork and publisher approval remain pending.
