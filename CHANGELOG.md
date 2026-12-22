@@ -866,3 +866,10 @@
 - Added per-panel camera, blocking, acting, dialogue, SFX, image prompts, anatomy, environment, and continuity controls.
 - Preserved Akira's Stage 0 status, the Red-Eyed Stranger's unresolved identity, Amaya's brief silver pulse, and the final private crescent-mark hook.
 - Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Chapter 011 detailed production revision
+- Expanded `09_EPISODES/chapter_011_the_first_wound.md` with a complete 50-panel visual execution pass covering camera, composition, acting, geography, props, anatomy, and generation constraints.
+- Preserved the original plot/dialogue and mystery boundaries, including the unidentified parking-structure presence and unexplained blood/residue interaction.
+- Kept Akira Stage 0, Amaya's first aid ordinary, and the new injury non-graphic with no invented diagnosis or recovery interval.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
