@@ -478,3 +478,292 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Artwork QC:** Not started.
 - **Publisher approval:** Pending.
 - **Next chapter:** Chapter 009 — The Red-Eyed Stranger.
+## 8. Detailed visual execution pass — Panels 01–50
+
+This is a production-clarity layer. Preserve the original panel order, dialogue, SFX, and story beats exactly. The notes below govern composition and image-generation continuity.
+
+### Global identity and continuity locks
+- Akira must match the approved character reference: layered black hair, deep-black eyes, approved face/proportions, and consistent school-day casual wardrobe. He is observant but inexperienced; never stage him like a trained operative.
+- Amaya must match the approved reference: silver-lavender hair, violet eyes, star-shaped earrings, approved face/proportions, and established home outfit. Her fear is restrained and protective, not theatrical.
+- Watcher remains a distant, humanlike, unidentified silhouette in neutral dark outerwear. Hide face and identifying features through distance, angle, occlusion, or shadow. Do not establish age, gender, species, faction, insignia, weapon, or distinctive accessories.
+- Do not confirm whether this watcher is the Chapter 002 watcher, Chapter 006 rooftop silhouette, Chapter 007 observer, or Chapter 004 visitor.
+- Keep apartment geography stable: kitchen table and drawer, hall doorway, living-room entrance, front door. Do not mirror room orientation. Notebook moves from table into drawer and remains there until the scene ends.
+- School-day sequence is the following day after the apartment review; exact date, elapsed time, distances, and travel duration remain unspecified.
+- The school route leads to a normal shopping street, bus shelter, crossing, parked-car window, narrow service alley, then back to the main street. Maintain screen direction and plausible street geography.
+- Reflections must obey glass angle, lighting, and perspective. Never use mirror-world imagery or show a reflected figure where the reflective surface could not physically contain it.
+- The alley is continuous and ordinary: utility pipes, cabinet, closed locked gate, continuous masonry wall. No hidden door, passage, tunnel, open roof hatch, or visible exit. Do not show how the watcher disappears.
+- Cold is communicated by Akira's reaction and sound design only: no frost, fog, visible breath, ice, aura, or energy.
+- The voice says only “Akira.” No visible speaker, source, telepathy label, or explanation.
+- Final eye: only one eye in extreme close crop; non-graphic red pupil contraction appears only in Panel 50. Do not show the full face or identify the watcher as a demon, curse, or faction member.
+- Akira remains Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, transformation, combat technique, or supernatural perception.
+- Anatomy: five fingers per visible hand, correct thumb orientation, natural shoulder/wrist mechanics, believable school-bag weight and grip.
+- Lettering is separate from artwork. No readable notes, school signs, phone UI, logos, captions, dialogue, or watermark baked into generated panels.
+- Generate lineart first, then a matching full-color pass without changing crop, camera, pose, blocking, reflections, props, or silhouette placement.
+
+### Panel-by-panel execution locks
+
+**PANEL 01**
+- **Camera/composition:** Late-afternoon interior wide shot from kitchen entrance at eye level. Akira sits alone at the table; open notebook centered in front of him; leave clear negative space around his head and shoulders.
+- **Acting:** Lean slightly forward, one hand near notebook, thoughtful rather than brooding.
+- **Continuity/QC:** Establish table, drawer, hall doorway, and window direction. No pendant or new clue in frame.
+
+**PANEL 02**
+- **Camera/composition:** Top-down insert, notebook square to table edge, pencil entering from lower-right.
+- **Action:** Three rough sketches only: rooftop outline, street corner, lunar-event intersection. Notes stay illegible.
+- **Continuity/QC:** Do not add a fourth sighting, map route, exact address, date, or readable name.
+
+**PANEL 03**
+- **Camera/composition:** Macro notebook crop with pencil tip and circled marks in sharp focus.
+- **Acting/action:** Akira circles the three locations and adds a question mark beside an unreadable name reference.
+- **Continuity/QC:** Hand anatomy and pencil grip accurate; no readable handwriting.
+
+**PANEL 04**
+- **Camera/composition:** Tight 3/4 close-up at seated eye level, notebook blurred in lower foreground.
+- **Acting:** Akira leans back slightly; one brow tightens, then relaxes as he admits uncertainty.
+- **Continuity/QC:** No dramatic shadow split or supernatural eye treatment.
+
+**PANEL 05**
+- **Camera/composition:** Medium doorway shot from kitchen side; Amaya crosses laterally carrying folded laundry.
+- **Acting:** She notices the notebook with a brief glance, not a suspicious stare.
+- **Continuity/QC:** Laundry stack has believable weight and clean edges; preserve hair, earrings, and outfit.
+
+**PANEL 06**
+- **Camera/composition:** Eye-level medium two-shot across the table; Akira in seated foreground, Amaya near doorway.
+- **Action/acting:** Akira closes notebook halfway with one hand; Amaya delivers dry sibling teasing without stopping fully.
+- **Continuity/QC:** Keep their screen positions and eyelines consistent; notebook remains on table.
+
+**PANEL 07**
+- **Camera/composition:** Close-up on Amaya in profile as she turns down the hall.
+- **Acting:** One short concerned look toward Akira, then neutral composure.
+- **Continuity/QC:** No pendant reveal, glow, or added gesture; laundry remains in her arms.
+
+**PANEL 08**
+- **Camera/composition:** Close insert of Akira's hand and drawer front, table edge visible as spatial anchor.
+- **Action:** He fully closes notebook and slides it into the drawer.
+- **Continuity/QC:** Five fingers, correct thumb; drawer closes normally. Notebook stays inside for the rest of the home sequence.
+
+**PANEL 09**
+- **Camera/composition:** Vertical exterior establishing shot of school gate at end of day, students leaving in small groups at varied depths.
+- **Environment:** Ordinary neighborhood light, no readable school name or logo.
+- **Continuity/QC:** Avoid a crowd wall; keep gate and sidewalk perspective realistic.
+
+**PANEL 10**
+- **Camera/composition:** Medium shot on Akira exiting alone, bag strap crossing shoulder; watcher small across the street near storefront.
+- **Acting:** Akira looks forward, not yet openly reacting.
+- **Continuity/QC:** Watcher must be too distant for facial or clothing detail; establish street side clearly.
+
+**PANEL 11**
+- **Camera/composition:** Long-lens Akira POV, watcher placed in the middle distance on shopping street.
+- **Action:** Watcher turns and begins walking away; storefronts compress naturally under lens.
+- **Continuity/QC:** No unnatural speed or sudden displacement; face remains obscured.
+
+**PANEL 12**
+- **Camera/composition:** Close-up on Akira from front 3/4 with pedestrian flow blurred behind.
+- **Acting:** He waits for pedestrians to pass, eyes tracking the figure; controlled caution.
+- **Continuity/QC:** No tactical hand signals or professional surveillance posture.
+
+**PANEL 13**
+- **Camera/composition:** Wide vertical tracking view across both sidewalks; Akira on one side, watcher on the other, traffic and pedestrians between.
+- **Action:** Akira follows at a distance, maintaining ordinary walking pace.
+- **Continuity/QC:** Keep street direction and separation clear; no chase composition.
+
+**PANEL 14**
+- **Camera/composition:** Close-up on storefront glass at shallow angle; Akira's partial reflection near foreground, watcher reflected farther behind.
+- **Optics:** Reflected positions must align with the actual sidewalk geometry and glass plane.
+- **Continuity/QC:** Do not show a second physical watcher or impossible reflection.
+
+**PANEL 15**
+- **Camera/composition:** Medium close-up on Akira in profile, storefront reflection occupying a narrow side portion of frame.
+- **Acting:** His eyes shift toward reflection without turning his head.
+- **Continuity/QC:** Preserve natural eye direction and reflection angle; no special perception effect.
+
+**PANEL 16**
+- **Camera/composition:** Long shot with bus shelter as foreground frame; watcher crosses behind the shelter, Akira remains farther back.
+- **Action:** Akira adjusts his position by a small step to maintain sightline.
+- **Continuity/QC:** Bus shelter structure and glass divisions remain consistent in next panel.
+
+**PANEL 17**
+- **Camera/composition:** Tight insert on bus shelter glass, watcher reflection at far end of pane.
+- **Optics:** Reflection should be faint and partly interrupted by street glare.
+- **Continuity/QC:** Do not give watcher a visible face or make reflection brighter than the real environment.
+
+**PANEL 18**
+- **Camera/composition:** Akira POV across crossing toward side street beyond the shelter.
+- **Action:** Watcher now enters the side street; crossing signal and curb establish geography.
+- **Continuity/QC:** No route map overlay or unexplained jump; the watcher must have a plausible path.
+
+**PANEL 19**
+- **Camera/composition:** Wide crossing shot at pedestrian height; Akira crosses with a small group, watcher glimpsed between moving bodies.
+- **Acting:** Akira keeps pace with the group and avoids running.
+- **Continuity/QC:** Natural pedestrian spacing, limb anatomy, and traffic direction.
+
+**PANEL 20**
+- **Camera/composition:** Medium shot at storefront corner; Akira foreground, parked vehicle window farther down reflects watcher.
+- **Action:** Watcher appears farther along than Akira expects, but no transition is shown.
+- **Continuity/QC:** Car-window reflection must follow vehicle orientation; do not imply teleportation as fact.
+
+**PANEL 21**
+- **Camera/composition:** Extreme close-up on Akira's eyes and brow, background street bokeh.
+- **Acting:** Confidence falters; he glances back toward the crossing.
+- **Continuity/QC:** Deep-black eyes with ordinary catchlights only; no red or supernatural effect.
+
+**PANEL 22**
+- **Camera/composition:** Long shot down the next street, watcher at alley mouth, figure small against urban geometry.
+- **Acting:** Watcher pauses and angles body toward Akira's direction.
+- **Continuity/QC:** Keep face unreadable and alley entrance clearly positioned.
+
+**PANEL 23**
+- **Camera/composition:** Medium shot on Akira at street corner, three-quarter angle, alley and side street both visible behind him.
+- **Acting:** He slows and scans both routes, realizing he may have been noticed.
+- **Continuity/QC:** No combat stance, clenched fists, or weapon.
+
+**PANEL 24**
+- **Camera/composition:** Over Akira's shoulder toward alley entrance; watcher walks inward, back to camera.
+- **Action:** Watcher does not look back.
+- **Continuity/QC:** Maintain distance; no visible portal or transition.
+
+**PANEL 25**
+- **Camera/composition:** Close-up of Akira's hand on school-bag strap, sleeve and strap anchor visible.
+- **Action/acting:** Fingers tighten briefly, then relax.
+- **Continuity/QC:** Five fingers, thumb placement, strap tension and bag weight believable.
+
+**PANEL 26**
+- **Camera/composition:** Wide vertical shot from just inside alley entrance, strong depth lines toward closed gate and wall.
+- **Action:** Akira steps in cautiously, remaining near center of passage.
+- **Continuity/QC:** Establish pipe runs, utility cabinet, gate, wall, and entrance; these must not move later.
+
+**PANEL 27**
+- **Camera/composition:** Rear tracking medium-wide shot at shoulder height, Akira centered with alley walls converging ahead.
+- **Acting:** He takes several careful steps and calls “Hey” without aggression.
+- **Continuity/QC:** Bag remains on same shoulder; no exaggerated stealth crouch.
+
+**PANEL 28**
+- **Camera/composition:** Long shot toward alley end; watcher partly occluded by fixed utility cabinet near continuous wall.
+- **Action:** A small shoe scuff is implied by stance, not a dramatic movement.
+- **Continuity/QC:** Watcher location must match alley layout; no gap behind cabinet that could serve as exit.
+
+**PANEL 29**
+- **Camera/composition:** Akira POV toward far end; passing vehicle light sweeps briefly across alley from entrance.
+- **Action:** Akira blinks as illumination changes.
+- **Continuity/QC:** Vehicle remains outside alley; light direction and shadow shift must be plausible.
+
+**PANEL 30**
+- **Camera/composition:** Exact match to Panel 28's camera position, lens, crop, and alley geometry.
+- **Action:** Watcher is absent; gate, wall, and cabinet remain unchanged.
+- **Continuity/QC:** No motion blur, smoke, distortion, open gate, or disappearance effect.
+
+**PANEL 31**
+- **Camera/composition:** Medium shot on Akira looking from cabinet to side walls.
+- **Acting:** He searches with his eyes only, puzzled and wary.
+- **Continuity/QC:** He does not touch, open, climb, or force any fixture.
+
+**PANEL 32**
+- **Camera/composition:** Wide rear view with Akira at the dead end; continuous masonry wall and locked gate fill upper frame.
+- **Action:** His steps stop just short of the wall.
+- **Continuity/QC:** Clearly show no side exit, open passage, or roof access.
+
+**PANEL 33**
+- **Camera/composition:** Macro close-up of intact lock and gate latch, masonry seam visible around frame.
+- **Action:** Tiny wind-driven metal rattle only.
+- **Continuity/QC:** No scratches, broken seal, forced-entry marks, or moving latch.
+
+**PANEL 34**
+- **Camera/composition:** Tight 3/4 close-up as Akira slowly turns from the gate toward alley entrance.
+- **Acting:** Confusion, not panic; shoulders tense slightly.
+- **Continuity/QC:** Background geometry remains consistent with Panels 26–33.
+
+**PANEL 35**
+- **Camera/composition:** Tall vertical alley composition with Akira isolated near lower center and long negative space above.
+- **Acting:** His posture stiffens at a sudden cold sensation; nothing visible changes.
+- **Continuity/QC:** No mist, breath plume, frost, ice, energy, or visible source.
+
+**PANEL 36**
+- **Camera/composition:** Close-up of Akira's hand near bag strap, wrist and sleeve fully visible.
+- **Action:** Fingers flex once in response to chill.
+- **Continuity/QC:** Natural anatomy; no discoloration or injury.
+
+**PANEL 37**
+- **Camera/composition:** Over-the-shoulder from behind Akira looking toward the distant alley entrance.
+- **Action:** The passage is empty.
+- **Continuity/QC:** No watcher, shadow-person, reflection, or silhouette hidden in the background.
+
+**PANEL 38**
+- **Camera/composition:** Tight side-profile crop around Akira's ear, cheek, and eye; alley background heavily defocused.
+- **Acting:** A subtle involuntary pause as he hears his name from behind.
+- **Continuity/QC:** No speaker shown and no sound-wave graphic; the name is conveyed only by lettering.
+
+**PANEL 39**
+- **Camera/composition:** Dynamic medium shot with controlled rotational motion in Akira's shoulders and head.
+- **Action:** Akira turns sharply toward empty space behind him.
+- **Continuity/QC:** Keep anatomy plausible; no second figure or supernatural smear.
+
+**PANEL 40**
+- **Camera/composition:** Akira POV, static visual hold down the empty alley.
+- **Environment:** Locked gate, pipes, utility cabinet, and entrance remain unchanged.
+- **Continuity/QC:** No hidden person, unexplained shadow, or environmental movement.
+
+**PANEL 41**
+- **Camera/composition:** Close-up at eye level, slight side light from street entrance.
+- **Acting:** Akira steadies himself; unsettled eyes and controlled breathing, no panic.
+- **Continuity/QC:** No injury, power effect, or exaggerated fear expression.
+
+**PANEL 42**
+- **Camera/composition:** Wide shot from across the street toward alley mouth as Akira exits at brisk walking pace.
+- **Action:** He glances back once, then turns onto the main street.
+- **Continuity/QC:** No watcher visible; restore ordinary city ambience and maintain bag placement.
+
+**PANEL 43**
+- **Camera/composition:** Apartment living-room medium shot from near hallway; Akira enters foreground, Amaya in midground.
+- **Acting:** Amaya notices his unsettled expression and looks up immediately.
+- **Continuity/QC:** Evening light, home wardrobe, apartment layout; notebook remains in drawer.
+
+**PANEL 44**
+- **Camera/composition:** Eye-level two-shot with clear floor space between them; Akira lowers bag beside him but stays standing.
+- **Acting:** Akira is direct but not aggressive; Amaya asks why without raising her voice.
+- **Continuity/QC:** Bag lands naturally and remains on floor for Panels 45–48.
+
+**PANEL 45**
+- **Camera/composition:** Close-up on Akira, Amaya's shoulder edge may anchor reverse-shot axis.
+- **Acting:** He recounts facts plainly; no embellishment, no certainty about how the watcher disappeared.
+- **Continuity/QC:** Dialogue remains exactly as scripted; no flashback insert or visual explanation.
+
+**PANEL 46**
+- **Camera/composition:** Close-up on Amaya with restrained negative space, slight 3/4 angle.
+- **Acting:** Her expression hardens with genuine fear, jaw and brow controlled.
+- **Continuity/QC:** No tears, glow, crescent mark, pendant reveal, or lore flashback.
+
+**PANEL 47**
+- **Camera/composition:** Medium two-shot, slightly tighter than Panel 44; keep their established positions.
+- **Acting:** Akira's frustration is restrained; Amaya answers with protective urgency, not anger.
+- **Continuity/QC:** No physical confrontation or reconciliation gesture; preserve dialogue verbatim.
+
+**PANEL 48**
+- **Camera/composition:** Close-up on Akira looking away, background softened with Amaya's presence implied off-frame.
+- **Acting:** He recognizes fear beneath her warning; expression softens without resolving the disagreement.
+- **Continuity/QC:** No smile or sudden emotional closure.
+
+**PANEL 49**
+- **Camera/composition:** Exterior night long shot across street toward apartment façade; one upper-floor window is dark, shape barely discernible behind glass.
+- **Action:** Humanlike shape remains ambiguous and distant.
+- **Continuity/QC:** Do not establish which window is theirs, watcher identity, face, outfit, or relation to earlier silhouettes.
+
+**PANEL 50**
+- **Camera/composition:** Extreme close-up of one eye in deep shadow, crop excludes nose bridge and most facial structure.
+- **Action:** Pupil briefly contracts into an unnatural sharp red shape; cut immediately.
+- **Continuity/QC:** Non-graphic, no full face, no species/faction identification, no aura or additional red effects. This anomaly appears only here.
+
+## 9. Generation and acceptance checklist
+
+- [ ] Exactly 50 panels, sequential 01–50; original dialogue and SFX preserved.
+- [ ] Akira and Amaya match approved identity and wardrobe references.
+- [ ] Watcher remains unidentified and visually indistinct; no continuity link to earlier observers is confirmed.
+- [ ] Reflections obey real-world glass geometry and lighting.
+- [ ] Akira follows at a distance without professional surveillance skills or combat behavior.
+- [ ] Alley is a continuous locked dead end; watcher absence is shown without explaining the method.
+- [ ] Cold sensation and voice remain unexplained; no visible source or supernatural VFX.
+- [ ] Amaya warns Akira without disclosing hidden-world lore.
+- [ ] Red pupil contraction appears only in Panel 50 and does not reveal a full face.
+- [ ] Akira remains Stage 0 with no new power or transformation.
+- [ ] All hands, bag handling, reflections, gate geometry, and perspective pass anatomy/continuity QC.
+- [ ] Lineart and matching full-color pass preserve identical composition.
+- [ ] Lettering, artwork QC, and publisher approval remain separate gates.
