@@ -675,3 +675,12 @@
 - The Envoy displays a physical carried record showing a pale moon above an unfamiliar ancient landscape. The Moonveil Pendant remains passive.
 - The street barrier begins to destabilize as an unidentified outside force approaches. The Envoy names Astaroth as the Fallen Seraph at the chapter cliffhanger.
 - Updated Master Index and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 017 production script
+- Added `09_EPISODES/chapter_017_the_last_dinner.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Delivered the planned emotional cooldown through a familiar late-night diner and grounded sibling conversation about food, money, unfinished tasks, and future plans.
+- Akira jokes about Amaya's overprotectiveness; Amaya asks what he would do if she were not around. He first jokes, then answers honestly.
+- The siblings split the final piece of food. Amaya gives Akira a plain spare apartment key and asks him to keep it.
+- The chapter ends with Amaya messaging an unknown contact: “If they come tonight, keep him out of this.” The recipient remains unidentified.
+- Updated Master Index and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
