@@ -31,6 +31,6 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 15 | Full color generated — awaiting creator review | Version 1 approved by creator | Version 2 generated; awaiting creator review | Close-up on the Envoy during a deliberate pause. Dialogue is lettered separately: “I said what I could assure you.” Color image generated in ChatGPT; binary artwork not yet committed to this repository. |
+| 15 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator approved the full-color Envoy close-up. Dialogue is lettered separately: “I said what I could assure you.” Artwork file remains in the ChatGPT session and is not yet committed as a binary asset. |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
