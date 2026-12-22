@@ -60,7 +60,7 @@
 - [The Ash Register Incident — Canon Story Arc](08_STORY_ARCS/shadow_guild_ash_register_incident.md)
 
 ## Episode scripts
-- [Chapter 009 — The Red-Eyed Stranger](09_EPISODES/chapter_009_the_red_eyed_stranger.md)
+- [Chapter 009 — The Red-Eyed Stranger (detailed 50-panel production blueprint)](09_EPISODES/chapter_009_the_red_eyed_stranger.md)
 - [Chapter 010 — Don't Touch My Sister](09_EPISODES/chapter_010_dont_touch_my_sister.md)
 
 ## Story architecture
