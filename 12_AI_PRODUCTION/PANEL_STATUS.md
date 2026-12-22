@@ -15,6 +15,6 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 | 07 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 07 passes |
 
 | 08 | Complete | Status not specified | Status not specified | Completion recorded from creator's confirmation |
-| 09 | Line art generated — awaiting creator review | Version 1 generated; not yet approved | Not started; requires line-art approval | Chapter 001 script Panel 09: narrow vertical hallway-bedroom composition, Amaya reaching toward curtain cord |
+| 09 | Full color generated — awaiting creator review | Version 1 approved by creator | Version 2 generated; awaiting creator review | 9:16 color version; based on Panel 09 line art, creator review pending |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
