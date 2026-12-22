@@ -717,3 +717,13 @@
 - Akira compares his rough sketch of the Envoy's insignia with the surviving incident record and finds the same incomplete mark. This is ordinary observation; the pendant does not reveal or project anything.
 - Akira packs practical essentials, including the passive Moonveil Pendant. He remains Stage 0 and injured; Amaya remains missing.
 - Next script: Chapter 022 — The Unknown Symbol. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-22 — Chapter 022 — The Unknown Symbol
+- Added `09_EPISODES/chapter_022_the_unknown_symbol.md` as a 50-panel English-master production draft.
+- Akira compares the incomplete insignia from Chapter 021 with public records and an old utility map. A partial resemblance near a disused transit spur is a lead only.
+- At the site, Akira observes a sealed service door with a partial mark matching his sketch. He does not open or activate it.
+- A hostile creature patrols the perimeter. Akira avoids it and does not fight or identify it.
+- Akira overhears two unidentified figures discussing “the lunar extraction” and a “failed perimeter.” Their identities, faction, and exact meanings remain OPEN.
+- A small accidental noise reveals Akira's position. An unidentified person catches him from behind and says: “If I wanted you dead, you wouldn't have heard me.”
+- The person remains unidentified until Chapter 023. Akira remains Stage 0 and injured; Amaya remains missing; Moonveil Pendant remains passive and in Akira's possession.
+- Artwork, lettering, visual QC, and publisher approval remain pending.
