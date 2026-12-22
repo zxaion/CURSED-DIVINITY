@@ -870,3 +870,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Kept “Miss Amahara” unexplained and the visitor anonymous; did not reveal Alaric Voss or any faction/identity connection.
 - Preserved the passive Moonveil Pendant, Amaya's custody, and the absence of supernatural effects.
 - Added identity locks, prop ledger, hand-anatomy checks, matching lineart/color workflow, and acceptance gates. Artwork and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 005 detailed production revision
+- Revised `09_EPISODES/chapter_005_a_strange_incident.md` with a panel-by-panel visual execution pass for Panels 01–50.
+- Fixed the visual geography of the crossing and the direction of Akira's rescue, keeping the second impact on empty pavement after the commuter is clear.
+- Clarified that only Akira notices the faint air refraction; bystanders retain ordinary, unconfirmed explanations.
+- The bystander's phone recording remains inconclusive and does not show the cause or deliberate tampering.
+- The charcoal-dark residue remains tiny, matte, and unexplained; it briefly moves against gravity and disappears beneath intact skin without injury or conscious control.
+- Akira remains Stage 0. No NULL SIGHT, NULL TRACE, Origin path, Eidolon classification, transformation, or awakening is introduced.
+- Added lineart-first/matching-color workflow, character/civilian locks, prop ledger, anatomy checks, and acceptance gates. Artwork and publisher approval remain pending.
