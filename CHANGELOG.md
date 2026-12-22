@@ -839,3 +839,8 @@
 - Preserved the chapter outline's core beats and the existing dialogue: Akira notices the refraction, rescues the commuter, sees the unexplained pavement impact, and later observes the residue move beneath his skin.
 - Kept the event deniable and unexplained. Akira remains Stage 0 with no conscious ability or classification.
 - Added lineart-first / matching full-color generation controls and a separate visual acceptance gate. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 006 detailed production revision
+- Expanded `09_EPISODES/chapter_006_the_invisible_world.md` with a complete 50-panel visual execution pass covering camera/framing, blocking, expressions, props, apartment geography, lighting, anatomy, and continuity.
+- Preserved the existing story and dialogue; did not attribute disappearing posts to a named organization or identify the rooftop silhouette.
+- Added generation workflow and acceptance controls for lineart/color matching, separate lettering, mystery protection, and publisher QC. Artwork and publisher approval remain pending.
