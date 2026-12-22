@@ -385,7 +385,7 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Batch 03 — Chapters 101–200: Lost Kingdom expedition, regional cultures, rulers, lunar legacy characters.
 - [ ] Batch 04 — Chapters 201–300: Abyssal cultures, distinct cursed entities, survivors, descent antagonists.
 - [ ] Batch 05 — Chapters 301–420: Divine War commanders, faction figures, allies, civilian/institutional cast.
-- [ ] Batch 06 — Chapters 421–560: Eternal Moon, lunar legacy, custodians, Stone conflict.
+- [x] Batch 06 — Chapters 421–560: Eternal Moon, lunar legacy, custodians, Stone conflict; written register complete in `04_CHARACTERS/master_character_register_batch_06.md`.
 - [ ] Batch 07 — Chapters 561–700: final-creation cast, endgame antagonists, origin-era figures, resolution roles.
 - [ ] Generate and QC character sheets batch by batch; do not treat written prompts as completed artwork.
 
@@ -438,7 +438,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 46. Minae Park — Human Realm civilian witness.
 
 ### Next character batch
-- Build Batch 06 for Saga VI — The Eternal Moon (Chapters 421–560).
+- [x] Build Batch 06 for Saga VI — The Eternal Moon (Chapters 421–560); eight written entries (47–54) are complete.
 - Preserve Amaya's Lunar Authority progression, Phase Debt, and independent agency; do not grant unearned Lunar Accord mastery or automatic Covenant severance.
 - Preserve the existing Tsukuyomi and lunar-legacy lore, the limits of the Eternal Soul Stone, and the unresolved nature of the Nameless Subject.
 - Keep Divine Realm institutions politically divided and morally fallible; do not create a single unified lunar bloodline faction without source support.
