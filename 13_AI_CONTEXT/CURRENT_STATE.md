@@ -844,3 +844,11 @@ Last updated: 2026-12-23
 - [x] Added global identity, prop, mystery, lineart/color matching, and production acceptance locks.
 - [ ] Chapter 012 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 013 — The Old Pendant after inspecting its current script and continuity dependencies.
+
+## 2026-12-23 — Chapter 013 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_013_the_old_pendant.md` with a panel-specific visual execution pass for all 50 story panels, preserving original dialogue, SFX, and sequence.
+- [x] Added camera, framing, composition, character blocking, facial acting, prop placement, apartment geography, lighting, lettering space, and anatomy controls.
+- [x] Preserved the Moonveil Pendant as passive; the incomplete subsurface pattern remains visible only at one narrow natural moonlight angle and is not readable.
+- [x] Clarified the physical custody sequence: Amaya's stored pendant is temporarily accessed by Akira, then visibly recovered by Amaya in Panel 48.
+- [ ] Chapter 013 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 014 — The Night Visitors after inspecting its current script and continuity dependencies.
