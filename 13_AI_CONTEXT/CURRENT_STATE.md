@@ -652,3 +652,13 @@ Last updated: 2026-12-22
 - [x] The Moonveil Pendant is left behind with only its pre-existing incomplete phase-imprint. It remains passive; no new transfer occurs.
 - [x] The kidnappers leave through a prepared spatial threshold. Akira is left holding the pendant as the broken moon briefly brightens.
 - Akira remains Stage 0. Amaya's location and condition after extraction are unknown. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 020 production state
+- [x] Added `09_EPISODES/chapter_020_empty_room.md` with 50 sequential panels, English dialogue, camera direction, visuals, SFX, and panel-specific image prompts.
+- [x] Akira returns to the damaged apartment, searches every room, and finds the emergency bag missing while the pendant cloth remains.
+- [x] Police and emergency responders classify the event through ordinary explanations. Akira gives a limited statement and withholds supernatural details.
+- [x] Akira privately replays the moment he failed to reach Amaya and begins blaming himself for being too weak.
+- [x] Moonlight produces only a brief reflected silver glint on the passive pendant; no image, message, or directional signal occurs.
+- [x] An unknown sender messages: “If you want your sister alive, stop looking.” Sender identity and motive remain unknown.
+- Akira remains Stage 0 and injured. Amaya's location and condition remain unknown. Artwork, lettering, visual QC, and publisher approval are pending.
