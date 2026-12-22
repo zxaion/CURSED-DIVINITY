@@ -184,3 +184,6 @@
 - [Chapter 021 — No Way Back](09_EPISODES/chapter_021_no_way_back.md)
 
 - [Chapter 022 — The Unknown Symbol](09_EPISODES/chapter_022_the_unknown_symbol.md)
+
+
+- [Chapter 023 — The First Hunter](09_EPISODES/chapter_023_the_first_hunter.md)
