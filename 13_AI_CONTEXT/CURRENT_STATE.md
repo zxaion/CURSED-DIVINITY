@@ -641,3 +641,14 @@ Last updated: 2026-12-22
 - [x] The subordinate reports the lunar descendant located, the pendant unresponsive, and the boy unclassified and apparently powerless. No awakening is confirmed.
 - [x] Astaroth orders extraction and warns that the boy must not be killed without cause. The chapter ends: “Bring me the moon. Let the boy choose what he becomes.”
 - Akira remains Stage 0 and injured; Amaya remains exhausted; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 019 production state
+- [x] Added `09_EPISODES/chapter_019_the_abduction.md` with 50 sequential panels, English dialogue, camera direction, visuals, SFX, and panel-specific image prompts.
+- [x] The Black Seraphim breach the temporary safe location. Akira and Amaya attempt to escape through a prepared route.
+- [x] Akira uses ordinary improvised tactics to disrupt one pursuer briefly; he does not defeat anyone. His Chapter 011 injury continues to limit movement.
+- [x] The Envoy separates the siblings with a barrier. Amaya's stronger silver seal reveals a crescent mark and begins to fail.
+- [x] Akira is thrown back by the seal's backlash. Amaya deliberately lowers her defense and allows capture rather than expose him to further backlash.
+- [x] The Moonveil Pendant is left behind with only its pre-existing incomplete phase-imprint. It remains passive; no new transfer occurs.
+- [x] The kidnappers leave through a prepared spatial threshold. Akira is left holding the pendant as the broken moon briefly brightens.
+- Akira remains Stage 0. Amaya's location and condition after extraction are unknown. Artwork, lettering, visual QC, and publisher approval are pending.
