@@ -928,3 +928,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Kept the Moonveil Pendant passive and concealed, Akira Stage 0 with his Chapter 011 injury continuing, and the blood/residue event unexplained.
 - Preserved the exact encrypted message: “The extraction order has been moved forward. Tonight.” Its sender, authentication, target, organization, and method remain unknown.
 - Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
+
+## 2026-12-23 — Chapter 013 detailed production revision
+- Expanded `09_EPISODES/chapter_013_the_old_pendant.md` with detailed visual execution notes for all 50 panels while preserving original story panels, dialogue, SFX, and sequence.
+- Added camera/framing, composition, blocking, facial acting, apartment geography, lighting, prop placement, lettering-space, anatomy, and generation controls.
+- Kept the Moonveil Pendant passive. Its incomplete subsurface fragments remain visible only at the narrow natural moonlight angle; they are unreadable, physically on the metal, and not projected or emitted.
+- Preserved the absence of activation, response to Akira's touch, hidden compartment, voice, image, memory, location signal, or explanation. Akira remains Stage 0 with his Chapter 011 injury continuing.
+- Clarified the custody sequence shown in the script: Amaya's pendant is stored wrapped in the drawer; Akira temporarily accesses and examines it; Amaya retrieves it in Panel 48 and holds it through the ending. This is temporary access, not a permanent transfer.
+- Amaya's final line remains exactly “It was never meant to answer you.” The intended purpose/recipient and the extraction message remain unresolved.
+- Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
