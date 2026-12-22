@@ -769,3 +769,10 @@
 - Preserved the established roles and designs of Batch 01 characters, including Lucien, Reina, Kael, Miko, and Seraphine.
 - Preserved the roadmap's NULL TRACE (072–073), tournament/rivalry sequence, Black Seraphim infiltration (080–081), emergency and injury sequence, and SOLARIUS first awakening at Chapter 088.
 - These are written character designs under delegated creative authority; no generated artwork is claimed as complete or approved.
+
+## 2026-12-23 — Batch 03 Lost Kingdom & Lunar Legacy character register
+- Added eight detailed entries in `04_CHARACTERS/master_character_register_batch_03.md`: Nyxara, Belial, Vesper, Edrin Solmere, Rhea Thorn, Hadrik Vale, Orveth, and King Avarren.
+- Nyxara (Chapter 125), Belial (Chapter 132), and Vesper (Chapter 173) are existing roadmap names; this batch specifies their visual identities and narrative boundaries without inventing unsupported faction affiliations.
+- Added five new author-side identities: Edrin Solmere (Lost Heir), Rhea Thorn (missing expedition survivor), Hadrik Vale (shadowless village record keeper), Orveth (individual guardian beast), and King Avarren (historical memory-record).
+- Preserved Lost Dimension and Abyss distinctions, the six-realms / Seven-Origin model, the bounded Eternal Soul Stone mechanics, Amaya's independent captivity storyline, and TSUKUYOMI's first awakening at Chapter 180.
+- Generated character-sheet artwork and publisher visual QC remain pending.
