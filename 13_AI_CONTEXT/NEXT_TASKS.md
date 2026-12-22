@@ -402,3 +402,23 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Batch 03 — Lost Kingdom & Lunar Legacy, Chapters 101–200 (8 detailed entries; includes three existing roadmap names).
 - [ ] Batch 04 — Abyssal cast, Chapters 201–300; inspect expanded story architecture, Abyss/Cursed Realm lore, existing named faction and character canon before adding identities.
 - [ ] Generate and visually QC character sheets separately from written prompts; do not mark prompts as completed artwork.
+
+## Character register — Batch 04 handoff (2026-12-23)
+Batch 04 is complete as written design documentation. See `04_CHARACTERS/master_character_register_batch_04.md`.
+
+### Added identities
+31. Liora Venn — boundary guide.
+32. Bram Orrel — boundary-marker custodian.
+33. Ysolde Marr — living witness and record-mender.
+34. Caedran Voss — independent memory-echo broker.
+35. Ithrek — one individual cursed entity.
+36. Nemea Rusk — Cinder Station archive conservator.
+37. Olyss Vey — Black Seraphim retrieval-unit coordinator; not Inner Choir.
+38. Maera Seln — independent route-anchor custodian.
+
+### Next character batch
+- Build Batch 05 for Saga V — The Divine War (Chapters 301–420).
+- Preserve the six existing Black Seraphim Inner Choir names and hierarchy, plus the Shadow Guild leadership dossier; add visual and narrative detail without renaming existing leaders.
+- Create distinct roles across the Divine War's competing interests, not a roster made entirely of combatants or villains.
+- Keep the Veil Accord crisis causally traceable and preserve coalition disagreements, independent motives, and the existing character-state/route/evidence constraints.
+- Keep all artwork status separate from written design completion; character-sheet generation and visual QC remain pending for Batches 01–04.
