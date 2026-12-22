@@ -465,3 +465,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 002 lineart panels and matching full-color panels using approved character references.
 - [ ] Complete artwork, lettering, anatomy, continuity, mobile readability, and publisher QC separately.
 - [ ] Next script revision: Chapter 003 — Breakfast War. Preserve the breakfast/household comedy, Akira's discomfort around financial dependence, Amaya's practical care, and the watcher observing her concealed pendant without revealing scan purpose or result.
+
+
+## 2026-12-23 — Chapter 003 revision handoff
+- [x] Revise Chapter 003 — Breakfast War with detailed visual execution instructions for all 50 panels.
+- [x] Preserve sibling comedy, Akira's financial discomfort, Amaya's practical care, unexplained appointment, and anonymous watcher hook.
+- [ ] Generate Chapter 003 lineart and matching full-color panels using approved identity and environment references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
+- [ ] Next script revision: Chapter 004 — The Unusual Visitor; confirm the exact current repository title and outline beats before writing.
