@@ -422,3 +422,24 @@ Batch 04 is complete as written design documentation. See `04_CHARACTERS/master_
 - Create distinct roles across the Divine War's competing interests, not a roster made entirely of combatants or villains.
 - Keep the Veil Accord crisis causally traceable and preserve coalition disagreements, independent motives, and the existing character-state/route/evidence constraints.
 - Keep all artwork status separate from written design completion; character-sheet generation and visual QC remain pending for Batches 01–04.
+
+
+## Character register — Batch 05 handoff (2026-12-23)
+Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_character_register_batch_05.md`.
+
+### Added identities
+39. Elian Marrow — Human Realm civilian-protection delegate.
+40. Saela Vey — Spirit Realm remembrance-route custodian.
+41. Drevak Sol — Cursed Realm community advocate.
+42. Aurelian Dast — Divine Realm gate registrar.
+43. Nima Korr — delegate for independent Abyssal settlements.
+44. Oryn Tal — Lost Dimension route-history researcher.
+45. Ivara Sen — local Accord route-seal registrar.
+46. Minae Park — Human Realm civilian witness.
+
+### Next character batch
+- Build Batch 06 for Saga VI — The Eternal Moon (Chapters 421–560).
+- Preserve Amaya's Lunar Authority progression, Phase Debt, and independent agency; do not grant unearned Lunar Accord mastery or automatic Covenant severance.
+- Preserve the existing Tsukuyomi and lunar-legacy lore, the limits of the Eternal Soul Stone, and the unresolved nature of the Nameless Subject.
+- Keep Divine Realm institutions politically divided and morally fallible; do not create a single unified lunar bloodline faction without source support.
+- Keep generated artwork, lineart QC, full-color QC, and publisher approval separate from written completion. Batches 01–05 remain documented, not visually approved by default.
