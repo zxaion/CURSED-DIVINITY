@@ -620,3 +620,12 @@
 - A small drop of Akira's blood contacts the residue, which silently disappears. The event is an unexplained observation; no ability, NULL GENESIS activation, immunity, or deliberate control is confirmed.
 - Akira remains Stage 0. Amaya does not use Lunar Echo for healing. The second presence's identity and relationship to the earlier red-eyed entity remain OPEN.
 - Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
+
+## 2026-12-22 — Chapter 012 production script drafted
+- Added `09_EPISODES/chapter_012_a_normal_lie.md` as a 50-panel English-master vertical WEBTOON script.
+- Akira lays out evidence from the watcher, red-eyed entity, Amaya's involuntary lunar event, crescent afterimage, pendant, and the residue disappearance after contact with his blood.
+- Amaya admits the Kurogane family has been watched for years but cannot identify the watchers. Akira asks whether their parents died because of those people; Amaya refuses to answer. Their disagreement remains unresolved.
+- Akira's Chapter 011 injury continues to limit movement and is treated ordinarily. No diagnosis or exact recovery interval is established.
+- Amaya checks the locks and prepares an emergency bag before receiving the encrypted message: “The extraction order has been moved forward. Tonight.”
+- Message sender, extraction target details, organization, and method remain OPEN. Akira remains Stage 0; no power is activated.
+- Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
