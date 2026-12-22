@@ -844,3 +844,8 @@
 - Expanded `09_EPISODES/chapter_006_the_invisible_world.md` with a complete 50-panel visual execution pass covering camera/framing, blocking, expressions, props, apartment geography, lighting, anatomy, and continuity.
 - Preserved the existing story and dialogue; did not attribute disappearing posts to a named organization or identify the rooftop silhouette.
 - Added generation workflow and acceptance controls for lineart/color matching, separate lettering, mystery protection, and publisher QC. Artwork and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 007 detailed production revision
+- Expanded `09_EPISODES/chapter_007_the_broken_moon.md` with a complete 50-panel visual execution pass covering camera/framing, composition, blocking, expression, environment, props, anatomy, and generation continuity.
+- Preserved the original plot and dialogue, including the intact Moon, angle-dependent seam, inconsistent phone recordings, localized city anomalies, Amaya's indistinct whisper, and the observer's single report.
+- Added lineart-first/matching-color generation and acceptance controls. Artwork, lettering, visual QC, and publisher approval remain pending.
