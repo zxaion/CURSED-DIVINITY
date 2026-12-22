@@ -48,15 +48,15 @@ Katana, gauntlets, and empty-hand combat are fighting methods/equipment, not rea
 
 ### C. Seven Origin Transformations — core concept approved
 For complex or high-level combat, Akira can enter **seven distinct transformation states**, each associated with one of the Seven Divine Origins:
-1. **Solarius — Sun**
-2. **Tsukuyomi — Moon**
-3. **Terranus — Earth**
-4. **Aetherion — Space**
-5. **Chronos — Time**
-6. **Noxaris — Void**
-7. **Genesis — Origin**
+1. **Solarius — Sun / Vitality**
+2. **Tsukuyomi — Moon / Soul Continuity**
+3. **Terranus — Earth / Matter and Growth**
+4. **Aetherion — Space / Spatial Relations**
+5. **Chronos — Time / Sequence and Causality**
+6. **Noxaris — Void / Endings and Absence**
+7. **Resonara — Resonance / Frequency and Harmonic Interaction**
 
-These are seven Origin-linked combat transformations, not seven everyday outfits and not seven unrelated characters. They are connected to Akira's exceptional power and the story's Seven Origins framework. Their individual names, visual designs, abilities, activation conditions, duration, costs, weaknesses, compatibility, and progression remain OPEN for dedicated design and balancing.
+These are seven Origin-linked combat transformations, not seven everyday outfits and not seven unrelated characters. Genesis is not part of this roster; it remains a term for the deeper structural grammar referenced by NULL GENESIS, not an Origin or transformation. They are connected to Akira's exceptional power and the story's Seven Origins framework. Their individual names, visual designs, abilities, activation conditions, duration, costs, weaknesses, compatibility, and progression remain OPEN for dedicated design and balancing.
 
 ### D. Transformation design continuity
 - Each transformation must be visually distinct and immediately identifiable by silhouette, energy language, and restrained Origin-specific motifs.
@@ -64,7 +64,7 @@ These are seven Origin-linked combat transformations, not seven everyday outfits
 - Transformation may alter or manifest parts of clothing/armor, but should not erase his recognizable base silhouette without a story reason.
 - Transformations are for complex/high-level combat; routine fights remain in his selected everyday outfit.
 - Do not treat the seven forms as automatically mastered or freely switchable at the beginning. Unlocking and controlling them must be earned through story trials and carry meaningful limits/costs.
-- NULL GENESIS remains Akira's anomalous core ability. It is separate from the seven Origin transformations and does not automatically unlock, fuel, combine with, or dominate them. The source and activation mechanics of the transformations remain a separate design task.
+- NULL GENESIS remains Akira's anomalous core ability. It is independent of the Seven Origins and is not an eighth Origin or a transformation in their roster. It does not automatically unlock, fuel, combine with, or dominate the seven forms. Genesis is not an Origin; the name NULL GENESIS refers to the anomaly's interaction with the deeper structural grammar of existence.
 
 ## 4. Weapons and fighting style
 
