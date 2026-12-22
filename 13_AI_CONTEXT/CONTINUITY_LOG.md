@@ -862,3 +862,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Clarified apartment geography, breakfast and grocery prop continuity, homewear consistency, morning timeline, and the practical-care conversation.
 - Preserved Amaya's unexplained appointment and the anonymous watcher from Chapter 002. The phone's scan-like action has no shown result or confirmed capability; the pendant remains concealed and inactive.
 - Added anatomy, lineart/color matching, lettering, and QC controls. No artwork or publisher approval is implied.
+
+## 2026-12-23 — Chapter 004 detailed production revision
+- Revised `09_EPISODES/chapter_004_the_unusual_visitor.md` with a panel-by-panel visual execution pass for Panels 01–50.
+- Clarified apartment geography, the shoe-mark/cupboard/drawer evidence, camera timeline gap, threshold staging, visitor card handling, and Amaya's return.
+- Preserved the original plot and dialogue. No object is confirmed missing, no intruder is identified, and the camera gap does not establish who entered or how.
+- Kept “Miss Amahara” unexplained and the visitor anonymous; did not reveal Alaric Voss or any faction/identity connection.
+- Preserved the passive Moonveil Pendant, Amaya's custody, and the absence of supernatural effects.
+- Added identity locks, prop ledger, hand-anatomy checks, matching lineart/color workflow, and acceptance gates. Artwork and publisher approval remain pending.
