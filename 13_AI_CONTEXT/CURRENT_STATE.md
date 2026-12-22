@@ -821,3 +821,10 @@ Last updated: 2026-12-23
 - Applied the canonical internal design dossier for The Red-Eyed Stranger — The Crimson Observer: silver-white layered hair, concentric crimson irises, restrained neck marking, crimson ear ornament, and asymmetrical black high-neck outfit.
 - Preserved uncertainty around the Chapter 008 watcher connection, entity species/faction/name/motive, the source of Amaya's quoted warning, and the phrase “moon-blood.”
 - Akira remains Stage 0 and escapes through an improvised environmental response. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Chapter 010 production blueprint created
+- Added `09_EPISODES/chapter_010_dont_touch_my_sister_production_blueprint.md` as a newly authored 50-panel production script based on the existing Saga I outline; the Master Index's older Chapter 010 path returned 404 and no original panel script was recoverable at that path.
+- Specified camera, blocking, acting, dialogue, SFX, image prompts, anatomy, identity, environment, and continuity controls for all 50 panels.
+- Preserved Akira's Stage 0 status, the Red-Eyed Stranger's unresolved identity, Amaya's brief silver pulse, and the faint crescent mark restricted to the final private panel.
+- Artwork, lettering, visual QC, and publisher approval remain pending.
