@@ -905,3 +905,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Applied the canonical visual design for The Red-Eyed Stranger — The Crimson Observer without converting its visual dossier into a story reveal of species, faction, personal name, or motive.
 - Preserved the unresolved Chapter 008 watcher connection and the unknown source of the quoted warning. “Moon-blood” remains the entity's unexplained wording.
 - Akira remains Stage 0; the alarm escape is situational improvisation, not a power or established weakness. No lasting injury added.
+
+
+## 2026-12-23 — Chapter 010 production blueprint created
+- Created `09_EPISODES/chapter_010_dont_touch_my_sister_production_blueprint.md` as a new 50-panel English master from the existing Chapter 010 outline because the indexed `chapter_010_dont_touch_my_sister.md` path returned 404.
+- Added panel-specific camera, blocking, expression, dialogue, SFX, image prompt, anatomy, environment, and continuity controls.
+- Kept Akira Stage 0; the stranger's identity and faction unresolved; Amaya's silver pulse brief; and the crescent mark limited to the final private panel.
+- Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
