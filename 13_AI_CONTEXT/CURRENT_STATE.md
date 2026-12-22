@@ -574,3 +574,12 @@ Last updated: 2026-12-21
 - [ ] Track injury severity, treatment, and recovery in Chapter 012 without inventing an unsupported exact interval.
 - [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
 - Current script batch: Chapters 001–011 drafted; this is not an artwork completion count.
+
+## Saga I episode scripting — Chapter 012
+- [x] Added `09_EPISODES/chapter_012_a_normal_lie.md` with 50 English-master panels.
+- [x] Amaya admits the Kurogane family has been watched for years, while watcher identity and motive remain OPEN.
+- [x] Akira asks whether their parents died because of those people; Amaya refuses to answer, preserving the mystery.
+- [x] Amaya checks the apartment locks, prepares an emergency bag, and receives the encrypted extraction message.
+- [ ] Continue Chapter 013 with the pendant's incomplete surface pattern; no memory playback, voice, or activation.
+- [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
+- Current script batch: Chapters 001–012 drafted; this is not an artwork completion count.
