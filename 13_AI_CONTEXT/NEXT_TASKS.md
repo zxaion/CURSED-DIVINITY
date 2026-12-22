@@ -259,3 +259,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Preserve Akira at Stage 0 and carry forward his Chapter 011 injury without inventing diagnosis or recovery interval.
 - [ ] Chapter 013 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next production script: Chapter 014 — The Night Visitors. Follow the detailed Saga I outline and preserve the home-invasion/barrier sequence without advancing the pendant reveal.
+
+
+## Chapter 014 production handoff — 2026-12-22
+- [x] Create `09_EPISODES/chapter_014_the_night_visitors.md` as a 50-panel English-master production draft.
+- [x] Script the progressive building blackout, reflection-first intruder appearances, escape route, improvised delay, Amaya's costly silver seal, and street barrier.
+- [x] Preserve Akira at Stage 0 with his Chapter 011 injury; he delays an intruder but does not defeat it.
+- [x] Preserve Amaya's fatigue after the brief defensive seal and keep the Moonveil Pendant passive.
+- [ ] Chapter 014 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next production script: Chapter 015 — The Man in Black. Introduce only a title or codename for the operative; preserve the planned manipulation and do not reveal the full faction hierarchy.
