@@ -43,6 +43,7 @@
 - [Supporting Cast](04_CHARACTERS/supporting_cast.md)
 - [Kael Veyron — Soul Rebellion Arc (Canon)](04_CHARACTERS/kael_veyron_soul_rebellion_arc.md)
 - [Relationships](04_CHARACTERS/relationships.md)
+- [Saga I — Mystery & Antagonist Visual Dossiers](04_CHARACTERS/saga_i_mystery_and_antagonist_visual_dossiers.md)
 
 ## Systems and organizations
 - [Eidolon Power System](05_POWER_SYSTEM/eidolon_system.md)
