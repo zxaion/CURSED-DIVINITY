@@ -623,3 +623,11 @@ Last updated: 2026-12-22
 - [x] The Envoy's carried record briefly depicts a pale moon over an unfamiliar ancient landscape; the Moonveil Pendant remains passive.
 - [x] The barrier begins destabilizing under pressure from an unidentified outside force.
 - Akira remains Stage 0 and injured; Amaya remains exhausted. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 017 production state
+- [x] Added `09_EPISODES/chapter_017_the_last_dinner.md` with 50 sequential panels, English dialogue, camera direction, visuals, SFX, and panel-specific image prompts.
+- [x] Created a deliberate emotional cooldown: Akira and Amaya share a familiar late-night diner meal and return to ordinary sibling conversation.
+- [x] Akira's care is expressed through practical actions; Amaya asks what he would do if she were not around, then gives him a plain spare apartment key and asks him to keep it.
+- [x] The siblings split the last piece of food. After Akira sleeps, Amaya sends the exact message: “If they come tonight, keep him out of this.”
+- The message recipient remains unknown. Akira remains Stage 0 and injured; Amaya remains exhausted; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval are pending.
