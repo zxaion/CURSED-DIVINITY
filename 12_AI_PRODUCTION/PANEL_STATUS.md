@@ -21,6 +21,8 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | 11 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 11 passes |
 
-| 12 | Revised full color generated — awaiting creator review | Version 1 approved by creator | Version 2 revised; awaiting creator review | Amaya hair color corrected to silver-lavender with cool violet tones; remaining scene details retained; landscape approximately 16:10 |
+| 12 | Complete — revised full color approved by creator | Version 1 approved by creator | Revised Version 2 approved by creator | Creator approved Amaya's corrected silver-lavender hair color |
+
+| 13 | Line art generated — awaiting creator review | Version 1 generated; awaiting creator review | Not started; requires line-art approval | Face close-up of Amaya, panel crop 5:4; silver-lavender hair, violet star earring, patient knowing smile; dialogue omitted per creator instruction |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
