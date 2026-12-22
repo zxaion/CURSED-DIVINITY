@@ -792,3 +792,30 @@
 - Preserved the six Black Seraphim Inner Choir identities and the five current Shadow Guild Convening Table seat-holders; Batch 05 does not replace existing faction leaders.
 - Preserved the plural, limited coalition, the non-moral nature of realms, the incomplete Abyss archive, and the three Veil Accord crossing requirements.
 - Written visual locks and English AI character-sheet prompts are complete. Generated artwork, lineart QC, color QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Character register Batch 06 handoff
+Batch 06 is complete as written design documentation. See `04_CHARACTERS/master_character_register_batch_06.md`.
+
+### Added identities
+47. Ilyan Merrow — former lunar archivist and dispersed record-reference keeper.
+48. Thessa Orwyn — independent reading-room coordinator.
+49. Othric Vael — living sealed-annex ledger custodian.
+50. Caldra Nivane — independent threshold surveyor.
+51. Veyra Solenne — Quiet Assembly fragment provenance examiner.
+52. Rovan Kestrel — independent retrieval contractor; employer and faction status unresolved.
+53. Neris Aven — living witness to an identity-reference discrepancy.
+54. Dema Rill — community archive liaison.
+
+### Canon safeguards
+- Preserved the Saga VI roadmap's chapter sequence and character functions without claiming that the Quiet Assembly roster is complete.
+- Kept route verification distinct from route authorization; no character bypasses the Origin Anchor, Destination Signature, and Threshold Window requirements.
+- Preserved Amaya's agency, Lunar Accord milestone and costs, and the distinction between her authority and the Stone's Threefold Offering.
+- Preserved the Stone's bounded diagnostic/regulatory function and the Nameless Subject's unresolved response.
+- Rovan's employer and faction status remain unknown; Neris remains a living person during the identity-reference anomaly.
+- All eight entries have written prompts only. Artwork, visual QC, and publisher approval remain pending.
+
+### Next character batch
+- Build Batch 07 for Saga VII — The Last Creation (Chapters 561–700).
+- Inspect final-saga architecture and all existing cosmology, Origin, character, and faction dossiers before naming additional characters.
+- Distinguish origin-era records, living endgame cast, and antagonistic agents; do not invent omnipotent entities or pre-decide final character fates.
