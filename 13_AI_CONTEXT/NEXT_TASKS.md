@@ -241,15 +241,6 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Keep Akira at Stage 0 and do not introduce NULL SIGHT or an Origin path.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
 
-
-## Immediate episode-script queue
-- [x] Chapter 009 — The Red-Eyed Stranger: 50-panel English-master DRAFT created and outline-aligned.
-- [ ] Next script: Chapter 010 — Don't Touch My Sister.
-- [ ] Continue script QA before beginning the planned initial artwork batch (Chapters 001–010).
-- [ ] Do not mark artwork as generated, reviewed, or approved until those steps actually occur.
-
-
-
 ## Immediate episode-script queue
 - [x] Chapter 011 — The First Wound: 50-panel English-master DRAFT created and outline-aligned.
 - [ ] Next script: Chapter 012 — continue the immediate aftermath and investigation, preserving the unexplained blood/residue event.
