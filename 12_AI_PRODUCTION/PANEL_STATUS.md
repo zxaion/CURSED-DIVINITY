@@ -17,6 +17,8 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 | 08 | Complete | Status not specified | Status not specified | Completion recorded from creator's confirmation |
 | 09 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 09 passes |
 
-| 10 | Full color generated — awaiting creator review | Version 1 approved by creator | Version 2 generated; awaiting creator review | 9:16 color artwork generated; creator review pending |
+| 10 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 10 passes |
+
+| 11 | Line art generated — awaiting creator review | Version 1 generated; not yet approved | Not started; requires line-art approval | 9:16; Akira shielding face with pillow; repository SFX “POF” included, dialogue omitted per creator instruction |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
