@@ -784,3 +784,10 @@
 - Added individual Japanese-anime character-sheet prompts, visual identity locks, story functions, and continuity safeguards.
 - Preserved the six-realm / Seven-Origin distinction, Amaya's independent Lunar Legacy storyline, Eternal Soul Stone constraints, and TSUKUYOMI's planned first awakening at Chapter 180.
 - Updated Master Index, Character Index, and AI continuity records. Artwork generation and publisher visual QC remain pending.
+
+## 2026-12-23 — SEVEN SAGA character register Batch 04
+- Added `04_CHARACTERS/master_character_register_batch_04.md` for Saga IV — Abyssal Descent (Chapters 201–300).
+- Registered eight new author-side identities: Liora Venn, Bram Orrel, Ysolde Marr, Caedran Voss, Ithrek, Nemea Rusk, Olyss Vey, and Maera Seln.
+- Added individual English AI character-sheet prompts, visual locks, narrative roles, relationship/function mapping, and continuity safeguards.
+- Preserved the Abyss as a realm with varied communities and actors; the Quiet Country remains independent; Ithrek is one individual entity; Olyss Vey is a field coordinator and not an Inner Choir member.
+- Updated the Master Index and Character Index. Character-sheet artwork, lineart/color QC, and publisher approval remain pending.
