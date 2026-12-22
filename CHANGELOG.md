@@ -849,3 +849,8 @@
 - Expanded `09_EPISODES/chapter_007_the_broken_moon.md` with a complete 50-panel visual execution pass covering camera/framing, composition, blocking, expression, environment, props, anatomy, and generation continuity.
 - Preserved the original plot and dialogue, including the intact Moon, angle-dependent seam, inconsistent phone recordings, localized city anomalies, Amaya's indistinct whisper, and the observer's single report.
 - Added lineart-first/matching-color generation and acceptance controls. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 008 detailed production revision
+- Expanded `09_EPISODES/chapter_008_someone_is_watching.md` with a complete 50-panel visual execution pass covering camera, composition, character acting, reflections, alley geography, prop continuity, anatomy, and generation constraints.
+- Preserved original plot and dialogue, including the unexplained watcher route, empty locked alley, voice saying Akira's name, Amaya's warning, and final red-pupil anomaly.
+- Added matching lineart/color workflow and acceptance checks. Artwork, lettering, visual QC, and publisher approval remain pending.
