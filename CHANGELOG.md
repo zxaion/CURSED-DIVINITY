@@ -684,3 +684,12 @@
 - The siblings split the final piece of food. Amaya gives Akira a plain spare apartment key and asks him to keep it.
 - The chapter ends with Amaya messaging an unknown contact: “If they come tonight, keep him out of this.” The recipient remains unidentified.
 - Updated Master Index and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 018 production script
+- Added `09_EPISODES/chapter_018_fallen_light.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Introduced a hidden Black Seraphim chamber, damaged celestial emblem, dark pool, and Astaroth's unseen presence communicated through distorted light.
+- Established limited internal faction tension around civilian involvement without disclosing a complete hierarchy.
+- Confirmed the pendant remains unresponsive and Akira remains unclassified/apparently powerless; no awakening is confirmed.
+- Astaroth orders the extraction and warns against killing the boy without cause. The exact cliffhanger is: “Bring me the moon. Let the boy choose what he becomes.”
+- Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
