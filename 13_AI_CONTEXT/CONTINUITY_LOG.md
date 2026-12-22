@@ -629,3 +629,13 @@
 - Amaya checks the locks and prepares an emergency bag before receiving the encrypted message: “The extraction order has been moved forward. Tonight.”
 - Message sender, extraction target details, organization, and method remain OPEN. Akira remains Stage 0; no power is activated.
 - Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 013 production script drafted
+- Created the 50-panel English-master script `09_EPISODES/chapter_013_the_old_pendant.md`.
+- Akira secretly examines the Moonveil Pendant and notices a faint, incomplete subsurface pattern only at a particular moonlight angle; he cannot read or reconstruct it reliably.
+- The pendant remains passive. No glow, activation, hidden compartment, voice, image, memory playback, location signal, or response to Akira's touch occurs.
+- Amaya returns, recognizes that Akira handled the pendant, and takes it back. Her final statement is: “It was never meant to answer you.”
+- Akira remains Stage 0; the Chapter 011 injury is still carried forward without an invented diagnosis or recovery interval.
+- The encrypted extraction message remains unresolved. Pendant provenance, intended recipient, full function, and family history remain OPEN.
+- Script remains DRAFT; artwork, lettering, visual QC, and publisher approval are pending.
