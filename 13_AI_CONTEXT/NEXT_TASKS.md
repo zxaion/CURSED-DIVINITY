@@ -242,10 +242,11 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
 
 ## Immediate episode-script queue
-- [x] Chapter 011 — The First Wound: 50-panel English-master DRAFT created and outline-aligned.
-- [ ] Next script: Chapter 012 — continue the immediate aftermath and investigation, preserving the unexplained blood/residue event.
-- [ ] Track Akira's injury, ordinary treatment, and functional limitations consistently; do not assign an exact recovery interval without establishing it in the script.
-- [ ] Keep the second hostile presence unidentified and do not confirm that it is the Chapter 009–010 red-eyed entity.
-- [ ] Treat the residue disappearance as an unexplained observation, not a consciously activated ability or confirmed NULL GENESIS technique.
-- [ ] Keep Amaya's lunar ability separate from Akira's unexplained anomaly; do not use it to heal his injury.
+- [x] Chapter 012 — A Normal Lie: 50-panel English-master DRAFT created and outline-aligned.
+- [ ] Next script: Chapter 013 — The Old Pendant.
+- [ ] Keep the pendant passive; show only an incomplete surface pattern under a particular angle of moonlight.
+- [ ] Do not add a hidden compartment, readable message, voice, person-image, memory playback, location signal, or on-demand response.
+- [ ] Preserve the unresolved parents' deaths and the unknown identity of the long-term watchers.
+- [ ] Track Akira's injury consistently; ordinary care only, with no unsupported exact recovery interval.
+- [ ] Carry forward Amaya's encrypted extraction message without prematurely revealing the sender or operation details.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
