@@ -342,5 +342,16 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] A hostile creature patrols the perimeter; Akira avoids it and does not engage.
 - [x] Akira overhears two unidentified figures discuss “the lunar extraction” and a “failed perimeter”; identities and meanings remain unresolved.
 - [x] An unidentified person catches Akira from behind and says: “If I wanted you dead, you wouldn't have heard me.”
-- [ ] Next production script: Chapter 023 — The First Hunter. Reveal the unknown person as the hunter only in accordance with the Chapter 023 outline; keep the hunter's agenda and trustworthiness limited.
+- [ ] Next production script: Chapter 024 — You Can't Fight Them. Reveal the unknown person as the hunter only in accordance with the Chapter 023 outline; keep the hunter's agenda and trustworthiness limited.
 - [ ] Chapter 022 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Chapter 023 production handoff — 2026-12-22
+- [x] Added `09_EPISODES/chapter_023_the_first_hunter.md` as a 50-panel English-master vertical WEBTOON production draft.
+- [x] Revealed the unknown person as Soren Vale, a field hunter affiliated with the Eclipse Order; kept his agenda and trustworthiness conditional.
+- [x] Soren disarms Akira without injury and identifies the partial mark as the clue Akira followed.
+- [x] Soren reports only that he has heard of Amaya; he does not promise that the Eclipse Order can locate her.
+- [x] A small concealed Eidolon perception test surprises Soren when Akira notices a subtle distortion. No power is granted or activated; Akira remains Stage 0.
+- [x] Ended with Soren's instrument alerting that a cursed entity has detected the same unexplained energy signature Akira carries.
+- [ ] Next production script: Chapter 024 — You Can't Fight Them. Follow the outline: Akira breaks cover to help someone in danger, is decisively outmatched, and learns the difference between courage and capability. Soren drives the entity back using a controlled technique.
+- [ ] Chapter 023 artwork, lettering, visual QC, and publisher approval remain pending.
