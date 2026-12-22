@@ -513,4 +513,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserve Akira's Stage 0 status and the environmental, non-repeatable escape.
 - [ ] Generate Chapter 009 lineart and matching full-color panels using approved references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, and publisher QC.
-- [ ] Next script revision: Chapter 010 — Don't Touch My Sister; inspect its current script, outline, and continuity dependencies before editing.
+- [x] Create Chapter 010 — Don't Touch My Sister as a new 50-panel production blueprint from the existing outline after the indexed source path returned 404; do not represent it as a revision of a recovered original script.
+
+
+## 2026-12-23 — Chapter 010 production handoff
+- [x] Create a 50-panel English production script and panel-level visual execution instructions for Chapter 010 — Don't Touch My Sister.
+- [x] Apply Akira, Amaya, and Red-Eyed Stranger identity locks; preserve mystery and power boundaries.
+- [ ] Generate Chapter 010 lineart and matching full-color panels using approved references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
+- [ ] Next script revision: Chapter 011 — The First Wound; inspect the current script, outline, and continuity dependencies before editing.
