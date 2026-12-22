@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2026-12-21
+Last updated: 2026-12-22
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
@@ -250,3 +250,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Track Akira's injury consistently; ordinary care only, with no unsupported exact recovery interval.
 - [ ] Carry forward Amaya's encrypted extraction message without prematurely revealing the sender or operation details.
 - [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
+
+
+## Chapter 013 production handoff — 2026-12-22
+- [x] Create `09_EPISODES/chapter_013_the_old_pendant.md` as a 50-panel English-master production draft.
+- [x] Preserve the pendant as a passive object; only an incomplete subsurface surface pattern is visible at one narrow moonlight angle.
+- [x] Keep the pattern unreadable and fragmentary; no activation, hidden compartment, message, voice, memory, image, or location signal.
+- [x] Preserve Akira at Stage 0 and carry forward his Chapter 011 injury without inventing diagnosis or recovery interval.
+- [ ] Chapter 013 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next production script: Chapter 014 — The Night Visitors. Follow the detailed Saga I outline and preserve the home-invasion/barrier sequence without advancing the pendant reveal.
