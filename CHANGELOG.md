@@ -633,3 +633,12 @@
 - Added `09_EPISODES/chapter_010_dont_touch_my_sister.md` with 50 numbered panels, English dialogue, camera/action direction, SFX, and panel image prompts.
 - Amaya's defensive silver pulse is explicitly constrained to an involuntary Stage 0 Lunar Echo expression; it does not defeat the entity or constitute a full awakening.
 - Akira remains physically outmatched and gains no new ability. Chapter remains DRAFT; artwork is not claimed as complete.
+
+
+
+## 2026-12-22 — Chapter 011 production script
+- Added `09_EPISODES/chapter_011_the_first_wound.md` with 50 sequential panels, English dialogue, camera/action direction, SFX, and panel image prompts.
+- Continued directly from Chapter 010: Akira investigates the encounter residue, is ambushed by an unidentified presence in a nearby parking structure, and sustains a non-graphically depicted injury.
+- Amaya finds Akira; their disagreement develops into an emotional beat about fear, responsibility, and accepting help.
+- A small drop of Akira's blood causes the residue to disappear. This remains an unexplained observation, not a confirmed power or NULL GENESIS activation.
+- Updated Master Index and Saga I production handoff documents. Artwork and publisher approval remain pending.
