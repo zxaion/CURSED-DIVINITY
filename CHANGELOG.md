@@ -667,3 +667,11 @@
 - Akira identifies the operative's coercive offer; Amaya negotiates and signals a service-exit route. Her silver defense delays the operative but fails and further exhausts her.
 - The operative addresses Amaya as “Lunar Heir.” The explicit name “Tsukuyomi” remains reserved for Chapter 016.
 - Updated Master Index and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 016 production script
+- Added `09_EPISODES/chapter_016_the_forgotten_name.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Introduced Tsukuyomi as Amaya's bloodline name without a lore lecture; Amaya recognizes it but refuses to explain and asserts her own identity.
+- The Envoy displays a physical carried record showing a pale moon above an unfamiliar ancient landscape. The Moonveil Pendant remains passive.
+- The street barrier begins to destabilize as an unidentified outside force approaches. The Envoy names Astaroth as the Fallen Seraph at the chapter cliffhanger.
+- Updated Master Index and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
