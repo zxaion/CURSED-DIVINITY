@@ -539,3 +539,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 012 lineart and matching full-color panels using approved character and environment references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next script revision: Chapter 013 — The Old Pendant; inspect its current script, outline, and artifact-custody continuity before editing.
+
+## 2026-12-23 — Chapter 013 revision handoff
+- [x] Expand Chapter 013 — The Old Pendant with detailed visual execution instructions for all 50 panels while preserving the original English script, dialogue, SFX, and sequence.
+- [x] Add panel-specific camera, composition, blocking, expression, apartment geography, lighting, prop continuity, lettering-space, anatomy and image-generation controls.
+- [x] Keep the secondary pattern incomplete and visible only at a narrow natural moonlight angle; preserve the pendant's passive state and prohibit all activation, projection, message, memory, or response effects.
+- [x] Record the visible custody sequence: Amaya stores the pendant, Akira temporarily examines it, and Amaya retrieves it in Panel 48.
+- [ ] Generate Chapter 013 lineart and matching full-color panels using approved character and pendant references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next script revision: Chapter 014 — The Night Visitors; inspect its current script, outline, and apartment-intrusion continuity before editing.
