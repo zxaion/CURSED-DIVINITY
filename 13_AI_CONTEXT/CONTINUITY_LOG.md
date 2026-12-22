@@ -727,3 +727,13 @@
 - A small accidental noise reveals Akira's position. An unidentified person catches him from behind and says: “If I wanted you dead, you wouldn't have heard me.”
 - The person remains unidentified until Chapter 023. Akira remains Stage 0 and injured; Amaya remains missing; Moonveil Pendant remains passive and in Akira's possession.
 - Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 023 — The First Hunter
+- Added `09_EPISODES/chapter_023_the_first_hunter.md` as a 50-panel English-master production draft.
+- Revealed Soren Vale as an Eclipse Order field hunter, while preserving uncertainty about his agenda and the Order's broader motives.
+- Soren disarms Akira without injuring him and identifies the incomplete mark as the clue Akira followed.
+- Soren has heard a report about Amaya but does not confirm personal knowledge or the Order's ability to find her.
+- Soren uses a small concealed Eidolon effect to test Akira's perception. Akira notices a subtle misalignment; this is not an awakening or usable power.
+- Soren's instrument reports that a cursed entity detected the same unexplained energy signature Akira carries.
+- Akira remains Stage 0 and injured; Amaya remains missing; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval remain pending.
