@@ -746,3 +746,11 @@
 - Akira rejects easy reassurance and faces the difference between courage and capability.
 - The chapter ends with Soren's instrument reading Akira's energy as both absent and impossibly deep, an unexplained preliminary result.
 - Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 001 detailed production blueprint
+- Reworked `09_EPISODES/chapter_001_an_ordinary_day.md` into a detailed 50-panel production blueprint while preserving the chapter's core story beats and canon.
+- Added per-panel crop/shape, camera position and angle, composition, character blocking, body pose, facial expression, gaze, outfit/prop continuity, environment details, lighting, lettering placement guidance, and expanded image prompts.
+- Added explicit Akira and Amaya identity locks, apartment geography, screen-direction rules, hand/anatomy requirements, and lineart-first then matching hand-painted anime-color workflow.
+- Clarified the watcher as anonymous and unclassified, the daytime deduction as ordinary observation, and the pendant's final silver glint as reflected light only.
+- Added panel-level and chapter-level QC checklists. Artwork, lettering, visual QC, and publisher approval remain pending.
