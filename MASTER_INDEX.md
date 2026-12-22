@@ -187,3 +187,5 @@
 
 
 - [Chapter 023 — The First Hunter](09_EPISODES/chapter_023_the_first_hunter.md)
+
+- [Chapter 024 — You Can't Fight Them](09_EPISODES/chapter_024_you_cant_fight_them.md)
