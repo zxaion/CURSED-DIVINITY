@@ -794,3 +794,11 @@ Last updated: 2026-12-23
 - [x] Added global identity locks, prop ledger, lineart-first/matching-color workflow, and chapter acceptance gate.
 - [ ] Chapter 004 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next planned script revision: Chapter 005 — A Strange Incident; inspect its current script and the exact Saga I outline beats before editing.
+
+## 2026-12-23 — Chapter 005 detailed production revision
+- [x] Revised `09_EPISODES/chapter_005_a_strange_incident.md` with detailed visual execution instructions for all 50 panels.
+- [x] Added crossing geography, camera/staging, rescue mechanics, civilian blocking, residue continuity, apartment transition, and hand/foot anatomy controls.
+- [x] Preserved the deniable supernatural encounter, inconclusive phone recording, and unexplained residue movement.
+- [x] Confirmed Akira remains Stage 0; no conscious activation, NULL ability, Origin path, or Eidolon classification.
+- [ ] Chapter 005 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next planned script revision: Chapter 006 — The Invisible World; inspect the current script and outline before editing.
