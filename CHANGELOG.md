@@ -873,3 +873,10 @@
 - Preserved the original plot/dialogue and mystery boundaries, including the unidentified parking-structure presence and unexplained blood/residue interaction.
 - Kept Akira Stage 0, Amaya's first aid ordinary, and the new injury non-graphic with no invented diagnosis or recovery interval.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
+
+## 2026-12-23 — Chapter 012 detailed production revision
+- Expanded `09_EPISODES/chapter_012_a_normal_lie.md` with a complete 50-panel visual execution pass while preserving the original 50 story panels, dialogue, SFX, and sequence.
+- Added panel-specific camera, composition, blocking, facial acting, apartment geography, prop continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- Preserved the family-surveillance admission without identifying the watchers; the parents' deaths remain unresolved, the Moonveil Pendant remains passive and concealed, and the encrypted sender/extraction details remain unknown.
+- Kept Akira Stage 0 with his Chapter 011 injury continuing; the blood/residue interaction remains unexplained.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
