@@ -249,7 +249,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Do not mark artwork as generated, reviewed, or approved until those steps actually occur.
 
 
+
 ## Immediate episode-script queue
-- [x] Chapter 010 — Don't Touch My Sister: 50-panel English-master DRAFT created and continuity-checked.
-- [ ] Next script: Chapter 011 — The First Wound.
-- [ ] Begin focused script QA for Chapters 001–010 before artwork production; artwork must not be marked complete until generated and reviewed.
+- [x] Chapter 011 — The First Wound: 50-panel English-master DRAFT created and outline-aligned.
+- [ ] Next script: Chapter 012 — continue the immediate aftermath and investigation, preserving the unexplained blood/residue event.
+- [ ] Track Akira's injury, ordinary treatment, and functional limitations consistently; do not assign an exact recovery interval without establishing it in the script.
+- [ ] Keep the second hostile presence unidentified and do not confirm that it is the Chapter 009–010 red-eyed entity.
+- [ ] Treat the residue disappearance as an unexplained observation, not a consciously activated ability or confirmed NULL GENESIS technique.
+- [ ] Keep Amaya's lunar ability separate from Akira's unexplained anomaly; do not use it to heal his injury.
+- [ ] Keep generated artwork, artwork QC, and publisher approval separate from script completion.
