@@ -731,3 +731,9 @@ Last updated: 2026-12-22
 - Completed `04_CHARACTERS/master_character_register_batch_02.md`: eight Arcane Academy additions (Oren Halewick, Maelis Rook, Ilyra Fen, Nessa Quill, Darius Kade, Tamsin Wren, Corvin Drae, Pell Ardin), each with an AI character-sheet prompt and continuity safeguards.
 - Batch 01 returning characters remain unchanged. Saga II chapter beats and SOLARIUS timing remain as recorded in the master roadmap.
 - Character artwork for Batch 02 has not yet been generated or publisher-QC approved.
+
+## Character register — Batch 03
+- Completed `04_CHARACTERS/master_character_register_batch_03.md` with eight detailed Lost Kingdom and Lunar Legacy entries: Nyxara, Belial, Vesper, Edrin Solmere, Rhea Thorn, Hadrik Vale, Orveth, and King Avarren.
+- Nyxara, Belial, and Vesper were already named in the 001–200 roadmap; this batch adds visual and character specifications without silently assigning faction status.
+- Preserved realm/Origin distinctions, Amaya's independent storyline, Eternal Soul Stone constraints, and TSUKUYOMI's planned Chapter 180 awakening.
+- Written prompts are complete; character-sheet artwork and publisher visual QC are pending.
