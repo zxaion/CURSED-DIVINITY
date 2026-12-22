@@ -753,3 +753,11 @@ Last updated: 2026-12-22
 - Existing Black Seraphim Inner Choir and Shadow Guild Convening Table names and hierarchy remain unchanged.
 - All eight have written visual locks and individual English character-sheet prompts. Generated artwork, visual QC, and publisher approval are not implied.
 - The coalition remains limited and plural; no realm population is collectively villainous; the Divine Realm remains politically structured and morally fallible.
+
+
+## Character register — Batch 06 completed (2026-12-23)
+- Added `04_CHARACTERS/master_character_register_batch_06.md`: eight Saga VI characters, numbered 47–54.
+- Names: Ilyan Merrow, Thessa Orwyn, Othric Vael, Caldra Nivane, Veyra Solenne, Rovan Kestrel, Neris Aven, and Dema Rill.
+- The register includes roles, planned debuts, arcs, visual locks, English AI sheet prompts, differentiation, relationships, and continuity safeguards.
+- Canon guardrails preserve Amaya's agency and bounded Lunar Accord, Phase Debt, Stone limits, unresolved Nameless Subject, and incomplete Quiet Assembly records.
+- Artwork and visual approval are not complete; only written character designs are complete.
