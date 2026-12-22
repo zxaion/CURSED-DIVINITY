@@ -754,3 +754,10 @@
 - Added explicit Akira and Amaya identity locks, apartment geography, screen-direction rules, hand/anatomy requirements, and lineart-first then matching hand-painted anime-color workflow.
 - Clarified the watcher as anonymous and unclassified, the daytime deduction as ordinary observation, and the pendant's final silver glint as reflected light only.
 - Added panel-level and chapter-level QC checklists. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Saga I mystery and antagonist visual designs
+- Added `04_CHARACTERS/saga_i_mystery_and_antagonist_visual_dossiers.md` with five distinct visual dossiers: The Man in Black / The Envoy (The Silent Executor), The Red-Eyed Stranger (The Crimson Observer), The Rooftop Watcher (The Veiled Witness), The Unidentified Visitor (The Ivory Gentleman), and one Cursed Entity design (The Hollow Wraith).
+- Promoted these visual designs to CANON under the creator's delegated creative authority. Working ages/heights and newly authored appearance details are design specifications, not previously established story facts.
+- Established the production split: Japanese anime character-design sheets; Korean manhwa rendering for finished WEBTOON panels. Added lineart-first, matching-color-pass, identity-lock, anatomy-QC, and reveal-framing rules.
+- Preserved all unresolved story identities, affiliations, motives, species, and cross-character connections. The five designs must not be merged by assumption; the Hollow Wraith is one creature design, not the universal appearance of cursed entities.
