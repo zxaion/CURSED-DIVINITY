@@ -610,3 +610,13 @@
 - The entity identifies Amaya as belonging to a lunar bloodline and withdraws. Identity, faction, and exact knowledge remain OPEN.
 - A faint crescent afterimage appears beneath Amaya's skin and fades; no permanent Lunar Scar is established.
 - Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+
+## 2026-12-22 — Chapter 011 production script drafted
+- Added `09_EPISODES/chapter_011_the_first_wound.md` as a 50-panel English-master vertical WEBTOON script.
+- Akira investigates a small dark residue associated with the previous encounter, then is ambushed by an unidentified hostile presence in a nearby parking structure.
+- Akira escapes without defeating or identifying the presence and sustains a non-graphically depicted injury. Amaya finds him and their conflict shifts into a moment of fear, accountability, and mutual care.
+- A small drop of Akira's blood contacts the residue, which silently disappears. The event is an unexplained observation; no ability, NULL GENESIS activation, immunity, or deliberate control is confirmed.
+- Akira remains Stage 0. Amaya does not use Lunar Echo for healing. The second presence's identity and relationship to the earlier red-eyed entity remain OPEN.
+- Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
