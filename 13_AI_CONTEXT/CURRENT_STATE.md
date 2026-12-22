@@ -725,3 +725,9 @@ Last updated: 2026-12-22
 - [ ] Complete Batches 02–07 for the remaining saga ranges.
 - [ ] Generate the 14 Batch 01 character sheets, then perform lineart and matching-color visual QC.
 - [ ] Assign exact debut chapters to future planned characters before inserting them into panel scripts.
+
+
+## Character register — Batch 02
+- Completed `04_CHARACTERS/master_character_register_batch_02.md`: eight Arcane Academy additions (Oren Halewick, Maelis Rook, Ilyra Fen, Nessa Quill, Darius Kade, Tamsin Wren, Corvin Drae, Pell Ardin), each with an AI character-sheet prompt and continuity safeguards.
+- Batch 01 returning characters remain unchanged. Saga II chapter beats and SOLARIUS timing remain as recorded in the master roadmap.
+- Character artwork for Batch 02 has not yet been generated or publisher-QC approved.
