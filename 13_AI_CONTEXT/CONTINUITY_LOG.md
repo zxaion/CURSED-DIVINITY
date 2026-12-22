@@ -893,3 +893,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Kept phone captures inconsistent, anomalies localized, civilian disorientation brief, the air fold non-portal, and pale symbols unreadable and unremembered by Akira.
 - Amaya's whispered name remains indistinct; the pendant remains a static inactive object. The observer remains unidentified and unlinked to prior observers.
 - Akira remains Stage 0. Added matching lineart/color workflow and separate artwork, lettering, visual QC, and publisher gates. No artwork approval is implied.
+
+## 2026-12-23 — Chapter 008 detailed production revision
+- Expanded `09_EPISODES/chapter_008_someone_is_watching.md` with panel-level camera/framing, blocking, acting, reflections, school route, alley geometry, prop continuity, anatomy, and generation instructions for all 50 panels.
+- Preserved the original story and dialogue. The watcher remains unidentified; no identity link to earlier observers, faction, species, motive, or disappearance mechanism is confirmed.
+- Kept the cold sensation and off-panel voice unexplained. The red pupil anomaly remains restricted to the final panel.
+- Akira remains Stage 0. Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
