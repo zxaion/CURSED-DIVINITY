@@ -160,3 +160,5 @@
 
 
 - [Chapter 011 — The First Wound (50-panel production draft)](09_EPISODES/chapter_011_the_first_wound.md)
+
+- [Chapter 012 — A Normal Lie (50-panel production draft)](09_EPISODES/chapter_012_a_normal_lie.md)
