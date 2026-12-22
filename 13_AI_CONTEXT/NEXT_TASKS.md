@@ -286,3 +286,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] End with the Envoy naming Astaroth as the Fallen Seraph.
 - [ ] Chapter 016 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next production script: Chapter 017 — The Last Dinner. Follow the detailed outline's deliberate emotional cooldown and preserve the unresolved extraction threat.
+
+
+## Chapter 017 production handoff — 2026-12-22
+- [x] Added `09_EPISODES/chapter_017_the_last_dinner.md` as a 50-panel English-master production draft.
+- [x] Preserved the deliberate emotional cooldown, familiar late-night diner, mundane sibling conversation, and shared final bite.
+- [x] Amaya gives Akira a plain spare apartment key and a small promise; the key is practical, not a clue.
+- [x] Ended with Amaya's exact encrypted message to an unknown contact: “If they come tonight, keep him out of this.” Recipient and affiliation remain unknown.
+- [ ] Next production script: Chapter 018 — Fallen Light. Follow the hidden-chamber/Astaroth outline, keep the presence unseen, and preserve the question about the pendant and the boy's unclassified status.
+- [ ] Chapter 017 artwork, lettering, visual QC, and publisher approval remain pending.
