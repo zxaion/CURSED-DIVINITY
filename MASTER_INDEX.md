@@ -182,3 +182,5 @@
 - [Chapter 020 — Empty Room](09_EPISODES/chapter_020_empty_room.md)
 
 - [Chapter 021 — No Way Back](09_EPISODES/chapter_021_no_way_back.md)
+
+- [Chapter 022 — The Unknown Symbol](09_EPISODES/chapter_022_the_unknown_symbol.md)
