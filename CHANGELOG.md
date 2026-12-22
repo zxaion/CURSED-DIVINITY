@@ -649,3 +649,8 @@
 - Amaya admits the family has been watched for years but refuses to explain the parents' deaths.
 - Amaya checks the apartment locks and prepares an emergency bag. The final encrypted message reads: “The extraction order has been moved forward. Tonight.”
 - Kept watcher identity, parents' deaths, sender, and extraction operation unresolved. Artwork and publisher approval remain pending.
+
+
+## 2026-12-22
+- Added Chapter 013 — The Old Pendant as a 50-panel English-master production draft.
+- Updated production handoff and continuity notes; artwork and publisher approval remain pending.
