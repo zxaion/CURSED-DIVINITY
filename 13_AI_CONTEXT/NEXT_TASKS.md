@@ -60,6 +60,8 @@ The owner delegated story creation and all remaining development phases to the a
 Phases 1–8 are documented in their audit reports. Their remaining creator-approval checkboxes are superseded operationally by delegated execution; underlying creative tasks are not complete until actually authored and integrated.
 
 ## Immediate next batch
+- [x] Expand Chapter 006 — The Invisible World with panel-level camera, blocking, acting, prop, environment, anatomy, and generation continuity controls for all 50 panels. Preserve the unresolved rooftop silhouette and all mystery boundaries; artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Apply the same detailed production pass to Chapter 007 — The Broken Moon after checking its current outline and canon dependencies.
 1. Continue line-by-line review of remaining episode, faction, artifact, and historical planning documents.
 2. Audit relative chronology, character knowledge, realm travel, recovery time, and artifact custody across Chapters 001–200.
 3. Integrate the First Stone Incident's 154–158 event sequence with the 189–191 later disclosures.
