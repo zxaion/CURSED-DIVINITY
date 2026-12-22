@@ -744,3 +744,12 @@ Last updated: 2026-12-22
 - Their functions cover boundary access, community maintenance, living testimony, memory-echo brokerage, a bounded individual cursed-entity threat, archive provenance, Black Seraphim retrieval operations, and return-route custody.
 - All eight have written visual locks and individual English character-sheet prompts. No generated artwork or visual approval is implied.
 - Continuity preserved: the Abyss is not universally hostile; the Quiet Country remains independent; the Black Seraphim hierarchy is unchanged; no one bypasses Veil Accord crossing requirements or Amaya's independent storyline.
+
+
+## 2026-12-23 — Character register Batch 05 integrated
+- Batch 05 is documented in `04_CHARACTERS/master_character_register_batch_05.md`.
+- Eight new author-side identities cover Saga V — The Divine War (Chapters 301–420): Elian Marrow, Saela Vey, Drevak Sol, Aurelian Dast, Nima Korr, Oryn Tal, Ivara Sen, and Minae Park.
+- The roster contains six realm delegates with distinct mandates, a local Accord route-seal registrar, and a Human Realm civilian witness.
+- Existing Black Seraphim Inner Choir and Shadow Guild Convening Table names and hierarchy remain unchanged.
+- All eight have written visual locks and individual English character-sheet prompts. Generated artwork, visual QC, and publisher approval are not implied.
+- The coalition remains limited and plural; no realm population is collectively villainous; the Divine Realm remains politically structured and morally fallible.
