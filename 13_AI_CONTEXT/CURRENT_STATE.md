@@ -605,3 +605,12 @@ Last updated: 2026-12-22
 - An unidentified voice says: “The descendant is required. The boy is optional.”
 - Akira's Chapter 011 injury persists; the Moonveil Pendant remains passive and in Amaya's custody.
 - Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 015 production state
+- [x] Added `09_EPISODES/chapter_015_the_man_in_black.md` as a 50-panel English-master production script.
+- [x] Introduced the black-clad operative using only the functional title “the Envoy”; no personal identity, species, or faction hierarchy is disclosed.
+- [x] Akira identifies the operative's coercive offer through repeated non-answers; Amaya negotiates and signals toward a service exit.
+- [x] Amaya's brief silver defense delays the operative but fails and visibly exhausts her further.
+- [x] Ended with the operative addressing Amaya as “Lunar Heir”; the title's meaning and the name Tsukuyomi remain for Chapter 016.
+- Akira remains Stage 0 and injured; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval are pending.
