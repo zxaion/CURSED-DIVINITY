@@ -854,3 +854,8 @@
 - Expanded `09_EPISODES/chapter_008_someone_is_watching.md` with a complete 50-panel visual execution pass covering camera, composition, character acting, reflections, alley geography, prop continuity, anatomy, and generation constraints.
 - Preserved original plot and dialogue, including the unexplained watcher route, empty locked alley, voice saying Akira's name, Amaya's warning, and final red-pupil anomaly.
 - Added matching lineart/color workflow and acceptance checks. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 009 detailed production revision
+- Expanded `09_EPISODES/chapter_009_the_red_eyed_stranger.md` with a complete 50-panel visual execution pass covering camera, composition, blocking, character acting, arcade geography, reflection optics, action readability, anatomy, and generation constraints.
+- Applied the canonical Red-Eyed Stranger visual dossier while preserving story mysteries and keeping the Chapter 008 watcher connection unconfirmed.
+- Added lineart-first/matching-color workflow and acceptance checks. Artwork, lettering, visual QC, and publisher approval remain pending.
