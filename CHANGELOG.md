@@ -693,3 +693,12 @@
 - Confirmed the pendant remains unresponsive and Akira remains unclassified/apparently powerless; no awakening is confirmed.
 - Astaroth orders the extraction and warns against killing the boy without cause. The exact cliffhanger is: “Bring me the moon. Let the boy choose what he becomes.”
 - Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 019 production script
+- Added `09_EPISODES/chapter_019_the_abduction.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Scripted the coordinated breach, improvised escape, Akira's brief ordinary-object diversion, the Envoy's barrier, and Amaya's stronger silver seal with a visible crescent mark.
+- Amaya deliberately lowers the failing defense to protect Akira from its backlash and allows herself to be captured.
+- The passive Moonveil Pendant is left behind with only its existing incomplete phase-imprint; no new transfer or activation occurs.
+- The kidnappers vanish through a prepared spatial threshold. Akira is left holding the pendant as the broken moon briefly brightens.
+- Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
