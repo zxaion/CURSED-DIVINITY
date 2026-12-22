@@ -715,3 +715,13 @@ Last updated: 2026-12-22
 - [x] Added lineart-first / matching full-color workflow, character identity locks, hand/anatomy QC, and story reveal safeguards.
 - [ ] Generate and publisher-QC the five character sheets; written visual dossiers are complete, but generated artwork and approval remain separate production gates.
 - [ ] Apply the approved sheets to relevant Saga I panels only where each chapter's reveal constraints permit.
+
+
+## 2026-12-23 — 700-chapter master character register, Batch 01
+- [x] Added `04_CHARACTERS/master_character_register_batch_01.md` with seven-batch roster architecture aligned to Chapters 001–700.
+- [x] Completed Batch 01: 14 named main-story characters, including internal identities behind four Saga I mystery labels and one named individual cursed entity.
+- [x] Added individual AI character-sheet prompts, visual differentiation matrix, narrative functions, debut/planning windows, and continuity/reveal safeguards.
+- [x] Excluded movie/adaptation-only characters from the main roster.
+- [ ] Complete Batches 02–07 for the remaining saga ranges.
+- [ ] Generate the 14 Batch 01 character sheets, then perform lineart and matching-color visual QC.
+- [ ] Assign exact debut chapters to future planned characters before inserting them into panel scripts.
