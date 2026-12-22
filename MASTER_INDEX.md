@@ -71,7 +71,7 @@
 - [Saga I — The Broken Moon: Detailed Chapters 001–030](08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md)
 - [Episode Script Template](09_EPISODES/episode_template.md)
 - [Chapter 001 — An Ordinary Day (detailed 50-panel production blueprint)](09_EPISODES/chapter_001_an_ordinary_day.md)
-- [Chapter 002 — The Lazy Genius (50-panel production draft)](09_EPISODES/chapter_002_the_lazy_genius.md)
+- [Chapter 002 — The Lazy Genius (detailed 50-panel production blueprint)](09_EPISODES/chapter_002_the_lazy_genius.md)
 - [Chapter 003 — Breakfast War (50-panel production draft)](09_EPISODES/chapter_003_breakfast_war.md)
 - [Chapter 004 — The Unusual Visitor (50-panel production draft)](09_EPISODES/chapter_004_the_unusual_visitor.md)
 - [Chapter 005 — A Strange Incident (50-panel production draft)](09_EPISODES/chapter_005_a_strange_incident.md)
