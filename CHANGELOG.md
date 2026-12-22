@@ -654,3 +654,8 @@
 ## 2026-12-22
 - Added Chapter 013 — The Old Pendant as a 50-panel English-master production draft.
 - Updated production handoff and continuity notes; artwork and publisher approval remain pending.
+
+
+## 2026-12-22
+- Added Chapter 014 — The Night Visitors as a 50-panel English-master production draft.
+- Updated the production handoff, continuity log, and Master Index; artwork and publisher approval remain pending.
