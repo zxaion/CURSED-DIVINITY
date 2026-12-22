@@ -777,3 +777,10 @@
 - Added individual Japanese-anime character-sheet prompts, visual identity locks, narrative functions, relationship notes, and reveal/continuity safeguards.
 - Preserved Batch 01 identities and existing Saga II roadmap milestones, including NULL TRACE at Chapters 072–073 and SOLARIUS first awakening at Chapter 088.
 - Updated the Master Index and Character Index. Written designs are not generated or visually approved artwork.
+
+## 2026-12-23 — Batch 03 Lost Kingdom & Lunar Legacy character register
+- Added `04_CHARACTERS/master_character_register_batch_03.md` with eight detailed entries: Nyxara, Belial, Vesper, Edrin Solmere, Rhea Thorn, Hadrik Vale, Orveth, and King Avarren.
+- Preserved Nyxara, Belial, and Vesper as existing roadmap names and specified their visuals without assigning unsupported faction membership.
+- Added individual Japanese-anime character-sheet prompts, visual identity locks, story functions, and continuity safeguards.
+- Preserved the six-realm / Seven-Origin distinction, Amaya's independent Lunar Legacy storyline, Eternal Soul Stone constraints, and TSUKUYOMI's planned first awakening at Chapter 180.
+- Updated Master Index, Character Index, and AI continuity records. Artwork generation and publisher visual QC remain pending.
