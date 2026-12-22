@@ -499,3 +499,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 007 lineart and matching full-color panels using approved character and environment references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
 - [ ] Next script revision: Chapter 008 — Someone Is Watching; verify its current title, script, outline, and observer-identity boundaries before editing.
+
+## 2026-12-23 — Chapter 008 revision handoff
+- [x] Expand Chapter 008 — Someone Is Watching with detailed panel-level camera, blocking, acting, reflection geometry, alley geography, props, anatomy, and generation controls for all 50 panels.
+- [x] Preserve all mystery boundaries: watcher identity and affiliations open; disappearance mechanism unexplained; voice source unknown; red pupil anomaly limited to final panel.
+- [ ] Generate Chapter 008 lineart and matching full-color panels from approved identity references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
+- [ ] Next script revision: Chapter 009 — The Red-Eyed Stranger; verify its current script and outline dependencies before editing.
