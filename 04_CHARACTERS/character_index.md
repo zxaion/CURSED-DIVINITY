@@ -67,3 +67,16 @@ See [Master Character Register — Batch 03](master_character_register_batch_03.
 - **Maera Seln** — independent route-anchor custodian whose conditions shape the party's return plan.
 
 See [Master Character Register — Batch 04](master_character_register_batch_04.md) for full visual locks, narrative functions, individual English AI character-sheet prompts, relationship mapping, and continuity safeguards. These are written designs; generated artwork and publisher visual QC remain pending.
+
+
+## The Divine War cast — Batch 05
+- **Elian Marrow** — Human Realm civilian-protection delegate; focuses on public safety and accountable local response.
+- **Saela Vey** — Spirit Realm remembrance-route custodian; distinguishes living identity from memory traces.
+- **Drevak Sol** — Cursed Realm community advocate; challenges collective suspicion and punitive route closures.
+- **Aurelian Dast** — Divine Realm gate registrar; defends a defined jurisdiction while confronting the gap between procedure and legitimacy.
+- **Nima Korr** — delegate for independent Abyssal settlements; represents a limited mandate, not the whole Abyss or Quiet Country.
+- **Oryn Tal** — Lost Dimension route-history researcher; advocates for displaced records and careful corroboration.
+- **Ivara Sen** — local Veil Accord route-seal registrar; has bounded knowledge and local authority, not command over the Accord.
+- **Minae Park** — 18-year-old Human Realm vocational student and civilian witness; controls the scope of her own testimony.
+
+See [Master Character Register — Batch 05](master_character_register_batch_05.md) for full visual locks, character arcs, English AI character-sheet prompts, relationship mapping, and continuity safeguards. These are written designs; generated artwork and publisher visual QC remain pending.
