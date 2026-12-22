@@ -464,3 +464,318 @@ Use the approved Korean manhwa / premium anime WEBTOON style. Urban background s
 - **Artwork QC:** Not started.
 - **Publisher approval:** Pending.
 - **Next chapter:** Chapter 006 — The Invisible World.
+
+## 8. Detailed visual execution pass — panel-by-panel locks
+
+This pass clarifies staging, camera, expression, environmental continuity, and image-generation constraints. It does not add plot beats, dialogue, or an explanation for the phenomenon. Preserve the original script text in Panels 01–50.
+
+### Sequence A — Ordinary commute (Panels 01–10)
+
+**PANEL 01 — Crossing geography**
+- Establish one consistent intersection: near curb in the lower foreground, far curb in the upper background, crossing stripes running diagonally through the vertical composition, sidewalk and one storefront as stable landmarks.
+- Traffic lanes and pedestrian signal must be on the correct sides of the crossing. Keep vehicles moving normally and away from the pedestrian path.
+- Crowd density is moderate: enough people to create visual flow, but leave Akira and the commuter readable. Avoid duplicated faces or identical silhouettes.
+- Use ordinary daylight and neutral city color. No ominous sky, unnatural shadows, or visual foreshadowing beyond the scripted everyday atmosphere.
+
+**PANEL 02 — Akira's routine**
+- Akira walks in the same direction established in Panel 01. His bag remains over one shoulder; one hand stays in his pocket.
+- Preserve approved Akira face, layered black hair, deep-black eyes, and current casual outfit. No costume variation between commute panels.
+- His expression is mildly preoccupied, not anxious. Keep his stride relaxed and weight naturally distributed.
+- Background pedestrians move in the established crossing direction; do not reverse the street geography.
+
+**PANEL 03 — Signal insert**
+- Show a standard pedestrian signal changing to its walk indication. The symbol can be recognizable but should not contain legible words or numbers.
+- Keep the signal housing and pole ordinary, with no damage or flicker.
+- This is a neutral timing beat, not a clue.
+
+**PANEL 04 — Crowd begins crossing**
+- Show pedestrians entering the crossing from both directions without collisions. Akira is identifiable by his approved silhouette and outfit, not by an exaggerated pose.
+- Keep the curb and crossing stripes consistent with Panel 01.
+- Use a wide composition with enough negative space to track Akira's movement through the crowd.
+
+**PANEL 05 — Side-profile movement**
+- Akira continues at an unhurried pace. His head angle and gaze point toward the far curb.
+- His bag strap must remain on the same shoulder; do not add headphones, phone, jewelry, or new accessories.
+- Keep nearby pedestrians at varied distances to establish depth without obscuring his face.
+
+**PANEL 06 — Akira POV**
+- Place the commuter carrying the paper bag on the far half of the crossing, matching the direction and location established earlier.
+- The commuter is an ordinary adult with neutral clothing and no distinctive recurring-character design. Keep the paper bag in the same hand in later shots.
+- The commuter should be visible enough to track, but not framed as a villain or a preselected target.
+
+**PANEL 07 — First distortion**
+- Restrict the refraction to a small patch of air close to the commuter's shoulder. The body, clothes, and paper bag remain physically normal.
+- The effect resembles a very faint heat shimmer, with slight background-line displacement. Do not add particles, smoke, aura, colored light, glyphs, or a visible shape.
+- Other pedestrians continue their normal movement and do not turn toward the distortion.
+
+**PANEL 08 — Akira notices**
+- Frame Akira's face in a close-up with a slight brow draw and a small reduction in walking speed.
+- His eyes remain naturally black with no glow, altered pupil, or reflected symbol.
+- Expression is genuine confusion and attention, not recognition or fear.
+
+**PANEL 09 — Distortion through the crowd**
+- Use a compressed long-lens view. Passing shoulders and heads partially interrupt the view, making the refraction difficult to confirm.
+- The distortion ripples once and nearly disappears; do not make it stronger or more defined than Panel 07.
+- Keep the commuter's location consistent behind the moving crowd.
+
+**PANEL 10 — Commuter remains ordinary**
+- The commuter turns slightly while continuing to cross, still unaware of the distortion.
+- Keep the paper bag intact and in the same hand. No spilled contents or new object.
+- Expression and posture remain casual. The dialogue is a normal request to pass through.
+
+### Sequence B — The unseen impact (Panels 11–22)
+
+**PANEL 11 — Abrupt stop**
+- Show one shoe stopping against the painted crossing surface. The foot is not pinned, trapped, or visibly touching an object.
+- Use a brief shift in weight and shoe angle to communicate unexpected resistance without depicting a physical barrier.
+- Keep the road markings consistent with the established crossing direction.
+
+**PANEL 12 — First fall**
+- The commuter loses balance sideways and drops the paper bag. Stage the fall safely, with no head impact, blood, open wound, or graphic injury.
+- Bystanders react with surprise, not mass panic. Keep the cyclist out of the main focal plane for now.
+- The paper bag should fall near the commuter and remain a recognizable prop in subsequent panels.
+
+**PANEL 13 — Akira reacts**
+- Akira's expression changes from confusion to immediate concern. He moves before forming a theory.
+- Keep his torso and feet oriented toward the fallen commuter. No supernatural reflex effect or speed aura.
+- His dialogue is a short call, not a battle cry.
+
+**PANEL 14 — Movement through pedestrians**
+- Show a plausible path between two people, with clear spacing and no body intersections.
+- Akira's forward foot, hip rotation, and shoulder movement should align naturally. The bag strap remains secure.
+- Use motion lines sparingly and only to clarify ordinary movement.
+
+**PANEL 15 — Offers assistance**
+- Akira crouches beside the commuter and offers an arm without pulling them abruptly.
+- The commuter is conscious and responsive. Keep face, hands, and body position non-graphic.
+- Ensure both characters' hands are anatomically correct and that Akira's offered arm is reachable.
+
+**PANEL 16 — Second distortion gathers**
+- Frame Akira and the commuter in the foreground, with a faint refraction patch near the empty pavement behind them.
+- The distortion must not take the form of a body, limb, weapon, projectile, or creature.
+- Bystanders remain unaware of its visual presence. The low hum is an audio cue only; do not depict sound as visible waves.
+
+**PANEL 17 — Akira catches it**
+- Extreme close-up on Akira's eye and brow. His gaze shifts toward the background distortion.
+- No altered iris, glowing pupil, symbol, or special visual effect. This is ordinary visual attention.
+- Maintain the same screen direction: Akira looks toward the location of the second impact.
+
+**PANEL 18 — Rescue movement**
+- Akira pulls the commuter toward the curb using a plausible grip at the forearm or upper arm. Avoid twisting the commuter's shoulder unnaturally.
+- The commuter's feet and center of gravity follow the pull; neither character should appear to float.
+- The direction of movement must lead away from the future pavement crack location and toward the established curb.
+
+**PANEL 19 — Empty pavement impact**
+- The second impact occurs only after the commuter and Akira have cleared the target area.
+- Show a short, fresh crack in empty asphalt with a small dust disturbance. No projectile, crater, fire, debris blast, or visible attacker.
+- Do not make the crack resemble a symbol or a deliberate mark. The pavement remains otherwise intact.
+
+**PANEL 20 — Reaction at curb**
+- Akira and the commuter are safely at the curb, separated from the cracked area by the crossing distance established earlier.
+- The commuter is shaken but conscious and able to speak. No visible injury detail.
+- Their eyelines converge on the same pavement location. Keep the crack visible in the background.
+
+**PANEL 21 — Cyclist brakes**
+- Introduce one cyclist near the edge of the crossing, braking at a safe distance from the people and crack.
+- Bicycle geometry must be plausible: two wheels, one frame, aligned handlebars, correct rider balance. No duplicated spokes or intersecting limbs.
+- The cyclist looks toward the road surface and proposes an ordinary explanation.
+
+**PANEL 22 — Bystander explanations**
+- Use a wide composition with a small cluster of civilians at a respectful distance. Do not crowd the injured/affected commuter.
+- One bystander searches for a vehicle; another disputes the truck explanation. Their expressions are puzzled, not certain.
+- No bystander points toward a visible supernatural source. None confirms seeing the refraction.
+
+### Sequence C — An ordinary explanation (Panels 23–34)
+
+**PANEL 23 — Commuter stands**
+- The commuter tests their balance with Akira nearby, then stands under their own control.
+- Keep the paper bag on the ground within the same small area; do not make its contents spill unless the original script explicitly shows it.
+- The commuter remains apparently unharmed and able to communicate.
+
+**PANEL 24 — Akira releases support**
+- Akira lets go only after the commuter is steady. His posture remains attentive and practical.
+- Keep a small amount of space between them; no unnecessary touching or dramatic embrace.
+- Akira's expression is concerned but composed.
+
+**PANEL 25 — Crack insert**
+- Show the narrow fresh crack in the asphalt at the exact location of the second impact.
+- No embedded object, metal fragment, glass, scorch mark, or residue is visible at this stage.
+- Maintain daylight and ordinary road texture. The crack is localized and not structurally catastrophic.
+
+**PANEL 26 — Bystander's phone**
+- The bystander holds a standard smartphone in a natural grip and angles it toward another person.
+- Screen content remains too small and blurred to read. No brand logo, readable interface, timestamp, or identifiable contact information.
+- The phone recording is the same recording referenced in Panel 27; keep the device and case consistent.
+
+**PANEL 27 — Inconclusive recording**
+- Show a generic crossing recording. A passerby blocks the moment of the fall; the later pavement crack appears without a visible cause.
+- Do not show the air distortion, an attacker, an edit, a corrupted file, or deliberate tampering.
+- Keep the interface abstract and unreadable. The recording is simply inconclusive.
+
+**PANEL 28 — Akira asks for a copy**
+- Akira studies the phone screen, then shifts his gaze toward the actual crossing. He does not touch or take the device.
+- His expression is analytical; do not imply he already knows the recording is being manipulated.
+- Keep the crack's location in the background consistent with the phone's displayed view.
+
+**PANEL 29 — Bystander declines**
+- The bystander hesitates naturally and keeps the phone in their own hand.
+- Akira accepts the answer without argument or threat. No exchange of contact details or transfer of a file is shown.
+- The phone screen goes dark or locks without displaying readable UI.
+
+**PANEL 30 — Area cleared**
+- The attendant is a generic public-facing worker, not a recurring named character. Use ordinary clothing and neutral demeanor.
+- The attendant directs the crowd away from the crossing without touching Akira or the commuter.
+- Keep the crossing, curb, and damaged patch in the background; no emergency spectacle or police operation is added.
+
+**PANEL 31 — Akira inspects the surface**
+- Akira crouches only at the curb-side edge of the damaged patch, outside moving traffic. The attendant has already asked people to clear the crossing; stage this as a brief safe inspection from the cleared edge.
+- He touches the rough surface with two fingertips, not the center of the road and not while vehicles pass close by.
+- Keep the hand anatomically correct: two contacting fingertips, visible thumb placement, no extra or fused digits.
+
+**PANEL 32 — Tiny residue**
+- The charcoal-dark trace is extremely small and matte, like a speck of ordinary dust. It is not wet, metallic, reflective, or glowing.
+- Place it on the two fingertips that touched the surface. Do not resemble blood, ink, ash, or a recognizable symbol.
+- Akira's skin remains intact and uninjured.
+
+**PANEL 33 — Rub test**
+- Akira rubs the fingertips together once with a natural, light motion. The residue does not spread like ordinary dust.
+- Keep the trace tiny; do not enlarge it for readability or make it crawl yet.
+- His expression suggests uncertainty, not discovery of a known substance.
+
+**PANEL 34 — Crossing returns to normal**
+- Return to the established wide street view. Pedestrians and traffic resume ordinary movement.
+- Akira remains at the curb, looking at his hand. The commuter and cyclist can recede naturally without becoming new story subjects.
+- The distortion is no longer visible. Do not leave an aura, shadow, or persistent environmental effect.
+
+### Sequence D — Something follows him home (Panels 35–44)
+
+**PANEL 35 — Walk home**
+- Akira walks alone in the direction of the apartment established in earlier chapters. The bag remains over the same shoulder.
+- His pace is slower than before, and his gaze occasionally drops toward his fingertips.
+- Maintain ordinary daylight continuity. Do not introduce rain, sunset, night, or a sudden location jump.
+
+**PANEL 36 — Residue persists**
+- Show the same tiny charcoal trace on the same fingertips. It has not spread or changed shape significantly.
+- Skin texture remains normal, with no redness, wound, swelling, or pain cue.
+- Keep the background softly defocused and ordinary.
+
+**PANEL 37 — Apartment exterior**
+- Match the established Kurogane apartment building and neighborhood architecture from previous chapters.
+- Akira approaches from the sidewalk; maintain bag strap and outfit continuity.
+- No visitor, watcher, rooftop silhouette, or unusual vehicle is visible.
+
+**PANEL 38 — Entry**
+- Akira enters through the ordinary apartment door and sets his bag down in the familiar interior.
+- Preserve the established entrance-to-living-room and kitchen sightlines. Do not add or remove furniture.
+- Amaya remains absent from the scene. No message or call from her is introduced.
+
+**PANEL 39 — Washing**
+- Frame the sink and Akira's hands. Water flow is ordinary and proportionate; no dramatic splash obscures the fingertips.
+- The trace thins slightly but remains visible. It does not dissolve into the water or spread across his skin.
+- Keep soap and towel placement simple; do not introduce a new product label or readable text.
+
+**PANEL 40 — Smaller trace**
+- Akira turns off the tap and examines the damp fingertips. The trace is now smaller but still present.
+- Show natural water droplets and intact skin. No wound, mark, glow, or visible movement.
+- Preserve the exact hand used in the previous close-up.
+
+**PANEL 41 — Reflection**
+- Akira dries his hands and checks his reflection from the bathroom doorway. His face appears ordinary.
+- Expression is unsettled because he cannot reconcile the event with his normal appearance, not because he sees a second face or reflection anomaly.
+- Do not add a shadow behind him or a reflected figure.
+
+**PANEL 42 — Nearly invisible**
+- Against a neutral indoor background, show the same hand turning slightly to catch the light.
+- The residue is almost impossible to see; do not artificially brighten it or outline it.
+- No movement occurs in this panel.
+
+**PANEL 43 — Notebook**
+- Akira sits at the familiar kitchen table and writes four short observations. Handwriting must remain illegible in the art.
+- The notebook should look like an ordinary personal notebook, not a classified dossier or supernatural journal.
+- His thought emphasizes evidence and caution. Keep pencil grip anatomically correct.
+
+**PANEL 44 — Apparent disappearance**
+- Show the hand beside the notebook, palm turning upward. The residue is no longer visible.
+- Akira's expression is a small, genuine confusion. Do not show a flash, pulse, or reaction from the notebook or phone.
+- The disappearance is not yet explained.
+
+### Sequence E — The residue moves (Panels 45–50)
+
+**PANEL 45 — Reappearance**
+- The dark fleck appears near the base of one finger, no larger than a dust grain. Keep the skin intact and normal.
+- The fleck is matte charcoal, not liquid, ink, blood, or a glowing mark.
+- Akira's hand rests naturally on the tabletop; his other hand stays out of the focal area unless needed for balance.
+
+**PANEL 46 — Against gravity**
+- Show the fleck moving a short distance upward along the side of the same finger while Akira's hand remains still.
+- The movement is localized and lasts only a moment. Do not create a trail, tendril, crawling creature, or extended stream.
+- Use a slight directional composition or two subtle motion cues; avoid multiple ghosted copies of the fleck.
+
+**PANEL 47 — Akira freezes**
+- Compose Akira's face and raised hand in one focal plane. His gaze is fixed on the tiny moving trace.
+- Expression: startled stillness, not a scream or panic. Keep his mouth and brow restrained.
+- No power activation, eye effect, aura, or visible internal energy.
+
+**PANEL 48 — Disappearance beneath skin**
+- The fleck vanishes beneath intact skin near the knuckle. Show no puncture, wound, blood, swelling, or graphic body detail.
+- Use a simple optical disappearance, not a visible creature entering the body or a glowing path.
+- The hand remains still; no pain reaction is shown.
+
+**PANEL 49 — Checks his hand**
+- Akira pulls his hand back and inspects the palm and fingers from different angles.
+- Skin appears normal. Do not add a scar, mark, vein glow, or residue trail.
+- The notebook stays open in its established table position.
+
+**PANEL 50 — Final quiet hook**
+- Preserve the tall vertical composition: hand and notebook in the foreground, dark phone screen nearby, faint reflection of Akira's face.
+- Notebook writing remains illegible. Phone screen is dark and contains no message or reflection anomaly.
+- No residue remains visible. End on Akira's question; add no extra caption, symbol, or supernatural reveal.
+
+## 9. Global generation and continuity controls
+
+### Character and civilian locks
+- Akira must match the approved identity reference: layered black hair, deep-black eyes, established face shape and proportions, and the casual outfit used for this commute. Do not alter his design between street and apartment scenes.
+- The commuter is an ordinary adult civilian with neutral clothing, a paper bag, and no unique identifying accessory. They remain conscious and apparently unharmed after the fall.
+- The cyclist, bystanders, and attendant are background civilians. Vary silhouettes and clothing naturally; do not create accidental recurring-character designs.
+- Amaya does not appear in this chapter. Do not insert her in reflections, flashbacks, messages, or background cameos.
+
+### Location and prop ledger
+- Crossing geography remains fixed from Panels 01–34: near curb, far curb, crossing stripes, pedestrian signal, storefront, road edge, and damaged patch.
+- Commuter's paper bag stays in the same hand until dropped, then remains near the fall location.
+- Akira's bag remains over the same shoulder through the commute and is set down on entry.
+- Bystander phone is one ordinary device; recording is inconclusive, with no visible cause and no evidence of deliberate editing.
+- Residue begins only after Akira touches the damaged surface; it stays tiny and matte through Panels 32–50, briefly disappears, reappears, moves upward, and vanishes beneath intact skin.
+- Notebook appears only at home and contains illegible observational notes. No new evidence, symbol, or message is added.
+
+### Phenomenon and continuity boundaries
+- The air distortion is a subtle optical refraction, not a visible entity, spell, projectile, weapon, or faction technique.
+- Only Akira visibly notices the refraction. Do not show another civilian reacting to it.
+- The two impacts remain unexplained. The second strikes empty pavement after Akira has moved the commuter clear.
+- Ordinary explanations from bystanders remain unconfirmed. Do not establish a vehicle, electrical fault, falling object, or infrastructure failure as the cause.
+- The recording does not show the cause. Do not depict tampering, a deliberate edit, or a confirmed security-system intervention.
+- The residue's origin and relationship to Akira's pre-existing anomaly remain unknown. Its disappearance beneath skin is not a controlled action, awakening, or usable ability.
+- No NULL SIGHT, NULL TRACE, Origin path, Eidolon classification, transformation, or conscious power activation. Chapter 053 remains the first NULL SIGHT manifestation.
+
+### Technical and visual QA
+- Finished panels use Korean manhwa composition/rendering with Japanese-anime character design and painterly cinematic environments, consistent with the established production style.
+- Generate lineart first, then a matching full-color pass with identical camera, framing, pose, expression, street geometry, and prop positions.
+- Preserve vertical scroll clarity: the refraction is subtle, the first fall is readable, the rescue direction is unambiguous, and the second impact is shown on empty pavement.
+- Hands and feet must be anatomically correct: five digits per hand, correct thumb orientation, natural grip, plausible foot contact, and no fused/duplicated limbs.
+- Crowd members must remain distinct, with no duplicated faces, repeated clothing silhouettes, intersecting bodies, or floating feet.
+- No text, lettering, speech balloons, phone UI, logos, or watermarks baked into artwork. Add English lettering separately.
+- No photorealistic render, 3D game aesthetic, chibi, gore, visible wound, aura, colored lightning, glyphs, monster silhouette, or identifiable attacker.
+
+### Chapter acceptance gate
+- [ ] All 50 lineart panels are generated with correct sequential staging.
+- [ ] All 50 full-color panels match their lineart compositions.
+- [ ] Akira's identity and outfit remain consistent from street to apartment.
+- [ ] Crossing geography and rescue direction remain spatially coherent.
+- [ ] The distortion stays subtle and is not perceived by other civilians.
+- [ ] The commuter remains conscious and non-graphically unharmed.
+- [ ] The second impact damages empty pavement only.
+- [ ] The phone recording remains inconclusive and unaltered on-screen.
+- [ ] Residue size, location, appearance, and movement remain consistent.
+- [ ] No power activation, classification, or explanation is introduced.
+- [ ] Hands, feet, crowd anatomy, and props pass visual QC.
+- [ ] Lettering is separate and readable on mobile.
+- [ ] Creator visual QC and publisher approval remain pending until explicitly granted.
