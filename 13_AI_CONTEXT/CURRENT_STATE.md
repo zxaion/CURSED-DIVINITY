@@ -593,3 +593,15 @@ Last updated: 2026-12-22
 - Akira remains Stage 0. His Chapter 011 injury continues without a new diagnosis or exact recovery interval.
 - The Chapter 012 extraction message, family history, watcher identities, and pendant provenance remain unresolved.
 - Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 014 production script drafted
+- Added `09_EPISODES/chapter_014_the_night_visitors.md` as a 50-panel English-master vertical WEBTOON script.
+- The Kurogane building's lights fail floor by floor. Amaya instructs Akira to pack essentials and directs him toward the emergency stairwell.
+- Unidentified figures appear in reflections before appearing in the corresponding physical hallway. Their identity and mechanism remain OPEN.
+- Akira uses ordinary household objects and a fire door to delay one intruder; he does not defeat it and remains Stage 0.
+- Amaya uses a brief silver defensive seal to block a corridor temporarily. The effort visibly exhausts her.
+- The siblings reach the building exit, where a barrier already encloses the visible street. Its creator and mechanics remain unknown.
+- An unidentified voice says: “The descendant is required. The boy is optional.”
+- Akira's Chapter 011 injury persists; the Moonveil Pendant remains passive and in Amaya's custody.
+- Script remains DRAFT. Artwork, lettering, visual QC, and publisher approval are pending.
