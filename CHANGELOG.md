@@ -719,3 +719,11 @@
 - Akira nearly confronts an innocent passerby, recognizes the mistake, apologizes, and disengages.
 - Akira compares his rough sketch of the Envoy's insignia with the surviving incident record and finds the same incomplete mark through ordinary observation. The pendant remains passive.
 - Preserved Akira's Stage 0 status and injury, Amaya's unknown location/condition, and all sender identities as unresolved. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-22 — Chapter 022 production script
+- Added `09_EPISODES/chapter_022_the_unknown_symbol.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Akira compares the incomplete insignia with public records and an old utility map, then finds a similar partial mark on a sealed service door near a disused transit spur.
+- A hostile creature patrols the site; Akira avoids direct confrontation.
+- Akira overhears two unidentified figures discussing “the lunar extraction” and a “failed perimeter,” without learning their identities or the phrases' exact meanings.
+- An unidentified person catches Akira from behind and says: “If I wanted you dead, you wouldn't have heard me.”
+- Preserved Akira's Stage 0 status and injury, Amaya's missing status, and the passive pendant. Artwork, lettering, visual QC, and publisher approval remain pending.
