@@ -275,3 +275,14 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - Preserve Chapter 015's ending title “Lunar Heir”; Chapter 016 may introduce “Tsukuyomi” exactly as its outline specifies.
 - Keep Akira at Stage 0 and injured; keep the Moonveil Pendant passive. Do not reveal Astaroth before the Chapter 016 cliffhanger.
 - Continue from the Chapter 015 lobby confrontation and reconcile the barrier's destabilization with the outline.
+
+
+## Chapter 016 production handoff — 2026-12-22
+- [x] Create `09_EPISODES/chapter_016_the_forgotten_name.md` as a 50-panel English-master production draft.
+- [x] Introduce “Tsukuyomi” as a bloodline name; Amaya recognizes it but refuses to explain.
+- [x] Keep the pale-moon/ancient-landscape image on the Envoy's physical carried record; the Moonveil Pendant remains passive.
+- [x] Amaya rejects chosen-one framing and asserts her identity; the Envoy's bloodline-obligation statement remains his coercive worldview.
+- [x] The barrier destabilizes under pressure from an unidentified outside force.
+- [x] End with the Envoy naming Astaroth as the Fallen Seraph.
+- [ ] Chapter 016 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next production script: Chapter 017 — The Last Dinner. Follow the detailed outline's deliberate emotional cooldown and preserve the unresolved extraction threat.
