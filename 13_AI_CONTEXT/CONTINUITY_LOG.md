@@ -920,3 +920,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The parking-structure attacker remains unidentified and unlinked to the Red-Eyed Stranger; Akira remains Stage 0 and escapes through ordinary movement and terrain.
 - The new injury is non-graphic and has no fixed diagnosis/recovery interval. The blood-residue disappearance remains silent, localized, and unexplained.
 - Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+
+## 2026-12-23 — Chapter 012 detailed production revision
+- Expanded `09_EPISODES/chapter_012_a_normal_lie.md` with detailed visual execution notes for all 50 panels, preserving the original story-panel sequence, dialogue, SFX, and chapter-end message.
+- Added camera/framing, blocking, facial acting, apartment geography, prop placement, lighting, lettering-space, and anatomy controls for each panel.
+- Preserved Amaya's limited admission that the family was watched for years without identifying watchers, faction, or motive; the parents' deaths remain unresolved and her refusal is not converted into proof of a cause.
+- Kept the Moonveil Pendant passive and concealed, Akira Stage 0 with his Chapter 011 injury continuing, and the blood/residue event unexplained.
+- Preserved the exact encrypted message: “The extraction order has been moved forward. Tonight.” Its sender, authentication, target, organization, and method remain unknown.
+- Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
