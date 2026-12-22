@@ -473,3 +473,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 003 lineart and matching full-color panels using approved identity and environment references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
 - [ ] Next script revision: Chapter 004 — The Unusual Visitor; confirm the exact current repository title and outline beats before writing.
+
+## 2026-12-23 — Chapter 004 revision handoff
+- [x] Revise Chapter 004 — The Unusual Visitor with detailed execution instructions for all 50 panels.
+- [x] Preserve all existing story beats and dialogue; do not identify the visitor or explain “Miss Amahara.”
+- [x] Keep the camera corruption non-identifying and avoid confirming that the visitor caused it.
+- [x] Preserve the pendant as passive, inside its usual drawer, and not visibly revealed or activated.
+- [ ] Generate Chapter 004 lineart panels and matching full-color panels using approved character references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
+- [ ] Next script revision: Chapter 005 — A Strange Incident; verify the current script, outline, and continuity dependencies before editing.
