@@ -879,3 +879,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The charcoal-dark residue remains tiny, matte, and unexplained; it briefly moves against gravity and disappears beneath intact skin without injury or conscious control.
 - Akira remains Stage 0. No NULL SIGHT, NULL TRACE, Origin path, Eidolon classification, transformation, or awakening is introduced.
 - Added lineart-first/matching-color workflow, character/civilian locks, prop ledger, anatomy checks, and acceptance gates. Artwork and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 006 detailed production revision
+- Expanded `09_EPISODES/chapter_006_the_invisible_world.md` with panel-specific framing, camera placement, character blocking, facial acting, prop continuity, environment geography, lighting, anatomy, and generation instructions for all 50 panels.
+- Preserved the original Chapter 006 story beats and dialogue: Akira's ordinary research, disappearing public posts, generic infrastructure notice, Amaya's limited admission, the unexplained distant bell-like sound, and the rooftop silhouette.
+- Kept the disappearance pattern unverified and unattributed; no named organization, faction, or mechanism is identified.
+- Kept Amaya's knowledge limited, Akira at Stage 0, the residue inactive, and the Moon ordinary. The rooftop silhouette remains anonymous and is not linked to earlier observers.
+- Added lineart-first/matching-color workflow, separate lettering and publisher gates, and chapter-level acceptance checks. Artwork and publisher approval remain pending.
