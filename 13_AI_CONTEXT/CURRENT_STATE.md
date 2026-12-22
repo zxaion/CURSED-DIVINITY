@@ -761,3 +761,12 @@ Last updated: 2026-12-22
 - The register includes roles, planned debuts, arcs, visual locks, English AI sheet prompts, differentiation, relationships, and continuity safeguards.
 - Canon guardrails preserve Amaya's agency and bounded Lunar Accord, Phase Debt, Stone limits, unresolved Nameless Subject, and incomplete Quiet Assembly records.
 - Artwork and visual approval are not complete; only written character designs are complete.
+
+
+## Character register — Batch 07 completed (2026-12-23)
+- Added `04_CHARACTERS/master_character_register_batch_07.md`: eight Saga VII characters, numbered 55–62.
+- Names: Elaris Vennor, Tovan Rell, Seryn Olt, Varek Thorne, Isolde Marrin, Halen Voss, Maelin Orra, and Rennic Vale.
+- The register includes roles, planned debuts, arcs, visual locks, English AI sheet prompts, differentiation, relationships, and continuity safeguards.
+- The seven-batch main-series roster now contains 62 registered identities. This is written roster completion under the current plan, not a claim that all incidental roles are registered.
+- Canon guardrails preserve the Seven Origins / Genesis distinction, First Creator and Subject mysteries, bounded GENESIS NULL and Stone, and Amaya's Lunar Accord agency and costs.
+- Artwork and visual approval are not complete; only written character designs are complete.
