@@ -706,3 +706,12 @@ Last updated: 2026-12-22
 - Akira remains Stage 0; Amaya remains missing; Moonveil Pendant remains passive and in Akira's possession.
 - Next planned script: Chapter 025 — The Unclassified Boy.
 - Chapter 024 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Saga I character visual dossier update
+- [x] Added the five Saga I mystery/antagonist visual designs in `04_CHARACTERS/saga_i_mystery_and_antagonist_visual_dossiers.md`.
+- [x] Recorded The Man in Black / The Envoy, The Red-Eyed Stranger, The Rooftop Watcher, The Unidentified Visitor, and one Cursed Entity design as distinct visual identities.
+- [x] Established Japanese anime character-design sheets and Korean manhwa finished-panel rendering as separate production stages.
+- [x] Added lineart-first / matching full-color workflow, character identity locks, hand/anatomy QC, and story reveal safeguards.
+- [ ] Generate and publisher-QC the five character sheets; written visual dossiers are complete, but generated artwork and approval remain separate production gates.
+- [ ] Apply the approved sheets to relevant Saga I panels only where each chapter's reveal constraints permit.
