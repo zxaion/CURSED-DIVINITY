@@ -631,3 +631,13 @@ Last updated: 2026-12-22
 - [x] Akira's care is expressed through practical actions; Amaya asks what he would do if she were not around, then gives him a plain spare apartment key and asks him to keep it.
 - [x] The siblings split the last piece of food. After Akira sleeps, Amaya sends the exact message: “If they come tonight, keep him out of this.”
 - The message recipient remains unknown. Akira remains Stage 0 and injured; Amaya remains exhausted; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 018 production state
+- [x] Added `09_EPISODES/chapter_018_fallen_light.md` with 50 sequential panels, English dialogue, camera direction, visuals, SFX, and panel-specific image prompts.
+- [x] Showed a hidden Black Seraphim chamber with a damaged celestial emblem suspended above a dark pool.
+- [x] Astaroth remains unseen and speaks through a distortion of light; a broken-halo/fractured-wing impression appears briefly without revealing a full form.
+- [x] Two operatives show internal tension over civilian involvement; no complete hierarchy or faction history is disclosed.
+- [x] The subordinate reports the lunar descendant located, the pendant unresponsive, and the boy unclassified and apparently powerless. No awakening is confirmed.
+- [x] Astaroth orders extraction and warns that the boy must not be killed without cause. The chapter ends: “Bring me the moon. Let the boy choose what he becomes.”
+- Akira remains Stage 0 and injured; Amaya remains exhausted; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval are pending.
