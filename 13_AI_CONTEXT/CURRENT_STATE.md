@@ -809,3 +809,9 @@ Last updated: 2026-12-23
 - Preserved the cross-realm Lunar Continuity distortion as an angle-dependent visual event; the Human Realm Moon remains physically whole.
 - Preserved inconsistent phone captures, localized streetlight/shadow anomalies, brief civilian disorientation, one localized air fold, indistinct pale symbols, Amaya's inaudible whisper, and the anonymous observer's single report.
 - Akira remains Stage 0; the pendant remains physically static and inactive. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 008 detailed production revision
+- Expanded `09_EPISODES/chapter_008_someone_is_watching.md` with per-panel camera, composition, acting, staging, reflection geometry, alley layout, prop, anatomy, and image-generation locks for all 50 panels.
+- Preserved the unidentified watcher, Akira's tentative surveillance hypothesis, ordinary reflections, unexplained route anticipation, continuous locked alley end, brief cold sensation, off-panel use of Akira's name, Amaya's warning, and the final red-pupil anomaly.
+- No watcher identity, faction, species, motive, disappearance mechanism, telepathy, or connection to earlier observers was confirmed.
+- Akira remains Stage 0. Artwork, lettering, visual QC, and publisher approval remain pending.
