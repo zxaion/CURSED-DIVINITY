@@ -880,3 +880,10 @@
 - Preserved the family-surveillance admission without identifying the watchers; the parents' deaths remain unresolved, the Moonveil Pendant remains passive and concealed, and the encrypted sender/extraction details remain unknown.
 - Kept Akira Stage 0 with his Chapter 011 injury continuing; the blood/residue interaction remains unexplained.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
+
+## 2026-12-23 — Chapter 013 detailed production revision
+- Expanded `09_EPISODES/chapter_013_the_old_pendant.md` with a complete 50-panel visual execution pass while preserving the original story panels, dialogue, SFX, and sequence.
+- Added panel-specific camera, composition, blocking, facial acting, apartment geography, lighting, prop continuity, lettering-space, anatomy, and image-generation controls.
+- Kept the Moonveil Pendant passive and its incomplete subsurface pattern visible only at one narrow natural moonlight angle; no message, activation, projection, response, or explanation is introduced.
+- Clarified temporary access versus custody: Amaya stores the pendant, Akira temporarily examines it, and Amaya retrieves it in Panel 48. Updated the Artifact Custody Ledger accordingly.
+- Kept Akira Stage 0 with his prior injury continuing. Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
