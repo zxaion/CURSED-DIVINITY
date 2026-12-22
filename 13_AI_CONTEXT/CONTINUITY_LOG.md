@@ -847,3 +847,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Main-series roster: 62 registered identities across Batches 01–07.
 - Written register completion does not imply every incidental civilian or future script-only role is registered.
 - Next production phase: character-sheet generation, identity/turnaround/anatomy QC, and script-to-register debut/fate audit. Movie-only characters remain separate.
+
+
+## 2026-12-23 — Chapter 002 detailed production revision
+- Revised `09_EPISODES/chapter_002_the_lazy_genius.md` without changing its 50-panel story structure or established dialogue beats.
+- Added panel-specific camera, crop, composition, blocking, facial acting, lighting, prop, hand-anatomy, and screen-direction instructions for Panels 01–50.
+- Clarified the classroom display mechanism and safe verification staging; the incident remains ordinary and mechanically explainable.
+- Preserved the passive pendant, Amaya's minimal answer, and the unidentified observer's physical red circle on the photograph. No watcher identity, faction, supernatural effect, or motive was revealed.
+- Added matching lineart-first and full-color generation controls. Artwork and publisher approval remain pending.
