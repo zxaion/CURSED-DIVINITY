@@ -174,3 +174,5 @@
 - [Chapter 015 — The Man in Black](09_EPISODES/chapter_015_the_man_in_black.md)
 - [Chapter 016 — The Forgotten Name](09_EPISODES/chapter_016_the_forgotten_name.md)
 - [Chapter 017 — The Last Dinner](09_EPISODES/chapter_017_the_last_dinner.md)
+
+- [Chapter 018 — Fallen Light](09_EPISODES/chapter_018_fallen_light.md)
