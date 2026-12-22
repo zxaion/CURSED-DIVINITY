@@ -832,3 +832,10 @@
 - Preserved the original story beats and dialogue, the unexplained “Miss Amahara” address, and the non-identifying camera corruption.
 - Kept the Moonveil Pendant passive and Amaya's knowledge unexplained; no identity, faction, supernatural mechanism, or cause was added.
 - Added lineart-first / matching full-color generation controls and a separate visual acceptance gate. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 005 detailed production revision
+- Expanded `09_EPISODES/chapter_005_a_strange_incident.md` with detailed execution notes for all 50 panels.
+- Added crossing geography, camera and blocking, safe rescue staging, civilian reactions, phone-recording constraints, residue continuity, and hand/foot anatomy controls.
+- Preserved the chapter outline's core beats and the existing dialogue: Akira notices the refraction, rescues the commuter, sees the unexplained pavement impact, and later observes the residue move beneath his skin.
+- Kept the event deniable and unexplained. Akira remains Stage 0 with no conscious ability or classification.
+- Added lineart-first / matching full-color generation controls and a separate visual acceptance gate. Artwork, lettering, visual QC, and publisher approval remain pending.
