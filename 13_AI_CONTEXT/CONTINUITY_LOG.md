@@ -737,3 +737,12 @@
 - Soren uses a small concealed Eidolon effect to test Akira's perception. Akira notices a subtle misalignment; this is not an awakening or usable power.
 - Soren's instrument reports that a cursed entity detected the same unexplained energy signature Akira carries.
 - Akira remains Stage 0 and injured; Amaya remains missing; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 024 — You Can't Fight Them
+- Added `09_EPISODES/chapter_024_you_cant_fight_them.md` as a 50-panel English-master production draft.
+- Akira breaks cover to free an endangered civilian despite Soren's warning. His ordinary strike has almost no effect on the cursed entity, which throws him across the corridor and worsens his existing shoulder/side discomfort.
+- Akira notices a small movement pattern but cannot physically exploit it. Soren uses a narrow controlled Eidolon field technique to redirect the entity into a side passage and drive it back. Its destruction is not confirmed.
+- Akira rejects easy reassurance and confronts the difference between courage and capability.
+- During initial treatment, Soren's instrument reads Akira's energy as both absent and impossibly deep. The result remains unexplained and is not a diagnosis.
+- Akira remains Stage 0; Amaya remains missing; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval remain pending.
