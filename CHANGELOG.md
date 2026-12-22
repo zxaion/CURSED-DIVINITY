@@ -770,3 +770,10 @@
 - Added an individual production-ready Japanese anime character-sheet prompt for each, plus debut/planning windows, voice/function, visual identity locks, distinction matrix, and reveal safeguards.
 - The internal identities Cassian Veyr, Eryndor Kest, Mirelle Sable, and Alaric Voss do not change early chapter dialogue labels or reveal timing. Nhalvek names one cursed entity only.
 - Generated artwork and visual QC remain pending; prompts and written dossiers are not completed character-sheet images.
+
+
+## 2026-12-23 — Batch 02 Arcane Academy character register
+- Added `04_CHARACTERS/master_character_register_batch_02.md` with eight new main-story character identities: Oren Halewick, Maelis Rook, Ilyra Fen, Nessa Quill, Darius Kade, Tamsin Wren, Corvin Drae, and Pell Ardin.
+- Added individual Japanese-anime character-sheet prompts, visual identity locks, narrative functions, relationship notes, and reveal/continuity safeguards.
+- Preserved Batch 01 identities and existing Saga II roadmap milestones, including NULL TRACE at Chapters 072–073 and SOLARIUS first awakening at Chapter 088.
+- Updated the Master Index and Character Index. Written designs are not generated or visually approved artwork.
