@@ -26,10 +26,10 @@ Purpose: Track generated artwork separately from episode-script status. A panel 
 For every subsequent panel, update this tracker after generating version 1. Mark approval only after explicit creator approval. Generate version 2 only after approval of the matching line art, then update color status. Never mark a panel complete in GitHub based only on a draft prompt or script.
 
 
-## Chapter 015 — The Man in Black
+## Chapter 001 — An Ordinary Day
 
 | Panel | Version 1: Line art | Creator approval | Version 2: Full color | Creator approval | Notes |
 |---:|---|---|---|---|---|
-| 15 | Complete (generated in chat) | Approved by creator | Complete (generated in chat) | Approved by creator | Creator explicitly approved full-color version 2. Envoy close-up; deliberate micro-pause; dark formal clothing without insignia or supernatural traits. Dialogue remains separate from artwork. Binary image file is not yet committed to GitHub. |
+| 15 | Complete (generated in chat) | Pending | Pending | Pending | Kitchen scene: Amaya prepares breakfast at the counter while Akira enters from the short corridor in his Standard Casual outfit. Generated from the exact Chapter 001 Panel 15 blueprint; awaiting creator review. Binary image file is not yet committed to GitHub. |
 
-**Tracker note (2026-12-22):** Chapter 015 Panel 15 line art was explicitly approved by the creator before the full-color version was generated. Full-color version 2 was explicitly approved by the creator.
+**Tracker note:** The previous Chapter 015 Panel 15 entry was a numbering error and is not the requested deliverable. Do not transfer its approval to Chapter 001 Panel 15.
