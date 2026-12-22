@@ -899,3 +899,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Preserved the original story and dialogue. The watcher remains unidentified; no identity link to earlier observers, faction, species, motive, or disappearance mechanism is confirmed.
 - Kept the cold sensation and off-panel voice unexplained. The red pupil anomaly remains restricted to the final panel.
 - Akira remains Stage 0. Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
+
+## 2026-12-23 — Chapter 009 detailed production revision
+- Expanded `09_EPISODES/chapter_009_the_red_eyed_stranger.md` with panel-level camera/framing, acting, blocking, arcade geography, reflection optics, action readability, anatomy, and generation locks for all 50 panels.
+- Applied the canonical visual design for The Red-Eyed Stranger — The Crimson Observer without converting its visual dossier into a story reveal of species, faction, personal name, or motive.
+- Preserved the unresolved Chapter 008 watcher connection and the unknown source of the quoted warning. “Moon-blood” remains the entity's unexplained wording.
+- Akira remains Stage 0; the alarm escape is situational improvisation, not a power or established weakness. No lasting injury added.
