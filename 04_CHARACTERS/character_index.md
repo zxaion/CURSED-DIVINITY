@@ -24,3 +24,9 @@ Akira's primary visual reference is the two owner-supplied sheets from 2026-12-1
 
 ## Approved everyday wardrobe
 Akira's main everyday wardrobe contains five owner-approved looks: Standard Casual (primary/default), Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater. Full details and wardrobe continuity rules are in [Akira Kurogane — Main Protagonist](akira_kurogane.md).
+
+
+## Master character register — Batch 01
+See [Master Character Register — Batch 01](master_character_register_batch_01.md) for the 700-chapter roster architecture, 14 foundation character entries, internal identities behind Saga I mystery labels, distinct visual anchors, debut windows, continuity safeguards, and production-ready AI character-sheet prompts.
+
+**Official internal identities added in Batch 01:** Cassian Veyr (publicly “the Envoy” / The Man in Black), Eryndor Kest (publicly The Red-Eyed Stranger), Mirelle Sable (publicly The Rooftop Watcher), Alaric Voss (publicly The Unidentified Visitor), and Nhalvek (one individual cursed entity, field-designated The Hollow Wraith). Their personal names are author-side canon; reader-facing reveals remain controlled by the chapter scripts.
