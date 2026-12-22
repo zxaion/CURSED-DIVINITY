@@ -776,3 +776,10 @@
 - Added five new author-side identities: Edrin Solmere (Lost Heir), Rhea Thorn (missing expedition survivor), Hadrik Vale (shadowless village record keeper), Orveth (individual guardian beast), and King Avarren (historical memory-record).
 - Preserved Lost Dimension and Abyss distinctions, the six-realms / Seven-Origin model, the bounded Eternal Soul Stone mechanics, Amaya's independent captivity storyline, and TSUKUYOMI's first awakening at Chapter 180.
 - Generated character-sheet artwork and publisher visual QC remain pending.
+
+## 2026-12-23 — Saga IV character register Batch 04
+- Added eight official author-side character designs for the Abyssal Descent planning range (Chapters 201–300): Liora Venn, Bram Orrel, Ysolde Marr, Caedran Voss, Ithrek, Nemea Rusk, Olyss Vey, and Maera Seln.
+- Liora assesses boundary access; Bram coordinates marker maintenance; Ysolde is a living witness whose consent governs testimony; Caedran sells copied memory impressions; Ithrek is one individual cursed entity with a narrow conditional effect; Nemea verifies archive provenance; Olyss coordinates a limited Black Seraphim retrieval operation; Maera controls access to a separate route-anchor component.
+- Explicitly preserved the Quiet Country's independence and internal diversity, the non-universal hostility of Abyssal inhabitants, the existing Black Seraphim Inner Choir hierarchy, and the distinction between copied records and living identity.
+- No new character can precisely locate Amaya, freely command the Eternal Soul Stone, bypass the three Veil Accord crossing requirements, or grant Akira unrestricted power.
+- The batch contains written visual locks and English AI character-sheet prompts only. Generated artwork, lineart QC, color QC, and publisher approval remain pending.
