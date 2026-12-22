@@ -531,3 +531,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 011 lineart and matching full-color panels using approved references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
 - [ ] Next script revision: Chapter 012 — A Normal Lie; verify its current file and continuity dependencies before editing.
+
+## 2026-12-23 — Chapter 012 revision handoff
+- [x] Expand Chapter 012 — A Normal Lie with detailed visual execution instructions for all 50 panels while preserving the original English story script and dialogue.
+- [x] Add camera/framing, composition, blocking, expressions, lighting, apartment geography, prop continuity, lettering space, anatomy and image-generation controls.
+- [x] Preserve Akira's Stage 0 status and continuing injury; keep the residue interaction unexplained, the pendant passive and concealed, the parents' deaths unresolved, and the encrypted sender/extraction details unknown.
+- [ ] Generate Chapter 012 lineart and matching full-color panels using approved character and environment references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next script revision: Chapter 013 — The Old Pendant; inspect its current script, outline, and artifact-custody continuity before editing.
