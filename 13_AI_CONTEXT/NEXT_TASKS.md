@@ -375,3 +375,16 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Generate lineart-first character sheets, then matching full-color sheets, for all five designs.
 - [ ] Run visual QC for face consistency, turnaround accuracy, costume continuity, hands, fingers, and accessory placement.
 - [ ] Update Chapter 004, 008, 009, 015, and relevant creature panels with sheet references only where doing so does not reveal identities earlier than scripted.
+
+
+## 2026-12-23 — 700-chapter character roster execution
+- [x] Establish seven character batches aligned with the main saga ranges; exclude movie/adaptation-only characters.
+- [x] Complete Batch 01 with 14 characters and an individual AI character-sheet prompt for each.
+- [x] Lock the internal identities Cassian Veyr (the Envoy), Eryndor Kest (the Red-Eyed Stranger), Mirelle Sable (the Rooftop Watcher), Alaric Voss (the Unidentified Visitor), and Nhalvek (one Cursed Entity).
+- [ ] Batch 02 — Chapters 061–100: academy leadership, mentors, rivals, student teams, institutional opposition.
+- [ ] Batch 03 — Chapters 101–200: Lost Kingdom expedition, regional cultures, rulers, lunar legacy characters.
+- [ ] Batch 04 — Chapters 201–300: Abyssal cultures, distinct cursed entities, survivors, descent antagonists.
+- [ ] Batch 05 — Chapters 301–420: Divine War commanders, faction figures, allies, civilian/institutional cast.
+- [ ] Batch 06 — Chapters 421–560: Eternal Moon, lunar legacy, custodians, Stone conflict.
+- [ ] Batch 07 — Chapters 561–700: final-creation cast, endgame antagonists, origin-era figures, resolution roles.
+- [ ] Generate and QC character sheets batch by batch; do not treat written prompts as completed artwork.
