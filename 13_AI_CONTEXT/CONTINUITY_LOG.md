@@ -761,3 +761,11 @@
 - Internal author-side names are now fixed for the Envoy (Cassian Veyr), Red-Eyed Stranger (Eryndor Kest), Rooftop Watcher (Mirelle Sable), and Chapter 004 visitor (Alaric Voss). Their reader-facing identities remain concealed until their scripted reveals. The watcher identity does not automatically unify every distant silhouette.
 - Nhalvek is one named cursed creature; do not use the name as a species label or universal creature template.
 - Future roster batches must preserve existing named faction leadership and character canon, give every new person a unique narrative purpose and visual language, and avoid assigning exact debut chapters before the saga roadmap supports them.
+
+
+## 2026-12-23 — Batch 02 Arcane Academy character register
+- Added eight main-story character identities for Saga II (Chapters 061–100): Oren Halewick, Maelis Rook, Ilyra Fen, Nessa Quill, Darius Kade, Tamsin Wren, Corvin Drae, and Pell Ardin.
+- Recorded distinct narrative functions, visual identity locks, individual AI character-sheet prompts, relationship notes, and continuity safeguards in `04_CHARACTERS/master_character_register_batch_02.md`.
+- Preserved the established roles and designs of Batch 01 characters, including Lucien, Reina, Kael, Miko, and Seraphine.
+- Preserved the roadmap's NULL TRACE (072–073), tournament/rivalry sequence, Black Seraphim infiltration (080–081), emergency and injury sequence, and SOLARIUS first awakening at Chapter 088.
+- These are written character designs under delegated creative authority; no generated artwork is claimed as complete or approved.
