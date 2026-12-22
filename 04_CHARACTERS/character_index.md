@@ -43,3 +43,15 @@ See [Master Character Register — Batch 01](master_character_register_batch_01.
 - **Pell Ardin** — nonbinary archive custodian responsible for access records and provenance.
 
 See [Master Character Register — Batch 02](master_character_register_batch_02.md) for visual locks, character arcs, continuity safeguards, and individual AI character-sheet prompts. These are written designs; generated artwork remains pending.
+
+## Lost Kingdom & Lunar Legacy cast — Batch 03
+- **Nyxara** — independent watcher observing Akira's expedition from the damaged Lost Kingdom routes; allegiance and motive remain unresolved.
+- **Belial** — the Devourer; named hostile entity from the Chapter 132–137 encounter. Not automatically a Black Seraphim Inner Choir member.
+- **Vesper** — the Dream Eater; consciousness-targeting adversary appearing in Chapter 173. Faction status remains unassigned here.
+- **Edrin Solmere** — surviving descendant known as the Lost Heir; conditional guide and source of partial historical testimony.
+- **Rhea Thorn** — survivor of the missing hunter expedition; provides limited first-hand field evidence.
+- **Hadrik Vale** — keeper of the shadowless village's communal record; protects the village's agency and safety.
+- **Orveth** — one individual ancient guardian beast protecting a forest threshold; not a species or Origin avatar.
+- **King Avarren** — historical king encountered through a biased memory-record in the Soul Archive; not established as a surviving soul.
+
+See [Master Character Register — Batch 03](master_character_register_batch_03.md) for full visual locks, narrative functions, individual AI character-sheet prompts, and continuity safeguards.
