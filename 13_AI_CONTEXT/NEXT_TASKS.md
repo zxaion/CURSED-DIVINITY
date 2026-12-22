@@ -388,3 +388,10 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Batch 06 — Chapters 421–560: Eternal Moon, lunar legacy, custodians, Stone conflict.
 - [ ] Batch 07 — Chapters 561–700: final-creation cast, endgame antagonists, origin-era figures, resolution roles.
 - [ ] Generate and QC character sheets batch by batch; do not treat written prompts as completed artwork.
+
+
+## Character register progression — 2026-12-23
+- [x] Batch 01 — Foundation cast and Saga I mystery identities (14 entries).
+- [x] Batch 02 — Arcane Academy cast, Chapters 061–100 (8 entries).
+- [ ] Batch 03 — Lost Kingdom cast, Chapters 101–200; inspect expedition, regional culture, political roles, lunar-legacy threads, and existing named canon before adding identities.
+- [ ] Generate and visually QC character sheets separately from the written register; do not mark prompts as completed artwork.
