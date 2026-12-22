@@ -673,3 +673,13 @@ Last updated: 2026-12-22
 - Akira remains Stage 0 and injured. Amaya remains missing. The Moonveil Pendant remains passive.
 - Next planned script: Chapter 022 — The Unknown Symbol.
 - Chapter 021 artwork, lettering, visual QC, and publisher approval remain pending.
+
+## Latest episode script — Chapter 022
+- Chapter 022 — The Unknown Symbol is drafted as a 50-panel English-master vertical WEBTOON script: `09_EPISODES/chapter_022_the_unknown_symbol.md`.
+- Akira finds a partial symbol match in an old utility map near a disused transit spur and on a sealed service door. The connection remains an investigative lead, not proof of an organization or site purpose.
+- A hostile creature patrols the perimeter; Akira avoids direct confrontation.
+- Akira overhears two unidentified figures discuss “the lunar extraction” and a “failed perimeter.” Their identities and the phrases' exact meanings remain unresolved.
+- An unidentified person catches Akira from behind and says: “If I wanted you dead, you wouldn't have heard me.”
+- Akira remains Stage 0 and injured. Amaya remains missing. Moonveil Pendant remains passive and in Akira's possession.
+- Next planned script: Chapter 023 — The First Hunter.
+- Chapter 022 artwork, lettering, visual QC, and publisher approval remain pending.
