@@ -61,7 +61,7 @@
 
 ## Episode scripts
 - [Chapter 009 — The Red-Eyed Stranger (detailed 50-panel production blueprint)](09_EPISODES/chapter_009_the_red_eyed_stranger.md)
-- [Chapter 010 — Don't Touch My Sister](09_EPISODES/chapter_010_dont_touch_my_sister.md)
+- [Chapter 010 — Don't Touch My Sister (new 50-panel production blueprint)](09_EPISODES/chapter_010_dont_touch_my_sister_production_blueprint.md)
 
 ## Story architecture
 - [Saga Overview](08_STORY_ARCS/saga_overview.md)
@@ -172,6 +172,7 @@
 
 
 ## Episode production scripts — Saga I
+- [Chapter 010 — Don't Touch My Sister (new 50-panel production blueprint)](09_EPISODES/chapter_010_dont_touch_my_sister_production_blueprint.md)
 - [Chapter 011 — The First Wound](09_EPISODES/chapter_011_the_first_wound.md)
 - [Chapter 012 — A Normal Lie](09_EPISODES/chapter_012_a_normal_lie.md)
 - [Chapter 013 — The Old Pendant](09_EPISODES/chapter_013_the_old_pendant.md)
