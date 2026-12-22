@@ -859,3 +859,10 @@
 - Expanded `09_EPISODES/chapter_009_the_red_eyed_stranger.md` with a complete 50-panel visual execution pass covering camera, composition, blocking, character acting, arcade geography, reflection optics, action readability, anatomy, and generation constraints.
 - Applied the canonical Red-Eyed Stranger visual dossier while preserving story mysteries and keeping the Chapter 008 watcher connection unconfirmed.
 - Added lineart-first/matching-color workflow and acceptance checks. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Chapter 010 production blueprint created
+- Added `09_EPISODES/chapter_010_dont_touch_my_sister_production_blueprint.md` as a newly authored 50-panel English production script based on the existing Saga I outline; the previously indexed source path returned 404.
+- Added per-panel camera, blocking, acting, dialogue, SFX, image prompts, anatomy, environment, and continuity controls.
+- Preserved Akira's Stage 0 status, the Red-Eyed Stranger's unresolved identity, Amaya's brief silver pulse, and the final private crescent-mark hook.
+- Artwork, lettering, visual QC, and publisher approval remain pending.
