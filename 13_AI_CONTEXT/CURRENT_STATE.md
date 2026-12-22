@@ -737,3 +737,10 @@ Last updated: 2026-12-22
 - Nyxara, Belial, and Vesper were already named in the 001–200 roadmap; this batch adds visual and character specifications without silently assigning faction status.
 - Preserved realm/Origin distinctions, Amaya's independent storyline, Eternal Soul Stone constraints, and TSUKUYOMI's planned Chapter 180 awakening.
 - Written prompts are complete; character-sheet artwork and publisher visual QC are pending.
+
+## 2026-12-23 — Character register Batch 04 integrated
+- Batch 04 is documented in `04_CHARACTERS/master_character_register_batch_04.md`.
+- Eight new author-side character identities cover the Saga IV Abyssal Descent planning range: Liora Venn, Bram Orrel, Ysolde Marr, Caedran Voss, Ithrek, Nemea Rusk, Olyss Vey, and Maera Seln.
+- Their functions cover boundary access, community maintenance, living testimony, memory-echo brokerage, a bounded individual cursed-entity threat, archive provenance, Black Seraphim retrieval operations, and return-route custody.
+- All eight have written visual locks and individual English character-sheet prompts. No generated artwork or visual approval is implied.
+- Continuity preserved: the Abyss is not universally hostile; the Quiet Country remains independent; the Black Seraphim hierarchy is unchanged; no one bypasses Veil Accord crossing requirements or Amaya's independent storyline.
