@@ -912,3 +912,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Added panel-specific camera, blocking, expression, dialogue, SFX, image prompt, anatomy, environment, and continuity controls.
 - Kept Akira Stage 0; the stranger's identity and faction unresolved; Amaya's silver pulse brief; and the crescent mark limited to the final private panel.
 - Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+
+
+## 2026-12-23 — Chapter 011 detailed production revision
+- Expanded `09_EPISODES/chapter_011_the_first_wound.md` with 50 detailed visual execution entries while preserving the original story panels and dialogue.
+- Maintained continuity from Chapter 010: Akira's initial soreness, Amaya's ordinary first aid, and no recurrence of the silver pulse.
+- The parking-structure attacker remains unidentified and unlinked to the Red-Eyed Stranger; Akira remains Stage 0 and escapes through ordinary movement and terrain.
+- The new injury is non-graphic and has no fixed diagnosis/recovery interval. The blood-residue disappearance remains silent, localized, and unexplained.
+- Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
