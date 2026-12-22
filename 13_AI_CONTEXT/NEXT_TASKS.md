@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
@@ -457,3 +457,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate lineart-first and matching full-color character sheets for Batches 01–07; run identity, turnaround, anatomy, hands, costume, and accessory QC separately from written completion.
 - [ ] Audit all 62 entries against final scripted chapter appearances and update exact debut chapter, status, relationships, and fate only when supported by approved scripts.
 - [ ] Keep movie-only characters in a separate register; do not mix them into the 700-chapter main-series count.
+
+
+## 2026-12-23 — Chapter 002 revision handoff
+- [x] Revise Chapter 002 — The Lazy Genius with detailed execution notes for all 50 panels.
+- [x] Preserve story beats, dialogue intent, ordinary mechanical deduction, pendant passivity, and unidentified watcher mystery.
+- [ ] Generate Chapter 002 lineart panels and matching full-color panels using approved character references.
+- [ ] Complete artwork, lettering, anatomy, continuity, mobile readability, and publisher QC separately.
+- [ ] Next script revision: Chapter 003 — Breakfast War. Preserve the breakfast/household comedy, Akira's discomfort around financial dependence, Amaya's practical care, and the watcher observing her concealed pendant without revealing scan purpose or result.
