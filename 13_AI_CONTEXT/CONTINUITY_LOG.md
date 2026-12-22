@@ -753,3 +753,11 @@
 - Locked five distinct production designs under delegated creative authority: The Man in Black / The Envoy (The Silent Executor), The Red-Eyed Stranger (The Crimson Observer), The Rooftop Watcher (The Veiled Witness), The Unidentified Visitor (The Ivory Gentleman), and Cursed Entity / The Hollow Wraith.
 - Character sheets use Japanese anime character-design style; finished comic panels continue to use Korean manhwa rendering. Each design follows lineart-first then matching full-color workflow, with identity and anatomy QC.
 - The Rooftop Watcher's female-presenting design is an internal production choice only; early reader-facing identity/gender remains concealed. The Chapter 004 visitor's “Miss Amahara” address remains unexplained. The Red-Eyed Stranger's species/faction remain OPEN. No watcher/visitor/Envoy connections are inferred. The Hollow Wraith is one creature design, not a universal cursed-entity template; its chest core is not established as a weakness or power source.
+
+
+## 2026-12-23 — 700-chapter master character register, Batch 01
+- Added `04_CHARACTERS/master_character_register_batch_01.md` as the first authoritative roster batch, aligned to the 700-chapter main-story architecture. Movie/adaptation-only characters are excluded.
+- Batch 01 includes 14 named characters and a dedicated AI character-sheet prompt for every entry: Akira Kurogane, Amaya Kurogane, Astaroth, Cassian Veyr, Eryndor Kest, Mirelle Sable, Alaric Voss, Nhalvek, Soren Vale, Lucien Valcrest, Reina Ashford, Kael Veyron, Miko, and Seraphine Noctis.
+- Internal author-side names are now fixed for the Envoy (Cassian Veyr), Red-Eyed Stranger (Eryndor Kest), Rooftop Watcher (Mirelle Sable), and Chapter 004 visitor (Alaric Voss). Their reader-facing identities remain concealed until their scripted reveals. The watcher identity does not automatically unify every distant silhouette.
+- Nhalvek is one named cursed creature; do not use the name as a species label or universal creature template.
+- Future roster batches must preserve existing named faction leadership and character canon, give every new person a unique narrative purpose and visual language, and avoid assigning exact debut chapters before the saga roadmap supports them.
