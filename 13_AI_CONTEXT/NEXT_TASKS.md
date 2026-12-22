@@ -506,3 +506,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 008 lineart and matching full-color panels from approved identity references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
 - [ ] Next script revision: Chapter 009 — The Red-Eyed Stranger; verify its current script and outline dependencies before editing.
+
+## 2026-12-23 — Chapter 009 revision handoff
+- [x] Expand Chapter 009 — The Red-Eyed Stranger with a complete 50-panel visual execution pass.
+- [x] Apply the canonical Red-Eyed Stranger design dossier while keeping story identity, species, faction, motive, and Chapter 008 watcher connection unresolved.
+- [x] Preserve Akira's Stage 0 status and the environmental, non-repeatable escape.
+- [ ] Generate Chapter 009 lineart and matching full-color panels using approved references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, and publisher QC.
+- [ ] Next script revision: Chapter 010 — Don't Touch My Sister; inspect its current script, outline, and continuity dependencies before editing.
