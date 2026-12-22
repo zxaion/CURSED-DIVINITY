@@ -1,10 +1,10 @@
 # CHAPTER 003 — BREAKFAST WAR
-## Complete Vertical WEBTOON Production Script
+## Complete Vertical WEBTOON Production Script — Detailed Panel Execution Blueprint
 
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 003  
-**Script status:** DRAFT — assistant-authored production script under delegated creative authority; pending publisher review  
+**Script status:** REVISED DETAILED PRODUCTION DRAFT — assistant-authored under delegated creative authority; pending publisher review and artwork QC  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scrolling · premium anime-stylized WEBTOON illustration  
 **Dialogue and on-art text:** English master  
@@ -418,6 +418,358 @@ Use the approved premium anime-stylized WEBTOON visual direction: expressive cha
 - **Continuity:** Cliffhanger is the act of scanning the concealed pendant, not a confirmed detection or explained capability.
 
 ---
+
+
+## 4A. Detailed visual execution pass — panel-by-panel locks
+
+This execution layer clarifies the existing 50 panels. It does not add story events, dialogue, lore, or new character identities. Preserve the current panel order and story intent.
+
+### Sequence A — The kitchen battlefield (Panels 01–12)
+
+**PANEL 01 — Kitchen establish**
+- **Composition:** Tall vertical establishing frame. Counter and nearly empty bread bag occupy the lower-middle; window and upper cabinets establish depth. Keep the dining table partially visible to orient the room.
+- **Camera:** Wide interior view from the living-area entrance, slightly above seated eye level; natural 28–35 mm perspective, straight cabinet lines.
+- **Environment lock:** Compact, modest apartment kitchen. No luxury island, oversized room, or mansion styling. Shopping list lies flat beside the bread bag.
+- **Lighting:** Early morning window light from the same side in later kitchen panels; warm practical interior fill remains subtle.
+- **No characters:** Do not add a silhouette or watcher in the kitchen window.
+
+**PANEL 02 — Akira enters**
+- **Composition:** Medium full-torso shot from inside the kitchen facing the doorway. Akira enters from the hallway and looks toward the bread bag in the foreground.
+- **Pose:** One foot just crossing the threshold, shoulders relaxed, head slightly forward from sleepiness. Arms hang naturally.
+- **Face:** Sleepy, neutral, observant; no exaggerated bedhead gag.
+- **Wardrobe:** Plain muted home T-shirt and dark lounge trousers. This is temporary homewear, not a new signature outfit. Keep hair and face identity exact.
+- **Camera:** Eye-level three-quarter frontal, 40 mm feel.
+
+**PANEL 03 — The last slice**
+- **Composition:** Tight insert with the bag opening and single bread heel clearly visible. Akira's hand enters from frame-right.
+- **Hand / prop:** Natural thumb-and-finger pinch on the bag edge; do not hide an impossible grip. Bag crinkles but is not torn.
+- **Camera:** Table-height close-up, shallow illustrated depth; avoid macro lens distortion.
+- **Continuity:** Bread bag remains on the same counter position established in Panel 01.
+
+**PANEL 04 — Amaya arrives**
+- **Composition:** Medium shot with Akira in near foreground and Amaya entering behind him carrying exactly two plates.
+- **Blocking:** Amaya approaches from the dining area, not from an unexplained second doorway. Plates held level with both hands.
+- **Identity:** Silver-lavender hair, lavender-purple eyes, star earrings; hair volume and facial proportions match the approved reference. Home outfit is a restrained variation of Elegant Casual Design 01.
+- **Performance:** Calm and practical; her line is matter-of-fact.
+- **Camera:** Eye-level three-quarter angle, 45 mm.
+
+**PANEL 05 — Akira's complaint**
+- **Composition:** Chest-up close-up, Akira looking from the bread heel toward Amaya just off-frame.
+- **Expression:** Dry disbelief, one brow slightly lifted, mouth barely open. Avoid a broad comedic grimace.
+- **Background:** Softly blurred kitchen with consistent morning light.
+- **Camera:** 50 mm portrait framing; preserve black hair silhouette and deep-black eyes.
+
+**PANEL 06 — Amaya's answer**
+- **Composition:** Medium close-up from counter height. Plate is lowered into frame; Amaya's face remains readable above it.
+- **Action:** Plate touches the counter; fingers release naturally after contact.
+- **Performance:** Gentle practicality, no smug expression.
+- **Anatomy:** If the hand is fully visible, show five distinct fingers and a correctly aligned wrist.
+- **Camera:** Slight three-quarter side view.
+
+**PANEL 07 — Fruit interception**
+- **Composition:** Two-shot across the counter. Akira's reaching arm leads from left foreground; Amaya slides the fruit bowl from right foreground into the center.
+- **Action timing:** Freeze just before the bowl blocks the direct path to the bread. Do not let hands overlap or merge.
+- **Props:** One small bowl with a modest number of fruit pieces; keep the same bowl design later.
+- **Performance:** Akira's hand pauses; Amaya's face remains composed with subtle teasing.
+- **Camera:** Table-height medium shot, stable axis.
+
+**PANEL 08 — Breakfast arrangement**
+- **Composition:** Top-down insert of one plate, one bread slice/portion and a few fruit pieces. Akira's hand rearranges the food into an over-organized pattern.
+- **Action:** The arrangement looks deliberately neat, not like a large meal. No food duplicates.
+- **Hand anatomy:** Five fingers if fully shown; fingertips contact plate or food naturally.
+- **Camera:** Direct overhead, no tilted perspective.
+- **Lighting:** Soft morning window light with a gentle plate shadow.
+
+**PANEL 09 — Amaya notices**
+- **Composition:** Close-up on Amaya's eyes and upper face; keep enough hair framing to identify her.
+- **Expression:** Knowing, unimpressed but affectionate. No glowing eyes or supernatural cue.
+- **Camera:** Slightly low eye-level close-up; no extreme crop that distorts her eyes.
+- **Continuity:** Her gaze points down toward the plate in Panel 08.
+
+**PANEL 10 — Impression of abundance**
+- **Composition:** Slight overhead medium shot including Akira's upper body, plate and table edge.
+- **Pose:** Akira carefully moves a fruit piece with one hand while the other steadies the plate.
+- **Performance:** Treats the rearrangement with absurd seriousness; face remains deadpan.
+- **Props:** Keep food count unchanged from Panel 08.
+- **Camera:** 35–40 mm, readable table geometry.
+
+**PANEL 11 — Fair division**
+- **Composition:** Frontal medium shot with Amaya centered behind the counter and Akira's plate in lower foreground.
+- **Action:** Amaya divides the remaining bread into two fair portions and places one portion on Akira's plate. Show a single clean cut; no extra bread appears.
+- **Hand / utensil safety:** Knife stays on the plate/counter surface and away from fingers. Fingers curl safely away from blade.
+- **Performance:** Amaya's expression is calmly decisive; Akira watches.
+- **Camera:** Eye-level, no dramatic low angle.
+
+**PANEL 12 — Acceptance**
+- **Composition:** Tall close-up on Akira, plate edge visible at bottom as a continuity cue.
+- **Expression:** Brief downward glance, then quiet acceptance; the joke is in his dry delivery, not a cartoon reaction.
+- **Camera:** Slight low angle, 50 mm portrait feel.
+- **Light:** Soft morning light on face; no hard dramatic shadow.
+
+### Sequence B — The household rulebook (Panels 13–24)
+
+**PANEL 13 — Bathroom claim**
+- **Composition:** Wide frame connecting kitchen, refrigerator and short hallway. Amaya stands at refrigerator; Akira attempts to pass toward bathroom.
+- **Blocking:** Refrigerator belongs to kitchen wall; bathroom door is visible down the same short corridor. Keep the apartment compact.
+- **Action:** Amaya checks the household list with one hand while Akira slips past in the background.
+- **Camera:** Wide eye-level view from dining area; preserve layout in following panels.
+
+**PANEL 14 — Door handle**
+- **Composition:** Medium hallway shot. Akira stands beside bathroom door, one hand resting on handle, torso angled toward the kitchen.
+- **Pose:** Weight on back foot, shoulders relaxed; he has not opened the door.
+- **Expression:** Calm argumentative confidence, not anger.
+- **Camera:** Eye-level side-front view, 40 mm.
+- **Continuity:** Door remains closed until Amaya enters in Panel 17.
+
+**PANEL 15 — Amaya's eyebrow**
+- **Composition:** Close-up on Amaya, head and shoulders.
+- **Expression:** One eyebrow raised, eyes steady, lips neutral; understated sibling teasing.
+- **Camera:** Eye-level portrait with a soft kitchen background.
+- **Continuity:** Her gaze points toward Akira in the hallway.
+
+**PANEL 16 — Reconnaissance**
+- **Composition:** Medium close-up on Akira framed by hallway wall and bathroom door.
+- **Performance:** He pauses as if evaluating a serious argument; the absurdity comes from his composure.
+- **Gesture:** Optional tiny head tilt; avoid unnecessary hand gestures.
+- **Camera:** Three-quarter angle, 50 mm.
+
+**PANEL 17 — Denied**
+- **Composition:** Narrow vertical hallway frame with bathroom door occupying the right half.
+- **Action:** Amaya steps past Akira and closes the door. Akira remains outside, momentarily still.
+- **Blocking:** Amaya passes without pushing or touching him. Door swings into its established frame and closes normally.
+- **Performance:** Amaya is matter-of-fact; Akira's blank stare is the punchline.
+- **Camera:** Slightly elevated side view; maintain corridor orientation.
+
+**PANEL 18 — Phone clock**
+- **Composition:** Close insert of Akira's phone in one hand; a portion of his sleeve and hallway background establish ownership.
+- **Screen:** Abstract clock layout only, no readable time, notifications, brand, or app text.
+- **Hand anatomy:** Correct thumb placement and natural grip; no extra digits.
+- **Camera:** Over-hand angle, avoid reflective glare that obscures the entire device.
+- **Continuity:** Akira remains outside the bathroom.
+
+**PANEL 19 — Grocery list**
+- **Composition:** Medium shot from across the kitchen table. Akira sits and sorts the list into small groups.
+- **Pose:** Slight forward lean, elbows near but not awkwardly planted on the table.
+- **Props:** Pencil and list; no additional paperwork. The list remains the same sheet in Panels 20–23.
+- **Camera:** Eye-level three-quarter view, table surface readable.
+
+**PANEL 20 — Essentials**
+- **Composition:** Overhead insert of the list and pencil. Simple doodle icons for rice, eggs, vegetables and soap; no legible writing.
+- **Layout:** Keep enough blank margin for later lettering if needed, but do not bake text into image.
+- **Continuity:** Doodles remain in the same positions in Panels 21–23.
+
+**PANEL 21 — Morale**
+- **Composition:** Medium two-shot at the table. Amaya stands or leans beside the table; Akira sits with the list between them.
+- **Action:** Amaya reads the snack additions while Akira gestures minimally toward the list.
+- **Performance:** Akira is straight-faced; Amaya's reaction is a restrained look of disbelief.
+- **Camera:** Stable eye-level two-shot, no axis reversal.
+
+**PANEL 22 — One treat**
+- **Composition:** Close-up on Amaya's writing hand and list.
+- **Action:** Pencil crosses out all but one snack doodle. Make the remaining treat clearly visible and unchanged in subsequent panel.
+- **Anatomy:** Natural pencil grip with thumb, index and middle fingers; wrist aligned.
+- **Camera:** Three-quarter top-down insert; no readable words.
+
+**PANEL 23 — Narrow victory**
+- **Composition:** Close-up on Akira with the list edge in lower foreground.
+- **Expression:** Mock solemnity, eyes lowered toward the one remaining snack mark; no exaggerated pout.
+- **Camera:** 50 mm portrait, shallow illustrated background.
+- **Continuity:** The single snack doodle remains.
+
+**PANEL 24 — Quiet breakfast**
+- **Composition:** Wide domestic shot including table, Akira eating and Amaya near the counter checking the time.
+- **Blocking:** Akira remains seated; Amaya is a few steps away, not suddenly across the room. Bowl and spoon are visible.
+- **Performance:** Akira eats quietly; Amaya's attention shifts briefly to the clock. The mood softens after the joke.
+- **Camera:** Wide 35 mm interior view.
+- **Light:** Same morning daylight as earlier panels.
+
+### Sequence C — Money, pride, and practical care (Panels 25–36)
+
+**PANEL 25 — Envelope noticed**
+- **Composition:** Table-height medium shot. Envelope and folded note sit beside the grocery list in clear view; Akira notices them.
+- **Prop lock:** Plain unmarked envelope, folded note, no name or readable writing. Do not show cash yet.
+- **Performance:** Akira's eyes move to the envelope before his head turns.
+- **Camera:** Three-quarter table-height view.
+
+**PANEL 26 — Practical explanation**
+- **Composition:** Close-up on Amaya at the dish area; her hands continue putting away one plate while she speaks.
+- **Performance:** She does not stare at Akira or present the money ceremonially. Her tone is ordinary and caring.
+- **Identity:** Keep star earrings and silver-lavender hair consistent.
+- **Camera:** Medium close-up with dish rack softly visible.
+
+**PANEL 27 — Cash**
+- **Composition:** Tight insert of envelope opened just enough to reveal folded cash. Avoid denomination, currency details, exact count or amount.
+- **Hand anatomy:** Akira's fingers hold the envelope edges naturally; cash remains mostly inside.
+- **Camera:** Slight top-down close-up, paper texture illustrated rather than photorealistic.
+- **Continuity:** Folded note remains beside the envelope, not inside it unless the image angle hides it.
+
+**PANEL 28 — I can manage**
+- **Composition:** Medium close-up of Akira, envelope held low near chest or table edge.
+- **Expression:** Humor drains into guarded discomfort; eyes lower and jaw tightens slightly. No tears or melodrama.
+- **Action:** He closes the envelope without throwing or pushing it away.
+- **Camera:** Eye-level 50 mm portrait.
+
+**PANEL 29 — Food container**
+- **Composition:** Side medium shot. Amaya sets one prepared food container beside the envelope.
+- **Prop continuity:** Container is simple, closed, practical. It remains the same container handed to Akira in Panel 36.
+- **Performance:** Amaya's “I know” is calm, without pity.
+- **Camera:** Table-height side angle.
+
+**PANEL 30 — Not a debt**
+- **Composition:** Close-up on Amaya, shoulders and face visible.
+- **Performance:** She meets Akira's eyes briefly; gentle firmness, no patronizing smile.
+- **Light:** Warm interior key with soft window fill; keep her eyes naturally colored, no glow.
+- **Camera:** Eye-level three-quarter portrait.
+
+**PANEL 31 — Burden**
+- **Composition:** Close-up on Akira in profile, window light visible in the background.
+- **Performance:** He looks toward the window rather than down at the envelope. His expression shows discomfort but remains controlled.
+- **Camera:** 50 mm side profile; avoid hiding both eyes behind hair.
+- **Continuity:** Envelope stays on table within reach.
+
+**PANEL 32 — Sibling bond**
+- **Composition:** Quiet profile two-shot across the small table. Akira and Amaya occupy opposite sides with visible space between them.
+- **Blocking:** Amaya sits opposite Akira; do not change table orientation. Their hands rest naturally, not reaching across to touch.
+- **Performance:** Amaya's line is sincere and direct; Akira listens without interrupting.
+- **Camera:** Medium-wide 40 mm, stable axis.
+- **Light:** Soft morning light, restrained warmth.
+
+**PANEL 33 — Halfway back**
+- **Composition:** Close-up of Akira's hand and envelope on tabletop.
+- **Action:** Envelope slides halfway toward Amaya and stops. It remains flat, not bent or torn.
+- **Hand anatomy:** Natural palm and finger contact; no pinched or fused digits.
+- **Camera:** Low table-level insert.
+
+**PANEL 34 — Returned**
+- **Composition:** Medium close-up on Amaya with envelope in lower foreground.
+- **Action:** Amaya nudges the envelope back with one finger, a small deliberate movement.
+- **Performance:** Calm and lightly practical, not forceful. Her gaze stays on Akira.
+- **Anatomy:** One finger makes contact; remaining fingers relaxed and anatomically correct.
+- **Camera:** Slight three-quarter angle.
+
+**PANEL 35 — Receipt**
+- **Composition:** Close-up of Akira placing the envelope into his bag. Face remains partly visible in upper frame to preserve his dry expression.
+- **Action:** Envelope goes into the main compartment; bag stays open until the movement finishes.
+- **Prop continuity:** Do not add wallet, receipts, or extra money.
+- **Camera:** Side close-up, 50 mm.
+- **Performance:** His humor returns as a way to accept the care without making a speech.
+
+**PANEL 36 — Food container**
+- **Composition:** Medium two-shot, slight high angle, table and bag visible.
+- **Action:** Amaya hands the same closed food container to Akira. He receives it with both hands or one natural supporting hand.
+- **Performance:** Both share only a faint, brief smile; keep the sibling tone grounded.
+- **Continuity:** Envelope is now inside Akira's bag; food container is in Akira's possession.
+
+### Sequence D — The unexplained appointment (Panels 37–44)
+
+**PANEL 37 — Prepared bag**
+- **Composition:** Insert of wall clock and Amaya's handbag near the entrance. Clock face may show passage of morning without readable numerals or exact time.
+- **Prop lock:** Bag is already packed and closed; do not expose contents or add a weapon, document, or mysterious object.
+- **Camera:** Eye-level close-up with entrance wall and floor establishing scale.
+- **Light:** Same morning light, slightly later and brighter than Sequence A.
+
+**PANEL 38 — Checking contents**
+- **Composition:** Medium doorway shot. Amaya is foreground near the entrance; Akira watches from the kitchen opening in the background.
+- **Action:** Amaya checks only ordinary bag contents briefly; no close-up revealing a new clue.
+- **Performance:** Akira's question is casual but attentive. Amaya's posture is composed.
+- **Camera:** Three-quarter interior view; maintain entrance geography from Chapter 001/002.
+
+**PANEL 39 — Something to take care of**
+- **Composition:** Close-up on Amaya, face and upper shoulders.
+- **Performance:** A brief pause before answering; eyes remain steady but slightly guarded. Do not make her visibly terrified.
+- **Camera:** Eye-level 55 mm portrait.
+- **Lighting:** Soft morning window light; silver-lavender hair has natural illustrated highlights, not a supernatural rim glow.
+
+**PANEL 40 — Should I come?**
+- **Composition:** Medium close-up on Akira with Amaya's bag strap or shoulder softly visible in foreground.
+- **Performance:** Sarcasm absent for this question; his eyes study her expression. Keep concern understated.
+- **Camera:** Over-Amaya-shoulder, eye-level.
+- **Continuity:** Akira remains inside the apartment and has not picked up his bag.
+
+**PANEL 41 — Stay here**
+- **Composition:** Close insert of Amaya's hand on the apartment door handle, with sleeve and a small part of her profile/shoulder visible.
+- **Action:** Hand rests on handle; door is still closed at the start of the shot. Do not depict her already outside.
+- **Anatomy:** Five fingers if fully visible, natural handle grip.
+- **Camera:** Tight three-quarter side view; handle geometry must match the established door.
+
+**PANEL 42 — Suspiciously vague**
+- **Composition:** Medium two-shot across the short hallway. Akira leans lightly against kitchen doorway; Amaya stands near entrance with bag.
+- **Blocking:** Maintain clear distance; neither blocks the other's path. Both face each other.
+- **Performance:** Familiar banter returns but concern remains under it. No broad laughter.
+- **Camera:** Eye-level, 40 mm; preserve screen direction from Panels 38–41.
+
+**PANEL 43 — I'll be back**
+- **Composition:** Close-up on Amaya, bag strap visible across shoulder.
+- **Action:** She adjusts the strap once and gives Akira a small reassuring look.
+- **Identity:** Keep earrings visible if not naturally hidden by hair; do not redesign hairstyle.
+- **Performance:** Soft, controlled reassurance; avoid an ominous knowing smile.
+- **Camera:** Three-quarter portrait.
+
+**PANEL 44 — Departure**
+- **Composition:** Medium view from inside apartment toward the open doorway. Amaya is stepping into the common hallway; Akira remains inside in the background.
+- **Action timing:** Amaya is not fully gone at the beginning of the frame; door is in motion toward closing. Her bag remains on her shoulder.
+- **Performance:** Akira calls after her in ordinary sibling tone; Amaya replies off-panel.
+- **Camera:** Static interior angle; do not show the watcher from inside.
+- **Continuity:** Apartment door closes normally. No supernatural cue or suspicious sound.
+
+### Sequence E — The same watcher (Panels 45–50)
+
+**PANEL 45 — Amaya outside**
+- **Composition:** Street-level establishing view. Amaya exits the modest apartment building and walks along the sidewalk, building facade behind her.
+- **Blocking:** She moves naturally along the pavement, bag at her side. No dramatic pause or awareness of surveillance.
+- **Camera:** Three-quarter street view, 35 mm; ordinary neighborhood scale.
+- **Lighting:** Morning daylight consistent with Panel 37; no night lighting or dramatic color shift.
+
+**PANEL 46 — Observer continuity**
+- **Composition:** Long-lens view across the road. Amaya remains the primary midground subject; watcher is partly obscured at a building edge in foreground.
+- **Identity concealment:** Keep face entirely outside frame or hidden by crop/shadow. No distinctive insignia, footwear, jewelry, or costume details that could identify the watcher.
+- **Continuity:** Match only the broad silhouette/clothing outline from Chapter 002's final sequence; do not invent new identifying features.
+- **Camera:** Compressed perspective, static viewpoint. Avoid revealing exact watcher position beyond the immediate visual needed.
+
+**PANEL 47 — Phone raised**
+- **Composition:** Over-the-shoulder from behind watcher. Phone in foreground, Amaya framed at a distance beyond it.
+- **Action:** Watcher raises the phone and frames Amaya; no physical approach.
+- **Screen:** Turned away or unreadable; no visible camera interface, target box, face recognition brackets, or text.
+- **Hand:** Natural grip, five fingers if visible; no unnecessary glove design unless already established in Chapter 002.
+- **Camera:** Long-lens perspective; no face reflection on the phone.
+
+**PANEL 48 — Abstract scan**
+- **Composition:** Extreme close-up of phone edge, screen and holding hand. Amaya is not visible in this insert.
+- **Screen graphic:** A single minimal abstract line/bar only, without letters, numbers, icons, symbols, target outline, progress percentage, or result.
+- **Action:** The scan-like indicator is an unexplained visual behavior, not proof of successful identification or supernatural technology.
+- **Lighting:** Ordinary daylight reflection; no colored glow spilling onto the hand.
+- **SFX:** Small electronic beep only.
+
+**PANEL 49 — Amaya continues**
+- **Composition:** Medium side-profile of Amaya walking, framed from head to upper torso with street background.
+- **Wardrobe / identity:** Preserve her established everyday outfit and signature hair, eyes, earrings. Pendant remains fully concealed; do not emphasize or outline it through clothing.
+- **Performance:** Neutral, unaware, focused on her destination; no glance toward camera or watcher.
+- **Camera:** Natural side tracking view, moderate perspective; respectful non-suggestive framing.
+- **Continuity:** Bag stays at the same side as Panel 45.
+
+**PANEL 50 — Unresolved scan**
+- **Composition:** Tall final vertical panel. Phone and watcher hand occupy sharp foreground; Amaya is distant and softly out of focus, continuing away.
+- **Action:** The abstract line pauses; no result, confirmation, failure message, or data appears.
+- **Identity concealment:** No face, reflection, insignia, or identifying costume detail.
+- **Ending rhythm:** Use negative space above or below the phone to let the unresolved action land. Do not add a new threat figure.
+- **Story meaning:** The viewer understands that Amaya is being scanned, but cannot infer the device's purpose, capability, or result.
+
+---
+
+## 4B. Global generation and continuity controls
+
+1. **Reference hierarchy:** Use approved Akira and Amaya identity sheets as direct image references. Use the approved apartment/environment reference where available. The written prompt supplements, never replaces, these references.
+2. **Anime rendering:** Premium stylized anime illustration with clean intentional linework, expressive faces, painterly but coherent apartment/street backgrounds, and rich controlled color. No photorealism, live-action, or 3D CGI.
+3. **Paired production:** Generate lineart first, then a matching full-color pass from the same composition. Camera, crop, pose, expression, prop placement, and background geometry must remain identical.
+4. **Wardrobe continuity:** Akira wears the same simple homewear throughout the apartment sequence. Amaya's home outfit remains one consistent Elegant Casual Design 01 variation; outside she does not suddenly change clothes. Do not introduce permanent wardrobe canon.
+5. **Prop ledger:** Bread bag and remaining bread; two plates; fruit bowl; breakfast plate; refrigerator list; pencil; phone; grocery list; plain envelope and folded note; prepared food container; wall clock; Amaya's handbag; apartment door; watcher phone. Keep quantities, positions, and custody consistent.
+6. **Pendant restriction:** Pendant stays concealed. No exposed pendant, visible outline, glow, symbol, scan result, or reaction. Do not imply a successful scan.
+7. **Watcher restriction:** Same anonymous observer as Chapter 002. Keep face, identity, faction, species, motive, and exact location unknown.
+8. **Anatomy:** Every visible hand must have correct wrist alignment, natural grip, and five distinct fingers when fully visible. Pay special attention to plates, pencil, envelope, bag strap, door handle and phone.
+9. **Time and geography:** All apartment and street scenes remain in the same morning. The street outside must visually match the modest apartment building and ordinary neighborhood direction established earlier.
+10. **Lettering:** Add dialogue, thought text and SFX in Clip Studio Paint after artwork. No generated words, balloons, logos, watermarks or legible phone interfaces.
+11. **Negative prompt:** photorealistic, live-action, 3D CGI, hyperreal skin, plastic materials, chibi, exaggerated slapstick, altered faces, hair or eye color drift, costume drift, extra/missing/fused fingers, duplicated limbs, warped wrists, mirrored apartment layout, duplicated food, floating props, exposed pendant, pendant glow, scan readout, target brackets, supernatural aura, readable generated text, speech balloons, logo, watermark, excessive bloom, oversharpening.
+12. **QC gate:** Script completion is not artwork approval. Review identity, room geometry, prop continuity, hand anatomy, panel-to-panel matching, lettering and mobile readability separately. Publisher sign-off remains pending.
 
 ## 5. Continuity and state update
 
