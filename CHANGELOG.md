@@ -659,3 +659,11 @@
 ## 2026-12-22
 - Added Chapter 014 — The Night Visitors as a 50-panel English-master production draft.
 - Updated the production handoff, continuity log, and Master Index; artwork and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 015 production script
+- Added `09_EPISODES/chapter_015_the_man_in_black.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Introduced the Envoy as a Black Seraphim human-facing operative without revealing personal identity, species, or faction hierarchy.
+- Akira identifies the operative's coercive offer; Amaya negotiates and signals a service-exit route. Her silver defense delays the operative but fails and further exhausts her.
+- The operative addresses Amaya as “Lunar Heir.” The explicit name “Tsukuyomi” remains reserved for Chapter 016.
+- Updated Master Index and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
