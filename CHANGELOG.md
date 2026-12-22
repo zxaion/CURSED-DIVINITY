@@ -825,3 +825,10 @@
 - Added explicit camera/framing, composition, blocking, expression, lighting, prop continuity, hand anatomy, screen direction, and time-of-day controls.
 - Preserved the existing plot, dialogue, ordinary school incident, passive pendant, and unidentified watcher hook.
 - Added lineart-first / matching full-color production guidance and a separate visual QC gate. Script revision does not imply artwork approval.
+
+## 2026-12-23 — Chapter 004 detailed production revision
+- Expanded `09_EPISODES/chapter_004_the_unusual_visitor.md` with detailed visual execution notes for all 50 panels.
+- Added camera/staging, facial acting, apartment geography, clue/prop continuity, visitor anonymity, card handling, and hand-anatomy requirements.
+- Preserved the original story beats and dialogue, the unexplained “Miss Amahara” address, and the non-identifying camera corruption.
+- Kept the Moonveil Pendant passive and Amaya's knowledge unexplained; no identity, faction, supernatural mechanism, or cause was added.
+- Added lineart-first / matching full-color generation controls and a separate visual acceptance gate. Artwork, lettering, visual QC, and publisher approval remain pending.
