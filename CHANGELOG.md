@@ -761,3 +761,12 @@
 - Promoted these visual designs to CANON under the creator's delegated creative authority. Working ages/heights and newly authored appearance details are design specifications, not previously established story facts.
 - Established the production split: Japanese anime character-design sheets; Korean manhwa rendering for finished WEBTOON panels. Added lineart-first, matching-color-pass, identity-lock, anatomy-QC, and reveal-framing rules.
 - Preserved all unresolved story identities, affiliations, motives, species, and cross-character connections. The five designs must not be merged by assumption; the Hollow Wraith is one creature design, not the universal appearance of cursed entities.
+
+
+## 2026-12-23 — Master character register Batch 01
+- Added `04_CHARACTERS/master_character_register_batch_01.md` and indexed it in `MASTER_INDEX.md` and `04_CHARACTERS/character_index.md`.
+- Established the seven-batch character roster architecture aligned to the 700 main chapters; movie/adaptation-only characters are excluded.
+- Completed Batch 01 with 14 characters: Akira Kurogane, Amaya Kurogane, Astaroth, Cassian Veyr, Eryndor Kest, Mirelle Sable, Alaric Voss, Nhalvek, Soren Vale, Lucien Valcrest, Reina Ashford, Kael Veyron, Miko, and Seraphine Noctis.
+- Added an individual production-ready Japanese anime character-sheet prompt for each, plus debut/planning windows, voice/function, visual identity locks, distinction matrix, and reveal safeguards.
+- The internal identities Cassian Veyr, Eryndor Kest, Mirelle Sable, and Alaric Voss do not change early chapter dialogue labels or reveal timing. Nhalvek names one cursed entity only.
+- Generated artwork and visual QC remain pending; prompts and written dossiers are not completed character-sheet images.
