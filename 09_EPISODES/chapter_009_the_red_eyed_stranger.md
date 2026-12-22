@@ -449,252 +449,252 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 - Character sheets use Japanese anime design language; finished panels use the project's approved painterly anime/manhwa panel direction. Generate lineart first, then a matching color pass with identical camera, crop, pose, blocking, lighting, and props.
 - No baked-in dialogue, captions, readable signage, phone UI, logos, or watermark.
 
-### PANEL 01
+#### PANEL 01
 - **Camera and composition:** Establishing wide, eye-level, 24–28mm vertical composition; arcade vanishing lines lead to the exit, with Akira small in lower third and sparse storefronts framing him.
 - **Blocking and acting:** Akira walks alone at an ordinary pace, shoulders slightly guarded; two distant pedestrians only, no crowd density.
 - **Continuity and QC:** Establish one continuous arcade: tiled wall on camera-left, shop glass on camera-right, closed kiosk in middle distance, exit at far end. Dusk light mixes with neutral fluorescent interior lighting.
 
-### PANEL 02
+#### PANEL 02
 - **Camera and composition:** Medium side-tracking shot, waist-up; keep phone and face in same plane.
 - **Blocking and acting:** Akira checks the time without stopping, then lowers and pockets the phone; expression dryly tired, not fearful.
 - **Continuity and QC:** Standard Casual outfit and phone remain consistent; screen fully unreadable. His route is toward the bus stop, not toward the stranger.
 
-### PANEL 03
+#### PANEL 03
 - **Camera and composition:** Long-lens establishing insert from Akira's direction; kiosk creates partial natural occlusion.
 - **Blocking and acting:** Stranger stands still beside closed kiosk, head angled toward walkway; only human silhouette and dark outfit readable.
 - **Continuity and QC:** Do not expose silver-white hair, crimson eyes, neck mark, or ear ornament yet. Keep distance and face obscured.
 
-### PANEL 04
+#### PANEL 04
 - **Camera and composition:** Tight front 3/4 close-up; stranger remains off-frame beyond Akira's eyeline.
 - **Blocking and acting:** Akira's eyes shift first, then his chin turns a few degrees; suspicion is mild and weary.
 - **Continuity and QC:** Deep-black eyes with ordinary catchlights only. No supernatural perception effect.
 
-### PANEL 05
+#### PANEL 05
 - **Camera and composition:** Eye-level two-shot with clean walking space between them; stranger enters from rear diagonal.
 - **Blocking and acting:** Stranger approaches at normal walking pace and stops at conversational distance; Akira does not invite contact.
 - **Continuity and QC:** Keep stranger's face partly shadowed; no threatening stance or visible weapon.
 
-### PANEL 06
+#### PANEL 06
 - **Camera and composition:** Medium tracking profile; preserve left-to-right movement direction.
 - **Blocking and acting:** Akira gives a brief noncommittal glance and keeps moving, torso slightly angled away.
 - **Continuity and QC:** Do not make Akira appear confident in a fight; his response is social avoidance.
 
-### PANEL 07
+#### PANEL 07
 - **Camera and composition:** Close two-shot from side, chest-up; keep stranger half a step behind Akira.
 - **Blocking and acting:** Stranger turns and walks beside him, speaking calmly; Akira's posture tightens a fraction.
 - **Continuity and QC:** No physical contact. Face remains partly obscured; no signature details fully revealed.
 
-### PANEL 08
+#### PANEL 08
 - **Camera and composition:** Reaction close-up on Akira; shallow depth isolates eyes and jaw.
 - **Blocking and acting:** Akira stops mid-step; irritation drains into focused suspicion. One shoulder remains slightly forward from walking.
 - **Continuity and QC:** Keep background storefronts in same orientation; no dramatic lighting change.
 
-### PANEL 09
+#### PANEL 09
 - **Camera and composition:** Medium two-shot, frontal angle; allow clear eyelines.
 - **Blocking and acting:** Stranger repeats the exact warning with a neutral expression. Akira studies him rather than answering immediately.
 - **Continuity and QC:** Dialogue must be exact: “Stop following strangers.” Do not add quotation attribution or explanatory caption.
 
-### PANEL 10
+#### PANEL 10
 - **Camera and composition:** Macro insert on phone and Akira's hand at thigh level.
 - **Blocking and acting:** His fingers tighten around phone, but thumb does not unlock or activate it.
 - **Continuity and QC:** Five fingers, correct thumb placement, believable grip; phone display stays dark or edge-on.
 
-### PANEL 11
+#### PANEL 11
 - **Camera and composition:** Tight close-up on Akira, stranger's shoulder blurred at frame edge.
 - **Blocking and acting:** Akira searches the stranger's face for recognition, brow slightly drawn.
 - **Continuity and QC:** No flashback, no visual memory insert, no confirmation that stranger was physically present earlier.
 
-### PANEL 12
+#### PANEL 12
 - **Camera and composition:** Medium close-up on stranger looking toward exit, camera slightly below eye line.
 - **Blocking and acting:** The stranger answers indirectly with a small head turn, posture unnaturally still but not overtly monstrous.
 - **Continuity and QC:** Keep human-presenting silhouette and dark clothing; hide eye color in shadow at this stage.
 
-### PANEL 13
+#### PANEL 13
 - **Camera and composition:** Wide vertical composition with brighter arcade section in upper background; Akira starts toward it.
 - **Blocking and acting:** Akira turns away decisively, keeping a public route and avoiding confrontation.
 - **Continuity and QC:** Maintain route geography: kiosk behind them, exit farther ahead; no new hallway.
 
-### PANEL 14
+#### PANEL 14
 - **Camera and composition:** Side tracking shot, medium-wide; matched pace and lens to Panel 13.
 - **Blocking and acting:** Stranger keeps pace without hurrying; Akira's stride length increases slightly.
 - **Continuity and QC:** No supernatural speed yet. Footfalls and body mechanics ordinary.
 
-### PANEL 15
+#### PANEL 15
 - **Camera and composition:** Close composition on convex security mirror mounted above shop entrance; show enough wall to orient mirror.
 - **Blocking and acting:** Akira glances upward; both figures appear in the convex surface behind him.
 - **Continuity and QC:** Reflection must obey convex curvature, relative positions, and actual arcade lighting. No impossible extra figure.
 
-### PANEL 16
+#### PANEL 16
 - **Camera and composition:** Tight insert on mirror only, mild curvature distortion.
 - **Blocking and acting:** Stranger's reflected facial alignment seems momentarily wrong because of angle and curvature; ambiguity should remain plausible.
 - **Continuity and QC:** Do not add digital glitch, spectral double, melted face, or visible magic.
 
-### PANEL 17
+#### PANEL 17
 - **Camera and composition:** Close-up on Akira looking back directly; mirror blurred behind shoulder.
 - **Blocking and acting:** Stranger's face now appears ordinary and still; Akira tries to rationalize what he saw.
 - **Continuity and QC:** Keep his expression uncertain, not convinced of supernatural cause.
 
-### PANEL 18
+#### PANEL 18
 - **Camera and composition:** Medium frontal shot, stranger enters Akira's path but leaves a small gap.
 - **Blocking and acting:** Stranger steps in front of him without touching him; asks the question in an even tone.
 - **Continuity and QC:** Keep the stranger's facial details concealed by angle and soft shadow; preserve public walkway geography.
 
-### PANEL 19
+#### PANEL 19
 - **Camera and composition:** Close-up on Akira at eye level, shoulders visible.
 - **Blocking and acting:** Akira refuses to answer, jaw set; his stance is defensive but not a fighting guard.
 - **Continuity and QC:** No clenched fists, weapon, or heroic pose.
 
-### PANEL 20
+#### PANEL 20
 - **Camera and composition:** Wide shot with overhead fluorescent fixtures and both figures in lower frame.
 - **Blocking and acting:** Stranger tilts head; a limited section of ceiling lights flickers once. Akira remains still.
 - **Continuity and QC:** Only a brief ordinary-looking electrical flicker; no citywide outage, sparks, or electrical explosion.
 
-### PANEL 21
+#### PANEL 21
 - **Camera and composition:** Extreme close-up of stranger's eyes, crop from brow to upper cheek only.
 - **Blocking and acting:** Eyes shift from apparently ordinary dark appearance to deep crimson irises with subtle concentric rings.
 - **Continuity and QC:** Red is iris pigment, not beams or emitted light. This is first clear signature detail.
 
-### PANEL 22
+#### PANEL 22
 - **Camera and composition:** Medium close-up, three-quarter face; keep distortion subtle and momentary.
 - **Blocking and acting:** Facial outline ripples slightly like a disturbed reflection, then settles. No anatomical transformation.
 - **Continuity and QC:** No body horror, stretching, extra features, horns, or species reveal. Preserve human-presenting face.
 
-### PANEL 23
+#### PANEL 23
 - **Camera and composition:** Reaction close-up on Akira; camera slightly low but not heroic.
 - **Blocking and acting:** He takes one involuntary step back; breath catches; asks what it is.
 - **Continuity and QC:** Akira remains physically ordinary. No eye glow, aura, or hidden ability.
 
-### PANEL 24
+#### PANEL 24
 - **Camera and composition:** Wide action shot, side view across short distance; establish start and end positions.
 - **Blocking and acting:** Use a single hard motion cut with directional blur as stranger crosses the gap too quickly for Akira to track.
 - **Continuity and QC:** Do not depict teleportation, portal, spatial fold, duplicate body, or named technique. Keep distance physically short.
 
-### PANEL 25
+#### PANEL 25
 - **Camera and composition:** Medium action frame at wall height, side-on composition.
 - **Blocking and acting:** Akira is pinned against tiled wall by the front of his jacket; stranger grips fabric, not throat. Impact is non-graphic.
 - **Continuity and QC:** No injury detail, blood, broken tile, or choking depiction. Maintain believable shoulder and elbow angles.
 
-### PANEL 26
+#### PANEL 26
 - **Camera and composition:** Close insert of Akira's hand trying to pull stranger's wrist away; jacket fabric visible.
 - **Blocking and acting:** Akira strains but cannot move the grip; his other arm is constrained by position.
 - **Continuity and QC:** Hands have five fingers; no fused digits. Stranger's grip is firm without crushing or injury.
 
-### PANEL 27
+#### PANEL 27
 - **Camera and composition:** Over-shoulder from behind stranger; Akira's face and one crimson eye visible.
 - **Blocking and acting:** Stranger studies Akira's reaction with clinical curiosity, not rage.
 - **Continuity and QC:** Red concentric iris rings subtle and consistent with design dossier; no faction symbol.
 
-### PANEL 28
+#### PANEL 28
 - **Camera and composition:** Tight close-up on Akira's eyes, with alarm call point and sprinkler pipe blurred in direction of gaze.
 - **Blocking and acting:** His eyes flick sideways to the fire-alarm call point; a quick practical calculation replaces panic.
 - **Continuity and QC:** Alarm fixture is reachable by his free hand. Establish pipe overhead for later sprinkler activation.
 
-### PANEL 29
+#### PANEL 29
 - **Camera and composition:** Insert, close side angle; wall-mounted manual fire-alarm call point clearly identifiable by shape, no readable labels.
 - **Blocking and acting:** Akira strikes the alarm cover with heel of free palm while still held by jacket.
 - **Continuity and QC:** Hand anatomy and contact angle accurate; do not show him operating a phone or using a supernatural effect.
 
-### PANEL 30
+#### PANEL 30
 - **Camera and composition:** Wide shot from arcade centerline, exit visible; keep pedestrians sparse but plausible.
 - **Blocking and acting:** Alarm activates; several pedestrians turn and move toward exit; sprinkler heads begin releasing water.
 - **Continuity and QC:** No stampede, collisions, falls, or crush. Equipment plausible; water begins as spray, not instant flood.
 
-### PANEL 31
+#### PANEL 31
 - **Camera and composition:** Medium shot on entity, Akira partly foreground.
 - **Blocking and acting:** Entity turns its head toward alarm and movement; grip loosens slightly, not because of a magical weakness.
 - **Continuity and QC:** Do not portray pain, fear, or vulnerability; distraction is momentary and situational.
 
-### PANEL 32
+#### PANEL 32
 - **Camera and composition:** Close side shot at waist/chest height; show jacket fabric slipping free.
 - **Blocking and acting:** Akira twists sideways out of loosened grip and stumbles one step, remaining upright.
 - **Continuity and QC:** Escape is awkward and opportunistic. No martial-arts throw, counterstrike, or supernatural boost.
 
-### PANEL 33
+#### PANEL 33
 - **Camera and composition:** Low tracking shot behind Akira moving toward glass display partition as pedestrians evacuate.
 - **Blocking and acting:** Akira moves with the flow, using partition and bodies as incidental visual obstruction.
 - **Continuity and QC:** Wet floor is reflective but not dangerously flooded; no collision or injury.
 
-### PANEL 34
+#### PANEL 34
 - **Camera and composition:** POV through glass at oblique angle; droplets and reflections in foreground.
 - **Blocking and acting:** Stranger's silhouette breaks into partial reflections and occluded fragments, but remains physically in same arcade.
 - **Continuity and QC:** Use plausible glass reflections and water droplets; no clones, invisibility effect, or disappearance.
 
-### PANEL 35
+#### PANEL 35
 - **Camera and composition:** Wide shot from near exit looking inward; Akira among several people crossing threshold.
 - **Blocking and acting:** Akira reaches the exit and looks back once while continuing outward.
 - **Continuity and QC:** Keep the same exit and arcade orientation. Avoid crowd crush and avoid losing Akira's phone.
 
-### PANEL 36
+#### PANEL 36
 - **Camera and composition:** Long shot from outside through entrance glass; entity stationary in the wet interior.
 - **Blocking and acting:** Entity stands still and does not pursue; body relaxed, gaze directed toward Akira.
 - **Continuity and QC:** This non-pursuit is a deliberate beat, but motive remains unknown. Do not add other figures.
 
-### PANEL 37
+#### PANEL 37
 - **Camera and composition:** Close-up of Akira outside under street lighting, phone visible in hand.
 - **Blocking and acting:** He catches breath, checks phone, and processes what happened; no lasting injury shown.
 - **Continuity and QC:** Clothing damp only where sprinkler spray reached; no bruises or wounds.
 
-### PANEL 38
+#### PANEL 38
 - **Camera and composition:** Medium shot through glass with Akira foreground outside and entity deeper inside.
 - **Blocking and acting:** Akira looks through the glass; stranger remains visible in the same position, watching him.
 - **Continuity and QC:** Reflections should overlay naturally without hiding the entity entirely. Preserve spatial continuity.
 
-### PANEL 39
+#### PANEL 39
 - **Camera and composition:** Tight close-up on stranger's eyes and upper face; red iris rings steady.
 - **Blocking and acting:** Expression unreadable; eyes remain crimson without glow or beam.
 - **Continuity and QC:** Do not reveal neck mark or ear ornament in this crop; avoid a full creature reveal.
 
-### PANEL 40
+#### PANEL 40
 - **Camera and composition:** Medium shot through glass, stranger framed by shop interior; Akira outside at edge of composition.
 - **Blocking and acting:** Stranger speaks calmly through the glass, no shouting or threatening gesture.
 - **Continuity and QC:** Dialogue exact. Keep the glass as physical separation and maintain eye-line.
 
-### PANEL 41
+#### PANEL 41
 - **Camera and composition:** Reaction close-up on Akira, slightly off-center with storefront reflection.
 - **Blocking and acting:** His expression tightens as he asks who they came for; fear and anger coexist.
 - **Continuity and QC:** Do not turn this into a certainty that the encounter was only a test; keep it as Akira's inference.
 
-### PANEL 42
+#### PANEL 42
 - **Camera and composition:** Wide composition from behind stranger or profile; residential blocks visible beyond arcade exit.
 - **Blocking and acting:** Stranger turns gaze toward distant residential district, not directly pointing or gesturing.
 - **Continuity and QC:** No supernatural beam or tracking effect. Buildings remain generic and unidentifiable.
 
-### PANEL 43
+#### PANEL 43
 - **Camera and composition:** Extreme close-up on one eye with small ordinary environmental reflection.
 - **Blocking and acting:** A faint red reflection crosses the eye as the stranger speaks about moon-blood.
 - **Continuity and QC:** Iris remains deep crimson with subtle rings; no bright laser-like flare.
 
-### PANEL 44
+#### PANEL 44
 - **Camera and composition:** Akira POV toward city rooftops and residential district; avoid a specific building identification.
 - **Blocking and acting:** Akira follows the stranger's gaze toward the general direction of home.
 - **Continuity and QC:** Do not identify exact apartment window or confirm stranger can see Amaya.
 
-### PANEL 45
+#### PANEL 45
 - **Camera and composition:** Medium shot of Akira at street edge; arcade glow behind him.
 - **Blocking and acting:** He begins to move, stops briefly, and thinks of Amaya; he chooses not to pursue the entity.
 - **Continuity and QC:** No sudden power-up, clenched heroic pose, or direct confrontation.
 
-### PANEL 46
+#### PANEL 46
 - **Camera and composition:** Wide vertical street shot with lit pedestrian route and bus stop farther ahead.
 - **Blocking and acting:** Akira walks quickly toward bus stop, staying in lit public space; alarm remains distant behind him.
 - **Continuity and QC:** Wet pavement reflects street lamps naturally; no rain, no additional threat.
 
-### PANEL 47
+#### PANEL 47
 - **Camera and composition:** Close insert of phone and Akira's slightly trembling hand; screen angled away.
 - **Blocking and acting:** He opens call interface to contact Amaya; fingers show small stress tremor.
 - **Continuity and QC:** No readable UI, number, contact name, notification, or message.
 
-### PANEL 48
+#### PANEL 48
 - **Camera and composition:** Split-focus composition: phone in foreground, residential skyline blurred behind.
 - **Blocking and acting:** Call rings; Akira holds phone steady while looking toward home direction.
 - **Continuity and QC:** Keep screen unreadable. Do not establish exact travel time or distance.
 
-### PANEL 49
+#### PANEL 49
 - **Camera and composition:** Tight close-up on Akira listening, phone at ear; street bokeh behind.
 - **Blocking and acting:** No answer yet; he says the scripted line quietly, urgency restrained.
 - **Continuity and QC:** Do not add tears, panic, or injury.
 
-### PANEL 50
+#### PANEL 50
 - **Camera and composition:** Final wide vertical city composition at nightfall; several residential windows, one upper window illuminated.
 - **Blocking and acting:** The stranger's off-panel voice carries over the cut; no figure or source is visible in the final image.
 - **Continuity and QC:** Do not show the stranger at the building, inside the apartment, or entering the residence. Preserve uncertainty.
