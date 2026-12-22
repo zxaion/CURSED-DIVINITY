@@ -791,3 +791,12 @@
 - Added individual English AI character-sheet prompts, visual locks, narrative roles, relationship/function mapping, and continuity safeguards.
 - Preserved the Abyss as a realm with varied communities and actors; the Quiet Country remains independent; Ithrek is one individual entity; Olyss Vey is a field coordinator and not an Inner Choir member.
 - Updated the Master Index and Character Index. Character-sheet artwork, lineart/color QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — SEVEN SAGA character register Batch 05
+- Added `04_CHARACTERS/master_character_register_batch_05.md` for Saga V — The Divine War (Chapters 301–420).
+- Registered eight new identities: Elian Marrow, Saela Vey, Drevak Sol, Aurelian Dast, Nima Korr, Oryn Tal, Ivara Sen, and Minae Park.
+- Added six realm delegates with distinct limited mandates, one local Accord route-seal registrar, and one Human Realm civilian witness.
+- Added individual English AI character-sheet prompts, visual locks, arcs, realm representation map, and continuity safeguards.
+- Preserved the existing six Black Seraphim Inner Choir identities and the five current Shadow Guild Convening Table seat-holders; no faction leaders were renamed or replaced.
+- Updated the Master Index and Character Index. Character-sheet artwork, lineart/color QC, and publisher approval remain pending.
