@@ -315,3 +315,13 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] The kidnappers depart through a prepared spatial threshold. Akira is left holding the pendant as the broken moon briefly brightens.
 - [ ] Next production script: Chapter 020 — Empty Room. Follow the aftermath outline; do not rush into a new action scene. Keep the pendant passive and its incomplete phase-imprint non-readable/non-directional.
 - [ ] Chapter 019 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Chapter 020 production handoff — 2026-12-22
+- [x] Added `09_EPISODES/chapter_020_empty_room.md` as a 50-panel English-master production draft.
+- [x] Kept the chapter focused on the aftermath: Akira returns to the damaged apartment, searches every room, and confronts Amaya's absence.
+- [x] The emergency bag is missing and the pendant cloth remains. Police treat the event as a break-in or suspected abduction; Akira withholds supernatural details.
+- [x] The passive pendant catches only a brief reflected silver glint under moonlight; it gives no image, message, or direction.
+- [x] Ended with the exact unknown-sender message: “If you want your sister alive, stop looking.”
+- [ ] Next production script: Chapter 021 — No Way Back. Follow the investigative outline; Akira's motivation remains personal, and the sender stays unknown.
+- [ ] Chapter 020 artwork, lettering, visual QC, and publisher approval remain pending.
