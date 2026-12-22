@@ -39,6 +39,7 @@
 - [Master Character Register — Batch 03 (8 Lost Kingdom & Lunar Legacy Entries + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_03.md)
 - [Master Character Register — Batch 04 (8 Abyssal Descent Entries + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_04.md)
 - [Master Character Register — Batch 05 (8 Divine War Entries + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_05.md)
+- [Master Character Register — Batch 06 (8 Eternal Moon Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_06.md)
 - [Character Arc Engineering Matrix (Proposed)](04_CHARACTERS/character_arc_engineering_proposed.md)
 - [Akira Kurogane — Main Protagonist](04_CHARACTERS/akira_kurogane.md)
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
