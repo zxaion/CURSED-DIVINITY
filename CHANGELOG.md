@@ -711,3 +711,11 @@
 - The passive pendant catches only a brief reflected silver glint under moonlight; no image, message, or directional signal occurs.
 - Ended with the unknown-sender threat: “If you want your sister alive, stop looking.”
 - Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-22 — Chapter 021 production script
+- Added `09_EPISODES/chapter_021_no_way_back.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Akira traces the threatening message only to a disposable relay/shared public network and questions witnesses near the last known locations.
+- One witness reports a blurred recollection of the attack; its cause remains unknown. A second anonymous message exploits Akira's financial and personal vulnerability without identifying its sender.
+- Akira nearly confronts an innocent passerby, recognizes the mistake, apologizes, and disengages.
+- Akira compares his rough sketch of the Envoy's insignia with the surviving incident record and finds the same incomplete mark through ordinary observation. The pendant remains passive.
+- Preserved Akira's Stage 0 status and injury, Amaya's unknown location/condition, and all sender identities as unresolved. Artwork, lettering, visual QC, and publisher approval remain pending.
