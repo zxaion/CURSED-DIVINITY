@@ -44,6 +44,7 @@ Last updated: 2026-12-23
 - [ ] Reconcile the provisional five-block 001–200 roadmap with the established seven-saga architecture.
 - [ ] Review and approve Saga I detailed outline.
 - [x] Chapter 001 50-panel production script drafted; creator review pending.
+- [x] Chapter 006 — The Invisible World expanded with detailed visual execution locks for all 50 panels; artwork and publisher review remain pending.
 - [x] Primary visual validation standard recorded for Akira, Amaya, and Kurogane Residence.
 - [ ] Complete room-by-room environment reference sheets and separate English/Indonesian lettering standards.
 
