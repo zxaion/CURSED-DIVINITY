@@ -366,3 +366,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Soren's instrument reads Akira's energy as both absent and impossibly deep. The reading remains unexplained and is not a diagnosis.
 - [ ] Next production script: Chapter 025 — The Unclassified Boy. Follow the outline: secure assessment room, failed basic Eidolon test, momentary field absence, controlled sample disruption, brief headache/time loss, disagreement over classification, and final warning **UNREGISTERED ANOMALY — NULL SIGNATURE**. Do not grant Akira a usable power.
 - [ ] Chapter 024 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Saga I character design production handoff
+- [x] Create and index the authoritative five-character visual dossier: `04_CHARACTERS/saga_i_mystery_and_antagonist_visual_dossiers.md`.
+- [x] Lock each character's signature silhouette, palette, face/hair/eye anchors, costume, and distinguishing accessories under delegated creative authority.
+- [x] Preserve the separation between Japanese anime character sheets and Korean manhwa WEBTOON panels.
+- [ ] Generate lineart-first character sheets, then matching full-color sheets, for all five designs.
+- [ ] Run visual QC for face consistency, turnaround accuracy, costume continuity, hands, fingers, and accessory placement.
+- [ ] Update Chapter 004, 008, 009, 015, and relevant creature panels with sheet references only where doing so does not reveal identities earlier than scripted.
