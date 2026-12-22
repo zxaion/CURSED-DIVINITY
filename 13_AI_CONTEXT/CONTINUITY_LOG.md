@@ -668,3 +668,12 @@
 - The Envoy briefly shows a physical carried record depicting a pale moon above an unfamiliar ancient landscape; this is not a pendant projection or memory playback.
 - The barrier begins destabilizing under pressure from an unidentified outside force. The Envoy identifies his order as coming from “the Fallen Seraph” and names Astaroth at the cliffhanger.
 - Preserved Akira's Stage 0 status and injury, Amaya's exhaustion, and the passive Moonveil Pendant. Artwork and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 017 — The Last Dinner
+- Added `09_EPISODES/chapter_017_the_last_dinner.md` as a 50-panel English-master production draft.
+- Akira and Amaya take refuge at a familiar late-night diner during a temporary lull; the barrier and extraction threat are not resolved.
+- Their conversation returns to food, money, unfinished responsibilities, and future plans. Akira jokes about Amaya's overprotectiveness; she asks what he would do if she were not around. He answers flippantly, then admits he has never seriously considered it.
+- They split the final piece of food. Amaya gives Akira a plain spare apartment key and asks him to keep it.
+- After Akira falls asleep, Amaya sends an encrypted message to an unknown contact: “If they come tonight, keep him out of this.” The recipient and affiliation remain unknown.
+- Preserved Akira's Stage 0 status and injury, Amaya's exhaustion, and the passive Moonveil Pendant. Artwork and publisher approval remain pending.
