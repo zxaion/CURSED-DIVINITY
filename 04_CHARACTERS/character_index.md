@@ -55,3 +55,15 @@ See [Master Character Register — Batch 02](master_character_register_batch_02.
 - **King Avarren** — historical king encountered through a biased memory-record in the Soul Archive; not established as a surviving soul.
 
 See [Master Character Register — Batch 03](master_character_register_batch_03.md) for full visual locks, narrative functions, individual AI character-sheet prompts, and continuity safeguards.
+
+## Abyssal Descent cast — Batch 04
+- **Liora Venn** — boundary guide and outer-settlement path assessor; first contact in the Abyss who insists that passage is earned through verified evidence and responsible conduct.
+- **Bram Orrel** — senior boundary-marker custodian and maintenance coordinator; represents the practical labor and local responsibility behind the Quiet Country's protective network.
+- **Ysolde Marr** — living witness and record-mender whose testimony cannot be replaced by a memory echo; her consent governs what evidence may leave the Quiet Country.
+- **Caedran Voss** — independent broker selling copied memory impressions as testimony; no confirmed Shadow Guild or Black Seraphim membership.
+- **Ithrek** — one individual cursed entity exploiting narrow mismatches in identity references; not a species or an unrestricted identity-erasure threat.
+- **Nemea Rusk** — Cinder Station archive conservator who verifies provenance marks and split custody paths without being able to restore missing testimony.
+- **Olyss Vey** — Black Seraphim retrieval-unit coordinator with a limited archive-recovery mandate; not an Inner Choir member.
+- **Maera Seln** — independent route-anchor custodian whose conditions shape the party's return plan.
+
+See [Master Character Register — Batch 04](master_character_register_batch_04.md) for full visual locks, narrative functions, individual English AI character-sheet prompts, relationship mapping, and continuity safeguards. These are written designs; generated artwork and publisher visual QC remain pending.
