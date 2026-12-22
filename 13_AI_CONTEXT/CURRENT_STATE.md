@@ -786,3 +786,11 @@ Last updated: 2026-12-23
 - [x] Added lineart-first / matching full-color workflow and visual QC controls.
 - [ ] Chapter 003 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next planned script revision: Chapter 004 — The Unusual Visitor (verify current title and outline before editing).
+
+## 2026-12-23 — Chapter 004 detailed production revision
+- [x] Revised `09_EPISODES/chapter_004_the_unusual_visitor.md` with a detailed visual execution pass for Panels 01–50.
+- [x] Added panel-specific camera/staging, character acting, apartment geography, prop handling, hand anatomy, and visual evidence boundaries.
+- [x] Preserved the visitor's anonymity, the unexplained “Miss Amahara” address, the non-identifying camera gap, and the passive pendant.
+- [x] Added global identity locks, prop ledger, lineart-first/matching-color workflow, and chapter acceptance gate.
+- [ ] Chapter 004 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next planned script revision: Chapter 005 — A Strange Incident; inspect its current script and the exact Saga I outline beats before editing.
