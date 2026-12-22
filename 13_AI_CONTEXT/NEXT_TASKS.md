@@ -295,3 +295,13 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Ended with Amaya's exact encrypted message to an unknown contact: “If they come tonight, keep him out of this.” Recipient and affiliation remain unknown.
 - [ ] Next production script: Chapter 018 — Fallen Light. Follow the hidden-chamber/Astaroth outline, keep the presence unseen, and preserve the question about the pendant and the boy's unclassified status.
 - [ ] Chapter 017 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Chapter 018 production handoff — 2026-12-22
+- [x] Added `09_EPISODES/chapter_018_fallen_light.md` as a 50-panel English-master production draft.
+- [x] Introduced the hidden Black Seraphim chamber, damaged celestial emblem, dark pool, and Astaroth's unseen light-distortion presence.
+- [x] Established internal tension over civilian involvement without expanding the faction hierarchy.
+- [x] Confirmed the pendant has not responded; Akira is reported unclassified and apparently powerless, with no awakening confirmed.
+- [x] Astaroth orders extraction and warns that the boy must not be killed without cause; ends with the exact line: “Bring me the moon. Let the boy choose what he becomes.”
+- [ ] Next production script: Chapter 019 — The Abduction. Follow the coordinated breach and Amaya's deliberate sacrifice; preserve Akira's Stage 0 status and the existing pendant clue.
+- [ ] Chapter 018 artwork, lettering, visual QC, and publisher approval remain pending.
