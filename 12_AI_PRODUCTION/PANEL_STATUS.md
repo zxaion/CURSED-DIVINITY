@@ -12,6 +12,6 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 | 04 | Complete | Pending/unknown | Pending/unknown | Completion recorded from creator's confirmation |
 | 05 | Complete | Pending/unknown | Pending/unknown | Completion recorded from creator's confirmation |
 | 06 | Complete | Pending/unknown | Pending/unknown | Completion recorded from creator's confirmation |
-| 07 | Not yet marked complete | — | — | Next panel in production |
+| 07 | Line art generated — awaiting creator review | Version 1 generated; not yet approved | Not started; requires line-art approval | Created following Chapter 001 script Panel 07 direction |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
