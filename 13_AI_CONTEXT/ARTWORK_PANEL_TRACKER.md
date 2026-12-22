@@ -24,3 +24,12 @@ Purpose: Track generated artwork separately from episode-script status. A panel 
 
 ## Workflow rule
 For every subsequent panel, update this tracker after generating version 1. Mark approval only after explicit creator approval. Generate version 2 only after approval of the matching line art, then update color status. Never mark a panel complete in GitHub based only on a draft prompt or script.
+
+
+## Chapter 015 — The Man in Black
+
+| Panel | Version 1: Line art | Creator approval | Version 2: Full color | Creator approval | Notes |
+|---:|---|---|---|---|---|
+| 15 | Complete (generated in chat) | Approved by creator | Complete (generated in chat) | Pending | Envoy close-up; deliberate micro-pause; dark formal clothing without insignia or supernatural traits. Dialogue remains separate from artwork. Full-color image has been generated but its binary is not yet committed to GitHub. |
+
+**Tracker note (2026-12-22):** Chapter 015 Panel 15 line art was explicitly approved by the creator before the full-color version was generated. Full-color approval remains pending.
