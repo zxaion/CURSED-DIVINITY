@@ -746,3 +746,10 @@
 - Akira rejects easy reassurance and confronts the difference between courage and capability.
 - During initial treatment, Soren's instrument reads Akira's energy as both absent and impossibly deep. The result remains unexplained and is not a diagnosis.
 - Akira remains Stage 0; Amaya remains missing; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Saga I mystery and antagonist visual identity lock
+- Added the authoritative visual dossier `04_CHARACTERS/saga_i_mystery_and_antagonist_visual_dossiers.md` and linked it from `MASTER_INDEX.md`.
+- Locked five distinct production designs under delegated creative authority: The Man in Black / The Envoy (The Silent Executor), The Red-Eyed Stranger (The Crimson Observer), The Rooftop Watcher (The Veiled Witness), The Unidentified Visitor (The Ivory Gentleman), and Cursed Entity / The Hollow Wraith.
+- Character sheets use Japanese anime character-design style; finished comic panels continue to use Korean manhwa rendering. Each design follows lineart-first then matching full-color workflow, with identity and anatomy QC.
+- The Rooftop Watcher's female-presenting design is an internal production choice only; early reader-facing identity/gender remains concealed. The Chapter 004 visitor's “Miss Amahara” address remains unexplained. The Red-Eyed Stranger's species/faction remain OPEN. No watcher/visitor/Envoy connections are inferred. The Hollow Wraith is one creature design, not a universal cursed-entity template; its chest core is not established as a weakness or power source.
