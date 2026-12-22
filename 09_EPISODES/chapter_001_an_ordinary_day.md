@@ -1,438 +1,635 @@
 # CHAPTER 001 — AN ORDINARY DAY
-## Complete Vertical WEBTOON Production Script
+## Complete Vertical WEBTOON Production Script — Detailed Panel Blueprint
 
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 001  
-**Script status:** DRAFT — assistant-authored production revision under delegated creative authority; pending publisher sign-off and artwork QC  
+**Script status:** DETAILED PRODUCTION DRAFT — pending owner visual QC and publisher approval  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
-**Target:** 50 panels · vertical scrolling · premium anime-stylized WEBTOON illustration  
-**Dialogue and on-art text:** English only (Indonesian localization deferred)  
-**Genre and tone:** Contemporary slice-of-life, sibling comedy, restrained supernatural mystery
+**Target:** 50 panels · vertical-scroll WEBTOON · mobile-first  
+**Language:** English master; Indonesian localization is a separate pass  
+**Genre / tone:** Contemporary slice-of-life, sibling comedy, restrained supernatural mystery
 
 ---
 
-## 1. Chapter intent
+## 1. Chapter intent and dramatic progression
 
-Introduce Akira Kurogane and Amaya Kurogane through a believable ordinary morning and evening. Establish Akira's dry humor, intelligence, observational habits, reluctance to do chores, and understated care. Establish Amaya as warm, perceptive, practical, and firm. Let one unexplained watcher and one brief silver glint suggest that their ordinary life is being observed.
+Introduce Akira and Amaya through a complete ordinary day. The first half establishes the siblings' practical domestic rhythm and Akira's habit of using intelligence to avoid effort. The middle section shows that his detached appearance hides sharp observation and a reflex to notice when something is wrong. A distant, unidentified watcher introduces unease without confirming a supernatural cause. The evening conversation reveals that Amaya is worried but unwilling to explain why. The final image introduces the old pendant as a mystery object, not as an activated magical device.
 
-**Reader takeaway:** These siblings have a lived-in bond. Something is quietly approaching, but neither the reader nor Akira has enough information to understand it.
+**Emotional progression:** ordinary calm → sibling comedy → subtle unease → everyday competence → quiet concern → restrained mystery.
 
-## 2. Continuity locks
+**Reader takeaway:** Akira and Amaya have a specific, believable sibling bond. The threat is real enough to disturb Amaya, but the reader does not yet know what it is.
 
-- Akira is 17; Amaya is his older sister, 21 (Amaya's exact age remains a working profile).
-- Akira's primary outfit: approved Standard Casual — black-white-blue hooded jacket, plain white shirt, dark trousers, blue accent/strap, black-white-blue sneakers. Use the supplied approved character sheets as identity references.
-- Akira: medium-length layered messy black hair, irregular fringe, deep-black eyes, refined young face, tall lean-athletic proportions. Keep the same face and silhouette in every panel.
-- Amaya: use the owner-approved 2026-12-19 character reference as the identity authority. Preserve her long, voluminous, flowing silver-lavender layered hair; luminous lavender-purple eyes; elegant mature-young facial design; and dark-violet star-shaped dangling earrings with metallic details. Her default everyday outfit is Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots, and signature violet star earrings. Preserve these details whenever visible; do not treat the reference smile as her permanent expression.
-- No Origin transformation, no visible combat, no explained NULL GENESIS, no explicit supernatural attack.
-- The watcher is unnamed and visually indistinct. Do not reveal identity, faction, motive, or supernatural nature.
-- The pendant is an old family object later catalogued by investigators as the Moonveil Pendant. Amaya has already placed an incomplete lunar phase-imprint inside it before the chapter begins. The reader must not learn this function in Chapter 001; the final silver glint remains a passive, restrained visual response with no readable symbols, memory playback, or exposition.
-- Do not establish the parents' fate or invent a definitive childhood tragedy.
-- The ordinary home and city should feel contemporary, modest, and inhabited.
+## 2. Canon and continuity locks
 
-## 3. Visual production language
+### Akira Kurogane — identity lock
+- Age 17. Same approved identity reference in every appearance.
+- Medium-length, heavily layered, naturally messy deep-black hair. Uneven separated strands; irregular fringe partially crossing the forehead. Do not change length, silhouette, parting, or color between panels.
+- Deep-black eyes. Preserve visible iris structure and small highlights so expressions remain readable; do not turn the eyes into featureless black voids.
+- Refined youthful face, defined but not exaggerated jawline, straight nose, balanced cheekbones. Tall, lean-athletic, long-limbed silhouette; do not make him bulky or childlike.
+- Baseline expression: relaxed, observant, slightly tired, subtly sarcastic. He is not emotionless; use small changes in eyelids, brows, mouth corners, and gaze.
+- Chapter 001 wardrobe: approved Standard Casual — black-white-blue hooded jacket, plain white T-shirt, dark trousers, blue accent/strap, black-white-blue sneakers. Keep the exact same outfit during the morning exit, street sequence, daytime routine, and evening return. The jacket may be removed only if the panel explicitly shows it being removed; this script does not require that.
+- Bedroom wake-up sequence may show him in a plain sleep shirt only while under the blanket / before dressing. Once he enters the kitchen dressed, retain the Standard Casual outfit for the rest of the chapter.
+- No weapon, armor, combat stance, aura, transformation, supernatural ability, or implied combat skill.
 
-- Canvas: vertical scroll, mobile-first. Vary panel heights; use narrow atmospheric panels between larger emotional beats.
-- Style: premium anime-stylized illustration with clean intentional linework, expressive anime character design, painterly detailed environments, cinematic scene-appropriate lighting, and readable facial acting. Follow the comic-wide visual bible; avoid photorealism and live-action/CGI rendering.
-- Palette: natural morning neutrals, cool city blues, warm breakfast amber, then quiet evening blue-grey. Silver glint is the only unusual visual accent.
-- Camera: deliberate changes between establishing wides, medium two-shots, close-ups, inserts, and a few narrow vertical panels to control scroll rhythm.
-- Lettering: keep dialogue concise. Leave clean negative space for speech balloons; do not bake text into generated art.
-- Image prompts below are panel-art directions. Add the approved character reference images as image references in the generation workflow. Generate art without text, speech balloons, captions, logos, or watermarks.
+### Amaya Kurogane — identity lock
+- Age 21 (working profile; do not place age text in artwork).
+- Use the owner-approved Amaya reference as the identity authority.
+- Long, voluminous, flowing silver-lavender layered hair; softly curved strands and loose face-framing bangs. Cool violet-grey shadows with pale silver highlights. Keep hair length and overall silhouette stable.
+- Luminous lavender-purple eyes with clear iris detail.
+- Elegant mature-young facial design. Her expression changes naturally; do not keep the reference smile in every panel.
+- Signature dark-violet star-shaped dangling earrings with small metallic details. Keep both earrings consistent when the angle allows them to be seen; do not duplicate or redesign them.
+- Everyday outfit: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots, signature violet star earrings. Do not switch to the alternate black high-collar reference outfit in this domestic chapter.
+- Her body language is composed, practical, and economical. Warmth is usually conveyed through eye contact, small gestures, and practical care rather than exaggerated smiles.
 
-## 4. Character prompt anchors
+### Apartment / environment lock
+- Modest contemporary apartment, not a mansion, luxury penthouse, or large family estate.
+- Working layout: compact kitchen and dining area, combined living room, short connecting corridor, Akira's bedroom, Amaya's bedroom, one bathroom, and a simple entrance door. Do not reveal an unapproved floor plan beyond what each camera angle needs.
+- Akira's bedroom: practical, slightly untidy, modest bed, bedside table, smartphone alarm, one pen, curtains and window. Keep furniture positions consistent between Panels 03–11.
+- Kitchen: compact counters, small dining table, simple chairs, ordinary ceiling fixture, practical storage. The flickering ceiling light is above the kitchen work area and remains the same fixture.
+- Entrance: plain apartment door, short hallway, simple keyring, no luxury finishes.
+- Exact city, district, building address, floor, and window orientation remain unspecified. Use a contemporary Southeast Asian urban atmosphere without recognizable signage or a specific landmark.
+- The apartment must feel occupied and maintained, not dirty or abandoned.
 
-**AKIRA ANCHOR:** Original 17-year-old young man; same identity as approved SEVEN SAGA reference sheet; medium-length layered messy deep-black hair with irregular fringe; deep-black eyes; refined handsome youthful face; tall lean-athletic proportions; Standard Casual outfit: black-white-blue hooded jacket over plain white T-shirt, dark casual trousers, blue accent/strap, black-white-blue sneakers. Calm observant gaze, understated expressions. Never change face, hair, eye color, proportions, or outfit within this chapter.
+### Mystery locks
+- The watcher is an anonymous distant figure. No readable face, insignia, weapon, supernatural aura, species clue, faction clue, or confirmed motive.
+- The pendant is an old family object wrapped in dark cloth. In Chapter 001 it gives only one brief, cold silver reflection/glint in the final panel. No glow, floating, activation, symbols, writing, projection, voice, memory, map, locator signal, or explanation.
+- Do not reveal the parents' fate, family tragedy, or definitive origin of the pendant.
+- Do not show Amaya using lunar abilities or any visible power.
+- Do not confirm that the watcher is supernatural. The visual should support suspicion, not answer it.
 
-**AMAYA ANCHOR:** Original 21-year-old older sister; match the owner-approved Amaya reference exactly: long, voluminous silver-lavender layered hair, luminous lavender-purple eyes, elegant mature-young facial identity, and dark-violet star-shaped dangling earrings with metallic details. Everyday outfit: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots. Preserve face, hair silhouette/color, eye color, proportions, earrings, and outfit throughout the chapter. Her expression is scene-dependent; do not keep a fixed smile. No fantasy costume elements.
+## 3. Global art direction and generation protocol
 
-**GENERAL NEGATIVE:** no anime-to-live-action shift, no photorealistic live-action, no 3D game render, no chibi, no exaggerated comedy distortion, no extra fingers, no malformed hands, no duplicate people, no inconsistent face, no outfit changes, no text, no watermark, no logo, no speech balloons.
+**Approved comic style:** premium anime-film illustration with clearly stylized anime character faces, expressive eyes, clean intentional linework, painterly high-detail environments, rich but controlled color, layered atmospheric depth, coherent perspective, and scene-motivated cinematic lighting. The user-approved lineart-first / hand-painted high-range anime coloring workflow governs production.
+
+**Two-pass panel workflow:**
+1. Generate the black-and-white lineart panel first. Use clear line-weight hierarchy, stable anatomy, clean silhouettes, readable facial features, and no screentone clutter that obscures details.
+2. Generate the matching full-color panel using the lineart image as the composition reference. Do not change camera, crop, pose, expression, prop placement, perspective, or background geometry between passes. Color should look hand-painted, with controlled gradients, painterly light and shadow, and refined anime background rendering.
+3. Lettering is added separately in Clip Studio Paint. Never bake dialogue, narration, SFX, labels, logos, or watermarks into generated artwork.
+
+**Panel aspect ratio:** choose per composition, not by a fixed 9:16 rule. Use tall panels for vertical reveals and environmental rhythm; use wider landscape-feeling frames for two-shots, room geography, and street observation. Keep the important subject inside a safe crop so the panel can be placed in a vertical webtoon page without losing hands, hair, feet, or key props.
+
+**Color progression:** pale morning blue and neutral concrete → warm breakfast amber and cream → clean daylight with restrained urban colors → blue-grey evening with warm interior practical lights. Silver appears only as the final restrained reflection.
+
+**Global negative prompt:** photorealism, live-action, realistic cosplay, 3D game render, plastic skin, hyperreal pores, chibi, exaggerated comedy distortion, inconsistent face, altered hair silhouette, changed eye color, outfit drift, incorrect body proportions, malformed hands, extra or missing fingers, fused fingers, duplicated limbs, warped wrists, broken perspective, duplicated props, floating objects, random jewelry, random symbols, readable generated text, speech balloons, captions, logos, watermarks, excessive bloom, oversharpening, noisy textures, unrequested magic effects.
+
+**Reference input requirement:** attach the approved Akira and Amaya identity sheets to every generation containing them. Attach the approved apartment / Panel 02 facade reference whenever the exterior building appears. Text descriptions do not replace those visual references.
+
+## 4. Character performance guide
+
+| Character | Neutral | Comedy | Concern |
+|---|---|---|---|
+| Akira | relaxed eyelids, level gaze, mouth at rest | one brow slightly raised, tiny side glance, restrained mouth corner | eyes sharpen first, chin still, mouth closes, gaze holds longer |
+| Amaya | composed eyes, relaxed mouth, upright posture | small knowing smile, slight head tilt, patient brow | smile fades, eyes stay on Akira, shoulders remain composed but still |
+
+**Hand / anatomy rule:** whenever a hand is visible, specify which hand, what it touches, finger orientation, and whether the full hand is in frame. Keep five distinct fingers per visible hand, natural thumb placement, plausible wrist alignment, and no unnecessary hand gestures.
+
+**Screen direction rule:** establish the apartment entrance and corridor consistently. Avoid reversing left/right positions in consecutive shots unless a deliberate reverse angle is stated. When Akira and Amaya face each other across the breakfast/dinner table, keep their screen positions stable within each sequence.
 
 ---
 
-# 5. PANEL-BY-PANEL SCRIPT
+# 5. PANEL-BY-PANEL PRODUCTION BLUEPRINT
 
-**Global panel-art instruction:** Every panel prompt in this chapter must use the comic-wide premium anime-stylized illustration direction: expressive anime character design, clean intentional linework, painterly environmental detail, coherent perspective, and cinematic but scene-appropriate lighting. Use the approved character references for identity. Do not introduce photorealistic textures, live-action/CGI rendering, or visual details that are not supported by the script. Keep all generated artwork free of lettering, logos, and watermarks.
+## Sequence A — Morning city and Akira's alarm (Panels 01–08)
 
-## Sequence A — Morning / Opening hook (Panels 01–08)
+### PANEL 01 — The city wakes
+- **Panel shape / crop:** Tall establishing panel, approximately 2:3. Keep the skyline and street readable in one downward visual flow.
+- **Camera:** High wide view from an elevated building corner, angled down toward a modest apartment-lined street. Strong depth perspective; no extreme fisheye.
+- **Composition:** Upper third: pale morning sky and rooflines. Middle: apartment facades and utility lines. Lower third: a bus entering the street and a few commuters. Leave a clean patch of sky or pale wall for narration placement.
+- **Environment:** Contemporary Southeast Asian urban neighborhood, modest mid-rise apartments, small street-level shops with unreadable signage, ordinary sidewalks, overhead cables, a few roadside trees. No identifiable real city landmark.
+- **Action / motion:** Bus moves slowly from left to right. Pedestrians cross naturally; no one looks toward camera.
+- **Characters / expression:** No featured character. Pedestrians are background silhouettes with simple non-detailed faces.
+- **Lighting / palette:** Early morning, soft pale-gold sunlight from upper left, cool blue shadows, restrained warm highlights on windows.
+- **Text / SFX:** Narration: “Another ordinary morning.” SFX: distant traffic and birds, added in lettering.
+- **Image prompt:** Premium anime-film WEBTOON establishing illustration, high wide elevated view down a modest contemporary Southeast Asian urban street at early morning, mid-rise apartment blocks, ordinary sidewalks, overhead utility cables, a few pedestrians and one city bus moving left to right, pale blue sky, soft pale-gold sunlight, layered painterly background depth, clean intentional linework, carefully composed architecture, no recognizable landmarks, no legible signage, no text, no watermark.
 
-### PANEL 01
-- **Shot / camera:** Very tall establishing shot; high wide view looking down a contemporary city street at early morning.
-- **Visual action:** Apartment blocks rise behind a street beginning to wake. A bus moves through the lower frame; a few pedestrians cross under soft morning light.
-- **Text:** Narration (EN): “Another ordinary morning.”  
-- **SFX:** Distant traffic, birds.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration vertical establishing illustration of a contemporary Indonesian-inspired urban neighborhood at early morning, modest apartment buildings, quiet street, first commuters and a passing bus, pale blue sky, soft natural sunlight, cinematic atmospheric depth, believable illustrated everyday atmosphere, no recognizable real-world signage, no text.
+### PANEL 02 — One window
+- **Panel shape / crop:** Tall narrow exterior panel, approximately 1:2.5. This is a downward visual bridge from Panel 01.
+- **Camera:** Medium-wide exterior view, slightly elevated, looking toward the same apartment facade from across the street.
+- **Composition:** Repeat the same building language and color palette from Panel 01. The camera visually descends toward one dark window in the upper-middle area; neighboring windows catch sunlight. Do not invent a distinctive balcony or building sign.
+- **Environment continuity:** Same modest apartment building, same morning direction of light. Keep facade geometry simple and repeatable for future panels.
+- **Action:** No person visible at the window. Curtains remain closed. The window is simply darker than its neighbors.
+- **Mood:** Ordinary but slightly isolated. Do not make the window look haunted.
+- **Lighting:** Sunlight grazes the facade; the selected window remains in natural shade.
+- **Text / SFX:** None. Distant city ambience fades slightly.
+- **Image prompt:** Premium anime-film WEBTOON illustration, tall narrow exterior view of the same modest contemporary apartment building from across the street, camera composition guiding the eye down toward one dark closed apartment window among neighboring sunlit windows, consistent facade geometry, pale morning daylight, restrained blue and warm concrete palette, painterly anime background, no supernatural symbols, no text, no watermark.
 
-### PANEL 02
-- **Shot / camera:** Vertical downward drift toward one apartment window; medium-wide exterior.
-- **Visual action:** One window is still dark while neighboring windows catch the sunlight.
+### PANEL 03 — Alarm ignored
+- **Panel shape / crop:** Medium-wide horizontal-feeling interior panel, approximately 16:10.
+- **Camera:** Eye-level view from the bedroom doorway, lens feel equivalent to a natural 35mm illustration perspective. Camera faces the bed at a slight diagonal.
+- **Composition:** Bed occupies center-left. Bedside table and smartphone sit on the near side of the bed. Window and curtains are in the background on the same wall established for this room. Leave negative space above the bed for later lettering if needed.
+- **Akira pose:** He lies diagonally across the bed, head on pillow near the headboard, one knee slightly bent beneath the blanket. One arm rests outside the blanket. His face is turned partly toward the bedside table but eyes remain shut.
+- **Clothing / hair:** Plain dark sleep T-shirt, no jacket. Messy deep-black hair flattened slightly on one side from sleep; keep the same face and hair color.
+- **Expression:** Fully asleep; relaxed brows, closed mouth, no smile.
+- **Props:** Smartphone on bedside table vibrates with a simple alarm glow; one pen lies beside it. No readable phone text.
+- **Lighting:** Cool, low morning light through curtains; room still mostly dim.
+- **Text / SFX:** SFX: “BEEP. BEEP. BEEP.” Add separately.
+- **Image prompt:** Premium anime-stylized WEBTOON interior, modest slightly untidy bedroom viewed from doorway at eye level, Akira Kurogane matching the approved reference asleep diagonally across a simple bed in a plain dark sleep T-shirt, one knee slightly bent under a rumpled blanket, one arm resting outside it, smartphone vibrating on bedside table beside a pen, cool dim early-morning window light, consistent natural anatomy, no text.
+
+### PANEL 04 — The missed reach
+- **Panel shape / crop:** Tight close-up, approximately 4:3.
+- **Camera:** Low bedside-table angle, close to the tabletop, looking diagonally toward the phone.
+- **Composition:** Akira's right hand enters from the lower-left edge, palm down and fingers loosely spread. Smartphone is at upper-right, just beyond his fingertips. Pen is near the table edge, beginning to roll.
+- **Action:** His hand reaches without looking, misses the phone by a small visible gap, and brushes the pen. The pen tips off the table. This is a single readable instant, not a motion collage.
+- **Anatomy:** Show one complete right hand with five distinct fingers and correctly placed thumb; relaxed sleepy reach, natural wrist line. Do not crop the thumb awkwardly.
+- **Character visibility:** Only forearm and a small edge of dark sleep-shirt sleeve; no face.
+- **Lighting:** Cool window fill with soft bedside shadow.
+- **Text / SFX:** Akira: “...Three more minutes.” SFX: “TIK—CLATTER.”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up from low bedside-table level, Akira's right hand sleepily reaching from lower left toward a smartphone at upper right but missing it by a small gap, fingertips brushing a pen that tips off the table, full natural five-finger hand anatomy and visible thumb, dark sleep-shirt sleeve, soft cool morning shadows, no text.
+
+### PANEL 05 — Alarm silenced
+- **Panel shape / crop:** Small insert panel, approximately 1:1.
+- **Camera:** Slight top-down close-up focused on phone and fingertips.
+- **Composition:** Smartphone centered. Akira's right index finger presses the alarm-dismiss area; other fingers curl naturally above the phone edge. Keep the screen simple, abstract, and unreadable.
+- **Action:** The alarm stops. No exaggerated impact.
+- **Props continuity:** Same phone, same bedside table, same pen now absent from tabletop because it fell in Panel 04.
+- **Anatomy:** Five fingers if fully visible; if only index finger and thumb are shown, keep both anatomically correct and do not imply extra digits.
+- **Lighting:** Soft pale reflection on glass; no bright UI glow.
+- **Text / SFX:** SFX: “BEEP—click.”
+- **Image prompt:** Premium anime-stylized WEBTOON insert, slight top-down close-up of the same smartphone on the same bedside table as Akira's right index finger taps the alarm-dismiss area, other fingers curled naturally, screen interface abstract and unreadable, pen no longer on table, soft cool morning light, clean hand anatomy, no text.
+
+### PANEL 06 — Blanket strategy
+- **Panel shape / crop:** Medium panel, approximately 5:4.
+- **Camera:** View from the foot of the bed, slightly above mattress height.
+- **Composition:** Bed fills most of frame. Akira is now almost entirely covered by the blanket, forming a low mound near the center. Only the top of his messy black hair and a small section of pillow are visible.
+- **Action:** He pulls the blanket over his head in an attempt to return to sleep. One hand may be visible gripping the blanket edge; specify left hand and show five fingers if visible.
+- **Expression:** Face hidden; humor comes from the deliberate blanket retreat.
+- **Environment continuity:** Same bed, pillow, bedside table, curtain position.
+- **Lighting:** Morning light remains weak and cool.
+- **Text / SFX:** SFX: “FWUMP.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium bedroom view from foot of bed, Akira hiding almost completely beneath the same rumpled blanket, only messy deep-black hair visible above pillow, one hand gripping blanket edge naturally, modest bedroom unchanged, pale cool morning light, quiet dry comedy, no text.
+
+### PANEL 07 — Amaya at the doorway
+- **Panel shape / crop:** Medium vertical panel, approximately 3:4.
+- **Camera:** From inside the bedroom, looking toward the open doorway at slightly low eye level.
+- **Composition:** Amaya stands in the doorway on the right third; the blanket-covered bed occupies the lower-left foreground. The hallway behind her is short and modest, not a long corridor.
+- **Amaya pose:** Weight balanced evenly, shoulders relaxed, arms loosely folded at mid-torso. Her right hand rests over her left forearm; no clenched fists. Head tilted only slightly toward the bed.
+- **Appearance:** Approved silver-lavender hair falls over both shoulders and down her back; violet star earrings visible. Everyday outfit: black high-neck top, lavender cardigan, charcoal pleated skirt, black tights.
+- **Expression / gaze:** Patient, firm, mildly amused eyes directed at the blanket mound; lips neutral with a tiny restrained smile.
+- **Lighting:** Warm hallway light behind her creates a soft rim on hair; bedroom remains cooler.
+- **Text:** Amaya: “Akira. You have three minutes.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium vertical shot from inside a modest bedroom toward its open doorway, Amaya Kurogane matching approved identity reference standing on the right third with arms loosely folded, long voluminous silver-lavender hair, lavender-purple eyes, violet star earrings, black high-neck top and soft lavender cardigan, calm firm expression looking at blanket-covered bed in lower-left foreground, warm hallway rim light against cool bedroom shadows, no text.
+
+### PANEL 08 — One eye open
+- **Panel shape / crop:** Tight face close-up, approximately 5:4.
+- **Camera:** Slightly above pillow level, three-quarter front angle.
+- **Composition:** Akira's face fills frame, framed by blanket and pillow. One deep-black eye is half-open; the other remains hidden by hair and blanket edge.
+- **Pose:** Head barely lifted from pillow. Chin remains low; no full sit-up yet.
+- **Expression:** Sleepy deadpan. Upper eyelid heavy, eyebrow almost flat, mouth relaxed. The sarcasm is in the timing, not a grin.
+- **Hair / eyes:** Same messy black fringe, no color shift. Deep-black iris retains subtle reflected window light.
+- **Lighting:** Soft cool morning light across one cheek; no dramatic shadow.
+- **Text:** Akira: “Until what?”
+- **Image prompt:** Premium anime-stylized WEBTOON tight close-up of Akira Kurogane emerging only slightly from under a blanket, head still on pillow, one deep-black eye half-open beneath irregular messy black fringe, sleepy deadpan expression with relaxed mouth and heavy eyelid, soft cool morning light, stable youthful face identity, no text.
+
+## Sequence B — Curtains, chores, and kitchen light (Panels 09–18)
+
+### PANEL 09 — The curtain cord
+- **Panel shape / crop:** Narrow vertical detail panel, approximately 1:3.
+- **Camera:** Side view from hallway, focused on Amaya's upper body and the curtain cord near the bedroom window.
+- **Composition:** Amaya's hand and curtain cord are the visual focal point. Part of her lavender cardigan sleeve and silver-lavender hair establish identity; do not show a disembodied hand.
+- **Pose:** Amaya turns her torso slightly toward the window and extends her left hand upward to grasp the cord. Elbow relaxed, wrist aligned, fingers naturally closed around cord.
+- **Expression / gaze:** Only partial profile; eyes focused on the cord, expression composed.
+- **Environment:** Same bedroom window and curtains as Panels 03 and 10.
+- **Text:** Amaya: “Until I open these.”
+- **Image prompt:** Premium anime-stylized WEBTOON narrow vertical side view of Amaya Kurogane beside the same bedroom window, silver-lavender hair and lavender cardigan visible, left arm reaching up to grasp a simple curtain cord with natural hand anatomy, focused calm profile, cool morning light behind the curtain, no text.
+
+### PANEL 10 — Morning floods the room
+- **Panel shape / crop:** Tall dramatic panel, approximately 2:3.
+- **Camera:** Medium-wide from inside bedroom, positioned near the bed and aimed toward the window.
+- **Composition:** Amaya is at the window on the left side, pulling the curtain open. A broad shaft of sunlight travels diagonally toward Akira's bed in the lower-right foreground. Keep window geometry simple and consistent.
+- **Action:** Curtain fabric moves outward; dust motes catch the light. Akira remains under the blanket in the bed.
+- **Amaya pose:** Left hand holds the curtain edge; right hand steadies the other side. Natural shoulders and arms, no theatrical pose.
+- **Lighting:** Bright warm morning beam with soft volumetric dust, not magical rays. Room gains warm highlights while corners remain cool.
+- **Text / SFX:** SFX: “SHHK.”
+- **Image prompt:** Premium anime-stylized WEBTOON tall interior panel, Amaya Kurogane at the same bedroom window pulling the curtains wide open, both hands naturally holding fabric, long silver-lavender hair rim-lit by strong warm morning sunlight, bright diagonal light spilling toward Akira's blanket-covered bed in lower right, dust motes in ordinary sunlight, cinematic painterly anime background, no magical effects, no text.
+
+### PANEL 11 — Pillow shield
+- **Panel shape / crop:** Close-up, approximately 4:3.
+- **Camera:** Slight overhead angle from the side of the bed.
+- **Composition:** Akira's upper torso and head. Pillow covers most of his face; one hand presses it over his forehead and eyes.
+- **Pose / anatomy:** Right forearm crosses his face; right hand grips the pillow edge with thumb visible and fingers separated naturally. Left arm remains under blanket, not duplicated.
+- **Expression:** Mostly hidden; a small frown line and compressed mouth corner communicate protest.
+- **Lighting:** Strong sunlight touches pillow edge; Akira's face remains shaded.
+- **Text / SFX:** Akira: “That's excessive.” SFX: “POF.”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up from slightly overhead, Akira Kurogane recoiling beneath the same pillow and using his right hand to shield his face from sudden sunlight, thumb and fingers clearly separated around pillow edge, only a small frown visible, warm light on pillow and cool shadow on face, no text.
+
+### PANEL 12 — The postponed repair
+- **Panel shape / crop:** Medium two-shot, approximately 16:10.
+- **Camera:** Eye-level camera near the foot of the bed, framing both characters without distortion.
+- **Composition:** Akira sits on the left half of the bed, Amaya stands at the doorway on the right. Keep enough background to show the same door and modest bedroom.
+- **Akira pose:** Sitting upright but slightly slouched, blanket pooled over his lap, shoulders relaxed, hands resting on mattress. Hair disheveled from sleep.
+- **Amaya pose:** Upright with one hand loosely indicating the hallway/kitchen direction; other arm relaxed at her side.
+- **Expressions:** Akira's sleepy face is defensive but not angry. Amaya's eyes are steady and patient, mouth neutral.
+- **Text:** Amaya: “You promised to fix the kitchen light.” Akira: “I said I'd look at it.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium two-shot in the same modest bedroom, Akira Kurogane seated slouched on bed with blanket pooled over lap, messy black hair and sleepy defensive expression, Amaya Kurogane standing in doorway on right with calm firm posture and one hand indicating the hallway, consistent approved faces and proportions, soft morning light, no text.
+
+### PANEL 13 — Amaya remembers
+- **Panel shape / crop:** Face close-up, approximately 5:4.
+- **Camera:** Eye-level straight-on with a slight three-quarter turn.
+- **Composition:** Amaya's face and upper shoulders; keep one violet star earring visible and a few silver-lavender strands framing her cheek.
+- **Pose:** Head almost level, chin slightly lowered. No exaggerated head tilt.
+- **Expression:** Patient knowing look; brows gently raised, eyes steady, a restrained one-sided smile. She is not scolding harshly.
+- **Gaze:** Directly toward Akira, just off-camera left.
+- **Lighting:** Warm soft daylight across the face; gentle lavender shadow under hair.
+- **Text:** Amaya: “You looked at it yesterday.”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya Kurogane from eye level, approved silver-lavender layered hair, luminous lavender-purple eyes, violet star earring, elegant youthful face, chin slightly lowered and brows gently raised in a patient knowing expression with a restrained one-sided smile, looking just off-camera toward Akira, soft warm daylight, no text.
+
+### PANEL 14 — Technical distinction
+- **Panel shape / crop:** Face close-up, approximately 5:4.
+- **Camera:** Slight low angle, three-quarter view from Amaya's side.
+- **Composition:** Akira's face and one shoulder. Black fringe frames both sides of forehead; keep his eyes visible.
+- **Pose:** Chin turns a few degrees away from Amaya. Eyes glance to the side rather than down; shoulders remain loose.
+- **Expression:** Calm, dry, faintly evasive. One eyebrow lifts just slightly; mouth remains nearly straight.
+- **Text:** Akira: “Then the inspection is complete.”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Akira Kurogane in three-quarter view, chin turned slightly away and deep-black eyes glancing sideways, one eyebrow subtly raised, restrained dry sarcastic expression, messy layered black fringe, consistent youthful face, warm morning light, no text.
+
+### PANEL 15 — The kitchen
+- **Panel shape / crop:** Medium-wide interior panel, approximately 16:10.
+- **Camera:** Eye-level from the living/dining side looking into the compact kitchen.
+- **Composition:** Kitchen counter and breakfast preparation occupy background-left. Akira enters from the short corridor on the right. The ceiling light fixture is visible near upper center. Amaya stands near the counter.
+- **Akira pose:** Walking in with shoulders relaxed, one hand brushing the doorframe or hanging naturally. Now wearing the complete Standard Casual outfit: black-white-blue hooded jacket, white T-shirt, dark trousers, blue accent/strap, black-white-blue sneakers. Do not show a partial or alternate outfit.
+- **Amaya pose:** Standing side-on at the counter, preparing a simple breakfast; one hand near a plate, the other near a pan or serving dish.
+- **Expressions:** Akira neutral and still waking up; Amaya focused on breakfast.
+- **Lighting:** Morning sunlight mixed with warm kitchen practical light.
+- **SFX:** “TZZT.” Ceiling fixture flickers once.
+- **Image prompt:** Premium anime-stylized WEBTOON medium-wide view into a compact modest apartment kitchen, Akira Kurogane entering from short corridor wearing his fixed black-white-blue hooded jacket, plain white shirt, dark trousers and blue accent strap, Amaya Kurogane preparing simple breakfast at counter in black high-neck top and lavender cardigan with charcoal skirt, ordinary ceiling light fixture visible above, warm morning kitchen light, no text.
+
+### PANEL 16 — Flicker
+- **Panel shape / crop:** Small insert, approximately 1:1.
+- **Camera:** Slight upward angle close to the ceiling fixture.
+- **Composition:** One ordinary ceiling light fixture centered, ceiling and a narrow strip of kitchen wall visible to establish location. No dramatic perspective.
+- **Action:** The bulb flickers twice. The fixture cover appears slightly loose but no exposed dangerous wiring, sparks, smoke, or damage.
+- **Lighting:** Brief light intensity variation only; the room does not go dark.
+- **SFX:** “TZZT—TZZT.”
+- **Image prompt:** Premium anime-stylized WEBTOON insert looking slightly upward at the same ordinary compact-kitchen ceiling light fixture, simple glass cover and modest ceiling, bulb flickering twice with a small change in brightness, no sparks, no smoke, no exposed wiring, clean architectural geometry, no text.
+
+### PANEL 17 — Akira checks it
+- **Panel shape / crop:** Medium panel, approximately 4:3.
+- **Camera:** Counter-height side angle showing Akira, the fixture, and Amaya in one spatially clear composition.
+- **Composition:** Akira stands on a stable household chair beneath the fixture, centered-left. Amaya remains by the counter in the background-right. The chair legs and floor contact should be visible enough to establish stability.
+- **Akira pose:** One foot planted securely on the chair seat, torso upright but slightly leaning toward the fixture. Right hand reaches up to inspect the fixture; left hand lightly steadies against a safe nearby support. No precarious balancing.
+- **Amaya pose:** She pauses breakfast preparation and looks toward him, shoulders slightly attentive.
+- **Expressions:** Akira focused, eyes tracking the fixture; Amaya mildly concerned but calm.
+- **Text:** Amaya: “Careful.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium side-angle kitchen scene, Akira Kurogane in his unchanged Standard Casual outfit standing securely on a stable household chair to inspect the ordinary ceiling light, right hand raised toward fixture and left hand lightly steadying himself, focused eyes, Amaya Kurogane watching from counter with calm concern, clear chair-floor contact, correct hand anatomy, no text.
+
+### PANEL 18 — Fixed
+- **Panel shape / crop:** Tight insert, approximately 4:3.
+- **Camera:** Close side angle on Akira's right hand and the fixture edge.
+- **Composition:** Show the fixture cover and his right hand securing the loose outer fitting. Include a small portion of sleeve to anchor the hand to his body.
+- **Action:** He gently adjusts the cover and tests the wall switch; the light steadies. Do not depict electrical repair expertise or unsafe exposed wiring.
+- **Anatomy:** Five distinct fingers, thumb opposing the fixture edge, wrist aligned with forearm.
+- **Text / SFX:** Akira: “It was loose.” SFX: “CLICK.”
+- **Image prompt:** Premium anime-stylized WEBTOON tight insert of Akira Kurogane's right hand gently securing the outer cover of the same ordinary kitchen ceiling light fixture, black-white-blue jacket cuff visible, five distinct fingers and natural thumb placement, no exposed wiring or sparks, warm light becoming steady, no text.
+
+## Sequence C — Breakfast and sibling bond (Panels 19–29)
+
+### PANEL 19 — A finished task
+- **Panel shape / crop:** Wide-feeling horizontal panel, approximately 16:10.
+- **Camera:** Eye-level two-shot from one end of the small dining table.
+- **Composition:** Akira sits on the left; Amaya sits on the right. Simple breakfast plates, cups, and a generic household receipt are on the table but the receipt is not yet foregrounded. The kitchen fixture is visible in the distant background and is now steady.
+- **Akira pose:** Seated upright but relaxed, one hand near his plate, shoulders loose. He looks mildly satisfied with the repair.
+- **Amaya pose:** Seated facing him, back straight but relaxed, one hand near her cup.
+- **Expressions:** Amaya's eyes say she is unconvinced; Akira maintains a neutral face.
+- **Lighting:** Warm morning amber with soft window fill.
+- **Text:** Amaya: “So you can finish a task.”
+- **Image prompt:** Premium anime-stylized WEBTOON wide-feeling two-shot at a small apartment breakfast table, Akira Kurogane seated left in fixed black-white-blue casual outfit with restrained satisfied expression, Amaya Kurogane seated right in lavender cardigan and charcoal skirt giving him an unimpressed but affectionate look, simple breakfast plates and cups, generic folded receipt on table, steady ceiling light in background, warm morning light, no text.
+
+### PANEL 20 — Interesting work
+- **Panel shape / crop:** Face-and-plate close-up, approximately 5:4.
+- **Camera:** Three-quarter angle from Amaya's side, at seated eye level.
+- **Composition:** Akira's face in upper half, plate edge and fork/chopsticks in lower foreground. Keep his right hand and utensil natural if visible.
+- **Pose:** He takes a small bite, eyes angled slightly away from Amaya. Shoulders relaxed.
+- **Expression:** Deadpan, subtle evasive look; no broad smile.
+- **Text:** Akira: “When the task is interesting.”
+- **Image prompt:** Premium anime-stylized WEBTOON three-quarter close-up of Akira Kurogane eating a small bite of breakfast, gaze slightly averted from Amaya, calm deadpan expression with faintly evasive eyes, messy black fringe, plate and utensil in lower foreground, soft warm morning light, consistent face and outfit, no text.
+
+### PANEL 21 — The receipt
+- **Panel shape / crop:** Square insert, approximately 1:1.
+- **Camera:** Slightly above table height, looking down at Amaya's right hand.
+- **Composition:** Amaya's right hand slides a generic household receipt into the center of the table between the two plates. Only the edge of her lavender sleeve and the paper are visible. Keep all printed content blurred or blank.
+- **Action:** Receipt stops neatly beside a cup; do not show readable amounts, addresses, or personal data.
+- **Anatomy:** Natural right hand, five distinct fingers; fingertips lightly touch the paper edge.
+- **Text:** Amaya: “And this is interesting?”
+- **Image prompt:** Premium anime-stylized WEBTOON top-down table insert, Amaya's right hand with lavender cardigan sleeve sliding a generic unreadable household receipt between two simple breakfast plates and a cup, five distinct natural fingers, no legible numbers or personal information, warm morning light, no text.
+
+### PANEL 22 — Calculation
+- **Panel shape / crop:** Over-the-shoulder medium close-up, approximately 4:3.
+- **Camera:** Behind Akira's left shoulder, looking down toward the receipt.
+- **Composition:** Akira's black hair and jacket shoulder form a soft foreground frame on left; receipt and cup are in focus on table. His eyes are visible in partial profile, tracking the receipt.
+- **Pose:** He leans forward slightly, forearms near table edge, head tilted down.
+- **Expression:** Focused, analytical; brows draw together only slightly.
+- **Text:** Akira: “The price went up again.”
+- **Image prompt:** Premium anime-stylized WEBTOON over-the-shoulder view from behind Akira Kurogane's left shoulder, his black layered hair and black-white-blue jacket framing a generic unreadable household receipt on the breakfast table, partial profile showing focused deep-black eyes studying the paper, cup and plate nearby, warm natural light, no text.
+
+### PANEL 23 — Finger tap
+- **Panel shape / crop:** Narrow detail insert, approximately 5:4.
+- **Camera:** Low oblique tabletop close-up.
+- **Composition:** Akira's right index and middle fingers tap beside the receipt; other fingers rest naturally on the table. Plate edge and cup provide continuity.
+- **Action:** One measured tap, not rapid fidgeting. His hand is the subject; no written calculation appears.
+- **Anatomy:** Full right hand visible with five distinct fingers, correct knuckle alignment and thumb placement.
+- **Text:** Akira: “We should switch brands.”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Akira Kurogane's right hand making one thoughtful two-finger tap beside a generic unreadable receipt on the same breakfast table, full five-finger anatomy and natural thumb placement, plate and cup edges in frame, warm light, no text.
+
+### PANEL 24 — Extra portion
+- **Panel shape / crop:** Medium close-up, approximately 4:3.
+- **Camera:** Eye-level from Akira's side, framing Amaya and the plate she moves.
+- **Composition:** Amaya occupies the right half; the extra breakfast portion moves from her side toward Akira in the lower foreground.
+- **Pose:** Amaya's left hand gently slides the small plate across the table. Her right hand rests near her own plate. Shoulders remain relaxed.
+- **Expression:** Practical, affectionate, matter-of-fact; slight softness around eyes, no sentimental smile.
+- **Text:** Amaya: “Eat first. Save the economy later.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium close-up of Amaya Kurogane at breakfast, silver-lavender hair, lavender-purple eyes and violet star earrings consistent, gently sliding an extra small breakfast plate toward Akira with her left hand, composed affectionate expression, warm morning light, no text.
+
+### PANEL 25 — Quiet acceptance
+- **Panel shape / crop:** Face close-up with plate foreground, approximately 5:4.
+- **Camera:** Slight three-quarter angle from table height.
+- **Composition:** Akira's face occupies upper center; extra plate sits in lower foreground. His hand is near the plate but does not obscure his expression.
+- **Pose:** He pauses for a beat, eyes drop to the extra food, then his right hand draws the plate closer.
+- **Expression:** A brief softened gaze and almost invisible mouth relaxation; he quickly returns to neutral.
+- **Text:** Akira: “I wasn't complaining.”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Akira Kurogane noticing an extra breakfast portion, eyes briefly softening before returning to a neutral deadpan expression, right hand gently drawing the plate closer, plate in lower foreground, warm domestic light, no text.
+
+### PANEL 26 — Efficient use of time
+- **Panel shape / crop:** Medium two-shot, approximately 16:10.
+- **Camera:** Slight high angle from the corner of the dining area.
+- **Composition:** Amaya remains screen-right, Akira screen-left. Their plates and the receipt are visible between them. Do not reverse their screen positions from Panel 19.
+- **Pose:** Amaya rests one hand beside her cup and gives him a small look. Akira keeps eating, shoulders relaxed, gaze on plate.
+- **Expressions:** Amaya amused but not laughing; Akira deliberately neutral.
+- **Text:** Amaya: “You were calculating out loud.” Akira: “Efficient use of time.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium two-shot from a slight high angle, Amaya seated screen-right giving Akira a small amused look, Akira seated screen-left continuing breakfast with deliberately neutral face and eyes on plate, same table arrangement and receipt, natural sibling chemistry, warm morning palette, no text.
+
+### PANEL 27 — Ready to leave
+- **Panel shape / crop:** Medium side-view panel, approximately 4:3.
+- **Camera:** From the living area toward the apartment entrance.
+- **Composition:** Akira stands near the entrance on the left, putting on or settling his shoulder bag. Amaya is farther back at the table, clearing dishes. The short corridor and door remain visible.
+- **Akira pose:** Left shoulder slightly raised under bag strap; right hand checks his phone; left hand adjusts the strap. Feet planted naturally, no walking yet.
+- **Outfit lock:** Complete Standard Casual outfit, unchanged. Bag is plain and practical, no logos.
+- **Amaya pose:** She carries one plate toward the kitchen counter, not looking directly at him.
+- **Text:** Amaya: “Don't forget your keys.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium side view of modest apartment entryway, Akira Kurogane in fixed black-white-blue Standard Casual outfit settling a plain shoulder bag and checking his phone, Amaya Kurogane in background carrying breakfast plate toward compact kitchen, short corridor and simple entrance door visible, natural morning light, no text.
+
+### PANEL 28 — Already accounted for
+- **Panel shape / crop:** Tight hand insert, approximately 1:1.
+- **Camera:** Chest-height close-up focused on Akira's right hand and keyring.
+- **Composition:** Akira's right hand lifts a simple keyring in front of the black-white-blue jacket. Keys hang downward with believable weight. Keep the blue accent/strap visible as a continuity cue.
+- **Anatomy:** Five distinct fingers, thumb and index finger pinch the ring naturally; no fused metal shapes.
+- **Text / SFX:** Akira: “Already accounted for.” SFX: “JINGLE.”
+- **Image prompt:** Premium anime-stylized WEBTOON tight insert of Akira Kurogane's right hand holding up a simple metal keyring in front of his black-white-blue jacket, blue strap accent visible, keys hanging naturally under gravity, five distinct fingers with correct thumb placement, clean metal shapes, no text.
+
+### PANEL 29 — The familiar goodbye
+- **Panel shape / crop:** Medium two-shot, approximately 16:10.
+- **Camera:** Eye-level from inside the apartment looking toward the open entrance door.
+- **Composition:** Akira steps into the hallway on the left foreground, body turned away but head turned back toward Amaya. Amaya stands inside the doorway on the right, one hand lightly touching the door edge.
+- **Pose:** Akira's right foot has crossed the threshold; left foot remains inside. Amaya stands upright with relaxed shoulders.
+- **Expressions:** Amaya gives a small warm everyday smile. Akira answers with a tiny side smirk, not a broad grin.
+- **Text:** Amaya: “Have a good day.” Akira: “Try not to miss me.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium two-shot from inside a modest apartment toward the open door, Akira Kurogane in unchanged black-white-blue outfit stepping into hallway with right foot beyond threshold and head turned back, restrained side smirk, Amaya Kurogane standing inside with one hand on door edge and small warm smile, consistent faces and silver-lavender hair, natural morning light, no text.
+
+## Sequence D — The watcher and Akira's daytime routine (Panels 30–38)
+
+### PANEL 30 — Into the city
+- **Panel shape / crop:** Wide-feeling vertical street panel, approximately 3:4.
+- **Camera:** Street-level wide shot from across the sidewalk, eye-level perspective.
+- **Composition:** Apartment entrance on left background. Akira walks away from it toward the right side of frame. Ordinary commuters create depth but do not obscure his silhouette.
+- **Pose:** Natural walking stride, left foot forward, right arm swinging slightly, left hand near bag strap. No action pose.
+- **Expression:** Neutral, looking ahead.
+- **Outfit:** Standard Casual unchanged; bag strap rests on same shoulder as Panel 27.
+- **Text:** Narration: “The city kept moving.”
+- **Image prompt:** Premium anime-stylized WEBTOON street-level wide view of Akira Kurogane leaving the same modest apartment building and joining morning foot traffic, black-white-blue jacket and plain shoulder bag clearly identifiable, natural walking stride, ordinary commuters and contemporary urban storefronts with unreadable signs, clean daylight, painterly anime city background, no text.
+
+### PANEL 31 — A still figure
+- **Panel shape / crop:** Long vertical observation panel, approximately 2:3.
+- **Camera:** Distant long-lens-like composition from across the road, looking through foreground pedestrians.
+- **Composition:** Anonymous stranger stands near a plain wall on the far sidewalk, positioned in the upper-middle background. Foreground commuters are soft silhouettes. Apartment building is visible farther behind the stranger.
+- **Watcher design:** Adult-sized silhouette in ordinary dark neutral clothing. Face fully obscured by distance, shadow, or turned head. No hooded villain cliché, insignia, weapon, glowing eyes, or distinctive accessory.
+- **Action:** Stranger remains still, facing generally toward the apartment building. Do not show what they are holding.
+- **Mood:** Slightly uneasy due to stillness and framing, not horror.
+- **Image prompt:** Premium anime-stylized WEBTOON distant street observation shot through soft foreground commuter silhouettes, one anonymous adult-sized stranger in plain dark neutral clothing standing still near a blank wall across the road and facing generally toward a modest apartment building, face completely unidentifiable due to distance and angle, ordinary daylight, no insignia, no weapon, no supernatural effects, no text.
+
+### PANEL 32 — Akira notices
+- **Panel shape / crop:** Extreme close-up, approximately 5:4.
+- **Camera:** Three-quarter profile close-up of Akira from his left side.
+- **Composition:** One deep-black eye, brow, cheek, and part of nose dominate. The eye shifts toward the far sidewalk. Keep the background abstract and soft.
+- **Pose:** Head barely turns; shoulders remain facing forward. The noticing is subtle.
+- **Expression:** Neutral expression becomes slightly attentive: upper eyelid lifts a fraction, brow tightens almost imperceptibly.
 - **Text:** None.
-- **SFX:** City ambience softens.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration exterior of a modest modern apartment building, camera visually descending toward one dark apartment window among sunlit windows, calm morning atmosphere, clean architectural details, soft blue and warm neutral palette, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON extreme close-up of Akira Kurogane in three-quarter profile, one deep-black eye shifting toward something across the street, slight attentive change in upper eyelid and brow, black layered fringe framing the eye, shoulders implied still facing forward, soft blurred urban daylight background, no text.
 
-### PANEL 03
-- **Shot / camera:** Interior wide shot from the bedroom doorway, eye level.
-- **Visual action:** Akira is asleep diagonally across his bed, blanket half on the floor. His phone alarm glows beside him.
-- **Text:** Phone UI may show simple alarm icon only; no readable generated text.
-- **SFX:** BEEP. BEEP. BEEP.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration bedroom interior, Akira anchor asleep diagonally across a modest bed, blanket slipping to floor, smartphone vibrating on bedside table, lived-in but tidy small apartment bedroom, early morning light barely entering, comedic stillness, no text.
+### PANEL 33 — Passing bus
+- **Panel shape / crop:** Wide street POV panel, approximately 16:9-feeling crop.
+- **Camera:** Akira's point of view from sidewalk level, across the road.
+- **Composition:** A city bus crosses left-to-right through the middle of frame and temporarily blocks the anonymous stranger's location. Road markings and opposite sidewalk establish the axis. Do not show the watcher through the bus windows.
+- **Action:** Bus movement is the only strong motion. The watcher is fully occluded.
+- **SFX:** “BUS HISS.”
+- **Image prompt:** Premium anime-stylized WEBTOON point-of-view across an ordinary urban road as a city bus passes left to right and completely blocks the opposite sidewalk, bus body dominates middle frame, street-level perspective and road details establish the same location, clean daylight, no visible watcher through windows, no text.
 
-### PANEL 04
-- **Shot / camera:** Extreme close-up, low bedside angle.
-- **Visual action:** Akira's hand reaches blindly across the table, misses the phone, and knocks a pen to the floor.
-- **Text:** Akira (EN): “...Three more minutes.”  
-- **SFX:** TIK—CLATTER.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira's hand reaching sleepily across a bedside table and missing a vibrating phone, pen tipping off the edge, soft morning shadows, expressive hand acting, no text.
+### PANEL 34 — Empty sidewalk
+- **Panel shape / crop:** Similar framing to Panel 33, approximately 16:9-feeling crop.
+- **Camera:** Same POV and same camera axis after the bus clears; slightly wider only if necessary.
+- **Composition:** The same patch of opposite sidewalk and blank wall is now empty. Keep bus tail just exiting the far edge if it helps continuity.
+- **Action:** No figure, no movement beyond ordinary pedestrians at the far edges. Do not depict disappearance effects.
+- **Akira POV:** The empty spot is where the stranger stood in Panel 31.
+- **Text:** Akira: “...Huh.”
+- **Image prompt:** Premium anime-stylized WEBTOON same street-level point of view and same opposite sidewalk after the bus has passed, exact blank wall and sidewalk patch where the anonymous stranger stood now empty, a few ordinary distant pedestrians at frame edges, no disappearance effect, subtle quiet mystery, no text.
 
-### PANEL 05
-- **Shot / camera:** Close-up on phone and hand, slight top-down angle.
-- **Visual action:** Akira finally taps the alarm off without opening his eyes.
-- **Text:** None.
-- **SFX:** BEEP—click.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration tight insert of a smartphone alarm being silenced by a sleepy hand, rumpled bedsheet and soft morning light, clean readable composition, no readable screen text.
+### PANEL 35 — Dismissed, not forgotten
+- **Panel shape / crop:** Medium close-up, approximately 4:3.
+- **Camera:** Eye-level frontal three-quarter view as Akira resumes walking.
+- **Composition:** Akira's upper body centered. Urban background softens into painterly bokeh. His shoulder bag strap remains visible.
+- **Pose:** Head turns forward again; right shoulder leads into walking stride. One hand lightly adjusts the bag strap.
+- **Expression:** Small skeptical narrowing of eyes, then neutral. Do not give him fear or panic.
+- **Text:** Akira: “Probably nothing.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium close-up of Akira Kurogane turning his head forward again and resuming his walk, one hand lightly adjusting his shoulder-bag strap, brief skeptical narrowing of deep-black eyes fading to neutral, black-white-blue outfit unchanged, softly painted city background, no text.
 
-### PANEL 06
-- **Shot / camera:** Medium shot from foot of bed.
-- **Visual action:** Akira pulls the blanket over his head. Only his messy black hair remains visible.
-- **Text:** None.
-- **SFX:** FWUMP.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium bedroom shot, Akira anchor hiding under blanket with only messy black hair visible, humorous quiet composition, pale morning light, no text.
+### PANEL 36 — Among commuters
+- **Panel shape / crop:** Tall vertical panel, approximately 2:3.
+- **Camera:** Slightly elevated rear view looking down the sidewalk.
+- **Composition:** Akira is central but not oversized, moving away into a small crowd. His black-white-blue jacket is the clearest identifying color block. Pedestrians move in both directions but maintain plausible spacing.
+- **Pose:** Full-body rear walking view; natural alternating stride, bag on same shoulder, arms relaxed.
+- **Mood:** He blends back into ordinary life.
+- **Lighting:** Clear late-morning daylight, neutral urban palette.
+- **Image prompt:** Premium anime-stylized WEBTOON tall rear view of Akira Kurogane walking away along a busy ordinary sidewalk and blending among commuters, his black-white-blue jacket and shoulder bag identifiable at center, natural full-body walking anatomy and realistic spacing between pedestrians, contemporary city background, late-morning daylight, no text.
 
-### PANEL 07
-- **Shot / camera:** Doorway medium shot, slight low angle.
-- **Visual action:** Amaya stands at the open door, arms loosely folded, looking at the blanket-covered shape.
-- **Text:** Amaya (EN): “Akira. You have three minutes.”  
-- **SFX:** Door latch, soft.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium shot from inside bedroom toward doorway, Amaya anchor standing with calm firm posture and one hand near the door, looking toward the bed, natural apartment hallway behind her, morning backlight, no text.
+### PANEL 37 — A small inconsistency
+- **Panel shape / crop:** Medium classroom panel, approximately 16:10.
+- **Camera:** Eye-level from the back-side corner of a modest classroom, looking diagonally toward Akira and one unnamed classmate near a desk.
+- **Composition:** Akira sits at a desk in the mid-ground, body angled slightly toward the classmate. The classmate stands beside a desk holding a notebook. Keep background students soft and generic; do not create a named recurring character.
+- **Akira pose:** Seated relaxed, one elbow near desk edge, fingers loosely holding a pen. He looks at the classmate's notebook rather than staring aggressively at their face.
+- **Classmate pose:** Standing with shoulders slightly tense, notebook held against torso, gaze avoiding Akira.
+- **Expression:** Akira calm and observant; classmate mildly uncomfortable, not villainous.
+- **Action:** Akira notices a small mismatch between what the classmate says and the visible notebook page / unfinished work. This is ordinary deduction, not supernatural perception.
+- **Text:** Classmate: “I finished it before class.” Akira: “Then why is the last page still blank?”
+- **Lighting:** Neutral daylight through classroom windows, no dramatic shadows.
+- **Image prompt:** Premium anime-stylized WEBTOON modest contemporary classroom, eye-level diagonal view, Akira Kurogane seated at a desk in his unchanged black-white-blue outfit holding a pen loosely and calmly noticing an unfinished notebook page, one unnamed classmate standing beside desk holding notebook close with slightly tense shoulders and averted gaze, ordinary students softly blurred in background, natural classroom daylight, grounded everyday deduction, no text.
 
-### PANEL 08
-- **Shot / camera:** Close-up on Akira's face emerging from blanket, one eye barely open.
-- **Visual action:** His expression is flat, tired, faintly sarcastic.
-- **Text:** Akira (EN): “Until what?”  
-- **SFX:** Silence.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor peeking from under blanket, one deep-black eye half-open, messy black fringe, deadpan sleepy expression, soft fabric framing his face, no text.
+### PANEL 38 — Not making a scene
+- **Panel shape / crop:** Medium close-up two-shot, approximately 4:3.
+- **Camera:** Seated eye-level side angle, framing Akira in foreground and the classmate in partial profile.
+- **Composition:** Akira is left foreground, looking at the notebook. Classmate is right mid-ground, eyes shifting down to the blank page. Notebook lies between them.
+- **Pose:** Akira's pen points loosely toward the page without touching it; classmate lowers the notebook a little. Keep hands natural and not accusatory.
+- **Expression:** Akira's face remains matter-of-fact, not smug. Classmate's shoulders relax slightly after being caught in a harmless lie.
+- **Action / tone:** The moment resolves quietly. No crowd reaction, humiliation, argument, or implication that Akira enjoys exposing people.
+- **Text:** Classmate: “...I was going to.” Akira: “Sure.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium close-up two-shot in the same classroom, Akira Kurogane in left foreground calmly indicating an unfinished notebook page with a loosely held pen, unnamed classmate on right lowering the notebook and glancing down with mild embarrassment, Akira expression neutral rather than smug, quiet everyday social moment, soft daylight, no text.
 
-## Sequence B — Sibling routine / Development (Panels 09–18)
+## Sequence E — Evening, concern, and pendant (Panels 39–50)
 
-### PANEL 09
-- **Shot / camera:** Narrow vertical panel, hallway perspective.
-- **Visual action:** Amaya reaches for the curtain cord just outside the bedroom.
-- **Text:** Amaya (EN): “Until I open these.”  
-- **SFX:** None.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration narrow vertical hallway-bedroom composition, Amaya anchor's hand reaching toward curtain cord, sunlight outlining her silhouette, anticipation before action, no text.
+### PANEL 39 — The building at dusk
+- **Panel shape / crop:** Tall exterior establishing panel, approximately 2:3.
+- **Camera:** Street-level upward view toward the same apartment building from a similar street axis as Panel 02.
+- **Composition:** Building rises through the frame; scattered windows glow warm. The specific apartment window is visible but not emphasized with supernatural lighting.
+- **Environment continuity:** Same modest facade, no new balcony or signage. Street is calmer than morning.
+- **Lighting:** Blue-grey dusk sky, warm amber windows, subtle cool shadows.
+- **Text:** Narration: “By evening, everything looked normal again.”
+- **Image prompt:** Premium anime-stylized WEBTOON tall street-level upward view of the same modest contemporary apartment building at blue-grey dusk, scattered ordinary windows glowing warm amber, calm neighborhood street, consistent facade geometry from morning panels, painterly anime background with atmospheric depth, no supernatural glow, no text.
 
-### PANEL 10
-- **Shot / camera:** Tall panel, backlit medium-wide.
-- **Visual action:** Curtains sweep open. A strong column of morning light floods the room and hits Akira's bed.
-- **Text:** None.
-- **SFX:** SHHK.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration tall vertical panel, Amaya anchor pulling open bedroom curtains, bright morning sunlight flooding the modest room, dust motes in light, Akira's bed in foreground, cinematic contrast, no text.
+### PANEL 40 — Akira returns
+- **Panel shape / crop:** Medium interior panel, approximately 4:3.
+- **Camera:** Eye-level from kitchen/dining area toward the apartment entrance.
+- **Composition:** Akira enters from the short corridor on the left, loosening the shoulder-bag strap with one hand. Amaya is visible deeper in the kitchen on the right.
+- **Pose:** Akira has just crossed the threshold; torso turns toward the kitchen. Bag remains on same shoulder. Do not change outfit.
+- **Expression:** Everyday tiredness, calm face; no alarm.
+- **Lighting:** Warm kitchen practical light with cool dusk spill from hallway.
+- **Text:** Akira: “I'm back.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium interior view from compact kitchen toward apartment entrance at evening, Akira Kurogane entering from short corridor in unchanged black-white-blue Standard Casual outfit with plain shoulder bag and loosening its strap, Amaya Kurogane visible deeper in kitchen, warm practical light mixed with cool dusk spill, no text.
 
-### PANEL 11
-- **Shot / camera:** Close-up, slightly overhead.
-- **Visual action:** Akira recoils and covers his face with a pillow.
-- **Text:** Akira (EN): “That's excessive.”  
-- **SFX:** POF.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor shielding his face with pillow against sudden sunlight, dry comic reaction, soft detailed fabric, no text.
+### PANEL 41 — Food is ready
+- **Panel shape / crop:** Medium close-up, approximately 4:3.
+- **Camera:** Three-quarter view from near the dining table toward Amaya at the counter.
+- **Composition:** Amaya occupies right half; counter and simple covered dinner dish occupy lower frame. Akira may be a soft shoulder silhouette at left edge.
+- **Pose:** Amaya turns her head toward the entrance but keeps her torso facing the counter. One hand rests near the serving dish.
+- **Expression:** Calm familiar expression; slight warmth in eyes, mouth relaxed.
+- **Text:** Amaya: “There's food on the table.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium close-up of Amaya Kurogane in the compact apartment kitchen at evening, turning her head toward Akira while her torso remains toward the counter, one hand near a simple covered dinner dish, silver-lavender hair and violet star earrings consistent, calm familiar expression, warm practical light, no text.
 
-### PANEL 12
-- **Shot / camera:** Medium two-shot at bedroom doorway.
-- **Visual action:** Amaya points toward the hallway; Akira sits up slowly, hair disheveled.
-- **Text:** Amaya (EN): “You promised to fix the kitchen light.”  
-- **Text 2:** Akira (EN): “I said I'd look at it.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium two-shot, Amaya anchor standing firm at bedroom door, Akira anchor sitting on bed with messy hair and sleepy deadpan face, natural sibling dynamic, warm morning light, no text.
+### PANEL 42 — Dinner set down
+- **Panel shape / crop:** Detail insert, approximately 5:4.
+- **Camera:** Table-height close-up angled slightly down.
+- **Composition:** A simple home-cooked dinner plate and cup occupy center. Akira's black-white-blue sleeve and right hand enter from left to set down his bag beside the chair, then reach toward the plate. Keep bag off the food surface.
+- **Action:** Bag touches floor or chair beside table; hand reaches for plate only after bag is set down. One clear moment, not two superimposed actions.
+- **Anatomy:** Visible right hand with five distinct fingers, natural relaxed reach.
+- **Text:** Akira: “You didn't have to wait.”
+- **Image prompt:** Premium anime-stylized WEBTOON table-height insert of a simple home-cooked dinner on a small apartment dining table, Akira's black-white-blue jacket sleeve and right hand entering from left as he sets a plain shoulder bag beside the chair and reaches toward the plate, bag does not touch food or tabletop, warm evening light, natural hand anatomy, no text.
 
-### PANEL 13
-- **Shot / camera:** Close-up on Amaya, eye level.
-- **Visual action:** She gives him a patient look that makes it clear she remembers the exact wording.
-- **Text:** Amaya (EN): “You looked at it yesterday.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Amaya anchor with a small knowing expression, calm eyes, subtle restrained smile, soft warm light, no text.
-
-### PANEL 14
-- **Shot / camera:** Close-up on Akira, slight low angle.
-- **Visual action:** Akira considers this, then looks away as if the distinction is legally significant.
-- **Text:** Akira (EN): “Then the inspection is complete.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor looking aside with dry sarcastic expression, black fringe framing deep-black eyes, understated comedy, no text.
-
-### PANEL 15
-- **Shot / camera:** Medium-wide kitchen shot, eye level.
-- **Visual action:** Akira enters the small kitchen in his Standard Casual outfit. Amaya is preparing a simple breakfast. The ceiling light flickers.
-- **Text:** None.
-- **SFX:** TZZT.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration modest apartment kitchen, Akira anchor in approved Standard Casual outfit entering frame, Amaya anchor preparing simple breakfast, ceiling light flickering, lived-in counters and morning sunlight, warm neutral palette, no text.
-
-### PANEL 16
-- **Shot / camera:** Insert close-up of ceiling light, slight upward angle.
-- **Visual action:** The bulb flickers twice. A loose connection is visible at the fixture, but no sparks or danger.
-- **Text:** None.
-- **SFX:** TZZT—TZZT.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up insert of a modest kitchen ceiling light flickering, simple fixture and visible loose fitting, illustrated domestic detail, no sparks, no text.
-
-### PANEL 17
-- **Shot / camera:** Medium shot from counter height.
-- **Visual action:** Akira glances up, reaches for a chair, and checks the fixture. Amaya watches him while continuing breakfast.
-- **Text:** Amaya (EN): “Careful.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium kitchen shot, Akira anchor carefully inspecting a ceiling light from a stable chair, Amaya anchor watching from counter, practical sibling familiarity, no text.
-
-### PANEL 18
-- **Shot / camera:** Tight insert on Akira's hand and fixture.
-- **Visual action:** He adjusts the loose cover and checks the switch. The light steadies.
-- **Text:** Akira (EN): “It was loose.”  
-- **SFX:** CLICK.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration detailed close-up of Akira's hand securing a simple ceiling light cover, practical careful movement, warm light becoming steady, no text.
-
-## Sequence C — Breakfast / Character bond (Panels 19–29)
-
-### PANEL 19
-- **Shot / camera:** Wide kitchen table shot, eye level.
-- **Visual action:** They sit across from each other at a small table with a simple breakfast. Akira looks satisfied with the repair; Amaya looks unimpressed.
-- **Text:** Amaya (EN): “So you can finish a task.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration wide two-shot at a small apartment breakfast table, Akira anchor and Amaya anchor seated opposite each other, simple home breakfast, relaxed everyday atmosphere, warm sunlight, no text.
-
-### PANEL 20
-- **Shot / camera:** Close-up on Akira, three-quarter angle.
-- **Visual action:** He takes a bite, avoiding her eyes.
-- **Text:** Akira (EN): “When the task is interesting.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor eating breakfast with a deadpan expression, gaze slightly averted, soft morning light, no text.
-
-### PANEL 21
-- **Shot / camera:** Close-up on Amaya's hand placing a small household bill or receipt on the table.
-- **Visual action:** The paper sits between them; do not show readable personal data or exact amounts.
-- **Text:** Amaya (EN): “And this is interesting?”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration insert of Amaya's hand placing a generic household bill or receipt on a small kitchen table beside breakfast, no legible numbers or personal information, warm light, no text.
-
-### PANEL 22
-- **Shot / camera:** Over-the-shoulder from Akira toward the bill.
-- **Visual action:** Akira studies the receipt, calculating mentally.
-- **Text:** Akira (EN): “The price went up again.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration over-shoulder view of Akira anchor studying a generic household receipt, subtle focused eyes, kitchen table detail, no readable text or numbers.
-
-### PANEL 23
-- **Shot / camera:** Close-up on Akira's fingers tapping the table beside the receipt.
-- **Visual action:** He calculates the difference with quiet concentration.
-- **Text:** Akira (EN): “We should switch brands.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira's fingers tapping thoughtfully beside a generic receipt, simple breakfast dishes nearby, small domestic detail, no text.
-
-### PANEL 24
-- **Shot / camera:** Medium shot on Amaya.
-- **Visual action:** Amaya slides an extra portion of food toward him without making a show of it.
-- **Text:** Amaya (EN): “Eat first. Save the economy later.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium shot of Amaya anchor casually sliding an extra breakfast portion across the table toward Akira, affectionate but matter-of-fact expression, warm home light, no text.
-
-### PANEL 25
-- **Shot / camera:** Close-up on Akira's face and plate.
-- **Visual action:** He notices the extra food, pauses, then quietly accepts it.
-- **Text:** Akira (EN): “I wasn't complaining.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor noticing an extra serving, restrained grateful expression quickly hidden behind a neutral face, breakfast plate foreground, no text.
-
-### PANEL 26
-- **Shot / camera:** Two-shot, slight high angle.
-- **Visual action:** Amaya gives him a look; Akira keeps eating as though nothing happened.
-- **Text:** Amaya (EN): “You were calculating out loud.”  
-- **Text 2:** Akira (EN): “Efficient use of time.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration two-shot at breakfast, Amaya anchor amused and Akira anchor pretending to focus on his food, natural sibling chemistry, no text.
-
-### PANEL 27
-- **Shot / camera:** Medium shot, side angle toward the apartment entrance.
-- **Visual action:** Akira puts on his bag and checks that he has his phone. Amaya tidies the table.
-- **Text:** Amaya (EN): “Don't forget your keys.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium side view in apartment entryway, Akira anchor wearing approved Standard Casual outfit and shoulder bag, checking phone, Amaya anchor behind him tidying breakfast, domestic morning atmosphere, no text.
-
-### PANEL 28
-- **Shot / camera:** Insert close-up of Akira's hand holding keys.
-- **Visual action:** He lifts the keys into view with a small, confident gesture.
-- **Text:** Akira (EN): “Already accounted for.”  
-- **SFX:** JINGLE.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up insert of Akira's hand holding a simple keyring, sleeve of black-white-blue jacket visible, clean composition, no text.
-
-### PANEL 29
-- **Shot / camera:** Medium two-shot at the open apartment door.
-- **Visual action:** Akira steps out. Amaya remains in the doorway, watching him leave with a soft, familiar expression.
-- **Text:** Amaya (EN): “Have a good day.”  
-- **Text 2:** Akira (EN): “Try not to miss me.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium two-shot at modest apartment doorway, Akira anchor stepping into hallway, Amaya anchor standing in doorway with subtle affectionate expression, natural morning light, no text.
-
-## Sequence D — The watcher / Mystery intrusion (Panels 30–38)
-
-### PANEL 30
-- **Shot / camera:** Exterior wide shot from across the street, eye level.
-- **Visual action:** Akira exits the apartment building and joins the morning foot traffic.
-- **Text:** Narration (EN): “The city kept moving.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration wide street-level view of Akira anchor leaving a modest apartment building and joining ordinary commuters, contemporary urban neighborhood, bright morning, cinematic depth, no text.
-
-### PANEL 31
-- **Shot / camera:** Long-lens view from across the road, foreground partially obscured by passing pedestrians.
-- **Visual action:** A distant, indistinct stranger stands near a wall, facing the apartment building. Keep face hidden by distance, shadow, or framing.
-- **Text:** None.
-- **SFX:** City ambience.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration long-lens street view through passing pedestrians, an anonymous distant stranger standing still near a wall and looking toward the apartment building, face completely unidentifiable, natural urban morning, subtle unease, no text.
-
-### PANEL 32
-- **Shot / camera:** Close-up on Akira's eye, three-quarter profile.
-- **Visual action:** Akira's gaze shifts slightly toward the opposite side of the street. He has noticed something without knowing what.
-- **Text:** None.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration extreme close-up of Akira anchor's deep-black eye and partial face in three-quarter profile, subtle shift in gaze, black fringe, city reflections in eye, no text.
-
-### PANEL 33
-- **Shot / camera:** Akira POV, medium-long shot across street.
-- **Visual action:** The stranger is partly blocked by a bus passing through frame.
-- **Text:** None.
-- **SFX:** BUS HISS.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration point-of-view across a busy street as a city bus passes and briefly blocks a distant indistinct person near a wall, natural daylight, layered urban composition, no text.
-
-### PANEL 34
-- **Shot / camera:** Same axis as Panel 33, slightly wider.
-- **Visual action:** The bus clears. The stranger is gone. The space where they stood is empty.
-- **Text:** Akira (EN): “...Huh.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration street view after a bus has passed, empty patch of sidewalk where an indistinct stranger had been standing, Akira's point of view, quiet subtle mystery, no text.
-
-### PANEL 35
-- **Shot / camera:** Medium close-up, eye level.
-- **Visual action:** Akira looks for one more beat, then shrugs and continues walking.
-- **Text:** Akira (EN): “Probably nothing.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium close-up of Akira anchor glancing across the road, then turning away with restrained skepticism, morning street bokeh behind him, no text.
-
-### PANEL 36
-- **Shot / camera:** Wide horizontal-feeling vertical panel, street depth.
-- **Visual action:** Akira merges into the crowd and becomes one ordinary figure among many.
-- **Text:** None.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration vertical city composition with commuters moving in different directions, Akira anchor identifiable by black-white-blue jacket among the crowd, ordinary life continuing, soft daylight, no text.
-
-### PANEL 37
-- **Shot / camera:** Cut to apartment interior, static medium-wide.
-- **Visual action:** Amaya closes the apartment door. The room falls quiet after Akira leaves.
-- **Text:** None.
-- **SFX:** CLICK.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration static medium-wide view of Amaya anchor closing the modest apartment door from inside, quiet hallway and soft domestic light, contemplative pause, no text.
-
-### PANEL 38
-- **Shot / camera:** Close-up on Amaya, profile.
-- **Visual action:** Her expression changes from ordinary warmth to a brief, guarded seriousness. She listens toward the closed door.
-- **Text:** None.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration profile close-up of Amaya anchor, her warm expression fading into guarded concern, subtle tension in eyes, quiet apartment background, soft cool shadow, no text.
-
-## Sequence E — Evening / Closing hook (Panels 39–50)
-
-### PANEL 39
-- **Shot / camera:** Tall exterior establishing shot, late afternoon transitioning to evening.
-- **Visual action:** The same apartment building under a blue-grey evening sky. Windows begin to glow.
-- **Text:** Narration (EN): “By evening, everything looked normal again.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration tall vertical exterior of the same modest apartment building at blue-grey dusk, scattered warm windows lighting up, calm neighborhood, cinematic evening atmosphere, no text.
-
-### PANEL 40
-- **Shot / camera:** Interior medium shot, kitchen.
-- **Visual action:** Akira returns home, loosening his bag strap. Amaya is in the kitchen.
-- **Text:** Akira (EN): “I'm back.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium shot inside modest apartment kitchen at evening, Akira anchor entering in the same Standard Casual outfit, bag over shoulder, Amaya anchor visible in background, warm practical lighting, no text.
-
-### PANEL 41
-- **Shot / camera:** Medium close-up on Amaya.
-- **Visual action:** She answers without turning fully, keeping her tone casual.
-- **Text:** Amaya (EN): “There's food on the table.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium close-up of Amaya anchor in kitchen at evening, glancing toward Akira with a calm familiar expression, warm light and domestic background, no text.
-
-### PANEL 42
-- **Shot / camera:** Insert of dinner on the table, then Akira's hand entering frame.
-- **Visual action:** Akira sets his bag down near the chair and reaches for the plate.
-- **Text:** Akira (EN): “You didn't have to wait.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close insert of a simple home-cooked dinner on a small table, Akira's jacket sleeve and hand entering frame to set down a bag and reach for a plate, warm evening light, no text.
-
-### PANEL 43
-- **Shot / camera:** Two-shot at table, eye level.
-- **Visual action:** They eat quietly for a moment. The silence is comfortable, not strained.
-- **Text:** None.
+### PANEL 43 — Comfortable silence
+- **Panel shape / crop:** Wide-feeling two-shot, approximately 16:10.
+- **Camera:** Eye-level from the side of the table, medium distance.
+- **Composition:** Akira remains screen-left and Amaya screen-right, mirroring the breakfast table geography. Both plates and cups visible; modest kitchen in soft background.
+- **Pose:** Both seated naturally. Akira's shoulders relax; Amaya holds her utensil lightly. Their attention is on food, not on each other.
+- **Expression:** Quiet, comfortable, ordinary. Neither looks sad yet.
+- **Lighting:** Warm amber practical light, cooler blue-grey shadow beyond the table.
 - **SFX:** Soft cutlery sounds.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration quiet two-shot of Akira anchor and Amaya anchor eating dinner across a small table, comfortable silence, warm low evening light, intimate everyday atmosphere, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON wide two-shot of Akira Kurogane seated screen-left and Amaya Kurogane screen-right at the same small apartment table, quietly eating simple dinner, relaxed shoulders, natural utensil handling, comfortable sibling silence, warm amber kitchen light against soft blue-grey evening shadows, consistent faces and outfits, no text.
 
-### PANEL 44
-- **Shot / camera:** Close-up on Amaya, slight three-quarter angle.
-- **Visual action:** She looks at Akira more carefully than before, as if deciding whether to ask something.
-- **Text:** Amaya (EN): “Have you noticed anything strange lately?”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Amaya anchor studying Akira with a careful, serious expression, warm light fading into cool shadow, intimate dinner background, no text.
+### PANEL 44 — The question
+- **Panel shape / crop:** Face close-up, approximately 5:4.
+- **Camera:** Slight three-quarter close-up on Amaya from Akira's side of table.
+- **Composition:** Amaya's face and upper shoulder; one violet star earring visible. Background falls softly out of focus, but dinner setting remains recognizable.
+- **Pose:** She pauses with utensil lowered near plate, eyes moving from food to Akira.
+- **Expression:** Warmth becomes careful seriousness. Brows settle, smile fades, eyes hold a question she has not fully decided to ask.
+- **Gaze:** Directly toward Akira off-camera left.
+- **Text:** Amaya: “Have you noticed anything strange lately?”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya Kurogane at dinner, three-quarter angle from Akira's side, silver-lavender hair, lavender-purple eyes and violet star earring consistent, utensil lowered near plate, gaze lifting toward Akira with careful serious concern as her small smile fades, warm light with cool shadow at hair edge, no text.
 
-### PANEL 45
-- **Shot / camera:** Close-up on Akira, three-quarter angle.
-- **Visual action:** He pauses with his chopsticks or fork halfway to his mouth. His eyes lift toward her.
-- **Text:** Akira (EN): “Define strange.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor pausing mid-meal and looking up, observant deep-black eyes, understated curiosity, soft cinematic lighting, no text.
+### PANEL 45 — Define strange
+- **Panel shape / crop:** Face close-up, approximately 5:4.
+- **Camera:** Matching reverse close-up on Akira from Amaya's side, eye-level three-quarter angle.
+- **Composition:** Akira's face and one shoulder; fork/chopsticks paused in lower foreground near mouth. Keep hand anatomy natural if shown.
+- **Pose:** He stops halfway through a bite, eyes lift toward Amaya. Chin remains level.
+- **Expression:** Mild curiosity, not fear. His usual dry humor is momentarily suspended.
+- **Text:** Akira: “Define strange.”
+- **Image prompt:** Premium anime-stylized WEBTOON matching reverse close-up of Akira Kurogane at dinner, three-quarter angle, utensil paused halfway to mouth in lower foreground, deep-black eyes lifting toward Amaya, mild attentive curiosity replacing his usual deadpan expression, same black layered hair and black-white-blue outfit, warm evening light, no text.
 
-### PANEL 46
-- **Shot / camera:** Medium two-shot, slight high angle.
-- **Visual action:** Amaya considers her words. Akira waits, expression neutral but attentive.
-- **Text:** Amaya (EN): “Around the building. On your way home. Anywhere.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium two-shot at dinner, Amaya anchor choosing her words while Akira anchor listens, quiet tension beneath ordinary domestic setting, no text.
+### PANEL 46 — Around the building
+- **Panel shape / crop:** Medium two-shot, approximately 16:10.
+- **Camera:** Slight high angle from the far end of the table, retaining the same screen positions as Panel 43.
+- **Composition:** Amaya screen-right and Akira screen-left. Dinner remains between them. The frame should feel more still than Panel 43.
+- **Pose:** Amaya rests her utensil beside the plate and leans forward only a few centimeters. Akira sits upright, hands now still near his plate.
+- **Expressions:** Amaya careful and restrained; Akira attentive but guarded.
+- **Text:** Amaya: “Around the building. On your way home. Anywhere.”
+- **Image prompt:** Premium anime-stylized WEBTOON medium two-shot from slight high angle at same dinner table, Amaya screen-right leaning forward only slightly with utensil set beside plate and careful restrained expression, Akira screen-left sitting upright with hands still near plate and guarded attentive gaze, same room geography and dinner props, warm practical light and cool evening shadows, no text.
 
-### PANEL 47
-- **Shot / camera:** Close-up on Akira, eye level.
-- **Visual action:** He gives a small shrug, trying to turn the question into a joke.
-- **Text:** Akira (EN): “Only the usual. Bad traffic. Worse prices.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Akira anchor giving a small shrug and dry half-smirk, deep-black eyes, warm kitchen light, no text.
+### PANEL 47 — The joke
+- **Panel shape / crop:** Close-up, approximately 5:4.
+- **Camera:** Eye-level close-up on Akira, three-quarter front.
+- **Composition:** Face and upper shoulders; background softly blurred. Leave negative space to one side for dialogue balloon.
+- **Pose:** One shoulder lifts in a small shrug. If hand is shown, keep it low and relaxed rather than gesturing broadly.
+- **Expression:** Small restrained half-smirk, one brow barely raised. His gaze briefly moves away from Amaya to avoid giving a serious answer.
+- **Text:** Akira: “Only the usual. Bad traffic. Worse prices.”
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Akira Kurogane giving a small restrained shrug and faint half-smirk, one eyebrow barely raised, deep-black eyes briefly shifting away from Amaya, calm dry humor used to deflect a serious question, same hair and outfit, warm kitchen light, no text.
 
-### PANEL 48
-- **Shot / camera:** Close-up on Amaya's face, held beat.
-- **Visual action:** She does not laugh. Her eyes remain on him for a fraction too long, then she looks down.
-- **Text:** None.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration close-up of Amaya anchor not quite smiling, concern held behind composed eyes, gaze lowering slightly, quiet emotional subtext, no text.
+### PANEL 48 — Amaya does not laugh
+- **Panel shape / crop:** Held face close-up, approximately 5:4.
+- **Camera:** Static eye-level close-up on Amaya.
+- **Composition:** Amaya centered with enough shoulder and hair to preserve silhouette; background quiet and softly blurred.
+- **Pose:** She remains still. Her gaze stays on Akira for one beat, then lowers toward her plate. No sudden turn.
+- **Expression:** She does not smile or laugh. Concern remains behind composed eyes; lips close gently. Avoid tears or overt distress.
+- **Lighting:** Warm key light remains, but one side of her face falls into a soft cool shadow.
+- **Text:** None. Let the held beat carry the meaning.
+- **Image prompt:** Premium anime-stylized WEBTOON static close-up of Amaya Kurogane holding Akira's gaze for a brief beat without laughing, composed lavender-purple eyes carrying restrained concern, lips gently closed, then gaze lowering slightly, silver-lavender hair framing her face, warm practical light with a soft cool shadow, no tears, no text.
 
-### PANEL 49
-- **Shot / camera:** Bedroom doorway / corridor, medium-long shot from behind Akira.
-- **Visual action:** Later that night, Akira walks into his room. The apartment is dim and quiet. Amaya remains alone in the living area.
-- **Text:** Narration (EN): “Some questions were easier to leave unanswered.”  
-- **Image prompt:** Premium anime-stylized WEBTOON illustration medium-long view down a dim apartment corridor at night, Akira anchor seen from behind walking into his bedroom, Amaya anchor a distant quiet silhouette in the living area, restrained blue-grey shadows and warm practical light, no text.
+### PANEL 49 — Separate rooms
+- **Panel shape / crop:** Tall corridor panel, approximately 2:3.
+- **Camera:** Rear medium-long shot from the living area looking down the short apartment corridor toward Akira's bedroom.
+- **Composition:** Akira is seen from behind near the bedroom doorway, moving into the room. Amaya remains farther back in the living/dining area, softly visible but not posed dramatically. Corridor proportions must remain short and consistent with the approved apartment layout.
+- **Akira pose:** Back view, right hand lightly touching the doorframe or door edge, left arm relaxed. Bag is no longer on shoulder and may rest near the entrance only if visible consistently; safest is to keep bag outside the crop.
+- **Amaya pose:** Still in living area, body turned slightly toward the corridor, hands relaxed near her sides.
+- **Lighting:** Warm living-area practical light fades into cool blue-grey bedroom shadow. No moonbeam or supernatural effect.
+- **Text:** Narration: “Some questions were easier to leave unanswered.”
+- **Image prompt:** Premium anime-stylized WEBTOON tall rear medium-long view down a short modest apartment corridor at night, Akira Kurogane seen from behind entering his bedroom with one hand lightly touching the doorframe, Amaya Kurogane a quiet distant figure in the living area, consistent compact apartment layout, warm living-room practical light fading into cool blue-grey bedroom shadows, restrained emotional distance, no text.
 
-### PANEL 50
-- **Shot / camera:** Final tall close-up, slow visual reveal from drawer to object.
-- **Visual action:** Amaya opens a drawer and lifts a small old pendant wrapped in dark cloth. The pendant catches a brief, cold silver glint. Do not show readable symbols or explain its design. End on the reflected light, not on a supernatural burst.
-- **Text:** None.
-- **SFX:** A faint, almost inaudible TINK.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration final vertical close-up of Amaya's hands carefully opening a modest drawer and lifting a small old pendant wrapped in dark cloth, the pendant surface catching one brief cold silver glint, mysterious but restrained, intimate apartment night lighting, no visible magical blast, no readable symbols, no text.
+### PANEL 50 — The old pendant
+- **Panel shape / crop:** Tall final close-up, approximately 2:3. Use a slow visual reveal within one still composition, not multiple inset frames.
+- **Camera:** Close over-the-shoulder / hand-level view from slightly above the open drawer.
+- **Composition:** Drawer occupies lower-middle frame. Dark cloth rests inside. Amaya's hands lift a small old pendant from the cloth. Her silver-lavender hair and a narrow portion of her sleeve may appear softly at the upper edge to identify her without showing her full face.
+- **Pendant design:** Small, aged family pendant with restrained, non-readable surface detail. Do not add a clear moon symbol, text, engraving, gem, chain design, or mechanical feature not specified in the script. Keep it partially obscured by cloth and fingers.
+- **Hands:** Both hands visible only as needed. Left hand supports the cloth; right hand lifts the pendant carefully. Five distinct fingers on each visible hand, correct thumbs, natural grip, no fused fingers.
+- **Action:** The pendant catches one brief cold silver reflection from an ordinary light angle. It does not emit light. The silver is a reflected glint, not an aura.
+- **Expression / emotion:** Amaya's face is mostly outside frame; her careful handling implies private concern. Do not reveal a readable symbol or explanation.
+- **Lighting:** Dim warm apartment practical light, with a single cool silver highlight on the pendant surface. Keep bloom minimal.
+- **Text / SFX:** No dialogue. Add only a very faint “TINK” if desired; do not make it sound like activation.
+- **Image prompt:** Premium anime-stylized WEBTOON final tall close-up from slightly above an open modest apartment drawer, Amaya Kurogane's left hand supporting a piece of dark cloth while her right hand carefully lifts a small old family pendant, both hands anatomically correct with five distinct fingers and natural thumb placement, pendant mostly obscured and with no readable symbols or defined magical design, one brief cold silver reflected glint on its surface rather than emitted light, dim warm apartment lighting, restrained mystery, no aura, no projection, no text.
 
 ---
 
-## 6. English-language production standard
+## 6. Chapter-end state
 
-All visible lettering in Chapter 001 artwork must be English only: dialogue, narration, signs when readable, and sound effects where applicable. Do not include Indonesian translations, bilingual duplicate balloons, or mixed-language captions in the artwork. Keep Akira's lines dry and concise; keep Amaya warm, direct, and understated. Indonesian localization is deferred to a separate later edition and must not be mixed into the English master artwork.
+- Akira has completed an ordinary day and has noticed an anonymous watcher, but he has no proof of who the person was or why they watched the building.
+- Akira's intelligence is established through practical observation and a small ordinary social deduction, not through supernatural perception.
+- Amaya's concern is visible but unexplained. She does not disclose the hidden world or her lineage.
+- The old pendant is introduced visually as a private family object. Its function and origin remain unknown to the reader.
+- No supernatural attack, combat, power activation, transformation, or confirmed watcher identity occurs in this chapter.
 
-## 7. Scroll rhythm and lettering notes
+## 7. Production continuity checklist
 
-- Panels 01–03: slow establishing descent from city to bedroom.
-- Panels 04–08: quick comedic beats; keep panels 07–08 close enough to land the exchange.
-- Panels 09–18: use tall light-reveal panel 10, then shorter dialogue/action beats.
-- Panels 19–29: relaxed two-shot rhythm; avoid overfilling speech balloons.
-- Panels 30–38: slow the scroll. Panels 31–35 should create a subtle visual question, not a jump scare.
-- Panels 39–48: return to warm, ordinary pacing; let Panel 48 hold a quiet emotional beat.
-- Panels 49–50: add generous vertical spacing before the final pendant reveal. The silver glint should be small and controlled.
+### Character QC
+- [ ] Akira face, hair silhouette, deep-black eyes, height/build, and Standard Casual outfit match approved reference in every panel.
+- [ ] Akira wears only a plain sleep shirt during the wake-up sequence; complete Standard Casual outfit is consistent from Panel 15 onward.
+- [ ] Amaya's silver-lavender hair, lavender-purple eyes, violet star earrings, face identity, and Elegant Casual Design 01 remain consistent.
+- [ ] Expressions vary according to the panel; no permanent smile or permanently emotionless face.
+- [ ] Hands show correct five-finger anatomy, natural thumb placement, and plausible wrist alignment.
 
-## 8. Production QC checklist
+### Environment / prop QC
+- [ ] Apartment remains modest and compact; no luxury-residence features.
+- [ ] Bedroom window, bed, bedside table, phone, pen, curtain and door positions remain stable.
+- [ ] Kitchen ceiling fixture is the same object in Panels 15–18 and is steady after Panel 18.
+- [ ] Dining table screen geography remains Akira left / Amaya right in breakfast and dinner sequences.
+- [ ] Phone, pen, keyring, bag, receipt, dinner plates, drawer, cloth and pendant remain consistent.
+- [ ] Exterior apartment facade is consistent between Panels 01–02 and Panel 39.
 
-- [ ] Akira's face, black layered hair, deep-black eyes, height/build silhouette, and Standard Casual outfit match approved references in every panel.
-- [ ] Amaya's silver-lavender hair, lavender-purple eyes, violet star earrings, approved facial identity, and Elegant Casual Design 01 outfit match the owner-approved reference whenever visible.
-- [ ] No unexplained outfit, hair, eye-color, or body-proportion changes.
-- [ ] No Origin transformation, combat costume, weapon, or overt power use.
-- [ ] Watcher remains anonymous and is not confirmed as supernatural.
-- [ ] Pendant remains unidentified; silver glint is brief and ambiguous.
-- [ ] Dialogue balloons have room; no generated text in art.
-- [ ] English master dialogue is consistent; any later Indonesian localization preserves the same plot intent in a separate edition.
-- [ ] Panel order and visual direction read clearly on a narrow phone screen.
-- [ ] Chapter ends on mystery and emotional tension, not an action cliffhanger.
+### Mystery / story QC
+- [ ] Watcher remains anonymous, distant, and unclassified.
+- [ ] The bus only occludes the watcher; no teleportation or disappearance effect is shown.
+- [ ] Classroom deduction remains an ordinary observation, not a power.
+- [ ] Pendant produces only a reflected silver glint in Panel 50; no activation or readable detail.
+- [ ] No unscripted power, symbol, weapon, faction, family-history reveal, or supernatural explanation is added.
 
-## 9. Creator review points
+### Image production QC
+- [ ] Generate lineart first for every panel.
+- [ ] Generate color pass from the approved lineart composition; do not change pose, crop, camera, or prop placement.
+- [ ] Use approved character and environment image references.
+- [ ] No baked-in lettering, logos, captions, speech balloons, or watermarks.
+- [ ] Inspect anatomy, hands, fingers, eyes, hair silhouette, perspective, and repeated props before accepting.
+- [ ] Owner visual QC and publisher approval remain separate from script completion.
 
-The following remain **PROPOSED / OPEN**, not canon-locked by this script:
-1. Exact apartment layout and city district.
-2. Whether Akira's daytime routine is explicitly school or another ordinary setting; this chapter keeps the school sequence off-panel to avoid inventing classmate identities.
-3. Exact pendant design, provenance, and function.
-4. Identity and motive of the watcher.
-5. Amaya's precise knowledge of the watcher at this point; the pendant's hidden function remains author-side information and is not disclosed to the reader.
-6. Final dialogue wording and localization.
-
-**End of Chapter 001 production draft.**
-
-
-## 10. Language lock for current production
-
-The current production master is **English-only**. Every generated panel and any lettering added in post-production must use English consistently. Do not place Indonesian text in the image. Indonesian localization can be prepared separately after the English chapter is complete and approved.
-
-
-## 11. Production revision note
-
-This revision synchronizes Amaya's on-page visual anchor with the owner-approved identity and selected everyday outfit in 11_VISUAL_BIBLE/primary_visual_validation.md. It does not alter the 50-panel story structure, the anonymous watcher, or the restricted Moonveil Pendant reveal. The chapter remains a draft until the publisher accepts the script and the generated panels pass visual QC.
+**Final script status: DETAILED PRODUCTION DRAFT — NOT YET VISUALLY APPROVED.**
