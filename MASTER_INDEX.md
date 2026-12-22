@@ -36,6 +36,7 @@
 - [Character Index](04_CHARACTERS/character_index.md)
 - [Master Character Register — Batch 01 (14 Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_01.md)
 - [Master Character Register — Batch 02 (8 Arcane Academy Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_02.md)
+- [Master Character Register — Batch 03 (8 Lost Kingdom & Lunar Legacy Entries + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_03.md)
 - [Character Arc Engineering Matrix (Proposed)](04_CHARACTERS/character_arc_engineering_proposed.md)
 - [Akira Kurogane — Main Protagonist](04_CHARACTERS/akira_kurogane.md)
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
