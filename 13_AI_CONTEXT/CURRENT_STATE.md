@@ -662,3 +662,14 @@ Last updated: 2026-12-22
 - [x] Moonlight produces only a brief reflected silver glint on the passive pendant; no image, message, or directional signal occurs.
 - [x] An unknown sender messages: “If you want your sister alive, stop looking.” Sender identity and motive remain unknown.
 - Akira remains Stage 0 and injured. Amaya's location and condition remain unknown. Artwork, lettering, visual QC, and publisher approval are pending.
+
+## Latest episode script — Chapter 021
+- Chapter 021 — No Way Back is drafted as a 50-panel English-master vertical WEBTOON script: `09_EPISODES/chapter_021_no_way_back.md`.
+- Akira traces the threatening message only to a disposable relay/shared public network; the sender remains unknown.
+- A witness reports a blurred recollection of the attack. Its cause remains unexplained.
+- A second unknown message exploits Akira's financial and personal vulnerability; its sender's relationship to the first message remains unknown.
+- Akira nearly confronts an innocent passerby, recognizes his mistake, apologizes, and disengages.
+- Akira compares his rough sketch of the Envoy's insignia with the surviving incident record and identifies the same incomplete mark through ordinary observation.
+- Akira remains Stage 0 and injured. Amaya remains missing. The Moonveil Pendant remains passive.
+- Next planned script: Chapter 022 — The Unknown Symbol.
+- Chapter 021 artwork, lettering, visual QC, and publisher approval remain pending.
