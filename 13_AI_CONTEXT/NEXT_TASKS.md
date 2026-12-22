@@ -334,3 +334,13 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Preserve the passive Moonveil Pendant; the investigative lead comes only from Akira's sketch-to-record comparison.
 - [ ] Next script: Chapter 022 — The Unknown Symbol.
 - [ ] Keep artwork, lettering, visual QC, and publisher approval separate from script completion.
+
+## 2026-12-22 — Chapter 022 script draft completed
+- [x] Added `09_EPISODES/chapter_022_the_unknown_symbol.md` as a 50-panel English-master vertical WEBTOON production draft.
+- [x] Akira compares the incomplete insignia with ordinary public records and an old utility map; the map offers a lead, not proof.
+- [x] Akira finds a matching partial mark on a sealed service door at a disused transit site.
+- [x] A hostile creature patrols the perimeter; Akira avoids it and does not engage.
+- [x] Akira overhears two unidentified figures discuss “the lunar extraction” and a “failed perimeter”; identities and meanings remain unresolved.
+- [x] An unidentified person catches Akira from behind and says: “If I wanted you dead, you wouldn't have heard me.”
+- [ ] Next production script: Chapter 023 — The First Hunter. Reveal the unknown person as the hunter only in accordance with the Chapter 023 outline; keep the hunter's agenda and trustworthiness limited.
+- [ ] Chapter 022 artwork, lettering, visual QC, and publisher approval remain pending.
