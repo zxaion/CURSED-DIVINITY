@@ -818,3 +818,10 @@
 - Preserved Seven Origins versus Genesis distinction, First Creator mysteries, bounded GENESIS NULL, Eternal Soul Stone limits, Nameless Subject ambiguity, and Amaya's Lunar Accord agency/costs.
 - Added the seven-batch roster completion table: 62 registered identities across seven batches.
 - Written designs only. Character-sheet artwork, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Chapter 002 detailed production revision
+- Expanded `09_EPISODES/chapter_002_the_lazy_genius.md` with a panel-by-panel visual execution pass for all 50 panels.
+- Added explicit camera/framing, composition, blocking, expression, lighting, prop continuity, hand anatomy, screen direction, and time-of-day controls.
+- Preserved the existing plot, dialogue, ordinary school incident, passive pendant, and unidentified watcher hook.
+- Added lineart-first / matching full-color production guidance and a separate visual QC gate. Script revision does not imply artwork approval.
