@@ -449,3 +449,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Batch 06 — Saga VI: The Eternal Moon (Chapters 421–560), eight written entries (47–54).
 - [ ] Batch 07 — Saga VII: The Last Creation (Chapters 561–700); inspect final-saga architecture, origin-era lore, endgame antagonist roles, unresolved mysteries, and all existing named canon before adding identities.
 - [ ] Generate lineart-first and matching full-color character sheets for Batches 01–06; run identity, turnaround, anatomy, hands, costume, and accessory QC separately from written completion.
+
+
+## Character register — seven-batch plan completed
+- [x] Batch 07 — Saga VII: The Last Creation (Chapters 561–700), eight written entries (55–62).
+- [x] Seven-batch main-series character register: 62 identities (14 + six batches of 8).
+- [ ] Generate lineart-first and matching full-color character sheets for Batches 01–07; run identity, turnaround, anatomy, hands, costume, and accessory QC separately from written completion.
+- [ ] Audit all 62 entries against final scripted chapter appearances and update exact debut chapter, status, relationships, and fate only when supported by approved scripts.
+- [ ] Keep movie-only characters in a separate register; do not mix them into the 700-chapter main-series count.
