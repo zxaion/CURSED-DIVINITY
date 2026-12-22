@@ -886,3 +886,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Kept the disappearance pattern unverified and unattributed; no named organization, faction, or mechanism is identified.
 - Kept Amaya's knowledge limited, Akira at Stage 0, the residue inactive, and the Moon ordinary. The rooftop silhouette remains anonymous and is not linked to earlier observers.
 - Added lineart-first/matching-color workflow, separate lettering and publisher gates, and chapter-level acceptance checks. Artwork and publisher approval remain pending.
+
+## 2026-12-23 — Chapter 007 detailed production revision
+- Expanded `09_EPISODES/chapter_007_the_broken_moon.md` with panel-specific camera/framing, character blocking, facial acting, street geography, prop continuity, lighting, anatomy, and image-generation controls for all 50 panels.
+- Preserved the existing story and dialogue. The lunar seam remains an angle-dependent cross-realm continuity distortion; the Human Realm Moon is physically whole.
+- Kept phone captures inconsistent, anomalies localized, civilian disorientation brief, the air fold non-portal, and pale symbols unreadable and unremembered by Akira.
+- Amaya's whispered name remains indistinct; the pendant remains a static inactive object. The observer remains unidentified and unlinked to prior observers.
+- Akira remains Stage 0. Added matching lineart/color workflow and separate artwork, lettering, visual QC, and publisher gates. No artwork approval is implied.
