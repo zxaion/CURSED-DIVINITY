@@ -1,6 +1,6 @@
 # CURRENT STATE
 
-Last updated: 2026-12-22
+Last updated: 2026-12-23
 
 ## Repository
 - GitHub: https://github.com/zxaion/CURSED-DIVINITY
@@ -770,3 +770,11 @@ Last updated: 2026-12-22
 - The seven-batch main-series roster now contains 62 registered identities. This is written roster completion under the current plan, not a claim that all incidental roles are registered.
 - Canon guardrails preserve the Seven Origins / Genesis distinction, First Creator and Subject mysteries, bounded GENESIS NULL and Stone, and Amaya's Lunar Accord agency and costs.
 - Artwork and visual approval are not complete; only written character designs are complete.
+
+
+## 2026-12-23 — Chapter 002 detailed production revision
+- [x] Revised `09_EPISODES/chapter_002_the_lazy_genius.md` with a detailed panel execution layer for all 50 panels.
+- [x] Added panel-specific framing, camera, composition, character blocking, expression, prop/anatomy, lighting, and continuity locks.
+- [x] Added global lineart-first / matching full-color workflow and mobile lettering / QC controls.
+- [ ] Chapter 002 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 003 — Breakfast War after this revision pass.
