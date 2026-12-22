@@ -707,3 +707,13 @@
 - Under moonlight, the passive Moonveil Pendant catches a brief reflected silver glint only. It produces no image, message, or directional signal.
 - The chapter ends with an unknown-sender message: “If you want your sister alive, stop looking.” Sender identity and motive remain unknown.
 - Akira remains Stage 0 and injured; Amaya's location and condition remain unknown. Artwork and publisher approval remain pending.
+
+## 2026-12-22 — Chapter 021 — No Way Back
+- Added `09_EPISODES/chapter_021_no_way_back.md` as a 50-panel English-master production draft.
+- Akira traces the Chapter 020 threatening message to a disposable relay/shared public network, without identifying a sender or individual device.
+- Akira questions witnesses near the last known locations. One witness reports an incomplete/blurred recollection of the attack; no cause, faction, or memory-alteration mechanism is established.
+- A second unknown message references Akira's financial and personal vulnerability. Its sender may or may not be the first sender; the relationship remains OPEN.
+- Akira briefly and wrongly challenges an innocent passerby, recognizes the lack of evidence, apologizes, and does not escalate physically.
+- Akira compares his rough sketch of the Envoy's insignia with the surviving incident record and finds the same incomplete mark. This is ordinary observation; the pendant does not reveal or project anything.
+- Akira packs practical essentials, including the passive Moonveil Pendant. He remains Stage 0 and injured; Amaya remains missing.
+- Next script: Chapter 022 — The Unknown Symbol. Artwork, lettering, visual QC, and publisher approval remain pending.
