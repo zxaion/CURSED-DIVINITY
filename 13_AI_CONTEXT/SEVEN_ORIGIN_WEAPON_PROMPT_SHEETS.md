@@ -299,3 +299,137 @@ Before approving any generated weapon sheet:
 - Confirm no text, watermark, labels, or cropped weapon parts.
 - Confirm blade edges, points, guards, sockets, and grips remain clearly readable.
 - Mark each design as PROPOSED until the project owner explicitly approves it.
+
+
+---
+
+# 13. REVISED SEVEN ORIGIN WEAPON LINEUP — DISTINCT WEAPON CLASSES
+
+**This section supersedes Sections 2–10 above wherever the previous weapon type or prompt conflicts with this revised lineup.** Previous names and designs are deprecated proposals, not canon. The new designs remain proposals pending individual approval.
+
+## 13.1 New weapon assignment
+
+| Origin | New weapon name | Weapon class | Distinct silhouette |
+|---|---|---|---|
+| SOLARIUS | SURYA KERIS | Keris / dagger | Wavy blade and sculptural hilt |
+| TSUKUYOMI | LUNAR VEIL | Recurve bow | Two swept limbs and visible bowstring |
+| TERRANUS | GAIA FISTS | Paired gauntlets | Full-finger hand and forearm armor |
+| AETHERION | PARALLAX-9 | Fictional arcane pistol | Compact one-handed sidearm |
+| CHRONOS | AEON STAFF | Staff | Long blunt-ended shaft with central collars |
+| NOXARIS | ECLIPSE REAPER | Scythe | Long shaft and one sweeping crescent blade |
+| RESONARA | HARMONIC DISCIPLES | Paired chakrams | Two complete circular ring-blades |
+
+Only SURYA KERIS uses a keris as its direct traditional design reference. The other six are different weapon classes and must not be redesigned as swords, sabers, spears, or poleblades. Their silhouettes must remain distinguishable in solid black monochrome.
+
+## 13.2 SOLARIUS — SURYA KERIS
+
+**Design:** An original fantasy keris directly inspired by the recognizable Javanese keris form. This is the only keris in the Seven Origin set.
+
+**Prompt — lineart master:**
+
+Create a professional Korean fantasy manhwa weapon reference sheet for **SURYA KERIS**, Akira Kurogane's proposed SOLARIUS weapon. Design a clearly recognizable original Javanese keris-inspired dagger, not a katana or generic sword. Give it a medium-length blade with five elegant visible luk (waves), a strong central spine, refined pointed tip, asymmetrical sculptural dark-charcoal hilt with a graceful curved grip, and compact pale-gold collar. Add flowing pamor-inspired surface pattern zones as original fantasy metal craftsmanship; do not copy a specific sacred or ceremonial pattern. Add restrained solar geometry around the hilt collar only. Show front, reverse, side, three-quarter, unsheathed full view, hilt close-up, blade-wave close-up, collar detail, and scale reference. Make the keris identity unmistakable in monochrome silhouette. Clean precise black lineart, neutral light-grey background, consistent geometry, entire weapon visible, no character, no text, no watermark.
+
+**Color direction:** pale silver-white blade, restrained warm-gold pamor accents, charcoal hilt, muted ivory and pale-gold collar. Solar light should be a narrow warm reflection, not flames.
+
+**Negative prompt:** katana, wakizashi, straight European dagger, generic knife, oversized fantasy sword, copied sacred or ceremonial motifs, oversized sunburst, excessive gold, flames, photorealism, 3D CGI, cropped weapon, inconsistent blade waves, text, watermark.
+
+## 13.3 TSUKUYOMI — LUNAR VEIL
+
+**Design:** Tall elegant recurve bow. No blade, spearhead, or firearm.
+
+**Prompt — lineart master:**
+
+Create a professional Korean fantasy manhwa weapon reference sheet for **LUNAR VEIL**, Akira Kurogane's proposed TSUKUYOMI weapon. Design a tall elegant recurve bow with two swept crescent-inspired limbs, a narrow ergonomic central grip, and a clearly connected bowstring. Its silhouette must read unmistakably as a bow. Use a refined moon-silver frame, midnight-blue grip, subtle blue-grey channels, and a few restrained lunar phase details near the limb roots. Keep the design graceful, balanced, and coherent. Show front, reverse, side profile, three-quarter, full bow silhouette, grip close-up, upper and lower limb tips, string attachment details, and scale reference. Include one simple matching arrow as a small accessory reference only. Crisp black-and-white lineart, neutral light-grey background, entire bow visible, no character, no text, no watermark.
+
+**Color direction:** moon-silver limbs, midnight-blue grip, cool blue-grey inner channels, faint pale lunar highlights.
+
+**Negative prompt:** sword, saber, spear, crossbow, firearm, compound-bow cams, oversized crescent blade, extra bowstrings, disconnected limbs, floating moon shards, photorealism, 3D CGI, cropped bow, text, watermark.
+
+## 13.4 TERRANUS — GAIA FISTS
+
+**Design:** A matched pair of heavy full-finger gauntlets with integrated forearm bracers.
+
+**Prompt — lineart master:**
+
+Create a professional Korean fantasy manhwa weapon reference sheet for **GAIA FISTS**, Akira Kurogane's proposed TERRANUS weapon. Design a matched pair of powerful full-finger gauntlets with integrated forearm bracers. Their silhouette must clearly read as wearable hand armor, not handheld weapons. Build the outer plates from layered angular forms inspired by stone strata, with broad knuckle guards, articulated finger segments, protected thumbs, and sturdy forearm shells. Keep the hands functional and anatomically coherent, with exactly five fingers including correctly placed thumbs on each gauntlet. Show both gauntlets together, back-of-hand view, palm view, open-hand pose, closed-fist pose, side profile, forearm construction, finger articulation close-up, and scale reference. Clean black-and-white lineart, neutral light-grey background, consistent pair design, no character, no text, no watermark.
+
+**Color direction:** basalt-black metal, dark iron, restrained aged-bronze joints, tiny mineral-green inlays. No glowing green cracks.
+
+**Negative prompt:** sword, blade, claws, oversized spikes, stone hammer, handheld shield, extra or missing fingers, fused fingers, malformed thumbs, bulky robot hands, photorealism, 3D CGI, cropped gauntlets, text, watermark.
+
+## 13.5 AETHERION — PARALLAX-9
+
+**Design:** Compact one-handed fictional arcane pistol. It must be a fantasy prop, not a realistic firearm replica.
+
+**Prompt — lineart master:**
+
+Create a professional Korean fantasy manhwa weapon reference sheet for **PARALLAX-9**, Akira Kurogane's proposed AETHERION weapon. Design an original compact one-handed arcane sidearm with a recognizable pistol silhouette: ergonomic grip, enclosed trigger guard, compact upper housing, and a short integrated front aperture. This is a fictional fantasy prop, not a realistic firearm replica. Use matte black and dark-indigo surfaces, pale-silver alignment rails, and restrained cyan geometric inlays. Integrate a small enclosed spatial lens into the front housing, with precise geometric framing and no floating components. The design should suggest spatial calibration and pinpoint accuracy. Do not depict ammunition, magazines, realistic firing mechanisms, or technical internal firearm details. Show left side, right side, top, front, rear, grip close-up, front aperture close-up, and scale reference. Crisp professional black lineart, neutral light-grey background, entire sidearm visible, no character, no text, no watermark.
+
+**Color direction:** matte black and dark indigo, pale silver rails, a small restrained cyan lens reflection.
+
+**Negative prompt:** realistic modern handgun, military firearm, ammunition, bullets, magazine, realistic firearm internals, tactical accessories, rifle, shotgun, sword, floating portal rings, excessive neon, photorealism, 3D CGI, cropped weapon, text, watermark.
+
+## 13.6 CHRONOS — AEON STAFF
+
+**Design:** Long straight staff with blunt capped ends. No blade, spear point, hook, or axe head.
+
+**Prompt — lineart master:**
+
+Create a professional Korean fantasy manhwa weapon reference sheet for **AEON STAFF**, Akira Kurogane's proposed CHRONOS weapon. Design a long elegant balanced fantasy staff with a straight dark shaft and blunt capped ends. It must have no blade, spear point, hook, or axe head. Its defining feature is a compact central calibration assembly consisting of three narrow concentric collars physically fixed around the shaft. Add muted antique-silver and bronze fittings, fine abstract index marks without numbers or lettering, and a few tiny pale-gold markers along the shaft. Keep the construction clean, practical, and visually precise. The staff should communicate measured sequence and temporal calibration without resembling a literal clock. Show full-length front, reverse, side, three-quarter, central assembly close-up, both end-cap details, grip-zone details, and scale reference. Crisp black-and-white lineart, neutral light-grey background, entire staff visible, no character, no text, no watermark.
+
+**Color direction:** dark blackened shaft, antique silver collars, muted bronze fittings, tiny pale-gold markers.
+
+**Negative prompt:** spearhead, blade, scythe, poleaxe, sword, clock face, hourglass, floating rings, oversized gears, complex machinery, text, numbers, photorealism, 3D CGI, cropped staff, watermark.
+
+## 13.7 NOXARIS — ECLIPSE REAPER
+
+**Design:** Full-length scythe with one large asymmetric crescent blade.
+
+**Prompt — lineart master:**
+
+Create a professional Korean dark-fantasy manhwa weapon reference sheet for **ECLIPSE REAPER**, Akira Kurogane's proposed NOXARIS weapon. Design a full-length scythe with a long dark shaft, practical two-handed grip zone, and one large asymmetric crescent blade mounted at the upper end. The blade must have a clearly readable inward-facing cutting curve and a strong reinforced root. Its silhouette must unmistakably read as a scythe, not a sword, spear, or ordinary poleblade. Use matte charcoal-black metal with a narrow desaturated-silver cutting edge and restrained abstract negative-space engraving near the blade root. Keep the shaft dark, clean, and balanced, with a simple functional end cap. Show front, reverse, side, three-quarter, full-length silhouette, blade close-up, socket construction, grip zone, and scale reference. Clean black lineart, neutral charcoal-grey background, entire weapon visible, no character, no text, no watermark.
+
+**Color direction:** matte charcoal-black blade, desaturated silver edge, dark graphite shaft, extremely restrained cool-grey reflections.
+
+**Negative prompt:** sword, katana, spear, poleblade, double scythe, two blades, skulls, bones, horns, spikes, demonic decoration, giant black flames, smoke obscuring the blade, photorealism, 3D CGI, cropped weapon, text, watermark.
+
+## 13.8 RESONARA — HARMONIC DISCIPLES
+
+**Design:** A matched pair of complete circular chakram-style ring-blades.
+
+**Prompt — lineart master:**
+
+Create a professional Korean fantasy manhwa weapon reference sheet for **HARMONIC DISCIPLES**, Akira Kurogane's proposed RESONARA weapons. Design a matched pair of elegant circular chakram-style ring-blades. Each weapon must have a complete circular silhouette, a clearly open central space, and a coherent continuous ring body. Give the pair complementary but related geometry: one ring has a slightly broader outer band, while the other has a more finely segmented inner pattern. Integrate restrained silver rails and small protected resonator details into the ring construction. Use deep indigo-black metal as the base design language, with subtle geometric harmonic markings. The weapons must read unmistakably as paired ring-blades, not tuning forks, shields, gears, or circular saws. Keep the outer edges clean and controlled rather than covered in spikes. Show both weapons together, each ring separately, front, reverse, side thickness, three-quarter, inner grip/contact details, resonator close-up, and scale reference. Clean black-and-white lineart, neutral light-grey background, consistent pair geometry, no character, no text, no watermark.
+
+**Color direction:** deep indigo-black metal, pearl-silver rails, very restrained cyan-violet resonator accents.
+
+**Negative prompt:** tuning fork, spear, staff, bow, shield, gear, circular saw, mechanical wheel, incomplete ring, disconnected ring sections, excessive spikes, floating components, rainbow neon, photorealism, 3D CGI, cropped ring, text, watermark.
+
+## 13.9 Universal negative prompt
+
+photorealistic, realistic 3D render, Unreal Engine CGI, western comic style, chibi, messy sketch, blurry lineart, inconsistent geometry, inconsistent proportions between views, duplicated weapon, cropped weapon, missing components, floating parts, excessive ornament, unreadable silhouette, random runes, text, typography, logo, watermark, collage, multiple unrelated weapons, character holding the weapon, hands obscuring the weapon.
+
+## 13.10 Monochrome silhouette approval test
+
+Before coloring, render all seven as solid black silhouettes on white:
+1. SURYA KERIS — wavy keris blade and sculptural hilt.
+2. LUNAR VEIL — recurve bow with two swept limbs and string.
+3. GAIA FISTS — paired full-finger gauntlets.
+4. PARALLAX-9 — compact one-handed pistol.
+5. AEON STAFF — long blunt-ended staff with central collars.
+6. ECLIPSE REAPER — long shaft and single crescent scythe blade.
+7. HARMONIC DISCIPLES — two complete circular ring-blades.
+
+If any two are confused at thumbnail size, revise the silhouette before adding color or effects.
+
+## 13.11 Canon and approval checklist
+
+- Exactly seven weapons for the Seven Origins.
+- Only SOLARIUS uses a keris as its direct traditional reference.
+- The other six classes are distinct: bow, gauntlets, fictional arcane sidearm, staff, scythe, and paired chakrams.
+- No repeated sword, saber, spear, or poleblade design among the seven.
+- NULL GENESIS has no eighth weapon.
+- No design becomes canon before explicit owner approval.
+- Check consistent geometry across all views.
+- Generate and approve lineart before the separate full-color hand-painted anime pass.
+- Keep the Korean fantasy manhwa visual language, not photorealistic or 3D CGI.
