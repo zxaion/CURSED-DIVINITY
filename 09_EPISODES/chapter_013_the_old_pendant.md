@@ -404,9 +404,228 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **SFX:** —
 - **Image prompt:** Final vertical close-up of Amaya's hand holding the unchanged pendant, Akira's incomplete abstract sketch softly visible on table behind, restrained emotional anime manhwa composition, no glow, no text.
 
+
 ---
 
-## 5. Chapter-end state
+# 5. DETAILED PANEL VISUAL EXECUTION PASS
+
+**Application:** The following notes specify the visual realization of the existing 50 story panels. Preserve every original panel event, dialogue line, SFX and sequence. These notes add no new story beat.
+
+#### PANEL 01 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Vertical exterior establishing panel at evening. Use a restrained 24–28 mm equivalent wide view from street level, apartment building occupying the upper two-thirds with a few warm windows. The Kurogane unit is not explicitly marked; no watcher, silhouette, or ominous symbol. Traffic and evening atmosphere only.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 02 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Interior wide shot from living-room entrance toward the familiar storage wall and window. The folded cloth is visible at the drawer/shelf location already established by prior chapters. Keep the room empty and quiet; no pendant visible yet. Preserve the apartment's existing furniture and warm practical lighting.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 03 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium three-quarter profile of Akira near the kitchen counter, framed waist-up. His shoulders are relaxed except for a subtle guard on the previously injured side. He listens toward the entry corridor; expression mildly impatient, not frightened. Keep his approved black layered hair, deep-black eyes and Standard Casual outfit.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 04 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Phone insert from Akira's point of view. Generic lock-screen / message interface with no readable content, sender, timestamp, badge or notification. The hand holds the phone naturally; do not introduce any new message or imply a reply to Chapter 012's encrypted sender.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 05 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium close-up with Akira's eyeline traveling from the entry door to the storage drawer. Use a small head turn rather than a dramatic camera whip. Keep the drawer in the background on the correct side of the room and maintain his guarded posture.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 06 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close insert on the drawer handle and Akira's hand. Fingers hover, then rest lightly; show five fingers and a correctly placed thumb. The drawer remains closed in this panel. No pendant, cloth or hidden mechanism visible.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 07 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Side-profile close-up at eye level. Akira remembers Amaya's warning through his expression only; do not add a flashback panel, ghost image, overlay text or visualized memory. His eyes narrow slightly and jaw sets, showing hesitation.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 08 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium shot from the living-room side as Akira pulls the drawer open slowly. His uninjured hand does most of the work; avoid strain or a sudden twist. Drawer slides straight along its rails and remains attached to the cabinet.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 09 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Top-down drawer insert. The familiar folded cloth lies neatly inside, with no other item added or missing. Preserve the cloth's plain color and fold shape; no pendant chain should protrude yet.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 10 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of both hands lifting the cloth by its outer edges. The pendant remains mostly concealed inside. Natural finger articulation and fabric tension; keep the metal from appearing through the cloth before the next reveal.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 11 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Dedicated prop close-up: the established Moonveil Pendant rests inside the cloth, fully matching its approved silhouette, scale, material and existing engraving. It is inert, unlit and physically ordinary. No new gem, chain ornament, symbol or design feature.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 12 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of Akira looking down just outside frame. His expression is analytical and slightly resentful. Keep enough negative space for the exact line; do not show a second pendant or a reflection that changes its shape.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 13 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Over-shoulder view of Akira holding the pendant in the cloth. He compares its crescent-like outline to his vague memory of earlier incidents, but the two shapes must not align cleanly. Do not show a notebook in the background; it has not yet been introduced into this examination sequence. No complete glyph.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 14 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Macro on the pendant's already-established engraved surface. Show age through tiny scratches and gentle wear only. Do not add a second pattern in this panel; the secondary subsurface detail has not yet been seen.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 15 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium tracking shot as Akira moves from drawer to table. He carries the cloth-supported pendant carefully, with a slight restriction from his continuing injury. Maintain clear screen direction and keep the window visible deeper in the room.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 16 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Low tabletop insert as he places the pendant flat on the wood. The object settles through ordinary gravity and stops. No bounce, vibration, pulse, glow, sound effect beyond the light metal tap, or movement after contact.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 17 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of Akira gently turning the pendant between two fingertips to inspect its edge. Use a clear silhouette, correct thumb opposition and natural nail/knuckle detail. His grip is exploratory, not forceful; no latch or seam is revealed.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 18 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Extreme side macro showing the pendant's solid edge. No opening, hinge, slot, hidden compartment, removable plate or mechanism. Keep the edge profile identical to the established design reference.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 19 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium-wide composition linking the window, moonlight path and table. A cloud moves away outside, allowing ordinary moonlight to reach the tabletop. The light is a natural cool reflection, not a beam, spotlight or supernatural effect.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 20 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of Akira leaning closer to the pendant, eyes narrowing as he notices a subtle surface difference. His movement is small and controlled; no sudden flash or magical reaction. The moonlight remains the only change in illumination.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 21 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Extreme macro at a very shallow oblique viewing angle. A few faint incomplete lines can be perceived beneath the metal's visible surface. They are fragments, not readable writing, a complete sigil, map, coordinates or instruction. The detail must remain physically on the pendant and must not emit light.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 22 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Second macro from a slightly shifted camera/viewing angle. The subsurface fragments fade from visibility because of angle and reflection, not because the object changes. Keep the pendant's physical orientation consistent with Akira's small head shift; no morphing.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 23 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Extreme close-up on Akira's eye and upper cheek. His gaze tracks the narrow angle where the fragments were visible. Preserve deep-black iris/pupil appearance and approved eye design; do not introduce special vision or supernatural pupil changes.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 24 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Overhead view of Akira nudging the pendant a few degrees on the table. One fingertip moves the rim gently; the object rotates on the same plane without sliding far. Injury posture remains guarded. Do not let the pendant open or respond.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 25 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Macro from the same narrow angle as Panel 21. The same incomplete fragments reappear in the same locations, with no additional line revealed. Avoid making them resemble readable letters, a known faction crest, a map, or a complete moon-phase diagram.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 26 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium close-up of Akira studying the pattern. His brows knit in genuine uncertainty; he considers mundane explanations such as wear or craftsmanship. Keep the pendant visible low in frame, with no dramatic magical rim-light.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 27 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Insert of Akira bringing his phone close and switching on its ordinary light. The white phone light washes out the subtle contrast; interface stays unreadable and generic. The phone is not used as a scanner and no app or diagnostic overlay appears.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 28 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Macro of the pendant under the phone's ordinary light. Only the normal metal surface is visible; the partial lines are no longer distinguishable. No hidden image, data, reaction, heat, vibration or change in material.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 29 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium profile of Akira switching the phone light off and looking back toward the window. Keep the device screen dark and avoid displaying notifications. The moment reads as a simple lighting comparison, not a discovery of a power or ritual.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 30 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Wide vertical composition: moon visible through the apartment window, Akira seated/leaning at the table, pendant in the foreground. Maintain accurate scale and room geography. Do not enlarge the moon or add a lunar fracture, silhouette or exterior anomaly.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 31 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Return to the exact macro framing and angle of Panel 21. The same partial fragments appear again, identical in number, position and faintness. This is a repeatable optical visibility condition, not activation; do not reveal new content.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 32 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Extreme macro isolating one fragment that terminates abruptly beneath the surface. Its endpoint is irregular and incomplete, not an arrow, letter or symbol. Keep the rest of the pattern out of focus and avoid inventing connected lines.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 33 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up on Akira's face, slight three-quarter angle. His frown conveys frustration at the lack of information. Avoid a heroic pose or supernatural eye highlight; the pendant remains a small object outside the sharpest focus.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 34 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Top-down notebook insert. Akira opens his existing notebook and copies only the few fragments he can currently see. The sketch is rough, disconnected and visibly uncertain. No complete emblem, readable words or new clue is added.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 35 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close insert on pencil and hand as Akira adds a simple question mark beside the sketch. Ensure the question mark is the only legible mark; fingers and pencil grip are anatomically correct. The notebook's page orientation must match Panel 34.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 36 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium close-up from table height, Akira compares notebook and pendant side by side. His expression acknowledges that his drawing may be inaccurate. The copied fragments must not become more complete or more precise than the original observation.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 37 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of Akira's fingertip touching the pendant once, lightly and briefly. Show no pressure mark, energy, glow, heat shimmer, vibration or visual response. The hand enters and exits naturally; no extra fingers.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 38 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Static macro of the pendant after the touch. Its position, surface, lighting and pattern visibility remain unchanged from the preceding angle. No sound effect beyond ordinary room tone; absolutely no magical response.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 39 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up on Akira withdrawing his hand and exhaling. His disappointment is understated; he does not recoil or look injured. Keep his continuing shoulder/side restriction consistent and his face/hair unchanged.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 40 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium shot of Akira folding the plain cloth beside the pendant. He pauses before wrapping it, leaving the object on the table. The cloth does not cover or conceal the pattern in this panel; no transfer back to the drawer yet.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 41 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of the entry lock turning from the hallway side. Use the established door hardware and direction. The lock moves through ordinary mechanical action; no shadow, hand anomaly or unexplained intrusion is visible.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 42 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium-wide from inside the living room as Amaya enters and closes the door. Her gaze travels in a clear sequence: Akira, open drawer/storage location, then pendant on the table. Preserve silver-lavender hair, violet eyes, star earrings and established clothing. Her recognition is immediate but controlled.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 43 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of Akira facing Amaya, pendant softly blurred in the foreground. He does not hide it or reach to cover it. His expression is guarded and slightly defensive; preserve the exact line and keep the injury posture unchanged.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 44 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Balanced two-shot with Amaya near the entry and Akira beside the table. The open drawer is visible in the background, linking her accusation to the physical evidence. Maintain their screen positions and a deliberate gap between them.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 45 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium close-up of Akira gesturing toward his notebook rather than the pendant. Use a restrained open-hand gesture with correct finger count; his frustration is controlled, not aggressive. Keep the notebook on the same side of the pendant as in Panels 34–36.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 46 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up of Amaya. Her expression briefly softens, then settles into protective firmness. Her eyes remain on Akira; no silver glow, crescent mark, pulse, or flashback. Preserve her exact identity and hair color.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 47 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Close-up on Akira looking down at the incomplete sketch. Frame the notebook clearly enough to show disconnected pencil fragments, but do not let the drawing become legible as a full symbol. His expression is disappointed, not triumphant.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 48 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Medium shot as Amaya approaches the table from the doorway. She reaches for the pendant only after arriving at the table; her movement is deliberate and gentle. Keep the cloth and notebook stationary. No aura or reaction from the object.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 49 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Tight two-shot with the pendant in the foreground and Amaya holding it close to herself. Akira watches her, waiting for an explanation. Keep the pendant passive and unchanged; her posture communicates protectiveness without implying that it recognizes her or responds to her touch.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+#### PANEL 50 — VISUAL EXECUTION
+- **Camera / composition / blocking:** Final vertical close-up focused on Amaya's hand closing around the pendant. The incomplete pencil sketch remains softly visible on the table behind her. This is a quiet emotional ending: the physical object is back in Amaya's custody, and the siblings remain separated by unanswered questions. No glow, text overlay, magical effect or extra clue.
+- **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+## Global execution locks
+- **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and Standard Casual outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and established outfit. No redesign, age shift or proportion drift.
+- **Injury:** Akira's Chapter 011 injury remains a mild movement/reach restriction. No diagnosis, exact recovery interval, graphic wound, new injury or sudden recovery.
+- **Pendant identity:** Reuse the approved Moonveil Pendant reference exactly: silhouette, scale, chain/holding point, material, existing engraving and wear. Do not invent a new emblem or component.
+- **Pattern visibility:** The incomplete subsurface fragments are visible only at the single narrow moonlight angle established in Panels 21, 25 and 31. They remain physically on the metal, faint and incomplete. Phone light washes them out. No new fragment, completed design, readable glyph, map or instruction.
+- **No activation:** No glow, aura, vibration, heat, sound, opening, hidden compartment, projection, voice, image, memory, location signal, recognition response or on-demand effect. Akira's single touch produces no response.
+- **Prop continuity:** The pendant begins wrapped in the familiar cloth inside Amaya's drawer/storage place; Akira temporarily handles it for examination; Amaya visibly retrieves it in Panel 48 and holds it in Panels 49–50. Notebook appears only when introduced in Panel 34. Phone is only an ordinary light source. No extra evidence or props.
+- **Character / knowledge continuity:** Akira remains Stage 0 with no NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation or conscious power. Amaya's knowledge remains partial and unexplained. Her final line does not disclose the pendant's full purpose or intended recipient.
+- **World / chronology:** Preserve the established apartment geography and relative evening-to-night lighting. Do not add a watcher, visitor, faction, parent flashback, lunar anomaly or new location. Exact elapsed time remains open.
+- **Anatomy / production:** Correct five-finger hands, thumb placement, natural joints, stable faces and clean object contact. No malformed hands, extra limbs, random text, watermark or unintended symbols.
+- **Workflow:** Produce black-and-white lineart first, then a full-color version matching the lineart composition exactly. Lettering is applied separately. Artwork, lettering, visual QC and publisher approval remain independent gates.
+
+---
+
+## 6. Chapter-end state
 
 - Akira has secretly examined the Moonveil Pendant and observed a faint, incomplete subsurface pattern visible only at one particular moonlight angle.
 - Akira has made a rough sketch, but the pattern remains unreadable and may be inaccurately copied.
@@ -417,7 +636,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - The encrypted extraction message from Chapter 012 remains unresolved and urgent.
 - No new faction, antagonist, power, location, or family-history fact is revealed.
 
-## 6. Production QA checklist
+## 7. Production QA checklist
 
 - [ ] Exactly 50 panels, numbered sequentially.
 - [ ] Pendant design matches the established prop reference.
