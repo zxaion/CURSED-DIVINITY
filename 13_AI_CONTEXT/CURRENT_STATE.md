@@ -681,7 +681,7 @@ Last updated: 2026-12-22
 - Akira overhears two unidentified figures discuss “the lunar extraction” and a “failed perimeter.” Their identities and the phrases' exact meanings remain unresolved.
 - An unidentified person catches Akira from behind and says: “If I wanted you dead, you wouldn't have heard me.”
 - Akira remains Stage 0 and injured. Amaya remains missing. Moonveil Pendant remains passive and in Akira's possession.
-- Next planned script: Chapter 023 — The First Hunter.
+- Next planned script: Chapter 024 — You Can't Fight Them.
 - Chapter 022 artwork, lettering, visual QC, and publisher approval remain pending.
 
 
