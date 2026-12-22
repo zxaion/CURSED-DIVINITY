@@ -19,6 +19,8 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | 10 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 10 passes |
 
-| 11 | Full color generated — awaiting creator review | Version 1 approved by creator | Version 2 generated; awaiting creator review | 9:16 color version; SFX “POF” included, dialogue omitted; awaiting creator review |
+| 11 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 11 passes |
+
+| 12 | Line art generated — awaiting creator review | Version 1 generated; not yet approved | Not started; requires line-art approval | Composition approximately 16:10 as specified in script; dialogue omitted from art; no SFX specified |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
