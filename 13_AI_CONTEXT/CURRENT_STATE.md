@@ -778,3 +778,11 @@ Last updated: 2026-12-23
 - [x] Added global lineart-first / matching full-color workflow and mobile lettering / QC controls.
 - [ ] Chapter 002 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 003 — Breakfast War after this revision pass.
+
+
+## 2026-12-23 — Chapter 003 detailed production revision
+- [x] Revised `09_EPISODES/chapter_003_breakfast_war.md` with panel-specific visual execution notes for all 50 panels.
+- [x] Added camera, composition, blocking, expressions, lighting, prop continuity, hand anatomy, watcher concealment, and scan-result restrictions.
+- [x] Added lineart-first / matching full-color workflow and visual QC controls.
+- [ ] Chapter 003 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next planned script revision: Chapter 004 — The Unusual Visitor (verify current title and outline before editing).
