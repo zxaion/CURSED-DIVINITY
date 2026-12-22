@@ -695,3 +695,14 @@ Last updated: 2026-12-22
 - Akira remains injured; Amaya remains missing; Moonveil Pendant remains passive and in Akira's possession.
 - Next planned script: Chapter 024 — You Can't Fight Them.
 - Chapter 023 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Latest episode script — Chapter 024
+- Chapter 024 — You Can't Fight Them is drafted as a 50-panel English-master vertical WEBTOON script: `09_EPISODES/chapter_024_you_cant_fight_them.md`.
+- Akira breaks cover to free an endangered civilian despite Soren's warning. His ordinary strike barely affects the cursed entity, which throws him across the corridor and worsens his existing shoulder/side discomfort.
+- Akira notices a movement pattern but cannot physically exploit it. Soren drives the entity back with a narrow controlled Eidolon field technique; the entity withdraws, not confirmed destroyed.
+- Akira rejects easy reassurance and confronts the difference between courage and capability.
+- Soren's instrument reads Akira's energy as both absent and impossibly deep. The result remains unexplained and is not a diagnosis.
+- Akira remains Stage 0; Amaya remains missing; Moonveil Pendant remains passive and in Akira's possession.
+- Next planned script: Chapter 025 — The Unclassified Boy.
+- Chapter 024 artwork, lettering, visual QC, and publisher approval remain pending.
