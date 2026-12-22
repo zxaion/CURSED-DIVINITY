@@ -492,3 +492,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 005 lineart and matching full-color panels using approved character references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
 - [ ] Next script revision: Chapter 006 — The Invisible World; verify current script, outline, and continuity dependencies before editing.
+
+## 2026-12-23 — Chapter 007 revision handoff
+- [x] Expand Chapter 007 — The Broken Moon with detailed panel-level camera, blocking, acting, prop, environment, anatomy, and generation continuity controls for all 50 panels.
+- [x] Preserve the intact astronomical Moon, angle-dependent seam, inconsistent camera captures, localized anomalies, abstract symbols, inactive pendant, indistinct whisper, and unidentified observer.
+- [ ] Generate Chapter 007 lineart and matching full-color panels using approved character and environment references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
+- [ ] Next script revision: Chapter 008 — Someone Is Watching; verify its current title, script, outline, and observer-identity boundaries before editing.
