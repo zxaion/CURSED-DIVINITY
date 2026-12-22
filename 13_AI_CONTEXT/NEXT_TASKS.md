@@ -395,3 +395,10 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Batch 02 — Arcane Academy cast, Chapters 061–100 (8 entries).
 - [ ] Batch 03 — Lost Kingdom cast, Chapters 101–200; inspect expedition, regional culture, political roles, lunar-legacy threads, and existing named canon before adding identities.
 - [ ] Generate and visually QC character sheets separately from the written register; do not mark prompts as completed artwork.
+
+## Character register progression — 2026-12-23
+- [x] Batch 01 — Foundation cast and Saga I mystery identities (14 entries).
+- [x] Batch 02 — Arcane Academy cast, Chapters 061–100 (8 entries).
+- [x] Batch 03 — Lost Kingdom & Lunar Legacy, Chapters 101–200 (8 detailed entries; includes three existing roadmap names).
+- [ ] Batch 04 — Abyssal cast, Chapters 201–300; inspect expanded story architecture, Abyss/Cursed Realm lore, existing named faction and character canon before adding identities.
+- [ ] Generate and visually QC character sheets separately from written prompts; do not mark prompts as completed artwork.
