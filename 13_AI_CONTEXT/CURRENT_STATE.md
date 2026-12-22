@@ -564,3 +564,13 @@ Last updated: 2026-12-21
 - [x] Reconciled Amaya's brief silver pulse with her Stage 0 Lunar Echo limits: involuntary, unstable, defensive, and not a full awakening.
 - [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
 - Current script batch: Chapters 001–010 drafted; this is not an artwork completion count.
+
+
+
+## Saga I episode scripting — Chapter 011
+- [x] Added `09_EPISODES/chapter_011_the_first_wound.md` with 50 English-master panels.
+- [x] Preserved Akira's Stage 0 status and kept the second hostile presence unidentified.
+- [x] Established the non-graphic parking-structure injury and the unexplained disappearance of the residue after contact with a small drop of Akira's blood.
+- [ ] Track injury severity, treatment, and recovery in Chapter 012 without inventing an unsupported exact interval.
+- [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
+- Current script batch: Chapters 001–011 drafted; this is not an artwork completion count.
