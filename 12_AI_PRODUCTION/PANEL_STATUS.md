@@ -31,7 +31,7 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 15 | Revised line art generated — awaiting creator review | Revised Version 1 generated; approval pending | Pending | Regenerated after checking the exact Panel 15 blueprint and adjacent Panels 14 and 16. Medium-wide 16:10 kitchen view; Amaya at counter left, Akira entering from short corridor right in Standard Casual outfit, ordinary ceiling fixture visible upper center. Binary artwork not yet committed to this repository. |
+| 15 | Full color generated — awaiting creator review | Revised Version 1 approved by creator | Version 2 generated; approval pending | Medium-wide 16:10 kitchen view matching approved line-art composition: Amaya at counter left, Akira entering from short corridor right in Standard Casual outfit, ordinary ceiling fixture visible upper center. Color image generated in chat; binary artwork not yet committed to this repository. |
 
 ## Erroneous production record — Chapter 015, Panel 15
 
