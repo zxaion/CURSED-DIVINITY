@@ -800,3 +800,12 @@
 - Added individual English AI character-sheet prompts, visual locks, arcs, realm representation map, and continuity safeguards.
 - Preserved the existing six Black Seraphim Inner Choir identities and the five current Shadow Guild Convening Table seat-holders; no faction leaders were renamed or replaced.
 - Updated the Master Index and Character Index. Character-sheet artwork, lineart/color QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Character register Batch 06: The Eternal Moon
+- Added `04_CHARACTERS/master_character_register_batch_06.md` with eight detailed identities, numbered 47–54, for Saga VI (Chapters 421–560).
+- Added Ilyan Merrow, Thessa Orwyn, Othric Vael, Caldra Nivane, Veyra Solenne, Rovan Kestrel, Neris Aven, and Dema Rill.
+- Included individual English character-sheet prompts, visual differentiation matrix, relationship map, and continuity safeguards.
+- Preserved Amaya's independent agency and Lunar Accord/Phase Debt constraints; retained the Eternal Soul Stone's bounded function and the Nameless Subject's unresolved nature.
+- Kept Divine Realm institutions plural and fallible; did not create a unified lunar-bloodline faction or assign Rovan to an existing faction.
+- Written designs only. Character-sheet artwork, visual QC, and publisher approval remain pending.
