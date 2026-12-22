@@ -31,7 +31,7 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 15 | Line art generated — awaiting creator review | Version 1 generated; approval pending | Pending | Kitchen scene: Amaya prepares breakfast at the counter while Akira enters from the short corridor in his Standard Casual outfit. Exact composition follows Chapter 001 script. Artwork binary not yet committed to this repository. |
+| 15 | Revised line art generated — awaiting creator review | Revised Version 1 generated; approval pending | Pending | Regenerated after checking the exact Panel 15 blueprint and adjacent Panels 14 and 16. Medium-wide 16:10 kitchen view; Amaya at counter left, Akira entering from short corridor right in Standard Casual outfit, ordinary ceiling fixture visible upper center. Binary artwork not yet committed to this repository. |
 
 ## Erroneous production record — Chapter 015, Panel 15
 
