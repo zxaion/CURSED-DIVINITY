@@ -268,3 +268,10 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Preserve Amaya's fatigue after the brief defensive seal and keep the Moonveil Pendant passive.
 - [ ] Chapter 014 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next production script: Chapter 015 — The Man in Black. Introduce only a title or codename for the operative; preserve the planned manipulation and do not reveal the full faction hierarchy.
+
+
+## Immediate next production script
+- [ ] Create Chapter 016 — The Forgotten Name as a 50-panel English-master script.
+- Preserve Chapter 015's ending title “Lunar Heir”; Chapter 016 may introduce “Tsukuyomi” exactly as its outline specifies.
+- Keep Akira at Stage 0 and injured; keep the Moonveil Pendant passive. Do not reveal Astaroth before the Chapter 016 cliffhanger.
+- Continue from the Chapter 015 lobby confrontation and reconcile the barrier's destabilization with the outline.
