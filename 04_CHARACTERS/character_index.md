@@ -93,3 +93,16 @@ See [Master Character Register — Batch 05](master_character_register_batch_05.
 - **Dema Rill** — community archive liaison; protects one independent settlement's records and consent.
 
 See `master_character_register_batch_06.md` for full roles, arcs, visual locks, individual English character-sheet prompts, and continuity safeguards. All artwork remains pending.
+
+
+## Master register — Batch 07: The Last Creation (Chapters 561–700)
+- **Elaris Vennor** — Archive of Beginnings custodian; institutional doctrine and disputed First Creator history.
+- **Tovan Rell** — Human Realm oral-history researcher; community creation traditions.
+- **Seryn Olt** — Spirit Realm remembrance-route examiner; distinguishes memory traces from living identity.
+- **Varek Thorne** — Cursed Realm community-protection delegate; local civilian safeguards.
+- **Isolde Marrin** — Lost Dimension route-record custodian; conditional route fragment and community autonomy.
+- **Halen Voss** — Aetherion boundary-station representative; spatial separation and route verification.
+- **Maelin Orra** — Solarius renewal-station keeper; energy exchange and renewal limits.
+- **Rennic Vale** — former Black Seraphim relay technician; limited defection and accountable testimony.
+
+See `master_character_register_batch_07.md` for full roles, arcs, visual locks, individual English character-sheet prompts, differentiation, and continuity safeguards. All artwork remains pending.
