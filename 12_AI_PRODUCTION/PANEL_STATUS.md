@@ -21,6 +21,6 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | 11 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 11 passes |
 
-| 12 | Revised full color generated — awaiting creator review | Version 1 approved by creator | Revised Version 2 generated; awaiting creator review | Corrected male character hand anatomy; composition 16:10 maintained; awaiting creator review |
+| 12 | Line art generated — awaiting creator review | Version 1 generated; awaiting creator review | Not started; requires line-art approval | Panel shape approximately 16:10 landscape per script; Akira seated slouched on bed with blanket pooled over lap, Amaya at doorway indicating hallway; dialogue omitted from artwork per creator instruction |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
