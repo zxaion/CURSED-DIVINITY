@@ -75,7 +75,7 @@
 - [Chapter 003 — Breakfast War (detailed 50-panel production blueprint)](09_EPISODES/chapter_003_breakfast_war.md)
 - [Chapter 004 — The Unusual Visitor (detailed 50-panel production blueprint)](09_EPISODES/chapter_004_the_unusual_visitor.md)
 - [Chapter 005 — A Strange Incident (detailed 50-panel production blueprint)](09_EPISODES/chapter_005_a_strange_incident.md)
-- [Chapter 006 — The Invisible World (50-panel production draft)](09_EPISODES/chapter_006_the_invisible_world.md)
+- [Chapter 006 — The Invisible World (detailed 50-panel production blueprint)](09_EPISODES/chapter_006_the_invisible_world.md)
 - [Chapter 007 — The Broken Moon (50-panel production draft)](09_EPISODES/chapter_007_the_broken_moon.md)
 - [Chapter 008 — Someone Is Watching (50-panel production draft)](09_EPISODES/chapter_008_someone_is_watching.md)
 
