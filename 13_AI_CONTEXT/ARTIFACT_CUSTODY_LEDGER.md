@@ -32,7 +32,7 @@
 |---|---|---|---|
 | Before Amaya's abduction | Amaya deliberately places an incomplete lunar phase-imprint in the siblings' old pendant | The object is associated with the siblings; exact physical holder at imprinting is not fixed | Who wears / stores it and when |
 | Chapter 001 | Restrained silver glint appears; function is not revealed to reader | Physical custody is not explicitly established by this visual alone | Exact location and holder |
-| Chapter 013 | Akira discovers a clue connected to the pendant; the drawer has been disturbed in the detailed outline | Discovery does not by itself establish a transfer or ownership change | Whether Akira takes it, leaves it, or secures it |
+| Chapter 013 | The pendant is stored wrapped in its familiar cloth in Amaya's drawer; Akira opens the drawer and temporarily handles/examines it; Amaya visibly retrieves it from the table in Panel 48 and holds it through the ending | Amaya is the holder before the scene and is visibly the holder again at the end; Akira has temporary access, not a permanent custody transfer | Exact elapsed time and any unshown custody between scenes remain open |
 | Later chapters | Pendant is not a universal key, weapon, Stone component, or remote locator | No later custody chain is locked here | Any transfer, loss, recovery, or examination must be scripted |
 
 ## 4. Other relics
