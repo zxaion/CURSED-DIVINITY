@@ -25,6 +25,6 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | 13 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 13 passes |
 
-| 14 | Line art generated — awaiting creator review | Version 1 generated; awaiting creator review | Not started; requires line-art approval | Face close-up crop 5:4; Akira three-quarter view, chin turned slightly away, sideways glance, subtle raised eyebrow and dry evasive expression; dialogue omitted |
+| 14 | Full color generated — awaiting creator review | Version 1 approved by creator | Version 2 generated; awaiting creator review | 5:4 color version based on approved line art; creator review pending |
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
