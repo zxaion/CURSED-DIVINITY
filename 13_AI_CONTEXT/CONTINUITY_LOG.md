@@ -783,3 +783,12 @@
 - Explicitly preserved the Quiet Country's independence and internal diversity, the non-universal hostility of Abyssal inhabitants, the existing Black Seraphim Inner Choir hierarchy, and the distinction between copied records and living identity.
 - No new character can precisely locate Amaya, freely command the Eternal Soul Stone, bypass the three Veil Accord crossing requirements, or grant Akira unrestricted power.
 - The batch contains written visual locks and English AI character-sheet prompts only. Generated artwork, lineart QC, color QC, and publisher approval remain pending.
+
+
+## 2026-12-23 — Saga V character register Batch 05
+- Added eight official author-side character designs for The Divine War (Chapters 301–420): Elian Marrow, Saela Vey, Drevak Sol, Aurelian Dast, Nima Korr, Oryn Tal, Ivara Sen, and Minae Park.
+- The six realm delegates have limited, distinct mandates: Human civilian protection; Spirit remembrance-route integrity; Cursed Realm community rights; Divine gate jurisdiction; independent Abyssal settlement representation; and Lost Dimension route-history advocacy.
+- Ivara Sen is a local Accord route-seal registrar, not a supreme authority. Minae Park is an 18-year-old civilian witness with control over the scope of her testimony.
+- Preserved the six Black Seraphim Inner Choir identities and the five current Shadow Guild Convening Table seat-holders; Batch 05 does not replace existing faction leaders.
+- Preserved the plural, limited coalition, the non-moral nature of realms, the incomplete Abyss archive, and the three Veil Accord crossing requirements.
+- Written visual locks and English AI character-sheet prompts are complete. Generated artwork, lineart QC, color QC, and publisher approval remain pending.
