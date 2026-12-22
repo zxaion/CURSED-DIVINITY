@@ -652,3 +652,11 @@
 - Akira's Chapter 011 injury persists. The Moonveil Pendant remains passive and in Amaya's custody.
 - Intruder identities, faction, species, leader, extraction method, and barrier mechanics remain OPEN.
 - Script remains DRAFT; artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 015 — The Man in Black
+- Added `09_EPISODES/chapter_015_the_man_in_black.md` with 50 sequential panels, English dialogue, camera direction, visuals, SFX, and panel-specific image prompts.
+- The operative introduces himself only as “the Envoy” and uses a coercive offer framed as voluntary cooperation; Akira identifies the missing guarantee concerning his safety.
+- Amaya negotiates briefly and signals Akira toward a service exit. The Envoy notices; Amaya's brief silver defense delays him but cannot defeat him and further exhausts her.
+- Final line: “Lunar Heir.” The title is introduced without naming Tsukuyomi; Chapter 016 retains the explicit name reveal.
+- Preserved Akira's Stage 0 status and injury, the active barrier, and the passive Moonveil Pendant. Artwork and publisher approval remain pending.
