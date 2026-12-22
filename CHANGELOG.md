@@ -642,3 +642,10 @@
 - Amaya finds Akira; their disagreement develops into an emotional beat about fear, responsibility, and accepting help.
 - A small drop of Akira's blood causes the residue to disappear. This remains an unexplained observation, not a confirmed power or NULL GENESIS activation.
 - Updated Master Index and Saga I production handoff documents. Artwork and publisher approval remain pending.
+
+## 2026-12-22 — Chapter 012 production script
+- Added `09_EPISODES/chapter_012_a_normal_lie.md` with 50 sequential panels, English dialogue, camera/action direction, SFX, and panel image prompts.
+- Continued Akira's injury consequences and brought the Chapter 008–011 evidence into a direct sibling confrontation.
+- Amaya admits the family has been watched for years but refuses to explain the parents' deaths.
+- Amaya checks the apartment locks and prepares an emergency bag. The final encrypted message reads: “The extraction order has been moved forward. Tonight.”
+- Kept watcher identity, parents' deaths, sender, and extraction operation unresolved. Artwork and publisher approval remain pending.
