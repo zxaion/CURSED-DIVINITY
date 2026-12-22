@@ -521,4 +521,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Apply Akira, Amaya, and Red-Eyed Stranger identity locks; preserve mystery and power boundaries.
 - [ ] Generate Chapter 010 lineart and matching full-color panels using approved references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
-- [ ] Next script revision: Chapter 011 — The First Wound; inspect the current script, outline, and continuity dependencies before editing.
+- [x] Expand Chapter 011 — The First Wound with detailed panel-level visual execution controls while preserving its original story script.
+- [ ] Next script revision: Chapter 012 — A Normal Lie; inspect the current script, outline, and continuity dependencies before editing.
+
+
+## 2026-12-23 — Chapter 011 revision handoff
+- [x] Add detailed visual execution instructions for all 50 Chapter 011 panels without changing the original dialogue or story beats.
+- [x] Preserve the injury, attacker-identity, Stage 0, Amaya first-aid, and residue-disappearance continuity limits.
+- [ ] Generate Chapter 011 lineart and matching full-color panels using approved references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
+- [ ] Next script revision: Chapter 012 — A Normal Lie; verify its current file and continuity dependencies before editing.
