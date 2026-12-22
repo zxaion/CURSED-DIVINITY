@@ -683,3 +683,15 @@ Last updated: 2026-12-22
 - Akira remains Stage 0 and injured. Amaya remains missing. Moonveil Pendant remains passive and in Akira's possession.
 - Next planned script: Chapter 023 — The First Hunter.
 - Chapter 022 artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Latest episode script — Chapter 023
+- Chapter 023 — The First Hunter is drafted as a 50-panel English-master vertical WEBTOON script: `09_EPISODES/chapter_023_the_first_hunter.md`.
+- The unknown person from Chapter 022 is revealed as Soren Vale, a field hunter affiliated with the Eclipse Order. His agenda and trustworthiness remain conditional.
+- Soren disarms Akira without injuring him, recognizes the partial mark as Akira's clue, and warns him that the sealed site is dangerous.
+- Soren has heard a report about Amaya but does not claim to know her or promise that the Order can locate her.
+- A concealed Eidolon perception test reveals that Akira notices a subtle distortion. It grants no ability and causes no activation; Akira remains Stage 0.
+- Soren's instrument alerts that a cursed entity has detected the same unexplained energy signature Akira carries.
+- Akira remains injured; Amaya remains missing; Moonveil Pendant remains passive and in Akira's possession.
+- Next planned script: Chapter 024 — You Can't Fight Them.
+- Chapter 023 artwork, lettering, visual QC, and publisher approval remain pending.
