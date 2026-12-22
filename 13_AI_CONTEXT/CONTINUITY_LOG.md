@@ -855,3 +855,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Clarified the classroom display mechanism and safe verification staging; the incident remains ordinary and mechanically explainable.
 - Preserved the passive pendant, Amaya's minimal answer, and the unidentified observer's physical red circle on the photograph. No watcher identity, faction, supernatural effect, or motive was revealed.
 - Added matching lineart-first and full-color generation controls. Artwork and publisher approval remain pending.
+
+
+## 2026-12-23 — Chapter 003 detailed production revision
+- Revised `09_EPISODES/chapter_003_breakfast_war.md` with detailed panel execution instructions for Panels 01–50 while preserving the existing story beats and dialogue.
+- Clarified apartment geography, breakfast and grocery prop continuity, homewear consistency, morning timeline, and the practical-care conversation.
+- Preserved Amaya's unexplained appointment and the anonymous watcher from Chapter 002. The phone's scan-like action has no shown result or confirmed capability; the pendant remains concealed and inactive.
+- Added anatomy, lineart/color matching, lettering, and QC controls. No artwork or publisher approval is implied.
