@@ -325,3 +325,12 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [x] Ended with the exact unknown-sender message: “If you want your sister alive, stop looking.”
 - [ ] Next production script: Chapter 021 — No Way Back. Follow the investigative outline; Akira's motivation remains personal, and the sender stays unknown.
 - [ ] Chapter 020 artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-22 — Chapter 021 script draft completed
+- [x] Create `09_EPISODES/chapter_021_no_way_back.md` as a 50-panel English-master production draft.
+- [x] Preserve Akira's personal motivation and Stage 0 status; no supernatural ability or hidden-world allegiance is introduced.
+- [x] Keep the message trace limited to a disposable relay/shared public network; both sender identities remain unknown.
+- [x] Record the witness's blurred recollection without assigning a cause or memory-alteration mechanism.
+- [x] Preserve the passive Moonveil Pendant; the investigative lead comes only from Akira's sketch-to-record comparison.
+- [ ] Next script: Chapter 022 — The Unknown Symbol.
+- [ ] Keep artwork, lettering, visual QC, and publisher approval separate from script completion.
