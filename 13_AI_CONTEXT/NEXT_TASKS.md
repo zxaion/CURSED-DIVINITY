@@ -443,3 +443,9 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - Preserve the existing Tsukuyomi and lunar-legacy lore, the limits of the Eternal Soul Stone, and the unresolved nature of the Nameless Subject.
 - Keep Divine Realm institutions politically divided and morally fallible; do not create a single unified lunar bloodline faction without source support.
 - Keep generated artwork, lineart QC, full-color QC, and publisher approval separate from written completion. Batches 01–05 remain documented, not visually approved by default.
+
+
+## Character register — next batch
+- [x] Batch 06 — Saga VI: The Eternal Moon (Chapters 421–560), eight written entries (47–54).
+- [ ] Batch 07 — Saga VII: The Last Creation (Chapters 561–700); inspect final-saga architecture, origin-era lore, endgame antagonist roles, unresolved mysteries, and all existing named canon before adding identities.
+- [ ] Generate lineart-first and matching full-color character sheets for Batches 01–06; run identity, turnaround, anatomy, hands, costume, and accessory QC separately from written completion.
