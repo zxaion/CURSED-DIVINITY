@@ -80,3 +80,16 @@ See [Master Character Register — Batch 04](master_character_register_batch_04.
 - **Minae Park** — 18-year-old Human Realm vocational student and civilian witness; controls the scope of her own testimony.
 
 See [Master Character Register — Batch 05](master_character_register_batch_05.md) for full visual locks, character arcs, English AI character-sheet prompts, relationship mapping, and continuity safeguards. These are written designs; generated artwork and publisher visual QC remain pending.
+
+
+## Master register — Batch 06: The Eternal Moon (Chapters 421–560)
+- **Ilyan Merrow** — former lunar archivist; fragmented identity record and dispersed provenance references.
+- **Thessa Orwyn** — independent reading-room coordinator; community archive access and consent.
+- **Othric Vael** — living sealed-annex ledger custodian; physical custody chain and testimony.
+- **Caldra Nivane** — independent threshold surveyor; verifies route signatures without bypassing route requirements.
+- **Veyra Solenne** — Quiet Assembly fragment provenance examiner; authenticates limited evidence, not the complete Assembly.
+- **Rovan Kestrel** — independent retrieval contractor; employer and faction status unresolved.
+- **Neris Aven** — living registrar and witness to an identity-reference discrepancy; not a vessel or avatar.
+- **Dema Rill** — community archive liaison; protects one independent settlement's records and consent.
+
+See `master_character_register_batch_06.md` for full roles, arcs, visual locks, individual English character-sheet prompts, and continuity safeguards. All artwork remains pending.
