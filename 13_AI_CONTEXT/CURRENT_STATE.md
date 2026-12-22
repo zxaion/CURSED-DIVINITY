@@ -803,3 +803,9 @@ Last updated: 2026-12-23
 - [x] Confirmed Akira remains Stage 0; no conscious activation, NULL ability, Origin path, or Eidolon classification.
 - [ ] Chapter 005 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next planned script revision: Chapter 006 — The Invisible World; inspect the current script and outline before editing.
+
+## 2026-12-23 — Chapter 007 detailed production revision
+- Expanded `09_EPISODES/chapter_007_the_broken_moon.md` with panel-specific camera, composition, blocking, expression, environmental, prop, anatomy, and continuity controls for all 50 panels.
+- Preserved the cross-realm Lunar Continuity distortion as an angle-dependent visual event; the Human Realm Moon remains physically whole.
+- Preserved inconsistent phone captures, localized streetlight/shadow anomalies, brief civilian disorientation, one localized air fold, indistinct pale symbols, Amaya's inaudible whisper, and the anonymous observer's single report.
+- Akira remains Stage 0; the pendant remains physically static and inactive. Artwork, lettering, visual QC, and publisher approval remain pending.
