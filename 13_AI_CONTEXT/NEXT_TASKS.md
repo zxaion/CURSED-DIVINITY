@@ -482,3 +482,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 004 lineart panels and matching full-color panels using approved character references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
 - [ ] Next script revision: Chapter 005 — A Strange Incident; verify the current script, outline, and continuity dependencies before editing.
+
+## 2026-12-23 — Chapter 005 revision handoff
+- [x] Revise Chapter 005 — A Strange Incident with detailed visual execution instructions for all 50 panels.
+- [x] Preserve the subtle air refraction, civilian rescue, empty-pavement second impact, inconclusive phone recording, and unexplained residue.
+- [x] Keep Akira at Stage 0 with no conscious power activation or new classification.
+- [ ] Generate Chapter 005 lineart and matching full-color panels using approved character references.
+- [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, and publisher QC.
+- [ ] Next script revision: Chapter 006 — The Invisible World; verify current script, outline, and continuity dependencies before editing.
