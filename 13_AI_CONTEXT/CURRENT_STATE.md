@@ -614,3 +614,12 @@ Last updated: 2026-12-22
 - [x] Amaya's brief silver defense delays the operative but fails and visibly exhausts her further.
 - [x] Ended with the operative addressing Amaya as “Lunar Heir”; the title's meaning and the name Tsukuyomi remain for Chapter 016.
 - Akira remains Stage 0 and injured; Moonveil Pendant remains passive. Artwork, lettering, visual QC, and publisher approval are pending.
+
+
+## 2026-12-22 — Chapter 016 production state
+- [x] Added `09_EPISODES/chapter_016_the_forgotten_name.md` as a 50-panel English-master production script.
+- [x] Introduced Tsukuyomi as a bloodline name and Astaroth as the Fallen Seraph only at the chapter cliffhanger.
+- [x] Amaya recognizes Tsukuyomi but refuses to explain; she rejects chosen-one framing and asserts her identity.
+- [x] The Envoy's carried record briefly depicts a pale moon over an unfamiliar ancient landscape; the Moonveil Pendant remains passive.
+- [x] The barrier begins destabilizing under pressure from an unidentified outside force.
+- Akira remains Stage 0 and injured; Amaya remains exhausted. Artwork, lettering, visual QC, and publisher approval are pending.
