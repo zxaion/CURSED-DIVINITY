@@ -30,3 +30,16 @@ Akira's main everyday wardrobe contains five owner-approved looks: Standard Casu
 See [Master Character Register — Batch 01](master_character_register_batch_01.md) for the 700-chapter roster architecture, 14 foundation character entries, internal identities behind Saga I mystery labels, distinct visual anchors, debut windows, continuity safeguards, and production-ready AI character-sheet prompts.
 
 **Official internal identities added in Batch 01:** Cassian Veyr (publicly “the Envoy” / The Man in Black), Eryndor Kest (publicly The Red-Eyed Stranger), Mirelle Sable (publicly The Rooftop Watcher), Alaric Voss (publicly The Unidentified Visitor), and Nhalvek (one individual cursed entity, field-designated The Hollow Wraith). Their personal names are author-side canon; reader-facing reveals remain controlled by the chapter scripts.
+
+
+## Arcane Academy cast — Batch 02
+- **Oren Halewick** — Academy headmaster; institutional authority balancing student safety, independence, and political pressure.
+- **Maelis Rook** — combat and field-survival instructor; emphasizes practical discipline and returning alive.
+- **Ilyra Fen** — Eidolon theory lecturer; documents the limits of the six-discipline classification system.
+- **Nessa Quill** — academy physician; tracks injury, fatigue, and recovery consequences.
+- **Darius Kade** — competitive student and ranking-board rival; disciplined, proud, and not secretly designated as the infiltrator.
+- **Tamsin Wren** — field-support trainee focused on navigation, logistics, observation, and team coordination.
+- **Corvin Drae** — Black Seraphim infiltrator exposed as the Chapter 080 False Student in Chapter 081.
+- **Pell Ardin** — nonbinary archive custodian responsible for access records and provenance.
+
+See [Master Character Register — Batch 02](master_character_register_batch_02.md) for visual locks, character arcs, continuity safeguards, and individual AI character-sheet prompts. These are written designs; generated artwork remains pending.
