@@ -737,3 +737,12 @@
 - A concealed Eidolon perception test surprises Soren when Akira notices a subtle distortion; Akira gains no ability and remains Stage 0.
 - The chapter ends with an alert that a cursed entity has detected the same unexplained energy signature Akira carries.
 - Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-22 — Chapter 024 production script
+- Added `09_EPISODES/chapter_024_you_cant_fight_them.md` as a 50-panel English-master vertical WEBTOON production draft.
+- Akira breaks cover to free an endangered civilian, but his ordinary strike barely affects the cursed entity; the entity throws him across the corridor and worsens his existing injury.
+- Akira notices a movement pattern but cannot exploit it physically. Soren drives the entity back using a narrow, controlled Eidolon field technique; its destruction is not confirmed.
+- Akira rejects easy reassurance and faces the difference between courage and capability.
+- The chapter ends with Soren's instrument reading Akira's energy as both absent and impossibly deep, an unexplained preliminary result.
+- Updated continuity and production handoff documents. Artwork, lettering, visual QC, and publisher approval remain pending.
