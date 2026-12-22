@@ -27,10 +27,14 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | 14 | Full color generated — awaiting creator review | Version 1 approved by creator | Version 2 generated; awaiting creator review | 5:4 color version based on approved line art; creator review pending |
 
-## Chapter 015 — The Man in Black
+## Chapter 001 — An Ordinary Day
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 15 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator approved the full-color Envoy close-up. Dialogue is lettered separately: “I said what I could assure you.” Artwork file remains in the ChatGPT session and is not yet committed as a binary asset. |
+| 15 | Line art generated — awaiting creator review | Version 1 generated; approval pending | Pending | Kitchen scene: Amaya prepares breakfast at the counter while Akira enters from the short corridor in his Standard Casual outfit. Exact composition follows Chapter 001 script. Artwork binary not yet committed to this repository. |
+
+## Erroneous production record — Chapter 015, Panel 15
+
+The earlier Chapter 015 Panel 15 record was created from a misread user instruction. It is not part of the requested Chapter 001 Panel 15 deliverable and must not be treated as approved production for the current task.
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
