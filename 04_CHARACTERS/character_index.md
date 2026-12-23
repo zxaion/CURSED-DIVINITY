@@ -2,7 +2,7 @@
 
 ## Main characters
 - **Akira Kurogane** — protagonist; calm, intelligent, sarcastic, and observant; develops NULL GENESIS as a bounded anomaly distinct from Eidolon paths and Origin transformations.
-- **Amaya Kurogane** — Akira's older sister; genuine Tsukuyomi descendant and The Lunar Anchor; abducted by Astaroth's forces and develops her own Lunar Authority through independent decisions.
+- **Amaya Kurogane** — Akira's older sister; genuine Tsukuyomi descendant and The Lunar Anchor; abducted by Astaroth's forces and develops her own Lunar Authority through independent decisions. Her canonical daily outfit is the lavender cardigan, black turtleneck, black pleated skirt, and black tights; see amaya_daily_outfit.md.
 - **Astaroth** — cursed fallen angel and central antagonist; seeks to awaken The Nameless Subject — Ketiadaan dan Kesempurnaan — and rebuild the world's order according to his will. His curse restricts his means but does not compel his morality.
 
 ## Supporting cast — working concepts
