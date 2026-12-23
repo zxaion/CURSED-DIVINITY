@@ -907,3 +907,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Updated continuity, character-state, character-register, master-index and phase records.
 - [ ] Next batch: Chapters 044–045 — introduce Miko through the planned spirit-comedy and archive-mystery thread. Keep Miko's knowledge partial and biased; do not let Miko explain Amaya's transfer hold.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+## 2026-12-24 — Two-chapter batch 044–045 completed
+- [x] Chapter 044 — A Strange Little Spirit: 50-panel English-master production script created. Miko debuts through a supervised storage-area ration incident and recognizes an incomplete old symbol.
+- [x] Chapter 045 — The Hungry Spirit: 49-panel English-master production script created. Miko misremembers the archive layout; Akira and Soren remain within public access. A damaged index fragment refers only to an old curse-contamination category.
+- [x] Reconciled Miko's debut to Chapter 044 while preserving exact species/age uncertainty and official visual design.
+- [x] Preserved Akira's observer-only status, Stage 0 state, injury restrictions, outfit and Soren escort. No restricted evidence is accessed.
+- [x] Amaya's Chapter 043 transfer hold remains independent and unknown to Akira; no connection to Miko or the archive is implied.
+- [ ] Next batch: Chapters 046–047 — introduce Seraphine Noctis and explore evidence discipline and the ethics of curse research. Keep research safeguards and access limits concrete; do not provide unrestricted dangerous knowledge.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
