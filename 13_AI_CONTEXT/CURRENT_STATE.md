@@ -1242,3 +1242,10 @@ Last updated: 2026-12-23
 - [x] Akira remains observer/evidence recorder only under direct supervision; no combat, power, path, medical clearance, unauthorized access, or authority expansion.
 - [x] Missing surveillance records remain an unresolved data gap. No verified Black Seraphim connection or culprit attribution.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-24 — Two-chapter batch 050–051
+- [x] Created `09_EPISODES/chapter_050_cursed_spirit.md` with 50 sequential narrative panels. The Cursed Spirit emerges in incomplete form; Reina holds the front, Lucien deploys a limited barrier, Seraphine classifies only the observed curse pattern, and the team withdraws without resolving the encounter.
+- [x] Created `09_EPISODES/chapter_051_the_wrong_move.md` with 51 sequential narrative panels. Akira mistakes three similar returns for a stable cycle and issues an unauthorized formation call; Reina is displaced, Lucien loses one barrier anchor, and the team falls back.
+- [x] Preserved Akira's observer-only authorization, Stage 0/unclassified state, injury restriction, pendant custody, three separate request processes, Soren's access suspension, Amaya's off-page status, and all supporting-character boundaries.
+- [x] Kept the Cursed Spirit's identity and full design unrevealed; the repeated return is local evidence only. The fixed curse anchor is suspected by Seraphine but its exact location and mechanism remain unknown.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
