@@ -207,3 +207,5 @@
 - [Chapter 026 — A Deal with Hunters (new 50-panel English-master production script)](09_EPISODES/chapter_026_a_deal_with_hunters.md)
 - [Chapter 027 — The Hidden Entrance (new 50-panel English-master production script)](09_EPISODES/chapter_027_the_hidden_entrance.md)
 - [Chapter 028 — The World Beneath (new 50-panel English-master production script)](09_EPISODES/chapter_028_the_world_beneath.md)
+
+- [Chapter 029 — The Name Astaroth (new 50-panel English-master production script)](09_EPISODES/chapter_029_the_name_astaroth.md)
