@@ -217,3 +217,5 @@
 - [Chapter 032 — Six Paths (new 50-panel English-master production script)](09_EPISODES/chapter_032_six_paths.md)
 
 - [Chapter 033 — The Awakened (new 50-panel English-master production script)](09_EPISODES/chapter_033_the_awakened.md)
+
+- [Phase 12 — Saga I Story, Pacing & Dramatic Audit (Chapters 001–033)](13_AI_CONTEXT/PHASE_12_SAGA_I_STORY_PACING_AND_DRAMATIC_AUDIT_001-033.md)
