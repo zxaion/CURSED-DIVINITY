@@ -966,3 +966,12 @@
 - Applied chapter-level outfit locks and revised obvious legacy outfit descriptions across Chapter 001–024.
 - Canonical look: predominantly solid-black zip-front hooded jacket with one narrow light stripe across the upper back only, plain white crew-neck T-shirt, black cargo joggers with side pockets and blue hanging straps, and black-white-blue high-top sneakers.
 - Existing rendered artwork is not automatically repainted; affected artwork must be regenerated or manually revised against the latest sheet.
+
+
+## 2026-12-24 — Chapter 021 detailed production revision
+- Expanded `09_EPISODES/chapter_021_no_way_back.md` with 50 panel-specific visual execution entries while preserving all existing story panels, dialogue, SFX, image prompts, and sequence.
+- Applied the latest owner-approved Akira outfit lock throughout the visual execution pass.
+- Added camera/composition, blocking, facial acting, injury-aware movement, urban staging, phone/network UI restrictions, evidence continuity, lettering-space, anatomy, and generation controls.
+- Preserved unresolved anonymous senders, the unexplained witness memory gap, Akira's nonviolent self-correction, and the incomplete ordinary sketch-to-record mark comparison.
+- Kept Akira Stage 0 and injured, Amaya missing with location/condition unknown, and the passive Moonveil Pendant in Akira's custody, packed with its cloth at Panel 48.
+- Added separate lineart/color, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
