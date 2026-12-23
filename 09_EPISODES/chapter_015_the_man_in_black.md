@@ -1,4 +1,6 @@
 # CHAPTER 015 — THE MAN IN BLACK
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -36,7 +38,7 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 
 ## 3. Visual direction
 
-**Akira:** Approved face and layered black hair, deep-black eyes, Standard Casual outfit. His injured side remains guarded. His resistance is verbal, observational, and practical—not a sudden combat upgrade.
+**Akira:** Approved face and layered black hair, deep-black eyes, revised canonical daily outfit. His injured side remains guarded. His resistance is verbal, observational, and practical—not a sudden combat upgrade.
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Her fatigue should remain visible in posture, breathing, and small hand tremors.
 
@@ -437,7 +439,7 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 
 ## Global visual and continuity locks
 - **Art direction:** Japanese-anime character design within premium painterly Korean manhwa panel composition. Lineart first, followed by a full-color version matching the lineart composition exactly. Keep cinematic lighting controlled and readable on a vertical mobile canvas.
-- **Akira Kurogane:** Use approved identity reference, layered black hair, deep-black eyes, and established Standard Casual outfit. He remains Stage 0. His Chapter 011 injury persists; keep his injured side guarded and movement limited. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, supernatural reflex, or combat upgrade.
+- **Akira Kurogane:** Use approved identity reference, layered black hair, deep-black eyes, and established revised canonical daily outfit. He remains Stage 0. His Chapter 011 injury persists; keep his injured side guarded and movement limited. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, supernatural reflex, or combat upgrade.
 - **Amaya Kurogane:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. She remains visibly exhausted from Chapter 014. Her brief silver defense in this chapter costs additional strength; no instant recovery.
 - **The Envoy:** Adult, composed, human-facing man in immaculate plain dark formal clothing. No personal name, species reveal, rank, faction insignia, armor, wings, halo, weapon, supernatural eye, or visible power effect. He introduces himself only as “the Envoy.”
 - **Other figures:** Distant silhouettes remain indistinct. Do not assign them identities, species, ranks, uniforms, or relationship to other watchers/visitors.
