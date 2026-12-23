@@ -1076,3 +1076,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The four Batch 01 entries previously described as working concepts now carry owner-approved status, consistent with the creator's approval of all 62 main-series characters. Their debut chapters remain subject to roadmap/episode locks.
 - Replaced the duplicate supporting-cast roster with a directory redirect. No official character identity was deleted in this cleanup.
 - Generated character artwork, visual QC, and publisher approval remain separate and are not marked complete.
+
+## 2026-12-24 — Chapter 023 detailed visual execution and continuity locks
+
+- Expanded Chapter 023 with 50 panel-specific visual execution entries while preserving the original 50-panel story, dialogue, SFX, image prompts, and reveal sequence.
+- Akira's latest owner-approved outfit is mandatory: predominantly solid-black zip-front hoodie, one narrow light stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, and black-white-blue high-top sneakers.
+- Akira remains injured and Stage 0. The Chapter 023 perception test is Soren's controlled Eidolon effect; Akira only notices a subtle optical misalignment through ordinary comparison. No ability is granted or activated.
+- Amaya remains missing and absent. Soren has heard a report but does not claim personal knowledge or a location. Moonveil Pendant remains passive, wrapped, concealed in Akira's bag, and provides no signal or clue.
+- Soren Vale is visually consistent as a lean adult field operative with short ash-brown hair, muted grey-green eyes, a dark practical long coat, and a restrained eclipse-ring insignia crossed by a narrow silver line.
+- The Eclipse Order insignia is first clearly revealed in Panel 22. Soren identifies himself and the Order in Panel 43. The Order's wider hierarchy, motives, methods, and trustworthiness remain unresolved.
+- The sealed service door and incomplete mark remain unchanged and inactive. Chapter 022 corridor geography is preserved; no portal, new chamber, or hidden route is introduced.
+- The distant hostile presence remains indistinct and is the same unresolved entity glimpsed in Chapter 022. No full creature reveal or lore explanation occurs in Chapter 023.
+- Soren's compact wrist instrument uses a single thin amber alert line in Panels 48–49 and is visually continuous with Chapter 024's opening. The alert does not identify the pendant as the source or explain the signature.
+- The small improvised pocket tool in Panels 03–04 remains generic and non-threatening; no weapon type or special function is established.
+- Artwork, lettering, visual QC, and publisher approval remain separate pending stages.
