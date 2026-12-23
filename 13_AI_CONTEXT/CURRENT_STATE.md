@@ -1182,3 +1182,10 @@ Last updated: 2026-12-23
 - [x] Reconciled Kael's debut to Chapter 039 in the character register; the older Saga III-or-later note is superseded by the current Saga I outline.
 - [ ] Chapter 040: introduce Reina through a controlled demonstration and verbal/observational conflict; Akira must not perform a paired physical drill without written medical clearance.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+## Chapter 040 — The Crimson Fist (2026-12-24)
+- [x] Created `09_EPISODES/chapter_040_the_crimson_fist.md` as a 50-panel English-master production script.
+- Reina Ashford is introduced through a controlled Aura/footwork demonstration and a safety-centered disagreement with Akira.
+- Akira remains observation-only behind the gallery boundary; no physical participation or medical clearance is implied.
+- Chapter 041 handoff adapts the planned team exercise to Akira's continuing restriction.
+- Artwork, lettering, visual QC and publisher approval remain pending.
