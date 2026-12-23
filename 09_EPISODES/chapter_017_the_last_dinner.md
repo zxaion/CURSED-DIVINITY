@@ -22,8 +22,10 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 ## 2. Continuity locks
 
 - Continue after Chapter 016's Astaroth reveal. Do not retract or reinterpret the reveal.
-- The Envoy's confrontation ends in an unexplained temporary lull. Do not establish why the Envoy withdraws or what caused the barrier's instability.
-- The barrier's current status remains uncertain. It may be visible in the distance, but do not show it permanently destroyed or explain its mechanics.
+- Chapter 016's pressure briefly eases after the street-spanning barrier contracts into a thinner, uneven arc. It remains across the direct entrance; it has not been shown permanently destroyed or fully withdrawn.
+- The brief hairline gap seen in Chapter 016 closes unevenly. It is not a stable opening or portal.
+- The Envoy is no longer in the siblings' immediate path, but his reason for disengaging remains unknown. Do not assign him a motive or claim the threat has ended.
+- The siblings leave through the building's ordinary side access passage after checking that the immediate passage is physically clear. They do not cross the street-facing barrier. They choose the nearby diner because it is familiar, lit, staffed and close; this is a temporary practical pause, not proof of safety.
 - Akira remains Stage 0 and injured. Keep his movement careful; no sudden recovery, new combat ability, or supernatural perception.
 - Amaya remains physically and emotionally exhausted. She should not perform another silver defense in this chapter.
 - The Moonveil Pendant remains passive and in Amaya's custody. Do not show it glowing, activating, projecting, or responding.
@@ -50,14 +52,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 
 ### PANEL 01
 - **Camera:** Wide establishing shot, vertical composition.
-- **Visual:** The building entrance sits behind the siblings. The street is quiet after the confrontation. A faint distortion remains far down the road, too distant to interpret.
-- **Dialogue:** —
+- **Visual:** The siblings emerge from the building's ordinary side access passage, not through the street-facing entrance. Behind them, the main street entrance remains crossed by a thin, uneven barrier arc. The pressure has eased, but the distortion is still visible. Akira checks the route behind them before moving on.
+- **Dialogue:** Akira: “Side passage. Stay close. We don't know how long this holds.”
 - **SFX:** Distant electrical hum
 - **Image prompt:** Nighttime apartment street after a tense supernatural confrontation, Akira and Amaya leaving the building entrance, faint uncertain distortion far down the road, painterly anime manhwa, quiet cinematic atmosphere.
 
 ### PANEL 02
 - **Camera:** Medium side shot.
-- **Visual:** Akira walks carefully beside Amaya. He keeps his injured side guarded. Amaya's steps are slower than usual.
+- **Visual:** Akira walks carefully beside Amaya. He keeps his injured side guarded. Amaya's steps are slower than usual. Neither looks relieved; they are using a temporary lull, not treating the barrier as gone.
 - **Dialogue:** Akira: “You can lean on me if you need to.”
 - **SFX:** Soft footsteps
 - **Image prompt:** Akira and Amaya walking side by side at night, both fatigued, Akira guarding his injured side, understated sibling concern, accurate anatomy, vertical manhwa.
