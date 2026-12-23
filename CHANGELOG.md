@@ -1138,3 +1138,10 @@
 - Preserved Akira's Stage 0/unclassified state and lack of usable ability; no power, path or supernatural perception is granted.
 - Added a provisional safety restriction and handed the final institutional decision to Chapter 035.
 - Updated CURRENT_STATE, NEXT_TASKS, MASTER_INDEX and Phase 14 continuity controls. Artwork and publisher gates remain pending.
+
+## 2026-12-24 — Chapter 035 — The Decision
+- Added `09_EPISODES/chapter_035_the_decision.md`, a 58-panel English-master production script.
+- Converted Chapter 034's provisional evaluation into a concrete, restricted supervised observer decision for Akira; no field-candidate or membership status granted.
+- Soren signs the sponsor undertaking and accepts suspension of independent restricted-registry access pending review.
+- Advanced the Chapter 030 provenance request to a metadata-only audit queue without revealing a result; preserved the separate pending Chapter 028 search and Chapter 031 narrow information request.
+- Updated CURRENT_STATE, NEXT_TASKS and MASTER_INDEX. Artwork and publisher gates remain pending.
