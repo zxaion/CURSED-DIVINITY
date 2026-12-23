@@ -42,6 +42,8 @@
 | C-24 | Chapter 030 provenance-comparison request submitted after Chapter 029 registry review; Block I closes | Immediately after Chapter 029 | Exact date/time, review decision and elapsed time OPEN |
 | C-25 | Chapter 031 intake and preliminary incident statement; narrow Amaya-information request registered for review | Immediately after Chapter 030 | Exact date/time, medical findings and request decision remain OPEN |
 | C-26 | Chapter 032 six-path demonstration; temporary evaluation band returns no path indicator | Immediately after Chapter 031 | Exact date/time, elapsed time and assessment cause remain OPEN |
+| C-27 | Chapter 033 candidate-floor observation; minor Arcana instability safely stopped; Akira challenged to demonstrate an ability | Immediately after Chapter 032 | Exact date/time and elapsed time remain OPEN |
+
 
 
 
