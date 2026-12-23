@@ -958,3 +958,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Moonveil Pendant remains passive, concealed in Amaya's secured belongings, and in her custody. No artifact transfer or ledger update is required.
 - “Lunar Heir” remains the exact final reveal. The name “Tsukuyomi” and deeper bloodline explanation remain reserved for Chapter 016.
 - Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+## 2026-12-23 — Chapter 016 detailed production revision
+- Expanded `09_EPISODES/chapter_016_the_forgotten_name.md` with 50 panel-specific visual execution entries, preserving the existing 50-panel story sequence, dialogue, and SFX.
+- Added camera/framing, composition, blocking, facial acting, lobby geography, prop handling, barrier continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- “Tsukuyomi” remains the Envoy's bloodline designation; Amaya recognizes it but does not explain it. Her rejection of chosen-one/vessel framing remains explicit.
+- The Envoy's carried record remains a physical object with a pale moon over an unfamiliar ancient landscape; it is not a Moonveil Pendant projection or memory playback.
+- The bloodline-obligation statement remains the Envoy's coercive worldview, not an objective moral fact. The family withholding remains unexplained.
+- The exterior barrier destabilizes under pressure from an unseen source. No source, entity, breach, or mechanism is revealed.
+- The Envoy remains unnamed beyond his functional title. “The Fallen Seraph” precedes the first name reveal, “Astaroth,” at the final panel.
+- Akira remains Stage 0 and injured; Amaya remains exhausted; Moonveil Pendant remains passive and in Amaya's custody.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
