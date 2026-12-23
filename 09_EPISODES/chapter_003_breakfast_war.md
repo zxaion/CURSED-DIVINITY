@@ -1,4 +1,6 @@
 # CHAPTER 003 — BREAKFAST WAR
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use the former broad white jacket panels, blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
 ## Complete Vertical WEBTOON Production Script — Detailed Panel Execution Blueprint
 
 **Project:** SEVEN SAGA  
@@ -25,7 +27,7 @@ The chapter ends by revealing that Amaya has an appointment she has not explaine
 
 ## 2. Continuity locks
 
-- Akira's face, hair, eyes, proportions, and Standard Casual outfit must match the approved character reference and preceding chapter. For the home breakfast scene, he wears simple indoor clothes consistent with the established everyday design; do not introduce a new permanent outfit.
+- Akira's face, hair, eyes, proportions, and revised canonical daily outfit must match the approved character reference and preceding chapter. For the home breakfast scene, he wears the revised canonical daily outfit; do not introduce a new permanent outfit.
 - Amaya's identity and approved visual reference remain unchanged. Her home outfit can be a simple variation of her established Elegant Casual wardrobe; do not alter her signature hair, eyes, or star earrings.
 - The pendant remains an old family object with unknown provenance and function. It is worn or carried beneath Amaya's clothing only as required by the scene; its exact attachment method is not newly explained.
 - The pendant does not glow, speak, project symbols, reveal memories, provide coordinates, or respond to Akira.
@@ -39,7 +41,7 @@ The chapter ends by revealing that Amaya has an appointment she has not explaine
 
 Use the approved premium anime-stylized WEBTOON visual direction: expressive character acting, clean intentional linework, detailed but restrained domestic backgrounds, coherent perspective, and natural lighting. Maintain mobile readability and clear prop continuity.
 
-**AKIRA ANCHOR:** Match approved reference: layered messy deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build. In home scenes use plain dark lounge trousers and a simple loose T-shirt in muted tones, with no new signature accessories. Outside, use the approved Standard Casual outfit from earlier chapters.
+**AKIRA ANCHOR:** Match approved reference: layered messy deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build. In home scenes use the revised canonical daily outfit: black zip-front hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers. Outside, use the approved revised canonical daily outfit from earlier chapters.
 
 **AMAYA ANCHOR:** Match approved reference: long silver-lavender layered hair, lavender-purple eyes, elegant facial identity, dark-violet star-shaped dangling earrings. Home styling: understated soft cardigan over a fitted high-neck top and comfortable dark skirt or trousers, consistent with Elegant Casual Design 01. Keep the star earrings visible where framing allows.
 
@@ -761,7 +763,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 1. **Reference hierarchy:** Use approved Akira and Amaya identity sheets as direct image references. Use the approved apartment/environment reference where available. The written prompt supplements, never replaces, these references.
 2. **Anime rendering:** Premium stylized anime illustration with clean intentional linework, expressive faces, painterly but coherent apartment/street backgrounds, and rich controlled color. No photorealism, live-action, or 3D CGI.
 3. **Paired production:** Generate lineart first, then a matching full-color pass from the same composition. Camera, crop, pose, expression, prop placement, and background geometry must remain identical.
-4. **Wardrobe continuity:** Akira wears the same simple homewear throughout the apartment sequence. Amaya's home outfit remains one consistent Elegant Casual Design 01 variation; outside she does not suddenly change clothes. Do not introduce permanent wardrobe canon.
+4. **Wardrobe continuity:** Akira wears the same the revised canonical daily outfit throughout the apartment sequence. Amaya's home outfit remains one consistent Elegant Casual Design 01 variation; outside she does not suddenly change clothes. Do not introduce permanent wardrobe canon.
 5. **Prop ledger:** Bread bag and remaining bread; two plates; fruit bowl; breakfast plate; refrigerator list; pencil; phone; grocery list; plain envelope and folded note; prepared food container; wall clock; Amaya's handbag; apartment door; watcher phone. Keep quantities, positions, and custody consistent.
 6. **Pendant restriction:** Pendant stays concealed. No exposed pendant, visible outline, glow, symbol, scan result, or reaction. Do not imply a successful scan.
 7. **Watcher restriction:** Same anonymous observer as Chapter 002. Keep face, identity, faction, species, motive, and exact location unknown.
