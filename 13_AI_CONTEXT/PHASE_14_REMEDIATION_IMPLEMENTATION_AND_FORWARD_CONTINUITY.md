@@ -143,3 +143,11 @@ All episode scripts remain drafts pending publisher review. Artwork generation, 
 - Chapter 040 must adapt its planned paired movement drill: until written medical clearance exists, Akira cannot physically participate. Reina may demonstrate controlled Aura and footwork while Akira observes from the designated boundary; the conflict should be verbal/observational, not sparring.
 - The first independent, verifiable, non-location-specific consequence of Amaya's decision remains due within Chapters 039–043. Do not connect her to the Chapter 039 case trace without evidence.
 - Chapter 039 closes script-development only. Artwork, lettering, visual QC and publisher approval remain open.
+
+## 10. Chapter 040 implementation result
+- Chapter 040 — The Crimson Fist is complete as a 50-panel English-master production script at `09_EPISODES/chapter_040_the_crimson_fist.md`.
+- The original paired movement drill was adapted because Akira has no written medical clearance. Reina demonstrates controlled Aura and footwork with a designated trainee; Akira remains behind the observation boundary throughout.
+- Reina's bluntness is grounded in a safety-first standard. Akira identifies an initial cue, revises his interpretation after the demonstration changes, and records only the limited observation. No physical skill, path, power, or clearance is gained.
+- Chapter 041 must adapt its planned team exercise to the same restriction; do not restore physical participation without an explicit in-story written clearance.
+- Amaya's first independent, verifiable, non-location-specific consequence remains due by Chapter 043.
+- Artwork, lettering, visual QC and publisher approval remain separate pending gates.
