@@ -937,3 +937,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Clarified the custody sequence shown in the script: Amaya's pendant is stored wrapped in the drawer; Akira temporarily accesses and examines it; Amaya retrieves it in Panel 48 and holds it through the ending. This is temporary access, not a permanent transfer.
 - Amaya's final line remains exactly “It was never meant to answer you.” The intended purpose/recipient and the extraction message remain unresolved.
 - Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
+
+## 2026-12-23 — Chapter 014 detailed production revision
+- Expanded `09_EPISODES/chapter_014_the_night_visitors.md` with 50 panel-specific visual execution entries while preserving the original story-panel sequence, dialogue, SFX, and cliffhanger wording.
+- Added camera/framing, composition, character blocking, facial acting, apartment/building geography, reflection staging, prop continuity, lighting, lettering-space, anatomy, and generation controls.
+- Preserved the progressive floor-by-floor lighting failure and the reflection-first appearance of anonymous figures; no cause, identity, faction, species, or movement mechanism is established.
+- Akira remains Stage 0 with his Chapter 011 injury. The trolley push and fire door are ordinary environmental delay only; he does not defeat an intruder.
+- Amaya's narrow silver seal remains a brief defensive obstruction, not an attack; it fades without harming the intruder and leaves her visibly exhausted.
+- The barrier remains a subtle continuous enclosure around the visible street, already present at the exit; creator, boundaries, mechanics, and duration remain unknown.
+- Moonveil Pendant remains passive, concealed among Amaya's secured belongings, and in her custody. No artifact-ledger transfer is recorded.
+- Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
