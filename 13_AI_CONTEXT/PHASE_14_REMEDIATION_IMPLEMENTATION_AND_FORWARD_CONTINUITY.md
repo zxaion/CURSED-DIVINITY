@@ -170,3 +170,12 @@ All episode scripts remain drafts pending publisher review. Artwork generation, 
 - The three Akira-side information processes remain separate and unchanged. The Amaya-side transfer hold is not an outcome of those requests.
 - Soren's access suspension, Chapter 038 rescheduling requirement, passive pendant custody and Kael's unresolved thread remain unchanged.
 - Chapters 044–045 are the next coordinated development batch. Artwork, lettering, visual QC and publisher approval remain open.
+
+## 13. Chapters 044–045 implementation result
+- Chapter 044 — A Strange Little Spirit is complete as a 50-panel English-master production script.
+- Chapter 045 — The Hungry Spirit is complete as a 49-panel English-master production script.
+- Miko's first on-page appearance is reconciled to Chapter 044. Official design, food-motivated mischievous voice, partial knowledge and unknown exact species/age are preserved.
+- Akira remains supervised and observer-only. The archive scene is restricted to a damaged public index copy under attendant supervision; no restricted evidence is accessed.
+- The surviving mark establishes only an old category associated with curse contamination. It does not identify a case, person, culprit, entity, victim, location, faction or causal mechanism.
+- Amaya's Chapter 043 transfer hold remains separate and unknown to Akira. No link to Miko or the archive is established.
+- Chapters 046–047 are the next two-chapter batch. Artwork, lettering, visual QC and publisher approval remain open.
