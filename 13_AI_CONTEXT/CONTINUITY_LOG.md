@@ -1169,3 +1169,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Redactions are not declared proof of conspiracy. Their individual causes remain unknown.
 - Akira remains injured and Stage 0; the latest approved outfit remains mandatory. Amaya remains missing and off-page. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
 - The Chapter 028 Amaya search request remains submitted without a verified result. Akira requests further verified records; Chapter 030 begins the practical first step of tracing Astaroth without inventing a location.
+
+
+## 2026-12-24 — Chapter 030 continuity lock
+- Chapter 030 continues immediately from Chapter 029's registry review; exact date, time and elapsed duration remain OPEN.
+- Akira requests a supervised provenance comparison of the two partial records reviewed in Chapter 029: the restricted command attribution and separate intercepted instruction.
+- The visible Astaroth designation is consistent across the two extracts, which have distinct registry origins. Their underlying source chains remain partially sealed; no source identity, date, address, route or physical archive is revealed.
+- The provenance comparison request is submitted for review only. Approval, timing and result remain unknown; no location or rescue lead is created.
+- The existing Amaya search request remains pending and separate. Amaya remains missing and off-page.
+- Akira remains injured, Stage 0, in his latest owner-approved black zip-front hooded jacket outfit, and a provisional guest rather than an Eclipse Order member.
+- Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody; no display, reaction or transfer occurs.
+- Chapter 030 closes Block I (001–030) with Akira choosing an evidence-led investigative method. Chapter 031 opens Block II from the same underground concourse; no time jump or new destination is implied.
