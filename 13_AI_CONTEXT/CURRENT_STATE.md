@@ -1041,3 +1041,14 @@ Last updated: 2026-12-23
 - [x] Added 50 sequential panel entries, continuity locks, chapter-end state, handoff and acceptance checklist.
 - [ ] Chapter 028 artwork, lettering, visual QC and publisher approval remain pending.
 - [ ] Next script: Chapter 029 — The Name Astaroth. Continue at the registry corridor; reveal only the planned information and preserve the limits on Amaya's search.
+
+## 2026-12-24 — Chapter 029 production script created
+
+- [x] Created `09_EPISODES/chapter_029_the_name_astaroth.md` as a new 50-panel English-master script continuing directly from Chapter 028's registry-corridor handoff.
+- [x] Revealed Astaroth as the command authority attributed to Amaya's extraction through a restricted command record and a separate corroborating intercepted instruction.
+- [x] Preserved the distinction between command responsibility and physical presence; the records do not prove Astaroth was personally at the abduction site.
+- [x] Limited the classification reveal to “cursed fallen seraph”; appearance, exact location, curse mechanics, history, Stone plan and full Black Seraphim hierarchy remain unrevealed.
+- [x] Preserved Akira's latest approved outfit, injury, Stage 0 status, Amaya's missing status and passive Moonveil Pendant custody.
+- [x] Added 50 sequential panel entries, evidence/knowledge locks, chapter-end state, handoff and acceptance checklist.
+- [ ] Chapter 029 artwork, lettering, visual QC and publisher approval remain pending.
+- [ ] Next script: Chapter 030 — The First Step. Build a practical first step in tracing Astaroth without inventing a location or resolving Amaya's search.
