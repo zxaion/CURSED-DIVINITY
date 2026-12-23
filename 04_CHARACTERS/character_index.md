@@ -106,3 +106,5 @@ See `master_character_register_batch_06.md` for full roles, arcs, visual locks, 
 - **Rennic Vale** — former Black Seraphim relay technician; limited defection and accountable testimony.
 
 See `master_character_register_batch_07.md` for full roles, arcs, visual locks, individual English character-sheet prompts, differentiation, and continuity safeguards. All artwork remains pending.
+
+- **Akira Kurogane — Daily Outfit Specification** — revised default streetwear reference; see `akira_daily_outfit.md`.
