@@ -958,3 +958,11 @@
 - Removed the previous broad white color blocking and blue sleeve patch from the default design.
 - Preserved Akira's identity and the other four approved wardrobe options as separate alternatives.
 - Updated Akira's character profile, character index, and Master Index.
+
+
+## 2026-12-24 — Akira latest character sheet replaces all previous outfits
+- Owner supplied a revised Akira character sheet and directed that all previous outfit designs be replaced in every panel.
+- Made the latest sheet the sole current outfit authority; previous Standard Casual, homewear, casual, and alternate outfit designs are no longer valid for panel production unless newly approved by the owner.
+- Applied chapter-level outfit locks and revised obvious legacy outfit descriptions across Chapter 001–024.
+- Canonical look: predominantly solid-black zip-front hooded jacket with one narrow light stripe across the upper back only, plain white crew-neck T-shirt, black cargo joggers with side pockets and blue hanging straps, and black-white-blue high-top sneakers.
+- Existing rendered artwork is not automatically repainted; affected artwork must be regenerated or manually revised against the latest sheet.
