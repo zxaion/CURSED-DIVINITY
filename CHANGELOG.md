@@ -887,3 +887,10 @@
 - Kept the Moonveil Pendant passive and its incomplete subsurface pattern visible only at one narrow natural moonlight angle; no message, activation, projection, response, or explanation is introduced.
 - Clarified temporary access versus custody: Amaya stores the pendant, Akira temporarily examines it, and Amaya retrieves it in Panel 48. Updated the Artifact Custody Ledger accordingly.
 - Kept Akira Stage 0 with his prior injury continuing. Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates.
+
+## 2026-12-23 — Chapter 014 detailed production revision
+- Expanded `09_EPISODES/chapter_014_the_night_visitors.md` with a complete 50-panel visual execution pass while preserving the original story panels, dialogue, SFX, and sequence.
+- Added panel-specific camera, composition, blocking, facial acting, apartment/building/stairwell geography, reflection continuity, prop placement, lighting, lettering-space, anatomy, and image-generation controls.
+- Kept Akira Stage 0 with his Chapter 011 injury; the trolley diversion remains ordinary and temporary. Amaya's brief silver seal remains defensive and costly, leaving her visibly exhausted.
+- Preserved anonymous intruders, unexplained reflection staging, unknown street-barrier mechanics, and the passive Moonveil Pendant in Amaya's custody.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
