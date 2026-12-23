@@ -1064,3 +1064,16 @@ Last updated: 2026-12-23
 - [x] Added a Chapter 031 handoff opening Block II without inventing elapsed time or a new location.
 - [ ] Chapter 030 artwork, lettering, visual QC and publisher approval remain pending.
 - [ ] Next script: Chapter 031 — Block II opening. Continue from the underground concourse and keep the provenance request pending until an explicit status event.
+
+
+## 2026-12-24 — Chapter 031 production script created
+
+- [x] Created `09_EPISODES/chapter_031_the_eclipse_order.md` as a new 50-panel English-master production script opening Block II (Chapters 031–060).
+- [x] Introduced the Eclipse Order's practical operations and public-facing mission: investigate supernatural threats, protect civilians and contain dangerous incidents.
+- [x] Akira completed preliminary identity verification, a brief non-invasive medical check and an incident statement that separates direct observation from unknowns.
+- [x] Registered a narrow request for verified Amaya-related information without granting unrestricted access or revealing a lead.
+- [x] Kept the existing Amaya search and Chapter 030 provenance request separate and pending.
+- [x] Preserved Akira's latest outfit, injury, Stage 0 status, provisional guest status, Amaya's missing status and passive pendant custody.
+- [x] Ended on the blank Eidolon-path field; no ability or path is assigned.
+- [ ] Chapter 031 artwork, lettering, visual QC and publisher approval remain pending.
+- [ ] Next script: Chapter 032 — Six Paths. Introduce the six recognized Eidolon paths through controlled demonstrations; do not assign a path to Akira.
