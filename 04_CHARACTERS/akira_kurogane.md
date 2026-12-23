@@ -236,3 +236,17 @@ The outfit changes do not alter Akira's approved identity: messy layered black h
 
 ## Soul Covenant / Soul Rebellion — character application (PROPOSED)
 Akira's role is the witness and tactical ally, not the owner of another person's freedom. His first response to a forced Covenant is to search for a technical way to break it. Through the Bound Witness case study, he learns to recognize Resistance as the victim's own decision, coordinate around Reversal instead of taking control, and respect the person's choice after Sovereignty even when it conflicts with his rescue plan. NULL GENESIS must not function as an instant Covenant eraser. See `04_CHARACTERS/soul_covenant_character_case_study_proposed.md`.
+
+
+## Latest character sheet — global outfit replacement (2026-12-24)
+
+**Owner directive:** The newly supplied Akira character sheet is the sole current visual authority. Replace the previous Akira outfit designs throughout existing and future panel production. Do not use earlier casual, homewear, Standard Casual, hoodie, techwear, school, or other alternate outfit designs in any panel unless the owner later approves a specific new variation.
+
+Every Akira appearance in every panel uses the same latest outfit:
+- Predominantly solid-black zip-front hooded jacket; one narrow light-grey/white horizontal stripe across the upper back only.
+- Plain white crew-neck T-shirt.
+- Loose black cargo joggers with black side cargo pockets and narrow cobalt-blue hanging straps.
+- Black-white-blue high-top sneakers.
+- No former broad white jacket panels, blue sleeve patch, low-top shoes, or superseded wardrobe elements.
+
+This instruction supersedes older outfit/wardrobe options elsewhere in this profile. Preserve Akira's established hair, eyes, face, body proportions, and all story details. The outfit replacement does not authorize changes to panel blocking, action, expression, setting, props, or chronology.
