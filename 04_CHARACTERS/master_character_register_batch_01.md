@@ -126,7 +126,7 @@ The 700-chapter story will be developed through seven character batches aligned 
   **Create a premium Japanese anime character-design reference sheet for Soren Vale, an Eclipse Order field hunter.** Adult male, lean practical build, short ash-brown hair with a natural slightly uneven texture, muted grey-green eyes, alert analytical face, and restrained field-operative posture. Outfit: dark practical long coat with functional layered pockets and a clearly readable but modest Eclipse Order insignia, durable inner clothing, practical trousers, and field boots. Include a compact field instrument as a prop only if it matches the story reference; do not turn him into a heavily armored soldier. Show front, side, back, three-quarter, face close-up, expressions (analytical, cautious, dryly skeptical, concerned, decisive), and coat/insignia/gear callouts. Distinguish him from Cassian's immaculate formal tailoring through practical construction and field wear. Accurate hands. Japanese anime lineart first, then matching full color; no text/watermark.
 
 ### 10 — Lucien Valcrest
-- **Status:** Owner-approved main-series character; identity and written design approved by the creator. Exact debut timing remains subject to the chapter roadmap.
+- **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
 - **Planned debut window:** Saga II, Chapters 061–100; exact chapter not yet assigned.
 - **Function:** Arcane prodigy and intellectual rival; pressures Akira's problem-solving and confidence.
 - **Personality/voice:** Competitive, proud, perfectionistic; precise diction, dislikes improvisation until forced to learn it.
@@ -136,7 +136,7 @@ The 700-chapter story will be developed through seven character batches aligned 
   **Create an original premium Japanese anime character-design reference sheet for Lucien Valcrest, an 18-year-old arcane prodigy and academy rival.** Give him a refined youthful male face, a poised upright posture, and a clean, memorable silhouette unlike Akira's streetwear, Soren's field coat, or Cassian's formal black coat. Proposed visual palette: cool sapphire blue, ivory, and deep ink. Design medium-length pale ash-blond hair with a precise side-swept shape and clear silhouette, cool sapphire-blue eyes, and a small geometric rune focus worn at the collar or glove. Outfit: tailored academy uniform with structured shoulders, asymmetric short mantle, precise piping, fitted trousers, and practical boots; avoid excessive robes or generic wizard costume. Show front, side, back, three-quarter, face close-up, expressions (confident, competitive, irritated, intellectually curious, humbled), rune-focus and fabric detail callouts. Japanese anime lineart first, then matching full color; accurate anatomy, no text/watermark.
 
 ### 11 — Reina Ashford
-- **Status:** Owner-approved main-series character; identity and written design approved by the creator. Exact debut timing remains subject to the chapter roadmap.
+- **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
 - **Planned debut window:** Saga II, Chapters 061–100; exact chapter not yet assigned.
 - **Function:** Martial-arts rival and disciplined hunter-clan fighter; challenges Akira physically and ethically.
 - **Personality/voice:** Brave, competitive, disciplined, principled; direct speech, little patience for excuses.
@@ -156,7 +156,7 @@ The 700-chapter story will be developed through seven character batches aligned 
   **Create a premium Japanese anime character-design reference sheet for Kael Veyron, “The Silent Phantom,” a former Shadow Guild Night Thread operative.** Male, working age 19, compact agile build, controlled shoulders, quiet watchful expression, short dark slate hair with a distinct broken side part, and muted sea-glass green eyes. Outfit: layered charcoal travel jacket with a short asymmetric mantle, practical fitted trousers, quiet boots, and one thin oxidized-silver thread clasp as his signature accessory. His clothing should suggest stealth and mobility through cut and material, not through a generic hooded assassin costume. Show front, side, back, three-quarter, face close-up, expressions (guarded, analytical, guilt, resolve, rare dry humor), and detail callouts for the clasp, seams, and travel gear. Distinguish him from Akira's casual streetwear and Soren's field uniform. Japanese anime lineart first, then matching full color; accurate hands, no text/watermark.
 
 ### 13 — Miko
-- **Status:** Owner-approved main-series character; identity and written design approved by the creator. Exact debut timing remains subject to the chapter roadmap.
+- **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
 - **Planned debut window:** Saga II or III; exact chapter not yet assigned.
 - **Function:** Ancient spirit, partial and biased lore source, comedy counterweight, and occasional specialist in spiritual manipulation.
 - **Personality/voice:** Mischievous, food-motivated, ancient but not omniscient; jokes about age and hides uncertainty behind theatrics.
@@ -166,7 +166,7 @@ The 700-chapter story will be developed through seven character batches aligned 
   **Create an original premium Japanese anime spirit-character reference sheet for Miko, a small mischievous ancient spirit.** Use a compact non-human spirit silhouette with an original shape, warm persimmon, cream, and deep indigo palette, large expressive eyes, a distinctive persimmon-colored hair tuft, and a small ring of floating paper charms. The design should be charming and expressive without becoming a generic animal mascot or copying an existing anime familiar. Include front, side, back, three-quarter, face close-up, expressions (smug, hungry, offended, anciently serious, delighted), floating/hovering poses, and charm-detail callouts. Keep the body design readable and consistent at small panel scale. Do not establish a specific species or exact age. Japanese anime lineart first, then matching full color; no text/watermark.
 
 ### 14 — Seraphine Noctis
-- **Status:** Owner-approved main-series character; identity and written design approved by the creator. Exact debut timing remains subject to the chapter roadmap.
+- **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
 - **Planned debut window:** Saga III or IV; exact chapter not yet assigned.
 - **Function:** Researcher of curses and the Abyss; challenges the party's assumptions about dangerous knowledge.
 - **Personality/voice:** Intelligent, pragmatic, skeptical; speaks in qualified statements and asks for evidence.
