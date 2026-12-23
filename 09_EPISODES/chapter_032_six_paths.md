@@ -20,6 +20,14 @@ The instructor briefly explains that hybrid disciplines exist but require compat
 
 ## 2. Canon and continuity locks
 
+### Injury continuity lock — Phase 13 implementation
+- The primary persistent injury originates in Chapter 011. Chapter 024 aggravates the same shoulder/adjacent-side discomfort; do not portray it as a separate new injury.
+- Akira can perform ordinary movement carefully, but reaching, twisting, lifting, bracing and sudden exertion remain uncomfortable or limited. Show guarded movement and reduced range rather than graphic injury detail.
+- No confirmed fracture, dislocation, internal injury, neurological issue, precise diagnosis, treatment course or recovery date exists. Do not invent one.
+- Keep the same injured side consistent. Where earlier visual evidence does not establish left/right clearly, use neutral injured-side framing rather than guessing or reversing it.
+- A medical check may record observed limitations only. Improvement must be gradual and demonstrated; no instant recovery.
+
+
 ### Eidolon fundamentals
 - Eidolon is the capacity formed through the relationship of body, mind and soul: body as vessel/durability, mind as awareness/intent/focus/control, soul as identity/deep affinity.
 - Present only a concise introductory explanation. Do not deliver the complete technical system, rank scale, Domain rules or advanced authority taxonomy.
