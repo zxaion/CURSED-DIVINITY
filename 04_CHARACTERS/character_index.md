@@ -148,3 +148,5 @@ These 17 identities already existed in the faction and historical sources above.
 - [Batch 06](master_character_register_batch_06.md)
 - [Batch 07](master_character_register_batch_07.md)
 - [Supporting-cast file status](supporting_cast.md)
+
+Miko's first on-page appearance is Chapter 044. Its exact species and age remain unknown; its official spirit design and partial-knowledge limits are preserved.
