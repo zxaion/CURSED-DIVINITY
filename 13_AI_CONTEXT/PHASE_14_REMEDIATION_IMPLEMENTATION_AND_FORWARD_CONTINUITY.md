@@ -101,8 +101,8 @@ Amaya's arc is not complete merely because this plan exists. The episode scripts
 - [x] Chapter 032 no longer repeats the blank-path diagnostic; its Chapter 033 handoff is updated.
 - [x] Chapter 033 opening matches Chapter 032's new final geography.
 - [x] Mystery-figure differentiation matrix is authoritative and cross-referenced.
-- [ ] Chapter 034 implements three distinct assessments and an actionable consequence.
-- [ ] Chapter 035 gives Soren a consequential choice and produces a concrete institutional consequence.
+- [x] Chapter 034 implements three distinct assessments and an actionable provisional safety consequence; see `09_EPISODES/chapter_034_the_evaluation.md`.
+- [ ] Chapter 035 gives Soren a consequential choice with tangible cost and produces a concrete institutional decision.
 - [ ] At least one pending request receives a traceable status consequence without inventing a lead.
 - [ ] Chapters 039–052 execute Amaya's independent arc through verifiable choices and consequences.
 - [ ] Story-level payoffs are delivered through evidence and action, not premature exposition.
@@ -116,3 +116,9 @@ All episode scripts remain drafts pending publisher review. Artwork generation, 
 - Existing Chapters 001–033 remain valid at their current 50-panel counts; do not rewrite them solely to change panel count.
 - Count story panels only. Visual-execution passes, prompts, notes and production annotations are separate and must never be mistaken for additional narrative panels.
 - Chapter 034 onward must choose a chapter-specific count inside this range and verify the count before handoff.
+
+## 9. Chapter 034 implementation result
+- Chapter 034 is complete as a 56-panel English-master production script. Its physical, focus/decision and controlled response assessments are functionally distinct.
+- The physical assessment records conservative observed limitations without diagnosis; the focus task records careful but slower decision-making; the response test records no voluntary recognized path response under the protocol.
+- The immediate safety consequence is provisional: no live partner drills or unsupervised Eidolon exposure; low-intensity fundamentals require written medical clearance. Chapter 035 retains the final institutional decision.
+- This closes the Chapter 034 script-development gate only. Artwork, lettering, visual QC and publisher approval remain open.
