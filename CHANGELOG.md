@@ -902,3 +902,11 @@
 - Preserved Akira Stage 0 and injured; Amaya remains exhausted and her brief silver defense only delays the Envoy. The Moonveil Pendant remains passive in her custody.
 - Preserved “Lunar Heir” as the final reveal and reserved “Tsukuyomi” for Chapter 016.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
+
+## 2026-12-23 — Chapter 016 detailed production revision
+- Expanded `09_EPISODES/chapter_016_the_forgotten_name.md` with a complete 50-panel visual execution pass while preserving the existing story panels, dialogue, SFX, and sequence.
+- Added panel-specific camera, composition, blocking, facial acting, lobby geography, carried-record handling, barrier continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- Preserved the “Tsukuyomi” bloodline-name reveal, Amaya's refusal to explain, her rejection of chosen-one framing, and the Envoy's coercive bloodline-obligation worldview.
+- Kept the carried record physical and separate from the passive Moonveil Pendant; kept the outside pressure unidentified and Astaroth as the final reveal.
+- Preserved Akira Stage 0 and injured, Amaya exhausted, and the Envoy's identity/species/rank unresolved.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
