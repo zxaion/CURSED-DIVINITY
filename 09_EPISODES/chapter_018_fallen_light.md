@@ -432,3 +432,234 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - [ ] Publisher approval.
 
 **Final status:** SCRIPT DRAFT — READY FOR PUBLISHER REVIEW.
+
+
+# 5. PANEL-BY-PANEL VISUAL EXECUTION PASS
+
+**Execution rule:** The original panel script above is authoritative. The notes below add visual-production precision only; they do not replace or alter dialogue, SFX, camera intent, story order, or panel count. Use the established Japanese anime character-design language within premium painterly Korean manhwa panel composition. Produce clean lineart first, then a composition-matched hand-painted full-color pass. Keep lettering separate from artwork.
+
+## Global visual and continuity locks
+
+- **Chamber geography:** One narrow bridge crosses one dark still pool. The damaged celestial emblem remains suspended above the same central axis. Keep the architecture severe, vertical, and austere; do not add unestablished rooms, doors, statues, banners, insignia, or maps.
+- **Astaroth:** Never show a full body, face, head, or identifiable anatomy. Presence is only a formless vertical pale-light distortion. Broken-halo and fractured-wing impressions are brief, incomplete silhouettes only in Panels 27 and 37, then dissolve immediately.
+- **Operatives:** Exactly three anonymous figures in the chamber scene: one reporting subordinate, Operative One, and Operative Two. Keep their screen positions, plain dark uniforms, anonymity, and restrained acting consistent. Do not assign names, ranks, gender, species, insignia, or personal visual identifiers.
+- **Report and props:** Report slate is plain, dark, turned away, and unreadable. No holograms, visible text, diagrams, or added devices. The damaged emblem remains physically unchanged. The pool reflects only established objects and subtle distortions.
+- **Story continuity:** Amaya is located and visually confirmed by the Envoy; the Moonveil Pendant remains passive and unresponsive. The “other anomaly” remains a question; Akira is only reported unclassified and apparently powerless. Akira remains Stage 0 and injured; Amaya remains exhausted. The extraction itself does not occur here.
+- **Chapter 017 handoff:** Panels 45–47 return to the same temporary resting place. Akira sleeps with his Chapter 011 injury still present; Amaya stays awake and exhausted. The plain spare key remains beside Akira's phone, consistent with Chapter 017. Do not show the pendant or imply it moved from Amaya's custody.
+- **Lettering and anatomy:** Preserve clear negative space for dialogue and SFX; no lettering baked into generated art. Hands must have five correctly articulated fingers, correct thumbs, natural wrists, and consistent gloves. No malformed anatomy, duplicate limbs, random text, logos, or watermarks.
+- **Rendering:** Use controlled cold values in the chamber and restrained warm interior light in the resting room. Avoid excessive bloom, particle effects, explosive energy, or high-contrast spectacle that changes the scale of the event.
+
+### PANEL 01 — VISUAL EXECUTION
+
+Establish the chamber's vertical scale before introducing people. Keep the bridge as a narrow central axis, pool occupying the lower visual field, emblem suspended on the far centerline. Use a long downward perspective and deep negative space; no extra doors, statues, banners, or readable markings.
+
+### PANEL 02 — VISUAL EXECUTION
+
+Frame only the emblem's damaged material. Show one missing section and fine fractures with believable thickness and attachment. Keep its silhouette identical in every later appearance; do not add runes, lettering, a recognizable religious symbol, or repair details.
+
+### PANEL 03 — VISUAL EXECUTION
+
+Place camera almost at water level. The reflection should correspond to the emblem's actual position and remain optically plausible; only one small ripple interrupts it. No second light source, submerged object, or reflected figure.
+
+### PANEL 04 — VISUAL EXECUTION
+
+Keep all three figures on the same bridge plane, spaced evenly enough to read as a subordinate and two operatives without assigning visible rank. Faces remain unreadable. Establish left/right screen positions now and preserve them in later two-shots.
+
+### PANEL 05 — VISUAL EXECUTION
+
+Show the subordinate taking one measured step forward, shoulders controlled and head lowered. Slate may be present but should not dominate. Keep both hands anatomically correct and visible only if naturally framed; no insignia or unique personal features.
+
+### PANEL 06 — VISUAL EXECUTION
+
+Use a tight water-surface crop. The pale line exists only in the reflection at first; do not reveal a source above the pool. Maintain the pool's black, still surface outside the narrow disturbance.
+
+### PANEL 07 — VISUAL EXECUTION
+
+Reveal the pale vertical distortion directly above the pool, aligned with its reflection. Bend architecture only subtly at its edges; keep the emblem fixed and the bridge physically straight. No beam, portal opening, sparks, or expanding shockwave.
+
+### PANEL 08 — VISUAL EXECUTION
+
+Return to the established three silhouettes. All lower their heads in one restrained synchronized movement; none kneels or looks into the light. Maintain their relative positions and keep faces obscured.
+
+### PANEL 09 — VISUAL EXECUTION
+
+Frame the distortion alone with ample negative space. It remains entirely formless; one restrained pulse at its edges, then stillness. Dialogue lettering should sit in clean dark space and must not overlap the light.
+
+### PANEL 10 — VISUAL EXECUTION
+
+Medium close-up on the subordinate from a slightly low three-quarter angle. Chin remains lowered; the report is formal and controlled. Pale reflected light touches only one shoulder edge, not the face as a supernatural mark.
+
+### PANEL 11 — VISUAL EXECUTION
+
+Use emblem in near foreground and distortion behind it, preserving their vertical alignment. The emblem partially occludes the light; no recognizable face or body can be inferred through the distortion.
+
+### PANEL 12 — VISUAL EXECUTION
+
+Profile crop of the subordinate, gaze still lowered. Keep facial detail generic and partially shadowed; no gender-specific embellishment, age cue, distinctive scar, hairstyle reveal, or individual identity clue.
+
+### PANEL 13 — VISUAL EXECUTION
+
+Close framing on the light as a narrow pale band bends around the emblem's existing broken edge. The metal does not move or change shape. Keep the pool and emblem positions consistent with earlier panels.
+
+### PANEL 14 — VISUAL EXECUTION
+
+Medium shot of the subordinate with a short hesitation visible in a slight pause of posture, not exaggerated fear. Keep hands still and shoulders level; do not introduce a new gesture or new report information.
+
+### PANEL 15 — VISUAL EXECUTION
+
+Extreme close-up of the pool. Show only the emblem's broken reflection and one small ripple; no glyph, image, face, pendant, moon, or extra symbol may appear in the water.
+
+### PANEL 16 — VISUAL EXECUTION
+
+Keep the light distortion formless while narrowing it slightly along its vertical axis. The architecture remains subtly bent at the same edges. Avoid suggesting a head, torso, wings, or an awakening event.
+
+### PANEL 17 — VISUAL EXECUTION
+
+Subordinate's brief glance toward Operative Two must be a small eye-line shift, then return downward. Preserve Operative Two's established screen position; this glance does not identify either figure.
+
+### PANEL 18 — VISUAL EXECUTION
+
+Close-up of the report slate and subordinate's gloved hand. Slate is plain, dark, angled away, with no readable interface or symbols. Five natural fingers, correct thumb placement, no fused glove or extra digits.
+
+### PANEL 19 — VISUAL EXECUTION
+
+Medium shot of Operative Two shifting weight once. Keep the movement small and contained in the hips/boots, with shoulders tense; face remains mostly hidden. Do not give this operative a distinctive costume element.
+
+### PANEL 20 — VISUAL EXECUTION
+
+Return to subordinate in restrained close-up. The clinical report is delivered without triumph or certainty beyond the stated assessment. Avoid a visual overlay, scan graphic, status icon, or evidence that the report is objectively complete.
+
+### PANEL 21 — VISUAL EXECUTION
+
+Isolate Operative Two in a tight three-quarter frame. Turn the head toward Operative One without stepping forward. The question is a controlled objection, not an aggressive challenge; preserve anonymity.
+
+### PANEL 22 — VISUAL EXECUTION
+
+Two-shot across the bridge. Operative One stays rigid and squared toward the light; Operative Two faces slightly inward. Maintain their established left/right positions and the bridge's narrow width; no physical confrontation.
+
+### PANEL 23 — VISUAL EXECUTION
+
+Close-up profile of Operative Two. A thin reflected strip catches the cheek and reveals concern, not panic. Keep the eyes natural and partially shadowed; no glowing iris or supernatural mark.
+
+### PANEL 24 — VISUAL EXECUTION
+
+Medium shot of Operative One from a slightly low angle. The torso remains square, head only partly turned. Keep the uniform plain and dark, with no insignia, armor plates, cape, or rank decoration.
+
+### PANEL 25 — VISUAL EXECUTION
+
+Close-up on Operative Two's gloved hand tightening once at their side. Show a natural five-finger silhouette and believable glove folds. Keep the gesture restrained; no fist raised toward another character.
+
+### PANEL 26 — VISUAL EXECUTION
+
+Medium-wide composition includes all three figures, pool, emblem, and light. Subordinate remains bowed; operatives stop speaking as the distortion shifts. Preserve the chamber geometry and avoid enlarging the light into a blast.
+
+### PANEL 27 — VISUAL EXECUTION
+
+Extreme close-up of the distortion. For a fraction of a second its edge suggests only a broken circular halo arc, abstract and incomplete. No head, face, shoulders, torso, or complete angelic anatomy.
+
+### PANEL 28 — VISUAL EXECUTION
+
+Close-up of Operative Two lowering their eyes. The objection is visibly suppressed rather than resolved; slight tension remains in brow and jaw. Keep facial identity concealed and pose continuous with Panel 23.
+
+### PANEL 29 — VISUAL EXECUTION
+
+Medium shot of the subordinate holding the slate steady at torso height. The slate stays turned away, blank to the viewer. No visible writing, hologram, projected map, or extra subordinate enters frame.
+
+### PANEL 30 — VISUAL EXECUTION
+
+Close-up on the formless light as it expands only a fraction. The increased brightness catches the emblem's fractured edges but does not alter the chamber, pool, or characters. No flash or explosive pulse.
+
+### PANEL 31 — VISUAL EXECUTION
+
+Medium close-up of Operative One bowing more deeply from the shoulders and neck. Feet remain planted on the bridge; the motion is formal obedience, not kneeling. Keep the face obscured.
+
+### PANEL 32 — VISUAL EXECUTION
+
+Frame the light with a narrow, sharper edge after a brief dimming. It remains formless and physically unseen. Keep the dialogue lettering outside the brightest region; no visual depiction of the command's intended target.
+
+### PANEL 33 — VISUAL EXECUTION
+
+Close-up of Operative Two raising their eyes slightly. Surprise is minimal and contained in eye-line and brow; no open-mouth shock. Preserve anonymity and do not imply secret knowledge.
+
+### PANEL 34 — VISUAL EXECUTION
+
+Medium shot of subordinate recording the restriction on the slate. The slate remains unreadable; one small thumb movement is sufficient. Check hand anatomy, wrist alignment, and sleeve continuity.
+
+### PANEL 35 — VISUAL EXECUTION
+
+Rear wide shot from behind the three figures. Their silhouettes face the distortion; the pool stretches toward the viewer. The light may resemble a vertical tear in air but must not become a literal wound, doorway, or portal.
+
+### PANEL 36 — VISUAL EXECUTION
+
+Macro view of the emblem's existing fractured edge. A pale reflection passes across it; material remains broken and stationary. No restoration, new fracture, inscription, or transformation.
+
+### PANEL 37 — VISUAL EXECUTION
+
+Low-angle view toward the distortion. The fractured-wing and broken-halo impression appears for a fraction only, abstract and partial. Do not show feathers in detail, a head, face, body, limbs, or complete wings.
+
+### PANEL 38 — VISUAL EXECUTION
+
+Medium close-up of Operative Two watching the fleeting impression, then lowering their head. Keep the movement subtle and the figure's position fixed; do not let the silhouette become reflected in their eyes as a new symbol.
+
+### PANEL 39 — VISUAL EXECUTION
+
+Close-up of the subordinate glancing down to the slate. The report remains calm and concise. Preserve the same glove, sleeve, and slate orientation; no readable text is permitted.
+
+### PANEL 40 — VISUAL EXECUTION
+
+Close-up of the light subtly angling toward the bridge without acquiring a face or directional anatomy. The movement is a slight shift in its axis, not a beam aimed at an individual.
+
+### PANEL 41 — VISUAL EXECUTION
+
+Two-shot of both operatives. Operative One turns to leave along the bridge; Operative Two remains still for one beat. Maintain established screen direction and keep the pool edge and bridge rails absent unless already established.
+
+### PANEL 42 — VISUAL EXECUTION
+
+Close-up of Operative Two looking toward the distant chamber entrance. Show only a dark, indistinct opening consistent with the established architecture; do not add guards, silhouettes, corridors, or a new location.
+
+### PANEL 43 — VISUAL EXECUTION
+
+Wide shot makes the operatives small against the chamber. The distortion remains still and formless. Leave generous negative space around the figures; the command is delivered without a new visual effect.
+
+### PANEL 44 — VISUAL EXECUTION
+
+Close-up of Operative Two accepting the boundary of the command. Expression remains conflicted but controlled; the acknowledgment is not satisfaction or a change of allegiance. No tears or exaggerated facial acting.
+
+### PANEL 45 — VISUAL EXECUTION
+
+Exterior transition to the same modest temporary resting building established at the end of Chapter 017. One window is lit; street layout remains quiet and ordinary. Do not add a visible pursuer, vehicle, barrier effect, or new landmark.
+
+### PANEL 46 — VISUAL EXECUTION
+
+Interior view through the same window into the resting room. Akira sleeps in a natural guarded posture compatible with his continuing injury; Amaya remains awake nearby and visibly tired. The plain spare key sits beside his phone, not attached to a chain or glowing.
+
+### PANEL 47 — VISUAL EXECUTION
+
+Close-up on Amaya with silver-lavender hair, violet eyes, and star-shaped earrings matching her approved reference. Her gaze rests on Akira, then lowers. Exhaustion is subtle and continuous; no silver defense or pendant activation.
+
+### PANEL 48 — VISUAL EXECUTION
+
+Cut back to the established hidden chamber and the same pool/emblem axis. The water is still; broken reflection remains unchanged. No new ripple, symbol, or evidence of the resting-room scene appears in the water.
+
+### PANEL 49 — VISUAL EXECUTION
+
+Medium-wide framing of the distortion and emblem. The pale column narrows; the broken-halo impression is barely perceptible and not a stable shape. Astaroth remains entirely unseen.
+
+### PANEL 50 — VISUAL EXECUTION
+
+Extreme wide vertical composition. Operatives remain small silhouettes beneath the damaged emblem; the formless light dominates without revealing anatomy. Reserve clean dark space for the final dialogue and cut to black only after the final line.
+
+## Panel-level acceptance checklist
+
+- [ ] All 50 original panels remain unchanged in story order, dialogue, SFX, and image prompts.
+- [ ] All 50 visual-execution notes are present and map one-to-one to the original panels.
+- [ ] Chamber geography, emblem position, pool reflection, and operative screen positions remain consistent.
+- [ ] Astaroth is never shown as a full body or face; the two abstract silhouette impressions remain brief and incomplete.
+- [ ] No new lore, named character, rank, faction, ability, symbol, or readable report content is introduced.
+- [ ] Akira remains Stage 0 and injured; Amaya remains exhausted; Moonveil Pendant remains passive and in her custody.
+- [ ] Chapter 017 resting-room props and character states are carried forward accurately.
+- [ ] Lineart and color versions match composition; lettering remains a separate pass.
+- [ ] Anatomy, especially hands and thumbs, passes visual inspection.
+- [ ] Artwork, lettering, visual QC, and publisher approval are tracked as separate pending stages.
+
+**Visual execution status:** SCRIPT DETAIL PASS COMPLETE — artwork generation, lettering, visual QC, and publisher approval remain pending.
