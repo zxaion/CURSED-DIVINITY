@@ -1090,3 +1090,17 @@ Last updated: 2026-12-23
 - [x] Moonveil Pendant remains wrapped, passive, concealed and in Akira's custody.
 - [ ] Chapter 032 artwork, lettering, visual QC and publisher approval remain pending.
 - [ ] Next script: Chapter 033 — The Awakened. Introduce the supervised candidate group without dumping the full supporting cast into one scene.
+
+
+## 2026-12-24 — Chapter 033 production script created
+
+- [x] Created `09_EPISODES/chapter_033_the_awakened.md` as a new 50-panel English-master script continuing directly from Chapter 032.
+- [x] Introduced a small supervised candidate group and daily training reality; four principal candidates remain unnamed and visually economical.
+- [x] Established candidate safety procedures; a minor Arcana instability was stopped before any contact, injury or damage.
+- [x] Established that awakened status does not equal field readiness. Akira asks practical questions about equipment, repair responsibility and field compensation.
+- [x] Included an anonymized training-cycle notice listing injury-review and suspension categories without graphic or personal details.
+- [x] Akira remains Stage 0, unclassified, injured, observation-only and without a reliable supernatural ability. His latest owner-approved outfit remains locked.
+- [x] Amaya remains missing/off-page; the Amaya search, Chapter 030 provenance request and Chapter 031 narrow information request remain separate and pending.
+- [x] Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+- [ ] Chapter 033 artwork, lettering, visual QC and publisher approval remain pending.
+- [ ] Next script: Chapter 034 — The Evaluation. Begin formal baseline movement/medical checks, focus test and controlled Eidolon-response test; preserve the distinction between an incomplete reading and proof of a hidden ability.
