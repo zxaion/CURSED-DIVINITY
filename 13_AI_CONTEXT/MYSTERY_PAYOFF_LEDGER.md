@@ -76,3 +76,12 @@ Before scripting a reveal, verify:
 | M-20 | Chapter 049 — route-clustered readings | Multiple readings align along a service route rather than one building. | Pattern is not confirmed cause, source, anchor, relay, or entity identity. |
 | M-21 | Chapter 049 — partial signature match | Field residue partially resembles the Chapter 047 laboratory sample. | Not an exact match; no common entity, source, maker, mechanism, or causal link confirmed. |
 | M-22 | Chapter 049 — ajar maintenance access door | A sealed underground maintenance door is found ajar from the inside; no entity is visible. | No identity, motive, route, or confirmation of who/what opened it. |
+
+## Chapter 050–051 evidence additions — 2026-12-24
+| ID | Evidence | Directly established | Not established / payoff control |
+|---|---|---|---|
+| M-23 | Chapter 050 — incomplete Cursed Spirit appearance | A hostile entity emerges from the maintenance passage in fragmented form; a narrow crimson slit and partial mask silhouette are briefly visible. | Full anatomy, identity, species taxonomy, origin, chest core, weakness, motive, and relation to the Hollow Wraith remain unconfirmed. |
+| M-24 | Chapter 050 — repeated return to one floor patch | Three observed returns converge on the same floor patch; intervals are close but not identical. | Not a universal weakness, stable cycle, confirmed anchor, or proof of protective intent. |
+| M-25 | Chapter 051 — fixed curse-anchor indication | Seraphine observes a signal pattern consistent with a fixed anchor; a pulse appears before the entity's return. | Exact location, mechanism, source, entity identity, and causal direction remain unresolved. Do not connect it to the Chapter 047 sample beyond the already documented partial resemblance. |
+| M-26 | Chapter 051 — unauthorized formation call | Akira's unverified instruction causes Reina to shift, the formation to open, and Lucien to lose one barrier anchor. | Does not grant Akira tactical authority or field-candidate status; the error is procedural and must have consequences in Chapter 052. |
+| M-27 | Chapter 051 — corridor distortion onset | A localized spatial-looking distortion begins at the retreat corridor's third utility light as the curse-anchor signal rises. | Not realm crossing, time manipulation, portal creation, or proof of the anchor's exact location. Chapter 052 controls the continuation. |
