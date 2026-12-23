@@ -909,3 +909,14 @@ Last updated: 2026-12-23
 - [x] Kept the Envoy's established visual identity, anonymous operatives, and spatial-threshold destination/mechanics unresolved. The broken moon's brief brightening is not connected to the pendant.
 - [ ] Chapter 019 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 020 — Empty Room after inspecting its current script and the Chapter 019 aftermath/custody handoff.
+
+
+## 2026-12-23 — Chapter 020 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_020_empty_room.md` with 50 panel-specific visual execution entries while preserving the existing 50 story panels, dialogue, SFX, image prompts, and sequence.
+- [x] Added camera/framing, composition, blocking, facial acting, apartment geography, damage/prop continuity, responder staging, lighting, lettering-space, anatomy, and image-generation controls.
+- [x] Preserved the quiet aftermath structure: Akira searches the apartment, gives authorities a limited ordinary statement, privately replays the failed reach, and receives the exact unknown-sender threat.
+- [x] Kept Akira Stage 0 and injured; Amaya's location and condition remain unknown and she is not shown in a new cutaway.
+- [x] Kept the Moonveil Pendant passive and in Akira's custody; the Panel 44 silver glint is reflected moonlight only. The pendant cloth remains in the apartment and the emergency bag remains missing.
+- [x] Kept police and responders ordinary and unaware of the hidden world; the sender's identity and access to Akira's number remain unknown.
+- [ ] Chapter 020 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 021 — No Way Back after inspecting its current script and Chapter 020 message/aftermath handoff.
