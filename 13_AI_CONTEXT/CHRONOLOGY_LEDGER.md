@@ -79,3 +79,5 @@
 - What recovery time and residual impairment follow the Chapter 085 injury and SOLARIUS awakening?
 
 Do not resolve these questions by assumption. Update this ledger only when a script, approved scene sequence, or explicit canon decision establishes the answer.
+
+| C-22 | Chapter 028 first survey of underground civic district; Akira requests access to records | Immediately after Chapter 027 | Exact date, elapsed time and duration in district remain OPEN |
