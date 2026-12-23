@@ -440,3 +440,238 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 - [ ] Publisher approval.
 
 **Final status:** SCRIPT DRAFT — READY FOR PUBLISHER REVIEW.
+
+
+# 5. PANEL-BY-PANEL VISUAL EXECUTION PASS
+
+**Execution rule:** The 50 original story panels above remain authoritative. The following notes add visual-production precision only; they do not replace or alter original dialogue, SFX, story order, camera intent, or image prompts. Use the approved Japanese anime character-design language within premium painterly Korean manhwa panel composition. Produce clean lineart first, then a composition-matched hand-painted full-color pass. Lettering remains a separate production layer.
+
+## Global visual and continuity locks
+
+- **Resting-room handoff:** Begin in the same modest temporary room from Chapters 017–018. Akira sleeps on the couch with his Chapter 011 injury still present; Amaya is awake and exhausted. The plain spare key stays beside Akira's phone. Akira takes only the phone and key in Panel 09.
+- **Character identity:** Akira retains his approved black layered hair, deep-black eyes, established casual outfit, and guarded injured movement. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and her approved outfit. Do not redesign either character.
+- **Attackers and Envoy:** Operatives remain anonymous, in plain dark uniforms, without readable insignia, personal names, ranks, or added identifying features. The Envoy retains his established restrained human-facing appearance and plain dark formal clothing; no new identity, species, or visible ability is revealed.
+- **Action limits:** Akira uses only ordinary improvisation with the cleaning trolley and supplies. He delays one pursuer briefly but does not defeat anyone. His injury limits his speed and recovery throughout. No supernatural ability, transformation, enhanced reflex, or combat upgrade.
+- **Barrier and seal:** The Envoy's barrier is a translucent spatial divider across the corridor. Amaya's stronger silver seal briefly pushes it outward, opens a narrow gap, and becomes unstable. The backlash comes from the failing seal and throws Akira backward; Akira does not generate the force. Amaya deliberately lowers the defense to prevent further exposure of Akira to the backlash.
+- **Amaya's mark and condition:** The crescent mark becomes visible as the stronger seal forms and remains visible through the scene. The seal costs her visibly; do not portray it as effortless or as an attack that injures others.
+- **Pendant custody and behavior:** Moonveil Pendant remains passive. It slips from Amaya's concealed custody in Panel 42, falls near the barrier, remains on the floor after the threshold closes, and is collected by Akira in Panel 48. This is a clear custody transfer caused by the fall and recovery, not activation or response. Its existing incomplete phase-imprint is the only clue; no new pattern, glow, vibration, sound, projection, signal, or explanation.
+- **Spatial threshold:** The prepared threshold opens behind the operatives. Its destination and mechanics remain unknown. Do not show a landscape, receiving chamber, or portal interior. The barrier and threshold close; the corridor is left with Akira and the pendant.
+- **Moon ending:** The broken moon briefly brightens only in the distant sky. No beam, signal, reflection, or causal link connects it to the pendant. Do not imply the pendant caused or answered the event.
+- **Safety and anatomy:** Keep action non-graphic. No gore, visible severe injury, or detailed impact damage. Hands must have five correctly articulated fingers, correct thumbs, natural wrists, and consistent grips. No malformed limbs, duplicate bodies, random text, logos, or watermarks.
+- **Lettering and rendering:** Keep dialogue/SFX space clear and do not bake text into art. Match lineart and color compositions exactly. Use restrained silver light and controlled distortion; avoid excessive bloom, particle storms, decorative glyphs, or spectacle that obscures blocking.
+
+### PANEL 01 — VISUAL EXECUTION
+
+Establish the temporary resting room as the same modest location from Chapter 017–018. Akira sleeps on the couch with his existing injury; Amaya sits awake near the same window. The plain spare key remains beside Akira's phone. Keep the room layout simple and consistent; do not show the Moonveil Pendant yet.
+
+### PANEL 02 — VISUAL EXECUTION
+
+Close on Amaya's approved identity: silver-lavender hair, violet eyes, star-shaped earrings. Her exhaustion remains visible, but her attention sharpens toward the window. Keep her seated and avoid a sudden power effect or unexplained glow.
+
+### PANEL 03 — VISUAL EXECUTION
+
+Frame the window reflection so the interior remains optically recognizable while the street beyond appears unnaturally still. Do not show an attacker, silhouette, barrier, or identifiable cause; the stillness is the only anomaly.
+
+### PANEL 04 — VISUAL EXECUTION
+
+Show Amaya's raised index finger near her lips, with a natural five-finger hand and correct thumb placement. The gesture is small and controlled. Keep her face partly in frame so the whisper is clearly hers.
+
+### PANEL 05 — VISUAL EXECUTION
+
+Extreme close-up on Akira's eyes opening. Preserve his established deep-black eyes and layered black hair; no red pupil, glow, or supernatural perception. His awakening is immediate but his body remains careful because of the old injury.
+
+### PANEL 06 — VISUAL EXECUTION
+
+Wide static composition. Curtain, phone, and room objects remain motionless; both siblings hold still. Make the silence legible through empty space and frozen posture, not visual shockwaves or text effects.
+
+### PANEL 07 — VISUAL EXECUTION
+
+Low angle toward the established entry door. Show the frame jolting inward from impact; debris stays limited and non-graphic. Keep the door in its existing wall position and avoid showing the attacker or an elaborate explosion.
+
+### PANEL 08 — VISUAL EXECUTION
+
+Medium two-shot with clear escape direction toward the back route. Amaya pulls Akira away from the entry line; Akira protects his injured side and does not move with full speed. Their limbs and hand contact must be anatomically clear.
+
+### PANEL 09 — VISUAL EXECUTION
+
+Insert close-up of Akira gathering only the phone and plain spare key from the small table. The pendant is explicitly absent from the table. Keep phone screen dark/unreadable and key plain, unmarked, and mundane.
+
+### PANEL 10 — VISUAL EXECUTION
+
+Frame the damaged doorway from inside the room. Two anonymous dark-uniformed figures enter in depth: one operative in front, a second silhouette behind. Faces and identifying details remain obscured; no insignia or weapons are featured.
+
+### PANEL 11 — VISUAL EXECUTION
+
+Rear tracking composition through the narrow corridor. Amaya adjusts her pace to remain beside Akira; his gait is guarded and slower due to the continuing injury. Preserve the corridor width and direction; do not make Akira sprint or display enhanced speed.
+
+### PANEL 12 — VISUAL EXECUTION
+
+Profile close-up of Amaya moving forward, eyes fixed on the route rather than looking back. Silver-lavender hair and violet eye color remain consistent; expression focused, not panicked. Keep the background corridor moving in the same direction as Panel 11.
+
+### PANEL 13 — VISUAL EXECUTION
+
+Wide view of the corridor junction. The second operative occupies the far end and blocks the route; siblings stop before reaching them. Maintain clear spatial separation and no physical contact. The operative remains anonymous.
+
+### PANEL 14 — VISUAL EXECUTION
+
+Medium side shot. Akira notices the ordinary cleaning trolley against the wall and positions himself between it and the pursuer. His stance is defensive and physically limited; the trolley is a mundane object, not a prepared weapon.
+
+### PANEL 15 — VISUAL EXECUTION
+
+Low dynamic angle as Akira shoves the trolley laterally across the narrow corridor. Buckets and folded supplies scatter at floor level to obstruct passage briefly. No object strikes or injures the operative; keep the movement physically plausible.
+
+### PANEL 16 — VISUAL EXECUTION
+
+Close-up of Akira's face and guarded side as exertion causes a wince. His knees and torso show reduced momentum; he remains upright. Do not add blood, a new wound, or any recovery/power cue.
+
+### PANEL 17 — VISUAL EXECUTION
+
+Medium action shot. Amaya catches Akira by the sleeve and pulls him onward while the pursuer is delayed by the trolley. Her grip and his sleeve folds must be natural; keep the obstruction behind them and avoid implying the pursuer was defeated.
+
+### PANEL 18 — VISUAL EXECUTION
+
+Wide shot toward the service exit. The exit door remains at the corridor's end; a thin pale distortion line crosses the floor in front of it. The line is subtle, localized, and not a portal or a glowing glyph.
+
+### PANEL 19 — VISUAL EXECUTION
+
+Floor-level insert. Akira's shoes stop just before the pale line; his stance is uneven because of the injury. Keep the line flat across the floor and avoid adding symbols, footprints, or a visible energy source.
+
+### PANEL 20 — VISUAL EXECUTION
+
+Long-lens corridor composition. The Envoy stands beyond the distortion line, centered and composed in immaculate plain dark formal clothing consistent with Chapter 015–016. Keep his human-facing appearance restrained; no visible power, weapon, insignia, or identity reveal.
+
+### PANEL 21 — VISUAL EXECUTION
+
+Close-up of Akira shifting half a step in front of Amaya. He protects her despite his injury, shoulders tense and injured side guarded. His expression is defiant but strained; no combat stance upgrade or supernatural aura.
+
+### PANEL 22 — VISUAL EXECUTION
+
+Medium shot of the Envoy raising one hand. The pale floor line expands upward into a translucent vertical plane between the siblings. Keep the effect restrained, continuous, and spatially legible; no ornate runes, blast, or attack beam.
+
+### PANEL 23 — VISUAL EXECUTION
+
+Wide split composition with the barrier as the clear divider. Akira and Amaya occupy opposite sides, matching their positions from Panel 22. Keep both faces visible enough to read the separation; the corridor geometry must remain continuous.
+
+### PANEL 24 — VISUAL EXECUTION
+
+Close-up of Akira's palm against the barrier. Five fingers and thumb press naturally against the surface; subtle reflection distortion only. The barrier does not yield and Akira emits no energy or power.
+
+### PANEL 25 — VISUAL EXECUTION
+
+Close-up of Amaya looking through the barrier at Akira. Her fatigue is evident, but her expression firms with intention. Preserve the silver-lavender hair, violet eyes, star earrings, and established outfit.
+
+### PANEL 26 — VISUAL EXECUTION
+
+Medium frontal shot of Amaya planting her feet and raising both hands to begin the stronger silver seal. The formation is controlled and close to her body; no explosive aura, wing shape, or unrelated symbol. Akira's warning remains off-panel.
+
+### PANEL 27 — VISUAL EXECUTION
+
+Close framing on Amaya's forearm and shoulder as the crescent mark becomes visible across her skin. Keep the mark elegant, consistent, and non-injurious; the silver seal is the source of the visible light, not the pendant.
+
+### PANEL 28 — VISUAL EXECUTION
+
+Wide corridor shot. The seal presses against the barrier and creates only a narrow temporary gap; the Envoy shifts one step back. The barrier remains present and the corridor structure does not break. No one is struck or injured.
+
+### PANEL 29 — VISUAL EXECUTION
+
+Medium shot of Akira moving toward the gap. His determination is clear, but his old injury slows him and shortens his stride. He does not gain speed or strength from the seal.
+
+### PANEL 30 — VISUAL EXECUTION
+
+Close-up of Amaya urgently warning him. Crescent mark remains visible and her expression shows strain. The gap and barrier edge should remain softly visible behind her to preserve spatial orientation.
+
+### PANEL 31 — VISUAL EXECUTION
+
+Extreme close-up of the silver seal boundary. Fine fractures spread through the luminous edge and flicker unevenly. This is structural instability, not glass shards or injury; avoid explosive sparks and overbright bloom.
+
+### PANEL 32 — VISUAL EXECUTION
+
+Medium action composition. Akira reaches through the narrow opening toward Amaya; the unstable seal releases a broad localized backlash across the corridor. The force originates from the failing seal, not Akira. Keep the wave non-graphic and avoid a beam or projectile.
+
+### PANEL 33 — VISUAL EXECUTION
+
+Wide diagonal shot of Akira being thrown backward and landing on the corridor floor away from the barrier. Show a readable, physically plausible fall with no graphic injury. Dust and small loose debris only; he is stunned and cannot rise immediately.
+
+### PANEL 34 — VISUAL EXECUTION
+
+Close-up of Amaya reacting to Akira's fall. The crescent mark remains visible while the silver seal fails around her. Her expression shifts to alarm and distress; no collapse or additional injury.
+
+### PANEL 35 — VISUAL EXECUTION
+
+Amaya's point of view toward Akira. He attempts to push himself up but his existing injury prevents a quick recovery; the gap narrows in the same screen position. Preserve the barrier's continuity and keep Akira's movement limited.
+
+### PANEL 36 — VISUAL EXECUTION
+
+Close-up of Amaya's trembling hand beside the unstable seal. Her fingers are correctly articulated; show the slight tremor and the pause before her decision. Do not add a new mark or a pendant close-up.
+
+### PANEL 37 — VISUAL EXECUTION
+
+Extreme close-up of Amaya's violet eyes. Fear settles into deliberate resolve. Keep her recognizable facial design and silver-lavender hair at frame edge; no tears required, no sudden power-up.
+
+### PANEL 38 — VISUAL EXECUTION
+
+Medium frontal composition. Amaya deliberately lowers both hands; the silver defense folds inward and fades in a controlled manner. She remains standing despite exhaustion. The sound cut is conveyed by stillness, not a visual explosion.
+
+### PANEL 39 — VISUAL EXECUTION
+
+Wide shot with the barrier gap now closed. The Envoy advances from his established side while Amaya remains still and does not renew her defense. Akira stays separated in the foreground/other side; do not show the Envoy attacking.
+
+### PANEL 40 — VISUAL EXECUTION
+
+Close-up of Amaya looking past the Envoy toward Akira. Her face is composed through effort, not calm because she is unharmed. Keep the Envoy only as a partial foreground presence if needed; do not obscure Amaya's eye-line.
+
+### PANEL 41 — VISUAL EXECUTION
+
+Medium three-quarter shot. Two anonymous operatives move into position beside Amaya and take controlled custody of her arms without striking, twisting, or displaying cruelty. Keep hands and arm joints anatomically correct; no cuffs or restraints unless present in the source.
+
+### PANEL 42 — VISUAL EXECUTION
+
+Close-up of the Moonveil Pendant slipping from its concealed place as Amaya is guided forward. It falls to the floor near the barrier edge. Keep the pendant design consistent with the established artifact reference; dark and inactive, with only its existing incomplete phase-imprint visible at a narrow natural angle. No glow, pulse, signal, or new symbol.
+
+### PANEL 43 — VISUAL EXECUTION
+
+Floor-level close-up of Akira reaching toward the pendant from his side of the barrier. His fingers scrape the floor; the pendant remains just beyond reach on the opposite side. Correct hand anatomy and injury-limited posture; do not let him cross the barrier.
+
+### PANEL 44 — VISUAL EXECUTION
+
+Wide view of the extraction point behind the operatives. A narrow prepared spatial threshold opens; its edges subtly bend corridor perspective. No destination, landscape, portal interior, or mechanism is visible. Preserve the established corridor and barrier positions.
+
+### PANEL 45 — VISUAL EXECUTION
+
+Medium close-up of Amaya turning her head toward Akira for one final look while being guided toward the threshold. She does not struggle; her expression carries resolve and concern. Keep her crescent mark and exhausted state consistent.
+
+### PANEL 46 — VISUAL EXECUTION
+
+Wide vertical composition. Amaya and the two operatives pass through the narrow threshold; the Envoy follows last. The opening contracts behind them. Keep the movement orderly and avoid showing the destination or implying teleportation mechanics beyond the established threshold.
+
+### PANEL 47 — VISUAL EXECUTION
+
+Extreme wide corridor shot after the threshold closes. The barrier vanishes with it; the corridor remains damaged and empty except for Akira and the pendant. Dust settles naturally; no lingering portal, silhouette, or additional pursuer remains.
+
+### PANEL 48 — VISUAL EXECUTION
+
+Floor-level medium close-up. Akira slowly reaches the pendant and closes his hand around it while still down. His old injury prevents him from standing immediately. Show a correct grip and preserve the pendant's inactive surface.
+
+### PANEL 49 — VISUAL EXECUTION
+
+Close-up from a slight upward angle. Akira looks toward the ceiling and dark window beyond, stunned and unable to call out again. Deep-black eyes remain ordinary; no supernatural eye effect, tears-as-glow, or new ability.
+
+### PANEL 50 — VISUAL EXECUTION
+
+Extreme wide vertical composition showing Akira amid the damaged corridor, holding the small dark pendant. Through the broken opening, the distant broken moon briefly brightens. No beam, signal, reflection link, pulse, or causal connection between moon and pendant.
+
+## Panel-level acceptance checklist
+
+- [ ] All 50 original panels remain unchanged in story order, dialogue, SFX, camera direction, and image prompts.
+- [ ] All 50 visual-execution notes are present and map one-to-one to the original panels.
+- [ ] Room layout, service corridor, door, cleaning trolley, barrier, threshold, and screen direction remain spatially consistent.
+- [ ] Akira's existing injury visibly limits movement; he remains Stage 0 and uses only ordinary improvisation.
+- [ ] Amaya's silver seal, crescent mark, instability, cost, and deliberate surrender remain visually legible and consistent.
+- [ ] Moonveil Pendant remains passive, falls in Panel 42, stays beyond the barrier, and is collected by Akira in Panel 48; no activation or new clue is added.
+- [ ] The threshold destination and mechanics remain unknown; the moon's brief brightening has no demonstrated connection to the pendant.
+- [ ] Operatives remain anonymous and the Envoy's established visual identity is preserved.
+- [ ] Lineart and color versions match composition; lettering remains separate.
+- [ ] Anatomy, especially hands, thumbs, grips, and the fall in Panel 33, passes visual inspection.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending stages.
+
+**Visual execution status:** SCRIPT DETAIL PASS COMPLETE — artwork generation, lettering, visual QC, and publisher approval remain pending.
