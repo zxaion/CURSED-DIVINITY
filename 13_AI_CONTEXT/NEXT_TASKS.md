@@ -577,3 +577,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 016 lineart and composition-matched full-color panels using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next script revision: Chapter 017 — The Last Dinner; inspect the existing 50-panel script and Chapter 016 handoff continuity before editing.
+
+## 2026-12-23 — Chapter 017 revision handoff
+- [x] Expand Chapter 017 — The Last Dinner with detailed visual execution notes for all 50 original panels while preserving dialogue, SFX, and sequence.
+- [x] Add camera, composition, blocking, facial acting, diner and resting-room geography, prop continuity, lighting, lettering-space, anatomy, and generation controls.
+- [x] Keep Akira's Chapter 011 injury present and Amaya exhausted; preserve their familiar sibling dynamic without turning the scene into a farewell or romantic beat.
+- [x] Keep the spare apartment key plain and mundane, transferred to Akira in Panel 48. Keep the Moonveil Pendant passive and in Amaya's custody.
+- [x] Preserve the exact final encrypted message and keep its recipient unidentified; the extraction threat remains unresolved.
+- [ ] Generate Chapter 017 lineart and composition-matched full-color panels using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next script revision: Chapter 018 — Fallen Light; inspect its existing script and hidden-chamber/Astaroth reveal constraints before editing.
