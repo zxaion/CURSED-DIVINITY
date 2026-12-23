@@ -848,5 +848,8 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate lineart-first and composition-matched full-color artwork; complete lettering, visual QC and publisher approval separately.
 - [x] Created Chapter 036 — The First Measure as a 54-panel English-master production script. Akira observes an awakened trainee's controlled sequence, identifies foot placement/distance/reset as a visible principle, and does not attempt to copy it.
 - [x] Preserved observer-only status, medical restriction, injury/conditioning/technique distinctions, Soren's access suspension, Amaya's off-page status, three separate request processes and passive pendant custody.
-- [ ] Next script: Chapter 037 — non-physical fundamentals through observation discipline, evidence logging or procedural literacy. Show measurable improvement in accuracy/consistency of recorded observations; no physical practice without written medical clearance and no Eidolon awakening.
+- [x] Created Chapter 037 — Observation Discipline as a 53-panel English-master production script. Akira separates direct observation, reported statements, verified conclusions and unknowns; he records three changes accurately but misses one temporal relation and corrects it only after verification.
+- [x] Preserved supervised observer status, no physical practice, Akira's Stage 0 state, injury continuity, Soren's access suspension, Amaya off-page, three separate information processes and passive pendant custody.
+- [ ] Next script: Chapter 038 — judgment and recovery-limit test through a non-physical decision with practical consequences. Do not repeat the tabletop exercise or introduce physical practice without written medical clearance.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
