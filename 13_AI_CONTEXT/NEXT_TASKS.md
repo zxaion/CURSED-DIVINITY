@@ -6,6 +6,9 @@ Last updated: 2026-12-23
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
 
 ## Fixed series requirement
+- Episode length: **45–70 narrative panels inclusive**. Select each chapter's exact count based on story and pacing; 50 is not a target or quota. Never pad scenes to reach a number or compress a chapter below what its dramatic structure needs.
+- Existing 50-panel chapters remain valid; do not revise them solely to alter panel count. Count story panels separately from visual-execution entries and prompts.
+
 - Main narrative target: **700 numbered chapters (001–700)**.
 - Development chapters, bonus/side stories, movie/animation adaptation chapters, and promotional specials are separate and do not count toward the 700.
 - Working saga allocation: I 001–060; II 061–100; III 101–200; IV 201–300; V 301–420; VI 421–560; VII 561–700. Chapters 146–200 are the Lunar Legacy arc within Saga III.
@@ -42,7 +45,7 @@ The owner delegated story creation and all remaining development phases to the a
 - [ ] Extend Saga I architecture through Chapter 060.
 - [ ] Review Chapter 001's 50-panel script for continuity, dialogue, pacing, and visual beats.
 - [ ] Create continuity sheets for Chapters 001–060.
-- [ ] Script subsequent chapters in production batches using 40–60 panels per episode.
+- [ ] Script subsequent chapters in production batches using 45–70 narrative panels per episode, with the count selected individually for story needs.
 - [ ] Generate and QC artwork against approved identity and environment references.
 - [ ] Establish English-master lettering and separate Indonesian localization standards.
 
@@ -143,7 +146,7 @@ All 700 main chapters now have planning-level roadmap coverage across seven saga
 
 
 ## Phase 11 — next production tasks
-1. Continue the Saga I production-readiness audit across Chapters 002–060, checking each existing script/outline against canon, chronology, character knowledge, visual references, and the 40–60 panel target.
+1. Continue the Saga I production-readiness audit across Chapters 002–060, checking each existing script/outline against canon, chronology, character knowledge, visual references, and the 45–70 narrative-panel range.
 2. Complete Chapter 001 chronology and opening character-state ledger entries without inventing a calendar date or district.
 3. Resolve high-severity continuity findings before locking scripts.
 4. Begin detailed episode scripting in chapter order after the audit establishes the correct source material.
@@ -156,7 +159,7 @@ All 700 main chapters now have planning-level roadmap coverage across seven saga
 3. [x] Correct the unsupported Chapter 002 pendant provenance and the Chapter 016/020–022 pendant image, projection, and special-viewing implications.
 4. [ ] Extend the detailed Saga I outline through Chapters 031–060, using the roadmap as a planning source.
 5. [ ] Build scene-level continuity for Chapters 001–030: relative chronology, character knowledge, injury/recovery, clue custody, and faction knowledge.
-6. [ ] Write Chapter 002 as the next complete English-master episode script (40–60 panels), then proceed in chapter order.
+6. [ ] Write Chapter 002 as the next complete English-master episode script (45–70 panels), then proceed in chapter order.
 7. [ ] Keep panel prompts, generated artwork, artwork QC, and publisher approval as separate status gates.
 
 Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
@@ -166,7 +169,7 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
 - [x] Expand Saga I Chapters 031–060 into a detailed outline: `08_STORY_ARCS/saga_01_the_hidden_world_detailed_outline_031-060.md`.
 - [x] Audit Chapters 001–060 as one continuous planning block for chronology, character knowledge, injury/recovery, clue/evidence custody, and faction awareness; see `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 - [ ] Create or update scene-level ledger entries only when scripts establish exact events; keep unsupported dates, durations, routes, and recovery intervals OPEN.
-- [ ] Write Chapter 002 as a complete English master script with 40–60 panels, then proceed in chapter order.
+- [ ] Write Chapter 002 as a complete English master script with 45–70 panels, with a chapter-appropriate count, then proceed in chapter order.
 - [ ] Keep prompts, generated panels, artwork QC, and publisher approval as distinct production states.
 
 
@@ -816,3 +819,8 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Preserve three distinct pending requests (Amaya search Ch. 028, provenance comparison Ch. 030, narrow verified-information request Ch. 031); give at least one a traceable procedural consequence without fabricating an Amaya lead.
 - [ ] Chapters 036–038: physical comparison, fundamentals progress, then judgment/recovery-limit test; vary Akira's emotional register and avoid repeated diagnostic cliffhangers.
 - [ ] Chapters 039–052: execute Amaya's independent arc through verifiable traces, constrained choices and consequences; do not reveal exact location or Chapter 017 message recipient prematurely.
+
+## 2026-12-24 — Flexible episode length standard
+- New and future episode scripts must contain 45–70 narrative panels inclusive. Select the exact count chapter by chapter according to dramatic needs; 50 is no longer a fixed target.
+- Existing Chapters 001–033 remain valid at their current counts. Do not alter their panel count solely to comply with the new flexible standard.
+- Count narrative panels separately from visual-execution notes, prompts and production annotations.
