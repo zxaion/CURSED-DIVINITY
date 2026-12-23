@@ -1121,3 +1121,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's bag, and outside the active test bay. No scan or custody transfer occurs.
 - Final sealed display: `UNREGISTERED ANOMALY — NULL SIGNATURE`. This is an institutional warning, not a confirmed diagnosis or an explanation of NULL GENESIS.
 - Chapter 026 must develop from the assessment's unresolved findings and Akira's demand for information/search access; no instant trust or unconditional deal.
+
+
+## 2026-12-24 — Chapter 026 continuity lock
+- Chapter 026 begins immediately after the Chapter 025 secure assessment; no calendar date or unsupported elapsed time is assigned.
+- Akira remains injured and Stage 0. The latest owner-approved daily outfit remains mandatory.
+- The Eclipse Order's stated mandate is limited to containing supernatural threats and preserving the boundary between worlds; no new branch, hierarchy, or institutional history is introduced.
+- Akira challenges the Order's failure to protect Amaya. Soren says the Order did not know she was in danger before the extraction; this remains Soren's stated knowledge, not proof of the Order's complete innocence.
+- The Order offers temporary protection, supervised access to selected records, a documented request for an Amaya search, and future supervised training only after recovery and assessment. No rescue guarantee is made.
+- Akira accepts limited cooperation, not membership or unconditional allegiance. He retains his personal clue and does not display or surrender it.
+- Moonveil Pendant remains wrapped, passive, concealed in Akira's bag, and in his custody. No scan, opening, display, or transfer occurs.
+- Amaya remains missing; no location, condition, or parallel action is shown.
+- Soren remains a cautious field hunter with limited authority. The unnamed senior official's final instruction about the Divine Watchers is an internal secrecy directive; motive and Watcher lore remain unknown.
+- Chapter 027 alone begins the hidden entrance route; no underground concourse appears in Chapter 026.
