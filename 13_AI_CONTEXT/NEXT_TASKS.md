@@ -691,3 +691,16 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Soren's limited argument against detention without evidence and Akira's question about finding Amaya. The Order makes no rescue guarantee.
 - [x] Added Chapter 026 handoff: conditional protection/information negotiation must grow from this assessment and remain centered on Akira's search for Amaya.
 - [ ] Generate Chapter 025 artwork, complete lettering, visual QC, and publisher approval as separate gates.
+
+
+## 2026-12-24 — Chapter 026 — A Deal with Hunters
+- [x] Authored `09_EPISODES/chapter_026_a_deal_with_hunters.md` as a new 50-panel English-master script from the existing Saga I outline.
+- [x] Continued the Chapter 025 assessment dispute into a negotiated, provisional cooperation arrangement.
+- [x] Defined limited terms: temporary protection, supervised selected-record access, a documented request to search for Amaya, and future supervised training only after recovery and assessment.
+- [x] Akira does not join the Eclipse Order unconditionally and retains his personal clue; the Moonveil Pendant remains wrapped, passive, concealed in his bag, and in his custody.
+- [x] Preserved injury, latest owner-approved outfit, Stage 0 status, and Amaya's missing status.
+- [x] Kept Soren's authority and advocacy limited; no unconditional trust or rescue guarantee.
+- [x] Reserved the Divine Watchers reveal to the final internal order; no identity, motive, location, insignia, or power explanation is added.
+- [ ] Generate Chapter 026 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next production script: Chapter 027 — The Hidden Entrance. Only begin the concealed route in Chapter 027; keep Chapter 026's agreement conditional and Amaya's location unknown.
