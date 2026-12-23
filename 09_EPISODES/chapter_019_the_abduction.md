@@ -1,4 +1,6 @@
 # CHAPTER 019 — THE ABDUCTION
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -37,7 +39,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 
 ## 3. Visual direction
 
-**Akira:** Preserve approved face, layered black hair, deep-black eyes, and Standard Casual outfit. Keep the Chapter 011 injury present. His movements should be practical but limited; avoid heroic combat poses or supernatural effects.
+**Akira:** Preserve approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. Keep the Chapter 011 injury present. His movements should be practical but limited; avoid heroic combat poses or supernatural effects.
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Show fatigue before the attack. The silver seal is stronger than her earlier defensive use, but it is costly and unstable. The crescent mark is visible across her skin only while the seal is active.
 
@@ -449,7 +451,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 ## Global visual and continuity locks
 
 - **Resting-room handoff:** Begin in the same modest temporary room from Chapters 017–018. Akira sleeps on the couch with his Chapter 011 injury still present; Amaya is awake and exhausted. The plain spare key stays beside Akira's phone. Akira takes only the phone and key in Panel 09.
-- **Character identity:** Akira retains his approved black layered hair, deep-black eyes, established casual outfit, and guarded injured movement. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and her approved outfit. Do not redesign either character.
+- **Character identity:** Akira retains his approved black layered hair, deep-black eyes, established revised canonical daily outfit, and guarded injured movement. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and her revised canonical daily outfit. Do not redesign either character.
 - **Attackers and Envoy:** Operatives remain anonymous, in plain dark uniforms, without readable insignia, personal names, ranks, or added identifying features. The Envoy retains his established restrained human-facing appearance and plain dark formal clothing; no new identity, species, or visible ability is revealed.
 - **Action limits:** Akira uses only ordinary improvisation with the cleaning trolley and supplies. He delays one pursuer briefly but does not defeat anyone. His injury limits his speed and recovery throughout. No supernatural ability, transformation, enhanced reflex, or combat upgrade.
 - **Barrier and seal:** The Envoy's barrier is a translucent spatial divider across the corridor. Amaya's stronger silver seal briefly pushes it outward, opens a narrow gap, and becomes unstable. The backlash comes from the failing seal and throws Akira backward; Akira does not generate the force. Amaya deliberately lowers the defense to prevent further exposure of Akira to the backlash.
