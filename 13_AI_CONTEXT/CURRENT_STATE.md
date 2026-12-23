@@ -861,3 +861,12 @@ Last updated: 2026-12-23
 - [x] Kept intruders unidentified, reflection mechanism unexplained, street-barrier mechanics unknown, and Moonveil Pendant passive in Amaya's custody.
 - [ ] Chapter 014 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 015 — The Man in Black after inspecting its current script and continuity dependencies.
+
+## 2026-12-23 — Chapter 015 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_015_the_man_in_black.md` with a panel-specific visual execution pass for all 50 story panels, preserving original dialogue, SFX, and sequence.
+- [x] Added camera/composition, blocking, facial acting, lobby and service-corridor geography, barrier continuity, prop custody, lighting, lettering-space, anatomy, and image-generation controls.
+- [x] Preserved the Envoy's limited human-facing presentation and functional title; his personal identity, species, rank, and the source of his family knowledge remain unknown.
+- [x] Preserved Akira at Stage 0 with his continuing injury; Amaya remains exhausted and her brief silver defense only delays the Envoy.
+- [x] Kept the Moonveil Pendant passive and in Amaya's custody; “Lunar Heir” remains the final reveal and “Tsukuyomi” is not introduced.
+- [ ] Chapter 015 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 016 — The Forgotten Name after inspecting its current script and continuity dependencies.
