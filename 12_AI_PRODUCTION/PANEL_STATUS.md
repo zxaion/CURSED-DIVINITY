@@ -25,16 +25,25 @@ This file tracks panel completion. Update it whenever a panel is completed; keep
 
 | 13 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 13 passes |
 
-| 14 | Full color generated — awaiting creator review | Version 1 approved by creator | Version 2 generated; awaiting creator review | 5:4 color version based on approved line art; creator review pending |
+| 14 | Complete — full color approved by creator | Version 1 approved by creator | Version 2 approved by creator | Creator confirmed Panel 14 passes |
 
 ## Chapter 001 — An Ordinary Day
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 15 | Full color generated — awaiting creator review | Revised Version 1 approved by creator | Version 2 generated; approval pending | Medium-wide 16:10 kitchen view matching approved line-art composition: Amaya at counter left, Akira entering from short corridor right in Standard Casual outfit, ordinary ceiling fixture visible upper center. Color image generated in chat; binary artwork not yet committed to this repository. |
+| 15 | Complete — full color approved by creator | Revised Version 1 approved by creator | Version 2 approved by creator | Creator said “Oke lolos” and requested jump to Panels 21–22. Binary artwork not committed to repository. |
 
 ## Erroneous production record — Chapter 015, Panel 15
 
 The earlier Chapter 015 Panel 15 record was created from a misread user instruction. It is not part of the requested Chapter 001 Panel 15 deliverable and must not be treated as approved production for the current task.
 
 **Rule:** Mark a panel's artwork as complete only after creator confirmation. Record version-specific statuses separately; do not assume color approval from artwork completion.
+
+
+## Chapter 001 — Panels 21–22 (paired line-art sheet)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 21 | Line art generated — awaiting creator review | Version 1 generated; pending approval | Not started; requires line-art approval | Script shape 1:1 insert; Amaya's right hand and lavender sleeve slide generic unreadable household receipt between breakfast plates/cup. Included as left panel in a shared 16:9 two-panel sheet. Dialogue omitted. |
+| 22 | Line art generated — awaiting creator review | Version 1 generated; pending approval | Not started; requires line-art approval | Script shape 4:3 OTS medium close-up behind Akira's left shoulder; black hair/jacket frame receipt, partial profile eyes study paper, cup nearby, focused analytical look. Included as right panel in shared 16:9 two-panel sheet. Dialogue omitted. |
+
