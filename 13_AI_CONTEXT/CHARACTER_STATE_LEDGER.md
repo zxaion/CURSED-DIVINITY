@@ -93,3 +93,15 @@
 - **Miko:** Remains a supervised spirit visitor. Recognizes only a partial old term and explicitly declines to guess missing context. No new species, age, or knowledge is established.
 - **Soren Vale:** Escort scope unchanged; restricted-registry access suspension remains active. He maintains Akira behind the visitor boundary.
 - **Evidence / requests / artifact:** The lab specimen remains inert and contained; a monitoring discrepancy is isolated as a separate record. The district report is upgraded to supervised investigation but source remains unknown. Chapter 028 search pending; Chapter 030 metadata-only provenance comparison queued and unperformed; Chapter 031 narrow request pending review. Amaya's Chapter 043 transfer HOLD remains unknown to Akira and separate. Moonveil Pendant remains wrapped, passive, in Akira's closed bag and in his custody. Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected.
+
+
+## Chapters 048–049 — field team / Akira / Kael
+- **Akira Kurogane:** Assigned observation, route notes, and evidence logging only under direct supervision. Objects because he wants an Amaya lead, then accepts the limited legitimate role. In Chapter 049 he accurately notes route-clustered readings and environmental signs of recent activity from behind the observer boundary. No combat, tactical authority, equipment access, supernatural perception, power, path, medical clearance, or physical status change. Injury and approved outfit unchanged.
+- **Reina Ashford:** Assigned defensive/frontline and access-control role. Maintains formation and checks access points without unnecessary engagement.
+- **Lucien Valcrest:** Assigned controlled Arcana analysis. Maps visible residue with a bounded marker; no source identification or destructive use.
+- **Seraphine Noctis:** Assigned curse research oversight. Finds a partial signature match between field residue and the laboratory sample only; does not infer identical source or entity.
+- **Soren Vale:** Assigned escort/compliance oversight for Akira. Restricted-registry access suspension remains active; escort scope unchanged.
+- **Kael Veyron:** Briefly observes the district map from the briefing-room edge and leaves. Does not join the mission; independent objective remains unknown and unconnected.
+- **Miko:** Remains at supervised base/visitor area; not a combat asset and not part of field deployment.
+- **Team leader:** Remains unnamed, retains command and tactical authority; no new identity assigned.
+- **Evidence / requests / artifact:** Missing surveillance records remain an unexplained data gap, not proof of sabotage. District readings cluster along a service route; recent activity is observed but culprit unknown. Maintenance door is ajar from inside; no entity revealed yet. Three Akira-side requests remain separate and unchanged; Amaya's transfer HOLD remains unknown to Akira; pendant remains wrapped/passive in Akira's custody.
