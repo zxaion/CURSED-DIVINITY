@@ -282,3 +282,14 @@
 - 52 narrative panels. A worn external calibration marker causes a safe shutdown while Lucien's core formula remains sound.
 - Amaya's first verifiable, non-location-specific independent consequence is shown: her refusal to confirm a duplicated seal reference places a transfer instruction on HOLD. Location, destination and contents remain concealed.
 - Artwork, lettering, visual QC and publisher approval remain pending.
+
+## Chapter 044 — A Strange Little Spirit
+- English-master production script: [09_EPISODES/chapter_044_a_strange_little_spirit.md](09_EPISODES/chapter_044_a_strange_little_spirit.md)
+- 50 sequential narrative panels. Miko's first on-page appearance; supervised ration incident and incomplete symbol recognition.
+- Miko's exact species and age remain unknown.
+
+## Chapter 045 — The Hungry Spirit
+- English-master production script: [09_EPISODES/chapter_045_the_hungry_spirit.md](09_EPISODES/chapter_045_the_hungry_spirit.md)
+- 49 sequential narrative panels. Miko's outdated archive map leads to a wrong aisle; only a damaged public index copy is consulted under supervision.
+- Partial curse-contamination category fragment only; no confirmed case or actionable lead.
+- Artwork, lettering, visual QC and publisher approval remain pending.
