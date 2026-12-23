@@ -1119,3 +1119,10 @@
 - Added `13_AI_CONTEXT/PHASE_13_CONTINUITY_REPAIR_AND_AMAYA_PARALLEL_ARC.md` with the conservative Akira injury lock, current recovery constraints, Amaya's independent Saga I arc plan, and mystery-figure differentiation matrix.
 - Amaya's exact location and the recipient of her Chapter 017 encrypted message remain unresolved. The plan introduces staged evidence and meaningful decisions rather than unsanctioned captivity scenes.
 - Mystery figures remain separate unless later evidence explicitly connects them. No artwork or publisher approval is implied.
+
+## 2026-12-24 — Phase 14 remediation implementation before Chapter 034
+- Applied the standardized injury continuity profile to Chapters 024, 025, 031 and 033.
+- Reworked Chapter 032 Panels 45–50 to remove a redundant blank-path retest and establish a practical lesson about path expression versus competence, conditioning and judgment.
+- Updated Chapter 032's handoff and Chapter 033 Panels 01–03 to maintain exact location continuity into the candidate floor.
+- Added PHASE_14_REMEDIATION_IMPLEMENTATION_AND_FORWARD_CONTINUITY.md to distinguish completed episode repairs from future requirements for Chapters 034–052, including Soren's agency, pending-request consequences and Amaya's parallel arc.
+- No artwork generation or publisher approval is implied.
