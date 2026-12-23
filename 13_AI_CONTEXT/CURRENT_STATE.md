@@ -852,3 +852,12 @@ Last updated: 2026-12-23
 - [x] Clarified the physical custody sequence: Amaya's stored pendant is temporarily accessed by Akira, then visibly recovered by Amaya in Panel 48.
 - [ ] Chapter 013 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 014 — The Night Visitors after inspecting its current script and continuity dependencies.
+
+## 2026-12-23 — Chapter 014 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_014_the_night_visitors.md` with a panel-specific visual execution pass for all 50 panels, preserving the original story panels, dialogue, SFX, and sequence.
+- [x] Added panel-level camera/composition, blocking, facial acting, building geography, reflection staging, prop continuity, lighting, lettering space, anatomy, and image-generation controls.
+- [x] Preserved Akira at Stage 0 with his continuing Chapter 011 injury; his trolley diversion remains ordinary, defensive, and temporary.
+- [x] Preserved Amaya's silver-lavender hair, violet eyes, star earrings, brief costly silver seal, and visible exhaustion.
+- [x] Kept intruders unidentified, reflection mechanism unexplained, street-barrier mechanics unknown, and Moonveil Pendant passive in Amaya's custody.
+- [ ] Chapter 014 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 015 — The Man in Black after inspecting its current script and continuity dependencies.
