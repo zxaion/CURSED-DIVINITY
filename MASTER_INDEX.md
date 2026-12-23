@@ -265,3 +265,6 @@
 - Akira remains a supervised observer, Stage 0 and unclassified. No physical practice or access expansion; Amaya remains off-page; three request processes remain distinct; pendant remains passive.
 - Chapter 040 must adapt Reina's introduction to the written-medical-clearance restriction; Akira cannot participate in physical drills until clearance is documented.
 - Artwork, lettering, visual QC and publisher approval remain pending.
+
+### Chapter 040 — The Crimson Fist
+- `09_EPISODES/chapter_040_the_crimson_fist.md` — 50-panel English-master production script. Reina Ashford's disciplined Aura demonstration and safety-first conflict with Akira; Akira remains observation-only under medical restriction.
