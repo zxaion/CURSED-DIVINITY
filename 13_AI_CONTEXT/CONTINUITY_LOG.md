@@ -1053,3 +1053,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira compares his earlier rough Envoy-insignia sketch with the surviving incident record. Only an incomplete curved line and broken cross-stroke match; this is ordinary observation, not pendant activity or faction identification.
 - Amaya remains missing; her location and condition are not shown. Moonveil Pendant remains passive and in Akira's custody; it is packed with its cloth in Panel 48. No custody transfer occurs.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+## 2026-12-24 — Chapter 022 visual execution and continuity locks
+
+- Expanded Chapter 022 with 50 panel-specific visual execution entries; the original 50-panel story script, dialogue, SFX, and image prompts remain intact.
+- Akira's latest owner-approved outfit is mandatory throughout: solid-black zip-front hoodie with one narrow light stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, and black-white-blue high-top sneakers.
+- Akira remains injured and Stage 0. All investigation and perception in this chapter are ordinary; no NULL ability, Eidolon technique, transformation, aura, or enhanced reflex appears.
+- Amaya remains missing and is not shown. Moonveil Pendant remains wrapped in its familiar cloth, passive, and in Akira's bag; no artifact custody change or activation occurs.
+- The symbol trail remains incomplete and evidentiary only: notebook sketch and incident record → faded utility map → fence marker → sealed service-door fragment. No finished emblem, faction, person, or site purpose is identified.
+- The distant creature uses only the dossier's partially obscured Hollow Wraith silhouette/mask anchors. The chest core and full design remain concealed; no species, origin, name, or ability is explained in Chapter 022.
+- The two figures remain anonymous; “lunar extraction” and “failed perimeter” remain unexplained phrases. The person who catches Akira remains unidentified until Chapter 023; no Soren-specific visual cue is shown.
+- The sealed service door remains closed and inactive. The disused station geography is continuous; no portal, hidden route, or impossible spatial transition is added.
+- Artwork, lettering, visual QC, and publisher approval remain separate pending stages.
