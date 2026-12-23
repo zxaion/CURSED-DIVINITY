@@ -34,6 +34,9 @@
 | C-17 | Chapters 189–191 later Akira-side evidence/disclosures | Saga III | Must remain later than C-16; exact elapsed time OPEN |
 | C-18 | Chapter 180 first TSUKUYOMI awakening | Saga III | Day/time OPEN |
 
+| C-19 | Chapter 025 secure assessment and NULL SIGNATURE warning | Immediately after Chapter 024 | Exact date/time OPEN |
+| C-20 | Chapter 026 provisional Eclipse Order cooperation agreement | Immediately after Chapter 025 | Exact date/time OPEN |
+
 ## 3. Parallel-thread control
 ### Akira thread
 - Chapter 001 begins the main on-page narrative.
