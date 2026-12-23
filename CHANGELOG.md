@@ -1192,3 +1192,10 @@
 - Preserved the curse-contamination mark as an incomplete historical category, not a confirmed case or actionable lead.
 - Updated current state, next tasks, continuity, character state, chronology, Phase 14, Miko's register entry, character index, detailed outline and master index.
 - Artwork, lettering, visual QC and publisher approval remain pending.
+
+
+## 2026-12-24 — Chapters 046–047 production scripts
+- Added `09_EPISODES/chapter_046_the_forbidden_scholar.md` (48 narrative panels): introduced Seraphine Noctis; established distinctions among curse signature, cursed entity, and contaminated environment; documented consent and research-access safeguards.
+- Added `09_EPISODES/chapter_047_the_cursed_laboratory.md` (50 narrative panels): contained laboratory observation; monitoring discrepancy isolated; Akira reports only visible evidence; district report escalated to supervised investigation without source identification.
+- Updated Seraphine Noctis's planned debut in `04_CHARACTERS/master_character_register_batch_01.md` from Saga III/IV to Chapter 046 to match the active Saga I outline.
+- Updated continuity, character-state, chronology, mystery, current-state, and next-task tracking. Artwork, lettering, visual QC, and publisher approval remain pending.
