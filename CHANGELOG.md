@@ -1028,3 +1028,14 @@
 - Preserved Amaya's missing status and the passive Moonveil Pendant in Akira's bag.
 - Kept the final diagnostic reading contradictory and unexplained, with no diagnosis or source attribution.
 - Added global production locks and a panel acceptance checklist. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-24 — Chapter 025 — The Unclassified Boy
+
+- Created `09_EPISODES/chapter_025_the_unclassified_boy.md` as a new 50-panel English-master production script from the existing outline; no prior Chapter 025 episode script existed to revise.
+- Added panel-specific visual execution notes, production locks, Chapter 026 handoff, and acceptance checklist.
+- Connected Chapter 024's contradictory instrument reading to a controlled Eclipse Order assessment without granting Akira a usable ability.
+- Preserved Akira's Stage 0 status, injury, current outfit, Amaya's missing status, and passive Moonveil Pendant custody.
+- Kept the field-absence reading and sample disruption brief and unexplained; kept the headache/time gap subjective and short.
+- Preserved the exact final warning `UNREGISTERED ANOMALY — NULL SIGNATURE` without confirming a diagnosis or explaining NULL GENESIS.
+- Artwork, lettering, visual QC, and publisher approval remain pending.
