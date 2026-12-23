@@ -1,4 +1,6 @@
 # CHAPTER 023 — THE FIRST HUNTER
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
