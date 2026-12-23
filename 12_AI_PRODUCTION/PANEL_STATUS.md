@@ -59,3 +59,10 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | 24 | Complete — full color approved by creator | Bold manga linework integrated | Full color approved | Creator confirmed paired Panels 23–24 pass. |
 
 | 25 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending creator review | Face close-up with plate foreground, approx 5:4; Akira's eyes briefly soften as he draws extra breakfast plate closer with right hand, then returns to deadpan. Dialogue omitted. |\n| 26 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending creator review | Medium two-shot approx 16:10, slight high angle; Amaya screen-right amused but not laughing, Akira screen-left eating with neutral expression; plates and receipt between, consistent table props and warm morning light. Dialogue omitted. Generated on borderless canvas per creator request. |
+
+## Chapter 001 — Panels 25–26 (full-color paired sheet)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 25 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending review | Face close-up with extra breakfast plate foreground; Akira's softened gaze momentarily, right hand drawing plate closer. 5:4 panel. Dialogue omitted. Full-bleed panel, no outer frame. |
+| 26 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending review | Medium two-shot, slight high angle; Amaya screen-right amused, Akira screen-left continues eating; same breakfast props and receipt. 16:10 panel. Dialogue omitted. Shared separator only, no outer frames. |
