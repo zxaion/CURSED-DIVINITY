@@ -1189,3 +1189,12 @@ Last updated: 2026-12-23
 - Akira remains observation-only behind the gallery boundary; no physical participation or medical clearance is implied.
 - Chapter 041 handoff adapts the planned team exercise to Akira's continuing restriction.
 - Artwork, lettering, visual QC and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 041 — A Bad First Impression
+- [x] Created `09_EPISODES/chapter_041_a_bad_first_impression.md` as a 54-panel English-master production script.
+- [x] Adapted the moving-target team exercise to Akira's continuing observer-only restriction: he remains at a fixed gallery station and contributes only through a voice report/acknowledgment protocol.
+- [x] First run fails after Akira issues an unconfirmed tactical change and Reina dismisses the report without checking; the simplified repeat succeeds after both correct their communication.
+- [x] Akira remains Stage 0, unclassified, provisional supervised observer; no medical clearance or physical training occurs.
+- [ ] Chapter 042 — The Arcane Prodigy: introduce Lucien Valcrest through a controlled Arcana demonstration; preserve Akira's observer-only role.
+- [ ] Chapter 043: deliver Amaya's first verifiable, non-location-specific consequence from an independent decision.
+- [ ] Artwork, lettering, visual QC and publisher approval remain pending.
