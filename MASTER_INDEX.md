@@ -242,3 +242,9 @@
 - 56 narrative panels. Three distinct assessments: physical baseline, focus/decision and controlled Eidolon-response observation.
 - Chapter 034 establishes provisional safety restrictions; Chapter 035 owns the final institutional decision and Soren's consequential choice.
 - Artwork, lettering, visual QC and publisher approval remain pending.
+
+## Chapter 035 — The Decision
+- English-master production script: [09_EPISODES/chapter_035_the_decision.md](09_EPISODES/chapter_035_the_decision.md)
+- 58 narrative panels. Eclipse Order grants Akira restricted supervised observer status, not field-candidate or member status.
+- Soren accepts a tangible access restriction by sponsoring the arrangement. Chapter 030 provenance request enters a metadata-only audit queue; the other two request processes remain separately pending.
+- Artwork, lettering, visual QC and publisher approval remain pending.
