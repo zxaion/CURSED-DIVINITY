@@ -1007,3 +1007,14 @@
 - Linked the supplementary register from the Character Index without renumbering or changing the 62-character main-series roster.
 - Preserved faction offices, existing affiliations, unresolved fates, and the historical status of the three founders; no new powers, authority, relationships, or story events were introduced.
 - Approval applies to written visual designs and prompts only. Artwork generation, visual QC, and publisher approval remain separate pending production gates.
+
+## 2026-12-24 — Chapter 023 detailed visual production revision
+
+- Expanded `09_EPISODES/chapter_023_the_first_hunter.md` with a detailed visual execution pass for all 50 original panels.
+- Preserved the original story, dialogue, SFX, image prompts, and reveal order.
+- Applied the latest Akira outfit lock, injury continuity, and Stage 0 restrictions.
+- Defined Soren Vale's visual consistency and Eclipse Order insignia reveal without confirming his trustworthiness or the Order's wider motives.
+- Kept the Eidolon perception test controlled and non-awakening; Akira gains no usable ability.
+- Preserved Amaya's missing status and the passive Moonveil Pendant in Akira's bag.
+- Kept the distant cursed entity indistinct and aligned the amber wrist alert with Chapter 024.
+- Added global production controls and a panel acceptance checklist. Artwork, lettering, visual QC, and publisher approval remain pending.
