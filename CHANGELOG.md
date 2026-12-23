@@ -975,3 +975,12 @@
 - Preserved unresolved anonymous senders, the unexplained witness memory gap, Akira's nonviolent self-correction, and the incomplete ordinary sketch-to-record mark comparison.
 - Kept Akira Stage 0 and injured, Amaya missing with location/condition unknown, and the passive Moonveil Pendant in Akira's custody, packed with its cloth at Panel 48.
 - Added separate lineart/color, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+## 2026-12-24 — Chapter 022 detailed visual production revision
+
+- Expanded `09_EPISODES/chapter_022_the_unknown_symbol.md` with a detailed visual execution pass for all 50 original panels.
+- Preserved the original story panels, dialogue, SFX, image prompts, and sequence.
+- Applied the latest owner-approved Akira outfit lock and injury-aware Stage 0 continuity.
+- Kept Amaya missing and Moonveil Pendant passive, wrapped, and in Akira's bag.
+- Added partial Hollow Wraith visual continuity without revealing its identity or lore; kept the Chapter 022 figures and cliffhanger person unidentified until Chapter 023.
+- Added global production locks and a panel acceptance checklist. Artwork, lettering, visual QC, and publisher approval remain pending.
