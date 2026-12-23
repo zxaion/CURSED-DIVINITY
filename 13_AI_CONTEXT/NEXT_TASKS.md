@@ -931,3 +931,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Akira remains observer/evidence recorder only under direct supervision; no status or ability change.
 - [ ] Next scripting batch: Chapters 050–051 — introduce the incomplete Cursed Spirit and establish its repeated return pattern; then give Akira a consequential tactical mistake caused by an unverified inference. Preserve team roles and safety limits.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+
+## Completed batch — Chapters 050–051 (2026-12-24)
+- [x] Chapter 050 — Cursed Spirit: 50 sequential narrative panels. The entity appears incompletely from the maintenance passage; team capabilities and controlled containment are demonstrated; it slips through a gap and returns toward a repeated floor location.
+- [x] Chapter 051 — The Wrong Move: 51 sequential narrative panels. Akira makes an unverified inference and calls an unauthorized formation change; Reina is forced out of position and Lucien loses one barrier anchor. Akira records his error without excuse.
+- [x] Seraphine identifies evidence consistent with a fixed curse anchor, but exact location and mechanism remain unresolved. Chapter 051 ends as the localized curse effect begins distorting the retreat corridor.
+- [x] Akira remains a supervised observer/evidence recorder only; no combat, power, path, NULL SIGHT, medical clearance, or authority expansion.
+- [ ] Next batch: Chapters 052–053 — continue the corridor distortion and coordinated recovery, then deliver the tightly limited NULL SIGHT milestone only as authorized by the detailed outline and canon gates. Chapter 052 distortion is localized, not realm travel or time manipulation; Chapter 053 reveals one active relation only, with overload and limitations.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
