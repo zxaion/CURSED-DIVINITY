@@ -889,3 +889,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Chapter 042 — The Arcane Prodigy: introduce Lucien Valcrest with a genuinely competent controlled Arcana demonstration and insecurity expressed through his response to questions.
 - [ ] Chapter 043: show one verifiable, non-location-specific consequence of an independent Amaya decision; no exact location, message recipient, captor identity or escape route.
 - [ ] Preserve all three separate request processes, Soren's access suspension, Kael's independent thread and passive pendant custody.
+
+## Two-chapter production cadence — 2026-12-24
+- [ ] Next batch: develop Chapter 042 — The Arcane Prodigy and Chapter 043 as one coordinated production pass.
+- [ ] Chapter 042: introduce Lucien Valcrest through a technically credible controlled Arcana demonstration; express insecurity through his response to precise questions, not a failed demonstration. Akira remains a supervised observer and does not use Arcana.
+- [ ] Chapter 043: deliver Amaya's first verifiable, non-location-specific consequence of an independent decision. Do not reveal her exact location, message recipient, captor identity or escape route.
+- [ ] Keep each chapter between 45 and 70 narrative panels, counted independently; preserve detailed production-script requirements and verify the chapter-to-chapter handoff.
+- [ ] Continue future development in consecutive two-chapter batches unless the publisher changes this instruction.
+- [ ] Preserve all active continuity locks and keep artwork, lettering, visual QC and publisher approval as separate pending gates.
