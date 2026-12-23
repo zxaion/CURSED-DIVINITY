@@ -901,7 +901,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 ## 2026-12-24 — Two-chapter batch 042–043 completed
 - [x] Chapter 042 — The Arcane Prodigy: 52-panel English-master production script created. Lucien's mastery is demonstrated through a stable, bounded three-stage Arcana construct; his defensiveness is challenged by Akira's precise question about environmental conditions.
 - [x] Chapter 043 — The Perfect Failure: 52-panel English-master production script created. A worn external calibration marker shifts; the formula passes its internal check, while the setup fails its external reference check. Shutdown occurs before injury or damage.
-- [x] Amaya's first independent, verifiable, non-location-specific consequence is now on-page: her refusal to confirm a duplicated seal reference places a transfer instruction on HOLD. Temporary review-access suspension is the cost; no location, destination, packet contents, staff identity or message recipient is revealed.
+- [x] Amaya's first independent, verifiable, non-location-specific consequence is now on-page: her refusal to confirm a duplicated seal reference places a transfer instruction on HOLD. Temporary withdrawal of her supervised access to the folio is the cost; no location, destination, packet contents, staff identity or message recipient is revealed.
 - [x] Akira remains observer-only, Stage 0 and unclassified; no Arcana use, physical practice, medical clearance, diagnosis, injury change or status expansion.
 - [x] Updated Lucien's character-register debut to Chapter 042 while preserving his longer Saga II academy arc.
 - [x] Updated continuity, character-state, character-register, master-index and phase records.
