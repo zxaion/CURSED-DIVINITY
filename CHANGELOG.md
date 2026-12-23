@@ -1048,3 +1048,13 @@
 - Preserved Akira's injury, latest approved outfit, Stage 0 status, Amaya's missing status, and passive Moonveil Pendant custody.
 - Kept Soren's role limited and the Order's trustworthiness unresolved; the Divine Watchers appear only in the final internal secrecy order.
 - Added the Chapter 027 handoff and panel-level visual execution notes. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-24 — Chapter 027 — The Hidden Entrance
+- Created `09_EPISODES/chapter_027_the_hidden_entrance.md` as a new 50-panel English-master production script from the Saga I outline.
+- Continued from Chapter 026's limited cooperation arrangement into the concealed entrance sequence.
+- Established an ordinary public building, layered access doors, spatially disorienting corridors, and a lift descent beyond apparent building dimensions without explaining the route's full mechanism.
+- Kept Akira's observations ordinary and preserved Stage 0, injury, current outfit, Amaya's missing status, and passive Moonveil Pendant custody.
+- Introduced a non-graphic medical ward and an unidentified creature behind stable layered containment seals.
+- Reserved the full underground concourse reveal for Panel 50 and detailed social exploration for Chapter 028.
+- Added Chapter 028 handoff and panel-level visual execution notes. Artwork, lettering, visual QC, and publisher approval remain pending.
