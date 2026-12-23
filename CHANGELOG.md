@@ -1154,3 +1154,12 @@
 - Akira accepts correction, reports only what he observed, records his own decision error and remains a provisional supervised observer.
 - Preserved no-physical-practice restrictions, Stage 0 status, injury continuity, Soren's access suspension, Amaya off-page, three separate information processes and passive pendant custody.
 - Updated CURRENT_STATE, NEXT_TASKS, MASTER_INDEX and Phase 14 continuity record. Artwork and publisher gates remain pending.
+
+
+## 2026-12-24 — Chapter 039 — The Silent Observer
+- Added `09_EPISODES/chapter_039_the_silent_observer.md`, a 52-panel English-master production script.
+- Introduced Kael Veyron through behavior and independent investigation without disclosing his Glass Reliquary history, Ash Register, Forced Soul Covenant or Soul Rebellion stages.
+- Established a conditional truce based on verifiable information; preserved Akira's duty to report concrete threats or breaches.
+- Seeded an unidentified faint trace pattern on a sealed document case without assigning it to a faction, artifact or Covenant.
+- Reconciled Kael's debut to Chapter 039 in the character register and character-state continuity.
+- Updated CURRENT_STATE, NEXT_TASKS, MASTER_INDEX, Phase 14 and CONTINUITY_LOG. Chapter 040's physical-drill outline requires adaptation to the active medical-clearance restriction. Artwork and publisher gates remain pending.
