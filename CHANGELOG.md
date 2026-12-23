@@ -934,3 +934,11 @@
 - Preserved Akira's Stage 0/injured status and ordinary defensive improvisation; Amaya's costly unstable silver seal, crescent mark, and deliberate surrender to protect Akira; and the Envoy's established appearance.
 - Updated the Artifact Custody Ledger: Moonveil Pendant falls from Amaya in Panel 42 and is collected by Akira in Panel 48. The pendant remains passive with its existing incomplete phase-imprint.
 - Kept the threshold destination unknown and the broken moon's brief brightening unconnected to the pendant. Added separate artwork, lettering, visual QC, and publisher approval gates; no artwork approval is implied.
+
+
+## 2026-12-23 — Chapter 020 detailed production revision
+- Expanded `09_EPISODES/chapter_020_empty_room.md` with 50 panel-specific visual execution entries while preserving the existing 50 story panels, dialogue, SFX, image prompts, and sequence.
+- Added camera/composition, blocking, facial acting, apartment geography, damage/prop continuity, ordinary police and responder staging, lighting, lettering-space, anatomy, and generation controls.
+- Preserved Akira's Stage 0/injured status, Amaya's unknown location and condition, the passive Moonveil Pendant in Akira's custody, and the exact unknown-sender message.
+- Updated the Artifact Custody Ledger to confirm that Akira retains the pendant throughout Chapter 020; no new transfer or activation occurs.
+- Added separate lineart/color, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
