@@ -1126,3 +1126,8 @@
 - Updated Chapter 032's handoff and Chapter 033 Panels 01–03 to maintain exact location continuity into the candidate floor.
 - Added PHASE_14_REMEDIATION_IMPLEMENTATION_AND_FORWARD_CONTINUITY.md to distinguish completed episode repairs from future requirements for Chapters 034–052, including Soren's agency, pending-request consequences and Amaya's parallel arc.
 - No artwork generation or publisher approval is implied.
+
+## 2026-12-24 — Flexible episode length standard
+- Replaced the fixed 50-panel expectation with a flexible **45–70 narrative-panel range** for every chapter.
+- The exact count is selected independently for each chapter based on dramatic structure, pacing, action readability, emotional beats and vertical-scroll rhythm; 50 is not a quota.
+- Existing Chapters 001–033 remain valid at their current counts and are not automatically rewritten just to change length. Production notes and visual-execution entries are excluded from narrative-panel counts.
