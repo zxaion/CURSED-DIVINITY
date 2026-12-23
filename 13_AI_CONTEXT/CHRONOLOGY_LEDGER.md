@@ -116,3 +116,8 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **C-38:** Chapter 049 — team enters the unnamed district. Immediate search zone is clear of civilians for the current sweep; outer perimeter remains watched. Recent activity is observed through moved barrier, wheel marks, disturbed dust, and cleared utility-door edge. Exact date/time and duration remain OPEN.
 - **C-39:** Chapter 049 — readings are observed to cluster along a service route. Lucien maps visible residue; Seraphine reports only a partial signature match to the Chapter 047 lab sample. No shared source/entity/cause is established.
 - **C-40:** Chapter 049 — sealed underground maintenance door is found ajar from the inside. No entity is yet visible. Exact synchronization with Amaya's parallel thread remains OPEN.
+
+## Chapter 050–051 — 2026-12-24
+- **Chapter 050:** Field team encounters an incompletely visible Cursed Spirit emerging from the underground maintenance passage. Three returns toward the same floor patch are observed; the entity slips through a barrier/formation gap and remains unresolved.
+- **Chapter 051:** Akira issues an unauthorized formation instruction based on an assumed stable interval. Reina is displaced while blocking; Lucien loses one barrier anchor; team retreats to a defensible corridor. Seraphine identifies evidence consistent with a fixed curse anchor, location unknown.
+- **Chapter 051 end:** A localized curse distortion activates along the retreat corridor. This is not realm travel or time manipulation. The next event belongs to Chapter 052.
