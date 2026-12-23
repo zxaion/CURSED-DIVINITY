@@ -57,3 +57,12 @@ Before scripting a reveal, verify:
 | ID | Evidence | Directly established | Not established / payoff control |
 |---|---|---|---|
 | M-13 | Chapter 043 — duplicated seal reference in an anonymized transfer docket | Amaya notices the same seal reference on two entries, refuses to confirm the packet count, and causes a transfer instruction to be placed on HOLD pending reconciliation. Her supervised access to the folio is then withdrawn temporarily. | Packet contents, destination, transfer subject, staff identities, captor, faction, route, and the recipient of the Chapter 017 encrypted message remain unknown. Akira does not know this event. Do not connect it to Kael's sealed-case trace, the Moonveil Pendant, or any of the three pending Akira-side requests without later evidence. |
+
+
+## Chapter 046–047 evidence additions — 2026-12-24
+| ID | Evidence | Directly established | Not established / payoff control |
+|---|---|---|---|
+| M-14 | Chapter 046 — Seraphine's three-category research explanation | Curse signature, cursed entity, and contaminated environment are distinct categories; similar signatures do not prove identical entities or common causes. | No specific source, culprit, victim, faction, or historical case is identified. |
+| M-15 | Chapter 046 — unnamed district field report | Multiple curse readings are reported with no confirmed source. | No connection to the Chapter 045 archive fragment, Amaya's transfer HOLD, Moonveil Pendant, Kael's sealed-case trace, or pending Akira requests is established. |
+| M-16 | Chapter 047 — laboratory monitoring discrepancy | One local warning indicator conflicts with two independent indicators; staff isolate the station; the inert specimen remains contained and unchanged. | Not a confirmed containment breach, sentient entity event, sample reaction, sabotage, or faction action. Instrument cause remains pending review. |
+| M-17 | Chapter 047 — district report escalation | Persistent readings across separate observations justify a supervised investigation. | Source, location details, entity, culprit, and faction remain unknown. No link to the lab specimen or Chapter 045 fragment is established. |
