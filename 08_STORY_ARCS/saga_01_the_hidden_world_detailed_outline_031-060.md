@@ -743,3 +743,10 @@ Before each chapter is promoted from outline to script, add:
 2. Audit Chapters 001–060 as one continuous saga for character knowledge, injury/recovery, evidence custody, and faction awareness.
 3. Write Chapter 002 as the next complete English master episode script, 40–60 panels, then continue sequentially.
 4. Do not treat this outline as completed episode scripts or finished artwork.
+
+## Chapter 042–043 production reconciliation — 2026-12-24
+- Lucien Valcrest's first on-page appearance is Chapter 042, superseding the older Saga II-only debut window. His longer academy/intellectual-rival arc remains active into Saga II, Chapters 061–100.
+- Chapter 042 preserves the outline's controlled Arcana demonstration and technical exchange, while keeping Akira observer-only under the current medical and institutional restrictions.
+- Chapter 043 preserves the calibration conflict but grounds the failure in a shifted/worn external reference marker. Lucien's core formula remains sound; the apparatus is shut down safely.
+- Chapter 043 also executes Amaya's first verifiable, non-location-specific independent consequence: her refusal to confirm a duplicated seal reference causes a transfer instruction to be held pending reconciliation. Her location and the packet's destination/contents remain concealed.
+- The two scripts supersede the earlier generic production notes where those notes imply Akira can physically attempt Arcana or where the original debut timing placed Lucien only in Saga II.
