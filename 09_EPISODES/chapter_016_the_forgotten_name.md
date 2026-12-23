@@ -33,7 +33,8 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - Amaya rejects being treated as a chosen one and insists she is herself.
 - The Envoy says bloodlines may carry obligations regardless of a descendant's acceptance. Do not present this claim as objective moral truth.
 - Akira asks why the family was never told. Amaya has no answer she is willing to give.
-- The street barrier begins to destabilize as an outside force approaches. Do not identify that force or explain the barrier's mechanics.
+- The street barrier begins to destabilize as an outside force approaches. In the final sequence, show its broad street-spanning distortion contract into a thinner, uneven arc that still spans the direct entrance; the pressure briefly eases but the barrier does not visibly shatter or disappear. Do not identify the force, show a breach, or explain the barrier's mechanics.
+- The siblings do not cross the active barrier. Their later departure must occur only after the pressure lull and through the building's ordinary side access route, whose safety is temporary and unverified.
 - The Envoy says the order comes from “the Fallen Seraph.” The name Astaroth appears for the first time at the cliffhanger.
 - The Moonveil Pendant remains passive and in Amaya's custody. No glow, activation, projection, response, or new clue.
 - No graphic violence or gore.
@@ -287,7 +288,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 
 ### PANEL 34
 - **Camera:** Insert shot outside the glass entrance.
-- **Visual:** The street barrier ripples. A thin distortion travels across its surface from beyond the visible street.
+- **Visual:** The street barrier ripples. A thin distortion travels across its surface from beyond the visible street; the broad field begins to contract unevenly, but remains continuous across the direct entrance.
 - **Dialogue:** —
 - **SFX:** VMMMM—
 - **Image prompt:** Subtle translucent barrier outside apartment entrance developing a long ripple from an unseen external pressure, night street, cinematic manhwa.
@@ -308,7 +309,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 
 ### PANEL 37
 - **Camera:** Wide exterior view through glass.
-- **Visual:** A second ripple crosses the barrier at a different angle. The street beyond remains empty to the eye.
+- **Visual:** A second ripple crosses the barrier at a different angle. The street beyond remains empty to the eye. The barrier's outer edge draws inward by a small, visible amount; it is weakening or changing shape, not confirmed broken.
 - **Dialogue:** —
 - **SFX:** KRRR…
 - **Image prompt:** Empty night street behind translucent barrier, two irregular ripples crossing its surface, no visible source, vertical cinematic manhwa.
