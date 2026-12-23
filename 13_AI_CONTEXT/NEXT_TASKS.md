@@ -610,3 +610,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 019 lineart and composition-matched full-color panels using approved character, pendant, and environment references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next production script: Chapter 020 — Empty Room. Inspect the existing script and preserve the immediate aftermath of Amaya's extraction and Akira's new pendant custody.
+
+
+## 2026-12-23 — Chapter 020 revision handoff
+- [x] Expanded Chapter 020 — Empty Room with 50 panel-specific visual execution entries, preserving all original story panels, dialogue, SFX, prompts, and sequence.
+- [x] Added camera, composition, blocking, facial acting, apartment geography, damage and prop continuity, ordinary responder staging, lighting, lettering-space, anatomy, and generation constraints.
+- [x] Kept Akira Stage 0 and injured; Amaya's location and condition remain unknown. No new Amaya cutaway or destination reveal was added.
+- [x] Preserved Akira's limited statement and the ordinary police interpretation. Authorities remain unaware of supernatural events.
+- [x] Kept the Moonveil Pendant passive in Akira's custody. Panel 44 is reflected moonlight only; the imprint remains incomplete and unreadable. The cloth is left behind and the emergency bag remains missing.
+- [x] Preserved the exact final message: “If you want your sister alive, stop looking.” Sender identity, motive, and access to Akira's number remain unknown.
+- [ ] Generate Chapter 020 lineart and composition-matched full-color panels using approved character, pendant, and apartment references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next production script: Chapter 021 — No Way Back. Inspect its existing script and preserve the unknown-sender threat and Chapter 020 emotional handoff.
