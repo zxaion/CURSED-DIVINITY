@@ -119,6 +119,17 @@ These are canon historical names in the Shadow Guild's founding account. They ar
 
 Source: [Shadow Guild — Canon Faction Profile](../06_FACTIONS/shadow_guild.md).
 
+
+## Supplementary character-sheet batch — Batch 08 (17 approved written designs)
+
+These 17 identities already existed in the faction and historical sources above. The creator has now approved their written visual designs and dedicated character-sheet prompts in [Master Character Register — Batch 08](master_character_register_batch_08.md). This supplementary batch does not renumber or expand the 62-character main-series roster.
+
+- Black Seraphim Inner Choir (6): Vael Teryn, Seris Vhal, Odran Kair, Elyra Sorn, Malrec Thane, Caelis Ruun.
+- Shadow Guild additional personnel (8): Sera Venn, Dain Orrel, Neris Quill, Maelin Rusk, Corven Hale, Veyr Salk, Tessa Ruun, Iven Marr.
+- Historical founders (3): Ilyra Venn, Tarin Edev, Orren Vale.
+
+**Production status:** Written visual designs and prompts are creator-approved. Finished character-sheet artwork, visual QC, and publisher approval are not marked complete by this approval.
+
 ## Naming and canon rules
 
 1. The 62 numbered entries are the main-series character roster. Do not create a second entry for a public alias, field designation, title, disguise, or production label when the source identifies the same person.
