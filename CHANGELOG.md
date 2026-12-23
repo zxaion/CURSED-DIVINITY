@@ -1098,3 +1098,12 @@
 - Kept Soul's training signature harmless and non-sentient, Curse's target inert, Divine's source unspecified, and Abyssal's distortion contained with no portal or destructive event.
 - Akira remains injured, Stage 0, unclassified and without supernatural perception or usable ability. The temporary evaluation band remains ordinary equipment and returns no path indicator.
 - Preserved Amaya's missing/off-page status, all three pending search/information requests, and the wrapped passive Moonveil Pendant in Akira's custody. Chapter 033 handoff moves to a supervised candidate group. Artwork, lettering, visual QC and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 033 — The Awakened
+- Created `09_EPISODES/chapter_033_the_awakened.md` as a new 50-panel English-master production script from the approved Saga I Chapters 031–060 outline and current canon.
+- Introduced a small supervised candidate group through daily drills, safety procedures and restrained social friction; four principal candidates remain unnamed and are not treated as the full supporting cast.
+- Showed a minor Arcana instability stopped by the instructor's safety control before contact, injury or damage.
+- Established that awakened status does not equal field readiness. Akira asks about equipment costs, repair responsibility and field compensation without receiving invented rates or guarantees.
+- Akira sees an anonymized training-cycle notice listing injury-review and suspension categories; no graphic or identifying details are shown.
+- Preserved Akira's injury, latest approved outfit, Stage 0/unclassified status, observation-only role and lack of reliable ability. Amaya remains missing; all three requests remain pending; Moonveil Pendant remains wrapped, passive and in Akira's custody.
+- Ended on Candidate D's request for Akira to demonstrate an ability; Akira has no reliable ability to show. Chapter 034 handoff begins formal evaluation. Artwork, lettering, visual QC and publisher approval remain pending.
