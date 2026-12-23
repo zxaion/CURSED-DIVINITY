@@ -646,4 +646,17 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Kept both distant figures and the person at the cliffhanger unidentified until the Chapter 023 script.
 - [ ] Generate Chapter 022 lineart first, then composition-matched full-color panels using the latest Akira reference and approved environment/creature references.
 - [ ] Complete separate lettering, visual QC, and publisher approval gates for Chapter 022.
-- [ ] Next script visual revision: Chapter 023 — The First Hunter. Inspect the current 50-panel script and preserve its Soren reveal, Eclipse Order introduction, concealed perception test, and final detection alert.
+- [x] Next script visual revision: Chapter 023 — The First Hunter. Added 50 panel-specific visual execution entries while preserving Soren's reveal, Eclipse Order introduction, concealed perception test, and final detection alert.
+
+## Chapter 023 visual execution handoff — 2026-12-24
+
+- [x] Added `# 5. DETAILED VISUAL EXECUTION PASS` to `09_EPISODES/chapter_023_the_first_hunter.md`, with exactly 50 panel-specific visual execution entries.
+- [x] Preserved all 50 original story panels, dialogue, SFX, image prompts, and reveal order.
+- [x] Applied Akira's latest owner-approved outfit, injury continuity, and Stage 0 lock.
+- [x] Kept Amaya missing and the Moonveil Pendant passive, wrapped, concealed, and in Akira's bag.
+- [x] Defined Soren Vale's appearance and the Eclipse Order insignia without making Soren automatically trustworthy or explaining the Order's wider motives.
+- [x] Kept the Eidolon test as Soren's controlled effect; Akira only observes an optical misalignment and receives no ability.
+- [x] Kept the distant cursed entity indistinct and aligned the wrist instrument with Chapter 024's opening.
+- [ ] Generate Chapter 023 lineart first, then composition-matched full-color artwork.
+- [ ] Complete separate lettering, visual QC, and publisher approval for Chapter 023.
+- [ ] Next visual execution revision: Chapter 024 — You Can't Fight Them. Preserve the civilian rescue, Akira's ineffective ordinary attack, Soren's controlled Eidolon field, the entity's withdrawal, and the unexplained diagnostic cliffhanger.
