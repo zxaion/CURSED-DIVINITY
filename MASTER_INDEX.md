@@ -204,3 +204,4 @@
 - [Master Character Register — Batch 07 (8 Last Creation Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_07.md)
 
 - [Chapter 025 — The Unclassified Boy (new 50-panel English-master production script)](09_EPISODES/chapter_025_the_unclassified_boy.md)
+- [Chapter 026 — A Deal with Hunters (new 50-panel English-master production script)](09_EPISODES/chapter_026_a_deal_with_hunters.md)
