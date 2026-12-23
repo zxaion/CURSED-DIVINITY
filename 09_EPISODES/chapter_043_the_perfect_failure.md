@@ -26,7 +26,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 - Amaya's parallel scene is deliberately non-identifying: no location, window, landscape, architecture, insignia, staff faces, faction name, destination, recipient or packet contents.
 - Amaya refuses to confirm a duplicated seal reference, asks for reconciliation and causes the transfer instruction to be placed on HOLD. The transfer copy is retained for review; no theft, escape or rescue occurs.
 - The administrative hold is the first verifiable, non-location-specific consequence of Amaya's independent decision. It does not establish packet contents or destination.
-- Amaya's temporary review-access suspension is the direct cost of her choice. Do not depict physical punishment or graphic harm.
+- The temporary withdrawal of Amaya's supervised access to the folio is the direct cost of her choice. Do not depict physical punishment or graphic harm.
 - Soren's escort scope and restricted-registry access suspension remain unchanged; Chapter 038's orientation slot still needs rescheduling.
 - Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. This new Amaya-side hold is not a result from any Akira-side request.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody; it does not communicate, locate or trigger Amaya's action.
@@ -194,7 +194,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 ### Panel 22
 **Camera:** Detail hands  
 **Visual:** Transfer copy is placed in a review sleeve. Amaya takes nothing.  
-**Dialogue:** Voice: “Your review access is suspended until this is cleared.” Amaya: “I understand.”  
+**Dialogue:** Voice: “You will not be permitted to inspect this folio again until the discrepancy is cleared.” Amaya: “I understand.”  
 **SFX:** SLIP  
 **Image prompt:** Transfer copy in review sleeve, Amaya's hand withdrawing.
 
@@ -414,7 +414,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 - Akira's observation is accurate but narrow. He notices marker displacement; the technician verifies the cause. Akira gains no Arcana ability, physical skill, path, power or status.
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. No medical clearance or recovery event occurs.
 - Amaya makes an independent procedural decision: she refuses to confirm a duplicated seal reference, causing the transfer instruction to be held for reconciliation. The transfer copy remains in a review sleeve; its contents, destination and associated people remain unknown.
-- Amaya's temporary review-access suspension is the cost of the decision. Her location, captors, allies and the recipient of her Chapter 017 message remain unrevealed. No escape or direct communication with Akira occurs.
+- The temporary withdrawal of Amaya's supervised access to the folio is the cost of the decision. Her location, captors, allies and the recipient of her Chapter 017 message remain unrevealed. No escape or direct communication with Akira occurs.
 - The Amaya-side HOLD is a separate parallel-thread consequence, not a result of the three pending Akira-side requests.
 - Soren's escort scope and access suspension remain unchanged; Chapter 038's orientation slot still needs rescheduling.
 - The three request processes remain distinct and unchanged; Moonveil Pendant remains wrapped, passive and in Akira's custody.
