@@ -211,3 +211,5 @@
 - [Chapter 029 — The Name Astaroth (new 50-panel English-master production script)](09_EPISODES/chapter_029_the_name_astaroth.md)
 
 - [Chapter 030 — The First Step (new 50-panel English-master production script; closes Block I)](09_EPISODES/chapter_030_the_first_step.md)
+
+- [Chapter 031 — The Eclipse Order (new 50-panel English-master production script; opens Block II)](09_EPISODES/chapter_031_the_eclipse_order.md)
