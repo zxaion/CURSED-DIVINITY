@@ -1030,3 +1030,14 @@ Last updated: 2026-12-23
 - [x] Revealed the vast underground concourse only in Panel 50; detailed society exploration remains Chapter 028.
 - [ ] Chapter 027 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next script: Chapter 028 — The World Beneath. Begin at the same lift threshold and explore the concourse as a functioning society without prematurely resolving the Amaya search.
+
+## 2026-12-24 — Chapter 028 production script created
+
+- [x] Created `09_EPISODES/chapter_028_the_world_beneath.md` as a new 50-panel English-master script from the Saga I roadmap and Chapter 027 handoff; no prior Chapter 028 episode file existed.
+- [x] Continued from the same lift threshold and established the underground concourse as a functioning civic district with public lanes, clinic, market, artifact stalls, training hall frontage, transit checkpoint and administrative routes.
+- [x] Kept Akira's wonder subordinate to his goal of finding Amaya; Soren confirms only that a search request was submitted, with no result or guarantee.
+- [x] Preserved Akira's latest owner-approved outfit, persistent injury, Stage 0 status, Amaya's missing status, and passive Moonveil Pendant custody.
+- [x] Reserved the registry encounter and Astaroth identification for Chapter 029; no wanted notice, named new faction, fight, creature reveal or training sequence is introduced.
+- [x] Added 50 sequential panel entries, continuity locks, chapter-end state, handoff and acceptance checklist.
+- [ ] Chapter 028 artwork, lettering, visual QC and publisher approval remain pending.
+- [ ] Next script: Chapter 029 — The Name Astaroth. Continue at the registry corridor; reveal only the planned information and preserve the limits on Amaya's search.
