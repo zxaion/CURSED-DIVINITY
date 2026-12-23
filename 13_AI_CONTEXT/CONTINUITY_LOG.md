@@ -1246,3 +1246,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. No written medical clearance, diagnosis, recovery event or supernatural ability is introduced. Injury continuity, approved outfit, Soren's escort scope and access suspension remain unchanged.
 - Chapter 038's orientation slot still requires rescheduling. Amaya remains missing/off-page; Chapter 043 must deliver her first verifiable, non-location-specific independent consequence without revealing her location, message recipient, captor or escape route.
 - Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. The processes remain separate. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+
+## Production cadence update — 2026-12-24
+- By publisher direction, chapter development proceeds in consecutive two-chapter batches beginning with Chapters 042–043.
+- This is a workflow/delivery change only. Every chapter remains an independent narrative unit with 45–70 narrative panels, complete production detail, continuity locks and a clear handoff.
+- The pair must be reviewed together for causal and temporal continuity; no cliffhanger, character-state change or unresolved thread may be silently skipped between the two scripts.
+- Chapter 043's required Amaya beat remains a verifiable, non-location-specific consequence of her independent decision; preserve the existing disclosure restrictions.
