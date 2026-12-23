@@ -1219,3 +1219,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya remains missing/off-page. The existing Amaya search, Chapter 030 provenance-comparison request and Chapter 031 narrow information request remain separate and pending.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
 - Chapter 034 begins formal evaluation; Chapter 033 does not perform the full physical, mental-focus or Eidolon-response tests.
+
+
+## 2026-12-24 — Chapter 039 — The Silent Observer
+- Created the 52-panel English-master production script `09_EPISODES/chapter_039_the_silent_observer.md`.
+- Kael Veyron makes his first on-page appearance in Saga I. His behavior establishes independent route/evidence observation, guarded speech, and a conditional truce with Akira; his canon history and Forced Soul Covenant remain concealed.
+- Kael notices an unidentified faint trace pattern on a sealed document case and changes his route. No connection to a known faction, artifact, relay, or Covenant is established.
+- Akira remains supervised observer-only and Stage 0; he does not cross the restricted boundary. Soren's access suspension remains active. Amaya remains off-page; three information processes remain separate; the pendant remains passive.
+- The older character-register note placing Kael's debut in Saga III or later is superseded; current Saga I outline and Chapter 039 script establish his first on-page appearance here.
+- Chapter 040's paired physical drill must be adapted to the written-medical-clearance restriction; Akira cannot physically participate until clearance is documented.
