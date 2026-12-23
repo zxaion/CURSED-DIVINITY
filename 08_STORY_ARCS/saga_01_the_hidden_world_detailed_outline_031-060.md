@@ -652,6 +652,7 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 - She is not reduced to a rival who exists only to lose to Akira.
 
 ### Lucien Valcrest
+- First on-page appearance is Chapter 042 — The Arcane Prodigy, reconciled from the older Saga II-only debut window. His longer academy/intellectual-rival arc continues into Saga II, Chapters 061–100.
 - Introduced through an Arcana demonstration in Chapter 042.
 - His skill is genuine; his weakness is perfectionism and defensiveness.
 - The calibration failure challenges his certainty without humiliating or defeating him.
