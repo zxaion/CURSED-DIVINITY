@@ -954,3 +954,15 @@ Last updated: 2026-12-23
 - [x] Kept Akira Stage 0 and injured; Amaya's location and condition remain unknown; the Moonveil Pendant remains passive and in Akira's custody, packed with its cloth in Panel 48.
 - [ ] Chapter 021 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 022 — The Unknown Symbol after inspecting its current script and preserving Chapter 021's incomplete evidence-match cliffhanger.
+
+## 2026-12-24 — Chapter 022 detailed visual execution revision
+
+- [x] Expanded `09_EPISODES/chapter_022_the_unknown_symbol.md` with a panel-specific visual execution pass for all 50 original panels.
+- [x] Preserved the existing story sequence, dialogue, SFX, image prompts, evidence trail, and final unidentified-person cliffhanger.
+- [x] Applied the latest owner-approved Akira outfit consistently; preserved his existing injury and Stage 0 status.
+- [x] Kept Amaya missing and the Moonveil Pendant wrapped, passive, and in Akira's bag throughout the chapter.
+- [x] Applied the Hollow Wraith's dossier silhouette/mask anchors only as a partial distant visual reference; no name, species, chest-core reveal, origin, or power explanation is given in Chapter 022.
+- [x] Kept the two figures and the person who catches Akira unidentified; Soren Vale and the Eclipse Order remain reserved for Chapter 023.
+- [x] Added global production locks and a panel acceptance checklist covering evidence continuity, location geography, anatomy, lineart/color matching, and separate lettering/QC gates.
+- [ ] Chapter 022 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next visual production revision: Chapter 023 — The First Hunter.
