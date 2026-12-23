@@ -750,3 +750,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 030 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
 - [ ] Next production script: Chapter 031 — Block II opening. Continue from the established underground concourse; do not assume the provenance request has been approved or reveal an Astaroth location.
+
+
+## 2026-12-24 — Chapter 031 — The Eclipse Order
+- [x] Created `09_EPISODES/chapter_031_the_eclipse_order.md` as a new 50-panel English-master production script, opening Block II.
+- [x] Introduced the Eclipse Order through functional institutional spaces and its public-facing mission, while preserving role-based restrictions and imperfect institutional priorities.
+- [x] Completed Akira's preliminary identity verification, non-invasive medical check and qualified incident statement; unknowns remain unknown.
+- [x] Registered a narrow Amaya-information request for review only. The existing Amaya search and Chapter 030 provenance comparison remain separate and pending.
+- [x] Preserved Akira's injury, latest outfit, Stage 0 status, provisional guest status and passive pendant custody.
+- [ ] Generate Chapter 031 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
+- [ ] Next production script: Chapter 032 — Six Paths. Use six distinct controlled demonstrations; explain introductory differences without turning the sequence into an exhaustive lecture or assigning Akira a path.
