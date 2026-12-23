@@ -1,4 +1,6 @@
 # CHAPTER 012 — A NORMAL LIE
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -38,7 +40,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 
 ## 3. Visual direction
 
-**Akira:** approved face and layered black hair, deep-black eyes, Standard Casual outfit. Keep one arm/shoulder guarded where appropriate; movement should be subtly limited. Avoid portraying him as helpless or suddenly recovered.
+**Akira:** approved face and layered black hair, deep-black eyes, revised canonical daily outfit. Keep one arm/shoulder guarded where appropriate; movement should be subtly limited. Avoid portraying him as helpless or suddenly recovered.
 
 **Amaya:** preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Her composure should gradually fracture during the parents question, then return as she prepares quietly.
 
@@ -64,7 +66,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 - **Visual:** Akira sits at the table. His injured side is held slightly stiffly as he reaches for a glass.
 - **Dialogue:** —
 - **SFX:** Glass placed down
-- **Image prompt:** Akira seated at apartment table, subtle guarded posture from recent injury, approved black hair and casual outfit, restrained anime manhwa style.
+- **Image prompt:** Akira seated at apartment table, subtle guarded posture from recent injury, approved black hair and revised canonical daily outfit, restrained anime manhwa style.
 
 ### PANEL 03
 - **Camera:** Close-up.
@@ -610,7 +612,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 - **Lettering and render control:** Keep the original dialogue/SFX only; reserve clean negative space near the active speaker, maintain vertical mobile readability, and render the panel as clean anime-stylized illustration with intentional linework and painterly environment. Do not bake text into generated art.
 
 ## Global execution locks
-- **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and established Standard Casual outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and her established outfit. Do not redesign either character.
+- **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and established revised canonical daily outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and her established outfit. Do not redesign either character.
 - **Injury:** Akira's Chapter 011 injury persists as guarded movement and sensible limitations. No diagnosis, recovery interval, visible graphic wound, sudden recovery, or new injury.
 - **Props:** Phone, notebook, pencil, glass, cabinet, table, chair, plain emergency bag, folded envelope and water bottle remain ordinary. The Moonveil Pendant is not shown, touched, activated or moved in this chapter.
 - **Knowledge / mystery:** Amaya's family-watched admission is testimony, not proof of watcher identity, faction or motive. Parents' deaths remain unexplained. The encrypted sender, authentication, target, organization and extraction method remain unknown.
