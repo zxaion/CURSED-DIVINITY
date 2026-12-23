@@ -37,6 +37,7 @@
 | C-19 | Chapter 025 secure assessment and NULL SIGNATURE warning | Immediately after Chapter 024 | Exact date/time OPEN |
 | C-20 | Chapter 026 provisional Eclipse Order cooperation agreement | Immediately after Chapter 025 | Exact date/time OPEN |
 | C-21 | Chapter 027 concealed entrance route and first arrival at underground concourse | After Chapter 026 | Exact date/time, elapsed time, and route duration OPEN |
+| C-22 | Chapter 028 first survey of underground civic district; Akira requests access to records | Immediately after Chapter 027 | Exact date, elapsed time and duration in district remain OPEN |
 
 ## 3. Parallel-thread control
 ### Akira thread
@@ -79,5 +80,3 @@
 - What recovery time and residual impairment follow the Chapter 085 injury and SOLARIUS awakening?
 
 Do not resolve these questions by assumption. Update this ledger only when a script, approved scene sequence, or explicit canon decision establishes the answer.
-
-| C-22 | Chapter 028 first survey of underground civic district; Akira requests access to records | Immediately after Chapter 027 | Exact date, elapsed time and duration in district remain OPEN |
