@@ -19,6 +19,14 @@ The chapter's emotional question is not “What power does Akira have?” but �
 
 ## 2. Continuity locks
 
+### Injury continuity lock — Phase 13 implementation
+- The primary persistent injury originates in Chapter 011. Chapter 024 aggravates the same shoulder/adjacent-side discomfort; do not portray it as a separate new injury.
+- Akira can perform ordinary movement carefully, but reaching, twisting, lifting, bracing and sudden exertion remain uncomfortable or limited. Show guarded movement and reduced range rather than graphic injury detail.
+- No confirmed fracture, dislocation, internal injury, neurological issue, precise diagnosis, treatment course or recovery date exists. Do not invent one.
+- Keep the same injured side consistent. Where earlier visual evidence does not establish left/right clearly, use neutral injured-side framing rather than guessing or reversing it.
+- A medical check may record observed limitations only. Improvement must be gradual and demonstrated; no instant recovery.
+
+
 ### Akira
 - Akira remains **Stage 0** throughout. No conscious ability, power activation, NULL SIGHT, NULL TRACE, NULL DOMAIN, GENESIS NULL, Eidolon path, Origin transformation, aura, enhanced reflex, or combat feat.
 - His Chapter 011 injury persists; Chapter 024's impact has worsened shoulder/side discomfort. He moves carefully, cannot hold a strained posture for long, and is not declared recovered.
