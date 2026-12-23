@@ -750,3 +750,10 @@ Before each chapter is promoted from outline to script, add:
 - Chapter 043 preserves the calibration conflict but grounds the failure in a shifted/worn external reference marker. Lucien's core formula remains sound; the apparatus is shut down safely.
 - Chapter 043 also executes Amaya's first verifiable, non-location-specific independent consequence: her refusal to confirm a duplicated seal reference causes a transfer instruction to be held pending reconciliation. Her location and the packet's destination/contents remain concealed.
 - The two scripts supersede the earlier generic production notes where those notes imply Akira can physically attempt Arcana or where the original debut timing placed Lucien only in Saga II.
+
+## Chapter 044–045 production reconciliation — 2026-12-24
+- Miko's first on-page appearance is Chapter 044, superseding the older Saga II/III planned debut window. Its exact species and age remain unknown.
+- Chapter 044 adapts the ration incident into a supervised supply-account issue and a modest consultation bargain. Miko recognizes only an incomplete angular symbol.
+- Chapter 045 preserves the wrong-aisle beat while keeping Akira outside the restricted archive boundary. Only a damaged public index copy is consulted under attendant supervision.
+- The surviving mark identifies only an old category associated with curse contamination; it does not establish a case, person, culprit, victim, location, faction or mechanism.
+- The scripts preserve Miko's incomplete/biased knowledge and Akira's current observer-only restrictions.
