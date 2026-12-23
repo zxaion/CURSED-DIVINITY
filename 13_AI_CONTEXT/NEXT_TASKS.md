@@ -673,4 +673,21 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Kept the final instrument reading as an unexplained preliminary contradiction: outer trace at zero, deeper trace beyond scale. No diagnosis or source attribution.
 - [ ] Generate Chapter 024 lineart first, then composition-matched full-color artwork.
 - [ ] Complete separate lettering, visual QC, and publisher approval for Chapter 024.
-- [ ] Next task: Chapter 025 — The Unclassified Boy. Existing outline beats specify a secure assessment room, failed basic Eidolon test, momentary field absence, controlled sample disruption, brief headache/time loss, classification disagreement, and final warning “UNREGISTERED ANOMALY — NULL SIGNATURE.” Do not grant Akira a usable power. The Chapter 025 episode script file was not present in the episode directory at the time of this update.
+- [x] Create Chapter 025 — The Unclassified Boy as a complete 50-panel English-master production script with panel-specific visual execution, using the documented outline and preserving the Chapter 024 diagnostic handoff.
+- [x] Keep Akira Stage 0; make the field absence and sample disruption instrument-mediated, brief, and causally unresolved. Preserve injury, Amaya's missing status, and passive pendant custody.
+- [x] End with the exact sealed warning “UNREGISTERED ANOMALY — NULL SIGNATURE”; keep all competing interpretations unresolved.
+- [ ] Generate Chapter 025 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next production script: Chapter 026 — A Deal with Hunters. Build directly from the unresolved assessment, Soren's limited procedural advocacy, and Akira's demand for information/search access concerning Amaya; do not jump to unconditional trust or reveal Amaya's location.
+
+## 2026-12-24 — Chapter 025 — The Unclassified Boy
+
+- [x] Authored `09_EPISODES/chapter_025_the_unclassified_boy.md` as a new 50-panel English-master script from the approved Chapter 025 outline; no pre-existing episode script was available to revise.
+- [x] Connected Chapter 024's contradictory wrist-instrument result directly to the secure assessment suite and Chapter 025's opening.
+- [x] Added panel-specific camera, composition, blocking, acting, room geography, sample containment, lighting, lettering-space, anatomy, and image-generation controls.
+- [x] Preserved Akira's injury, latest approved outfit, Stage 0 status, Amaya's missing status, and passive Moonveil Pendant custody.
+- [x] Kept the basic Eidolon path test negative, the momentary field absence limited to instrument readings, and the controlled sample disruption causally unresolved.
+- [x] Kept Akira's headache/time gap brief and subjective; competing interpretations remain hypotheses, not diagnosis.
+- [x] Preserved Soren's limited argument against detention without evidence and Akira's question about finding Amaya. The Order makes no rescue guarantee.
+- [x] Added Chapter 026 handoff: conditional protection/information negotiation must grow from this assessment and remain centered on Akira's search for Amaya.
+- [ ] Generate Chapter 025 artwork, complete lettering, visual QC, and publisher approval as separate gates.
