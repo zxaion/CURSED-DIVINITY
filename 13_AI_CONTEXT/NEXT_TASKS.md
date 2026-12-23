@@ -773,3 +773,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 032 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
 - [ ] Next production script: Chapter 033 — The Awakened. Show candidate daily life and social pressure through a small supervised group; do not introduce the entire supporting cast at once.
+
+
+## 2026-12-24 — Chapter 033 — The Awakened
+- [x] Created `09_EPISODES/chapter_033_the_awakened.md` as a new 50-panel English-master production script.
+- [x] Introduced a small supervised candidate group through basic control and safety procedures; four principal candidates remain unnamed.
+- [x] Kept social pressure verbal and contained; Akira responds with dry humor and does not escalate.
+- [x] Stopped a minor Arcana instability through the instructor's safety control before injury or damage.
+- [x] Established that awakened status does not equal field readiness; discussed equipment, repair and field compensation without invented rates or guarantees.
+- [x] Preserved Akira's Stage 0, injury, latest outfit, unclassified status and lack of reliable ability; preserved Amaya's missing status, three pending requests and passive pendant custody.
+- [ ] Generate Chapter 033 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
+- [ ] Next production script: Chapter 034 — The Evaluation. Establish baseline movement/medical checks, a focus test and a controlled Eidolon-response test; keep any irregular reading brief and inconclusive.
