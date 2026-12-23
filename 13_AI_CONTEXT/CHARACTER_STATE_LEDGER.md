@@ -105,3 +105,13 @@
 - **Miko:** Remains at supervised base/visitor area; not a combat asset and not part of field deployment.
 - **Team leader:** Remains unnamed, retains command and tactical authority; no new identity assigned.
 - **Evidence / requests / artifact:** Missing surveillance records remain an unexplained data gap, not proof of sabotage. District readings cluster along a service route; recent activity is observed but culprit unknown. Maintenance door is ajar from inside; no entity revealed yet. Three Akira-side requests remain separate and unchanged; Amaya's transfer HOLD remains unknown to Akira; pendant remains wrapped/passive in Akira's custody.
+
+## Chapter 050–051 state update — 2026-12-24
+- **Akira Kurogane:** Remains provisional supervised observer/evidence recorder under Soren's direct escort, behind the marked line. In Chapter 051 he makes an unauthorized tactical call based on an unverified cycle inference; acknowledges responsibility and records the error. No physical participation, combat, power, path, NULL SIGHT, medical clearance, or status expansion.
+- **Reina Ashford:** Holds the front line in Chapter 050. In Chapter 051 she reacts to Akira's unauthorized call, blocks the altered approach, and is displaced from her mark; no grave injury or new technique is established.
+- **Lucien Valcrest:** Deploys a limited Arcana barrier with a deliberate retreat gap in Chapter 050. In Chapter 051 one anchor point is lost after the formation shifts; he collapses the unstable plane in a controlled manner.
+- **Seraphine Noctis:** Distinguishes observed signature behavior from source identity. Reports evidence consistent with a fixed curse anchor, without locating or identifying it.
+- **Soren Vale:** Maintains direct escort and observer-boundary enforcement; restricted-registry access suspension remains active.
+- **Unnamed team leader:** Retains all command and tactical authority. No identity assigned.
+- **Amaya Kurogane:** Remains missing/off-page; Chapter 043 transfer HOLD remains unknown to Akira and unrelated to the field event.
+- **Kael Veyron / Miko:** No state change; Kael's conditional truce and unidentified trace remain unconnected; Miko remains at supervised base/visitor area.
