@@ -27,14 +27,8 @@ The supplied full-body turnaround and facial-expression sheet are the primary vi
 - Silhouette: narrow-to-medium waist, proportionate shoulders, long legs; clothes hang loosely without hiding the overall athletic frame.
 - Maintain identical head-to-body ratio, limb length, shoulder width, and facial identity in all reference views.
 
-### Everyday outfit — visual direction approved
-- Minimal black zip hoodie or simple black hooded jacket, relaxed fit.
-- Plain white T-shirt underneath.
-- Loose black cargo trousers with restrained side pockets and functional straps.
-- Black-and-white low-top sneakers.
-- Minimal accessories; no excessive chains, logos, armor, or decorative hardware.
-- Palette: black, charcoal, white, and muted grey.
-- Keep the outfit clean and practical. It should look like ordinary modern streetwear, not a fantasy costume.
+### Everyday outfit — current visual direction
+The default daily outfit is now governed by `04_CHARACTERS/akira_daily_outfit.md`. It is a predominantly black zip-front hooded jacket with a subtle light horizontal stripe on the upper back only, plain white T-shirt, black cargo jogger trousers with blue hanging straps and side cargo pockets, and black-white-blue high-top sneakers. This supersedes the earlier generic hoodie / low-top sneaker description and the previous broad color-blocked Standard Casual design.
 
 ## 3. Outfit modes
 
@@ -209,23 +203,22 @@ Never unlock a new stage simply because the plot needs Akira to win. Each new ab
 - His rise to overwhelming strength must feel costly, gradual, and earned.
 
 
-## 3A. Everyday outfit decision — 2026-12-18
-**Owner-approved default everyday outfit:** the newly supplied three-view design sheet (front, side, back). This replaces the earlier plain black hoodie + white T-shirt + cargo pants as the default design.
+## 3A. Everyday outfit decision — revised 2026-12-24
+**Owner-approved default everyday outfit:** the newly supplied Akira turnaround / expression sheet. The exact clothing construction is documented in `04_CHARACTERS/akira_daily_outfit.md`. This revision supersedes the previous Standard Casual default: the hoodie front is predominantly black, the single subtle light stripe is on the upper back only, and the blue accents are concentrated on the cargo straps and high-top sneakers.
 
 ### Official default outfit
-- Black casual hooded jacket with white panels/stripes and restrained electric-blue accents.
-- White inner T-shirt.
-- Black relaxed-fit jogger/cargo trousers with practical side pockets.
-- Blue hanging strap detail at the trouser waist/side.
-- Black, white, and blue high-top sneakers.
-- Small blue geometric patch on the upper sleeve.
-- Overall silhouette remains practical, youthful, minimal, and recognizably modern.
-- Preserve the jacket's front/side/back construction and color blocking consistently.
+- Plain black zip-front hooded jacket with a simple hood and ribbed cuffs/hem; predominantly black front.
+- One narrow light-grey/white horizontal stripe across the upper back only.
+- Plain white crew-neck T-shirt.
+- Loose black cargo jogger trousers with side cargo pockets and narrow blue hanging straps.
+- Black-white-blue high-top sneakers.
+- No blue sleeve patch, broad white front/sleeve panels, large logos, or additional accessories.
+- Preserve the revised jacket, trouser, strap, and sneaker construction consistently across front, side, and back views.
 
-### Approved everyday outfit set — 2026-12-18
-The owner has approved all five looks on the latest turnaround sheet as Akira's **main everyday outfit set**. The five designs are canonical wardrobe options, not merely unapproved concepts.
+### Approved everyday outfit set — 2026-12-18, revised default 2026-12-24
+The owner-approved five-look wardrobe remains canonical. The 2026-12-24 reference revises the **Standard Casual** design only; the other four looks remain separate alternatives.
 
-1. **Standard Casual — primary/default:** black hooded jacket with white color blocking and blue accents, white T-shirt, black cargo/jogger trousers with blue hanging strap, and black-white-blue high-top sneakers. This is the default look unless a scene specifies another outfit.
+1. **Standard Casual — current primary/default:** plain black zip-front hooded jacket with the subtle upper-back stripe, white T-shirt, black cargo jogger trousers with blue hanging straps, and black-white-blue high-top sneakers. This is the default look unless a scene specifies another outfit.
 2. **Minimal Hoodie:** plain black oversized hoodie, white undershirt, black cargo trousers, understated dark sneakers.
 3. **Urban Techwear:** long black lightweight coat over a dark simple top, black utility trousers, restrained blue detailing.
 4. **Academy Smart Casual:** black jacket or blazer, white shirt, narrow dark tie, black trousers, simple black shoes. Use for school, formal academy, or institution-related scenes.
