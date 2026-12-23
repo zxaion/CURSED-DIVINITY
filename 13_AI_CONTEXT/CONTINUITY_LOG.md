@@ -1041,3 +1041,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Canonical clothing: solid-black zip-front hooded jacket with one narrow light stripe on upper back only; white crew-neck T-shirt; black cargo joggers with blue hanging straps and side cargo pockets; black-white-blue high-top sneakers.
 - Preserve Akira's face, layered black hair, deep-black eyes, body proportions, panel action, camera, expressions, props, setting and chronology.
 - Artwork files already rendered are not automatically modified; they require manual or generated visual replacement.
+
+
+## 2026-12-24 — Chapter 021 detailed production revision
+- Expanded `09_EPISODES/chapter_021_no_way_back.md` with 50 panel-specific visual execution entries, preserving the original story panels, dialogue, SFX, image prompts, and sequence.
+- Applied the latest owner-approved Akira outfit lock to every panel: predominantly solid-black zip-front hooded jacket with one narrow light stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. No broad white jacket panels, blue sleeve patch, or low-top shoes.
+- Added panel-specific camera/composition, blocking, facial acting, injury-aware movement, urban location staging, phone/network interface restrictions, evidence handling, lighting, lettering-space, anatomy, and image-generation constraints.
+- Akira remains Stage 0 and injured. He traces the first threat only to an ordinary disposable relay/shared public network; no sender identity, address, or actionable endpoint is established.
+- The witness's blurred recollection remains unexplained. The second anonymous message remains distinct in the script; it is not confirmed to come from the Chapter 020 sender.
+- Akira's near-confrontation with an innocent passerby remains verbal only; he recognizes his error, apologizes, and disengages without physical contact.
+- Akira compares his earlier rough Envoy-insignia sketch with the surviving incident record. Only an incomplete curved line and broken cross-stroke match; this is ordinary observation, not pendant activity or faction identification.
+- Amaya remains missing; her location and condition are not shown. Moonveil Pendant remains passive and in Akira's custody; it is packed with its cloth in Panel 48. No custody transfer occurs.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
