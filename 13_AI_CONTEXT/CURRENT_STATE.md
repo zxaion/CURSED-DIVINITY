@@ -992,3 +992,17 @@ Last updated: 2026-12-23
 - [x] Added global production locks and a 50-panel acceptance checklist.
 - [ ] Chapter 024 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next visual/script production task: Chapter 025 — The Unclassified Boy. The repository currently records its outline beats in NEXT_TASKS; no Chapter 025 episode script file was found during this revision.
+
+
+## 2026-12-24 — Chapter 025 production script created
+
+- [x] Created `09_EPISODES/chapter_025_the_unclassified_boy.md` as a new 50-panel English-master script from the documented outline; this was not a revision of an existing episode file.
+- [x] Continued directly from Chapter 024's contradictory instrument reading into the Eclipse Order's secure assessment suite.
+- [x] Added 50 panel-specific visual execution notes and a production acceptance checklist.
+- [x] Preserved Akira's injury, current owner-approved outfit, black layered hair, deep-black eyes, and Stage 0 status. No usable power or ability is granted.
+- [x] Kept Amaya missing and the Moonveil Pendant wrapped, passive, and concealed in Akira's bag.
+- [x] Kept the absent-field reading and controlled sample disruption brief, localized, and causally unresolved; headache/time loss remains subjective and brief.
+- [x] Kept researcher interpretations provisional, Soren's advocacy procedural, and the Order's ability to find Amaya unpromised.
+- [x] Final classification display reads exactly `UNREGISTERED ANOMALY — NULL SIGNATURE`; no diagnosis or full NULL GENESIS explanation is revealed.
+- [ ] Chapter 025 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next script: Chapter 026 — A Deal with Hunters. Continue from the assessment dispute and Akira's request for an Amaya search; make any alliance conditional and negotiated.
