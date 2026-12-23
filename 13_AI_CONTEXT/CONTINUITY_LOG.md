@@ -1158,3 +1158,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya remains missing and off-page. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody; it does not react to the district.
 - No named new faction, wanted notice, Astaroth identification, registry result, new creature, fight, breach or training sequence is introduced.
 - Chapter 029 begins at the administrative/registry corridor. Any record must be distinguished from interpretation and unverified claims.
+
+## 2026-12-24 — Chapter 029 continuity lock
+- Chapter 029 continues directly from Chapter 028 at the Eclipse Order administrative registry; exact date and elapsed time remain OPEN.
+- A restricted command attribution identifies **Astaroth** as the authority behind Amaya's extraction operation. A separate intercepted instruction uses the same designation and corroborates the attribution.
+- These records establish command responsibility at the level presented in the approved extract; they do not establish that Astaroth was physically present at the abduction site.
+- The Order's current classification calls Astaroth a **cursed fallen seraph**. Akira does not learn his appearance, exact location, former office, complete history, curse mechanics, Stone objective, full operational chain or Black Seraphim hierarchy.
+- One partially redacted operational mark remains too incomplete to identify. No clear Black Seraphim insignia is revealed.
+- The record returns `LOCATION UNVERIFIED`; no coordinates, route, destination or rescue lead is provided.
+- Redactions are not declared proof of conspiracy. Their individual causes remain unknown.
+- Akira remains injured and Stage 0; the latest approved outfit remains mandatory. Amaya remains missing and off-page. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+- The Chapter 028 Amaya search request remains submitted without a verified result. Akira requests further verified records; Chapter 030 begins the practical first step of tracing Astaroth without inventing a location.
