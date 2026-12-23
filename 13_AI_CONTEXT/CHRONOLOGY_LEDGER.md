@@ -89,3 +89,9 @@
 - What recovery time and residual impairment follow the Chapter 085 injury and SOLARIUS awakening?
 
 Do not resolve these questions by assumption. Update this ledger only when a script, approved scene sequence, or explicit canon decision establishes the answer.
+
+## Chapter 042–043 chronology checkpoint — 2026-12-24
+- **C-28:** Chapter 042 — Lucien Valcrest's first on-page appearance and controlled Arcana demonstration. Relative placement follows Chapter 041; exact day/time and elapsed duration remain OPEN.
+- **C-29:** Chapter 043 — supervised low-risk calibration review; external marker shift and safe shutdown. Relative placement follows Chapter 042; exact day/time and elapsed duration remain OPEN.
+- **Amaya parallel thread:** Chapter 043 shows a separate administrative event in which Amaya's refusal to confirm a duplicated seal reference places a transfer instruction on HOLD. Its synchronization against Akira's Chapter 043 training scene is not fixed; exact location, elapsed time and destination remain OPEN.
+- Do not infer that the transfer docket, sealed case observed by Kael, Moonveil Pendant, or any Akira-side request are connected. No such connection is established.
