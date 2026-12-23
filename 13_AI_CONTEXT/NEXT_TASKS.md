@@ -874,3 +874,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Chapter 040: adapt Reina's introduction to the active medical-clearance restriction. She may demonstrate controlled Aura and martial footwork; Akira remains behind the observation boundary and does not participate in physical drills, sparring or stance tests.
 - [ ] Within Chapters 039–043, introduce one separate, verifiable, non-location-specific consequence of Amaya's independent decision. Do not connect Amaya to the Chapter 039 case trace without evidence.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+## Chapter 040 completion — 2026-12-24
+- [x] Chapter 040 — The Crimson Fist: 50-panel English-master production script created at `09_EPISODES/chapter_040_the_crimson_fist.md`.
+- [x] Reina introduced through disciplined Aura demonstration and a values-based conflict; Akira remains observation-only under existing restriction.
+- [ ] Chapter 041 — A Bad First Impression: adapt the planned team exercise around Akira's continuing no-physical-participation restriction; build conflict through communication and assigned observation, not unauthorized exertion.
+- [ ] Execute Amaya's first independent, verifiable, non-location-specific consequence by Chapter 043.
+- [ ] Continue preserving the three separate request processes, Soren's access suspension, Kael's independent thread, and passive pendant custody.
