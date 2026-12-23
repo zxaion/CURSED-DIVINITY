@@ -1,4 +1,6 @@
 # CHAPTER 001 — AN ORDINARY DAY
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use the former broad white jacket panels, blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
 ## Complete Vertical WEBTOON Production Script — Detailed Panel Blueprint
 
 **Project:** SEVEN SAGA  
@@ -28,8 +30,8 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - Deep-black eyes. Preserve visible iris structure and small highlights so expressions remain readable; do not turn the eyes into featureless black voids.
 - Refined youthful face, defined but not exaggerated jawline, straight nose, balanced cheekbones. Tall, lean-athletic, long-limbed silhouette; do not make him bulky or childlike.
 - Baseline expression: relaxed, observant, slightly tired, subtly sarcastic. He is not emotionless; use small changes in eyelids, brows, mouth corners, and gaze.
-- Chapter 001 wardrobe: approved Standard Casual — black-white-blue hooded jacket, plain white T-shirt, dark trousers, blue accent/strap, black-white-blue sneakers. Keep the exact same outfit during the morning exit, street sequence, daytime routine, and evening return. The jacket may be removed only if the panel explicitly shows it being removed; this script does not require that.
-- Bedroom wake-up sequence may show him in a plain sleep shirt only while under the blanket / before dressing. Once he enters the kitchen dressed, retain the Standard Casual outfit for the rest of the chapter.
+- Chapter 001 wardrobe: approved revised canonical daily outfit — predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white T-shirt, dark trousers, blue accent/strap, black-white-blue high-top sneakers. Keep the exact same outfit during the morning exit, street sequence, daytime routine, and evening return. The jacket may be removed only if the panel explicitly shows it being removed; this script does not require that.
+- Bedroom wake-up sequence may show him in a plain sleep shirt only while under the blanket / before dressing. Once he enters the kitchen dressed, retain the revised canonical daily outfit for the rest of the chapter.
 - No weapon, armor, combat stance, aura, transformation, supernatural ability, or implied combat skill.
 
 ### Amaya Kurogane — identity lock
@@ -119,12 +121,12 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Camera:** Eye-level view from the bedroom doorway, lens feel equivalent to a natural 35mm illustration perspective. Camera faces the bed at a slight diagonal.
 - **Composition:** Bed occupies center-left. Bedside table and smartphone sit on the near side of the bed. Window and curtains are in the background on the same wall established for this room. Leave negative space above the bed for later lettering if needed.
 - **Akira pose:** He lies diagonally across the bed, head on pillow near the headboard, one knee slightly bent beneath the blanket. One arm rests outside the blanket. His face is turned partly toward the bedside table but eyes remain shut.
-- **Clothing / hair:** Plain dark sleep T-shirt, no jacket. Messy deep-black hair flattened slightly on one side from sleep; keep the same face and hair color.
+- **Clothing / hair:** plain white crew-neck T-shirt under the canonical black hooded jacket, no jacket. Messy deep-black hair flattened slightly on one side from sleep; keep the same face and hair color.
 - **Expression:** Fully asleep; relaxed brows, closed mouth, no smile.
 - **Props:** Smartphone on bedside table vibrates with a simple alarm glow; one pen lies beside it. No readable phone text.
 - **Lighting:** Cool, low morning light through curtains; room still mostly dim.
 - **Text / SFX:** SFX: “BEEP. BEEP. BEEP.” Add separately.
-- **Image prompt:** Premium anime-stylized WEBTOON interior, modest slightly untidy bedroom viewed from doorway at eye level, Akira Kurogane matching the approved reference asleep diagonally across a simple bed in a plain dark sleep T-shirt, one knee slightly bent under a rumpled blanket, one arm resting outside it, smartphone vibrating on bedside table beside a pen, cool dim early-morning window light, consistent natural anatomy, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON interior, modest slightly untidy bedroom viewed from doorway at eye level, Akira Kurogane matching the approved reference asleep diagonally across a simple bed in a plain white crew-neck T-shirt under the canonical black hooded jacket, one knee slightly bent under a rumpled blanket, one arm resting outside it, smartphone vibrating on bedside table beside a pen, cool dim early-morning window light, consistent natural anatomy, no text.
 
 ### PANEL 04 — The missed reach
 - **Panel shape / crop:** Tight close-up, approximately 4:3.
@@ -132,10 +134,10 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Composition:** Akira's right hand enters from the lower-left edge, palm down and fingers loosely spread. Smartphone is at upper-right, just beyond his fingertips. Pen is near the table edge, beginning to roll.
 - **Action:** His hand reaches without looking, misses the phone by a small visible gap, and brushes the pen. The pen tips off the table. This is a single readable instant, not a motion collage.
 - **Anatomy:** Show one complete right hand with five distinct fingers and correctly placed thumb; relaxed sleepy reach, natural wrist line. Do not crop the thumb awkwardly.
-- **Character visibility:** Only forearm and a small edge of dark sleep-shirt sleeve; no face.
+- **Character visibility:** Only forearm and a small edge of black hooded jacket sleeve; no face.
 - **Lighting:** Cool window fill with soft bedside shadow.
 - **Text / SFX:** Akira: “...Three more minutes.” SFX: “TIK—CLATTER.”
-- **Image prompt:** Premium anime-stylized WEBTOON close-up from low bedside-table level, Akira's right hand sleepily reaching from lower left toward a smartphone at upper right but missing it by a small gap, fingertips brushing a pen that tips off the table, full natural five-finger hand anatomy and visible thumb, dark sleep-shirt sleeve, soft cool morning shadows, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON close-up from low bedside-table level, Akira's right hand sleepily reaching from lower left toward a smartphone at upper right but missing it by a small gap, fingertips brushing a pen that tips off the table, full natural five-finger hand anatomy and visible thumb, black hooded jacket sleeve, soft cool morning shadows, no text.
 
 ### PANEL 05 — Alarm silenced
 - **Panel shape / crop:** Small insert panel, approximately 1:1.
@@ -247,12 +249,12 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Panel shape / crop:** Medium-wide interior panel, approximately 16:10.
 - **Camera:** Eye-level from the living/dining side looking into the compact kitchen.
 - **Composition:** Kitchen counter and breakfast preparation occupy background-left. Akira enters from the short corridor on the right. The ceiling light fixture is visible near upper center. Amaya stands near the counter.
-- **Akira pose:** Walking in with shoulders relaxed, one hand brushing the doorframe or hanging naturally. Now wearing the complete Standard Casual outfit: black-white-blue hooded jacket, white T-shirt, dark trousers, blue accent/strap, black-white-blue sneakers. Do not show a partial or alternate outfit.
+- **Akira pose:** Walking in with shoulders relaxed, one hand brushing the doorframe or hanging naturally. Now wearing the complete revised canonical daily outfit: predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), white T-shirt, dark trousers, blue accent/strap, black-white-blue high-top sneakers. Do not show a partial or alternate outfit.
 - **Amaya pose:** Standing side-on at the counter, preparing a simple breakfast; one hand near a plate, the other near a pan or serving dish.
 - **Expressions:** Akira neutral and still waking up; Amaya focused on breakfast.
 - **Lighting:** Morning sunlight mixed with warm kitchen practical light.
 - **SFX:** “TZZT.” Ceiling fixture flickers once.
-- **Image prompt:** Premium anime-stylized WEBTOON medium-wide view into a compact modest apartment kitchen, Akira Kurogane entering from short corridor wearing his fixed black-white-blue hooded jacket, plain white shirt, dark trousers and blue accent strap, Amaya Kurogane preparing simple breakfast at counter in black high-neck top and lavender cardigan with charcoal skirt, ordinary ceiling light fixture visible above, warm morning kitchen light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium-wide view into a compact modest apartment kitchen, Akira Kurogane entering from short corridor wearing his fixed predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white shirt, dark trousers and blue accent strap, Amaya Kurogane preparing simple breakfast at counter in black high-neck top and lavender cardigan with charcoal skirt, ordinary ceiling light fixture visible above, warm morning kitchen light, no text.
 
 ### PANEL 16 — Flicker
 - **Panel shape / crop:** Small insert, approximately 1:1.
@@ -271,7 +273,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Amaya pose:** She pauses breakfast preparation and looks toward him, shoulders slightly attentive.
 - **Expressions:** Akira focused, eyes tracking the fixture; Amaya mildly concerned but calm.
 - **Text:** Amaya: “Careful.”
-- **Image prompt:** Premium anime-stylized WEBTOON medium side-angle kitchen scene, Akira Kurogane in his unchanged Standard Casual outfit standing securely on a stable household chair to inspect the ordinary ceiling light, right hand raised toward fixture and left hand lightly steadying himself, focused eyes, Amaya Kurogane watching from counter with calm concern, clear chair-floor contact, correct hand anatomy, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium side-angle kitchen scene, Akira Kurogane in his unchanged revised canonical daily outfit standing securely on a stable household chair to inspect the ordinary ceiling light, right hand raised toward fixture and left hand lightly steadying himself, focused eyes, Amaya Kurogane watching from counter with calm concern, clear chair-floor contact, correct hand anatomy, no text.
 
 ### PANEL 18 — Fixed
 - **Panel shape / crop:** Tight insert, approximately 4:3.
@@ -280,7 +282,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Action:** He gently adjusts the cover and tests the wall switch; the light steadies. Do not depict electrical repair expertise or unsafe exposed wiring.
 - **Anatomy:** Five distinct fingers, thumb opposing the fixture edge, wrist aligned with forearm.
 - **Text / SFX:** Akira: “It was loose.” SFX: “CLICK.”
-- **Image prompt:** Premium anime-stylized WEBTOON tight insert of Akira Kurogane's right hand gently securing the outer cover of the same ordinary kitchen ceiling light fixture, black-white-blue jacket cuff visible, five distinct fingers and natural thumb placement, no exposed wiring or sparks, warm light becoming steady, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON tight insert of Akira Kurogane's right hand gently securing the outer cover of the same ordinary kitchen ceiling light fixture, predominantly solid-black hooded jacket (single narrow light stripe on upper back only) cuff visible, five distinct fingers and natural thumb placement, no exposed wiring or sparks, warm light becoming steady, no text.
 
 ## Sequence C — Breakfast and sibling bond (Panels 19–29)
 
@@ -293,7 +295,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Expressions:** Amaya's eyes say she is unconvinced; Akira maintains a neutral face.
 - **Lighting:** Warm morning amber with soft window fill.
 - **Text:** Amaya: “So you can finish a task.”
-- **Image prompt:** Premium anime-stylized WEBTOON wide-feeling two-shot at a small apartment breakfast table, Akira Kurogane seated left in fixed black-white-blue casual outfit with restrained satisfied expression, Amaya Kurogane seated right in lavender cardigan and charcoal skirt giving him an unimpressed but affectionate look, simple breakfast plates and cups, generic folded receipt on table, steady ceiling light in background, warm morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON wide-feeling two-shot at a small apartment breakfast table, Akira Kurogane seated left in fixed canonical black hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers with restrained satisfied expression, Amaya Kurogane seated right in lavender cardigan and charcoal skirt giving him an unimpressed but affectionate look, simple breakfast plates and cups, generic folded receipt on table, steady ceiling light in background, warm morning light, no text.
 
 ### PANEL 20 — Interesting work
 - **Panel shape / crop:** Face-and-plate close-up, approximately 5:4.
@@ -320,7 +322,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Pose:** He leans forward slightly, forearms near table edge, head tilted down.
 - **Expression:** Focused, analytical; brows draw together only slightly.
 - **Text:** Akira: “The price went up again.”
-- **Image prompt:** Premium anime-stylized WEBTOON over-the-shoulder view from behind Akira Kurogane's left shoulder, his black layered hair and black-white-blue jacket framing a generic unreadable household receipt on the breakfast table, partial profile showing focused deep-black eyes studying the paper, cup and plate nearby, warm natural light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON over-the-shoulder view from behind Akira Kurogane's left shoulder, his black layered hair and predominantly solid-black hooded jacket (single narrow light stripe on upper back only) framing a generic unreadable household receipt on the breakfast table, partial profile showing focused deep-black eyes studying the paper, cup and plate nearby, warm natural light, no text.
 
 ### PANEL 23 — Finger tap
 - **Panel shape / crop:** Narrow detail insert, approximately 5:4.
@@ -363,18 +365,18 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Camera:** From the living area toward the apartment entrance.
 - **Composition:** Akira stands near the entrance on the left, putting on or settling his shoulder bag. Amaya is farther back at the table, clearing dishes. The short corridor and door remain visible.
 - **Akira pose:** Left shoulder slightly raised under bag strap; right hand checks his phone; left hand adjusts the strap. Feet planted naturally, no walking yet.
-- **Outfit lock:** Complete Standard Casual outfit, unchanged. Bag is plain and practical, no logos.
+- **Outfit lock:** Complete revised canonical daily outfit, unchanged. Bag is plain and practical, no logos.
 - **Amaya pose:** She carries one plate toward the kitchen counter, not looking directly at him.
 - **Text:** Amaya: “Don't forget your keys.”
-- **Image prompt:** Premium anime-stylized WEBTOON medium side view of modest apartment entryway, Akira Kurogane in fixed black-white-blue Standard Casual outfit settling a plain shoulder bag and checking his phone, Amaya Kurogane in background carrying breakfast plate toward compact kitchen, short corridor and simple entrance door visible, natural morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium side view of modest apartment entryway, Akira Kurogane in canonical black hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers settling a plain shoulder bag and checking his phone, Amaya Kurogane in background carrying breakfast plate toward compact kitchen, short corridor and simple entrance door visible, natural morning light, no text.
 
 ### PANEL 28 — Already accounted for
 - **Panel shape / crop:** Tight hand insert, approximately 1:1.
 - **Camera:** Chest-height close-up focused on Akira's right hand and keyring.
-- **Composition:** Akira's right hand lifts a simple keyring in front of the black-white-blue jacket. Keys hang downward with believable weight. Keep the blue accent/strap visible as a continuity cue.
+- **Composition:** Akira's right hand lifts a simple keyring in front of the predominantly solid-black hooded jacket (single narrow light stripe on upper back only). Keys hang downward with believable weight. Keep the blue accent/strap visible as a continuity cue.
 - **Anatomy:** Five distinct fingers, thumb and index finger pinch the ring naturally; no fused metal shapes.
 - **Text / SFX:** Akira: “Already accounted for.” SFX: “JINGLE.”
-- **Image prompt:** Premium anime-stylized WEBTOON tight insert of Akira Kurogane's right hand holding up a simple metal keyring in front of his black-white-blue jacket, blue strap accent visible, keys hanging naturally under gravity, five distinct fingers with correct thumb placement, clean metal shapes, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON tight insert of Akira Kurogane's right hand holding up a simple metal keyring in front of his predominantly solid-black hooded jacket (single narrow light stripe on upper back only), blue strap accent visible, keys hanging naturally under gravity, five distinct fingers with correct thumb placement, clean metal shapes, no text.
 
 ### PANEL 29 — The familiar goodbye
 - **Panel shape / crop:** Medium two-shot, approximately 16:10.
@@ -383,7 +385,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Pose:** Akira's right foot has crossed the threshold; left foot remains inside. Amaya stands upright with relaxed shoulders.
 - **Expressions:** Amaya gives a small warm everyday smile. Akira answers with a tiny side smirk, not a broad grin.
 - **Text:** Amaya: “Have a good day.” Akira: “Try not to miss me.”
-- **Image prompt:** Premium anime-stylized WEBTOON medium two-shot from inside a modest apartment toward the open door, Akira Kurogane in unchanged black-white-blue outfit stepping into hallway with right foot beyond threshold and head turned back, restrained side smirk, Amaya Kurogane standing inside with one hand on door edge and small warm smile, consistent faces and silver-lavender hair, natural morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium two-shot from inside a modest apartment toward the open door, Akira Kurogane in unchanged canonical black hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers stepping into hallway with right foot beyond threshold and head turned back, restrained side smirk, Amaya Kurogane standing inside with one hand on door edge and small warm smile, consistent faces and silver-lavender hair, natural morning light, no text.
 
 ## Sequence D — The watcher and Akira's daytime routine (Panels 30–38)
 
@@ -393,9 +395,9 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Composition:** Apartment entrance on left background. Akira walks away from it toward the right side of frame. Ordinary commuters create depth but do not obscure his silhouette.
 - **Pose:** Natural walking stride, left foot forward, right arm swinging slightly, left hand near bag strap. No action pose.
 - **Expression:** Neutral, looking ahead.
-- **Outfit:** Standard Casual unchanged; bag strap rests on same shoulder as Panel 27.
+- **Outfit:** revised canonical daily outfit unchanged; bag strap rests on same shoulder as Panel 27.
 - **Text:** Narration: “The city kept moving.”
-- **Image prompt:** Premium anime-stylized WEBTOON street-level wide view of Akira Kurogane leaving the same modest apartment building and joining morning foot traffic, black-white-blue jacket and plain shoulder bag clearly identifiable, natural walking stride, ordinary commuters and contemporary urban storefronts with unreadable signs, clean daylight, painterly anime city background, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON street-level wide view of Akira Kurogane leaving the same modest apartment building and joining morning foot traffic, predominantly solid-black hooded jacket (single narrow light stripe on upper back only) and plain shoulder bag clearly identifiable, natural walking stride, ordinary commuters and contemporary urban storefronts with unreadable signs, clean daylight, painterly anime city background, no text.
 
 ### PANEL 31 — A still figure
 - **Panel shape / crop:** Long vertical observation panel, approximately 2:3.
@@ -439,16 +441,16 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Pose:** Head turns forward again; right shoulder leads into walking stride. One hand lightly adjusts the bag strap.
 - **Expression:** Small skeptical narrowing of eyes, then neutral. Do not give him fear or panic.
 - **Text:** Akira: “Probably nothing.”
-- **Image prompt:** Premium anime-stylized WEBTOON medium close-up of Akira Kurogane turning his head forward again and resuming his walk, one hand lightly adjusting his shoulder-bag strap, brief skeptical narrowing of deep-black eyes fading to neutral, black-white-blue outfit unchanged, softly painted city background, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium close-up of Akira Kurogane turning his head forward again and resuming his walk, one hand lightly adjusting his shoulder-bag strap, brief skeptical narrowing of deep-black eyes fading to neutral, canonical black hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers unchanged, softly painted city background, no text.
 
 ### PANEL 36 — Among commuters
 - **Panel shape / crop:** Tall vertical panel, approximately 2:3.
 - **Camera:** Slightly elevated rear view looking down the sidewalk.
-- **Composition:** Akira is central but not oversized, moving away into a small crowd. His black-white-blue jacket is the clearest identifying color block. Pedestrians move in both directions but maintain plausible spacing.
+- **Composition:** Akira is central but not oversized, moving away into a small crowd. His predominantly solid-black hooded jacket (single narrow light stripe on upper back only) is the clearest identifying color block. Pedestrians move in both directions but maintain plausible spacing.
 - **Pose:** Full-body rear walking view; natural alternating stride, bag on same shoulder, arms relaxed.
 - **Mood:** He blends back into ordinary life.
 - **Lighting:** Clear late-morning daylight, neutral urban palette.
-- **Image prompt:** Premium anime-stylized WEBTOON tall rear view of Akira Kurogane walking away along a busy ordinary sidewalk and blending among commuters, his black-white-blue jacket and shoulder bag identifiable at center, natural full-body walking anatomy and realistic spacing between pedestrians, contemporary city background, late-morning daylight, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON tall rear view of Akira Kurogane walking away along a busy ordinary sidewalk and blending among commuters, his predominantly solid-black hooded jacket (single narrow light stripe on upper back only) and shoulder bag identifiable at center, natural full-body walking anatomy and realistic spacing between pedestrians, contemporary city background, late-morning daylight, no text.
 
 ### PANEL 37 — A small inconsistency
 - **Panel shape / crop:** Medium classroom panel, approximately 16:10.
@@ -460,7 +462,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Action:** Akira notices a small mismatch between what the classmate says and the visible notebook page / unfinished work. This is ordinary deduction, not supernatural perception.
 - **Text:** Classmate: “I finished it before class.” Akira: “Then why is the last page still blank?”
 - **Lighting:** Neutral daylight through classroom windows, no dramatic shadows.
-- **Image prompt:** Premium anime-stylized WEBTOON modest contemporary classroom, eye-level diagonal view, Akira Kurogane seated at a desk in his unchanged black-white-blue outfit holding a pen loosely and calmly noticing an unfinished notebook page, one unnamed classmate standing beside desk holding notebook close with slightly tense shoulders and averted gaze, ordinary students softly blurred in background, natural classroom daylight, grounded everyday deduction, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON modest contemporary classroom, eye-level diagonal view, Akira Kurogane seated at a desk in his unchanged canonical black hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers holding a pen loosely and calmly noticing an unfinished notebook page, one unnamed classmate standing beside desk holding notebook close with slightly tense shoulders and averted gaze, ordinary students softly blurred in background, natural classroom daylight, grounded everyday deduction, no text.
 
 ### PANEL 38 — Not making a scene
 - **Panel shape / crop:** Medium close-up two-shot, approximately 4:3.
@@ -491,7 +493,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Expression:** Everyday tiredness, calm face; no alarm.
 - **Lighting:** Warm kitchen practical light with cool dusk spill from hallway.
 - **Text:** Akira: “I'm back.”
-- **Image prompt:** Premium anime-stylized WEBTOON medium interior view from compact kitchen toward apartment entrance at evening, Akira Kurogane entering from short corridor in unchanged black-white-blue Standard Casual outfit with plain shoulder bag and loosening its strap, Amaya Kurogane visible deeper in kitchen, warm practical light mixed with cool dusk spill, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium interior view from compact kitchen toward apartment entrance at evening, Akira Kurogane entering from short corridor in unchanged black-white-blue revised canonical daily outfit with plain shoulder bag and loosening its strap, Amaya Kurogane visible deeper in kitchen, warm practical light mixed with cool dusk spill, no text.
 
 ### PANEL 41 — Food is ready
 - **Panel shape / crop:** Medium close-up, approximately 4:3.
@@ -509,7 +511,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Action:** Bag touches floor or chair beside table; hand reaches for plate only after bag is set down. One clear moment, not two superimposed actions.
 - **Anatomy:** Visible right hand with five distinct fingers, natural relaxed reach.
 - **Text:** Akira: “You didn't have to wait.”
-- **Image prompt:** Premium anime-stylized WEBTOON table-height insert of a simple home-cooked dinner on a small apartment dining table, Akira's black-white-blue jacket sleeve and right hand entering from left as he sets a plain shoulder bag beside the chair and reaches toward the plate, bag does not touch food or tabletop, warm evening light, natural hand anatomy, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON table-height insert of a simple home-cooked dinner on a small apartment dining table, Akira's predominantly solid-black hooded jacket (single narrow light stripe on upper back only) sleeve and right hand entering from left as he sets a plain shoulder bag beside the chair and reaches toward the plate, bag does not touch food or tabletop, warm evening light, natural hand anatomy, no text.
 
 ### PANEL 43 — Comfortable silence
 - **Panel shape / crop:** Wide-feeling two-shot, approximately 16:10.
@@ -538,7 +540,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Pose:** He stops halfway through a bite, eyes lift toward Amaya. Chin remains level.
 - **Expression:** Mild curiosity, not fear. His usual dry humor is momentarily suspended.
 - **Text:** Akira: “Define strange.”
-- **Image prompt:** Premium anime-stylized WEBTOON matching reverse close-up of Akira Kurogane at dinner, three-quarter angle, utensil paused halfway to mouth in lower foreground, deep-black eyes lifting toward Amaya, mild attentive curiosity replacing his usual deadpan expression, same black layered hair and black-white-blue outfit, warm evening light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON matching reverse close-up of Akira Kurogane at dinner, three-quarter angle, utensil paused halfway to mouth in lower foreground, deep-black eyes lifting toward Amaya, mild attentive curiosity replacing his usual deadpan expression, same black layered hair and canonical black hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers, warm evening light, no text.
 
 ### PANEL 46 — Around the building
 - **Panel shape / crop:** Medium two-shot, approximately 16:10.
@@ -603,8 +605,8 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 ## 7. Production continuity checklist
 
 ### Character QC
-- [ ] Akira face, hair silhouette, deep-black eyes, height/build, and Standard Casual outfit match approved reference in every panel.
-- [ ] Akira wears only a plain sleep shirt during the wake-up sequence; complete Standard Casual outfit is consistent from Panel 15 onward.
+- [ ] Akira face, hair silhouette, deep-black eyes, height/build, and revised canonical daily outfit match approved reference in every panel.
+- [ ] Akira wears only a plain sleep shirt during the wake-up sequence; the revised canonical daily outfit is consistent in every Akira panel.
 - [ ] Amaya's silver-lavender hair, lavender-purple eyes, violet star earrings, face identity, and Elegant Casual Design 01 remain consistent.
 - [ ] Expressions vary according to the panel; no permanent smile or permanently emotionless face.
 - [ ] Hands show correct five-finger anatomy, natural thumb placement, and plausible wrist alignment.
