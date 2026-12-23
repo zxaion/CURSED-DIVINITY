@@ -926,3 +926,11 @@
 - Kept Astaroth unseen and formless, with only brief incomplete broken-halo/fractured-wing impressions; kept all three chamber figures anonymous and the report slate unreadable.
 - Preserved the passive Moonveil Pendant, Akira's Stage 0/injured/unclassified status, Amaya's exhaustion, and the Chapter 017 resting-room/spare-key handoff. The extraction itself remains in Chapter 019.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
+
+
+## 2026-12-23 — Chapter 019 detailed production revision
+- Expanded `09_EPISODES/chapter_019_the_abduction.md` with 50 panel-specific visual execution notes while preserving the original story panels, dialogue, SFX, camera directions, image prompts, and sequence.
+- Added camera/composition, character blocking, facial acting, resting-room and corridor geography, trolley action, barrier/threshold staging, lighting, lettering-space, anatomy, and image-generation controls.
+- Preserved Akira's Stage 0/injured status and ordinary defensive improvisation; Amaya's costly unstable silver seal, crescent mark, and deliberate surrender to protect Akira; and the Envoy's established appearance.
+- Updated the Artifact Custody Ledger: Moonveil Pendant falls from Amaya in Panel 42 and is collected by Akira in Panel 48. The pendant remains passive with its existing incomplete phase-imprint.
+- Kept the threshold destination unknown and the broken moon's brief brightening unconnected to the pendant. Added separate artwork, lettering, visual QC, and publisher approval gates; no artwork approval is implied.
