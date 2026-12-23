@@ -978,4 +978,17 @@ Last updated: 2026-12-23
 - [x] Kept the distant cursed entity indistinct and synchronized the wrist instrument's amber alert with Chapter 024.
 - [x] Added panel acceptance checks for costume, injury, anatomy, props, geography, lettering, and matching lineart/color.
 - [ ] Chapter 023 artwork, lettering, visual QC, and publisher approval remain pending.
-- [ ] Next visual production revision: Chapter 024 — You Can't Fight Them.
+- [x] Next visual production revision: Chapter 024 — You Can't Fight Them.
+
+## 2026-12-24 — Chapter 024 detailed visual execution revision
+
+- [x] Expanded `09_EPISODES/chapter_024_you_cant_fight_them.md` with panel-specific visual execution instructions for all 50 original panels.
+- [x] Preserved the original story sequence, dialogue, SFX, image prompts, chapter-end state, and production QA checklist.
+- [x] Applied the latest owner-approved Akira outfit and maintained his existing injury, worsened shoulder/side discomfort, and Stage 0 status.
+- [x] Kept the civilian unidentified and uninjured; Akira's rescue attempt remains ordinary and physically limited.
+- [x] Kept the cursed entity visually indistinct; Soren's narrow controlled Eidolon field redirects it but does not destroy it.
+- [x] Preserved Amaya's missing status and the passive Moonveil Pendant concealed in Akira's bag.
+- [x] Specified the final instrument reading as two abstract contradictory traces only; no diagnosis, cause, or awakening is revealed.
+- [x] Added global production locks and a 50-panel acceptance checklist.
+- [ ] Chapter 024 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next visual/script production task: Chapter 025 — The Unclassified Boy. The repository currently records its outline beats in NEXT_TASKS; no Chapter 025 episode script file was found during this revision.
