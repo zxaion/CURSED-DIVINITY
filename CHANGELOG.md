@@ -894,3 +894,11 @@
 - Kept Akira Stage 0 with his Chapter 011 injury; the trolley diversion remains ordinary and temporary. Amaya's brief silver seal remains defensive and costly, leaving her visibly exhausted.
 - Preserved anonymous intruders, unexplained reflection staging, unknown street-barrier mechanics, and the passive Moonveil Pendant in Amaya's custody.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
+
+## 2026-12-23 — Chapter 015 detailed production revision
+- Expanded `09_EPISODES/chapter_015_the_man_in_black.md` with a complete 50-panel visual execution pass while preserving the original story panels, dialogue, SFX, and sequence.
+- Added panel-specific camera, composition, blocking, facial acting, lobby/service-corridor geography, barrier continuity, prop custody, lighting, lettering-space, anatomy, and image-generation controls.
+- Kept the Envoy human-facing and self-identified only by the functional title “the Envoy”; personal identity, species, rank, hierarchy, and source of private family knowledge remain unresolved.
+- Preserved Akira Stage 0 and injured; Amaya remains exhausted and her brief silver defense only delays the Envoy. The Moonveil Pendant remains passive in her custody.
+- Preserved “Lunar Heir” as the final reveal and reserved “Tsukuyomi” for Chapter 016.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
