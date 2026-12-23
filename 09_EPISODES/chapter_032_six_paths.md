@@ -16,7 +16,7 @@ Chapter 031 ends on Akira's blank registered Eidolon-path field. Chapter 032 tak
 
 The instructor demonstrates Aura, Arcana, Soul, Curse, Divine and Abyssal in six supervised stations. Each demonstration must be visually distinct, legible and tightly bounded. The demonstrations are educational, not combat spectacles. No one is injured, no station fails, and no technique is used against a person. Akira asks practical questions and makes one incorrect generalization, which the instructor corrects without humiliating him.
 
-The instructor briefly explains that hybrid disciplines exist but require compatibility, training and control; they are not automatically stronger. Akira asks which path suits someone with no measurable affinity. The answer is that no path should be assigned before assessment. His temporary evaluation band then fails to display a path indicator, repeating the administrative absence from Chapter 031 without explaining its cause.
+The instructor briefly explains that hybrid disciplines exist but require compatibility, training and control; they are not automatically stronger. Akira asks which path suits someone with no measurable affinity. The answer is that no path should be assigned before assessment. The chapter ends by distinguishing a path from practical competence: a path describes an expression, not a person's readiness, judgment or physical fundamentals. The reader does not repeat the blank-path result from Chapter 031.
 
 ## 2. Canon and continuity locks
 
@@ -426,52 +426,52 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Visual execution:** Do not suggest that Akira is secretly a special seventh path.
 
 ### PANEL 45
-- **Camera:** Medium shot, small evaluation desk at hall edge.
-- **Visual:** The instructor directs Akira to place his temporary band on a standard reader. Akira remains outside the demonstration stations.
-- **Dialogue / narration:** Instructor: “Let's confirm your temporary record.”
-- **SFX:** Reader wakes with a soft tone.
-- **Image prompt:** Standard small evaluation reader at hall edge, Akira placing plain band on it, instructor supervising.
-- **Visual execution:** This is an administrative read, not a supernatural test or power activation.
+- **Camera:** Medium-wide, instructor beside the six stations.
+- **Visual:** The instructor asks each practitioner to reset their station. Akira watches how each person checks spacing, posture and containment before moving.
+- **Dialogue / narration:** Instructor: “A path tells you how an ability is expressed. It doesn't tell you whether the person can use it well.”
+- **SFX:** Equipment settling.
+- **Image prompt:** Six orderly Eidolon demonstration stations being reset by practitioners, instructor explaining fundamentals to Akira and Soren, premium anime manhwa.
+- **Visual execution:** Keep all six stations visually distinct and inactive. This is a practical lesson, not another diagnostic.
 
 ### PANEL 46
-- **Camera:** Insert, reader screen.
-- **Visual:** A neutral progress indicator appears. No path category is displayed.
-- **Dialogue / narration:** —
-- **SFX:** Two quiet electronic tones.
-- **Image prompt:** Minimal standard evaluation reader with neutral progress indicator, no readable text or labels.
-- **Visual execution:** Keep display generic. No warning color, anomaly icon or hidden category.
+- **Camera:** Close-up on an Aura practitioner’s feet and stance.
+- **Visual:** The practitioner makes a small adjustment to balance before beginning a simple controlled movement.
+- **Dialogue / narration:** Instructor (off): “Control starts before the technique.”
+- **SFX:** Soft shoe shift.
+- **Image prompt:** Close-up of practical training footwear and balanced stance on a marked floor lane, precise anatomy, cinematic manhwa.
+- **Visual execution:** No aura flare or power effect. Emphasize ordinary posture and weight distribution.
 
 ### PANEL 47
-- **Camera:** Close-up Akira.
-- **Visual:** Akira watches the reader without moving.
-- **Dialogue / narration:** Akira: “Is it supposed to take this long?”
-- **SFX:** Low electronic hum.
-- **Image prompt:** Akira close-up watching standard evaluation reader, restrained concern.
-- **Visual execution:** His expression is impatience, not pain or supernatural sensation.
+- **Camera:** Medium close-up Akira.
+- **Visual:** Akira studies the practitioner's stance, then glances at his own guarded shoulder and adjusts his posture without testing the injury.
+- **Dialogue / narration:** Akira: “So knowing the name of a path doesn't make someone capable.”
+- **SFX:** — 
+- **Image prompt:** Akira in latest canonical black outfit observing a training stance, thoughtful expression, subtle guarded shoulder posture, painterly manhwa.
+- **Visual execution:** His observation is ordinary visual reasoning. Do not imply supernatural perception or sudden physical insight.
 
 ### PANEL 48
-- **Camera:** Tight insert, band and reader.
-- **Visual:** The progress indicator stops and clears. The path field remains empty.
-- **Dialogue / narration:** —
-- **SFX:** Short neutral error tone.
-- **Image prompt:** Plain evaluation band beside reader with cleared progress indicator and blank path field, no dramatic glitch.
-- **Visual execution:** No sparks, smoke, screen fracture, power surge or physical reaction.
+- **Camera:** Two-shot, instructor and Akira.
+- **Visual:** The instructor nods once, neither praising nor dismissing him.
+- **Dialogue / narration:** Instructor: “Correct. Technique, conditioning and judgment are separate things.”
+- **SFX:** — 
+- **Image prompt:** Calm instructor answering Akira beside the demonstration floor, restrained professional interaction, anime manhwa.
+- **Visual execution:** Keep the explanation concise. Do not introduce ranks, advanced training doctrine or new system terminology.
 
 ### PANEL 49
-- **Camera:** Medium instructor and Soren.
-- **Visual:** Instructor checks the reader, then looks to Soren.
-- **Dialogue / narration:** Instructor: “No path indicator. The result is unchanged.”
-- **SFX:** —
-- **Image prompt:** Instructor reviewing neutral reader, Soren beside him, Akira in foreground.
-- **Visual execution:** This confirms the blank classification only. It does not diagnose the cause or invalidate earlier records.
+- **Camera:** Tracking medium from the observation boundary.
+- **Visual:** Soren gestures toward the adjoining candidate floor. Several trainees are visible preparing basic drills beyond a glass partition.
+- **Dialogue / narration:** Soren: “You'll see what that means in practice.”
+- **SFX:** Distant padded impacts.
+- **Image prompt:** Soren guiding Akira along observation boundary toward an adjoining candidate training floor, a few trainees preparing basic drills beyond glass, premium manhwa.
+- **Visual execution:** Establish the exact next-room geography for Chapter 033. Soren remains a limited escort, not a mentor.
 
 ### PANEL 50
-- **Camera:** Vertical close-medium on Akira, reader soft in foreground.
-- **Visual:** Akira looks at the empty field, then closes his hand around the band. Six stations recede behind him, now quiet.
-- **Dialogue / narration:** Akira: “Then I start with what I can actually learn.”
-- **SFX:** —
-- **Image prompt:** Akira in canonical outfit holding plain evaluation band, six quiet stations receding behind, determined but restrained expression, premium anime manhwa, no supernatural effects.
-- **Visual execution:** End on Akira's decision to learn fundamentals, not on an awakening. Maintain Stage 0 and no path assignment.
+- **Camera:** Vertical wide reveal through the observation window.
+- **Visual:** The candidate floor comes into view: marked lanes, padded surfaces, equipment racks and a small supervised group preparing drills. Akira remains outside the training area.
+- **Dialogue / narration:** Akira: “Then let's see the difference.”
+- **SFX:** Training ambience rises.
+- **Image prompt:** Vertical reveal of a practical supervised candidate training floor through a wide observation window, small group preparing drills, Akira and Soren in foreground, premium anime manhwa.
+- **Visual execution:** End on a change of environment and a practical question, not another blank display. Chapter 033 begins in this same adjoining space. Keep Akira Stage 0, injured and observation-only.
 
 ## 5. Chapter-end state
 
@@ -479,7 +479,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - Aura, Arcana, Soul, Curse, Divine and Abyssal are visually distinguished without ranking them.
 - Hybrid disciplines are introduced only as requiring compatibility and training; no hybrid is demonstrated or assigned.
 - Akira remains Stage 0 with no registered path, no reliable supernatural ability and no special perception.
-- His temporary evaluation band fails to display a path indicator. The cause remains unknown and no diagnosis is made.
+- No new diagnostic test or path readout occurs in this chapter. Chapter 031's blank administrative field remains the only current registered-path result; no cause or diagnosis is inferred.
 - Akira remains a provisional guest under supervision. Soren remains his limited escort.
 - Akira's existing injury/discomfort persists; he does not participate in physical demonstrations.
 - Amaya remains missing and off-page. Existing Amaya search, Chapter 030 provenance request and Chapter 031 narrow information request remain pending.
@@ -488,7 +488,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 
 ## 6. Chapter 033 handoff
 
-Continue from Akira's final line and the inactive evaluation reader. He is placed with a supervised candidate group as an observer. Establish the daily reality of young Eidolon users, candidate safety procedures and social pressure. Do not introduce the entire supporting cast. Akira's dry humor may create mixed reactions, but he should not turn every slight into a fight. His lack of a path remains a real limitation.
+Continue from the observation-window reveal at Chapter 032 Panel 50. Akira is placed with a supervised candidate group as an observer. Establish the daily reality of young Eidolon users, candidate safety procedures and social pressure. Do not introduce the entire supporting cast. Akira's dry humor may create mixed reactions, but he should not turn every slight into a fight. His lack of a path remains a real limitation.
 
 ## 7. Production acceptance checklist
 
