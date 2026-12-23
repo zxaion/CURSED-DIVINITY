@@ -179,7 +179,7 @@
 
 
 - [Chapter 014 — The Night Visitors (50-panel script + detailed visual execution pass)](09_EPISODES/chapter_014_the_night_visitors.md)
-- [Chapter 015 — The Man in Black](09_EPISODES/chapter_015_the_man_in_black.md)
+- [Chapter 015 — The Man in Black (50-panel script + detailed visual execution pass)](09_EPISODES/chapter_015_the_man_in_black.md)
 - [Chapter 016 — The Forgotten Name](09_EPISODES/chapter_016_the_forgotten_name.md)
 - [Chapter 017 — The Last Dinner](09_EPISODES/chapter_017_the_last_dinner.md)
 
