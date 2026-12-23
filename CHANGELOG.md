@@ -1169,3 +1169,9 @@
 - Introduced Reina Ashford through a controlled Aura/footwork demonstration and a values-based conflict about safety, observation and execution.
 - Adapted the original paired drill: Akira does not physically participate because written medical clearance remains absent.
 - Updated current state, next tasks, master index, continuity log, character state ledger and Phase 14 forward-continuity record.
+
+## 2026-12-24 — Chapter 041 production script
+- Added `09_EPISODES/chapter_041_a_bad_first_impression.md` (54 sequential narrative panels).
+- Adapted the moving-target team exercise to Akira's no-physical-participation restriction: fixed gallery observation and voice-only report/acknowledgment protocol.
+- The first run fails due to Akira's unconfirmed tactical change and Reina's dismissal of the report; the simplified repeat succeeds after both correct their process.
+- Updated current state, next tasks, master index, continuity log, character state ledger and Phase 14 forward-continuity record.
