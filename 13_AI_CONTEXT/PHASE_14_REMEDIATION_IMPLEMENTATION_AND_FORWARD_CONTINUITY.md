@@ -15,7 +15,7 @@
 - The Envoy's disengagement remains unexplained.
 
 ### 1.2 Akira injury profile applied to episode scripts
-- Added the same standardized injury lock to Chapters 024, 025, 031 and 033, consistent with Phase 13.
+- Added the same standardized injury lock to Chapters 024–033, consistent with Phase 13.
 - Primary injury originates in Chapter 011; Chapter 024 aggravates the same shoulder/adjacent-side discomfort.
 - Ordinary movement remains possible with care; reaching, twisting, lifting, bracing and sudden exertion remain limited.
 - No fracture, dislocation, internal injury, neurological issue, exact diagnosis, treatment course or recovery date is canon.
@@ -97,7 +97,7 @@ Amaya's arc is not complete merely because this plan exists. The episode scripts
 
 ## 6. Acceptance checklist before Chapter 034 begins
 - [x] Chapter 016/017 barrier transition is legible without confirming a breach or portal.
-- [x] Standardized injury profile is applied in Chapters 024, 025, 031 and 033 and recorded in Phase 13.
+- [x] Standardized injury profile is applied in Chapters 024–033 and recorded in Phase 13.
 - [x] Chapter 032 no longer repeats the blank-path diagnostic; its Chapter 033 handoff is updated.
 - [x] Chapter 033 opening matches Chapter 032's new final geography.
 - [x] Mystery-figure differentiation matrix is authoritative and cross-referenced.
