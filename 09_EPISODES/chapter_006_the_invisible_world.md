@@ -1,4 +1,6 @@
 # CHAPTER 006 — THE INVISIBLE WORLD
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -41,7 +43,7 @@ That night, Akira hears a brief bell-like sound from the street. No one else in 
 
 Use the approved Korean manhwa / premium anime WEBTOON style. The chapter is mostly quiet, with screen inserts and notebook close-ups. Make phone interfaces generic and unreadable; no real platform logos or legible usernames.
 
-**Akira:** approved face, layered deep-black hair, black eyes, casual outfit. Keep his posture focused rather than suddenly heroic.
+**Akira:** approved face, layered deep-black hair, black eyes, revised canonical daily outfit. Keep his posture focused rather than suddenly heroic.
 
 **Amaya:** approved silver-lavender hair, lavender-purple eyes, star-shaped earrings. Her fear should register in small facial and hand changes, not exaggerated panic.
 
@@ -477,7 +479,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 
 ### Global visual continuity locks
 - **Rendering:** approved premium anime-stylized WEBTOON art direction, clean intentional linework, controlled painterly color, cinematic but grounded lighting. Keep character design anime-Japanese in construction while using the established WEBTOON panel finish.
-- **Akira identity:** approved face and proportions; layered deep-black hair; pure/deep-black eyes; no hairstyle, facial, or wardrobe redesign. Use the same casual outfit throughout this chapter unless a previously approved continuity reference specifies otherwise.
+- **Akira identity:** approved face and proportions; layered deep-black hair; pure/deep-black eyes; no hairstyle, facial, or wardrobe redesign. Use the same revised canonical daily outfit throughout this chapter unless a previously approved continuity reference specifies otherwise.
 - **Amaya identity:** approved face; long silver-lavender hair; lavender-purple eyes; star-shaped earrings; keep her established outfit and accessories consistent through the kitchen conversation.
 - **Apartment geography:** kitchen table remains the research station; kitchen entrance connects to the hallway; living-room window is the night observation point. Do not mirror the layout between panels. Maintain consistent window orientation and skyline.
 - **Time continuity:** research and sibling conversation occur in one continuous daytime/evening interior sequence; night exterior follows a clear visual transition. Exact date and elapsed interval remain unspecified.
@@ -690,7 +692,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 **PANEL 38**
 - **Framing/blocking:** Interior medium shot from behind/3/4 of Akira near the living-room window.
 - **Pose/acting:** He stands naturally with shoulders slightly forward, looking down toward the street.
-- **QC:** Use the same window and city orientation established for the final sequence; casual outfit unchanged.
+- **QC:** Use the same window and city orientation established for the final sequence; revised canonical daily outfit unchanged.
 
 **PANEL 39**
 - **Framing/blocking:** Close-up of window glass, Akira's reflection offset from the street lights outside.
