@@ -1039,3 +1039,12 @@
 - Kept the field-absence reading and sample disruption brief and unexplained; kept the headache/time gap subjective and short.
 - Preserved the exact final warning `UNREGISTERED ANOMALY — NULL SIGNATURE` without confirming a diagnosis or explaining NULL GENESIS.
 - Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-24 — Chapter 026 — A Deal with Hunters
+- Created `09_EPISODES/chapter_026_a_deal_with_hunters.md` as a new 50-panel English-master production script based on the Saga I outline.
+- Connected the Chapter 025 assessment and NULL SIGNATURE warning to a conditional negotiation with the Eclipse Order.
+- Defined the limited cooperation terms without making Akira an unconditional member or implying the Order can guarantee Amaya's rescue.
+- Preserved Akira's injury, latest approved outfit, Stage 0 status, Amaya's missing status, and passive Moonveil Pendant custody.
+- Kept Soren's role limited and the Order's trustworthiness unresolved; the Divine Watchers appear only in the final internal secrecy order.
+- Added the Chapter 027 handoff and panel-level visual execution notes. Artwork, lettering, visual QC, and publisher approval remain pending.
