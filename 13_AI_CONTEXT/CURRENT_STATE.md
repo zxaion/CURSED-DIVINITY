@@ -1077,3 +1077,16 @@ Last updated: 2026-12-23
 - [x] Ended on the blank Eidolon-path field; no ability or path is assigned.
 - [ ] Chapter 031 artwork, lettering, visual QC and publisher approval remain pending.
 - [ ] Next script: Chapter 032 — Six Paths. Introduce the six recognized Eidolon paths through controlled demonstrations; do not assign a path to Akira.
+
+
+## 2026-12-24 — Chapter 032 production script created
+
+- [x] Created `09_EPISODES/chapter_032_six_paths.md` as a new 50-panel English-master script continuing directly from Chapter 031.
+- [x] Introduced Aura, Arcana, Soul, Curse, Divine and Abyssal through six distinct, controlled demonstrations.
+- [x] Kept hybrid disciplines introductory; they require compatibility and training and are not automatically stronger.
+- [x] Kept the Soul demonstration to a harmless training signature, Curse to an inert target, Divine source unspecified and Abyssal distortion inside a safety frame.
+- [x] Akira remains Stage 0, injured and unclassified; temporary band returns no path indicator. No ability or supernatural perception is granted.
+- [x] Amaya remains missing/off-page; existing search, Chapter 030 provenance request and Chapter 031 information request remain pending.
+- [x] Moonveil Pendant remains wrapped, passive, concealed and in Akira's custody.
+- [ ] Chapter 032 artwork, lettering, visual QC and publisher approval remain pending.
+- [ ] Next script: Chapter 033 — The Awakened. Introduce the supervised candidate group without dumping the full supporting cast into one scene.
