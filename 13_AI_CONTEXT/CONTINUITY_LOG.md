@@ -969,3 +969,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The Envoy remains unnamed beyond his functional title. “The Fallen Seraph” precedes the first name reveal, “Astaroth,” at the final panel.
 - Akira remains Stage 0 and injured; Amaya remains exhausted; Moonveil Pendant remains passive and in Amaya's custody.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+## 2026-12-23 — Chapter 017 detailed production revision
+- Expanded `09_EPISODES/chapter_017_the_last_dinner.md` with 50 panel-specific visual execution entries, preserving the existing 50-panel story sequence, dialogue, and SFX.
+- Added camera/framing, composition, character acting, diner and temporary resting-room geography, prop continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- Akira remains Stage 0 and carries his Chapter 011 injury through the chapter; his movements remain careful. Amaya remains exhausted and performs no silver defense.
+- The late-night diner remains ordinary and familiar. Its warm lighting is a temporary emotional contrast, not proof that the threat has passed.
+- The spare apartment key is an ordinary unmarked key first shown in Panel 45 and transferred to Akira's pocket in Panel 48. It is not an artifact, clue, or coded object.
+- The final encrypted message remains exactly “If they come tonight, keep him out of this.” The recipient, identity, affiliation, delivery status, and reply remain unknown.
+- The barrier's status and cause remain unresolved; the Moonveil Pendant remains passive, concealed, and in Amaya's custody. The extraction threat is not resolved.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
