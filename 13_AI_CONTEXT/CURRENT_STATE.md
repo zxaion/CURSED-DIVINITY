@@ -936,3 +936,11 @@ Last updated: 2026-12-23
 - [x] Locked black zip hoodie, back-only light stripe, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers.
 - [x] Preserved other approved wardrobe variants and Akira's identity.
 - [ ] Apply the revised outfit lock to future Akira panels and perform adjacent-panel visual continuity QC.
+
+
+## 2026-12-24 — Akira global outfit replacement
+- [x] Latest owner-supplied Akira character sheet designated as sole current outfit authority.
+- [x] Previous outfit variants superseded for all panel production unless newly approved by owner.
+- [x] Added global outfit locks to Chapter 001–024 and revised identified legacy outfit descriptions.
+- [x] Updated Akira profile, outfit specification, character index, Master Index, changelog, continuity log, and project context.
+- [ ] Re-render or manually revise previously completed panel artwork to replace the superseded clothing; script updates do not repaint existing image files.
