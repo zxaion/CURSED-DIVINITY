@@ -157,7 +157,7 @@ The 700-chapter story will be developed through seven character batches aligned 
 
 ### 13 — Miko
 - **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
-- **Planned debut window:** Saga II or III; exact chapter not yet assigned.
+- **First on-page appearance:** Chapter 044 — A Strange Little Spirit (Saga I).
 - **Function:** Ancient spirit, partial and biased lore source, comedy counterweight, and occasional specialist in spiritual manipulation.
 - **Personality/voice:** Mischievous, food-motivated, ancient but not omniscient; jokes about age and hides uncertainty behind theatrics.
 - **Visual direction:** Small spirit form; original compact silhouette, warm persimmon/cream/indigo palette, oversized expressive eyes, distinctive floating paper-charm accessories. Avoid generic mascot animal or chibi copy of a known character. Exact species and age remain unknown.
