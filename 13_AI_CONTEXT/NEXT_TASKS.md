@@ -814,7 +814,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Remove Chapter 032's repeated blank-path diagnostic and replace it with a practical path-versus-competence lesson.
 - [x] Align Chapter 033's opening geography and Panels 01–03 with Chapter 032's revised final reveal.
 - [x] Record the Phase 14 implementation and future continuity requirements.
-- [ ] Chapter 034: three distinct assessments (physical baseline, focus/decision, controlled Eidolon response), injury-aware limits and an actionable participation consequence.
+- [x] Chapter 034 — The Evaluation: completed as a 56-panel English-master production script with distinct physical, focus/decision and controlled Eidolon-response assessments; injury-aware limitations; no path assignment or power activation; provisional safety restrictions. Artwork, lettering, visual QC and publisher approval remain pending.
 - [ ] Chapter 035: committee decision with concrete consequences; Soren must make a consequential choice/disagreement that costs him something tangible.
 - [ ] Preserve three distinct pending requests (Amaya search Ch. 028, provenance comparison Ch. 030, narrow verified-information request Ch. 031); give at least one a traceable procedural consequence without fabricating an Amaya lead.
 - [ ] Chapters 036–038: physical comparison, fundamentals progress, then judgment/recovery-limit test; vary Akira's emotional register and avoid repeated diagnostic cliffhangers.
@@ -824,3 +824,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - New and future episode scripts must contain 45–70 narrative panels inclusive. Select the exact count chapter by chapter according to dramatic needs; 50 is no longer a fixed target.
 - Existing Chapters 001–033 remain valid at their current counts. Do not alter their panel count solely to comply with the new flexible standard.
 - Count narrative panels separately from visual-execution notes, prompts and production annotations.
+
+## 2026-12-24 — Chapter 034 — The Evaluation
+- [x] Created `09_EPISODES/chapter_034_the_evaluation.md` as a 56-panel English-master production script, selecting the chapter-specific count within the 45–70 panel rule.
+- [x] Established three distinct evaluations: injury-aware physical baseline, focus/decision task, and controlled Eidolon-response observation.
+- [x] Physical baseline records observable limits and lack of conditioning without medical diagnosis, side assumption or recovery timeline.
+- [x] Focus task shows careful reasoning and sound judgment when Akira requests a repeat, while recording slower-than-target response time.
+- [x] Controlled response test records no voluntary recognized path response under the protocol; no anomalous spike, hidden activation, power, path or supernatural perception is introduced.
+- [x] Set provisional safety recommendation: no live partner drills or unsupervised Eidolon exposure; observation may continue; low-intensity fundamentals require written medical clearance. Final institutional decision reserved for Chapter 035.
+- [x] Preserved Amaya's missing status, all three separate pending requests, Akira's Stage 0 status, latest outfit and passive pendant custody.
+- [ ] Generate lineart-first artwork and composition-matched full-color artwork; complete lettering, visual QC and publisher approval separately.
+- [ ] Next script: Chapter 035 — The Decision (working title). Deliver a concrete institutional decision, Soren's consequential choice with tangible cost, and a traceable procedural consequence for at least one separate pending request without inventing an Amaya lead.
