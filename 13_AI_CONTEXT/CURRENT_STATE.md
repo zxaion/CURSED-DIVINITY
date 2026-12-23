@@ -1127,7 +1127,7 @@ Last updated: 2026-12-23
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
 
 ## 2026-12-24 — Phase 14 remediation implementation before Chapter 034
-- Applied the standardized Akira injury continuity lock to Chapters 024, 025, 031 and 033: Chapter 011 origin, Chapter 024 aggravation, no unsupported diagnosis or recovery date, and neutral side references where earlier evidence is unclear.
+- Applied the standardized Akira injury continuity lock to Chapters 024–033: Chapter 011 origin, Chapter 024 aggravation, no unsupported diagnosis or recovery date, and neutral side references where earlier evidence is unclear.
 - Removed the redundant blank-path retest from Chapter 032 Panels 45–50 and replaced it with a practical distinction between path expression, technique, conditioning and judgment.
 - Updated Chapter 032's handoff and Chapter 033 Panels 01–03 so the candidate-floor geography continues directly from the observation-window reveal.
 - Preserved the Chapter 016–017 barrier bridge and the Phase 13 mystery-figure differentiation rules.
