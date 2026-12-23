@@ -1149,3 +1149,15 @@ Last updated: 2026-12-23
 - [x] Preserved Amaya off-page, three separate pending requests, Akira's Stage 0 status, latest outfit and passive Moonveil Pendant custody.
 - [ ] Chapter 035: institutional decision, consequential Soren choice with tangible cost, and traceable procedural consequence for at least one pending request.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+## 2026-12-24 — Chapter 035 — The Decision
+- [x] Created `09_EPISODES/chapter_035_the_decision.md` as a 58-panel English-master production script (within the 45–70 narrative panel rule).
+- [x] Review panel grants Akira provisional supervised observer status only; he is not a field candidate, combat trainee or Eclipse Order member.
+- [x] Defined access restrictions: designated common areas, introductory observation and public-facing registry procedures with assigned escort; no field deployment, live drills, restricted records, containment areas or unsupervised Eidolon exposure.
+- [x] Physical fundamentals remain on hold pending written medical clearance.
+- [x] Soren makes a consequential choice by sponsoring the narrow arrangement and accepting suspension of independent restricted-registry access pending review; second authorized reviewer required.
+- [x] Chapter 030 provenance request advances to metadata-only audit queue for the two existing extracts; no result or lead is produced.
+- [x] Chapter 028 Amaya search and Chapter 031 narrow verified-information request remain separately pending.
+- [x] Preserved Akira Stage 0/unclassified status, injury, latest outfit, Amaya off-page and passive pendant custody.
+- [ ] Chapter 036: supervised physical comparison/fundamentals observation; Akira remains observer-only pending written medical clearance.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
