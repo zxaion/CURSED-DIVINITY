@@ -1,4 +1,6 @@
 # CHAPTER 009 — THE RED-EYED STRANGER
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -37,7 +39,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ## 3. Visual direction
 
-**Akira:** approved identity and Standard Casual outfit. Keep his movement reactive and imperfect; he is frightened but observant.
+**Akira:** approved identity and revised canonical daily outfit. Keep his movement reactive and imperfect; he is frightened but observant.
 
 **Entity:** humanlike silhouette in neutral dark clothing. Avoid faction insignia, distinctive accessories, or a definitive species design. Red eyes are deep crimson, not laser beams.
 
@@ -63,7 +65,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira checks the time on his phone and puts it away. He is heading toward the bus stop.
 - **Dialogue:** Akira (thought): “Home. Food. No more investigations today.”
 - **SFX:** Footsteps
-- **Image prompt:** Medium tracking shot of Akira in approved Standard Casual outfit walking through a quiet arcade, phone lowered, restrained expression.
+- **Image prompt:** Medium tracking shot of Akira in approved revised canonical daily outfit walking through a quiet arcade, phone lowered, restrained expression.
 
 ### PANEL 03
 - **Camera:** Long shot.
@@ -430,7 +432,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 This production layer preserves every existing panel beat, dialogue line, and SFX. It adds camera, blocking, acting, environmental, identity, and generation controls.
 
 ### Global identity, location, and continuity locks
-- Akira must match the approved identity reference and wear Standard Casual for this sequence. His responses remain reactive and physically ordinary; no combat competence is implied.
+- Akira must match the approved identity reference and wear revised canonical daily outfit for this sequence. His responses remain reactive and physically ordinary; no combat competence is implied.
 - The Red-Eyed Stranger follows the canonical internal visual dossier: slim balanced male-presenting human form; silver-white medium messy layered hair with tapered locks and uneven fringe; pale cool-toned skin; refined narrow face; deep crimson concentric-ring irises; small restrained crimson neck marking partly concealed by collar; asymmetrical black high-neck layered outfit with narrow muted-crimson accent; dark fitted trousers; understated footwear; one small crimson ear ornament.
 - The dossier fixes the production design, not story species, faction, personal name, rank, or motive. Do not add horns, wings, halo, armor, weapon, large tattoo, faction insignia, or generic monster anatomy.
 - The Chapter 008 final eye crop does not by itself establish that the Chapter 008 watcher and this Chapter 009 entity are the same individual. Do not confirm or deny the connection.
@@ -457,7 +459,7 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 #### PANEL 02
 - **Camera and composition:** Medium side-tracking shot, waist-up; keep phone and face in same plane.
 - **Blocking and acting:** Akira checks the time without stopping, then lowers and pockets the phone; expression dryly tired, not fearful.
-- **Continuity and QC:** Standard Casual outfit and phone remain consistent; screen fully unreadable. His route is toward the bus stop, not toward the stranger.
+- **Continuity and QC:** revised canonical daily outfit and phone remain consistent; screen fully unreadable. His route is toward the bus stop, not toward the stranger.
 
 #### PANEL 03
 - **Camera and composition:** Long-lens establishing insert from Akira's direction; kiosk creates partial natural occlusion.
@@ -702,7 +704,7 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 ## 8. Generation and acceptance checklist
 
 - [ ] Exactly 50 panels, sequential 01–50; original dialogue and SFX remain unchanged.
-- [ ] Akira's approved identity and Standard Casual outfit remain consistent.
+- [ ] Akira's approved identity and revised canonical daily outfit remain consistent.
 - [ ] Red-Eyed Stranger matches the canonical dossier without revealing species, faction, name, rank, or motive.
 - [ ] Chapter 008 watcher connection remains unconfirmed; no identity merge with other mystery characters.
 - [ ] Stranger's silver-white hair, concentric crimson irises, neck marking, ear ornament, and asymmetrical black outfit remain consistent where visible.
