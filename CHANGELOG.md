@@ -1205,3 +1205,9 @@
 - Added `09_EPISODES/chapter_048_field_assignment.md` (52 narrative panels): assembled the supervised field team, defined mission objectives, roles, communication and retreat conditions; Kael briefly observes the map but does not join.
 - Added `09_EPISODES/chapter_049_the_abandoned_district.md` (54 narrative panels): established recent environmental activity, route-clustered readings, partial signature match, and an underground maintenance door found ajar from the inside.
 - Updated current state, next tasks, continuity, character state, chronology, mystery evidence, master index and changelog. Akira remains observer/evidence recorder only; no power, path, clearance, or membership change. Artwork and publisher gates remain pending.
+
+## 2026-12-24 — Two-chapter production batch 050–051
+- Added `09_EPISODES/chapter_050_cursed_spirit.md` (50 sequential narrative panels): introduced the Cursed Spirit in incomplete form; established controlled team containment and the repeated return pattern without confirming identity or mechanism.
+- Added `09_EPISODES/chapter_051_the_wrong_move.md` (51 sequential narrative panels): Akira's unverified, unauthorized formation call displaces Reina and costs Lucien one barrier anchor; the team retreats and the localized curse distortion activates.
+- Preserved Akira's observer-only status, Stage 0/unclassified state, injury restriction, passive pendant custody, three separate request processes, Soren's access suspension, Amaya's off-page state, and supporting-character boundaries.
+- Updated current state, next tasks, continuity, character state, chronology, mystery evidence, and master index. Artwork, lettering, visual QC, and publisher approval remain pending.
