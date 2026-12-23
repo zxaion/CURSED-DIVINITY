@@ -1018,3 +1018,15 @@ Last updated: 2026-12-23
 - [x] Ended with an unnamed senior official's exact instruction: “Do not let the Divine Watchers learn he has appeared.” No Watcher lore or motive is revealed.
 - [ ] Chapter 026 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next script: Chapter 027 — The Hidden Entrance. Begin the concealed-route sequence only now; preserve the provisional agreement and do not show the underground concourse before its planned reveal.
+
+
+## 2026-12-24 — Chapter 027 production script created
+- [x] Created `09_EPISODES/chapter_027_the_hidden_entrance.md` as a new 50-panel English-master script from the approved Saga I outline.
+- [x] Continued from Chapter 026's provisional cooperation agreement with Soren escorting Akira through an ordinary building's concealed entrance.
+- [x] Developed layered doors, repeated architectural anchors, disorienting corridors, and a lift descent that exceeds the building's apparent dimensions without explaining the full mechanism.
+- [x] Kept Akira's spatial observations grounded in ordinary reasoning; no NULL ability, supernatural perception, or Eidolon path is activated.
+- [x] Introduced a clean non-graphic medical ward and an unidentified creature behind stable layered containment seals; no identity or power reveal.
+- [x] Preserved Akira's injury, latest approved outfit, Stage 0 status, Amaya's missing status, and passive Moonveil Pendant custody.
+- [x] Revealed the vast underground concourse only in Panel 50; detailed society exploration remains Chapter 028.
+- [ ] Chapter 027 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next script: Chapter 028 — The World Beneath. Begin at the same lift threshold and explore the concourse as a functioning society without prematurely resolving the Amaya search.
