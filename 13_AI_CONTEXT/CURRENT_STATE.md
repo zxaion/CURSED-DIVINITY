@@ -1234,3 +1234,11 @@ Last updated: 2026-12-23
 - [x] Seraphine's debut window reconciled to Chapter 046 in the Batch 01 register, matching the active Saga I outline.
 - [x] Continuity preserved: Akira remains Stage 0/unclassified and observer-only; no test, power, path, clearance, or field role; Amaya's parallel thread, three pending requests, pendant custody, Soren restrictions, injury, Miko knowledge limits, and Kael mystery remain unchanged.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Chapters 048–049 — 2026-12-24
+- [x] Chapter 048 — Field Assignment: 52-panel English-master production script created. First supervised field team assembled; roles, objectives, signals, retreat conditions, and observer restrictions established. Kael briefly observes the map but does not join.
+- [x] Chapter 049 — The Abandoned District: 54-panel English-master production script created. Team finds evidence of recent activity, route-based reading clusters, and a partial signature match; sealed maintenance door is found ajar from the inside.
+- [x] Akira remains observer/evidence recorder only under direct supervision; no combat, power, path, medical clearance, unauthorized access, or authority expansion.
+- [x] Missing surveillance records remain an unresolved data gap. No verified Black Seraphim connection or culprit attribution.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain pending.
