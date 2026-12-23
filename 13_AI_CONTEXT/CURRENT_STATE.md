@@ -1204,3 +1204,13 @@ Last updated: 2026-12-23
 - Each chapter remains an independently complete script with its own 45–70 narrative-panel count, detailed visual execution, canon locks, end state and handoff.
 - Before finalizing each pair, audit the transition between the two chapters and verify both scripts' continuity against the current repository. Chapter 043 must still deliver Amaya's first verifiable, non-location-specific consequence of an independent decision.
 - Two-chapter batching changes delivery cadence only; it does not relax quality, continuity, panel-count, repository verification or publisher-approval gates.
+
+## 2026-12-24 — Two-chapter batch 042–043 completed
+- [x] Created `09_EPISODES/chapter_042_the_arcane_prodigy.md` as a 52-panel English-master production script. Lucien Valcrest is introduced through a controlled, technically credible Arcana demonstration; his perfectionism and defensiveness emerge through a precise question, while his competence remains genuine.
+- [x] Created `09_EPISODES/chapter_043_the_perfect_failure.md` as a 52-panel English-master production script. A calibration review fails safely because a worn external surface marker shifts; the core Arcana formula remains sound.
+- [x] Akira remains a fixed-station, supervised observer throughout both chapters. He does not use Arcana, handle equipment, enter the active floor, or perform physical activity; Stage 0/unclassified state and medical restrictions remain unchanged.
+- [x] Chapter 043 delivers Amaya's first verifiable, non-location-specific independent consequence: she refuses to confirm a duplicated seal reference, causing a transfer instruction to be held for reconciliation. Her temporary review-access suspension is the cost. Location, packet destination/contents, staff identities and Chapter 017 message recipient remain concealed.
+- [x] Preserved the three separate Akira-side request processes, passive Moonveil Pendant custody, Soren's access suspension, Chapter 038 rescheduling requirement, and Kael's unresolved independent thread.
+- [x] Reconciled Lucien's first on-page appearance to Chapter 042; his longer academy/intellectual-rival arc continues into Saga II.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+- [ ] Next two-chapter batch: Chapters 044–045 — Miko's introduction and the Hungry Spirit archive thread.
