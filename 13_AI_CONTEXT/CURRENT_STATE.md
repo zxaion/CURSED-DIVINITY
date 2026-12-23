@@ -1052,3 +1052,15 @@ Last updated: 2026-12-23
 - [x] Added 50 sequential panel entries, evidence/knowledge locks, chapter-end state, handoff and acceptance checklist.
 - [ ] Chapter 029 artwork, lettering, visual QC and publisher approval remain pending.
 - [ ] Next script: Chapter 030 — The First Step. Build a practical first step in tracing Astaroth without inventing a location or resolving Amaya's search.
+
+
+## 2026-12-24 — Chapter 030 production script created
+
+- [x] Created `09_EPISODES/chapter_030_the_first_step.md` as a new 50-panel English-master production script, continuing directly from Chapter 029 and closing Block I (001–030).
+- [x] Made Akira's first practical step an evidence-led request for supervised provenance comparison of the two partial Astaroth records.
+- [x] Kept the request submitted for review only; no source identity, result, destination, Astaroth location or rescue lead is established.
+- [x] Kept the Amaya search request pending and distinct from the provenance request.
+- [x] Preserved Akira's latest approved outfit, persistent injury, Stage 0 status, provisional guest status, and wrapped/passive Moonveil Pendant in his custody.
+- [x] Added a Chapter 031 handoff opening Block II without inventing elapsed time or a new location.
+- [ ] Chapter 030 artwork, lettering, visual QC and publisher approval remain pending.
+- [ ] Next script: Chapter 031 — Block II opening. Continue from the underground concourse and keep the provenance request pending until an explicit status event.
