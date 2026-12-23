@@ -1090,3 +1090,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Soren's compact wrist instrument uses a single thin amber alert line in Panels 48–49 and is visually continuous with Chapter 024's opening. The alert does not identify the pendant as the source or explain the signature.
 - The small improvised pocket tool in Panels 03–04 remains generic and non-threatening; no weapon type or special function is established.
 - Artwork, lettering, visual QC, and publisher approval remain separate pending stages.
+
+## 2026-12-24 — Chapter 024 detailed visual execution and continuity locks
+
+- Expanded Chapter 024 with 50 panel-specific visual execution entries while preserving the original 50-panel story, dialogue, SFX, image prompts, chapter-end state, and QA checklist.
+- Akira's latest owner-approved outfit remains mandatory: predominantly solid-black zip-front hoodie, one narrow light stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, and black-white-blue high-top sneakers.
+- Akira remains Stage 0. His movement and combat are ordinary; his observation of the entity's weight shift is a mundane inference, not supernatural perception or enhanced reflex.
+- Akira's prior injury persists and the Panel 25 impact worsens shoulder/side discomfort. No diagnosis, recovery interval, graphic injury, or gore is established.
+- Amaya remains missing and absent. Moonveil Pendant remains wrapped, passive, concealed in Akira's small bag, and does not react to the entity, Soren, field effects, or diagnostic instrument.
+- The civilian remains unidentified and uninjured. Akira's attempt to lift the bent maintenance panel fails due to his physical limitation; the civilian frees themself by slipping out of the caught jacket and escapes.
+- The cursed entity remains visually indistinct and unidentified. Soren redirects it into the established side passage with a narrow controlled Eidolon field; the entity withdraws, and destruction is not confirmed.
+- Soren's compact field marker creates a waist-high geometric boundary. His later Eidolon plane is a separate narrow controlled field that bends dust, redirects momentum, and contracts/disappears when he closes his hand.
+- Corridor geography remains continuous with Chapter 023: broken partition, sealed service-door area, maintenance corridor, alcove, empty crate stack, and side passage retain consistent relative positions.
+- The wrist instrument's final reading is preliminary and contradictory: outer trace at zero while a deeper line extends beyond scale. No cause, category, source, diagnosis, or awakening is established; Chapter 025's assessment remains reserved.
+- Chapter 025 — The Unclassified Boy is the next planned script task. The episode file was not present in `09_EPISODES` during the Chapter 024 revision; its outline beats remain recorded in NEXT_TASKS.
