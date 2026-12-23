@@ -209,3 +209,5 @@
 - [Chapter 028 — The World Beneath (new 50-panel English-master production script)](09_EPISODES/chapter_028_the_world_beneath.md)
 
 - [Chapter 029 — The Name Astaroth (new 50-panel English-master production script)](09_EPISODES/chapter_029_the_name_astaroth.md)
+
+- [Chapter 030 — The First Step (new 50-panel English-master production script; closes Block I)](09_EPISODES/chapter_030_the_first_step.md)
