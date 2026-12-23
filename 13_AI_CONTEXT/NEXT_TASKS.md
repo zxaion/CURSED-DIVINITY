@@ -659,4 +659,18 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Kept the distant cursed entity indistinct and aligned the wrist instrument with Chapter 024's opening.
 - [ ] Generate Chapter 023 lineart first, then composition-matched full-color artwork.
 - [ ] Complete separate lettering, visual QC, and publisher approval for Chapter 023.
-- [ ] Next visual execution revision: Chapter 024 — You Can't Fight Them. Preserve the civilian rescue, Akira's ineffective ordinary attack, Soren's controlled Eidolon field, the entity's withdrawal, and the unexplained diagnostic cliffhanger.
+- [x] Next visual execution revision: Chapter 024 — You Can't Fight Them. Added 50 panel-specific visual execution entries while preserving the civilian rescue, Akira's ineffective ordinary attack, Soren's controlled Eidolon field, the entity's withdrawal, and the unexplained diagnostic cliffhanger.
+
+## Chapter 024 visual execution handoff — 2026-12-24
+
+- [x] Added `# 7. DETAILED VISUAL EXECUTION PASS` to `09_EPISODES/chapter_024_you_cant_fight_them.md`, with exactly 50 panel-specific visual execution entries.
+- [x] Preserved all 50 original story panels, dialogue, SFX, image prompts, chapter-end state, and original QA checklist.
+- [x] Applied the latest owner-approved Akira outfit; retained his existing injury and documented the worsened shoulder/side discomfort after Panel 25.
+- [x] Kept Akira Stage 0. His observation of the entity's weight shift is ordinary inference, not supernatural perception or a usable combat advantage.
+- [x] Kept the civilian unidentified and uninjured; Akira's effort to lift the panel fails, but the civilian frees themself and escapes.
+- [x] Kept Soren's field marker/barrier and narrow Eidolon plane geometrically restrained and spatially consistent. The entity withdraws; destruction is not confirmed.
+- [x] Preserved Amaya's missing status and the passive Moonveil Pendant concealed in Akira's bag.
+- [x] Kept the final instrument reading as an unexplained preliminary contradiction: outer trace at zero, deeper trace beyond scale. No diagnosis or source attribution.
+- [ ] Generate Chapter 024 lineart first, then composition-matched full-color artwork.
+- [ ] Complete separate lettering, visual QC, and publisher approval for Chapter 024.
+- [ ] Next task: Chapter 025 — The Unclassified Boy. Existing outline beats specify a secure assessment room, failed basic Eidolon test, momentary field absence, controlled sample disruption, brief headache/time loss, classification disagreement, and final warning “UNREGISTERED ANOMALY — NULL SIGNATURE.” Do not grant Akira a usable power. The Chapter 025 episode script file was not present in the episode directory at the time of this update.
