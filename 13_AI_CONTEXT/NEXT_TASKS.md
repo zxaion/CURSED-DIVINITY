@@ -717,3 +717,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 027 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next production script: Chapter 028 — The World Beneath. Start at the lift threshold; preserve the hidden concourse geography and keep Amaya's location unknown.
+
+## 2026-12-24 — Chapter 028 — The World Beneath
+
+- [x] Created `09_EPISODES/chapter_028_the_world_beneath.md` as a new 50-panel English-master script from the Saga I roadmap and Chapter 027 handoff; no prior Chapter 028 episode file existed.
+- [x] Continued directly from Chapter 027's lift threshold into the underground concourse.
+- [x] Established a functioning district through public lanes, clinic, markets, inert artifact stalls, supervised training-hall frontage, transit checkpoint and administrative routes.
+- [x] Preserved Akira's injury, latest approved outfit, Stage 0 status, Amaya's missing status and the wrapped/passive pendant in his bag.
+- [x] Kept the Amaya search request at submitted/pending status; no verified lead or rescue promise.
+- [x] Reserved registry results and the Astaroth identification for Chapter 029.
+- [ ] Generate Chapter 028 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
+- [ ] Next production script: Chapter 029 — The Name Astaroth. Begin at the registry corridor reached in Panel 50; preserve the difference between verified records, staff interpretation and unknown facts.
