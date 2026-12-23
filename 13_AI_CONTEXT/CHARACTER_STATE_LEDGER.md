@@ -71,3 +71,5 @@ For each character after each episode, record:
 - State of Akira's memory/perception costs between SOLARIUS and TSUKUYOMI awakenings.
 
 Keep these fields OPEN until the story establishes them.
+
+| 028 | Akira | Enters and surveys a functioning underground civic district; asks to inspect records concerning Amaya | Knows the hidden district includes public services, commerce, transit and supervised training infrastructure; Soren says an Amaya search request is submitted, but no result is known | Injury persists; Stage 0; remains a provisional guest; Amaya missing; pendant wrapped, passive and in his bag; exact time/location labels remain OPEN |
