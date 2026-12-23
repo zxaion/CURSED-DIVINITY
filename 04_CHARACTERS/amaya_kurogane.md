@@ -77,3 +77,10 @@ Her captivity storyline must preserve independent investigation, resistance, and
 
 ## Phase 9 Lunar Authority source note
 Amaya's Lunar Authority is an inherited Divine expression from her genuine Tsukuyomi descent, not full possession of Tsukuyomi's authority. Its core function is to influence continuity and phase relationships through authentic references. It cannot command the Nameless Subject, create missing ritual offerings, or automatically sever a forced Soul Covenant. See `04_CHARACTERS/amaya_lunar_authority_progression.md` for the complete staged model and narrative safeguards.
+
+
+## Daily outfit — owner-selected character sheet (2026-12-24)
+
+**Status: CANON — owner-designated daily outfit reference.** The authoritative clothing specification is 04_CHARACTERS/amaya_daily_outfit.md.
+
+Amaya's default everyday outfit is a cool lavender-purple knitted button-front cardigan with ribbed cuffs and hem, a plain black turtleneck top, a black pleated skirt, dark black tights, and understated black shoes. Preserve her established long wavy silver-lavender hair, violet-purple eyes, and dark-violet star-shaped dangling earrings. Keep the formal, coat, and hoodie looks shown in the sheet as separate costume variations; do not blend them into the default look. This clothing decision does not replace existing biographical or story canon.
