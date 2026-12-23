@@ -887,3 +887,14 @@ Last updated: 2026-12-23
 - [x] Kept Akira Stage 0 and injured, Amaya exhausted, the Moonveil Pendant passive, and the extraction threat unresolved.
 - [ ] Chapter 017 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 018 — Fallen Light after inspecting its current script and Chapter 017 handoff continuity.
+
+
+## 2026-12-23 — Chapter 018 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_018_fallen_light.md` with 50 panel-specific visual execution notes while preserving all original story panels, dialogue, SFX, prompts, and sequence.
+- [x] Added camera/framing refinement, composition, character blocking, facial acting, chamber geography, prop continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- [x] Preserved Astaroth as an unseen presence expressed only through formless pale-light distortion; broken-halo/fractured-wing impressions remain brief and incomplete.
+- [x] Kept the three chamber figures anonymous, the Black Seraphim hierarchy limited to the existing scene, and the report slate unreadable.
+- [x] Preserved the unresponsive Moonveil Pendant, Amaya's located lunar-descendant status, Akira's unclassified/apparently powerless report, and the unresolved “other anomaly” question.
+- [x] Kept Akira Stage 0 and injured, Amaya exhausted, and the Chapter 017 resting-room/key continuity intact. The extraction itself remains reserved for Chapter 019.
+- [ ] Chapter 018 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 019 — The Abduction after inspecting its current script and Chapter 018 extraction-order handoff.
