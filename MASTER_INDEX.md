@@ -256,3 +256,12 @@
 - The exercise is paused and his short orientation window expires, requiring rescheduling. Akira accepts correction and records his decision error; no one is endangered and no live case is affected.
 - No physical practice, power, path, or status expansion. Soren's access suspension, Amaya's off-page status, three separate request processes and passive pendant custody remain unchanged.
 - Artwork, lettering, visual QC and publisher approval remain pending.
+
+
+## Chapter 039 — The Silent Observer
+- English-master production script: [09_EPISODES/chapter_039_the_silent_observer.md](09_EPISODES/chapter_039_the_silent_observer.md)
+- 52 narrative panels. Kael Veyron is introduced through his independent observation of a security route and sealed evidence-container movement; his history and Forced Soul Covenant remain concealed.
+- Akira and Kael form a narrow conditional truce based on verifiable information. Kael notices an unidentified trace pattern on a sealed case; no attribution is established.
+- Akira remains a supervised observer, Stage 0 and unclassified. No physical practice or access expansion; Amaya remains off-page; three request processes remain distinct; pendant remains passive.
+- Chapter 040 must adapt Reina's introduction to the written-medical-clearance restriction; Akira cannot participate in physical drills until clearance is documented.
+- Artwork, lettering, visual QC and publisher approval remain pending.
