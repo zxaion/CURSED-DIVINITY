@@ -870,3 +870,11 @@ Last updated: 2026-12-23
 - [x] Kept the Moonveil Pendant passive and in Amaya's custody; “Lunar Heir” remains the final reveal and “Tsukuyomi” is not introduced.
 - [ ] Chapter 015 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 016 — The Forgotten Name after inspecting its current script and continuity dependencies.
+
+## 2026-12-23 — Chapter 016 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_016_the_forgotten_name.md` with panel-specific visual execution notes for all 50 original story panels.
+- [x] Added camera/framing, composition, blocking, facial acting, lobby geography, carried-record handling, barrier continuity, lighting, lettering space, anatomy, and generation constraints.
+- [x] Preserved the exact story sequence and dialogue; “Tsukuyomi” remains a bloodline designation, Amaya's recognition remains unexplained, and Astaroth remains the final reveal.
+- [x] Kept Akira Stage 0 and injured, Amaya exhausted, the Envoy unnamed, the outside pressure unidentified, and the Moonveil Pendant passive in Amaya's custody.
+- [ ] Chapter 016 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 017 — The Last Dinner after inspecting its current script and continuity dependencies.
