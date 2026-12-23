@@ -215,3 +215,5 @@
 - [Chapter 031 — The Eclipse Order (new 50-panel English-master production script; opens Block II)](09_EPISODES/chapter_031_the_eclipse_order.md)
 
 - [Chapter 032 — Six Paths (new 50-panel English-master production script)](09_EPISODES/chapter_032_six_paths.md)
+
+- [Chapter 033 — The Awakened (new 50-panel English-master production script)](09_EPISODES/chapter_033_the_awakened.md)
