@@ -1121,7 +1121,7 @@
 - Mystery figures remain separate unless later evidence explicitly connects them. No artwork or publisher approval is implied.
 
 ## 2026-12-24 — Phase 14 remediation implementation before Chapter 034
-- Applied the standardized injury continuity profile to Chapters 024, 025, 031 and 033.
+- Applied the standardized injury continuity profile to Chapters 024–033.
 - Reworked Chapter 032 Panels 45–50 to remove a redundant blank-path retest and establish a practical lesson about path expression versus competence, conditioning and judgment.
 - Updated Chapter 032's handoff and Chapter 033 Panels 01–03 to maintain exact location continuity into the candidate floor.
 - Added PHASE_14_REMEDIATION_IMPLEMENTATION_AND_FORWARD_CONTINUITY.md to distinguish completed episode repairs from future requirements for Chapters 034–052, including Soren's agency, pending-request consequences and Amaya's parallel arc.
