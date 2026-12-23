@@ -1058,3 +1058,11 @@
 - Introduced a non-graphic medical ward and an unidentified creature behind stable layered containment seals.
 - Reserved the full underground concourse reveal for Panel 50 and detailed social exploration for Chapter 028.
 - Added Chapter 028 handoff and panel-level visual execution notes. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 028 — The World Beneath
+- Created `09_EPISODES/chapter_028_the_world_beneath.md` as a new 50-panel English-master production script from the Saga I roadmap and Chapter 027 handoff.
+- Continued from the lift threshold and established a functioning underground civic district without claiming to map the full hidden world.
+- Kept Akira's current outfit, injury and Stage 0 restrictions; Amaya remains missing and the Moonveil Pendant remains wrapped, passive and in Akira's custody.
+- Confirmed only that the Amaya search request was submitted; no result or rescue guarantee is implied.
+- Reserved registry results and the Astaroth identification for Chapter 029.
+- Updated current state, next tasks, continuity, character-state and chronology records. Artwork, lettering, visual QC and publisher approval remain pending.
