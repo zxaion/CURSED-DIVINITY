@@ -52,3 +52,8 @@ Before scripting a reveal, verify:
 - Assign the Ash Register major investigation/payoff range only after chronology and character-state integration.
 - Track which characters know the Stone's ordinary activation rules versus the Threefold Offering.
 - Track the Nameless Subject mystery without prematurely defining its final response.
+
+## 6. Chapter 043 evidence addition — Amaya's transfer hold
+| ID | Evidence | Directly established | Not established / payoff control |
+|---|---|---|---|
+| M-13 | Chapter 043 — duplicated seal reference in an anonymized transfer docket | Amaya notices the same seal reference on two entries, refuses to confirm the packet count, and causes a transfer instruction to be placed on HOLD pending reconciliation. Her supervised access to the folio is then withdrawn temporarily. | Packet contents, destination, transfer subject, staff identities, captor, faction, route, and the recipient of the Chapter 017 encrypted message remain unknown. Akira does not know this event. Do not connect it to Kael's sealed-case trace, the Moonveil Pendant, or any of the three pending Akira-side requests without later evidence. |
