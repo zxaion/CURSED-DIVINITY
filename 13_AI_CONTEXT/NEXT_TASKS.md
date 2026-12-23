@@ -761,3 +761,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 031 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
 - [ ] Next production script: Chapter 032 — Six Paths. Use six distinct controlled demonstrations; explain introductory differences without turning the sequence into an exhaustive lecture or assigning Akira a path.
+
+
+## 2026-12-24 — Chapter 032 — Six Paths
+- [x] Created `09_EPISODES/chapter_032_six_paths.md` as a new 50-panel English-master production script.
+- [x] Demonstrated exactly six recognized Eidolon paths: Aura, Arcana, Soul, Curse, Divine and Abyssal.
+- [x] Kept demonstrations controlled and distinct; no injuries, destructive spectacle, portal or realm breach.
+- [x] Explained hybrids only as requiring compatibility and training; no automatic superiority or path assignment.
+- [x] Preserved Akira's Stage 0, injury, latest outfit, unclassified status and ordinary temporary band.
+- [x] Preserved Amaya's missing status, three separate pending requests and passive pendant custody.
+- [ ] Generate Chapter 032 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
+- [ ] Next production script: Chapter 033 — The Awakened. Show candidate daily life and social pressure through a small supervised group; do not introduce the entire supporting cast at once.
