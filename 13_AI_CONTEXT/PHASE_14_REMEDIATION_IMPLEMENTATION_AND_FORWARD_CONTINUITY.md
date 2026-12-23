@@ -151,3 +151,11 @@ All episode scripts remain drafts pending publisher review. Artwork generation, 
 - Chapter 041 must adapt its planned team exercise to the same restriction; do not restore physical participation without an explicit in-story written clearance.
 - Amaya's first independent, verifiable, non-location-specific consequence remains due by Chapter 043.
 - Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+## 11. Chapter 041 implementation result
+- Chapter 041 — A Bad First Impression is complete as a 54-panel English-master production script at `09_EPISODES/chapter_041_a_bad_first_impression.md`.
+- The planned moving-target team exercise was adapted to Akira's continuing no-physical-participation restriction. Akira stays at a fixed observation station and uses a voice-only report/acknowledgment protocol; Reina and a cleared partner perform the floor exercise.
+- The first run fails through two distinct errors: Akira issues an unconfirmed tactical change, and Reina dismisses a potentially useful report without checking. A simplified repeat succeeds after both correct their communication process.
+- No medical clearance, physical skill acquisition, path or power is added. Akira remains Stage 0, unclassified and provisional supervised observer only.
+- Chapter 042 introduces Lucien Valcrest through a controlled Arcana demonstration. Chapter 043 must execute Amaya's first verifiable, non-location-specific independent consequence under the Phase 13 reveal limits.
+- Artwork, lettering, visual QC and publisher approval remain separate pending gates.
