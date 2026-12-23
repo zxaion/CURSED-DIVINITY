@@ -1023,3 +1023,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Formal, coat, and hoodie costumes remain separate variations; do not combine their components with the default daily outfit without a scripted costume change.
 - Added 04_CHARACTERS/amaya_daily_outfit.md; synchronized the Amaya profile, character index, Master Index, and changelog.
 - No biography, age, bloodline, power, chronology, or story-state information was changed.
+
+
+## 2026-12-24 — Akira daily outfit continuity lock
+- Owner's supplied Akira turnaround / expression sheet revises Standard Casual as the default daily outfit.
+- Default: predominantly black zip-front hooded jacket, one narrow light stripe across upper back only, white crew-neck T-shirt, black cargo joggers with side pockets and blue hanging straps, black-white-blue high-top sneakers.
+- Do not retain broad white front/sleeve panels or the blue sleeve patch from the superseded default design.
+- Preserve Akira's black layered hair, deep-black eyes, face identity, and body proportions.
+- The other four approved everyday looks remain separate wardrobe alternatives; ordinary combat uses the outfit already selected for that scene.
+- Authoritative production details: 04_CHARACTERS/akira_daily_outfit.md.
