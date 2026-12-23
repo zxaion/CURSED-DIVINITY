@@ -20,6 +20,14 @@ A trainee's technique briefly becomes unstable. The instructor stops it using es
 
 ## 2. Canon and continuity locks
 
+### Injury continuity lock — Phase 13 implementation
+- The primary persistent injury originates in Chapter 011. Chapter 024 aggravates the same shoulder/adjacent-side discomfort; do not portray it as a separate new injury.
+- Akira can perform ordinary movement carefully, but reaching, twisting, lifting, bracing and sudden exertion remain uncomfortable or limited. Show guarded movement and reduced range rather than graphic injury detail.
+- No confirmed fracture, dislocation, internal injury, neurological issue, precise diagnosis, treatment course or recovery date exists. Do not invent one.
+- Keep the same injured side consistent. Where the earlier visual script does not establish left/right clearly, use neutral injured-side framing rather than guessing or reversing it.
+- A medical check may record observed limitations only. Improvement must be gradual and demonstrated; no instant recovery.
+
+
 ### Akira
 - Preserve established identity: messy layered deep-black hair, deep-black eyes, approved face and proportions.
 - Latest owner-approved outfit: predominantly solid-black zip-front hooded jacket; one narrow light stripe on the upper back only; plain white crew-neck T-shirt; loose black cargo joggers with side cargo pockets and narrow blue hanging straps; black-white-blue high-top sneakers. No broad white jacket panels, blue sleeve patch, low-top shoes, extra jewelry, logos or armor.
