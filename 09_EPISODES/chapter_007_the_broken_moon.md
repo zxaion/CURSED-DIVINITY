@@ -1,4 +1,6 @@
 # CHAPTER 007 — THE BROKEN MOON
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -49,7 +51,7 @@ Akira briefly sees pale symbols suspended in the sky, but cannot retain their ex
 
 **Amaya:** approved silver-lavender hair, lavender-purple eyes, star-shaped earrings. Her protective urgency should contrast with her usual composure.
 
-**Akira:** approved appearance and casual outfit. His response is observation and concern, not sudden combat competence.
+**Akira:** approved appearance and revised canonical daily outfit. His response is observation and concern, not sudden combat competence.
 
 **Pendant:** small old pendant with a fixed engraved mark. Keep the design consistent with the approved reference if available; do not invent extra ornamentation or a new mechanism.
 
@@ -496,7 +498,7 @@ Akira briefly sees pale symbols suspended in the sky, but cannot retain their ex
 This pass supplements the existing script without replacing its dialogue, SFX, or story beats. The exact visual prompts below are production locks for consistent panel generation.
 
 ### Global continuity and generation locks
-- **Character identity:** use the approved Akira and Amaya references. Akira retains layered black hair, deep-black eyes, approved face/proportions, and his established casual outfit. Amaya retains long silver-lavender hair, lavender-purple eyes, star-shaped earrings, approved face/proportions, and established outfit.
+- **Character identity:** use the approved Akira and Amaya references. Akira retains layered black hair, deep-black eyes, approved face/proportions, and his established revised canonical daily outfit. Amaya retains long silver-lavender hair, lavender-purple eyes, star-shaped earrings, approved face/proportions, and established outfit.
 - **Style:** Japanese-anime character construction within the established premium Korean manhwa WEBTOON panel finish; intentional linework, painterly color, cinematic natural light, no photorealistic redesign or cel-shading shift.
 - **Time and geography:** one continuous early-evening-to-night outing. Preserve the commercial lane, intersection, side street, rooflines, and Moon orientation. Do not mirror screen direction between adjacent panels.
 - **Moon rule:** the astronomical Moon remains physically whole. The dark seam is a cross-realm continuity distortion, visible only from selected angles and never a crack in lunar rock. No debris, crater damage, explosion, or universal stable seam.
