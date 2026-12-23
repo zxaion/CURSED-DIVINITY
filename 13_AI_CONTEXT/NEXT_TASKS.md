@@ -704,3 +704,16 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 026 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next production script: Chapter 027 — The Hidden Entrance. Only begin the concealed route in Chapter 027; keep Chapter 026's agreement conditional and Amaya's location unknown.
+
+
+## 2026-12-24 — Chapter 027 — The Hidden Entrance
+- [x] Authored `09_EPISODES/chapter_027_the_hidden_entrance.md` as a new 50-panel English-master script from the approved Saga I outline.
+- [x] Connected Chapter 026's provisional agreement to Soren's escort through a concealed entrance housed in an ordinary building.
+- [x] Added layered doors, spatially disorienting corridors, recurring architectural anchors, and a lift descent beyond the building's apparent dimensions.
+- [x] Kept Akira's observations grounded in ordinary reasoning; no supernatural perception, active anomaly, or Eidolon path is granted.
+- [x] Introduced a non-graphic medical ward and an unidentified, stable contained entity without revealing identity, species, or powers.
+- [x] Preserved injury, latest approved outfit, Stage 0 status, Amaya's missing status, and passive pendant custody.
+- [x] Reserved the full underground concourse reveal for Panel 50; its social details and local conflicts remain for Chapter 028.
+- [ ] Generate Chapter 027 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next production script: Chapter 028 — The World Beneath. Start at the lift threshold; preserve the hidden concourse geography and keep Amaya's location unknown.
