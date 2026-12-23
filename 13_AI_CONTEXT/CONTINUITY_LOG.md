@@ -991,3 +991,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The Moonveil Pendant remains passive and unresponsive. Amaya is reported located and visually confirmed by the Envoy; the “other anomaly” remains a question, and Akira is reported unclassified/apparently powerless. Akira remains Stage 0 and injured; Amaya remains exhausted.
 - Panels 45–47 return to the Chapter 017 temporary resting place. Akira sleeps with his continuing injury; Amaya remains awake and exhausted; the plain spare key stays beside Akira's phone. No pendant transfer or extraction is depicted.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+
+## 2026-12-23 — Chapter 019 detailed production revision
+- Expanded `09_EPISODES/chapter_019_the_abduction.md` with 50 panel-specific visual execution entries while preserving the existing 50 story panels, dialogue, SFX, camera directions, image prompts, and sequence.
+- Added camera/framing, composition, character blocking, facial acting, room/service-corridor geography, entry-door and trolley staging, barrier/threshold continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- The temporary resting room continues from Chapter 017–018. Akira's Chapter 011 injury remains present and limits movement; the plain spare key and phone are collected in Panel 09. Akira remains Stage 0 and uses only ordinary improvisation.
+- The Envoy retains the established human-facing appearance and plain dark formal clothing. Operatives remain anonymous; no new names, ranks, insignia, species, or identifying details are introduced.
+- The barrier remains a translucent spatial divider. Amaya's stronger silver seal briefly opens a narrow gap, reveals the crescent mark, and becomes unstable. The backlash originates from the failing seal and throws Akira back; Akira does not generate or control it.
+- Amaya deliberately lowers the defense to avoid exposing Akira to further backlash, then allows the operatives to take custody. Her exhaustion and the cost of the seal remain visible.
+- **Moonveil Pendant custody transfer:** In Panel 42 the pendant slips from Amaya's concealed custody and falls near the barrier. It remains on the floor after the threshold closes; Akira visibly collects it in Panel 48. The Artifact Custody Ledger now records Amaya → floor → Akira. The pendant remains passive and retains only its pre-existing incomplete phase-imprint.
+- The prepared spatial threshold's destination and mechanics remain unknown. The broken moon briefly brightens in Panel 50, but no beam, signal, reflection, response, or causal connection to the pendant is established.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
