@@ -1226,3 +1226,11 @@ Last updated: 2026-12-23
 - [ ] Next two-chapter batch: Chapters 046–047 — Seraphine Noctis and the ethics/limits of curse research.
 
 - [x] Chapter 045 — The Hungry Spirit: 49 sequential narrative panels. Miko's outdated archive map leads to a wrong aisle; Akira respects the restricted boundary and records only a damaged public index fragment. The surviving mark indicates only an old category associated with curse contamination, not a confirmed case or actionable lead.
+
+
+## Chapters 046–047 — 2026-12-24
+- [x] Chapter 046 — The Forbidden Scholar: 48-panel English-master production script created. Seraphine Noctis debuts; curse signature, cursed entity, and contaminated environment are distinguished; informed-consent and research-access limits are explicit.
+- [x] Chapter 047 — The Cursed Laboratory: 50-panel English-master production script created. A monitoring-indicator discrepancy is isolated and recorded separately from the inert specimen; Akira contributes only an ordinary visual observation from the visitor gallery.
+- [x] Seraphine's debut window reconciled to Chapter 046 in the Batch 01 register, matching the active Saga I outline.
+- [x] Continuity preserved: Akira remains Stage 0/unclassified and observer-only; no test, power, path, clearance, or field role; Amaya's parallel thread, three pending requests, pendant custody, Soren restrictions, injury, Miko knowledge limits, and Kael mystery remain unchanged.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain pending.
