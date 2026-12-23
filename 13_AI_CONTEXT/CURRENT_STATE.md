@@ -991,7 +991,7 @@ Last updated: 2026-12-23
 - [x] Specified the final instrument reading as two abstract contradictory traces only; no diagnosis, cause, or awakening is revealed.
 - [x] Added global production locks and a 50-panel acceptance checklist.
 - [ ] Chapter 024 artwork, lettering, visual QC, and publisher approval remain pending.
-- [ ] Next visual/script production task: Chapter 025 — The Unclassified Boy. The repository currently records its outline beats in NEXT_TASKS; no Chapter 025 episode script file was found during this revision.
+- [x] Chapter 025 — The Unclassified Boy is now present as a new 50-panel English-master script with 50 panel-specific visual-execution notes; artwork and publisher gates remain pending.
 
 
 ## 2026-12-24 — Chapter 025 production script created
@@ -1006,3 +1006,15 @@ Last updated: 2026-12-23
 - [x] Final classification display reads exactly `UNREGISTERED ANOMALY — NULL SIGNATURE`; no diagnosis or full NULL GENESIS explanation is revealed.
 - [ ] Chapter 025 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Next script: Chapter 026 — A Deal with Hunters. Continue from the assessment dispute and Akira's request for an Amaya search; make any alliance conditional and negotiated.
+
+
+## 2026-12-24 — Chapter 026 production script created
+- [x] Created `09_EPISODES/chapter_026_a_deal_with_hunters.md` as a new 50-panel English-master script from the Saga I outline.
+- [x] Continued directly from Chapter 025's unresolved NULL SIGNATURE assessment into a conditional negotiation with the Eclipse Order.
+- [x] Established temporary protection, supervised selected-record access, a documented Amaya search request, and future supervised training subject to recovery and assessment.
+- [x] Kept Akira's cooperation provisional: he does not join unconditionally or surrender his personal clue.
+- [x] Preserved Akira's injury, latest owner-approved outfit, Stage 0 status, Amaya's missing status, and passive Moonveil Pendant custody.
+- [x] Kept Soren's authority limited and the Order's trustworthiness unresolved.
+- [x] Ended with an unnamed senior official's exact instruction: “Do not let the Divine Watchers learn he has appeared.” No Watcher lore or motive is revealed.
+- [ ] Chapter 026 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next script: Chapter 027 — The Hidden Entrance. Begin the concealed-route sequence only now; preserve the provisional agreement and do not show the underground concourse before its planned reveal.
