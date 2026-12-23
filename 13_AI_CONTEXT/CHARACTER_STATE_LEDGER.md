@@ -40,36 +40,3 @@
 
 | 026 | Akira | Accepts provisional cooperation with the Eclipse Order: temporary protection, supervised selected-record access, a requested Amaya search, and conditional future training after recovery/assessment | Knows the Order has not promised to find Amaya; remains suspicious of its secrecy. Does not learn the meaning of NULL SIGNATURE or the Divine Watchers' role | Injury persists; Stage 0; pendant remains in his custody; exact temporary accommodation and search progress to be tracked in later chapters |
 | 027 | Akira | Escorted by Soren through concealed access route into underground concourse; remains temporary guest with limited clearance | Learns that the Order maintains a hidden medical ward and containment infrastructure; observes spatial inconsistencies by ordinary reasoning; no knowledge of route mechanism or contained entity | Injury persists; Stage 0; latest outfit unchanged; Amaya missing; pendant wrapped, passive, and in his bag |
-
-## 4. Power-state controls
-- Akira's NULL GENESIS stages: Stage 0 Dormant Irregularity → Stage I NULL SIGHT → Stage II NULL TRACE → Stage III NULL DOMAIN → Stage IV GENESIS NULL. Stages are not automatically unlocked by chapter number.
-- SOLARIUS and TSUKUYOMI are distinct Origin transformations. NULL GENESIS is not an Origin transformation.
-- Amaya's Lunar Authority stages: Lunar Echo → Moonlit Perception → Anchor Thread → Counterphase → Lunar Accord. Earned states, not automatic chapter rewards.
-- Kael's Soul Rebellion: Resistance → Reversal → Sovereignty. Sovereignty blocks direct governance of will but does not automatically erase residual Covenant effects.
-- Record each activation's trigger, target, duration, cost, counter, and recovery condition.
-
-## 5. Mandatory update template
-For each character after each episode, record:
-- location / realm;
-- relative day and time;
-- physical condition and injury;
-- treatment and elapsed recovery;
-- fatigue and temporary impairment;
-- power stage and active restrictions;
-- knowledge (confirmed / suspected / false belief / unknown);
-- relationships and allegiance;
-- active objective;
-- artifact possession or custody;
-- source chapter and scene.
-
-## 6. Unresolved state questions
-- Akira's precise injury and recovery course after Chapter 085.
-- Amaya's exact location, actions, and elapsed captivity time before Chapter 151.
-- Kael's on-page Covenant stage and knowledge at Chapter 039.
-- Bound Witness identity and post-incident condition.
-- Exact Stone knowledge held by each character before Chapters 189–191.
-- State of Akira's memory/perception costs between SOLARIUS and TSUKUYOMI awakenings.
-
-Keep these fields OPEN until the story establishes them.
-
-| 028 | Akira | Enters and surveys a functioning underground civic district; asks to inspect records concerning Amaya | Knows the hidden district includes public services, commerce, transit and supervised training infrastructure; Soren says an Amaya search request is submitted, but no result is known | Injury persists; Stage 0; remains a provisional guest; Amaya missing; pendant wrapped, passive and in his bag; exact time/location labels remain OPEN |
