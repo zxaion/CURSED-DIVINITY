@@ -1113,3 +1113,9 @@
 - Found the overall story backbone coherent and not fundamentally monotonous; identified a procedural-pacing risk in Chapters 025–033, repeated unclassified-status beats, the Chapter 016–017 barrier transition, injury-profile tracking, and the need to plan Amaya's independent post-abduction thread.
 - Confirmed the 50 narrative-panel structure across the audited episodes; Chapters 014, 015, 018 and 019 contain an additional 50-panel visual-execution pass, not 100 story panels.
 - Added prioritized recommendations for Chapters 034–045. No episode scripts or canon facts were changed by this audit.
+
+## 2026-12-24 — Phase 13 continuity repair and character-arc planning
+- Updated Chapter 016 and Chapter 017 to make the barrier fluctuation and the siblings' temporary side-route departure legible without confirming barrier destruction, a portal, or the identity of the outside pressure.
+- Added `13_AI_CONTEXT/PHASE_13_CONTINUITY_REPAIR_AND_AMAYA_PARALLEL_ARC.md` with the conservative Akira injury lock, current recovery constraints, Amaya's independent Saga I arc plan, and mystery-figure differentiation matrix.
+- Amaya's exact location and the recipient of her Chapter 017 encrypted message remain unresolved. The plan introduces staged evidence and meaningful decisions rather than unsanctioned captivity scenes.
+- Mystery figures remain separate unless later evidence explicitly connects them. No artwork or publisher approval is implied.
