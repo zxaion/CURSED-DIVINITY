@@ -95,3 +95,8 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **C-29:** Chapter 043 — supervised low-risk calibration review; external marker shift and safe shutdown. Relative placement follows Chapter 042; exact day/time and elapsed duration remain OPEN.
 - **Amaya parallel thread:** Chapter 043 shows a separate administrative event in which Amaya's refusal to confirm a duplicated seal reference places a transfer instruction on HOLD. Its synchronization against Akira's Chapter 043 training scene is not fixed; exact location, elapsed time and destination remain OPEN.
 - Do not infer that the transfer docket, sealed case observed by Kael, Moonveil Pendant, or any Akira-side request are connected. No such connection is established.
+
+## Chapter 044–045 chronology checkpoint — 2026-12-24
+- **C-30:** Chapter 044 — Miko's first on-page appearance in the supervised storage annex; ration-account incident and partial symbol recognition. Relative placement follows Chapter 043; exact day/time and elapsed duration remain OPEN.
+- **C-31:** Chapter 045 — supervised consultation of a damaged public archive index; Miko's outdated memory leads to a wrong aisle; a partial curse-contamination category fragment is observed. Relative placement follows Chapter 044; exact day/time and elapsed duration remain OPEN.
+- The Chapter 045 archive fragment is not connected to the Amaya transfer docket, Kael's sealed-case trace, the Moonveil Pendant or any pending Akira-side request. No such link is established.
