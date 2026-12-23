@@ -1224,3 +1224,5 @@ Last updated: 2026-12-23
 - [x] Preserved Amaya's Chapter 043 transfer-hold mystery without connecting it to Miko or the archive. Three Akira-side requests, pendant custody, Soren restrictions, and Kael's unresolved thread remain unchanged.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
 - [ ] Next two-chapter batch: Chapters 046–047 — Seraphine Noctis and the ethics/limits of curse research.
+
+- [x] Chapter 045 — The Hungry Spirit: 49 sequential narrative panels. Miko's outdated archive map leads to a wrong aisle; Akira respects the restricted boundary and records only a damaged public index fragment. The surviving mark indicates only an old category associated with curse contamination, not a confirmed case or actionable lead.
