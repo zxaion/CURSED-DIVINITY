@@ -942,3 +942,11 @@
 - Preserved Akira's Stage 0/injured status, Amaya's unknown location and condition, the passive Moonveil Pendant in Akira's custody, and the exact unknown-sender message.
 - Updated the Artifact Custody Ledger to confirm that Akira retains the pendant throughout Chapter 020; no new transfer or activation occurs.
 - Added separate lineart/color, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+
+## 2026-12-24 — Amaya daily outfit approved
+- Added 04_CHARACTERS/amaya_daily_outfit.md as the authoritative production specification for Amaya's everyday costume.
+- Owner-supplied character sheet establishes the lavender-purple knitted cardigan, black turtleneck, black pleated skirt, black tights, and understated black shoes as the default daily outfit.
+- Preserved Amaya's established silver-lavender hair, violet eyes, and star-shaped earrings as identity anchors.
+- Kept formal, coat, and hoodie looks as separate costume variations; they are not mixed into the default outfit.
+- Updated Amaya's character profile, character index, and master index. The sheet's biographical text does not replace existing repository biography or canon.
