@@ -271,3 +271,14 @@
 
 ### Chapter 041 — A Bad First Impression
 - `09_EPISODES/chapter_041_a_bad_first_impression.md` — 54-panel English-master production script. Akira's observation-only communication role and Reina's floor participation produce a failed first run and a corrected repeat; no medical restriction is bypassed.
+
+## Chapter 042 — The Arcane Prodigy
+- English-master production script: [09_EPISODES/chapter_042_the_arcane_prodigy.md](09_EPISODES/chapter_042_the_arcane_prodigy.md)
+- 52 narrative panels. Lucien Valcrest's first on-page appearance; a controlled three-stage Arcana demonstration establishes genuine technical mastery. Akira remains observer-only.
+- Lucien's first appearance is reconciled to Chapter 042; his longer academy arc continues into Saga II.
+
+## Chapter 043 — The Perfect Failure
+- English-master production script: [09_EPISODES/chapter_043_the_perfect_failure.md](09_EPISODES/chapter_043_the_perfect_failure.md)
+- 52 narrative panels. A worn external calibration marker causes a safe shutdown while Lucien's core formula remains sound.
+- Amaya's first verifiable, non-location-specific independent consequence is shown: her refusal to confirm a duplicated seal reference places a transfer instruction on HOLD. Location, destination and contents remain concealed.
+- Artwork, lettering, visual QC and publisher approval remain pending.
