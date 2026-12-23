@@ -1090,3 +1090,11 @@
 - Registered a narrow request for verified Amaya-related information, while keeping it separate from the existing Amaya search and Chapter 030 provenance-comparison request. All remain pending.
 - Preserved Akira's latest outfit, injury, Stage 0 status, provisional guest status, Amaya's missing status and passive Moonveil Pendant custody.
 - Ended on the blank Eidolon-path field; no power or path is granted. Chapter 032 handoff introduces the six paths through controlled demonstrations. Artwork, lettering, visual QC and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 032 — Six Paths
+- Created `09_EPISODES/chapter_032_six_paths.md` as a new 50-panel English-master production script from the approved Chapters 031–060 outline and Eidolon system canon.
+- Introduced all six recognized paths through separate controlled demonstrations: Aura, Arcana, Soul, Curse, Divine and Abyssal.
+- Distinguished the paths without ranking them; introduced hybrid disciplines only as requiring compatibility and training.
+- Kept Soul's training signature harmless and non-sentient, Curse's target inert, Divine's source unspecified, and Abyssal's distortion contained with no portal or destructive event.
+- Akira remains injured, Stage 0, unclassified and without supernatural perception or usable ability. The temporary evaluation band remains ordinary equipment and returns no path indicator.
+- Preserved Amaya's missing/off-page status, all three pending search/information requests, and the wrapped passive Moonveil Pendant in Akira's custody. Chapter 033 handoff moves to a supervised candidate group. Artwork, lettering, visual QC and publisher approval remain pending.
