@@ -1148,3 +1148,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Staff note that Akira has no registered Eidolon path, but this is not a new diagnosis or power reveal.
 - Amaya remains missing. Moonveil Pendant remains wrapped, passive, concealed in Akira's bag, and in his custody; it does not react to the entrance.
 - The underground concourse is shown only in Panel 50. Chapter 028 owns the detailed reveal of its society, markets, services, and local conflicts.
+
+## 2026-12-24 — Chapter 028 continuity lock
+- Chapter 028 begins at the same lift threshold where Chapter 027 ends; the exact date, elapsed time and duration in the concourse remain OPEN.
+- The underground concourse is established as a functioning district with public lanes, clinic, market, inert secured artifact stalls, supervised training-hall frontage, transit checkpoint, public waiting area and administrative corridor. This is not a complete map or full description of the hidden world.
+- The route geography is fixed for this chapter: lift threshold → central pedestrian lane → clinic frontage → market lane → artifact stall → training hall frontage → guarded transit gate → raised overlook → quieter waiting alcove → administrative corridor.
+- Akira remains Stage 0 and injured. His current owner-approved black zip-front hoodie outfit remains mandatory. Observations of the district and architectural anchors are ordinary reasoning, not supernatural perception.
+- Akira remains focused on Amaya. Soren confirms that a search request has been submitted, but no verified result, location, timeline or rescue guarantee exists.
+- Amaya remains missing and off-page. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody; it does not react to the district.
+- No named new faction, wanted notice, Astaroth identification, registry result, new creature, fight, breach or training sequence is introduced.
+- Chapter 029 begins at the administrative/registry corridor. Any record must be distinguished from interpretation and unverified claims.
