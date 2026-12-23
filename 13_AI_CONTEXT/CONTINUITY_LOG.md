@@ -1289,3 +1289,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The district report introduced in Chapter 046 is upgraded to supervised investigation after readings persist across separate observations. No source, culprit, entity, faction, or link to the Chapter 045 archive fragment is established.
 - Miko's partial memory remains incomplete. Chapter 045 index fragment, Chapter 046 field report, Chapter 047 lab specimen, and monitoring discrepancy remain separate evidence items.
 - Akira remains provisional supervised observer only, Stage 0/unclassified. Injury restriction, outfit, Soren escort scope and access suspension, Chapter 038 rescheduling requirement, three distinct pending requests, Amaya's off-page transfer HOLD, passive wrapped Moonveil Pendant custody, and Kael's unresolved conditional truce/trace remain unchanged.
+
+
+## Chapters 048–049 continuity checkpoint — 2026-12-24
+- Chapter 048 assembles the first supervised field team: unnamed authorized team leader, Reina Ashford (defensive/frontline), Lucien Valcrest (controlled Arcana analysis), Seraphine Noctis (curse research oversight), Soren Vale (Akira escort), and Akira (observation, route notes, evidence logging only). Miko remains at the supervised base/visitor area and is not a combat asset.
+- Akira objects to his limited assignment because he wants information about Amaya, but accepts the legitimate observer role. No field-candidate status, combat authorization, Eclipse Order membership, medical clearance, physical training, path, or power is granted.
+- Mission objectives are perimeter mapping, locating the reading source, and civilian protection. Retreat is mandatory if threat exceeds rating. Communication signals and prohibited actions are briefed.
+- Missing surveillance records are a blank data segment only; no sabotage, deletion actor, or faction is attributed. No verified Black Seraphim connection appears in the briefing.
+- Kael briefly watches the district route map from the briefing-room edge and leaves without joining. His independent investigation remains unconnected.
+- Chapter 049 enters an unnamed abandoned service district. The immediate search zone is clear of civilians for that sweep only; the outer perimeter remains watched.
+- Recent activity is evidenced by shifted maintenance barrier, wheel tracks, disturbed dust, cleared door edge, and active utility status light. No person or culprit is identified.
+- Contamination readings cluster along a service route rather than one building. Lucien maps visible residue; Seraphine finds only a partial signature match to the laboratory sample. No common source/entity/cause is confirmed.
+- Akira records visible evidence from the observer lane with Soren. He does not touch residue, access covers, equipment, or restricted structures, and does not issue tactical orders.
+- The team finds a sealed underground maintenance access door ajar from the inside. No entity is revealed until the next chapter.
+- Amaya remains missing/off-page; Chapter 043 transfer HOLD remains unknown to Akira and unrelated. Three Akira-side request processes remain separate and unchanged. Moonveil Pendant remains wrapped/passive in Akira's closed bag. Soren's access suspension and escort scope remain unchanged; Chapter 038 orientation slot still requires rescheduling. Injury, outfit, Miko knowledge limits, and Kael's trace remain unchanged.
