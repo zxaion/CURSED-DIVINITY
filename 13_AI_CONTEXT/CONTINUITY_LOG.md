@@ -1032,3 +1032,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Preserve Akira's black layered hair, deep-black eyes, face identity, and body proportions.
 - The other four approved everyday looks remain separate wardrobe alternatives; ordinary combat uses the outfit already selected for that scene.
 - Authoritative production details: 04_CHARACTERS/akira_daily_outfit.md.
+
+
+## 2026-12-24 — Global Akira outfit replacement
+- The latest owner-supplied Akira character sheet is now the sole current outfit authority.
+- All previous Akira outfits (including Standard Casual, homewear, casual and alternate designs) are superseded for every panel unless the owner explicitly approves a future variation.
+- Chapter 001–024 scripts now carry a global chapter outfit lock and legacy clothing descriptions have been revised where identified.
+- Canonical clothing: solid-black zip-front hooded jacket with one narrow light stripe on upper back only; white crew-neck T-shirt; black cargo joggers with blue hanging straps and side cargo pockets; black-white-blue high-top sneakers.
+- Preserve Akira's face, layered black hair, deep-black eyes, body proportions, panel action, camera, expressions, props, setting and chronology.
+- Artwork files already rendered are not automatically modified; they require manual or generated visual replacement.
