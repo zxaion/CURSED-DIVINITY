@@ -928,3 +928,11 @@ Last updated: 2026-12-23
 - [x] Locked the lavender cardigan + black turtleneck + black pleated skirt + black tights + black shoes combination.
 - [x] Preserved Amaya's established identity anchors and kept alternate costumes separate.
 - [ ] Apply the outfit lock when revising/generating future Amaya panels; run visual continuity QC across adjacent panels.
+
+
+## 2026-12-24 — Akira daily outfit revision
+- [x] Added 04_CHARACTERS/akira_daily_outfit.md with the revised owner-approved default outfit.
+- [x] Updated Akira's profile and character/master indexes.
+- [x] Locked black zip hoodie, back-only light stripe, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers.
+- [x] Preserved other approved wardrobe variants and Akira's identity.
+- [ ] Apply the revised outfit lock to future Akira panels and perform adjacent-panel visual continuity QC.
