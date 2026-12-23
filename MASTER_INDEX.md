@@ -42,7 +42,7 @@
 - [Master Character Register — Batch 06 (8 Eternal Moon Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_06.md)
 - [Character Arc Engineering Matrix (Proposed)](04_CHARACTERS/character_arc_engineering_proposed.md)
 - [Akira Kurogane — Main Protagonist](04_CHARACTERS/akira_kurogane.md)
-- [Akira Kurogane — Daily Outfit Specification](04_CHARACTERS/akira_daily_outfit.md)
+- [Akira Kurogane — Daily Outfit Specification; latest sheet supersedes all previous outfits](04_CHARACTERS/akira_daily_outfit.md)
 - [Amaya Kurogane](04_CHARACTERS/amaya_kurogane.md)
 - [Amaya Kurogane — Daily Outfit Specification](04_CHARACTERS/amaya_daily_outfit.md)
 - [Amaya — Lunar Authority Progression](04_CHARACTERS/amaya_lunar_authority_progression.md)
