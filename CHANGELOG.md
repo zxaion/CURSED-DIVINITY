@@ -1074,3 +1074,11 @@
 - Limited the classification to “cursed fallen seraph” and kept Astaroth's appearance, full history, curse mechanics, Stone plan and faction hierarchy outside Akira's knowledge.
 - Preserved Akira's injury, latest outfit and Stage 0 status; Amaya remains missing and the pendant remains wrapped, passive and in Akira's custody.
 - Updated current state, next tasks, continuity, character-state and chronology records. Artwork, lettering, visual QC and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 030 — The First Step
+- Created `09_EPISODES/chapter_030_the_first_step.md` as a new 50-panel English-master production script, closing Block I (Chapters 001–030).
+- Continued directly from Chapter 029: Akira requests a supervised provenance comparison of the two partial records attributing command authority to Astaroth.
+- Kept the provenance request submitted for review only; no approval, result, source identity, location or rescue lead is implied.
+- Kept the Amaya search request pending and separate from the provenance review.
+- Preserved Akira's latest approved outfit, injury, Stage 0 status, provisional guest status and passive Moonveil Pendant custody.
+- Established the Chapter 031 / Block II handoff without an unsupported time jump or location change. Artwork, lettering, visual QC and publisher approval remain pending.
