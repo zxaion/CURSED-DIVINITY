@@ -221,3 +221,8 @@
 - [Phase 12 — Saga I Story, Pacing & Dramatic Audit (Chapters 001–033)](13_AI_CONTEXT/PHASE_12_SAGA_I_STORY_PACING_AND_DRAMATIC_AUDIT_001-033.md)
 
 - [Phase 13 — Continuity Repair & Amaya Parallel Arc Plan](13_AI_CONTEXT/PHASE_13_CONTINUITY_REPAIR_AND_AMAYA_PARALLEL_ARC.md)
+
+## Phase 14 — Remediation implementation and forward continuity
+- Phase 14 remediation record: 13_AI_CONTEXT/PHASE_14_REMEDIATION_IMPLEMENTATION_AND_FORWARD_CONTINUITY.md
+- Applied episode fixes: Chapters 024, 025, 031, 032 and 033; Chapter 016–017 bridge retained.
+- Forward controls: Chapter 034 multidimensional evaluation; Chapter 035 consequential institutional decision and Soren choice; Chapters 036–038 varied training arc; Chapters 039–052 Amaya parallel arc execution gates.
