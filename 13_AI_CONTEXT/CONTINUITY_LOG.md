@@ -979,3 +979,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The final encrypted message remains exactly “If they come tonight, keep him out of this.” The recipient, identity, affiliation, delivery status, and reply remain unknown.
 - The barrier's status and cause remain unresolved; the Moonveil Pendant remains passive, concealed, and in Amaya's custody. The extraction threat is not resolved.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+
+## 2026-12-23 — Chapter 018 detailed production revision
+- Expanded `09_EPISODES/chapter_018_fallen_light.md` with 50 panel-specific visual execution entries while preserving the existing 50 story panels, dialogue, SFX, image prompts, and sequence.
+- Added camera/framing, composition, blocking, facial acting, chamber geography, emblem/pool continuity, report-slate handling, lighting, lettering-space, anatomy, and image-generation constraints.
+- The hidden chamber remains one narrow bridge over one dark pool, with the same damaged celestial emblem suspended on the central axis. No extra architecture, devices, readable markings, or symbols were added.
+- Astaroth remains physically unseen and formless. Broken-halo and fractured-wing impressions are brief, incomplete abstractions only; no head, face, body, or identifiable angelic anatomy is shown.
+- The three chamber figures remain anonymous: one subordinate and two operatives. Their positions and plain dark uniforms are kept consistent; no personal names, ranks, insignia, species, or individual identifiers are introduced.
+- The report slate remains plain, dark, turned away, and unreadable. The emblem remains damaged and unchanged; the pool reflects only established objects and subtle distortions.
+- The Moonveil Pendant remains passive and unresponsive. Amaya is reported located and visually confirmed by the Envoy; the “other anomaly” remains a question, and Akira is reported unclassified/apparently powerless. Akira remains Stage 0 and injured; Amaya remains exhausted.
+- Panels 45–47 return to the Chapter 017 temporary resting place. Akira sleeps with his continuing injury; Amaya remains awake and exhausted; the plain spare key stays beside Akira's phone. No pendant transfer or extraction is depicted.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
