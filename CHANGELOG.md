@@ -1018,3 +1018,13 @@
 - Preserved Amaya's missing status and the passive Moonveil Pendant in Akira's bag.
 - Kept the distant cursed entity indistinct and aligned the amber wrist alert with Chapter 024.
 - Added global production controls and a panel acceptance checklist. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 024 detailed visual production revision
+
+- Expanded `09_EPISODES/chapter_024_you_cant_fight_them.md` with 50 panel-specific visual execution entries while preserving the original 50-panel script, dialogue, SFX, image prompts, and chapter-end state.
+- Applied Akira's latest owner-approved outfit and preserved his Stage 0 status and injury continuity, including worsened shoulder/side discomfort after the impact.
+- Clarified the civilian rescue, Akira's ineffective ordinary strike, and the entity's withdrawal without confirming its destruction.
+- Defined Soren's restrained field marker/barrier and controlled Eidolon plane without expanding the power-system rules.
+- Preserved Amaya's missing status and the passive Moonveil Pendant in Akira's bag.
+- Kept the final diagnostic reading contradictory and unexplained, with no diagnosis or source attribution.
+- Added global production locks and a panel acceptance checklist. Artwork, lettering, visual QC, and publisher approval remain pending.
