@@ -1,4 +1,6 @@
 # CHAPTER 002 — THE LAZY GENIUS
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use the former broad white jacket panels, blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
 ## Complete Vertical WEBTOON Production Script — Detailed Panel Execution Blueprint
 
 **Project:** SEVEN SAGA  
@@ -26,7 +28,7 @@ At home, Akira asks about the old pendant. Amaya gives only the already-establis
 
 ## 2. Continuity locks
 
-- Akira is 17 (working profile) and wears the same approved Standard Casual outfit established for Chapter 001: black-white-blue hooded jacket, plain white T-shirt, dark trousers, blue accent/strap, and black-white-blue sneakers. Preserve the exact Chapter 001 outfit design.
+- Akira is 17 (working profile) and wears the same approved revised canonical daily outfit established for Chapter 001: predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white T-shirt, dark trousers, blue accent/strap, and black-white-blue high-top sneakers. Preserve the exact Chapter 001 outfit design.
 - Akira's identity remains consistent: layered messy deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build.
 - Amaya is 21 (working profile) and uses the approved identity reference: long silver-lavender layered hair, lavender-purple eyes, elegant facial identity, and dark-violet star-shaped dangling earrings. For the home scene, use her established Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, and minimalist black ankle boots.
 - The pendant is described only as an old family object. Do not establish who made it, when it was made, why Amaya has it, or what it does.
@@ -49,7 +51,7 @@ At home, Akira asks about the old pendant. Amaya gives only the already-establis
 
 Use the project-wide owner-approved premium anime-stylized illustration direction: expressive anime character design, clean intentional linework, painterly environmental detail, coherent perspective, and cinematic but scene-appropriate lighting. School backgrounds should feel like a contemporary, ordinary institution rather than a fantasy academy.
 
-**AKIRA ANCHOR:** Match the owner-approved Akira reference and Chapter 001. Medium-length layered messy deep-black hair with irregular fringe, deep-black eyes, refined youthful face, tall lean-athletic proportions. Standard Casual black-white-blue hooded jacket over a plain white T-shirt, dark casual trousers, blue accent/strap, black-white-blue sneakers. Calm observant gaze; dry, understated expressions.
+**AKIRA ANCHOR:** Match the owner-approved Akira reference and Chapter 001. Medium-length layered messy deep-black hair with irregular fringe, deep-black eyes, refined youthful face, tall lean-athletic proportions. revised canonical daily outfit predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only) over a plain white T-shirt, black cargo joggers with blue hanging straps, blue accent/strap, black-white-blue high-top sneakers. Calm observant gaze; dry, understated expressions.
 
 **AMAYA ANCHOR:** Match the owner-approved Amaya reference. Long, voluminous silver-lavender layered hair, luminous lavender-purple eyes, elegant mature-young facial identity, dark-violet star-shaped dangling earrings with metallic details. Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots. Her expression is natural and scene-dependent.
 
@@ -66,7 +68,7 @@ Use the project-wide owner-approved premium anime-stylized illustration directio
 - **Visual action:** An ordinary contemporary school building in the morning. Students enter through the main gate in small groups. Akira is visible near the lower edge of the composition, walking alone.
 - **Text:** None.
 - **SFX:** Distant student chatter.
-- **Image prompt:** Premium anime-stylized WEBTOON illustration of a contemporary Japanese-inspired school exterior in a lived-in urban neighborhood, morning daylight, students entering naturally, Akira Kurogane in the lower foreground wearing his exact Standard Casual outfit, cinematic vertical composition, painterly environment, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON illustration of a contemporary Japanese-inspired school exterior in a lived-in urban neighborhood, morning daylight, students entering naturally, Akira Kurogane in the lower foreground wearing his exact revised canonical daily outfit, cinematic vertical composition, painterly environment, no text.
 - **Continuity:** Establish the school as ordinary and modern; no hidden-world visual cues.
 
 ### PANEL 02
@@ -74,7 +76,7 @@ Use the project-wide owner-approved premium anime-stylized illustration directio
 - **Visual action:** Akira walks along the entrance corridor, one hand in his jacket pocket, looking mildly tired.
 - **Text:** Akira (thought): “A perfectly ordinary day. That would be nice.”
 - **SFX:** Footsteps and hallway ambience.
-- **Image prompt:** Premium anime-stylized WEBTOON medium tracking view of Akira walking through a contemporary school corridor, calm tired expression, exact black-white-blue outfit, students softly out of focus, clean linework and painterly background, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium tracking view of Akira walking through a contemporary school corridor, calm tired expression, exact canonical black hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers, students softly out of focus, clean linework and painterly background, no text.
 - **Continuity:** Akira's clothing and hair match Chapter 001.
 
 ### PANEL 03
@@ -458,7 +460,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 **PANEL 01 — Establish the school**
 - **Framing / composition:** Tall 2:3 establishing frame. Main gate anchors the lower third; school building fills the middle; open morning sky gives breathing room above. Akira is a small but identifiable figure in the lower-left walking toward the entrance, not posed for the camera.
 - **Camera / perspective:** Elevated three-quarter view from across the street, natural 28–35 mm perspective; verticals remain straight.
-- **Performance / continuity:** Akira's head is slightly lowered, shoulders relaxed, pace unhurried. Keep his Standard Casual jacket silhouette and blue accent readable even at small scale.
+- **Performance / continuity:** Akira's head is slightly lowered, shoulders relaxed, pace unhurried. Keep his revised canonical daily outfit jacket silhouette and blue accent readable even at small scale.
 - **Light / palette:** Clear soft morning daylight, neutral concrete, muted school colors, gentle warm edge light. No dramatic supernatural lighting.
 - **Prompt lock:** Ordinary contemporary Japanese-inspired school in a lived-in urban neighborhood; no fantasy academy architecture, no readable signs, no recognizable real school.
 
@@ -690,7 +692,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - **Framing:** Medium interior shot from living area toward entrance. Akira enters frame-left; Amaya is visible in the midground near the living area.
 - **Blocking:** Akira sets his school bag beside the wall, not in the walkway. Amaya sorts a small number of ordinary household items.
 - **Performance:** Amaya's gaze lifts to greet him; Akira answers casually.
-- **Wardrobe:** Akira remains in Standard Casual from school. Amaya wears Elegant Casual Design 01. Keep earrings visible where angle allows.
+- **Wardrobe:** Akira remains in revised canonical daily outfit from school. Amaya wears Elegant Casual Design 01. Keep earrings visible where angle allows.
 
 **PANEL 38 — Shoes**
 - **Framing:** Medium two-shot from entrance side, slightly above waist level.
@@ -793,7 +795,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - **Knowledge:** Knows only that the pendant is an old family object, based on Amaya's statement. He does not learn its maker, origin, function, or relation to the Broken Moon.
 - **Objective:** Continues ordinary school life; his empathy is demonstrated through a small intervention.
 - **Power:** No supernatural ability or NULL GENESIS activation.
-- **Clothing:** Standard Casual remains unchanged.
+- **Clothing:** revised canonical daily outfit remains unchanged.
 
 ### Amaya
 - **Location:** Kurogane apartment in the evening.
@@ -815,7 +817,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ## 7. Art and lettering QC checklist
 
-- [ ] Akira's face, hair, eyes, proportions, and Standard Casual outfit match the approved reference and Chapter 001.
+- [ ] Akira's face, hair, eyes, proportions, and revised canonical daily outfit match the approved reference and Chapter 001.
 - [ ] Amaya's face, silver-lavender hair, lavender eyes, earrings, and Elegant Casual Design 01 match the approved reference.
 - [ ] School and apartment environments remain contemporary and visually consistent.
 - [ ] The display-board mechanism is visually understandable and remains consistent across Panels 03–04 and 10–24.
