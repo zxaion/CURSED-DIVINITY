@@ -1,110 +1,139 @@
 # CHARACTER INDEX
 
-## Main characters
-- **Akira Kurogane** — protagonist; calm, intelligent, sarcastic, and observant; develops NULL GENESIS as a bounded anomaly distinct from Eidolon paths and Origin transformations.
-- **Amaya Kurogane** — Akira's older sister; genuine Tsukuyomi descendant and The Lunar Anchor; abducted by Astaroth's forces and develops her own Lunar Authority through independent decisions. Her canonical daily outfit is the lavender cardigan, black turtleneck, black pleated skirt, and black tights; see amaya_daily_outfit.md.
-- **Astaroth** — cursed fallen angel and central antagonist; seeks to awaken The Nameless Subject — Ketiadaan dan Kesempurnaan — and rebuild the world's order according to his will. His curse restricts his means but does not compel his morality.
+**Authority:** This is the deduplicated directory of named characters for the 700-chapter main series. The seven batch registers are authoritative for individual character details, debut windows, visual locks, and prompts. Faction dossiers are authoritative for faction offices and membership.
 
-## Supporting cast — working concepts
-- **Lucien Valcrest** — arcane prodigy; competitive, perfectionistic mage.
-- **Reina Ashford** — martial-arts fighter from a hunter clan.
-- **Kael Veyron** — former Night Thread operative; stealth and soul-combat specialist; canon central character for the Soul Covenant / Soul Rebellion arc.
-- **Miko** — ancient spirit in a small, mischievous form; potential lore source and comedy character.
-- **Seraphine Noctis** — curse researcher knowledgeable about the Abyss.
+## Main-series roster — 62 characters
 
-Supporting-character status varies by entry; consult each character's authoritative profile. Kael's Shadow Guild history and Soul Rebellion arc are CANON. The current Shadow Guild leadership, bloc voices, compromised broker, and two missing operatives are documented in [Shadow Guild Character Dossier](../06_FACTIONS/shadow_guild_character_dossier.md) (CANON).
+### Batch 01 — Foundation cast (14)
+1. Akira Kurogane
+2. Amaya Kurogane
+3. Astaroth
+4. Cassian Veyr — public alias: The Envoy; early production label: The Man in Black
+5. Eryndor Kest — public label: The Red-Eyed Stranger
+6. Mirelle Sable — public label: The Rooftop Watcher
+7. Alaric Voss — public label: The Unidentified Visitor
+8. Nhalvek — field designation: The Hollow Wraith
+9. Soren Vale
+10. Lucien Valcrest
+11. Reina Ashford
+12. Kael Veyron
+13. Miko
+14. Seraphine Noctis
 
-## Antagonist cadre — CANON faction, separate character roster
-The **Black Seraphim** are Astaroth's organized cadre. Their six-member Inner Choir is Vael Teryn (First Voice), Seris Vhal (Warden of Vows), Odran Kair (Ash Marshal), Elyra Sorn (Keeper of Names), Malrec Thane (Stone Theorist), and Caelis Ruun (Veil Envoy). See [Black Seraphim — Canon Faction Dossier](../06_FACTIONS/black_seraphim.md) for the authoritative hierarchy.
+All fourteen Batch 01 identities are owner-approved for the main series. Earlier working-concept wording for four entries is superseded by that approval. Their individual debut timing remains governed by the register and chapter roadmap.
 
-Belial, Vesper, Nyxara, and other names appearing in earlier roadmap drafts are not automatically members of the Inner Choir. Their final faction affiliation and individual status must be checked against their character-specific source documents before assignment.
+### Batch 02 — Arcane Academy (8)
+15. Oren Halewick
+16. Maelis Rook
+17. Ilyra Fen
+18. Nessa Quill
+19. Darius Kade
+20. Tamsin Wren
+21. Corvin Drae
+22. Pell Ardin
 
-## Protagonist visual reference
-Akira's primary visual reference is the two owner-supplied sheets from 2026-12-18. See [Akira Kurogane — Main Protagonist](akira_kurogane.md) for the complete appearance, outfit modes, weapons, personality, motivations, vulnerabilities, relationships, and power progression.
+### Batch 03 — Lost Kingdom & Lunar Legacy (8)
+23. Nyxara
+24. Belial
+25. Vesper
+26. Edrin Solmere
+27. Rhea Thorn
+28. Hadrik Vale
+29. Orveth
+30. King Avarren
 
-## Approved everyday wardrobe
-Akira's main everyday wardrobe contains five owner-approved looks: Standard Casual (primary/default), Minimal Hoodie, Urban Techwear, Academy Smart Casual, and Relaxed Sweater. Full details and wardrobe continuity rules are in [Akira Kurogane — Main Protagonist](akira_kurogane.md).
+### Batch 04 — Abyssal Descent (8)
+31. Liora Venn
+32. Bram Orrel
+33. Ysolde Marr
+34. Caedran Voss
+35. Ithrek
+36. Nemea Rusk
+37. Olyss Vey
+38. Maera Seln
 
+### Batch 05 — The Divine War (8)
+39. Elian Marrow
+40. Saela Vey
+41. Drevak Sol
+42. Aurelian Dast
+43. Nima Korr
+44. Oryn Tal
+45. Ivara Sen
+46. Minae Park
 
-## Master character register — Batch 01
-See [Master Character Register — Batch 01](master_character_register_batch_01.md) for the 700-chapter roster architecture, 14 foundation character entries, internal identities behind Saga I mystery labels, distinct visual anchors, debut windows, continuity safeguards, and production-ready AI character-sheet prompts.
+### Batch 06 — The Eternal Moon (8)
+47. Ilyan Merrow
+48. Thessa Orwyn
+49. Othric Vael
+50. Caldra Nivane
+51. Veyra Solenne
+52. Rovan Kestrel
+53. Neris Aven
+54. Dema Rill
 
-**Official internal identities added in Batch 01:** Cassian Veyr (publicly “the Envoy” / The Man in Black), Eryndor Kest (publicly The Red-Eyed Stranger), Mirelle Sable (publicly The Rooftop Watcher), Alaric Voss (publicly The Unidentified Visitor), and Nhalvek (one individual cursed entity, field-designated The Hollow Wraith). Their personal names are author-side canon; reader-facing reveals remain controlled by the chapter scripts.
+### Batch 07 — The Last Creation (8)
+55. Elaris Vennor
+56. Tovan Rell
+57. Seryn Olt
+58. Varek Thorne
+59. Isolde Marrin
+60. Halen Voss
+61. Maelin Orra
+62. Rennic Vale
 
+## Additional named faction characters — 14
 
-## Arcane Academy cast — Batch 02
-- **Oren Halewick** — Academy headmaster; institutional authority balancing student safety, independence, and political pressure.
-- **Maelis Rook** — combat and field-survival instructor; emphasizes practical discipline and returning alive.
-- **Ilyra Fen** — Eidolon theory lecturer; documents the limits of the six-discipline classification system.
-- **Nessa Quill** — academy physician; tracks injury, fatigue, and recovery consequences.
-- **Darius Kade** — competitive student and ranking-board rival; disciplined, proud, and not secretly designated as the infiltrator.
-- **Tamsin Wren** — field-support trainee focused on navigation, logistics, observation, and team coordination.
-- **Corvin Drae** — Black Seraphim infiltrator exposed as the Chapter 080 False Student in Chapter 081.
-- **Pell Ardin** — nonbinary archive custodian responsible for access records and provenance.
+These characters are official in their faction dossiers but are not part of the 62-character batch roster above.
 
-See [Master Character Register — Batch 02](master_character_register_batch_02.md) for visual locks, character arcs, continuity safeguards, and individual AI character-sheet prompts. These are written designs; generated artwork remains pending.
+### Black Seraphim — Inner Choir (6)
+- Vael Teryn — First Voice
+- Seris Vhal — Warden of Vows
+- Odran Kair — Ash Marshal
+- Elyra Sorn — Keeper of Names
+- Malrec Thane — Stone Theorist
+- Caelis Ruun — Veil Envoy
 
-## Lost Kingdom & Lunar Legacy cast — Batch 03
-- **Nyxara** — independent watcher observing Akira's expedition from the damaged Lost Kingdom routes; allegiance and motive remain unresolved.
-- **Belial** — the Devourer; named hostile entity from the Chapter 132–137 encounter. Not automatically a Black Seraphim Inner Choir member.
-- **Vesper** — the Dream Eater; consciousness-targeting adversary appearing in Chapter 173. Faction status remains unassigned here.
-- **Edrin Solmere** — surviving descendant known as the Lost Heir; conditional guide and source of partial historical testimony.
-- **Rhea Thorn** — survivor of the missing hunter expedition; provides limited first-hand field evidence.
-- **Hadrik Vale** — keeper of the shadowless village's communal record; protects the village's agency and safety.
-- **Orveth** — one individual ancient guardian beast protecting a forest threshold; not a species or Origin avatar.
-- **King Avarren** — historical king encountered through a biased memory-record in the Soul Archive; not established as a surviving soul.
+Source: [Black Seraphim — Canon Faction Dossier](../06_FACTIONS/black_seraphim.md).
 
-See [Master Character Register — Batch 03](master_character_register_batch_03.md) for full visual locks, narrative functions, individual AI character-sheet prompts, and continuity safeguards.
+### Shadow Guild — additional named cast (8)
+- Sera Venn — Routes Seat
+- Dain Orrel — Contracts Seat
+- Neris Quill — Archives Seat
+- Maelin Rusk — Claims Seat
+- Corven Hale — External Relations Seat and Convener
+- Veyr Salk — compromised broker
+- Tessa Ruun — missing Open Hand route-breaker
+- Iven Marr — missing Open Hand witness-keeper
 
-## Abyssal Descent cast — Batch 04
-- **Liora Venn** — boundary guide and outer-settlement path assessor; first contact in the Abyss who insists that passage is earned through verified evidence and responsible conduct.
-- **Bram Orrel** — senior boundary-marker custodian and maintenance coordinator; represents the practical labor and local responsibility behind the Quiet Country's protective network.
-- **Ysolde Marr** — living witness and record-mender whose testimony cannot be replaced by a memory echo; her consent governs what evidence may leave the Quiet Country.
-- **Caedran Voss** — independent broker selling copied memory impressions as testimony; no confirmed Shadow Guild or Black Seraphim membership.
-- **Ithrek** — one individual cursed entity exploiting narrow mismatches in identity references; not a species or an unrestricted identity-erasure threat.
-- **Nemea Rusk** — Cinder Station archive conservator who verifies provenance marks and split custody paths without being able to restore missing testimony.
-- **Olyss Vey** — Black Seraphim retrieval-unit coordinator with a limited archive-recovery mandate; not an Inner Choir member.
-- **Maera Seln** — independent route-anchor custodian whose conditions shape the party's return plan.
+Source: [Shadow Guild — Canon Character Dossier](../06_FACTIONS/shadow_guild_character_dossier.md).
 
-See [Master Character Register — Batch 04](master_character_register_batch_04.md) for full visual locks, narrative functions, individual English AI character-sheet prompts, relationship mapping, and continuity safeguards. These are written designs; generated artwork and publisher visual QC remain pending.
+**No duplicate identities:** Corvin Drae and Olyss Vey are already included in the 62-character main roster and are not counted again as additional faction characters. Neris Aven and Neris Quill are different people. Maelin Orra and Maelin Rusk are different people.
 
+## Historical founders — 3 named historical identities
 
-## The Divine War cast — Batch 05
-- **Elian Marrow** — Human Realm civilian-protection delegate; focuses on public safety and accountable local response.
-- **Saela Vey** — Spirit Realm remembrance-route custodian; distinguishes living identity from memory traces.
-- **Drevak Sol** — Cursed Realm community advocate; challenges collective suspicion and punitive route closures.
-- **Aurelian Dast** — Divine Realm gate registrar; defends a defined jurisdiction while confronting the gap between procedure and legitimacy.
-- **Nima Korr** — delegate for independent Abyssal settlements; represents a limited mandate, not the whole Abyss or Quiet Country.
-- **Oryn Tal** — Lost Dimension route-history researcher; advocates for displaced records and careful corroboration.
-- **Ivara Sen** — local Veil Accord route-seal registrar; has bounded knowledge and local authority, not command over the Accord.
-- **Minae Park** — 18-year-old Human Realm vocational student and civilian witness; controls the scope of her own testimony.
+These are canon historical names in the Shadow Guild's founding account. They are not additional present-day roster members and do not currently have full individual character dossiers:
+- Ilyra Venn — field medic
+- Tarin Edev — route-keeper
+- Orren Vale — archive clerk
 
-See [Master Character Register — Batch 05](master_character_register_batch_05.md) for full visual locks, character arcs, English AI character-sheet prompts, relationship mapping, and continuity safeguards. These are written designs; generated artwork and publisher visual QC remain pending.
+Source: [Shadow Guild — Canon Faction Profile](../06_FACTIONS/shadow_guild.md).
 
+## Naming and canon rules
 
-## Master register — Batch 06: The Eternal Moon (Chapters 421–560)
-- **Ilyan Merrow** — former lunar archivist; fragmented identity record and dispersed provenance references.
-- **Thessa Orwyn** — independent reading-room coordinator; community archive access and consent.
-- **Othric Vael** — living sealed-annex ledger custodian; physical custody chain and testimony.
-- **Caldra Nivane** — independent threshold surveyor; verifies route signatures without bypassing route requirements.
-- **Veyra Solenne** — Quiet Assembly fragment provenance examiner; authenticates limited evidence, not the complete Assembly.
-- **Rovan Kestrel** — independent retrieval contractor; employer and faction status unresolved.
-- **Neris Aven** — living registrar and witness to an identity-reference discrepancy; not a vessel or avatar.
-- **Dema Rill** — community archive liaison; protects one independent settlement's records and consent.
+1. The 62 numbered entries are the main-series character roster. Do not create a second entry for a public alias, field designation, title, disguise, or production label when the source identifies the same person.
+2. Mystery labels remain valid reader-facing labels where the reveal is intentionally withheld. They are not separate characters from the official internal identities listed in Batch 01.
+3. Similar names do not imply shared identity, family, or affiliation. In particular: Ilyra Fen ≠ Ilyra Venn; Oren Halewick ≠ Orren Vale; Neris Aven ≠ Neris Quill; Maelin Orra ≠ Maelin Rusk.
+4. The seven batch registers govern character details. Faction dossiers govern additional faction personnel. This index is a directory, not a replacement for those sources.
+5. Movie-only, adaptation-only, promotional, and unapproved development names are excluded from this main-series register unless explicitly promoted by the creator.
+6. Approval of a character identity does not imply that generated artwork, visual QC, or publisher approval is complete.
 
-See `master_character_register_batch_06.md` for full roles, arcs, visual locks, individual English character-sheet prompts, and continuity safeguards. All artwork remains pending.
-
-
-## Master register — Batch 07: The Last Creation (Chapters 561–700)
-- **Elaris Vennor** — Archive of Beginnings custodian; institutional doctrine and disputed First Creator history.
-- **Tovan Rell** — Human Realm oral-history researcher; community creation traditions.
-- **Seryn Olt** — Spirit Realm remembrance-route examiner; distinguishes memory traces from living identity.
-- **Varek Thorne** — Cursed Realm community-protection delegate; local civilian safeguards.
-- **Isolde Marrin** — Lost Dimension route-record custodian; conditional route fragment and community autonomy.
-- **Halen Voss** — Aetherion boundary-station representative; spatial separation and route verification.
-- **Maelin Orra** — Solarius renewal-station keeper; energy exchange and renewal limits.
-- **Rennic Vale** — former Black Seraphim relay technician; limited defection and accountable testimony.
-
-See `master_character_register_batch_07.md` for full roles, arcs, visual locks, individual English character-sheet prompts, differentiation, and continuity safeguards. All artwork remains pending.
-
-- **Akira Kurogane — Daily Outfit Specification** — sole current outfit authority for all panels; replaces all previous outfit designs; see `akira_daily_outfit.md`.
+## Primary references
+- [Batch 01](master_character_register_batch_01.md)
+- [Batch 02](master_character_register_batch_02.md)
+- [Batch 03](master_character_register_batch_03.md)
+- [Batch 04](master_character_register_batch_04.md)
+- [Batch 05](master_character_register_batch_05.md)
+- [Batch 06](master_character_register_batch_06.md)
+- [Batch 07](master_character_register_batch_07.md)
+- [Supporting-cast file status](supporting_cast.md)
