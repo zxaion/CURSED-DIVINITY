@@ -910,3 +910,11 @@
 - Kept the carried record physical and separate from the passive Moonveil Pendant; kept the outside pressure unidentified and Astaroth as the final reveal.
 - Preserved Akira Stage 0 and injured, Amaya exhausted, and the Envoy's identity/species/rank unresolved.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
+
+## 2026-12-23 — Chapter 017 detailed production revision
+- Expanded `09_EPISODES/chapter_017_the_last_dinner.md` with a complete 50-panel visual execution pass while preserving the original story panels, dialogue, SFX, and sequence.
+- Added panel-specific camera, composition, blocking, facial acting, diner/resting-room geography, prop continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- Preserved the sibling emotional cooldown, ordinary late-night diner setting, financial and food banter, vulnerable conversation, and shared final piece of food.
+- Kept Akira Stage 0 and injured, Amaya exhausted, Moonveil Pendant passive, and the spare apartment key mundane and transferred to Akira only in Panel 48.
+- Preserved the exact final encrypted message and kept its unknown recipient unidentified; the extraction threat and barrier status remain unresolved.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
