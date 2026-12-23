@@ -557,3 +557,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 014 lineart and matching full-color panels using approved character and environment references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next script revision: Chapter 015 — The Man in Black; inspect the existing script and Chapter 014 exit/barrier continuity before editing.
+
+## 2026-12-23 — Chapter 015 revision handoff
+- [x] Expand Chapter 015 — The Man in Black with detailed visual execution instructions for all 50 panels while preserving original English story panels, dialogue, SFX, and sequence.
+- [x] Add panel-specific camera, composition, blocking, expressions, lobby/service-corridor geography, barrier continuity, prop custody, lighting, lettering-space, anatomy, and generation controls.
+- [x] Keep the Envoy's identity/species/rank and source of private family knowledge unresolved; preserve his limited human-facing visual design.
+- [x] Keep Akira Stage 0 and injured; preserve Amaya's exhaustion and the silver defense as a brief, costly delay only.
+- [x] Keep Moonveil Pendant passive and in Amaya's custody; reserve “Tsukuyomi” for Chapter 016.
+- [ ] Generate Chapter 015 lineart and matching full-color panels using approved character and environment references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next script revision: Chapter 016 — The Forgotten Name; inspect the current script and barrier-destabilization continuity before editing.
