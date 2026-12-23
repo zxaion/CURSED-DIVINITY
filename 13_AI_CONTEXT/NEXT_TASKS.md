@@ -805,3 +805,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Chapter 035: produce a concrete institutional consequence rather than another classification explanation.
 - [ ] Chapters 036–038: vary physical comparison, fundamentals practice, and judgment/recovery stakes.
 - [ ] Chapters 039–052: execute Amaya's parallel arc according to evidence and reveal gates in Phase 13; do not force an early captivity cutaway.
+
+## Before / during Chapter 034 — Phase 14 remediation controls
+- [x] Apply the Phase 13 injury profile to Chapters 024, 025, 031 and 033 without inventing diagnosis or recovery timeline.
+- [x] Remove Chapter 032's repeated blank-path diagnostic and replace it with a practical path-versus-competence lesson.
+- [x] Align Chapter 033's opening geography and Panels 01–03 with Chapter 032's revised final reveal.
+- [x] Record the Phase 14 implementation and future continuity requirements.
+- [ ] Chapter 034: three distinct assessments (physical baseline, focus/decision, controlled Eidolon response), injury-aware limits and an actionable participation consequence.
+- [ ] Chapter 035: committee decision with concrete consequences; Soren must make a consequential choice/disagreement that costs him something tangible.
+- [ ] Preserve three distinct pending requests (Amaya search Ch. 028, provenance comparison Ch. 030, narrow verified-information request Ch. 031); give at least one a traceable procedural consequence without fabricating an Amaya lead.
+- [ ] Chapters 036–038: physical comparison, fundamentals progress, then judgment/recovery-limit test; vary Akira's emotional register and avoid repeated diagnostic cliffhangers.
+- [ ] Chapters 039–052: execute Amaya's independent arc through verifiable traces, constrained choices and consequences; do not reveal exact location or Chapter 017 message recipient prematurely.
