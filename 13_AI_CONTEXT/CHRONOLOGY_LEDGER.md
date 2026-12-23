@@ -100,3 +100,11 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **C-30:** Chapter 044 — Miko's first on-page appearance in the supervised storage annex; ration-account incident and partial symbol recognition. Relative placement follows Chapter 043; exact day/time and elapsed duration remain OPEN.
 - **C-31:** Chapter 045 — supervised consultation of a damaged public archive index; Miko's outdated memory leads to a wrong aisle; a partial curse-contamination category fragment is observed. Relative placement follows Chapter 044; exact day/time and elapsed duration remain OPEN.
 - The Chapter 045 archive fragment is not connected to the Amaya transfer docket, Kael's sealed-case trace, the Moonveil Pendant or any pending Akira-side request. No such link is established.
+
+
+## Chapter 046–047 chronology checkpoint — 2026-12-24
+- **C-32:** Chapter 046 — Seraphine Noctis's first on-page appearance in the Eclipse Order curse-research observation suite. The team reviews distinctions between curse signature, cursed entity, and contaminated environment. Exact day/time and elapsed duration remain OPEN.
+- **C-33:** Chapter 046 — a field report arrives describing multiple curse readings in an unnamed district with no confirmed source. Its relationship to the Chapter 045 public archive fragment remains unestablished.
+- **C-34:** Chapter 047 — controlled laboratory observation is paused after a local warning indicator conflicts with two independent indicators. The station is isolated; the inert sample remains contained and unchanged. Exact day/time and elapsed duration remain OPEN.
+- **C-35:** Chapter 047 — the unnamed district report is escalated from routine anomaly to supervised investigation because readings persist across separate observations. No source, culprit, or faction is identified.
+- No exact dates, travel durations, or synchronization with Amaya's Chapter 043 parallel event are established. Chapter 045 archive fragment, Chapter 047 specimen, monitoring discrepancy, and district readings remain unlinked.
