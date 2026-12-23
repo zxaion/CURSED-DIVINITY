@@ -298,3 +298,8 @@
 ## Chapters 046–047 — Saga I
 - [Chapter 046 — The Forbidden Scholar](09_EPISODES/chapter_046_the_forbidden_scholar.md) — Seraphine Noctis debut; ethics and limits of curse research; 48 narrative panels.
 - [Chapter 047 — The Cursed Laboratory](09_EPISODES/chapter_047_the_cursed_laboratory.md) — controlled laboratory monitoring discrepancy and supervised district investigation escalation; 50 narrative panels.
+
+
+## Chapters 048–049 — Saga I
+- [Chapter 048 — Field Assignment](09_EPISODES/chapter_048_field_assignment.md) — supervised field team assembly, mission objectives and safety limits; Akira observer/evidence recorder only; 52 narrative panels.
+- [Chapter 049 — The Abandoned District](09_EPISODES/chapter_049_the_abandoned_district.md) — environmental evidence, route-clustered readings, partial signature match, and ajar maintenance door; 54 narrative panels.
