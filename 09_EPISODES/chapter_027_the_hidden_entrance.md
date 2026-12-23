@@ -23,6 +23,14 @@ Akira's emotional center remains Amaya. The scale of the hidden world may astoni
 
 ## 2. Continuity locks
 
+### Injury continuity lock — Phase 13 implementation
+- The primary persistent injury originates in Chapter 011. Chapter 024 aggravates the same shoulder/adjacent-side discomfort; do not portray it as a separate new injury.
+- Akira can perform ordinary movement carefully, but reaching, twisting, lifting, bracing and sudden exertion remain uncomfortable or limited. Show guarded movement and reduced range rather than graphic injury detail.
+- No confirmed fracture, dislocation, internal injury, neurological issue, precise diagnosis, treatment course or recovery date exists. Do not invent one.
+- Keep the same injured side consistent. Where earlier visual evidence does not establish left/right clearly, use neutral injured-side framing rather than guessing or reversing it.
+- A medical check may record observed limitations only. Improvement must be gradual and demonstrated; no instant recovery.
+
+
 ### Akira
 - Akira remains Stage 0 — Dormant Irregularity. No NULL SIGHT, NULL TRACE, NULL DOMAIN, GENESIS NULL, usable Eidolon path, Origin transformation, aura, enhanced reflex, supernatural perception, or conscious anomaly activation.
 - He notices physical inconsistencies by comparing door placement, corridor length, repeated fixtures, lift indicators, and ordinary spatial expectations. His observations are not an ability.
