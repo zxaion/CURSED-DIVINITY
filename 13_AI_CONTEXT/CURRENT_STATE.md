@@ -443,7 +443,7 @@ Last updated: 2026-12-23
 - [x] Corrected unsupported pendant provenance and prohibited active image/projection/reflection behavior in Chapters 002, 016, 020–022.
 - [x] Added `13_AI_CONTEXT/PHASE_11_SAGA_I_PRODUCTION_READINESS_BATCH_2.md`.
 - [x] Extend the detailed outline through Chapters 031–060; completed in Phase 11 Batch 3. This supersedes the earlier roadmap-only status.
-- [ ] Script Chapters 002–060 sequentially at 40–60 panels each, with justified exceptions only when approved by production review.
+- [ ] Script future chapters sequentially at 45–70 narrative panels each, choosing the exact count chapter by chapter based on story and pacing.
 - [ ] Complete scene-level continuity ledgers and panel artwork QC. Chapter 001 remains a draft, not publisher-approved artwork.
 
 
@@ -464,7 +464,7 @@ Last updated: 2026-12-23
 - [x] Preserved Stage 0 through Chapter 052 and first bounded NULL SIGHT at Chapter 053.
 - [x] Recorded unresolved dates, travel durations, injury selections, recovery intervals, evidence custody, and Amaya parallel chronology as OPEN rather than inventing values.
 - Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
-- Next production item: write Chapter 002 as a complete English-master script, 40–60 panels.
+- Next production item: write Chapter 002 as a complete English-master script, 45–70 narrative panels, with the exact count chosen per chapter.
 
 
 ## Phase 11 — Chapter 002 production script draft
@@ -1133,3 +1133,8 @@ Last updated: 2026-12-23
 - Preserved the Chapter 016–017 barrier bridge and the Phase 13 mystery-figure differentiation rules.
 - Added PHASE_14_REMEDIATION_IMPLEMENTATION_AND_FORWARD_CONTINUITY.md with forward requirements for Chapters 034–038, Soren's consequential institutional choice in Chapter 035, procedural consequences for the three separate requests, and Amaya's independent arc execution gates for Chapters 039–052.
 - Chapter 034 has not yet been developed. Future requirements are not marked complete; artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+## 2026-12-24 — Flexible episode length standard
+- New and future episode scripts must contain 45–70 narrative panels inclusive. Select the exact count chapter by chapter according to dramatic needs; 50 is no longer a fixed target.
+- Existing Chapters 001–033 remain valid at their current counts. Do not alter their panel count solely to comply with the new flexible standard.
+- Count narrative panels separately from visual-execution notes, prompts and production annotations.
