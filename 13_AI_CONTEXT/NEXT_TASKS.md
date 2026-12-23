@@ -785,3 +785,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 033 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
 - [ ] Next production script: Chapter 034 — The Evaluation. Establish baseline movement/medical checks, a focus test and a controlled Eidolon-response test; keep any irregular reading brief and inconclusive.
+
+
+## 2026-12-24 — Phase 12 audit follow-up
+- [ ] Clarify the barrier/escape transition between Chapters 016 and 017 without inventing portal mechanics.
+- [ ] Standardize Akira's established injury profile and known recovery state before Chapter 034–038 physical evaluation and training.
+- [ ] Develop Chapter 034 as a multidimensional evaluation, not another blank-screen cliffhanger.
+- [ ] Give Chapter 035 a consequential institutional decision and avoid repeating the same classification exposition.
+- [ ] Vary Chapters 036–038 through fair physical comparison, fundamentals training, and the cost of overreaching.
+- [ ] Plan Amaya's independent post-abduction thread within the wider Saga I schedule, respecting reveal and chronology boundaries.
+- [ ] Continue with Chapter 034 — The Evaluation after targeted continuity checks.
