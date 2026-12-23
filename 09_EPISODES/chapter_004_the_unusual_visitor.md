@@ -1,4 +1,6 @@
 # CHAPTER 004 — THE UNUSUAL VISITOR
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use the former broad white jacket panels, blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -40,7 +42,7 @@ A formally dressed visitor arrives and politely asks for “Miss Amahara.” Aki
 
 Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment geography consistent with Chapters 002–003. Use restrained morning-to-daylight continuity; do not invent an exact clock time.
 
-**AKIRA:** Match approved reference exactly: layered messy deep-black hair, deep-black eyes, youthful refined face, lean build. Approved Standard Casual outfit when outside; simple home clothes when inside if the sequence requires it. No new permanent accessories.
+**AKIRA:** Match approved reference exactly: layered messy deep-black hair, deep-black eyes, youthful refined face, lean build. Approved revised canonical daily outfit when outside; the revised canonical daily outfit in all scenes. No new permanent accessories.
 
 **AMAYA:** Match approved reference: long silver-lavender layered hair, lavender-purple eyes, dark-violet star-shaped dangling earrings. Preserve Elegant Casual identity. No pendant close-up or glow.
 
@@ -739,7 +741,7 @@ The following pass refines staging and image-generation consistency only. It doe
 ## 7. Global generation and continuity controls
 
 ### Character identity locks
-- Akira: use the approved Akira Kurogane reference as the single identity authority. Preserve deep-black layered hair, deep-black eyes, youthful face, lean proportions, and the approved Standard Casual/homewear choice appropriate to the scene. Do not blend him with another character design.
+- Akira: use the approved Akira Kurogane reference as the single identity authority. Preserve deep-black layered hair, deep-black eyes, youthful face, lean proportions, and the approved revised canonical daily outfit/homewear choice appropriate to the scene. Do not blend him with another character design.
 - Amaya: use the approved Amaya Kurogane reference as the single identity authority. Preserve long silver-lavender layered hair, lavender-purple eyes, star-shaped dark-violet dangling earrings, face shape, and approved Elegant Casual wardrobe. Do not shift her hair to black or pure white.
 - Visitor: treat as the anonymous design associated with the Unidentified Visitor dossier only at the level of broad formal silhouette. Do not expose the registered identity Alaric Voss or add any identifying visual signature before the story's reveal point. Keep the visitor's exact age, affiliation, species, motive, and method of access unresolved.
 
