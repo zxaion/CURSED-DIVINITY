@@ -127,7 +127,7 @@ The 700-chapter story will be developed through seven character batches aligned 
 
 ### 10 — Lucien Valcrest
 - **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
-- **Planned debut window:** Saga II, Chapters 061–100; exact chapter not yet assigned.
+- **First on-page appearance:** Chapter 042 — The Arcane Prodigy (Saga I). His longer academy/intellectual-rival arc continues into Saga II, Chapters 061–100.
 - **Function:** Arcane prodigy and intellectual rival; pressures Akira's problem-solving and confidence.
 - **Personality/voice:** Competitive, proud, perfectionistic; precise diction, dislikes improvisation until forced to learn it.
 - **Visual direction:** Male student, working age 18; refined academy silhouette, controlled posture, sharp facial structure. Use a cool sapphire/ivory/ink palette, geometric rune motifs, and a distinctive asymmetrical mantle or shoulder detail. Hair and eye colors are newly proposed and should be visibly distinct from all batch-01 characters.
