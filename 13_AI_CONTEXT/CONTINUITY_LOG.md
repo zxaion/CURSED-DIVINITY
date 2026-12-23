@@ -947,3 +947,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The barrier remains a subtle continuous enclosure around the visible street, already present at the exit; creator, boundaries, mechanics, and duration remain unknown.
 - Moonveil Pendant remains passive, concealed among Amaya's secured belongings, and in her custody. No artifact-ledger transfer is recorded.
 - Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+## 2026-12-23 — Chapter 015 detailed production revision
+- Expanded `09_EPISODES/chapter_015_the_man_in_black.md` with 50 panel-specific visual execution entries while preserving the original story sequence, dialogue, and SFX.
+- Added camera/framing, composition, character blocking, facial acting, lobby/service-corridor geography, barrier continuity, prop custody, lighting, lettering-space, anatomy, and generation controls.
+- Preserved the direct continuation from Chapter 014: siblings remain at the building exit; the barrier stays outside the glass; the Envoy enters through the building's interior lobby approach; the service corridor remains behind the fixed column in a consistent position.
+- The Envoy remains an unnamed human-facing operative, self-identifying only as “the Envoy.” His personal name, species, rank, hierarchy, and source of private Kurogane family knowledge remain unknown.
+- Akira remains Stage 0 with his Chapter 011 injury. His resistance is verbal, observational, and practical; no power or combat upgrade is introduced.
+- Amaya's fatigue persists from Chapter 014. Her narrow silver defense only delays the Envoy, does not harm or defeat him, and leaves her more exhausted.
+- Moonveil Pendant remains passive, concealed in Amaya's secured belongings, and in her custody. No artifact transfer or ledger update is required.
+- “Lunar Heir” remains the exact final reveal. The name “Tsukuyomi” and deeper bloodline explanation remain reserved for Chapter 016.
+- Added matching lineart-first/full-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
