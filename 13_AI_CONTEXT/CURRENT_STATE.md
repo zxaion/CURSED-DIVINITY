@@ -898,3 +898,14 @@ Last updated: 2026-12-23
 - [x] Kept Akira Stage 0 and injured, Amaya exhausted, and the Chapter 017 resting-room/key continuity intact. The extraction itself remains reserved for Chapter 019.
 - [ ] Chapter 018 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 019 — The Abduction after inspecting its current script and Chapter 018 extraction-order handoff.
+
+
+## 2026-12-23 — Chapter 019 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_019_the_abduction.md` with 50 panel-specific visual execution notes while preserving the original 50 story panels, dialogue, SFX, camera directions, prompts, and sequence.
+- [x] Added camera/composition, blocking, facial acting, room/corridor geography, door and trolley staging, barrier/threshold continuity, lighting, lettering-space, anatomy, and generation controls.
+- [x] Preserved Akira's Chapter 011 injury and Stage 0 status; his trolley diversion remains ordinary and temporary, and the seal backlash is not an ability he generates.
+- [x] Preserved Amaya's silver-lavender hair, violet eyes, star earrings, exhaustion, crescent mark, unstable defensive seal, and deliberate decision to lower it to protect Akira.
+- [x] Recorded the Moonveil Pendant custody transfer: it falls from Amaya's concealed custody in Panel 42 and Akira collects it in Panel 48. It remains passive with only its pre-existing incomplete phase-imprint.
+- [x] Kept the Envoy's established visual identity, anonymous operatives, and spatial-threshold destination/mechanics unresolved. The broken moon's brief brightening is not connected to the pendant.
+- [ ] Chapter 019 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 020 — Empty Room after inspecting its current script and the Chapter 019 aftermath/custody handoff.
