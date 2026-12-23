@@ -436,3 +436,286 @@ Amaya uses a brief silver seal to block a corridor. It buys them time but visibl
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate status gates.
 
 **Status:** DRAFT — script created; artwork, lettering, visual QC, and publisher approval pending.
+
+# 5. PANEL-BY-PANEL VISUAL EXECUTION PASS
+
+**Production purpose:** Convert the existing 50-panel script into repeatable image-generation instructions without altering story beats, dialogue, SFX, or reveal timing. The panel script above remains the story source; this pass controls visual execution only.
+
+## Global visual and continuity locks
+- Use the approved SEVEN SAGA production direction: Japanese-anime character design rendered in premium painterly Korean manhwa panel composition. Lineart first; create the matching full-color version from the same composition and staging.
+- Akira: approved face, layered black hair, deep-black eyes, Standard Casual outfit. Keep the Chapter 011 injury present through guarded posture and limited movement; do not add a diagnosis, visible wound detail, or recovery claim.
+- Amaya: silver-lavender hair, violet eyes, star-shaped earrings, established outfit. Do not change hair to black or introduce costume/accessory redesign. Her exhaustion after the seal persists through the final panel.
+- Pendant: remains concealed among Amaya's secured belongings and in her custody. No glow, activation, response, projection, sound, or visual emphasis implying function.
+- Intruders: anonymous, humanlike silhouettes only. No definitive face, species traits, faction uniform, insignia, wings, halo, weapon, or recognizable identity.
+- Apartment/building geography: preserve the route from living room → bedroom/entry → apartment corridor → fire door → emergency stairwell → ground-floor lobby → glass exit. Maintain door swing, stair direction, rail placement, emergency lighting, and screen direction.
+- Reflection rule: figures appear in reflective surfaces before they appear in the corresponding physical hallway. Do not explain the discrepancy, depict a portal, or show confirmed teleportation. Keep reflection optics coherent.
+- Silver seal: a narrow, brief defensive obstruction across one corridor. It stops/blocks passage temporarily; it is not an attack and does not injure or destroy the intruder. Its use visibly exhausts Amaya.
+- Barrier: subtle continuous distortion enclosing the visible street, already in place at the exit. No readable geometry, runes, interface, opening, source, creator, or mechanism.
+- Anatomy: exactly five fingers per visible hand, correct thumb placement, natural wrist/elbow alignment, stable shoulder/hip joints, no fused or duplicated digits. No malformed hands, extra limbs, warped faces, or inconsistent proportions.
+- No gore, graphic injury, gratuitous violence, random lettering, watermark, logos, or decorative UI. Dialogue/SFX are added in the separate lettering pass.
+
+## Panel-specific execution
+### PANEL 01 — VISUAL EXECUTION
+- **Camera / composition:** Exterior night establishing; hold the apartment entrance in the lower third and the darkening upper windows in the background. Keep the street ordinary, with no barrier visible yet.
+- **Blocking / continuity / acting:** No characters; establish fixed building facade, road direction, entrance position, and neighboring windows. Use restrained cool night values and preserve a clear vertical descent toward the entrance.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 02 — VISUAL EXECUTION
+- **Camera / composition:** Interior wide from the living-room corner; show Amaya beside the table and Akira opposite her, with the entry door visible behind Amaya.
+- **Blocking / continuity / acting:** Keep the pendant secured with Amaya's belongings and not individually highlighted. Akira's shoulders remain tense from the unresolved conversation; furniture positions match Chapter 013.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 03 — VISUAL EXECUTION
+- **Camera / composition:** Tight three-quarter close-up on Amaya as her eyes move first, then her head turns toward the door.
+- **Blocking / continuity / acting:** Her silver-lavender hair, violet eyes, and star earrings must remain exact. Expression changes from guarded conversation to immediate alertness; no magic effect.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 04 — VISUAL EXECUTION
+- **Camera / composition:** Ceiling insert, straight upward angle; isolate the single flicker against the apartment ceiling.
+- **Blocking / continuity / acting:** One brief electrical flicker only. Do not show sparks, smoke, runes, or a supernatural source.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 05 — VISUAL EXECUTION
+- **Camera / composition:** Exterior facade from street level; frame the upper floor windows in a vertical stack.
+- **Blocking / continuity / acting:** Only the specified upper-floor section goes dark. Neighboring floors and street lighting remain stable in this beat.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 06 — VISUAL EXECUTION
+- **Camera / composition:** Medium two-shot from near the window; Akira looks toward the facade while Amaya has already shifted toward the entry.
+- **Blocking / continuity / acting:** Akira's question is casual but uncertain. Amaya's movement should lead the eye toward the apartment door; maintain screen direction.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 07 — VISUAL EXECUTION
+- **Camera / composition:** Low-angle exterior facade; show the next lower level losing illumination after the first dark section.
+- **Blocking / continuity / acting:** Keep the failure progressive and floor-by-floor, not a simultaneous citywide blackout. No visible attacker or energy trail.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 08 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya, eye-level, with shallow background showing the apartment interior falling dim.
+- **Blocking / continuity / acting:** Her expression firms into controlled urgency. Preserve face and hair reference; dialogue balloon space above shoulder.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 09 — VISUAL EXECUTION
+- **Camera / composition:** Medium two-shot at waist height; Amaya points once toward Akira's room, then toward the entry route.
+- **Blocking / continuity / acting:** Her pointing hand must have five anatomically correct digits. Akira listens rather than interrupting; keep bag and table geography consistent.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 10 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira, slight low angle; capture the moment he stops himself from asking more and nods.
+- **Blocking / continuity / acting:** His deep-black eyes remain natural, no glow or special pupil. Guarded side posture is subtle; expression shifts from confusion to compliance.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 11 — VISUAL EXECUTION
+- **Camera / composition:** Medium view through the bedroom doorway; Akira places phone, wallet, keys, and one personal item into a small bag.
+- **Blocking / continuity / acting:** Keep the bag modest and open toward camera so contents read clearly. Do not add weapons, extra equipment, or the pendant.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 12 — VISUAL EXECUTION
+- **Camera / composition:** Insert on Akira's hand pausing above a heavier item, with his torso partly visible behind it.
+- **Blocking / continuity / acting:** His injured side limits the reach; no wound detail or dramatic collapse. The item stays where it was and is left behind.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 13 — VISUAL EXECUTION
+- **Camera / composition:** Hallway-facing medium shot from inside the apartment; Amaya listens beside the closed entry door.
+- **Blocking / continuity / acting:** Her ear and gaze angle toward the door; hand stays near but does not open it. Keep the corridor beyond unseen.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 14 — VISUAL EXECUTION
+- **Camera / composition:** Reflection insert on the dark window glass; place one tall, indistinct figure at the reflected corridor's far end.
+- **Blocking / continuity / acting:** Only the reflection contains the figure. It must not be visible in the actual room or window exterior; no facial features, uniform, or insignia.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 15 — VISUAL EXECUTION
+- **Camera / composition:** Direct hallway view from Akira's shoulder; show the same corridor empty.
+- **Blocking / continuity / acting:** Match reflection geometry and corridor perspective from Panel 14. No figure, shadow-person, or unexplained object in direct view.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 16 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya's raised index finger at her lips, face in sharp focus.
+- **Blocking / continuity / acting:** Gesture is restrained and anatomically correct; other fingers naturally curled. Her eyes communicate silence, not panic.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 17 — VISUAL EXECUTION
+- **Camera / composition:** Macro insert on the small metal frame near the entry; a second indistinct figure appears in its curved reflection.
+- **Blocking / continuity / acting:** Keep the physical hallway outside the reflected surface empty. This is a separate reflected silhouette, with no recognizable design.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 18 — VISUAL EXECUTION
+- **Camera / composition:** Tight profile on Akira watching the metal reflection, one eye and the reflected surface sharing the composition.
+- **Blocking / continuity / acting:** He shifts only enough to maintain sightline. Keep his injured side guarded; no enhanced perception or supernatural visual overlay.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 19 — VISUAL EXECUTION
+- **Camera / composition:** Over Amaya's shoulder through the narrow apartment-door opening; the visible hallway remains empty.
+- **Blocking / continuity / acting:** Door opening is narrow and physically plausible. Amaya shields Akira's line of approach; no intruder visible in direct space yet.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 20 — VISUAL EXECUTION
+- **Camera / composition:** Wide corridor shot from the apartment threshold; emergency lights come on and one distant figure now occupies the position previously seen in the reflection.
+- **Blocking / continuity / acting:** The figure is physically present at the far end, still obscured by distance and low light. Do not imply a confirmed teleportation mechanism.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 21 — VISUAL EXECUTION
+- **Camera / composition:** Medium close-up at the entry; Amaya closes and locks the apartment door with one decisive motion.
+- **Blocking / continuity / acting:** Keep hinge and handle orientation consistent. Five-finger hand anatomy; Akira remains behind her and does not reach for the lock.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 22 — VISUAL EXECUTION
+- **Camera / composition:** Vertical tracking composition down the corridor; siblings move toward the stairwell with Amaya leading.
+- **Blocking / continuity / acting:** Akira stays near the wall and protects his injured side. Their stride is urgent but human, with no athletic leap or supernatural speed.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 23 — VISUAL EXECUTION
+- **Camera / composition:** Mirror insert behind them; an indistinct figure appears closer in reflection than its previous position suggested.
+- **Blocking / continuity / acting:** The reflected hallway perspective must remain optically coherent. The direct corridor is not shown in this panel; avoid explaining the discrepancy.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 24 — VISUAL EXECUTION
+- **Camera / composition:** Medium side angle; Akira signals toward the service door while keeping his eyes on the reflection.
+- **Blocking / continuity / acting:** Pointing arm is anatomically clean and not exaggerated. Amaya turns her gaze toward the door without losing forward momentum.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 25 — VISUAL EXECUTION
+- **Camera / composition:** Wide corridor view from near the stairwell; one obscured intruder is now physically visible.
+- **Blocking / continuity / acting:** Use shadow and distance to conceal identity. Do not add costume motifs, insignia, weapons, wings, or facial detail.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 26 — VISUAL EXECUTION
+- **Camera / composition:** Medium close-up on Akira; compose his glance between the fire door and the cleaning trolley.
+- **Blocking / continuity / acting:** His expression is quick calculation under pressure, not combat confidence. The trolley and fire door must occupy consistent positions in the corridor.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 27 — VISUAL EXECUTION
+- **Camera / composition:** Low-angle action insert; Akira pushes the ordinary trolley sideways into the narrow path.
+- **Blocking / continuity / acting:** Show grounded weight transfer and restrained force. Cleaning supplies scatter across the floor as a temporary obstruction; no impact on the intruder is shown.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 28 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira immediately after the push; he winces and keeps his injured side guarded.
+- **Blocking / continuity / acting:** Pain is conveyed through brow, jaw, and shortened posture only. No blood, exposed wound, or graphic injury.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 29 — VISUAL EXECUTION
+- **Camera / composition:** Medium-wide from inside stairwell; Amaya guides Akira through the fire door and pulls it closed.
+- **Blocking / continuity / acting:** Amaya leads with one hand at his upper arm, not the injured side. Keep trolley debris on the corridor side; preserve door swing.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 30 — VISUAL EXECUTION
+- **Camera / composition:** Tight insert of the fire-door handle from the stairwell side; it shifts slightly under pressure from the other side.
+- **Blocking / continuity / acting:** Only a small mechanical movement. No hand, claw, face, or supernatural force is visible; the door remains closed.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 31 — VISUAL EXECUTION
+- **Camera / composition:** Wide vertical stairwell shot from below; siblings descend one flight under spaced emergency lights.
+- **Blocking / continuity / acting:** Concrete landings, rail, and door positions stay consistent. Amaya is one step ahead; Akira descends carefully and protects his side.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 32 — VISUAL EXECUTION
+- **Camera / composition:** Medium side shot on the landing; Amaya checks Akira while continuing to move.
+- **Blocking / continuity / acting:** Her pace adjusts to his without stopping. Keep the exchange intimate and practical, with no extra characters in the stairwell.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 33 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira at stair level; he nods, breathing harder, jaw set.
+- **Blocking / continuity / acting:** No collapse or new injury. Use natural facial strain and a restrained shoulder rise; preserve his established face and hairstyle.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 34 — VISUAL EXECUTION
+- **Camera / composition:** Landing-level wide shot looking down; a distant silhouette is visible through wired glass in the lower stairwell door.
+- **Blocking / continuity / acting:** The silhouette is behind the glass and remains unidentifiable. Do not add reflection anomalies here; this is direct sight through wired glass.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 35 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya's raised hand; a thin restrained silver mark begins forming across the air at the corridor entrance.
+- **Blocking / continuity / acting:** The mark is a brief defensive seal, not an ornate readable sigil. Keep light localized, with no pendant involvement or floating particles.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 36 — VISUAL EXECUTION
+- **Camera / composition:** Wide corridor view; the narrow silver seal spans the passage and the silhouette stops beyond it.
+- **Blocking / continuity / acting:** Seal is a temporary obstruction only. It does not strike, burn, injure, or destroy the intruder; maintain clear spatial separation.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 37 — VISUAL EXECUTION
+- **Camera / composition:** Tight close-up Amaya sustaining the seal; slight tremor in fingers and tension around her eyes.
+- **Blocking / continuity / acting:** Fatigue must read physically and subtly. Silver light remains thin and controlled; no large aura, wings, or transformation.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 38 — VISUAL EXECUTION
+- **Camera / composition:** Medium two-shot with Amaya holding the seal in background and Akira moving down the stairs in foreground.
+- **Blocking / continuity / acting:** Amaya gestures with her free hand. Akira looks back once but obeys; maintain clear hand anatomy and stairwell screen direction.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 39 — VISUAL EXECUTION
+- **Camera / composition:** Close insert on the seal thinning into a few fading silver traces.
+- **Blocking / continuity / acting:** No explosion, shockwave, impact, or attack. The traces dissipate in place and do not travel toward the intruder.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 40 — VISUAL EXECUTION
+- **Camera / composition:** Medium shot; Amaya lowers her arm and sways slightly as Akira turns to support her briefly.
+- **Blocking / continuity / acting:** Akira supports her at the forearm/upper arm without pulling her off balance. Both hands anatomically correct; no romanticized pose.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 41 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya steadying herself and gently moving Akira's arm away.
+- **Blocking / continuity / acting:** Her expression is fatigued but decisive. Keep the silver effect gone; do not depict recovery as instantaneous.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 42 — VISUAL EXECUTION
+- **Camera / composition:** Wide vertical ground-floor lobby shot; siblings reach the exit beneath the emergency sign.
+- **Blocking / continuity / acting:** Normal lights remain out. Establish the exit glass and push bar in the same position used in Panels 43–50; no Envoy visible yet.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 43 — VISUAL EXECUTION
+- **Camera / composition:** Medium close-up from inside the lobby; Akira reaches toward the exit bar, then pauses to look through the glass.
+- **Blocking / continuity / acting:** Hand stops short of contact. His expression changes from urgency to uncertainty; preserve injured-side limitation.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 44 — VISUAL EXECUTION
+- **Camera / composition:** POV through exit glass; show a subtle curved distortion crossing road and space between buildings.
+- **Blocking / continuity / acting:** The boundary encloses only the visible street area; no readable pattern, interface, runes, portal aperture, or clear edge technology.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 45 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira at the glass, leaning slightly forward to inspect the distortion.
+- **Blocking / continuity / acting:** His eyes remain ordinary black. Do not add overlay graphics or visualized analysis; the question is based on ordinary sight.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 46 — VISUAL EXECUTION
+- **Camera / composition:** Medium two-shot at the exit; Amaya comes alongside Akira and warns him not to touch the barrier.
+- **Blocking / continuity / acting:** Amaya remains visibly exhausted: lowered shoulder, measured breathing, slight residual tremor. Pendant stays concealed and passive.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 47 — VISUAL EXECUTION
+- **Camera / composition:** Wide exterior-facing shot through the exit glass; the faint boundary curves continuously around the visible road and nearby buildings.
+- **Blocking / continuity / acting:** No visible gap or entrance. Do not imply exact radius, height, source, creator, or duration; keep the street beyond otherwise ordinary.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 48 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya; her eyes shift toward a point beyond the barrier as she recognizes someone waiting.
+- **Blocking / continuity / acting:** Fear is controlled and mixed with resolve. No new power effect; keep face, silver-lavender hair, violet eyes, and star earrings exact.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 49 — VISUAL EXECUTION
+- **Camera / composition:** Exterior wide through distorted barrier; one distant humanlike silhouette stands beyond it, face fully obscured.
+- **Blocking / continuity / acting:** Silhouette remains anonymous and separated from the siblings by the barrier. No uniform, insignia, wings, weapon, or identity clue.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+### PANEL 50 — VISUAL EXECUTION
+- **Camera / composition:** Tight two-shot from inside lobby; Akira steps slightly in front of Amaya despite his injury, barrier filling the glass behind them.
+- **Blocking / continuity / acting:** Akira's protective movement is small and physically limited. Amaya remains exhausted beside him. Leave clean lettering space for the exact final voice line.
+- **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
+
+## Generation and acceptance checklist
+- [ ] Exactly 50 story panels remain in the original order; no dialogue, SFX, or action beat has been rewritten by this visual pass.
+- [ ] Exactly 50 matching visual-execution entries are present, numbered 01–50 without gaps or duplicates.
+- [ ] Akira's approved identity, outfit, black eyes, and persistent injury posture remain consistent.
+- [ ] Amaya's silver-lavender hair, violet eyes, star earrings, established outfit, and accumulating exhaustion remain consistent.
+- [ ] Pendant remains passive, concealed, and in Amaya's custody.
+- [ ] Reflection-first staging is clear and no mechanism is explained.
+- [ ] Intruders remain unidentified and visually non-specific.
+- [ ] Akira's trolley diversion remains ordinary, defensive, and temporary; he does not defeat an intruder.
+- [ ] Silver seal remains narrow, brief, defensive, and costly; it does not attack or destroy.
+- [ ] Barrier is visible only as a subtle continuous street enclosure; its mechanics remain unknown.
+- [ ] All visible hands pass five-digit/thumb/anatomy review; no malformed limbs or faces.
+- [ ] Lineart and full-color panels match composition, camera, pose, props, and expression exactly.
+- [ ] Lettering, visual QC, and publisher approval are separate gates. This script revision does not imply artwork completion or approval.
