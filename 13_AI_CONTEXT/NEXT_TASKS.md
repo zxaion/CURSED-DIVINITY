@@ -863,3 +863,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved observer-only status, no physical practice, Stage 0 state, injury continuity, Soren's access restriction, Amaya off-page, three separate request processes and passive pendant custody.
 - [ ] Next script: Chapter 039 — introduce Kael Veyron through the approved independent-investigation thread. Do not make him Akira's subordinate or automatic mentor.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## 2026-12-24 — Chapter 039 — The Silent Observer
+- [x] Created `09_EPISODES/chapter_039_the_silent_observer.md` as a 52-panel English-master production script.
+- [x] Introduced Kael Veyron through his independent observation of a security route and sealed evidence-container movement; his history, Ash Register and Forced Soul Covenant remain concealed.
+- [x] Established a conditional truce based on verifiable information and Akira's continued duty to report concrete threats or breaches.
+- [x] Added an unresolved faint trace pattern on a sealed document case; no faction, artifact or Covenant attribution is made.
+- [x] Preserved Akira's observer-only status, no physical practice, Stage 0 state, Soren's access suspension, Amaya off-page, three separate information processes and passive pendant custody.
+- [ ] Chapter 040: adapt Reina's introduction to the active medical-clearance restriction. She may demonstrate controlled Aura and martial footwork; Akira remains behind the observation boundary and does not participate in physical drills, sparring or stance tests.
+- [ ] Within Chapters 039–043, introduce one separate, verifiable, non-location-specific consequence of Amaya's independent decision. Do not connect Amaya to the Chapter 039 case trace without evidence.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
