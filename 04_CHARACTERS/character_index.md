@@ -20,7 +20,7 @@
 13. Miko
 14. Seraphine Noctis
 
-All fourteen Batch 01 identities are owner-approved for the main series. Earlier working-concept wording for four entries is superseded by that approval. Their individual debut timing remains governed by the register and chapter roadmap.
+All fourteen Batch 01 identities are official main-series characters. Lucien Valcrest, Reina Ashford, Miko, and Seraphine Noctis are established roster members and must not be removed or downgraded to proposals. Their individual debut timing remains governed by the register and chapter roadmap.
 
 ### Batch 02 — Arcane Academy (8)
 15. Oren Halewick
