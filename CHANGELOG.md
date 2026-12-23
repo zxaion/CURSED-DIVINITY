@@ -999,3 +999,11 @@
 - Confirmed Lucien Valcrest, Reina Ashford, Miko, and Seraphine Noctis were already official main-series roster members; they were not removed, newly promoted, or demoted during deduplication.
 - Corrected index and Batch 01 wording so these four names remain explicitly protected as official canon identities.
 - Their placement in the 62-character main-series roster is unchanged. Only debut timing remains subject to the roadmap and episode locks.
+
+
+## 2026-12-24 — Supplementary character-sheet Batch 08 approved
+- Added 04_CHARACTERS/master_character_register_batch_08.md with 17 individual full-color Japanese anime character-sheet prompts and detailed written visual designs.
+- Recorded creator approval for the six Black Seraphim Inner Choir designs, eight additional Shadow Guild personnel designs, and three historical founder designs.
+- Linked the supplementary register from the Character Index without renumbering or changing the 62-character main-series roster.
+- Preserved faction offices, existing affiliations, unresolved fates, and the historical status of the three founders; no new powers, authority, relationships, or story events were introduced.
+- Approval applies to written visual designs and prompts only. Artwork generation, visual QC, and publisher approval remain separate pending production gates.
