@@ -132,3 +132,14 @@ All episode scripts remain drafts pending publisher review. Artwork generation, 
 - Soren's restricted-registry access suspension remains active. Amaya remains off-page; the Chapter 028 search, Chapter 030 metadata-only comparison queue and Chapter 031 narrow request remain separate and unchanged. The Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
 - Chapter 039 handoff: introduce Kael Veyron through the approved independent-investigation thread. Preserve his guarded, observant demeanor and independent objective; he is not Akira's subordinate or automatic mentor.
 - Chapter 038 closes script-development only. Artwork, lettering, visual QC and publisher approval remain open.
+
+
+## 13. Chapter 039 implementation result
+- Chapter 039 is complete as a 52-panel English-master production script. Kael Veyron is introduced through behavior: he observes a security route and sealed evidence-container movement, detects Akira's attention, and refuses to disclose his investigation.
+- Kael's visual identity, guarded voice and independent objective are preserved. His Glass Reliquary history, Ash Register, Forced Soul Covenant and Soul Rebellion stages remain concealed.
+- Akira and Kael establish a narrow conditional truce: Akira will not report suspicion as a confirmed violation but will report a concrete breach or threat; Kael will share only verifiable information. This is not friendship, recruitment or membership.
+- Kael notices an unidentified faint trace pattern on a sealed document case and changes his route. The pattern is not attributed to a faction, artifact, relay or Covenant.
+- Akira remains provisional supervised observer only, Stage 0 and unclassified. No physical practice, access expansion, medical claim or power is introduced. Soren's access suspension remains active; Amaya remains off-page; the three information processes remain separate; the Moonveil Pendant remains passive and in Akira's custody.
+- Chapter 040 must adapt its planned paired movement drill: until written medical clearance exists, Akira cannot physically participate. Reina may demonstrate controlled Aura and footwork while Akira observes from the designated boundary; the conflict should be verbal/observational, not sparring.
+- The first independent, verifiable, non-location-specific consequence of Amaya's decision remains due within Chapters 039–043. Do not connect her to the Chapter 039 case trace without evidence.
+- Chapter 039 closes script-development only. Artwork, lettering, visual QC and publisher approval remain open.
