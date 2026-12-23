@@ -44,6 +44,6 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 21 | Full color generated — awaiting creator review | Bold manga linework integrated in color version | Version 2 generated; awaiting creator review | Recreated paired 16:9 sheet, left panel; receipt placement, Amaya lavender sleeve, breakfast tabletop, plates and cup; unreadable receipt; dialogue omitted. Creator review pending. |
+| 21 | Full color generated — awaiting creator review | Bold manga linework integrated in color version | Version 2 generated; awaiting creator review | Revised food continuity: white rice, seasoned meat, broccoli on simple white plates; Amaya's black mug stays with her left panel. Recreated paired 16:9 sheet; dialogue omitted. |
 | 22 | Line art generated — awaiting creator review | Version 1 generated; pending approval | Not started; requires line-art approval | Script shape 4:3 OTS medium close-up behind Akira's left shoulder; black hair/jacket frame receipt, partial profile eyes study paper, cup nearby, focused analytical look. Included as right panel in shared 16:9 two-panel sheet. Dialogue omitted. |
 
