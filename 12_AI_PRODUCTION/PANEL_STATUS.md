@@ -47,3 +47,13 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | 21 | Full color generated — awaiting creator review | Bold manga linework integrated in color version | Version 2 generated; awaiting creator review | Revised food continuity: white rice, seasoned meat, broccoli on simple white plates; Amaya's black mug stays with her left panel. Recreated paired 16:9 sheet; dialogue omitted. |
 | 22 | Line art generated — awaiting creator review | Version 1 generated; pending approval | Not started; requires line-art approval | Script shape 4:3 OTS medium close-up behind Akira's left shoulder; black hair/jacket frame receipt, partial profile eyes study paper, cup nearby, focused analytical look. Included as right panel in shared 16:9 two-panel sheet. Dialogue omitted. |
 
+
+
+## Latest creator-approved production updates — Chapter 001
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 21 | Complete — creator approved revised paired sheet | Bold manga linework integrated | Full color approved | Food: white rice, seasoned meat, broccoli, simple white plate. Amaya's black mug. Removed the extra circled plate from left panel. |
+| 22 | Complete — creator approved revised paired sheet | Bold manga linework integrated | Full color approved | Akira's white mug; same breakfast table, receipt and warm morning light. |
+| 23 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending creator review | 5:4 tabletop detail insert; Akira's right hand measured two-finger tap beside unreadable receipt; meal prop continuity maintained. Dialogue omitted. |
+| 24 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending creator review | 4:3 medium close-up; Amaya slides extra portion with left hand; same silver-lavender hair, violet star earrings and lavender cardigan. Food and mug continuity maintained. Dialogue omitted. |
