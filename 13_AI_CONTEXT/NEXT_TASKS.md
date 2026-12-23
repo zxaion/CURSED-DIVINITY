@@ -853,3 +853,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Next script: Chapter 038 — judgment and recovery-limit test through a non-physical decision with practical consequences. Do not repeat the tabletop exercise or introduce physical practice without written medical clearance.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## 2026-12-24 — Chapter 038 — The Stopping Point
+- [x] Created `09_EPISODES/chapter_038_the_stopping_point.md` as a 48-panel English-master production script.
+- [x] Tested judgment and recovery through a non-physical, supervised common-area simulation rather than repeating Chapter 037's tabletop exercise.
+- [x] Akira's delayed report causes the short orientation window to expire; the slot must be rescheduled. The consequence is practical and proportionate, with no danger or live-case impact.
+- [x] Akira accepts correction, states the limits of his observation, records his own decision error and does not conceal it.
+- [x] Preserved observer-only status, no physical practice, Stage 0 state, injury continuity, Soren's access restriction, Amaya off-page, three separate request processes and passive pendant custody.
+- [ ] Next script: Chapter 039 — introduce Kael Veyron through the approved independent-investigation thread. Do not make him Akira's subordinate or automatic mentor.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
