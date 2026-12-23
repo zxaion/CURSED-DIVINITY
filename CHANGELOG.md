@@ -984,3 +984,12 @@
 - Kept Amaya missing and Moonveil Pendant passive, wrapped, and in Akira's bag.
 - Added partial Hollow Wraith visual continuity without revealing its identity or lore; kept the Chapter 022 figures and cliffhanger person unidentified until Chapter 023.
 - Added global production locks and a panel acceptance checklist. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-24 — Character roster deduplication and canon-status alignment
+- Rebuilt `04_CHARACTERS/character_index.md` as a single deduplicated directory: 62 main-series characters, 14 additional named faction characters, and three separately classified historical founders.
+- Consolidated public aliases, field designations, and early production labels under their existing identities rather than counting them as separate characters.
+- Clarified that Corvin Drae and Olyss Vey already belong to the 62-character roster; distinguished Neris Aven from Neris Quill, Maelin Orra from Maelin Rusk, Ilyra Fen from Ilyra Venn, and Oren Halewick from Orren Vale.
+- Updated the four previously labeled Batch 01 working concepts to owner-approved main-series character status, consistent with the creator's approval of the 62-character roster. Debut timing remains subject to the roadmap.
+- Retired the duplicate working-cast list in `supporting_cast.md`; the file now redirects to authoritative registers and dossiers.
+- Updated the character status snapshot. Character artwork, visual QC, and publisher approval remain separate pending production gates.
