@@ -635,3 +635,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 021 lineart and composition-matched full-color panels using the latest Akira character sheet and approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next production script: Chapter 022 — The Unknown Symbol. Inspect its existing script and preserve the incomplete mark as an evidence lead, not a resolved identity.
+
+## 2026-12-24 — Chapter 022 detailed visual execution pass completed
+
+- [x] Added `# 7. DETAILED VISUAL EXECUTION PASS` to `09_EPISODES/chapter_022_the_unknown_symbol.md`, with exactly 50 panel-specific visual execution entries.
+- [x] Preserved all 50 original story panels, their order, dialogue, SFX, and image-prompt intent.
+- [x] Applied the latest owner-approved Akira outfit lock and preserved injury-aware movement and Stage 0 restrictions.
+- [x] Kept the pendant wrapped and passive in Akira's bag; no custody change occurred.
+- [x] Applied only partial Hollow Wraith silhouette/mask visual anchors in the distant creature shots; no identity or lore reveal.
+- [x] Kept both distant figures and the person at the cliffhanger unidentified until the Chapter 023 script.
+- [ ] Generate Chapter 022 lineart first, then composition-matched full-color panels using the latest Akira reference and approved environment/creature references.
+- [ ] Complete separate lettering, visual QC, and publisher approval gates for Chapter 022.
+- [ ] Next script visual revision: Chapter 023 — The First Hunter. Inspect the current 50-panel script and preserve its Soren reveal, Eclipse Order introduction, concealed perception test, and final detection alert.
