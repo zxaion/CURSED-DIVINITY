@@ -7,9 +7,14 @@
 - Setting: modern Earth + hidden supernatural world.
 - Tone: serious action balanced with natural comedy.
 - Visual direction: premium anime-stylized WEBTOON illustration with expressive anime character design, clean intentional linework, and painterly cinematic environments.
-- Target: 40–60 panels per episode.
+- Episode length: **45–70 narrative panels**, chosen chapter by chapter according to dramatic needs. No fixed target of 50; every episode must remain within the inclusive 45–70 range.
 - Languages: English and Indonesian, same canon.
 - Ending direction: emotional bittersweet.
+
+## Episode-length standard
+- Each main-series episode may use **45–70 narrative panels inclusive**. Choose the count that best serves the chapter's story, pacing, action clarity, emotional beats and vertical-scroll rhythm; do not pad or compress to hit 50.
+- The 50-panel count used by Chapters 001–033 is historical, not a continuing quota. Existing chapters are not automatically rewritten solely to change their count.
+- Count narrative panels separately from visual-execution notes, prompt variants, thumbnails or production annotations. Those are not story panels.
 
 ## Canon governance
 - [Canon Rules](CANON_RULES.md)
@@ -226,3 +231,8 @@
 - Phase 14 remediation record: 13_AI_CONTEXT/PHASE_14_REMEDIATION_IMPLEMENTATION_AND_FORWARD_CONTINUITY.md
 - Applied episode fixes: Chapters 024, 025, 031, 032 and 033; Chapter 016–017 bridge retained.
 - Forward controls: Chapter 034 multidimensional evaluation; Chapter 035 consequential institutional decision and Soren choice; Chapters 036–038 varied training arc; Chapters 039–052 Amaya parallel arc execution gates.
+
+## 2026-12-24 — Flexible episode length standard
+- New and future episode scripts must contain 45–70 narrative panels inclusive. Select the exact count chapter by chapter according to dramatic needs; 50 is no longer a fixed target.
+- Existing Chapters 001–033 remain valid at their current counts. Do not alter their panel count solely to comply with the new flexible standard.
+- Count narrative panels separately from visual-execution notes, prompts and production annotations.
