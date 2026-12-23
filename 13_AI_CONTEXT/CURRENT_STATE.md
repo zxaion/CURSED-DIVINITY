@@ -1171,3 +1171,14 @@ Last updated: 2026-12-23
 - [x] Preserved Stage 0/unclassified status, injury restrictions, Soren's access suspension, Amaya off-page, three separate information processes and passive pendant custody.
 - [ ] Chapter 039: introduce Kael Veyron through his independent investigation; preserve his guarded demeanor and independent objective.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## 2026-12-24 — Chapter 039 — The Silent Observer
+- [x] Created `09_EPISODES/chapter_039_the_silent_observer.md` as a 52-panel English-master production script within the 45–70 narrative-panel rule.
+- [x] Introduced Kael Veyron through behavior: he observes a security route and sealed evidence-container movement, notices Akira, and refuses to disclose his investigation.
+- [x] Established a narrow conditional truce: Akira will not report suspicion as a confirmed violation but will report a concrete breach or threat; Kael will share only verifiable information.
+- [x] Kael notices an unidentified faint trace pattern on a sealed document case and changes his route. The pattern is not attributed to any faction, artifact, or Covenant.
+- [x] Preserved Akira's supervised observer-only status, Stage 0 state, injury restrictions, Soren's access suspension, Amaya off-page, three separate request processes and passive pendant custody.
+- [x] Reconciled Kael's debut to Chapter 039 in the character register; the older Saga III-or-later note is superseded by the current Saga I outline.
+- [ ] Chapter 040: introduce Reina through a controlled demonstration and verbal/observational conflict; Akira must not perform a paired physical drill without written medical clearance.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
