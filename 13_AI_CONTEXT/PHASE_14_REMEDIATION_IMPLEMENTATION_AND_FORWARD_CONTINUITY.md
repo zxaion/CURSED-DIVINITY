@@ -166,7 +166,7 @@ All episode scripts remain drafts pending publisher review. Artwork generation, 
 - Chapter 043 — The Perfect Failure is complete as a 52-panel English-master production script at `09_EPISODES/chapter_043_the_perfect_failure.md`.
 - The calibration failure is a bounded, safe event caused by a shifted/worn external surface marker. The core formula passes internal checks; no sabotage, curse influence or universal Arcana weakness is implied.
 - Akira remains a supervised observer, Stage 0 and unclassified; no Arcana use, physical participation, medical clearance, diagnosis or injury change occurs.
-- Amaya's first verifiable, non-location-specific independent consequence is completed: she refuses to confirm a duplicated seal reference, causing a transfer instruction to be held for reconciliation. Temporary review-access suspension is the direct cost. Location, destination, packet contents, staff identities and message recipient remain concealed.
+- Amaya's first verifiable, non-location-specific independent consequence is completed: she refuses to confirm a duplicated seal reference, causing a transfer instruction to be held for reconciliation. Temporary withdrawal of her supervised access to the folio is the direct cost. Location, destination, packet contents, staff identities and message recipient remain concealed.
 - The three Akira-side information processes remain separate and unchanged. The Amaya-side transfer hold is not an outcome of those requests.
 - Soren's access suspension, Chapter 038 rescheduling requirement, passive pendant custody and Kael's unresolved thread remain unchanged.
 - Chapters 044–045 are the next coordinated development batch. Artwork, lettering, visual QC and publisher approval remain open.
