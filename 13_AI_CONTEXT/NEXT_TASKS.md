@@ -622,3 +622,16 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 020 lineart and composition-matched full-color panels using approved character, pendant, and apartment references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next production script: Chapter 021 — No Way Back. Inspect its existing script and preserve the unknown-sender threat and Chapter 020 emotional handoff.
+
+
+## 2026-12-24 — Chapter 021 revision handoff
+- [x] Expanded Chapter 021 — No Way Back with 50 panel-specific visual execution entries, preserving original story panels, dialogue, SFX, image prompts, and sequence.
+- [x] Applied the latest owner-approved Akira outfit lock throughout all panel execution notes.
+- [x] Added camera, composition, blocking, facial acting, injury continuity, urban location staging, phone/network UI restrictions, evidence handling, lettering-space, anatomy, and generation controls.
+- [x] Preserved the two anonymous messages exactly; their senders and relationship remain unresolved.
+- [x] Kept the witness's blurred recollection unexplained, the passerby innocent, and Akira's apology/self-correction intact.
+- [x] Kept the mark comparison ordinary and incomplete; no faction, identity, or location is revealed.
+- [x] Kept Akira Stage 0 and injured; Amaya's location and condition unknown; Moonveil Pendant passive and in Akira's custody, packed with its cloth in Panel 48.
+- [ ] Generate Chapter 021 lineart and composition-matched full-color panels using the latest Akira character sheet and approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next production script: Chapter 022 — The Unknown Symbol. Inspect its existing script and preserve the incomplete mark as an evidence lead, not a resolved identity.
