@@ -729,3 +729,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 028 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
 - [ ] Next production script: Chapter 029 — The Name Astaroth. Begin at the registry corridor reached in Panel 50; preserve the difference between verified records, staff interpretation and unknown facts.
+
+## 2026-12-24 — Chapter 029 — The Name Astaroth
+
+- [x] Created `09_EPISODES/chapter_029_the_name_astaroth.md` as a new 50-panel English-master script continuing from Chapter 028's registry corridor.
+- [x] Identified Astaroth as the command authority attributed to Amaya's extraction, supported by a separate intercepted instruction using the same designation.
+- [x] Kept the evidence partial and preserved the distinction between command attribution and physical presence at the abduction site.
+- [x] Limited Astaroth's classification to “cursed fallen seraph”; no appearance, current location, full history, curse mechanics, Stone plan or complete faction hierarchy is disclosed.
+- [x] Preserved Akira's injury, latest approved outfit, Stage 0 status, Amaya's missing status and passive pendant custody.
+- [ ] Generate Chapter 029 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
+- [ ] Next production script: Chapter 030 — The First Step. Give Akira a grounded initial tracing objective using verified records; do not invent a destination or rescue lead.
