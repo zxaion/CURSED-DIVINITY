@@ -993,3 +993,9 @@
 - Updated the four previously labeled Batch 01 working concepts to owner-approved main-series character status, consistent with the creator's approval of the 62-character roster. Debut timing remains subject to the roadmap.
 - Retired the duplicate working-cast list in `supporting_cast.md`; the file now redirects to authoritative registers and dossiers.
 - Updated the character status snapshot. Character artwork, visual QC, and publisher approval remain separate pending production gates.
+
+
+## 2026-12-24 — Clarification: four Batch 01 characters were already official
+- Confirmed Lucien Valcrest, Reina Ashford, Miko, and Seraphine Noctis were already official main-series roster members; they were not removed, newly promoted, or demoted during deduplication.
+- Corrected index and Batch 01 wording so these four names remain explicitly protected as official canon identities.
+- Their placement in the 62-character main-series roster is unchanged. Only debut timing remains subject to the roadmap and episode locks.
