@@ -1163,3 +1163,9 @@
 - Seeded an unidentified faint trace pattern on a sealed document case without assigning it to a faction, artifact or Covenant.
 - Reconciled Kael's debut to Chapter 039 in the character register and character-state continuity.
 - Updated CURRENT_STATE, NEXT_TASKS, MASTER_INDEX, Phase 14 and CONTINUITY_LOG. Chapter 040's physical-drill outline requires adaptation to the active medical-clearance restriction. Artwork and publisher gates remain pending.
+
+## 2026-12-24 — Chapter 040 production script
+- Added `09_EPISODES/chapter_040_the_crimson_fist.md` (50 sequential narrative panels).
+- Introduced Reina Ashford through a controlled Aura/footwork demonstration and a values-based conflict about safety, observation and execution.
+- Adapted the original paired drill: Akira does not physically participate because written medical clearance remains absent.
+- Updated current state, next tasks, master index, continuity log, character state ledger and Phase 14 forward-continuity record.
