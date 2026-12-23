@@ -40,6 +40,8 @@
 | C-22 | Chapter 028 first survey of underground civic district; Akira requests access to records | Immediately after Chapter 027 | Exact date, elapsed time and duration in district remain OPEN |
 | C-23 | Chapter 029 registry review identifies Astaroth as command authority attributed to Amaya's extraction | Immediately after Chapter 028 | Exact date/time and elapsed time OPEN |
 | C-24 | Chapter 030 provenance-comparison request submitted after Chapter 029 registry review; Block I closes | Immediately after Chapter 029 | Exact date/time, review decision and elapsed time OPEN |
+| C-25 | Chapter 031 intake and preliminary incident statement; narrow Amaya-information request registered for review | Immediately after Chapter 030 | Exact date/time, medical findings and request decision remain OPEN |
+
 
 
 ## 3. Parallel-thread control
