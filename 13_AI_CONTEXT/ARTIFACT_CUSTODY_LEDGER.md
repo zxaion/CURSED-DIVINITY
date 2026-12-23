@@ -51,3 +51,6 @@ For every artifact scene, record:
 - unresolved custody gap.
 
 No transfer is valid merely because a character refers to, studies, or recognizes an artifact.
+
+
+| Chapter 020 — Empty Room | Panels 16, 32, 43–46, 50 | Akira continues to hold the Moonveil Pendant collected in Chapter 019 Panel 48; it is wrapped in the familiar cloth for most of the aftermath and remains passive | No custody transfer occurs in Chapter 020. Akira remains the confirmed holder at chapter end | Exact storage location after the final panel remains open; no activation or new imprint is established |
