@@ -64,5 +64,5 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 25 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending review | Face close-up with extra breakfast plate foreground; Akira's softened gaze momentarily, right hand drawing plate closer. 5:4 panel. Dialogue omitted. Full-bleed panel, no outer frame. |
-| 26 | Full color generated — awaiting creator review | Bold manga linework integrated | Full color generated; pending review | Medium two-shot, slight high angle; Amaya screen-right amused, Akira screen-left continues eating; same breakfast props and receipt. 16:10 panel. Dialogue omitted. Shared separator only, no outer frames. |
+| 25 | Revised full color generated — awaiting creator review | Bold manga linework integrated | Revised Version 2 generated; awaiting creator review | Character consistency revision: Akira's deep-black eyes and canonical layered black hair, subtle softened expression, Standard Casual jacket; 5:4 crop. Full-bleed. |
+| 26 | Revised full color generated — awaiting creator review | Bold manga linework integrated | Revised Version 2 generated; awaiting creator review | Character consistency revision: Amaya's pale silver-lavender flowing hair, violet-purple eyes and star earrings, black high-neck top + lavender cardigan; Akira canonical design; 16:10 crop. Full-bleed; shared separator only. |
