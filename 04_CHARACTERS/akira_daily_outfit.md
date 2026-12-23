@@ -34,3 +34,12 @@ Primary palette: black and charcoal clothing, white T-shirt, and restrained coba
 ## Negative continuity prompt
 
 “Do not add broad white panels to the front or sleeves of the hoodie; do not add a blue sleeve patch, large logos, chains, necklaces, armor, tactical vest, or excessive straps; do not change the white T-shirt to a dark shirt; do not replace cargo joggers with jeans, shorts, or fitted trousers; do not remove the blue hanging trouser straps or side cargo pockets; do not replace the black-white-blue high-top sneakers with low-top shoes; do not move the single subtle horizontal stripe from the upper back to the front; do not change Akira's black eyes or black hair.”
+
+
+## Global panel replacement directive — 2026-12-24
+
+The latest owner-supplied Akira character sheet is the sole current outfit reference. It replaces **all previous Akira outfit designs**, not only the former Standard Casual design. Apply the canonical outfit to every Akira appearance in every existing and future panel unless the owner explicitly approves a later costume variation.
+
+Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light-grey/white horizontal stripe across the upper back only; plain white crew-neck T-shirt; loose black cargo joggers with side cargo pockets and narrow cobalt-blue hanging straps; black-white-blue high-top sneakers. Do not use broad white jacket panels, blue sleeve patches, low-top sneakers, or any former casual/homewear/alternate outfit. Maintain this exact construction across front, side, and back views.
+
+Existing chapter scripts 001–024 have been given a chapter-level outfit lock and their obvious superseded outfit descriptions have been revised. This is a production instruction; it does not mean existing rendered artwork files have already been repainted.
