@@ -923,3 +923,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Chapter 047 — The Cursed Laboratory: 50 narrative panels; monitoring discrepancy isolated; supervised district investigation status escalated without source identification.
 - [x] Seraphine's planned debut window updated to Chapter 046 in the authoritative Batch 01 register.
 - [ ] Next scripting batch: Chapters 048–049, beginning with the supervised field-team briefing and entry into the abandoned district. Preserve observer-only authorization for Akira unless a documented status decision changes it.
+
+
+## Completed batch — Chapters 048–049 (2026-12-24)
+- [x] Chapter 048 — Field Assignment: 52 sequential narrative panels; supervised field team assembled; roles and safety/communication protocols established; Kael remains an independent observer.
+- [x] Chapter 049 — The Abandoned District: 54 sequential narrative panels; environmental evidence, route-clustered readings, partial signature comparison, and ajar maintenance door.
+- [x] Akira remains observer/evidence recorder only under direct supervision; no status or ability change.
+- [ ] Next scripting batch: Chapters 050–051 — introduce the incomplete Cursed Spirit and establish its repeated return pattern; then give Akira a consequential tactical mistake caused by an unverified inference. Preserve team roles and safety limits.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
