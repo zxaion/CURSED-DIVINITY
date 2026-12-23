@@ -1,0 +1,111 @@
+# PHASE 14 — SAGA I REMEDIATION IMPLEMENTATION & FORWARD CONTINUITY
+
+**Project:** SEVEN SAGA  
+**Scope:** Implementation of Phase 12 audit findings and Phase 13 continuity controls before Chapter 034 development.  
+**Status:** IMPLEMENTATION RECORD — completed fixes are distinguished from forward story requirements.  
+**Date:** 2026-12-24
+
+## 1. Completed episode-level repairs
+
+### 1.1 Chapter 016 → 017 barrier transition
+- Chapter 016 retains the transient hairline gap and uneven contraction of the street-facing barrier. The pressure eases, but the barrier remains across the direct entrance.
+- Chapter 017's siblings use the ordinary side access passage only after checking that the immediate route is physically clear. They do not cross the active street-facing barrier.
+- The diner is a temporary practical pause, not proof of safety.
+- No portal, teleportation, confirmed barrier destruction, attacker identity, or alliance between the Envoy and the outside pressure source is established.
+- The Envoy's disengagement remains unexplained.
+
+### 1.2 Akira injury profile applied to episode scripts
+- Added the same standardized injury lock to Chapters 024, 025, 031 and 033, consistent with Phase 13.
+- Primary injury originates in Chapter 011; Chapter 024 aggravates the same shoulder/adjacent-side discomfort.
+- Ordinary movement remains possible with care; reaching, twisting, lifting, bracing and sudden exertion remain limited.
+- No fracture, dislocation, internal injury, neurological issue, exact diagnosis, treatment course or recovery date is canon.
+- Do not guess left/right if earlier panel evidence does not establish the side. Keep the same side guarded once visually established.
+- Chapter 034 must record observed limitations, not invent a medical diagnosis. Physical performance must distinguish injury limitation from baseline conditioning.
+
+### 1.3 Chapter 032 redundancy repair
+- Removed the second blank-path retest from Panels 45–50. Chapter 031 already established the administrative blank path field; Chapter 032 no longer repeats it.
+- Replaced the repeated readout with a practical lesson: path expression is distinct from technique, conditioning and judgment.
+- The final sequence shows ordinary stance/balance observation and transitions into the adjoining candidate floor.
+- Updated Chapter 033 Panels 01–03 to continue from that exact observation-window reveal. The location and screen direction now connect directly.
+- Chapter 032 remains exactly 50 story panels. Chapter 033 remains exactly 50 story panels.
+
+### 1.4 Distinct functions for Chapters 025, 031, 032 and 033
+- Chapter 025: controlled anomaly assessment; the field absence and sample disruption remain separate inconclusive observations.
+- Chapter 031: institutional intake and the official administrative record; its blank path field is not a new anomaly test.
+- Chapter 032: six-path literacy and the difference between path, competence and judgment; no repeated diagnostic.
+- Chapter 033: candidate culture, supervised safety, social friction and the reality that Akira has no reliable ability to demonstrate.
+- Do not repeat the exact “unclassified” beat as a cliffhanger in later chapters unless a new, consequential fact changes the meaning.
+
+## 2. Mystery-figure continuity applied
+
+Use the Phase 13 continuity document as the authoritative differentiation matrix. Keep each figure's visual language and narrative function distinct:
+- Early watcher: recurring distant vantage, no retroactive signature costume.
+- Ivory Gentleman: ivory-blonde side-part, navy formal coat, white gloves, pocket watch; courteous direct approach.
+- Veiled Witness: dark-teal wolf cut, charcoal coat with muted-teal lining, crescent pin; distant rooftop/reflection surveillance.
+- Crimson Observer: silver-white layered hair, concentric crimson eyes, small neck marking and ear ornament; invasive close threat.
+- Envoy: immaculate black formal coat, brushed-back blue-black hair, pale amber eyes and single left black glove; formal bloodline assertion.
+- Soren Vale: ash-brown hair, grey-green eyes, practical dark coat and eclipse-ring insignia; field operative with limited authority.
+- Hollow Wraith: fractured pale mask, crimson eye slits and matte charcoal form; one specific hostile entity, not a generic watcher.
+No shared color, accessory or silhouette is evidence of a shared identity. Do not merge figures without an explicit evidence chain.
+
+## 3. Institutional pacing and Soren's agency — mandatory forward execution
+
+These are story-level requirements for future scripts, not claims that future episode scripts have already been written.
+
+### Chapter 034 — The Evaluation
+- Three distinct assessments: injury-aware physical baseline; focus/decision task; controlled Eidolon-response observation.
+- Each test must answer a different question and produce a different practical limit.
+- No generic blank-screen cliffhanger, no power activation, no path assignment and no unsupported diagnosis.
+- Akira's injury must affect the physical baseline without explaining away every failure.
+- End with a consequential result that changes the terms of his supervised participation or establishes a specific training restriction.
+
+### Chapter 035 — Institutional decision
+- A committee must make a concrete decision about Akira's access, supervision, training eligibility or record visibility.
+- Soren must make a consequential choice or openly disagree with a superior. His choice must cost him something tangible: authority, access, assignment priority or institutional standing. Do not invent a rank or make him a rebel leader.
+- The decision must not reveal the full Eclipse Order hierarchy or settle whether the Order is trustworthy.
+- Give at least one of the three existing requests a real procedural consequence (for example, a review restriction, a traceable hold, or a documented denial with appeal path). Do not merge the requests:
+  1. Amaya search request (Chapter 028);
+  2. provenance-comparison request (Chapter 030);
+  3. narrow verified-information request (Chapter 031).
+- A status change is not a lead unless evidence supports it. No fabricated Amaya location or rescue promise.
+
+### Chapters 036–038 — varied development
+- Chapter 036: fair physical comparison against an awakened trainee; Akira fails for both current physical limitations and lack of trained technique. He notices one principle but cannot yet execute it reliably.
+- Chapter 037: fundamentals training with modest measurable non-supernatural improvement (balance, footwork, breathing or evidence discipline). Do not imply Eidolon awakening.
+- Chapter 038: judgment and recovery-limit test. Akira must choose when to stop, withdraw or ask for help; overreaching has a practical consequence. Do not repeat a diagnostic display.
+- Akira's emotional register must vary: anger, silence, confusion, guilt, vulnerability and dry humor are all available; sarcasm must not be his only response.
+
+## 4. Amaya independent arc — execution gates for Chapters 039–052
+
+Amaya's arc is not complete merely because this plan exists. The episode scripts must execute it when their chronology is reached.
+
+- Chapters 034–038: keep her off-page unless the approved outline provides an evidence-backed beat. Do not add an invented captivity cutaway.
+- Chapters 039–043: show one verifiable trace of a decision Amaya made or influenced. It must change a risk, record or option; it must not reveal her precise location or the recipient of the Chapter 017 message.
+- Chapters 044–048: show Amaya exercising constrained agency and making a choice with a cost. Include at least one objective not primarily about Akira, while preserving their sibling bond.
+- Chapters 049–052: make her parallel objective more legible through evidence and consequence. Do not reveal exact location, full bloodline history, complete pendant function or message recipient prematurely.
+- Do not make silver defense an effortless escape mechanism. Do not use Moonveil Pendant as locator, communicator or answer device.
+- Her actions must produce evidence that can later intersect Akira's investigation and change his available options, not simply confirm that she is alive.
+- Do not assign an ally, recipient, captor identity, faction or escape route without an explicit evidence-backed reveal.
+
+## 5. Mystery and payoff discipline
+
+- Every anonymous figure or mystery clue must change a decision, risk or understanding. Do not add watchers only for atmosphere.
+- Maintain a traceable evidence chain for the Astaroth order, the Divine Watchers secrecy instruction, the early watcher, Amaya's message and the Moonveil Pendant.
+- Pay off Astaroth's Chapter 018 commands — “Bring me the moon” and “Let the boy choose what he becomes” — through later choices and consequences, not explanatory monologues.
+- Keep Amaya's parents, her full Tsukuyomi inheritance, the pendant's complete nature and the Divine Watchers' agenda unresolved until the approved reveal windows.
+- The Hollow Wraith remains one unresolved entity; keep reveal boundaries from its dossier.
+
+## 6. Acceptance checklist before Chapter 034 begins
+- [x] Chapter 016/017 barrier transition is legible without confirming a breach or portal.
+- [x] Standardized injury profile is applied in Chapters 024, 025, 031 and 033 and recorded in Phase 13.
+- [x] Chapter 032 no longer repeats the blank-path diagnostic; its Chapter 033 handoff is updated.
+- [x] Chapter 033 opening matches Chapter 032's new final geography.
+- [x] Mystery-figure differentiation matrix is authoritative and cross-referenced.
+- [ ] Chapter 034 implements three distinct assessments and an actionable consequence.
+- [ ] Chapter 035 gives Soren a consequential choice and produces a concrete institutional consequence.
+- [ ] At least one pending request receives a traceable status consequence without inventing a lead.
+- [ ] Chapters 039–052 execute Amaya's independent arc through verifiable choices and consequences.
+- [ ] Story-level payoffs are delivered through evidence and action, not premature exposition.
+
+## 7. Production gates
+All episode scripts remain drafts pending publisher review. Artwork generation, lineart/color production, lettering, visual QC and publisher approval are separate gates. No artwork is implied to be generated or approved by these script and continuity edits.
