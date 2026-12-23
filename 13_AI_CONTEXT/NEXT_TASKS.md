@@ -567,3 +567,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 015 lineart and matching full-color panels using approved character and environment references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next script revision: Chapter 016 — The Forgotten Name; inspect the current script and barrier-destabilization continuity before editing.
+
+## 2026-12-23 — Chapter 016 revision handoff
+- [x] Expand Chapter 016 — The Forgotten Name with a detailed visual execution pass for all 50 original panels while preserving story, dialogue, SFX, and sequence.
+- [x] Add camera, composition, blocking, facial acting, lobby geography, carried-record custody, barrier staging, lighting, lettering-space, anatomy, and generation controls.
+- [x] Keep “Tsukuyomi” as a bloodline name; Amaya recognizes it but does not explain it. Keep the Envoy's bloodline-obligation statement as his coercive worldview.
+- [x] Preserve the physical carried record as a non-animated image; keep Moonveil Pendant passive and in Amaya's custody.
+- [x] Keep Akira Stage 0 and injured, Amaya exhausted, the Envoy's identity/species/rank unresolved, and the outside pressure unidentified. Astaroth is named only at the cliffhanger.
+- [ ] Generate Chapter 016 lineart and composition-matched full-color panels using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next script revision: Chapter 017 — The Last Dinner; inspect the existing 50-panel script and Chapter 016 handoff continuity before editing.
