@@ -236,3 +236,9 @@
 - New and future episode scripts must contain 45–70 narrative panels inclusive. Select the exact count chapter by chapter according to dramatic needs; 50 is no longer a fixed target.
 - Existing Chapters 001–033 remain valid at their current counts. Do not alter their panel count solely to comply with the new flexible standard.
 - Count narrative panels separately from visual-execution notes, prompts and production annotations.
+
+## Chapter 034 — The Evaluation
+- English-master production script: [09_EPISODES/chapter_034_the_evaluation.md](09_EPISODES/chapter_034_the_evaluation.md)
+- 56 narrative panels. Three distinct assessments: physical baseline, focus/decision and controlled Eidolon-response observation.
+- Chapter 034 establishes provisional safety restrictions; Chapter 035 owns the final institutional decision and Soren's consequential choice.
+- Artwork, lettering, visual QC and publisher approval remain pending.
