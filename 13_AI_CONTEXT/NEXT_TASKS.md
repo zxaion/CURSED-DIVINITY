@@ -881,3 +881,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Chapter 041 — A Bad First Impression: adapt the planned team exercise around Akira's continuing no-physical-participation restriction; build conflict through communication and assigned observation, not unauthorized exertion.
 - [ ] Execute Amaya's first independent, verifiable, non-location-specific consequence by Chapter 043.
 - [ ] Continue preserving the three separate request processes, Soren's access suspension, Kael's independent thread, and passive pendant custody.
+
+## Chapter 041 completion — 2026-12-24
+- [x] Chapter 041 — A Bad First Impression: 54-panel English-master production script created at `09_EPISODES/chapter_041_a_bad_first_impression.md`.
+- [x] Reconciled the planned paired/team exercise with Akira's medical restriction. Akira remains at a fixed observation station and communicates only through the authorized voice protocol; no physical participation.
+- [x] Established a concrete first-run failure caused by two distinct communication errors, followed by a successful simplified repeat after correction.
+- [ ] Chapter 042 — The Arcane Prodigy: introduce Lucien Valcrest with a genuinely competent controlled Arcana demonstration and insecurity expressed through his response to questions.
+- [ ] Chapter 043: show one verifiable, non-location-specific consequence of an independent Amaya decision; no exact location, message recipient, captor identity or escape route.
+- [ ] Preserve all three separate request processes, Soren's access suspension, Kael's independent thread and passive pendant custody.
