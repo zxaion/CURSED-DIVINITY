@@ -36,6 +36,7 @@
 
 | C-19 | Chapter 025 secure assessment and NULL SIGNATURE warning | Immediately after Chapter 024 | Exact date/time OPEN |
 | C-20 | Chapter 026 provisional Eclipse Order cooperation agreement | Immediately after Chapter 025 | Exact date/time OPEN |
+| C-21 | Chapter 027 concealed entrance route and first arrival at underground concourse | After Chapter 026 | Exact date/time, elapsed time, and route duration OPEN |
 
 ## 3. Parallel-thread control
 ### Akira thread
