@@ -1003,3 +1003,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - **Moonveil Pendant custody transfer:** In Panel 42 the pendant slips from Amaya's concealed custody and falls near the barrier. It remains on the floor after the threshold closes; Akira visibly collects it in Panel 48. The Artifact Custody Ledger now records Amaya → floor → Akira. The pendant remains passive and retains only its pre-existing incomplete phase-imprint.
 - The prepared spatial threshold's destination and mechanics remain unknown. The broken moon briefly brightens in Panel 50, but no beam, signal, reflection, response, or causal connection to the pendant is established.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+
+## 2026-12-23 — Chapter 020 detailed production revision
+- Expanded `09_EPISODES/chapter_020_empty_room.md` with 50 panel-specific visual execution entries, preserving the existing 50 story panels, dialogue, SFX, image prompts, and sequence.
+- Added camera/framing, composition, character blocking, facial acting, apartment geography, damage and prop continuity, police/responder staging, lighting, lettering-space, anatomy, and image-generation controls.
+- Akira returns directly after Chapter 019, remains physically exhausted and affected by his continuing injury/backlash, and stays Stage 0. No ability, transformation, special perception, or pursuit is introduced.
+- Amaya remains missing after the Black Seraphim extraction; her location and condition are not shown or confirmed. Panels 34–35 reuse only the already-established Chapter 019 reach across the barrier and reveal no additional information.
+- The Moonveil Pendant remains in Akira's custody from Chapter 019 Panel 48 through Chapter 020. It remains passive with the existing incomplete phase-imprint; Panel 44 is a single reflected moonlight glint only. The familiar cloth remains in the apartment; Amaya's emergency bag remains missing.
+- Police and emergency responders interpret visible evidence as a break-in/suspected abduction and remain ordinary, without hidden-world knowledge. Akira withholds supernatural details.
+- The final message remains exact: “If you want your sister alive, stop looking.” The sender, motive, identity, and access to Akira's number remain unknown.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
