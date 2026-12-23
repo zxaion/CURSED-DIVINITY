@@ -431,3 +431,291 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 - [ ] Publisher approval.
 
 **Final status:** SCRIPT DRAFT — READY FOR PUBLISHER REVIEW.
+
+
+# 7. DETAILED VISUAL EXECUTION PASS
+
+## 7.1 Global production locks
+
+- **Format and art direction:** Vertical Korean manhwa panel composition with Japanese-anime character design and premium painterly full-color finish. Build clean lineart first, then produce a composition-matched color pass; do not redesign poses, camera, props, or facial acting between passes.
+- **Character identity:** Akira must match the approved reference: established face, layered black hair, deep-black eyes, and established everyday outfit. Do not change hairstyle, facial proportions, outfit design, or apparent age. Clothing may remain disordered from Chapter 019 only where the prior action supports it.
+- **Physical continuity:** Akira carries the same Chapter 011 injury and the physical exhaustion/backlash aftermath from Chapter 019. Keep his torso guarded, steps measured, and movements economical. Do not add a new wound, diagnosis, treatment result, or recovery interval.
+- **Emotional performance:** Play shock and grief through restrained eye focus, delayed reactions, compressed jaw, small hand tension, and stillness. Avoid theatrical screaming, exaggerated tears, melodramatic collapse, or sudden rage-action.
+- **Amaya:** Do not depict Amaya in the present timeline, in a destination cutaway, in a dream, or as a new flashback. Panels 34–35 may only replay the already-seen Chapter 019 reach across the barrier, with no new angle that reveals additional information.
+- **Moonveil Pendant:** Akira is the confirmed holder from Chapter 019 Panel 48 onward. Keep it dark, physically small, and passive, with only the existing incomplete subsurface phase-imprint. Panel 44 is reflected moonlight, not emitted light or activation. Never add a new mark, complete symbol, readable engraving, sound, heat, vibration, image, message, map, memory, signal, direction, or response.
+- **Pendant cloth and emergency bag:** The familiar pendant cloth is left behind in the apartment and is retrieved by Akira. Amaya's emergency bag is absent. Do not show the bag elsewhere or imply its contents.
+- **Apartment geography:** Preserve the established apartment plan: entry door opens into the living/living-room area; kitchen entrance remains in its established position; bedroom and bathroom remain on the same searched side of the apartment; window remains the same window. Do not invent another room, hidden compartment, secret exit, or new damage pattern.
+- **Damage continuity:** The crooked entry door, overturned furniture, scattered glass, displaced chair, fallen cushion, broken household item, and untouched breakfast items must remain spatially consistent. Do not add fire, smoke, structural collapse, blood, or extensive destruction.
+- **Authorities:** Police and emergency responders are ordinary professionals using practical equipment. They have no secret knowledge of the hidden world, no supernatural detection devices, and no suspiciously coordinated covert behavior. Their scene interpretation remains provisional.
+- **Lighting progression:** Begin with cool night ambience and restrained moonlight. Emergency vehicle lights enter only from Panel 17 and remain external, intermittent color washes. After responders leave, return to the quieter cool night palette. The Panel 44 glint must be a physically plausible reflection at one narrow angle.
+- **Phone and message:** The phone is Akira's ordinary phone, already present in the Chapter 019 continuity. The unknown sender remains unidentified. Only the exact message in Panel 48 is legible: “If you want your sister alive, stop looking.” Do not expose a number, profile image, contact name, delivery route, location, typing indicator, or second message.
+- **Lettering:** Preserve every original dialogue line and SFX exactly. Keep dialogue lettering outside faces, hands, pendant, phone message, and essential evidence. The phone message is the only required readable on-screen text; render it exactly and do not add interface clutter or invented notifications.
+- **Anatomy and rendering:** Every visible hand has five anatomically correct fingers including one thumb; maintain believable wrist alignment and grip. No fused fingers, extra digits, malformed eyes, duplicated props, inconsistent phone orientation, random text, watermark, or AI artifacts.
+- **No new canon:** Do not identify the unknown sender, explain how the sender obtained Akira's number, show Amaya's location or condition, explain the extraction threshold, explain the broken moon, or introduce a faction, power, clue, pursuit, training sequence, or new supernatural rule.
+
+## 7.2 Panel-specific visual execution
+
+#### PANEL 01 — VISUAL EXECUTION
+- **Composition/camera:** Establishing extreme-wide vertical frame from just inside the apartment entry, camera at standing eye level. Keep the doorway and crooked door in the upper third; overturned furniture and scattered glass lead the eye into the empty living area.
+- **Staging/continuity:** No character silhouette, responder, or visible movement. Use the same damage positions in all later apartment views. Leave negative space where a person would normally stand.
+- **Lighting/finish:** Cool low-key night ambience with a narrow natural moonlight source; quiet painterly surfaces, readable silhouettes, no dramatic supernatural color.
+
+#### PANEL 02 — VISUAL EXECUTION
+- **Composition/camera:** Floor-level macro, shallow depth of field. Place the glass fragment in the lower foreground beside the fallen cushion; moonlight cuts diagonally through dust in the background.
+- **Staging/continuity:** Glass remains a small isolated fragment, not a dangerous field of shards. Cushion orientation must match the wide establishing view.
+- **Lighting/finish:** A single narrow cool highlight on glass; dust is ordinary airborne dust, not glowing particles or magical residue.
+
+#### PANEL 03 — VISUAL EXECUTION
+- **Composition/camera:** Medium-long shot from the living room facing the entry. Frame Akira in the doorway with the damaged room extending behind him; use a slight low camera height to convey fatigue without heroic emphasis.
+- **Pose/expression:** One hand braces against the existing frame; shoulders uneven, weight carefully distributed away from his injured side. His face is drained and unfocused rather than visibly enraged.
+- **Continuity:** Preserve the exact Chapter 019 clothing state and injury posture. Do not add fresh damage or supernatural visual effects.
+
+#### PANEL 04 — VISUAL EXECUTION
+- **Composition/camera:** Tight facial close-up, three-quarter angle. Keep both eyes visible and direct his gaze across the room rather than into camera.
+- **Acting/lettering:** A delayed search of the eyes, slightly parted lips, minimal brow movement. Place “Amaya?” in clear negative space without covering the face.
+- **Continuity:** Hair silhouette and deep-black eye design match the approved Akira reference; no tears yet unless naturally present in the source art reference.
+
+#### PANEL 05 — VISUAL EXECUTION
+- **Composition/camera:** Medium-wide side view tracking the first careful step into the living room. Show the leading foot, guarded torso, and displaced furniture in one readable spatial plane.
+- **Pose/action:** Akira transfers weight slowly and avoids the glass. The CRK SFX belongs to one small piece shifting underfoot, not a dramatic collapse.
+- **Continuity:** Keep his injured side protected and his stride short; do not depict a sudden recovery or athletic movement.
+
+#### PANEL 06 — VISUAL EXECUTION
+- **Composition/camera:** Over-the-shoulder medium shot from behind Akira toward the kitchen entrance. His shoulder frames one edge while the dark kitchen opening occupies the center.
+- **Acting/lettering:** His head turns before his torso, showing caution and hope. Keep the second “Amaya?” distinct from Panel 04 in placement, not louder or more dramatic.
+- **Continuity:** Maintain established kitchen entrance position and the same night lighting.
+
+#### PANEL 07 — VISUAL EXECUTION
+- **Composition/camera:** Wide kitchen insert, static eye-level view. Countertop runs horizontally across the frame; the two cups and untouched breakfast items are clear focal anchors.
+- **Props/continuity:** Do not rearrange plates, utensils, food, or cups from their established ordinary morning arrangement. No new food or personal effects.
+- **Lighting/finish:** Cool ambient night light with a modest refrigerator practical; keep the kitchen ordinary and still.
+
+#### PANEL 08 — VISUAL EXECUTION
+- **Composition/camera:** Tight tabletop close-up, low oblique angle on the two cups. The faint dried ring beneath one cup is visible but not exaggerated.
+- **Props:** Preserve cup design, relative spacing, and orientation from Panel 07. Avoid adding a third cup, fingerprints, lipstick, or any new clue.
+- **Mood:** Static composition and restrained depth of field; the detail communicates elapsed ordinary time, not forensic evidence.
+
+#### PANEL 09 — VISUAL EXECUTION
+- **Composition/camera:** Medium shot from the bedroom doorway, framing Akira in profile as he checks the empty bed. Keep the curtain visible at the far side to establish the slight draft.
+- **Pose/action:** He pauses at the threshold rather than entering quickly; his near hand may rest lightly on the door edge, not on the injury.
+- **Continuity:** Bedroom remains ordinary and empty. Bed and curtain positions remain fixed; no personal item is newly missing or highlighted.
+
+#### PANEL 10 — VISUAL EXECUTION
+- **Composition/camera:** Over-the-shoulder close-medium view as Akira opens the bathroom door. The door edge forms a foreground vertical; the empty bathroom is visible beyond.
+- **Pose/action:** Small controlled hand movement on the handle; head leans just enough to check the room. Do not make the bathroom appear ominous or distorted.
+- **Continuity:** Keep bathroom fixtures and door swing consistent with the apartment layout.
+
+#### PANEL 11 — VISUAL EXECUTION
+- **Composition/camera:** Extreme close-up of Akira's hand against the doorframe, wrist and a small section of sleeve visible to establish ownership.
+- **Anatomy/acting:** Five fingers and one thumb, natural joint bends, slight tremor only. Grip pressure is shown through subtle skin compression, not contorted fingers.
+- **Mood:** Background falls softly out of focus; no crack in the frame and no supernatural force.
+
+#### PANEL 12 — VISUAL EXECUTION
+- **Composition/camera:** Wide symmetrical interior shot showing the searched room connections. Akira stands small near the center, with open doorways around him.
+- **Pose/acting:** Arms lowered; head slightly bowed; he has stopped searching. His line “She's not here.” should sit in the negative space above or beside him.
+- **Continuity:** This is the first clear full-room geography confirmation; do not move doorways or add unseen rooms.
+
+#### PANEL 13 — VISUAL EXECUTION
+- **Composition/camera:** Medium shot angled toward the established storage spot near the entry. Akira occupies one side of frame; the empty location for the emergency bag is the visual focus.
+- **Acting/props:** His gaze fixes on the vacant space before his body turns. The absence should be shown by the familiar outline/clear floor area only, not by a newly discovered label or clue.
+- **Continuity:** The emergency bag is missing; do not show it in the room or imply its destination.
+
+#### PANEL 14 — VISUAL EXECUTION
+- **Composition/camera:** Floor-level insert under the displaced chair, with the folded pendant cloth partly visible in the midground.
+- **Props:** Match the familiar cloth's established material and color; it is ordinary fabric, not glowing, marked, or torn unless prior reference explicitly shows it.
+- **Continuity:** Chair remains in its displaced Chapter 019 aftermath position. Keep pendant itself out of frame until Panel 16.
+
+#### PANEL 15 — VISUAL EXECUTION
+- **Composition/camera:** Medium close-up at low three-quarter angle, enough space to show Akira lowering himself and reaching for the cloth.
+- **Pose/anatomy:** He kneels with guarded, asymmetric weight distribution; one hand retrieves the cloth while the other supports him naturally. Correct five-finger anatomy and believable wrist/shoulder alignment.
+- **Acting:** His expression is subdued recognition, not sudden hope. Keep “You left this…” unobstructed.
+
+#### PANEL 16 — VISUAL EXECUTION
+- **Composition/camera:** Close-up insert of Akira's open palm, pendant centered and cloth visible beneath it. Use a neutral macro angle that clearly shows the pendant's physical scale.
+- **Artifact continuity:** Pendant remains dark and inactive; only the pre-existing incomplete subsurface phase-imprint may be faintly discernible. No new symbols or readable pattern.
+- **Anatomy/finish:** Palm supports the object naturally; five fingers remain correctly proportioned. Avoid metallic bloom or emissive edges.
+
+#### PANEL 17 — VISUAL EXECUTION
+- **Composition/camera:** Medium-wide view toward the entry wall, with emergency light first appearing as a soft moving wash across the existing damage.
+- **Lighting:** Red/blue light must originate outside the apartment and remain reflected on surfaces; no visible beam or supernatural color source.
+- **Continuity:** Keep Akira and the pendant where Panel 16 leaves them. The siren is distant and approaching, not already inside the room.
+
+#### PANEL 18 — VISUAL EXECUTION
+- **Composition/camera:** Wide doorway composition from inside the living room. Two uniformed officers enter first with one responder behind or beside them; keep all three clearly separated.
+- **Blocking/acting:** One officer raises an open palm in a calm stay-still gesture. Their posture is cautious and professional, not tactical assault formation.
+- **Continuity:** Uniforms and medical equipment are ordinary and unbranded or generically marked; no secret insignia, advanced scanner, or supernatural detection device.
+
+#### PANEL 19 — VISUAL EXECUTION
+- **Composition/camera:** Medium two-shot, eye-level, with Akira foreground and the first officer facing him. Keep a clear sightline between their faces.
+- **Pose/props:** Akira rises carefully, keeping pendant and cloth together in one hand close to his body. His other hand may steady him; do not drop or transfer the pendant.
+- **Acting:** “I'm fine.” is a defensive minimization, delivered quietly; the officer should read concern, not hostility.
+
+#### PANEL 20 — VISUAL EXECUTION
+- **Composition/camera:** Medium close-up on the officer with Akira's shoulder soft in the near foreground. The officer's gaze moves from Akira's face to his guarded posture.
+- **Acting:** Concerned but measured expression; a small gesture toward the responder, no grabbing or threatening stance.
+- **Continuity:** Radio static is background ambience only. No radio message reveals hidden-world knowledge.
+
+#### PANEL 21 — VISUAL EXECUTION
+- **Composition/camera:** Medium three-quarter shot of responder and Akira, with the medical kit open at waist height.
+- **Blocking/safety:** Responder performs only a brief ordinary visual/basic assessment; no invasive procedure, diagnosis, or detailed injury display. Akira remains upright but guarded.
+- **Props:** Keep medical kit contents generic and understated. No supernatural instrument or unexplained reading.
+
+#### PANEL 22 — VISUAL EXECUTION
+- **Composition/camera:** Tight close-up on Akira's face, slightly below eye line to capture the small nod.
+- **Acting:** Jaw remains tense; nod is minimal and physically effortful. His eyes avoid the responder for a moment.
+- **Lettering:** “Yes.” should be small and isolated, preserving the understated exchange.
+
+#### PANEL 23 — VISUAL EXECUTION
+- **Composition/camera:** Wide procedural view with one officer photographing the damaged entry and another checking the already-established rooms in the background.
+- **Blocking/props:** Camera points only at visible physical damage. Keep officers from handling the pendant or cloth.
+- **Continuity:** Furniture, glass, and door damage must match Panels 01–16. No new forensic clue or supernatural residue is introduced.
+
+#### PANEL 24 — VISUAL EXECUTION
+- **Composition/camera:** Close insert over the officer's shoulder onto the notebook. Keep handwriting small, partially angled away, and not intended for the reader to decode.
+- **Props/lettering:** Do not add legible extra words beyond the dialogue. The officer's pen and notebook are ordinary; no official classification stamp or secret case code.
+- **Mood:** Neutral procedural framing; avoid conspiracy-style lighting or ominous close-up treatment.
+
+#### PANEL 25 — VISUAL EXECUTION
+- **Composition/camera:** Medium two-shot with officer in a calm interview position and Akira turned slightly toward the broken doorway.
+- **Acting:** Officer asks directly without accusation. Akira's attention drifts past the officer, showing that the physical doorway triggers memory.
+- **Continuity:** Maintain the same doorway damage and officer positions; no flashback overlay yet.
+
+#### PANEL 26 — VISUAL EXECUTION
+- **Composition/camera:** Tight medium close-up on Akira, eye-level, with shallow background blur.
+- **Acting:** His expression stays controlled; a small pause before “They took my sister.” conveys the cost of simplifying what happened.
+- **Continuity:** Do not visualize the barrier, Envoy, or operatives in this panel. The impossible memory remains internal and unshown.
+
+#### PANEL 27 — VISUAL EXECUTION
+- **Composition/camera:** Close-up on the officer, notebook edge visible at lower frame. Maintain neutral, attentive eye contact.
+- **Acting:** Professional follow-up, no suspicion or disbelief exaggerated. The question is routine information gathering.
+- **Lettering:** Keep “Did you see their faces?” in clear negative space beside the officer.
+
+#### PANEL 28 — VISUAL EXECUTION
+- **Composition/camera:** Tight close-up on Akira's eyes and upper face, slight three-quarter angle.
+- **Acting/continuity:** A brief remembered impression of dark clothing is conveyed only through his eye focus; do not add a visual flashback, silhouette, face, or new costume detail.
+- **Lettering:** “One wore black. I couldn't see enough.” remains exact; no added qualifier or hidden information.
+
+#### PANEL 29 — VISUAL EXECUTION
+- **Composition/camera:** Medium two-shot with officer in profile and Akira looking toward the corridor in the background plane.
+- **Acting:** The officer's posture remains open. Akira's glance is brief and involuntary, not a decision to pursue.
+- **Continuity:** Corridor remains an ordinary damaged passage; do not add a figure, shadow, or unexplained movement.
+
+#### PANEL 30 — VISUAL EXECUTION
+- **Composition/camera:** Close-up on Akira from a slightly off-center angle, allowing a small area of negative space for the short reply.
+- **Acting:** He chooses not to speculate; lips settle after the line and gaze lowers. Avoid a knowing smirk or deceptive villain expression.
+- **Continuity:** No weapon is shown or implied by props. Preserve the unknown details.
+
+#### PANEL 31 — VISUAL EXECUTION
+- **Composition/camera:** Wide layered composition: officers documenting the apartment in the middle distance, Akira seated or isolated in the foreground edge.
+- **Blocking:** The background officer's “We'll check nearby cameras.” remains incidental procedure. No one turns toward Akira as if secretly monitoring him.
+- **Mood:** Use depth and negative space to show emotional distance, not a dramatic split-screen or supernatural visual divide.
+
+#### PANEL 32 — VISUAL EXECUTION
+- **Composition/camera:** Medium close shot from a slight side angle, Akira on the couch edge. Officers are softly blurred in the distant background.
+- **Pose/props:** Akira leans forward only slightly due to injury; pendant stays concealed inside the folded cloth in one hand, held close to his lap.
+- **Continuity:** The couch position and room layout match the earlier establishing shot. No pendant glint or visible imprint in this panel.
+
+#### PANEL 33 — VISUAL EXECUTION
+- **Composition/camera:** Floor-level close-up of the single familiar household item already broken near the corridor. Akira's gaze may enter as a soft foreground line, but no hand touches it.
+- **Props:** Use only an ordinary item consistent with the apartment's established household inventory; do not introduce a unique keepsake, photo, letter, or clue.
+- **Mood:** Keep the object recognizable as domestic damage, not a symbolic artifact or evidence with a new meaning.
+
+#### PANEL 34 — VISUAL EXECUTION
+- **Composition/camera:** Profile close-up of present-day Akira in foreground; the memory begins as a restrained soft-edged overlay behind him.
+- **Memory continuity:** Reuse only the Chapter 019 moment of Akira reaching toward Amaya across the already-established barrier. Do not show Amaya's destination, captors' route, or additional dialogue.
+- **Acting:** Present Akira's eye line remains fixed and distant; thought text “I was right there.” is clearly marked as internal narration.
+
+#### PANEL 35 — VISUAL EXECUTION
+- **Composition/camera:** Simple memory insert, close framing on Akira's reaching hand in the near plane and the barrier plane between him and Amaya. Avoid a new wide angle.
+- **Continuity:** Match the established Chapter 019 blocking, clothing, barrier translucency, and distance. The hand remains short of contact; no extra pulse, impact, or new effect.
+- **Mood:** Static and silent. The barrier is a visual separator, not a readable interface or portal interior.
+
+#### PANEL 36 — VISUAL EXECUTION
+- **Composition/camera:** Return sharply but quietly to present time with a close-up of Akira's hand tightening around the folded cloth.
+- **Anatomy/acting:** Five fingers, one thumb, realistic fabric compression, no contorted grip. Tension is restrained and should not damage the pendant.
+- **Lettering/continuity:** Thought line “I couldn't reach her.” is exact. Pendant remains wrapped and physically secure in his hand.
+
+#### PANEL 37 — VISUAL EXECUTION
+- **Composition/camera:** Wide room composition from behind or beside Akira. Officers confer near the entry while Akira sits or stands alone in the living area.
+- **Blocking:** Officers remain at a respectful distance and speak indistinctly; do not depict a secret exchange, coded gesture, or suspicious glance.
+- **Mood:** Keep the room's damage in frame as a familiar environment now made alien by absence.
+
+#### PANEL 38 — VISUAL EXECUTION
+- **Composition/camera:** Medium shot at the entry, officer approaching Akira with a clear respectful distance between them.
+- **Acting:** Officer's expression is practical and gently concerned; one hand may indicate the scene boundary without touching Akira or his belongings.
+- **Continuity:** The instruction is ordinary scene preservation. Do not introduce a formal evidence tag on the pendant or take custody of it.
+
+#### PANEL 39 — VISUAL EXECUTION
+- **Composition/camera:** Medium close-up on Akira, slightly high angle, with shoulders and folded cloth visible.
+- **Acting:** A small nod without eye contact; expression emotionally muted. Keep the word “Understood.” understated and unobstructed.
+- **Continuity:** Pendant remains with Akira; cloth stays folded around it. No transfer to police.
+
+#### PANEL 40 — VISUAL EXECUTION
+- **Composition/camera:** Wide shot from inside the apartment toward the corridor. Officers and responder exit in a natural walking order.
+- **Lighting/continuity:** Emergency light washes recede down the corridor and diminish. The apartment's damage and door position remain unchanged.
+- **Mood:** Let the panel breathe; no dramatic door slam, sudden darkness, or ominous silhouette.
+
+#### PANEL 41 — VISUAL EXECUTION
+- **Composition/camera:** Extreme-wide static interior shot echoing Panel 01's composition, but now Akira is present and isolated in the room.
+- **Pose/acting:** He stands still with weight guarded, arms low, and no active gesture. The negative space around him should dominate.
+- **Continuity:** Same camera geography and damaged prop positions as the opening; emergency lights are gone.
+
+#### PANEL 42 — VISUAL EXECUTION
+- **Composition/camera:** Medium rear three-quarter view toward the established apartment window. Akira's reflection overlaps the glass without obscuring the real figure.
+- **Pose/lighting:** He approaches with a careful short step and stops close to the window; the reflected face remains optically aligned, not a second figure.
+- **Continuity:** Ordinary night sky only. Do not show a moon seam, broken-moon effect, distant observer, or Amaya-related image.
+
+#### PANEL 43 — VISUAL EXECUTION
+- **Composition/camera:** Macro insert of the pendant resting against the cloth in Akira's palm. Focus plane reveals the existing incomplete subsurface pattern only as a faint irregular detail.
+- **Artifact/anatomy:** Preserve pendant dimensions, shape, surface condition, and cloth. The hand supports it naturally with five fingers; no new engraving or completed geometry.
+- **Continuity:** No emitted light. Do not make the pattern more legible than it has ever been.
+
+#### PANEL 44 — VISUAL EXECUTION
+- **Composition/camera:** Extreme macro at a narrow oblique angle; one small silver reflection travels across a limited part of the dark surface as the viewing angle aligns with moonlight.
+- **Lighting physics:** The glint must clearly read as reflected ambient moonlight, with no bloom, halo, pulse, beam, or illumination of nearby skin or cloth.
+- **Artifact lock:** The pendant remains inert before, during, and after the glint. Do not animate or complete the incomplete imprint.
+
+#### PANEL 45 — VISUAL EXECUTION
+- **Composition/camera:** Tight close-up of Akira's face with the pendant soft-focused in the lower foreground. Keep the eye line directed at the object.
+- **Acting/lettering:** A short waiting pause shifts into quiet disappointment; slight brow tension and a controlled jaw. “That's all?” should not sound triumphant or sarcastic.
+- **Continuity:** No response follows the line. Pendant stays dark and unchanged.
+
+#### PANEL 46 — VISUAL EXECUTION
+- **Composition/camera:** Medium three-quarter rear shot, Akira lowering his hand while looking across the room. Frame the empty living space beyond his shoulder.
+- **Pose/props:** Lower the wrapped pendant to a natural resting height; do not place it down or transfer custody. His other hand remains relaxed and guarded.
+- **Lighting:** The reflected glint is gone because the angle changed. No residual glow or light trail.
+
+#### PANEL 47 — VISUAL EXECUTION
+- **Composition/camera:** Close-up of Akira's ordinary phone lying on the established table. Screen wakes with a generic notification glow; sender details remain outside the readable crop.
+- **Props/continuity:** Match phone model/case and table position from established continuity. Keep the pendant out of this frame; do not show a second notification or call.
+- **Lettering/SFX:** PING is the only sound effect. No legible sender name, number, profile image, app brand, or extra interface text.
+
+#### PANEL 48 — VISUAL EXECUTION
+- **Composition/camera:** Over-the-shoulder close-up from behind Akira, phone held upright in one hand; the exact message is legible and centered within the screen.
+- **Hand/UI accuracy:** Correct thumb placement and five-finger grip; phone proportions remain realistic. Render only: “If you want your sister alive, stop looking.” Do not paraphrase, add punctuation, or reveal sender identity.
+- **Acting/continuity:** His other hand continues to hold the wrapped pendant outside or near the frame edge; do not let it disappear from custody.
+
+#### PANEL 49 — VISUAL EXECUTION
+- **Composition/camera:** Extreme close-up on Akira's eyes and brow, phone edge as a subtle foreground shape. Keep the crop tight and still.
+- **Acting:** Shock resolves into controlled anger through a narrowing gaze and slight brow compression. No glowing eyes, red eyes, aura, tears, or supernatural perception.
+- **Continuity:** He does not move toward the door, call the sender, reply, or begin a pursuit.
+
+#### PANEL 50 — VISUAL EXECUTION
+- **Composition/camera:** Final wide vertical composition, camera slightly behind Akira at mid-height. Place the damaged entry in one side of the background and the dark window on the opposite side; Akira stands between them.
+- **Pose/props:** Phone in one hand with the exact message readable at mobile scale; wrapped pendant secure in the other. Keep his stance guarded and still, with the empty room surrounding him.
+- **Cliffhanger/finish:** Preserve the silence and negative space. No extra shadow, sender cutaway, moon anomaly, Amaya cutaway, or new clue. End on Akira's isolation and the threat's ambiguity.
+
+## 7.3 Panel acceptance checklist
+
+- [ ] All 50 compositions preserve the original panel order, dialogue, SFX, and story intent.
+- [ ] Akira's approved identity, outfit, Chapter 011 injury, and Chapter 019 exhaustion/backlash continuity remain consistent.
+- [ ] Apartment geography and every recurring damage/prop position match across panels.
+- [ ] Amaya is not shown outside the already-established Chapter 019 memory fragment in Panels 34–35.
+- [ ] Police and responders remain ordinary and unaware of supernatural events.
+- [ ] Moonveil Pendant custody remains with Akira; the cloth remains ordinary; the emergency bag remains absent.
+- [ ] Pendant remains passive; Panel 44 is reflected moonlight only and the imprint remains incomplete/unreadable.
+- [ ] Phone message text is exact; sender identity and access to Akira's number remain unknown.
+- [ ] Every hand passes five-finger/thumb anatomy review; phone grip and pendant handling are physically plausible.
+- [ ] Lineart and full-color versions match camera, pose, props, lighting direction, and panel crop exactly.
+- [ ] Lettering is applied separately and remains mobile-readable without covering faces, hands, or evidence.
+- [ ] Artwork generation, visual QC, and publisher approval are tracked as separate pending stages.
