@@ -1138,3 +1138,14 @@ Last updated: 2026-12-23
 - New and future episode scripts must contain 45–70 narrative panels inclusive. Select the exact count chapter by chapter according to dramatic needs; 50 is no longer a fixed target.
 - Existing Chapters 001–033 remain valid at their current counts. Do not alter their panel count solely to comply with the new flexible standard.
 - Count narrative panels separately from visual-execution notes, prompts and production annotations.
+
+## 2026-12-24 — Chapter 034 — The Evaluation
+- [x] Created `09_EPISODES/chapter_034_the_evaluation.md` as a 56-panel English-master script (chapter-specific length within 45–70 narrative panels).
+- [x] Completed three distinct assessment beats: injury-aware physical baseline; focus/decision task; controlled Eidolon-response observation.
+- [x] Akira's physical limits are recorded as observations only; no diagnosis, injury-side assumption or recovery timeline is invented. Lack of conditioning and technique remain separate from injury.
+- [x] Focus task demonstrates careful reasoning and sound judgment with a time cost; response test records no voluntary recognized path response under the protocol.
+- [x] No power activation, path assignment, anomalous instrument event, supernatural perception or explanation of NULL GENESIS.
+- [x] Provisional restriction bars live partner drills and unsupervised Eidolon exposure; low-intensity fundamentals require written medical clearance. Chapter 035 will decide final institutional terms.
+- [x] Preserved Amaya off-page, three separate pending requests, Akira's Stage 0 status, latest outfit and passive Moonveil Pendant custody.
+- [ ] Chapter 035: institutional decision, consequential Soren choice with tangible cost, and traceable procedural consequence for at least one pending request.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
