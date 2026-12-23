@@ -205,3 +205,4 @@
 
 - [Chapter 025 — The Unclassified Boy (new 50-panel English-master production script)](09_EPISODES/chapter_025_the_unclassified_boy.md)
 - [Chapter 026 — A Deal with Hunters (new 50-panel English-master production script)](09_EPISODES/chapter_026_a_deal_with_hunters.md)
+- [Chapter 027 — The Hidden Entrance (new 50-panel English-master production script)](09_EPISODES/chapter_027_the_hidden_entrance.md)
