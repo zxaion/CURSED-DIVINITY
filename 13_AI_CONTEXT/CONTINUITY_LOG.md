@@ -1134,3 +1134,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya remains missing; no location, condition, or parallel action is shown.
 - Soren remains a cautious field hunter with limited authority. The unnamed senior official's final instruction about the Divine Watchers is an internal secrecy directive; motive and Watcher lore remain unknown.
 - Chapter 027 alone begins the hidden entrance route; no underground concourse appears in Chapter 026.
+
+
+## 2026-12-24 — Chapter 027 continuity lock
+- Chapter 027 follows Chapter 026's provisional arrangement; Soren escorts Akira as a temporary guest with limited clearance, not a full member.
+- Exact elapsed time and calendar date remain OPEN. The chapter does not assign travel duration.
+- The entrance is concealed inside an ordinary street-level building. Its public facade and lobby are mundane; no public supernatural signage or glowing portal appears.
+- The concealed route uses layered access doors, repeated architectural anchors, corridor relationships that disorient outsiders, and a lift descent that exceeds the apparent building dimensions. Full mechanism and exact depth remain unexplained.
+- Akira identifies spatial inconsistencies by ordinary comparison and reasoning. He remains Stage 0; no NULL ability, Eidolon path, supernatural perception, or conscious anomaly activation occurs.
+- Akira's Chapter 011 injury and Chapter 024 worsened shoulder/side discomfort persist. Latest owner-approved outfit remains mandatory.
+- Medical ward patients remain anonymous and their conditions/diagnoses unexplained; treatment is clean and non-graphic.
+- One unidentified creature remains obscured and safely contained behind layered seals. It is not identified or linked to the Hollow Wraith or any other previously seen entity; no breach occurs.
+- Staff note that Akira has no registered Eidolon path, but this is not a new diagnosis or power reveal.
+- Amaya remains missing. Moonveil Pendant remains wrapped, passive, concealed in Akira's bag, and in his custody; it does not react to the entrance.
+- The underground concourse is shown only in Panel 50. Chapter 028 owns the detailed reveal of its society, markets, services, and local conflicts.
