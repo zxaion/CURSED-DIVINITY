@@ -916,3 +916,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Amaya's Chapter 043 transfer hold remains independent and unknown to Akira; no connection to Miko or the archive is implied.
 - [ ] Next batch: Chapters 046–047 — introduce Seraphine Noctis and explore evidence discipline and the ethics of curse research. Keep research safeguards and access limits concrete; do not provide unrestricted dangerous knowledge.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## Completed batch — Chapters 046–047 (2026-12-24)
+- [x] Chapter 046 — The Forbidden Scholar: 48 narrative panels; Seraphine Noctis first on-page appearance; research ethics and evidence categories established.
+- [x] Chapter 047 — The Cursed Laboratory: 50 narrative panels; monitoring discrepancy isolated; supervised district investigation status escalated without source identification.
+- [x] Seraphine's planned debut window updated to Chapter 046 in the authoritative Batch 01 register.
+- [ ] Next scripting batch: Chapters 048–049, beginning with the supervised field-team briefing and entry into the abandoned district. Preserve observer-only authorization for Akira unless a documented status decision changes it.
