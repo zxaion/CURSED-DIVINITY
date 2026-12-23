@@ -108,3 +108,11 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **C-34:** Chapter 047 — controlled laboratory observation is paused after a local warning indicator conflicts with two independent indicators. The station is isolated; the inert sample remains contained and unchanged. Exact day/time and elapsed duration remain OPEN.
 - **C-35:** Chapter 047 — the unnamed district report is escalated from routine anomaly to supervised investigation because readings persist across separate observations. No source, culprit, or faction is identified.
 - No exact dates, travel durations, or synchronization with Amaya's Chapter 043 parallel event are established. Chapter 045 archive fragment, Chapter 047 specimen, monitoring discrepancy, and district readings remain unlinked.
+
+
+## Chapter 048–049 chronology checkpoint — 2026-12-24
+- **C-36:** Chapter 048 — first supervised field team assembled for an unnamed abandoned service district: unnamed team leader, Reina, Lucien, Seraphine, Soren, and Akira as observer/evidence recorder. Miko remains at the supervised base/visitor area. Kael briefly watches the map and leaves without joining. Exact date/time and duration remain OPEN.
+- **C-37:** Chapter 048 — missing surveillance records are identified as an unavailable segment; no cause or responsible party is established.
+- **C-38:** Chapter 049 — team enters the unnamed district. Immediate search zone is clear of civilians for the current sweep; outer perimeter remains watched. Recent activity is observed through moved barrier, wheel marks, disturbed dust, and cleared utility-door edge. Exact date/time and duration remain OPEN.
+- **C-39:** Chapter 049 — readings are observed to cluster along a service route. Lucien maps visible residue; Seraphine reports only a partial signature match to the Chapter 047 lab sample. No shared source/entity/cause is established.
+- **C-40:** Chapter 049 — sealed underground maintenance door is found ajar from the inside. No entity is yet visible. Exact synchronization with Amaya's parallel thread remains OPEN.
