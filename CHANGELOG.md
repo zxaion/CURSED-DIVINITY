@@ -1199,3 +1199,9 @@
 - Added `09_EPISODES/chapter_047_the_cursed_laboratory.md` (50 narrative panels): contained laboratory observation; monitoring discrepancy isolated; Akira reports only visible evidence; district report escalated to supervised investigation without source identification.
 - Updated Seraphine Noctis's planned debut in `04_CHARACTERS/master_character_register_batch_01.md` from Saga III/IV to Chapter 046 to match the active Saga I outline.
 - Updated continuity, character-state, chronology, mystery, current-state, and next-task tracking. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-24 — Chapters 048–049 production scripts
+- Added `09_EPISODES/chapter_048_field_assignment.md` (52 narrative panels): assembled the supervised field team, defined mission objectives, roles, communication and retreat conditions; Kael briefly observes the map but does not join.
+- Added `09_EPISODES/chapter_049_the_abandoned_district.md` (54 narrative panels): established recent environmental activity, route-clustered readings, partial signature match, and an underground maintenance door found ajar from the inside.
+- Updated current state, next tasks, continuity, character state, chronology, mystery evidence, master index and changelog. Akira remains observer/evidence recorder only; no power, path, clearance, or membership change. Artwork and publisher gates remain pending.
