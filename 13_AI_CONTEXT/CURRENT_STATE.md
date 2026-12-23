@@ -1214,3 +1214,13 @@ Last updated: 2026-12-23
 - [x] Reconciled Lucien's first on-page appearance to Chapter 042; his longer academy/intellectual-rival arc continues into Saga II.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
 - [ ] Next two-chapter batch: Chapters 044–045 — Miko's introduction and the Hungry Spirit archive thread.
+
+## 2026-12-24 — Two-chapter batch 044–045 completed
+- [x] Created `09_EPISODES/chapter_044_a_strange_little_spirit.md` with 50 sequential narrative panels. Miko makes its first on-page appearance as a known, supervised spirit visitor; the ration incident establishes its mischievous, food-motivated voice and incomplete recognition of an old symbol.
+- [x] Created `09_EPISODES/chapter_045_the_hungry_spirit.md` with 49 sequential narrative panels. Miko's outdated archive memory leads to a wrong aisle; Akira respects the restricted boundary and records only a damaged public index fragment.
+- [x] The archive fragment establishes only an old category associated with curse contamination. It is not a confirmed case, person, culprit, location, faction or causal lead.
+- [x] Reconciled Miko's first on-page appearance to Chapter 044; exact species and age remain unknown. Official visual anchors and knowledge limits are preserved.
+- [x] Akira remains provisional supervised observer, Stage 0 and unclassified. No restricted access, physical practice, power activation, medical clearance or status expansion.
+- [x] Preserved Amaya's Chapter 043 transfer-hold mystery without connecting it to Miko or the archive. Three Akira-side requests, pendant custody, Soren restrictions, and Kael's unresolved thread remain unchanged.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+- [ ] Next two-chapter batch: Chapters 046–047 — Seraphine Noctis and the ethics/limits of curse research.
