@@ -109,3 +109,10 @@ Amaya's arc is not complete merely because this plan exists. The episode scripts
 
 ## 7. Production gates
 All episode scripts remain drafts pending publisher review. Artwork generation, lineart/color production, lettering, visual QC and publisher approval are separate gates. No artwork is implied to be generated or approved by these script and continuity edits.
+
+## 8. Flexible episode-length standard — owner instruction (2026-12-24)
+- Every chapter may contain **45–70 narrative panels inclusive**. The exact count is a creative decision for that chapter, based on its dramatic structure, pacing, action readability, emotional beats and vertical-scroll rhythm.
+- There is no fixed 50-panel target. Do not pad a chapter to reach 50 or compress a chapter that needs more room.
+- Existing Chapters 001–033 remain valid at their current 50-panel counts; do not rewrite them solely to change panel count.
+- Count story panels only. Visual-execution passes, prompts, notes and production annotations are separate and must never be mistaken for additional narrative panels.
+- Chapter 034 onward must choose a chapter-specific count inside this range and verify the count before handoff.
