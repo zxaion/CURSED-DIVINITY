@@ -1,4 +1,6 @@
 # CHAPTER 013 — THE OLD PENDANT
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -38,7 +40,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 
 ## 3. Visual direction
 
-**Akira:** Use the approved face, layered black hair, deep-black eyes, and Standard Casual outfit. His injury should subtly affect posture or reach; do not exaggerate it.
+**Akira:** Use the approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His injury should subtly affect posture or reach; do not exaggerate it.
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Her reaction is immediate and controlled; concern should sit beneath the firmness.
 
@@ -73,7 +75,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira stands near the kitchen counter, listening to the apartment's silence. One side of his posture remains slightly guarded.
 - **Dialogue:** Akira (thought): “She's taking longer than usual.”
 - **SFX:** Refrigerator hum
-- **Image prompt:** Akira in approved casual outfit standing in modest apartment kitchen, subtle guarded posture, black layered hair, anime manhwa style.
+- **Image prompt:** Akira in revised canonical daily outfit standing in modest apartment kitchen, subtle guarded posture, black layered hair, anime manhwa style.
 
 ### PANEL 04
 - **Camera:** Insert, phone screen.
@@ -420,7 +422,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
 
 #### PANEL 03 — VISUAL EXECUTION
-- **Camera / composition / blocking:** Medium three-quarter profile of Akira near the kitchen counter, framed waist-up. His shoulders are relaxed except for a subtle guard on the previously injured side. He listens toward the entry corridor; expression mildly impatient, not frightened. Keep his approved black layered hair, deep-black eyes and Standard Casual outfit.
+- **Camera / composition / blocking:** Medium three-quarter profile of Akira near the kitchen counter, framed waist-up. His shoulders are relaxed except for a subtle guard on the previously injured side. He listens toward the entry corridor; expression mildly impatient, not frightened. Keep his approved black layered hair, deep-black eyes and revised canonical daily outfit.
 - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
 
 #### PANEL 04 — VISUAL EXECUTION
@@ -612,7 +614,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
 
 ## Global execution locks
-- **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and Standard Casual outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and established outfit. No redesign, age shift or proportion drift.
+- **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and revised canonical daily outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and established outfit. No redesign, age shift or proportion drift.
 - **Injury:** Akira's Chapter 011 injury remains a mild movement/reach restriction. No diagnosis, exact recovery interval, graphic wound, new injury or sudden recovery.
 - **Pendant identity:** Reuse the approved Moonveil Pendant reference exactly: silhouette, scale, chain/holding point, material, existing engraving and wear. Do not invent a new emblem or component.
 - **Pattern visibility:** The incomplete subsurface fragments are visible only at the single narrow moonlight angle established in Panels 21, 25 and 31. They remain physically on the metal, faint and incomplete. Phone light washes them out. No new fragment, completed design, readable glyph, map or instruction.
