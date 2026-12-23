@@ -918,3 +918,11 @@
 - Kept Akira Stage 0 and injured, Amaya exhausted, Moonveil Pendant passive, and the spare apartment key mundane and transferred to Akira only in Panel 48.
 - Preserved the exact final encrypted message and kept its unknown recipient unidentified; the extraction threat and barrier status remain unresolved.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
+
+
+## 2026-12-23 — Chapter 018 detailed production revision
+- Expanded `09_EPISODES/chapter_018_fallen_light.md` with 50 panel-specific visual execution notes while preserving all original story panels, dialogue, SFX, image prompts, and sequence.
+- Added camera/composition, character blocking, facial acting, hidden-chamber geography, prop continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- Kept Astaroth unseen and formless, with only brief incomplete broken-halo/fractured-wing impressions; kept all three chamber figures anonymous and the report slate unreadable.
+- Preserved the passive Moonveil Pendant, Akira's Stage 0/injured/unclassified status, Amaya's exhaustion, and the Chapter 017 resting-room/spare-key handoff. The extraction itself remains in Chapter 019.
+- Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. No artwork approval is implied.
