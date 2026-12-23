@@ -835,3 +835,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Amaya's missing status, all three separate pending requests, Akira's Stage 0 status, latest outfit and passive pendant custody.
 - [ ] Generate lineart-first artwork and composition-matched full-color artwork; complete lettering, visual QC and publisher approval separately.
 - [ ] Next script: Chapter 035 — The Decision (working title). Deliver a concrete institutional decision, Soren's consequential choice with tangible cost, and a traceable procedural consequence for at least one separate pending request without inventing an Amaya lead.
+
+## 2026-12-24 — Chapter 035 — The Decision
+- [x] Created `09_EPISODES/chapter_035_the_decision.md` as a 58-panel English-master production script, selected to fit the chapter's institutional decision structure within the 45–70 panel standard.
+- [x] Converted Chapter 034's provisional findings into a concrete decision: Akira receives restricted supervised observer status, not field-candidate or Eclipse Order membership.
+- [x] Set access limits: designated common areas, introductory observation and public-facing registry procedures only; no field deployment, combat drills, restricted records, containment areas or unsupervised Eidolon exposure.
+- [x] Physical fundamentals remain on hold pending written medical clearance.
+- [x] Soren openly supports the narrow arrangement, signs the sponsor undertaking and accepts suspension of independent restricted-registry access pending review; second authorized reviewer required.
+- [x] Chapter 030 provenance request advances to approved metadata-only audit queue; no audit result, source identity or location is revealed.
+- [x] Chapter 028 Amaya search and Chapter 031 narrow information request remain separately pending.
+- [x] Preserved Akira's Stage 0 status, injury and latest outfit; Amaya off-page; passive pendant custody.
+- [ ] Generate lineart-first and composition-matched full-color artwork; complete lettering, visual QC and publisher approval separately.
+- [ ] Next script: Chapter 036 — supervised physical comparison / fundamentals observation. Akira remains observer-only until written medical clearance; show one useful observation and one limitation without an unauthorized drill or humiliating fight.
