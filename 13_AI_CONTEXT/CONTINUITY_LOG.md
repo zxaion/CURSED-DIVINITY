@@ -1065,3 +1065,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The two figures remain anonymous; “lunar extraction” and “failed perimeter” remain unexplained phrases. The person who catches Akira remains unidentified until Chapter 023; no Soren-specific visual cue is shown.
 - The sealed service door remains closed and inactive. The disused station geography is continuous; no portal, hidden route, or impossible spatial transition is added.
 - Artwork, lettering, visual QC, and publisher approval remain separate pending stages.
+
+
+## 2026-12-24 — Character roster deduplication and status alignment
+- Consolidated the character directory into one numbered entry for each of the 62 main-series identities.
+- Listed 14 additional named faction characters separately: six Black Seraphim Inner Choir members and eight additional Shadow Guild characters.
+- Kept the three Shadow Guild founders in a separate historical-identity category; they are not counted as present-day roster members and do not yet have full individual dossiers.
+- Preserved official reader-facing aliases and mystery labels as aliases/designations of their existing identities, not extra characters.
+- Clarified similar-but-distinct names and preserved distinct identities where supported by the faction dossiers.
+- The four Batch 01 entries previously described as working concepts now carry owner-approved status, consistent with the creator's approval of all 62 main-series characters. Their debut chapters remain subject to roadmap/episode locks.
+- Replaced the duplicate supporting-cast roster with a directory redirect. No official character identity was deleted in this cleanup.
+- Generated character artwork, visual QC, and publisher approval remain separate and are not marked complete.
