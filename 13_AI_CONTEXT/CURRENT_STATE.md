@@ -878,3 +878,12 @@ Last updated: 2026-12-23
 - [x] Kept Akira Stage 0 and injured, Amaya exhausted, the Envoy unnamed, the outside pressure unidentified, and the Moonveil Pendant passive in Amaya's custody.
 - [ ] Chapter 016 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 017 — The Last Dinner after inspecting its current script and continuity dependencies.
+
+## 2026-12-23 — Chapter 017 detailed production revision
+- [x] Expanded `09_EPISODES/chapter_017_the_last_dinner.md` with panel-specific visual execution notes for all 50 original story panels.
+- [x] Added camera/framing, composition, character acting, diner/resting-room geography, prop continuity, lighting, lettering-space, anatomy, and image-generation controls.
+- [x] Preserved the sibling-focused emotional cooldown, ordinary diner setting, money/food banter, unfinished tasks, the question about Amaya's absence, and the shared final food ritual.
+- [x] Preserved the plain spare apartment key as a mundane item; it passes to Akira in Panel 48. The final encrypted message remains addressed to an unknown contact.
+- [x] Kept Akira Stage 0 and injured, Amaya exhausted, the Moonveil Pendant passive, and the extraction threat unresolved.
+- [ ] Chapter 017 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Continue with Chapter 018 — Fallen Light after inspecting its current script and Chapter 017 handoff continuity.
