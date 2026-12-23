@@ -439,7 +439,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 - **Composition:** Medium full-torso shot from inside the kitchen facing the doorway. Akira enters from the hallway and looks toward the bread bag in the foreground.
 - **Pose:** One foot just crossing the threshold, shoulders relaxed, head slightly forward from sleepiness. Arms hang naturally.
 - **Face:** Sleepy, neutral, observant; no exaggerated bedhead gag.
-- **Wardrobe:** Plain muted home T-shirt and dark lounge trousers. This is temporary homewear, not a new signature outfit. Keep hair and face identity exact.
+- **Wardrobe:** Use Akira's latest canonical outfit exactly as specified in the chapter-level AKIRA OUTFIT LOCK: predominantly solid-black zip-front hooded jacket with the single narrow light stripe on the upper back only, plain white crew-neck T-shirt, black cargo joggers with blue hanging straps and side cargo pockets, and black-white-blue high-top sneakers. Do not use the former homewear design.
 - **Camera:** Eye-level three-quarter frontal, 40 mm feel.
 
 **PANEL 03 — The last slice**
