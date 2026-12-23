@@ -1183,3 +1183,12 @@
 - Delivered Amaya's first verifiable non-location-specific independent consequence: a duplicated seal reference leads her to withhold confirmation, placing a transfer instruction on HOLD. Temporary review-access suspension is the cost; location and packet details remain concealed.
 - Preserved Akira's observer-only status, Stage 0 state, injury and outfit; Soren's access suspension; the three separate Akira-side request processes; passive pendant custody; and Kael's unresolved thread.
 - Updated current state, next tasks, continuity log, character state ledger, Phase 13/14 records, character register, character index, detailed outline and master index. Artwork and publisher approval remain pending.
+
+## 2026-12-24 — Two-chapter production batch 044–045
+- Added `09_EPISODES/chapter_044_a_strange_little_spirit.md` (50 sequential narrative panels) and `09_EPISODES/chapter_045_the_hungry_spirit.md` (49 sequential narrative panels).
+- Introduced Miko through a supervised storage-area ration incident; reconciled its first on-page appearance to Chapter 044.
+- Preserved Miko's official design, partial knowledge and unknown exact species/age.
+- Adapted the archive sequence to keep Akira outside restricted areas; only a damaged public index copy is consulted under supervision.
+- Preserved the curse-contamination mark as an incomplete historical category, not a confirmed case or actionable lead.
+- Updated current state, next tasks, continuity, character state, chronology, Phase 14, Miko's register entry, character index, detailed outline and master index.
+- Artwork, lettering, visual QC and publisher approval remain pending.
