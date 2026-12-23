@@ -1,4 +1,6 @@
 # CHAPTER 014 — THE NIGHT VISITORS
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -38,7 +40,7 @@ Amaya uses a brief silver seal to block a corridor. It buys them time but visibl
 
 ## 3. Visual direction
 
-**Akira:** Approved face, layered black hair, deep-black eyes, Standard Casual outfit. Keep his injured side guarded. His movement is practical but limited; avoid athletic or supernatural feats.
+**Akira:** Approved face, layered black hair, deep-black eyes, revised canonical daily outfit. Keep his injured side guarded. His movement is practical but limited; avoid athletic or supernatural feats.
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Her decision-making is decisive. The silver seal should be visually distinct from the earlier involuntary pulse, but brief and costly.
 
@@ -443,7 +445,7 @@ Amaya uses a brief silver seal to block a corridor. It buys them time but visibl
 
 ## Global visual and continuity locks
 - Use the approved SEVEN SAGA production direction: Japanese-anime character design rendered in premium painterly Korean manhwa panel composition. Lineart first; create the matching full-color version from the same composition and staging.
-- Akira: approved face, layered black hair, deep-black eyes, Standard Casual outfit. Keep the Chapter 011 injury present through guarded posture and limited movement; do not add a diagnosis, visible wound detail, or recovery claim.
+- Akira: approved face, layered black hair, deep-black eyes, revised canonical daily outfit. Keep the Chapter 011 injury present through guarded posture and limited movement; do not add a diagnosis, visible wound detail, or recovery claim.
 - Amaya: silver-lavender hair, violet eyes, star-shaped earrings, established outfit. Do not change hair to black or introduce costume/accessory redesign. Her exhaustion after the seal persists through the final panel.
 - Pendant: remains concealed among Amaya's secured belongings and in her custody. No glow, activation, response, projection, sound, or visual emphasis implying function.
 - Intruders: anonymous, humanlike silhouettes only. No definitive face, species traits, faction uniform, insignia, wings, halo, weapon, or recognizable identity.
