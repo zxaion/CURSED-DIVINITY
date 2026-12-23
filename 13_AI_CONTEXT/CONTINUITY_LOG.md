@@ -1303,3 +1303,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira records visible evidence from the observer lane with Soren. He does not touch residue, access covers, equipment, or restricted structures, and does not issue tactical orders.
 - The team finds a sealed underground maintenance access door ajar from the inside. No entity is revealed until the next chapter.
 - Amaya remains missing/off-page; Chapter 043 transfer HOLD remains unknown to Akira and unrelated. Three Akira-side request processes remain separate and unchanged. Moonveil Pendant remains wrapped/passive in Akira's closed bag. Soren's access suspension and escort scope remain unchanged; Chapter 038 orientation slot still requires rescheduling. Injury, outfit, Miko knowledge limits, and Kael's trace remain unchanged.
+
+## Chapters 050–051 — 2026-12-24
+- Chapter 050: the team enters the maintenance stairwell only under command; the Cursed Spirit appears in incomplete form. Reina contains its approach, Lucien uses a limited Arcana barrier with a retreat gap, Seraphine reports only a partial pattern, and Akira records from behind the marked observer line.
+- The entity's outline remains fragmented; do not expose full anatomy, chest core, weakness, origin, identity, or lore. Do not identify it as the Hollow Wraith without an explicit later confirmation.
+- The entity returns to the same floor patch on three observed occasions. The intervals are close but not identical; this is a local pattern, not a universal cursed-entity weakness or confirmed anchor mechanism.
+- Chapter 051: Akira treats the repeated return as a stable cycle and calls for Reina to shift without team-leader authorization. Reina is displaced while blocking; Lucien loses one barrier anchor; the team retreats. Akira admits the assumption and records it accurately.
+- Seraphine observes a signal consistent with a fixed curse anchor, but the exact location, mechanism, and causal relation remain unknown. The retreat corridor begins a localized distortion at the chapter end.
+- All Akira restrictions, injury continuity, passive pendant custody, three separate request statuses, Amaya's off-page state and independent transfer HOLD, Soren's access suspension, Kael's unresolved thread, and Miko's base-only status remain unchanged.
