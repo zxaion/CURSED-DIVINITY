@@ -587,3 +587,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 017 lineart and composition-matched full-color panels using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next script revision: Chapter 018 — Fallen Light; inspect its existing script and hidden-chamber/Astaroth reveal constraints before editing.
+
+
+## 2026-12-23 — Chapter 018 revision handoff
+- [x] Expanded Chapter 018 — Fallen Light with 50 panel-specific visual execution notes, preserving the existing 50 story panels, dialogue, SFX, image prompts, and sequence.
+- [x] Added chamber geography, camera/composition, blocking, facial acting, lighting, report-slate handling, lettering-space, hand anatomy, and generation constraints.
+- [x] Kept Astaroth unseen and formless; the broken-halo/fractured-wing impressions remain abstract, brief, and incomplete.
+- [x] Kept the three chamber figures anonymous and the slate unreadable; no new ranks, names, insignia, lore, or abilities were introduced.
+- [x] Preserved the passive Moonveil Pendant, Akira's Stage 0/injured/unclassified status, Amaya's exhaustion, and the Chapter 017 resting-room/spare-key continuity.
+- [ ] Generate Chapter 018 lineart and composition-matched full-color panels using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next production script: Chapter 019 — The Abduction. Inspect its existing script and preserve the extraction-order handoff; the abduction itself does not occur in Chapter 018.
