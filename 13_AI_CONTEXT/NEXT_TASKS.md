@@ -548,3 +548,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 013 lineart and matching full-color panels using approved character and pendant references.
 - [ ] Complete separate artwork, lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
 - [ ] Next script revision: Chapter 014 — The Night Visitors; inspect its current script, outline, and apartment-intrusion continuity before editing.
+
+## 2026-12-23 — Chapter 014 revision handoff
+- [x] Expand Chapter 014 — The Night Visitors with detailed visual execution instructions for all 50 panels while preserving original story, dialogue, SFX, and sequence.
+- [x] Add panel-specific camera, composition, blocking, facial acting, building/stairwell geography, reflection continuity, prop placement, lighting, lettering-space, anatomy, and generation controls.
+- [x] Keep Akira Stage 0 and injured; preserve the ordinary trolley diversion, Amaya's brief costly silver seal, and her resulting exhaustion.
+- [x] Keep intruders unidentified, reflection mechanics unexplained, the street barrier unexplained, and the Moonveil Pendant passive in Amaya's custody.
+- [ ] Generate Chapter 014 lineart and matching full-color panels using approved character and environment references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC, and publisher approval.
+- [ ] Next script revision: Chapter 015 — The Man in Black; inspect the existing script and Chapter 014 exit/barrier continuity before editing.
