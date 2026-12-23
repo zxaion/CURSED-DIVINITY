@@ -12,7 +12,7 @@
 
 ## 1. Chapter intent
 
-Continue from the inactive evaluation reader in Chapter 032. Akira is escorted to a supervised candidate floor as an observer, not admitted to independent training. A small group of candidates are practicing basic control and safety procedures. Their paths shape their stance, preparation and energy management, but the sequence is not a contest.
+Continue from the observation-window reveal in Chapter 032. Akira enters the adjoining candidate floor as an observer, not admitted to independent training. A small group of candidates are practicing basic control and safety procedures. Their paths shape their stance, preparation and energy management, but the sequence is not a contest.
 
 Some candidates question why an unclassified civilian is allowed to observe. One candidate makes a dismissive remark about Akira's blank path status. Akira answers calmly with dry humor. One candidate laughs; the dismissive candidate becomes more irritated. Akira does not escalate or posture.
 
@@ -82,28 +82,28 @@ Keep Akira's posture guarded because of his persistent discomfort. His bag remai
 ## 4. Panel-by-panel production script
 
 ### PANEL 01
-- **Camera:** Tight insert on the inactive evaluation reader, continuing Chapter 032.
-- **Visual:** The reader is dark except for a neutral standby indicator. The temporary band rests beside it.
-- **Dialogue / narration:** —
-- **SFX:** Soft room tone.
-- **Image prompt:** Close-up of a standard inactive evaluation reader and plain temporary band at the edge of an institutional demonstration hall, no readable text.
-- **Visual execution:** Match Chapter 032 Panel 50's location and lighting. Do not show a new result.
+- **Camera:** Vertical wide shot through the observation window, matching Chapter 032 Panel 50.
+- **Visual:** The same candidate floor is now seen from inside the threshold. Marked lanes, padded surfaces, equipment racks and a safety-control station establish the room's practical layout.
+- **Dialogue / narration:** Training ambience only.
+- **SFX:** Distant padded impacts.
+- **Image prompt:** Vertical establishing view of a practical supervised candidate training floor, marked lanes, padded surfaces, equipment racks and visible safety-control station, premium anime manhwa.
+- **Visual execution:** Preserve the exact geography established in Chapter 032. Do not return to the evaluation reader.
 
 ### PANEL 02
-- **Camera:** Medium shot.
-- **Visual:** Akira steps back from the reader. Soren gestures toward a side corridor.
-- **Dialogue / narration:** Soren: “The candidate floor is this way.”
+- **Camera:** Medium tracking shot beside Akira and Soren.
+- **Visual:** Akira steps into the observation area while Soren indicates the boundary line. Akira keeps his bag closed and close to his side.
+- **Dialogue / narration:** Soren: “Observation only. The lanes are active.”
 - **SFX:** Footsteps.
-- **Image prompt:** Akira in latest canonical black zip hoodie outfit beside Soren in dark practical coat, training hall background.
-- **Visual execution:** Akira's shoulder/side discomfort remains subtle in his guarded posture. Bag stays closed and with him.
+- **Image prompt:** Akira in latest canonical black zip hoodie outfit beside Soren in dark practical coat at a marked observation boundary, candidate floor beyond, premium manhwa.
+- **Visual execution:** Akira's shoulder/side discomfort remains subtle in guarded posture. He does not cross the boundary.
 
 ### PANEL 03
-- **Camera:** Tracking medium from corridor side.
-- **Visual:** They pass an observation window. Movement and muted training sounds are visible beyond it.
+- **Camera:** Medium close-up on Akira, candidate floor in soft focus behind him.
+- **Visual:** Akira studies the marked lanes and equipment rather than the candidates' faces.
 - **Dialogue / narration:** Akira: “You call this a candidate floor?”
 - **SFX:** Distant padded thumps.
-- **Image prompt:** Institutional corridor with wide observation window overlooking orderly candidate training floor, Akira and Soren walking.
-- **Visual execution:** Establish the next room's geography through the window. No new location jump.
+- **Image prompt:** Akira observing a working training floor with a skeptical, analytical expression, black layered hair and deep-black eyes, cinematic anime manhwa.
+- **Visual execution:** Keep his response grounded in ordinary observation. No supernatural perception.
 
 ### PANEL 04
 - **Camera:** Wide establishing shot from behind the pair.
