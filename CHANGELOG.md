@@ -1082,3 +1082,11 @@
 - Kept the Amaya search request pending and separate from the provenance review.
 - Preserved Akira's latest approved outfit, injury, Stage 0 status, provisional guest status and passive Moonveil Pendant custody.
 - Established the Chapter 031 / Block II handoff without an unsupported time jump or location change. Artwork, lettering, visual QC and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 031 — The Eclipse Order
+- Created `09_EPISODES/chapter_031_the_eclipse_order.md` as a new 50-panel English-master production script from the Saga I Chapters 031–060 outline and current canon.
+- Introduced the Eclipse Order through practical incident response, dispatch, evidence security, medical review, supervised training and role-based records access.
+- Akira completed preliminary identity verification, a brief non-invasive medical check and a carefully qualified incident statement; unknown details remain recorded as unknown.
+- Registered a narrow request for verified Amaya-related information, while keeping it separate from the existing Amaya search and Chapter 030 provenance-comparison request. All remain pending.
+- Preserved Akira's latest outfit, injury, Stage 0 status, provisional guest status, Amaya's missing status and passive Moonveil Pendant custody.
+- Ended on the blank Eidolon-path field; no power or path is granted. Chapter 032 handoff introduces the six paths through controlled demonstrations. Artwork, lettering, visual QC and publisher approval remain pending.
