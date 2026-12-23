@@ -795,3 +795,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Vary Chapters 036–038 through fair physical comparison, fundamentals training, and the cost of overreaching.
 - [ ] Plan Amaya's independent post-abduction thread within the wider Saga I schedule, respecting reveal and chronology boundaries.
 - [ ] Continue with Chapter 034 — The Evaluation after targeted continuity checks.
+
+## 2026-12-24 — Phase 13 follow-through
+- [x] Patch the Chapter 016–017 barrier/route bridge; see the updated episode scripts.
+- [x] Establish the conservative injury continuity lock and recovery-state rules in the Phase 13 control document.
+- [x] Plan Amaya's independent arc windows for Chapters 039–052 without disclosing her location or message recipient.
+- [x] Define distinct visual and narrative signatures for the mystery figures without merging identities.
+- [ ] Chapter 034 — The Evaluation: separate physical baseline, focus, and controlled response tests; account for Akira's persistent injury.
+- [ ] Chapter 035: produce a concrete institutional consequence rather than another classification explanation.
+- [ ] Chapters 036–038: vary physical comparison, fundamentals practice, and judgment/recovery stakes.
+- [ ] Chapters 039–052: execute Amaya's parallel arc according to evidence and reveal gates in Phase 13; do not force an early captivity cutaway.
