@@ -920,3 +920,11 @@ Last updated: 2026-12-23
 - [x] Kept police and responders ordinary and unaware of the hidden world; the sender's identity and access to Akira's number remain unknown.
 - [ ] Chapter 020 artwork, lettering, visual QC, and publisher approval remain pending.
 - [ ] Continue with Chapter 021 — No Way Back after inspecting its current script and Chapter 020 message/aftermath handoff.
+
+
+## 2026-12-24 — Amaya daily outfit update
+- [x] Added the owner-selected default daily outfit specification in 04_CHARACTERS/amaya_daily_outfit.md.
+- [x] Synchronized Amaya's character profile, character index, Master Index, changelog, and continuity log.
+- [x] Locked the lavender cardigan + black turtleneck + black pleated skirt + black tights + black shoes combination.
+- [x] Preserved Amaya's established identity anchors and kept alternate costumes separate.
+- [ ] Apply the outfit lock when revising/generating future Amaya panels; run visual continuity QC across adjacent panels.
