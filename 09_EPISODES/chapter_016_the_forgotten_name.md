@@ -1,4 +1,6 @@
 # CHAPTER 016 — THE FORGOTTEN NAME
+
+**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and previous casual/revised canonical daily outfit defaults in this chapter. No broad white jacket panels, blue sleeve patch, or low-top shoes. Preserve panel action, pose, camera, expression, props, and background.
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -38,7 +40,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 
 ## 3. Visual direction
 
-**Akira:** Approved face, layered black hair, deep-black eyes, Standard Casual outfit. His injured side remains guarded. Show anger and confusion through restrained expression and posture.
+**Akira:** Approved face, layered black hair, deep-black eyes, revised canonical daily outfit. His injured side remains guarded. Show anger and confusion through restrained expression and posture.
 
 **Amaya:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. She is fatigued; keep her breathing and posture consistent. Her recognition of Tsukuyomi should be unmistakable but controlled.
 
@@ -892,7 +894,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 ## 8. CHAPTER-WIDE GENERATION AND ACCEPTANCE CONTROLS
 
 ### Identity and continuity locks
-- Akira's approved face, layered black hair, deep-black eyes, and Standard Casual outfit remain unchanged. His Chapter 011 injury persists; keep the injured side guarded. He remains Stage 0 with no NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, enhanced reflex, or conscious power use.
+- Akira's approved face, layered black hair, deep-black eyes, and revised canonical daily outfit remain unchanged. His Chapter 011 injury persists; keep the injured side guarded. He remains Stage 0 with no NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, enhanced reflex, or conscious power use.
 - Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and her established outfit. Her exhaustion from Chapters 014–015 remains visible. Do not give her another sustained silver defense or instant recovery.
 - The Envoy retains the same composed human-facing design and plain immaculate dark formal clothing. He is identified only as “the Envoy”; do not add wings, halo, armor, weapon, visible supernatural anatomy, clothing insignia, personal name, species, or rank.
 - Keep the apartment lobby and glass entrance spatially continuous with Chapter 015. The street barrier stays outside the glass. The destabilizing pressure comes from an unseen source; do not depict a figure, creature, projectile, portal, breach, or impact.
