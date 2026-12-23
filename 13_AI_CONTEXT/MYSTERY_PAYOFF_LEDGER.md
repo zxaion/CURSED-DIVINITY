@@ -66,3 +66,13 @@ Before scripting a reveal, verify:
 | M-15 | Chapter 046 — unnamed district field report | Multiple curse readings are reported with no confirmed source. | No connection to the Chapter 045 archive fragment, Amaya's transfer HOLD, Moonveil Pendant, Kael's sealed-case trace, or pending Akira requests is established. |
 | M-16 | Chapter 047 — laboratory monitoring discrepancy | One local warning indicator conflicts with two independent indicators; staff isolate the station; the inert specimen remains contained and unchanged. | Not a confirmed containment breach, sentient entity event, sample reaction, sabotage, or faction action. Instrument cause remains pending review. |
 | M-17 | Chapter 047 — district report escalation | Persistent readings across separate observations justify a supervised investigation. | Source, location details, entity, culprit, and faction remain unknown. No link to the lab specimen or Chapter 045 fragment is established. |
+
+
+## Chapter 048–049 evidence additions — 2026-12-24
+| ID | Evidence | Directly established | Not established / payoff control |
+|---|---|---|---|
+| M-18 | Chapter 048 — missing surveillance segment | Several surveillance records are unavailable in the district timeline. | No proof of deletion, sabotage, actor, motive, or faction involvement. |
+| M-19 | Chapter 049 — recent district activity | Shifted barrier, wheel tracks, disturbed dust, cleared door edge, and active utility status light indicate recent activity. | No person, operator, culprit, ownership, or purpose identified. |
+| M-20 | Chapter 049 — route-clustered readings | Multiple readings align along a service route rather than one building. | Pattern is not confirmed cause, source, anchor, relay, or entity identity. |
+| M-21 | Chapter 049 — partial signature match | Field residue partially resembles the Chapter 047 laboratory sample. | Not an exact match; no common entity, source, maker, mechanism, or causal link confirmed. |
+| M-22 | Chapter 049 — ajar maintenance access door | A sealed underground maintenance door is found ajar from the inside; no entity is visible. | No identity, motive, route, or confirmation of who/what opened it. |
