@@ -740,3 +740,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Generate Chapter 029 lineart first, then composition-matched full-color artwork using approved references.
 - [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
 - [ ] Next production script: Chapter 030 — The First Step. Give Akira a grounded initial tracing objective using verified records; do not invent a destination or rescue lead.
+
+
+## 2026-12-24 — Chapter 030 — The First Step
+- [x] Created `09_EPISODES/chapter_030_the_first_step.md` as a new 50-panel English-master production script and closed Block I (Chapters 001–030).
+- [x] Gave Akira a grounded first investigative action: submit a narrowly scoped request for supervised provenance comparison of the two partial Chapter 029 records.
+- [x] Kept the provenance request pending review, the Amaya search request pending, and all source-chain/location questions unresolved.
+- [x] Preserved Akira's injury, latest approved outfit, Stage 0 status, provisional guest access and passive pendant custody.
+- [ ] Generate Chapter 030 lineart first, then composition-matched full-color artwork using approved references.
+- [ ] Complete separate lettering, anatomy, continuity, mobile readability, visual QC and publisher approval.
+- [ ] Next production script: Chapter 031 — Block II opening. Continue from the established underground concourse; do not assume the provenance request has been approved or reveal an Astaroth location.
