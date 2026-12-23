@@ -64,3 +64,10 @@
 - **Soren Vale:** Escort scope unchanged; restricted-registry access suspension remains active.
 - **Amaya Kurogane:** Missing and off-page; no new clue or state update.
 - **Requests / artifact:** Chapter 028 search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow request pending review. Moonveil Pendant wrapped, passive, concealed in Akira's closed bag and in his custody.
+
+## Chapter 041 — Akira Kurogane / Reina Ashford
+- **Akira Kurogane:** Remains provisional supervised observer only, Stage 0 and unclassified. Assigned a fixed gallery observation station and voice-only communication role; does not enter the floor, handle equipment or perform physical activity. First exercise run fails after he gives a tactical change without the required report/acknowledgment sequence. He accepts the communication error and follows the protocol in the simplified repeat. No medical clearance, physical skill, path or power is gained.
+- **Reina Ashford:** Participates as a floor candidate with a cleared partner. Initially dismisses Akira's report without checking, then recognizes that she should have verified it. Keeps her safety-first standard and acknowledges the useful observation without treating Akira as ready. Practical respect only; no friendship or mentorship established.
+- **Soren Vale:** Escort scope unchanged; restricted-registry access suspension remains active.
+- **Amaya Kurogane:** Missing and off-page; no new evidence or state change. First verifiable non-location-specific independent consequence remains due by Chapter 043.
+- **Requests / artifact:** Chapter 028 search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow request pending review. Moonveil Pendant wrapped, passive, concealed in Akira's closed bag and in his custody.
