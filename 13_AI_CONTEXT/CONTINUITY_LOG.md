@@ -1265,3 +1265,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. Injury continuity and approved daily outfit remain unchanged. No written medical clearance or physical practice is introduced.
 - Soren's escort scope and restricted-registry access suspension remain active. Chapter 038's orientation slot still requires rescheduling. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
 - Lucien's first on-page appearance is reconciled to Chapter 042; his longer academy/intellectual-rival arc remains active for Saga II. Chapter 044–045 handoff introduces Miko without connecting Miko to Amaya's hold.
+
+## Chapters 044–045 — coordinated two-chapter batch
+- Chapter 044 introduces Miko in the supervised storage annex. Miko is a known spirit visitor, not a captured specimen. The ration incident is handled as an ordinary supply-account issue; Akira negotiates a modest supervised consultation rather than gaining access privileges.
+- Miko's official design is preserved: compact original non-human spirit silhouette, warm persimmon/cream/indigo palette, oversized expressive eyes, persimmon hair tuft and floating paper charms. Exact species and age remain unknown.
+- Miko recognizes only an incomplete angular symbol in an unrelated training reference. It cannot identify the full meaning or missing lines.
+- Chapter 045 takes the group to the public archive reading annex. Miko's archive map is outdated and leads to the wrong aisle. Akira notices the building/shelf-label mismatch and remains on the public side of the restricted boundary.
+- The archive attendant permits supervised consultation of a damaged public index copy only. Akira records visible marks and missing text without reconstructing the gap.
+- The surviving fragment is associated with an old category of curse contamination. It identifies no case, person, culprit, entity, victim, location, faction or causal mechanism. This is a mystery seed, not a verified lead.
+- Miko's knowledge remains partial and biased; its memory of the archive layout is not reliable.
+- Akira remains provisional supervised observer only, Stage 0 and unclassified. No restricted access, physical practice, power activation, medical clearance or status expansion occurs. Injury and approved outfit remain unchanged.
+- Amaya's Chapter 043 transfer hold remains a separate parallel-thread event unknown to Akira. No connection to Miko, the archive fragment, the ration incident, Kael's sealed-case trace or the pendant is established.
+- The three Akira-side request processes remain distinct and unchanged. Moonveil Pendant remains wrapped, passive and in Akira's custody. Soren's escort scope and access suspension remain unchanged; Chapter 038 orientation still needs rescheduling.
+- Miko's first on-page appearance is reconciled to Chapter 044. Seraphine Noctis remains reserved for Chapter 046.
