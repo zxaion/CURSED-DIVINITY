@@ -159,3 +159,14 @@ All episode scripts remain drafts pending publisher review. Artwork generation, 
 - No medical clearance, physical skill acquisition, path or power is added. Akira remains Stage 0, unclassified and provisional supervised observer only.
 - Chapter 042 introduces Lucien Valcrest through a controlled Arcana demonstration. Chapter 043 must execute Amaya's first verifiable, non-location-specific independent consequence under the Phase 13 reveal limits.
 - Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+## 12. Chapters 042–043 implementation result
+- Chapter 042 — The Arcane Prodigy is complete as a 52-panel English-master production script at `09_EPISODES/chapter_042_the_arcane_prodigy.md`.
+- Lucien Valcrest's first on-page appearance is reconciled to Chapter 042. His established character design is preserved and his technical competence is demonstrated before his perfectionism is challenged.
+- Chapter 043 — The Perfect Failure is complete as a 52-panel English-master production script at `09_EPISODES/chapter_043_the_perfect_failure.md`.
+- The calibration failure is a bounded, safe event caused by a shifted/worn external surface marker. The core formula passes internal checks; no sabotage, curse influence or universal Arcana weakness is implied.
+- Akira remains a supervised observer, Stage 0 and unclassified; no Arcana use, physical participation, medical clearance, diagnosis or injury change occurs.
+- Amaya's first verifiable, non-location-specific independent consequence is completed: she refuses to confirm a duplicated seal reference, causing a transfer instruction to be held for reconciliation. Temporary review-access suspension is the direct cost. Location, destination, packet contents, staff identities and message recipient remain concealed.
+- The three Akira-side information processes remain separate and unchanged. The Amaya-side transfer hold is not an outcome of those requests.
+- Soren's access suspension, Chapter 038 rescheduling requirement, passive pendant custody and Kael's unresolved thread remain unchanged.
+- Chapters 044–045 are the next coordinated development batch. Artwork, lettering, visual QC and publisher approval remain open.
