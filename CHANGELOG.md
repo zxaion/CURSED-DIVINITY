@@ -1131,3 +1131,10 @@
 - Replaced the fixed 50-panel expectation with a flexible **45–70 narrative-panel range** for every chapter.
 - The exact count is selected independently for each chapter based on dramatic structure, pacing, action readability, emotional beats and vertical-scroll rhythm; 50 is not a quota.
 - Existing Chapters 001–033 remain valid at their current counts and are not automatically rewritten just to change length. Production notes and visual-execution entries are excluded from narrative-panel counts.
+
+## 2026-12-24 — Chapter 034 — The Evaluation
+- Added `09_EPISODES/chapter_034_the_evaluation.md`, a 56-panel English-master production script.
+- Separated the injury-aware physical baseline, focus/decision task and controlled Eidolon-response observation into three tests with different outcomes.
+- Preserved Akira's Stage 0/unclassified state and lack of usable ability; no power, path or supernatural perception is granted.
+- Added a provisional safety restriction and handed the final institutional decision to Chapter 035.
+- Updated CURRENT_STATE, NEXT_TASKS, MASTER_INDEX and Phase 14 continuity controls. Artwork and publisher gates remain pending.
