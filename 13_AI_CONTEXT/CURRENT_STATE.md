@@ -1198,3 +1198,9 @@ Last updated: 2026-12-23
 - [ ] Chapter 042 — The Arcane Prodigy: introduce Lucien Valcrest through a controlled Arcana demonstration; preserve Akira's observer-only role.
 - [ ] Chapter 043: deliver Amaya's first verifiable, non-location-specific consequence from an independent decision.
 - [ ] Artwork, lettering, visual QC and publisher approval remain pending.
+
+## Production cadence update — 2026-12-24
+- Starting with Chapter 042, develop scripts in two-chapter production batches per user direction (042–043, 044–045, and onward), rather than one chapter per turn.
+- Each chapter remains an independently complete script with its own 45–70 narrative-panel count, detailed visual execution, canon locks, end state and handoff.
+- Before finalizing each pair, audit the transition between the two chapters and verify both scripts' continuity against the current repository. Chapter 043 must still deliver Amaya's first verifiable, non-location-specific consequence of an independent decision.
+- Two-chapter batching changes delivery cadence only; it does not relax quality, continuity, panel-count, repository verification or publisher-approval gates.
