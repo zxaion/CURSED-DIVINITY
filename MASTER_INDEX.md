@@ -293,3 +293,8 @@
 - 49 sequential narrative panels. Miko's outdated archive map leads to a wrong aisle; only a damaged public index copy is consulted under supervision.
 - Partial curse-contamination category fragment only; no confirmed case or actionable lead.
 - Artwork, lettering, visual QC and publisher approval remain pending.
+
+
+## Chapters 046–047 — Saga I
+- [Chapter 046 — The Forbidden Scholar](09_EPISODES/chapter_046_the_forbidden_scholar.md) — Seraphine Noctis debut; ethics and limits of curse research; 48 narrative panels.
+- [Chapter 047 — The Cursed Laboratory](09_EPISODES/chapter_047_the_cursed_laboratory.md) — controlled laboratory monitoring discrepancy and supervised district investigation escalation; 50 narrative panels.
