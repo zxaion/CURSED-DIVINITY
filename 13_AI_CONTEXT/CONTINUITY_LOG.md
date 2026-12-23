@@ -1205,3 +1205,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya remains missing and off-page. The existing Amaya search, Chapter 030 provenance request and Chapter 031 narrow information request remain separate and pending.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
 - Chapter 033 begins with a supervised candidate group and social pressure around Akira's unclassified status; avoid introducing the full supporting cast at once.
+
+
+## 2026-12-24 — Chapter 033 continuity lock
+- Chapter 033 continues immediately from Chapter 032's inactive evaluation reader; exact date, time and elapsed duration remain OPEN.
+- Akira is escorted to the Eclipse Order candidate floor as a supervised observer only. He does not enter marked training lanes or participate in strenuous drills.
+- Four principal candidates are introduced anonymously: one Aura trainee, one Arcana trainee, one Soul trainee and one dismissive candidate with an established path. They are not named or confirmed as the full cohort; no finalized recurring-character designs are implied.
+- Candidate social pressure remains verbal and contained. Akira answers with dry humor and direct honesty; no fight, physical retaliation or hazing occurs.
+- A minor Arcana construct becomes unstable but is stopped by the instructor's physical safety control before it reaches a person or equipment. No injury or damage occurs.
+- The chapter establishes that awakened status does not equal field readiness. Equipment damage is logged and reviewed; field compensation is conditional on authorized assignments. No rates or guarantees are established.
+- Akira sees an anonymized notice listing injury-review and suspension categories from prior training cycles; no personal data or graphic details appear.
+- Akira remains Stage 0, unclassified, injured and without a reliable supernatural ability or special perception. His latest owner-approved outfit and closed bag remain exact.
+- Amaya remains missing/off-page. The existing Amaya search, Chapter 030 provenance-comparison request and Chapter 031 narrow information request remain separate and pending.
+- Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+- Chapter 034 begins formal evaluation; Chapter 033 does not perform the full physical, mental-focus or Eidolon-response tests.
