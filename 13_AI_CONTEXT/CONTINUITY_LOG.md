@@ -1228,3 +1228,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains supervised observer-only and Stage 0; he does not cross the restricted boundary. Soren's access suspension remains active. Amaya remains off-page; three information processes remain separate; the pendant remains passive.
 - The older character-register note placing Kael's debut in Saga III or later is superseded; current Saga I outline and Chapter 039 script establish his first on-page appearance here.
 - Chapter 040's paired physical drill must be adapted to the written-medical-clearance restriction; Akira cannot physically participate until clearance is documented.
+
+## Chapter 040 — The Crimson Fist
+- Reina Ashford's first developed on-page introduction is a controlled Aura/footwork demonstration in the Eclipse Order training hall. Her bluntness is grounded in a safety-first standard; no new rank, named technique, school, family history or faction is introduced.
+- Akira remains behind the observation boundary throughout. He identifies an initial preparatory cue, revises his interpretation after a changed demonstration, and records only what was observed. He does not perform a drill, stance test, spar, physical demonstration or Aura action.
+- No written medical clearance is issued. Existing injury and physical-fundamentals restrictions remain active.
+- Soren's escort scope and restricted-registry access suspension remain unchanged. Chapter 038's orientation slot still requires rescheduling.
+- Amaya remains missing/off-page; no new evidence, location, condition, captor, ally or message recipient is introduced. The first independent, verifiable, non-location-specific consequence remains due by Chapter 043.
+- Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. These processes remain separate.
+- Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody. Kael's conditional truce and unidentified sealed-case trace remain open and unconnected to Reina.
