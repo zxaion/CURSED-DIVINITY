@@ -1278,3 +1278,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya's Chapter 043 transfer hold remains a separate parallel-thread event unknown to Akira. No connection to Miko, the archive fragment, the ration incident, Kael's sealed-case trace or the pendant is established.
 - The three Akira-side request processes remain distinct and unchanged. Moonveil Pendant remains wrapped, passive and in Akira's custody. Soren's escort scope and access suspension remain unchanged; Chapter 038 orientation still needs rescheduling.
 - Miko's first on-page appearance is reconciled to Chapter 044. Seraphine Noctis remains reserved for Chapter 046.
+
+
+## Chapters 046–047 continuity checkpoint — 2026-12-24
+- Seraphine Noctis makes her first on-page appearance in Chapter 046, “The Forbidden Scholar.” Her canonical design and role as a pragmatic curse researcher are preserved. Her earlier Batch 01 planned debut window of Saga III/IV is superseded by the active Saga I outline and updated to Chapter 046.
+- Chapter 046 distinguishes a curse signature (evidence pattern), a cursed entity (acting subject), and a contaminated environment (affected place). Similarity does not establish identity or common cause.
+- Seraphine requests permission for a future non-invasive follow-up observation of Akira. Akira agrees only to hear the full procedure later; he does not consent to or undergo a test. No diagnostic or status change occurs.
+- Chapter 047's inert residue specimen remains physically unchanged and contained. A local monitoring indicator conflicts with two independent indicators; staff pause and isolate the station under established controls. This is recorded as a monitoring discrepancy, not a confirmed specimen breach.
+- Akira reports only the visible indicator mismatch from the gallery. He does not diagnose its cause, approach equipment, or use supernatural perception.
+- The district report introduced in Chapter 046 is upgraded to supervised investigation after readings persist across separate observations. No source, culprit, entity, faction, or link to the Chapter 045 archive fragment is established.
+- Miko's partial memory remains incomplete. Chapter 045 index fragment, Chapter 046 field report, Chapter 047 lab specimen, and monitoring discrepancy remain separate evidence items.
+- Akira remains provisional supervised observer only, Stage 0/unclassified. Injury restriction, outfit, Soren escort scope and access suspension, Chapter 038 rescheduling requirement, three distinct pending requests, Amaya's off-page transfer HOLD, passive wrapped Moonveil Pendant custody, and Kael's unresolved conditional truce/trace remain unchanged.
