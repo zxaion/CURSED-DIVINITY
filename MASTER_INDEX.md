@@ -268,3 +268,6 @@
 
 ### Chapter 040 — The Crimson Fist
 - `09_EPISODES/chapter_040_the_crimson_fist.md` — 50-panel English-master production script. Reina Ashford's disciplined Aura demonstration and safety-first conflict with Akira; Akira remains observation-only under medical restriction.
+
+### Chapter 041 — A Bad First Impression
+- `09_EPISODES/chapter_041_a_bad_first_impression.md` — 54-panel English-master production script. Akira's observation-only communication role and Reina's floor participation produce a failed first run and a corrected repeat; no medical restriction is bypassed.
