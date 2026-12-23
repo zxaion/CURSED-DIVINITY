@@ -965,4 +965,17 @@ Last updated: 2026-12-23
 - [x] Kept the two figures and the person who catches Akira unidentified; Soren Vale and the Eclipse Order remain reserved for Chapter 023.
 - [x] Added global production locks and a panel acceptance checklist covering evidence continuity, location geography, anatomy, lineart/color matching, and separate lettering/QC gates.
 - [ ] Chapter 022 artwork, lettering, visual QC, and publisher approval remain pending.
-- [ ] Next visual production revision: Chapter 023 — The First Hunter.
+- [x] Next visual production revision: Chapter 023 — The First Hunter.
+
+## 2026-12-24 — Chapter 023 detailed visual execution revision
+
+- [x] Expanded `09_EPISODES/chapter_023_the_first_hunter.md` with a panel-specific visual execution pass for all 50 original panels.
+- [x] Preserved all original story panels, dialogue, SFX, image prompts, reveal timing, and cliffhanger.
+- [x] Applied the latest owner-approved Akira outfit and injury-aware Stage 0 restrictions throughout.
+- [x] Defined Soren Vale's consistent visual presentation and the Eclipse Order insignia reveal timing without expanding the Order's lore or confirming his trustworthiness.
+- [x] Kept the Eidolon perception test small and controlled; Akira only notices a subtle optical misalignment and gains no usable ability.
+- [x] Preserved Amaya's missing status and the passive Moonveil Pendant in Akira's bag.
+- [x] Kept the distant cursed entity indistinct and synchronized the wrist instrument's amber alert with Chapter 024.
+- [x] Added panel acceptance checks for costume, injury, anatomy, props, geography, lettering, and matching lineart/color.
+- [ ] Chapter 023 artwork, lettering, visual QC, and publisher approval remain pending.
+- [ ] Next visual production revision: Chapter 024 — You Can't Fight Them.
