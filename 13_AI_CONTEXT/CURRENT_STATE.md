@@ -989,7 +989,7 @@ Last updated: 2026-12-23
 - [x] Kept the cursed entity visually indistinct; Soren's narrow controlled Eidolon field redirects it but does not destroy it.
 - [x] Preserved Amaya's missing status and the passive Moonveil Pendant concealed in Akira's bag.
 - [x] Specified the final instrument reading as two abstract contradictory traces only; no diagnosis, cause, or awakening is revealed.
-- [x] Added global production locks and a 50-panel acceptance checklist.
+- [x] Added global production locks and an episode acceptance checklist; the current standard is 45–70 narrative panels selected per chapter, not a fixed 50.
 - [ ] Chapter 024 artwork, lettering, visual QC, and publisher approval remain pending.
 - [x] Chapter 025 — The Unclassified Boy is now present as a new 50-panel English-master script with 50 panel-specific visual-execution notes; artwork and publisher gates remain pending.
 
