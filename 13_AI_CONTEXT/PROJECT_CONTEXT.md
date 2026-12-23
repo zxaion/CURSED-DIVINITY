@@ -166,3 +166,7 @@ Amaya's owner-selected default daily outfit is a cool lavender-purple knitted bu
 
 ## Akira daily outfit — 2026-12-24
 Akira's revised default daily outfit is a predominantly black zip-front hooded jacket with one subtle light horizontal stripe on the upper back only, plain white T-shirt, black cargo joggers with blue hanging straps and side cargo pockets, and black-white-blue high-top sneakers. This supersedes the previous Standard Casual color-blocked jacket design. Preserve his black layered hair, deep-black eyes, and established proportions. Other approved wardrobe looks remain separate alternatives. Production details: 04_CHARACTERS/akira_daily_outfit.md.
+
+
+## Akira — latest character sheet global replacement (2026-12-24)
+The latest owner-supplied Akira character sheet is the sole outfit authority for every panel. It replaces all previous casual, Standard Casual, homewear, and alternate outfit designs unless the owner approves a new variation. Canonical outfit: predominantly solid-black zip-front hooded jacket with a single narrow light-grey/white horizontal stripe across the upper back only; plain white crew-neck T-shirt; loose black cargo joggers with side pockets and narrow cobalt-blue hanging straps; black-white-blue high-top sneakers. Chapter 001–024 scripts carry the outfit lock. Existing rendered artwork must still be repainted or regenerated; text updates do not change image files. Details: 04_CHARACTERS/akira_daily_outfit.md.
