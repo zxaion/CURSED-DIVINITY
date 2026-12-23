@@ -1114,3 +1114,14 @@ Last updated: 2026-12-23
 - [x] Flagged the lack of observable independent Amaya-thread progress after Chapter 019 as a long-range character-arc planning gap, not permission to invent captivity scenes.
 - [x] Added prioritized guidance for Chapters 034–045. No episode script or canon fact was changed by the audit.
 - [ ] Next: apply targeted fixes where authorized and make Chapters 034–038 vary through assessment, institutional decision, physical failure, fundamentals training and overreach/recovery consequences.
+
+## 2026-12-24 — Phase 13 continuity repairs and Amaya parallel arc
+
+- [x] Clarified Chapter 016's barrier fluctuation: the street-spanning field contracts unevenly, a hairline gap closes, pressure eases, and the barrier remains across the direct entrance.
+- [x] Revised Chapter 017's opening to show the siblings using the ordinary side access passage during a temporary lull; they do not cross the barrier and do not assume safety.
+- [x] Added a continuity control document defining Akira's evidence-based injury presentation and current recovery state without inventing a diagnosis or recovery date.
+- [x] Added a staged Amaya parallel-arc plan for Chapters 039–052 and later Saga I convergence. Exact location and encrypted-message recipient remain unrevealed.
+- [x] Added a mystery-figure differentiation matrix covering the early watcher, Ivory Gentleman, Veiled Witness, Crimson Observer, Envoy, Soren Vale and Hollow Wraith.
+- [ ] Chapter 034 must implement the injury-aware baseline and avoid repeating a generic blank diagnostic result.
+- [ ] Chapter 039 onward should begin Amaya's independent thread only through evidence-backed, consequence-bearing beats.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
