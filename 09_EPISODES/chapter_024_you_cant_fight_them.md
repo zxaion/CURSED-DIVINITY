@@ -16,6 +16,14 @@
 Make Akira's physical and tactical limitations undeniable without humiliating him for caring about another person's safety. He chooses to help someone in danger, but courage cannot substitute for capability. Soren's controlled technique drives the cursed entity back, showing the gap between Akira's current abilities and the hidden world's threats. The chapter ends with a diagnostic reading that appears contradictory, without explaining its cause.
 
 ## 2. Continuity locks
+
+### Injury continuity lock — Phase 13 implementation
+- The primary persistent injury originates in Chapter 011. Chapter 024 aggravates the same shoulder/adjacent-side discomfort; do not portray it as a separate new injury.
+- Akira can perform ordinary movement carefully, but reaching, twisting, lifting, bracing and sudden exertion remain uncomfortable or limited. Show guarded movement and reduced range rather than graphic injury detail.
+- No confirmed fracture, dislocation, internal injury, neurological issue, precise diagnosis, treatment course or recovery date exists. Do not invent one.
+- Keep the same injured side consistent. Where earlier visual evidence does not establish left/right clearly, use neutral injured-side framing rather than guessing or reversing it.
+- A medical check may record observed limitations only. Improvement must be gradual and demonstrated; no instant recovery.
+
 - Akira remains Stage 0. No conscious power activation, supernatural combat technique, transformation, NULL SIGHT, NULL TRACE, or NULL GENESIS.
 - Akira's pre-existing injury persists. The new impact worsens his shoulder/rib discomfort; do not assign a diagnosis or recovery interval.
 - Amaya remains missing. Do not show her location, condition, or parallel actions.
