@@ -846,4 +846,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Chapter 028 Amaya search and Chapter 031 narrow information request remain separately pending.
 - [x] Preserved Akira's Stage 0 status, injury and latest outfit; Amaya off-page; passive pendant custody.
 - [ ] Generate lineart-first and composition-matched full-color artwork; complete lettering, visual QC and publisher approval separately.
-- [ ] Next script: Chapter 036 — supervised physical comparison / fundamentals observation. Akira remains observer-only until written medical clearance; show one useful observation and one limitation without an unauthorized drill or humiliating fight.
+- [x] Created Chapter 036 — The First Measure as a 54-panel English-master production script. Akira observes an awakened trainee's controlled sequence, identifies foot placement/distance/reset as a visible principle, and does not attempt to copy it.
+- [x] Preserved observer-only status, medical restriction, injury/conditioning/technique distinctions, Soren's access suspension, Amaya's off-page status, three separate request processes and passive pendant custody.
+- [ ] Next script: Chapter 037 — non-physical fundamentals through observation discipline, evidence logging or procedural literacy. Show measurable improvement in accuracy/consistency of recorded observations; no physical practice without written medical clearance and no Eidolon awakening.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
