@@ -430,3 +430,286 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 - [ ] Publisher approval.
 
 **Final status:** SCRIPT DRAFT — READY FOR PUBLISHER REVIEW.
+
+# 7. PANEL-BY-PANEL VISUAL EXECUTION PASS
+
+**Production purpose:** Add reproducible image-generation direction without changing the existing 50-panel story, dialogue, SFX, or cliffhanger. The original script above remains authoritative for narrative content.
+
+## Global visual and continuity locks
+- **Art direction:** Japanese-anime character design within premium painterly Korean manhwa panel composition. Lineart first, followed by a full-color version matching the lineart composition exactly. Keep cinematic lighting controlled and readable on a vertical mobile canvas.
+- **Akira Kurogane:** Use approved identity reference, layered black hair, deep-black eyes, and established Standard Casual outfit. He remains Stage 0. His Chapter 011 injury persists; keep his injured side guarded and movement limited. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, supernatural reflex, or combat upgrade.
+- **Amaya Kurogane:** Preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. She remains visibly exhausted from Chapter 014. Her brief silver defense in this chapter costs additional strength; no instant recovery.
+- **The Envoy:** Adult, composed, human-facing man in immaculate plain dark formal clothing. No personal name, species reveal, rank, faction insignia, armor, wings, halo, weapon, supernatural eye, or visible power effect. He introduces himself only as “the Envoy.”
+- **Other figures:** Distant silhouettes remain indistinct. Do not assign them identities, species, ranks, uniforms, or relationship to other watchers/visitors.
+- **Environment continuity:** Continue the exact lobby and street-exit geography from Chapter 014 Panels 43–50. The barrier stays outside the glass, subtly distorting the visible street. The service corridor door is partly hidden behind a fixed column; preserve its position, orientation, and plausible connection to the lobby. Do not relocate the exit, columns, doors, or stairwell.
+- **Pendant custody:** Moonveil Pendant remains concealed in Amaya's secured belongings and in her custody. It is passive; do not show it, activate it, glow, emit sound, project an image, or provide a new clue.
+- **Silver defense:** A narrow, brief partition only. It delays the Envoy but does not attack, injure, defeat, or drive him away. It fades; Amaya's exhaustion visibly increases.
+- **Dialogue and mystery:** Preserve all original wording. Do not reveal who sent the Envoy, the source of his family knowledge, his personal identity/species/rank, the meaning of “Lunar Heir,” or the name “Tsukuyomi.”
+- **Anatomy and generation:** Exactly five fingers per visible hand, correct thumb placement, natural joints and wrist alignment, stable face proportions, no fused/duplicated digits, no extra limbs, no warped faces. No random lettering, watermark, logo, or decorative UI. Dialogue and SFX remain separate lettering work.
+- **Production gates:** Lineart and color must match pose, camera, prop placement, expression, and composition exactly. Artwork generation, lettering, visual QC, and publisher approval remain separate stages.
+
+## Panel-specific execution
+### PANEL 01 — VISUAL EXECUTION
+- **Camera / composition:** Tall continuation from behind the siblings, eye-level and aligned with the exit glass; barrier distortion remains visible beyond them.
+- **Blocking / continuity / acting:** Akira stands a fraction ahead of Amaya, injured side guarded. Keep the same exit doors, glass divisions, street perspective, and lighting from Chapter 014 Panel 50. The voice is off-panel; do not show its source.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 02 — VISUAL EXECUTION
+- **Camera / composition:** Tight close-up on Akira, slight low angle; keep Amaya softly out of focus behind his shoulder.
+- **Blocking / continuity / acting:** His defiance is dry and controlled, not fearless. Preserve layered black hair, deep-black eyes, approved face, and injury-aware shoulder posture; no power effect.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 03 — VISUAL EXECUTION
+- **Camera / composition:** Medium lobby shot facing the inner entrance; the Envoy enters at a measured pace from the building's interior approach.
+- **Blocking / continuity / acting:** Establish him as a composed adult in immaculate plain black formal clothing. No insignia, armor, wings, halo, weapon, or visible supernatural traits. Keep the street barrier outside the exit, not around the entire lobby.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 04 — VISUAL EXECUTION
+- **Camera / composition:** Floor-level close-up tracking polished shoes across the lobby tile.
+- **Blocking / continuity / acting:** Shoes cross ordinary tile with realistic weight and contact. Maintain the lobby tile direction and light reflections; no energy trail or impossible movement.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 05 — VISUAL EXECUTION
+- **Camera / composition:** Medium-wide three-shot, camera slightly behind Akira's right shoulder; Envoy stops several paces away.
+- **Blocking / continuity / acting:** Akira remains between the Envoy and Amaya. Preserve a clear three-person triangle, believable distance, and unobstructed sightlines. Do not let the Envoy appear beside them instantaneously.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 06 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya at eye level, shallow focus; her gaze locks on the Envoy.
+- **Blocking / continuity / acting:** She recognizes him as distinct from the earlier intruders without explaining how. Silver-lavender hair, violet eyes, star earrings; fatigue remains visible in eyelids and shoulders.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 07 — VISUAL EXECUTION
+- **Camera / composition:** Restrained portrait close-up of the Envoy, centered but not symmetrical to avoid theatrical villain posing.
+- **Blocking / continuity / acting:** His courtesy is minimal: a slight change at the mouth, steady eyes, relaxed jaw. Human-facing appearance only; no supernatural pupil, skin, or shadow effect.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 08 — VISUAL EXECUTION
+- **Camera / composition:** Over Akira's shoulder toward the Envoy; include his empty hands and measured stance in one readable composition.
+- **Blocking / continuity / acting:** Akira visually checks cuffs, hands, shoes, and posture using ordinary observation. Two distant indistinct figures may remain deep in the lobby/glass reflections, but no identifiable design.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 09 — VISUAL EXECUTION
+- **Camera / composition:** Wide lobby composition with Envoy in foreground and two distant silhouettes visible through glass behind him.
+- **Blocking / continuity / acting:** Silhouettes stay far away and featureless. Keep them distinct from the single figure beyond the street barrier in Chapter 014; do not establish identities or roles.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 10 — VISUAL EXECUTION
+- **Camera / composition:** Macro close-up on Amaya's hand gripping the bag strap; crop at wrist and shoulder edge.
+- **Blocking / continuity / acting:** Natural five-digit anatomy, correct thumb placement, slight fatigue tremor. Pendant stays concealed inside her secured belongings; no pendant shape, glow, or metal glint.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 11 — VISUAL EXECUTION
+- **Camera / composition:** Medium shot on the Envoy, camera just below eye level; Akira's shoulder frames one edge.
+- **Blocking / continuity / acting:** He addresses Amaya, not Akira. Keep posture relaxed and formal; the verbal invitation must feel controlled, not friendly or openly aggressive.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 12 — VISUAL EXECUTION
+- **Camera / composition:** Tight sibling two-shot from Amaya's side; Akira speaks without fully turning his back on the Envoy.
+- **Blocking / continuity / acting:** Akira's protective position remains intact. Amaya is exhausted and does not suddenly recover; avoid a heroic stance or power aura.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 13 — VISUAL EXECUTION
+- **Camera / composition:** Medium close-up Envoy with both siblings blurred at opposite frame edges.
+- **Blocking / continuity / acting:** He delivers the conditional promise in an even tone. Keep facial expression almost unchanged; no menacing grin or visible threat gesture.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 14 — VISUAL EXECUTION
+- **Camera / composition:** Extreme close-up on Akira's eyes and upper brow; slight lateral light from the lobby.
+- **Blocking / continuity / acting:** Eyes remain deep black and anatomically ordinary. His narrowed gaze communicates parsing of the wording, not supernatural perception.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 15 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Envoy, framed with negative space around his face to hold the deliberate pause.
+- **Blocking / continuity / acting:** The pause is subtle and measured. No change in lighting, eye color, or expression beyond a slight stillness.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 16 — VISUAL EXECUTION
+- **Camera / composition:** Medium shot Akira from three-quarter side; include torso and one guarded hand near his injured side.
+- **Blocking / continuity / acting:** He shifts weight carefully and shows a restrained wince. Keep the injury non-graphic and do not add bandages or new visible damage.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 17 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya, eye-line angled toward Akira rather than Envoy.
+- **Blocking / continuity / acting:** Her expression registers Akira's observation and a flicker of hope, immediately tempered by fatigue. Preserve exact facial reference and earrings.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 18 — VISUAL EXECUTION
+- **Camera / composition:** Medium portrait of Envoy turning only his head toward Akira; shoulders remain composed.
+- **Blocking / continuity / acting:** His attention shifts to Akira for the first time without sudden movement. The camera should make this change legible through eye-line and slight head angle.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 19 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira, straight-on with a slight shadow across one cheek.
+- **Blocking / continuity / acting:** His expression hardens at “always”; show suspicion rather than anger escalation. Maintain natural black eyes and approved hair silhouette.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 20 — VISUAL EXECUTION
+- **Camera / composition:** Medium close-up Envoy, static camera, neutral lobby background.
+- **Blocking / continuity / acting:** He speaks as though citing private information. No literal dossier, floating text, flashback, or visualized memory is shown.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 21 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya with a slight forward lean; keep her hand low and relaxed after the strap grip.
+- **Blocking / continuity / acting:** Her protective response is sharp but physically restrained. Fatigue remains in her posture; no silver effect yet.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 22 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira from the Envoy's eyeline; keep Amaya just outside the focal plane.
+- **Blocking / continuity / acting:** Akira asks about the sender with analytical restraint. He remains Stage 0; do not introduce visual overlays or special sight.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 23 — VISUAL EXECUTION
+- **Camera / composition:** Medium shot Envoy, full upper body visible; he inclines his head by a few degrees.
+- **Blocking / continuity / acting:** The gesture is formal and small. His plain clothing remains immaculate and unmarked; do not add badges, insignia, or rank symbols.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 24 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira, straight-on; a dry, flat expression with minimal mouth movement.
+- **Blocking / continuity / acting:** Sarcasm is understated. Avoid exaggerated comic distortion or a sudden tonal gag that breaks the threat.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 25 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Envoy, calm and courteous, with a very slight head tilt.
+- **Blocking / continuity / acting:** His answer ends the exchange without explaining his identity. Keep him human-facing and visually consistent with Panels 3–25.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 26 — VISUAL EXECUTION
+- **Camera / composition:** Medium two-shot of Amaya and Envoy; Akira remains visible just behind Amaya's shoulder.
+- **Blocking / continuity / acting:** Amaya steps only half a pace forward and protects Akira's line. Her balance is slightly guarded due to exhaustion; no sudden full-strength posture.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 27 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Envoy from Amaya's eye-line; keep the camera fixed to emphasize evasion.
+- **Blocking / continuity / acting:** He does not nod agreement or make a reassuring gesture. His words remain conditional; no explicit guarantee is visually implied.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 28 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira, three-quarter angle; his gaze moves from Amaya back to the Envoy.
+- **Blocking / continuity / acting:** Show him identifying the second evasion. Keep his tone dry and observant; no power activation or aggressive lunge.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 29 — VISUAL EXECUTION
+- **Camera / composition:** Tight insert of Amaya's hand beside her coat, two fingers subtly angled toward the service corridor.
+- **Blocking / continuity / acting:** Gesture is small and nearly concealed. Exactly five fingers, natural joints, no extra gesture marks, glow, or visible lettering.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 30 — VISUAL EXECUTION
+- **Camera / composition:** Akira POV across the lobby; the service-corridor door sits partly hidden behind the Envoy's left side and a fixed column.
+- **Blocking / continuity / acting:** Establish a plausible route from current lobby position to the service corridor. Keep the door, column, and exit glass spatially consistent in later panels.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 31 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Akira, focus on eyes and slight head angle toward the service corridor.
+- **Blocking / continuity / acting:** He understands but deliberately waits. His face shows calculation under pressure; no enhanced perception or internal visual effect.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 32 — VISUAL EXECUTION
+- **Camera / composition:** Medium shot Amaya from slightly below eye level; Envoy remains in the background facing her.
+- **Blocking / continuity / acting:** She keeps the Envoy's attention with controlled speech. Shoulders are tired, breathing measured; the hand signal is not repeated or enlarged.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 33 — VISUAL EXECUTION
+- **Camera / composition:** Medium portrait Envoy, composed stance, hands visible and relaxed at his sides.
+- **Blocking / continuity / acting:** He grants the question without stepping closer. No weapon, hand sign, aura, or threatening movement.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 34 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya, steady eye-level framing; keep the background soft and dark.
+- **Blocking / continuity / acting:** Her question is level, not pleading. The fatigue remains evident around her eyes and in a slight shoulder drop.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 35 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Envoy; his eye-line briefly shifts toward Akira and returns to Amaya.
+- **Blocking / continuity / acting:** The gaze movement is small and legible. Do not depict an energy link or visual target marker; the threat is conveyed through dialogue.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 36 — VISUAL EXECUTION
+- **Camera / composition:** Medium side shot of Akira beginning a careful step toward the service corridor; the column and door remain visible.
+- **Blocking / continuity / acting:** His movement is slow and injury-limited, with realistic weight transfer and a guarded side. No sprint, leap, combat stance, or supernatural speed.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 37 — VISUAL EXECUTION
+- **Camera / composition:** Extreme close-up Envoy's eyes, camera fixed; only the eye-line shifts toward Akira.
+- **Blocking / continuity / acting:** No glowing iris or abnormal pupil. The warning is delivered calmly; preserve facial continuity and the same light direction.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 38 — VISUAL EXECUTION
+- **Camera / composition:** Wide static lobby shot showing Akira halted near the corridor, Amaya between him and Envoy, and the exit glass in the background.
+- **Blocking / continuity / acting:** The Envoy has not changed stance or raised his voice. Keep all three positions consistent with prior panels; barrier distortion remains outside.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 39 — VISUAL EXECUTION
+- **Camera / composition:** Medium close-up Amaya; her shoulders lower a fraction as she abandons the escape signal.
+- **Blocking / continuity / acting:** Her request is firm and protective, not a sudden collapse. Fatigue persists and her balance remains guarded.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 40 — VISUAL EXECUTION
+- **Camera / composition:** Medium portrait Envoy, frontal three-quarter angle, hands still visible.
+- **Blocking / continuity / acting:** He states a limit rather than an explanation. No hierarchy, personal name, or additional office is revealed.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 41 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya's face and raised hand; a thin silver arc forms close to her palm, slightly unstable.
+- **Blocking / continuity / acting:** Keep the effect narrow and localized, not a halo or ornate sigil. Her expression shows strain before the defense expands; five correct fingers.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 42 — VISUAL EXECUTION
+- **Camera / composition:** Wide action composition across the lobby; the thin silver defense forms a narrow partition between the siblings and Envoy.
+- **Blocking / continuity / acting:** It is a temporary barrier, not an attack. Preserve clear distance and geometry; no explosion, shockwave, projectile, damage, or contact.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 43 — VISUAL EXECUTION
+- **Camera / composition:** Medium Envoy at the edge of the narrow seal; one measured step ends with him stopping.
+- **Blocking / continuity / acting:** His clothing, hair, and posture remain undisturbed. The seal does not injure, burn, or repel him; avoid an exaggerated impact pose.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 44 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya with the flickering silver line out of focus in foreground.
+- **Blocking / continuity / acting:** Her breath catches and the seal becomes uneven. Show cost through brow tension, hand tremor, and lowered shoulder, not collapse or injury.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 45 — VISUAL EXECUTION
+- **Camera / composition:** Tight two-shot of Akira supporting Amaya by the forearm; frame hands and upper bodies clearly.
+- **Blocking / continuity / acting:** Akira avoids pulling against his own injury. Amaya's weight shift is subtle; both hands have correct anatomy and no extra/fused fingers.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 46 — VISUAL EXECUTION
+- **Camera / composition:** Wide lobby shot; the seal thins into tiny faint motes and vanishes immediately while Envoy remains unharmed.
+- **Blocking / continuity / acting:** No blast, lingering sparks, damage, or pursuit. Keep the service corridor visible behind the siblings, now not a viable escape route.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 47 — VISUAL EXECUTION
+- **Camera / composition:** Medium two-shot of Akira and Amaya standing together, Envoy beyond the gap where the seal was.
+- **Blocking / continuity / acting:** Neither sibling advances. Akira remains guarded and tired; Amaya is visibly more exhausted. Maintain three-character axis and barrier background.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 48 — VISUAL EXECUTION
+- **Camera / composition:** Medium close-up Envoy, camera slightly lower, expression more formal than before but still restrained.
+- **Blocking / continuity / acting:** He speaks with ceremonial courtesy, not triumph. No emblem, ritual gesture, or new supernatural trait.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 49 — VISUAL EXECUTION
+- **Camera / composition:** Close-up Amaya; violet eyes and jawline carry the recognition and alarm, hair softly framing face.
+- **Blocking / continuity / acting:** Her fatigue remains, but the title lands as a personal threat. No crescent mark, new symbol, or power effect is revealed here.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+### PANEL 50 — VISUAL EXECUTION
+- **Camera / composition:** Extreme close-up Envoy in foreground, Amaya softly visible behind him, Akira's silhouette at frame edge.
+- **Blocking / continuity / acting:** Deliver “Lunar Heir” as the exact final line. Keep the barrier resonance as ambient SFX only; do not reveal Tsukuyomi, the Envoy's personal identity/species/rank, or a new visual emblem.
+- **Generation priority:** Match the original panel's action and exact dialogue/SFX; add no story information.
+
+## Generation and acceptance checklist
+- [ ] Exactly 50 original story panels remain in their existing sequence; dialogue and SFX are unchanged.
+- [ ] Exactly 50 visual-execution entries are present, numbered 01–50 without gaps or duplicates.
+- [ ] Akira's approved face, black layered hair, deep-black eyes, outfit, Stage 0 status, and persistent injury posture remain consistent.
+- [ ] Amaya's silver-lavender hair, violet eyes, star earrings, outfit, and accumulating exhaustion remain consistent.
+- [ ] Envoy remains human-facing and visually unmarked; only “the Envoy” is used as his self-identification.
+- [ ] Distant figures remain unidentified and visually indistinct.
+- [ ] Barrier remains outside the glass; service corridor geometry remains stable from the established lobby view.
+- [ ] Moonveil Pendant remains passive, concealed, and in Amaya's custody.
+- [ ] Silver defense only delays the Envoy and has a visible cost; it does not attack or defeat him.
+- [ ] “Lunar Heir” remains the final reveal; “Tsukuyomi” is not introduced in Chapter 015.
+- [ ] All visible hands pass five-digit/thumb/anatomy review; no malformed limbs or faces.
+- [ ] Lineart and full-color versions match exactly in composition and staging.
+- [ ] Lettering, visual QC, and publisher approval remain separate gates; no artwork approval is implied by this script revision.
