@@ -1175,3 +1175,11 @@
 - Adapted the moving-target team exercise to Akira's no-physical-participation restriction: fixed gallery observation and voice-only report/acknowledgment protocol.
 - The first run fails due to Akira's unconfirmed tactical change and Reina's dismissal of the report; the simplified repeat succeeds after both correct their process.
 - Updated current state, next tasks, master index, continuity log, character state ledger and Phase 14 forward-continuity record.
+
+## 2026-12-24 — Two-chapter production batch 042–043
+- Added `09_EPISODES/chapter_042_the_arcane_prodigy.md` (52 sequential narrative panels) and `09_EPISODES/chapter_043_the_perfect_failure.md` (52 sequential narrative panels).
+- Introduced Lucien Valcrest through a controlled Arcana demonstration; reconciled his first on-page appearance to Chapter 042 while preserving his longer Saga II academy arc.
+- Built Chapter 043's calibration failure around a shifted/worn external reference marker. The Arcana formula passes internal checks; shutdown occurs before injury or damage.
+- Delivered Amaya's first verifiable non-location-specific independent consequence: a duplicated seal reference leads her to withhold confirmation, placing a transfer instruction on HOLD. Temporary review-access suspension is the cost; location and packet details remain concealed.
+- Preserved Akira's observer-only status, Stage 0 state, injury and outfit; Soren's access suspension; the three separate Akira-side request processes; passive pendant custody; and Kael's unresolved thread.
+- Updated current state, next tasks, continuity log, character state ledger, Phase 13/14 records, character register, character index, detailed outline and master index. Artwork and publisher approval remain pending.
