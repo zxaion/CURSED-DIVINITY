@@ -1014,3 +1014,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Police and emergency responders interpret visible evidence as a break-in/suspected abduction and remain ordinary, without hidden-world knowledge. Akira withholds supernatural details.
 - The final message remains exact: “If you want your sister alive, stop looking.” The sender, motive, identity, and access to Akira's number remain unknown.
 - Added lineart-first/matching-color workflow and separate artwork, lettering, visual QC, and publisher approval gates. Artwork is not generated or approved by this script revision.
+
+
+## 2026-12-24 — Amaya daily outfit continuity lock
+- Owner designated the newly supplied Amaya character sheet as the reference for her default daily outfit.
+- Locked the lavender-purple knitted cardigan, plain black turtleneck, black pleated skirt, black tights, and understated black shoes.
+- Preserve silver-lavender hair, violet-purple eyes, and dark-violet star earrings from Amaya's established identity reference.
+- Formal, coat, and hoodie costumes remain separate variations; do not combine their components with the default daily outfit without a scripted costume change.
+- Added 04_CHARACTERS/amaya_daily_outfit.md; synchronized the Amaya profile, character index, Master Index, and changelog.
+- No biography, age, bloodline, power, chronology, or story-state information was changed.
