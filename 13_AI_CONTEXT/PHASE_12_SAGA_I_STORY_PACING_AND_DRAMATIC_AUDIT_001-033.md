@@ -262,3 +262,6 @@ The first 33 chapters have a coherent backbone and a clear emotional centre. The
 The most valuable next move is not to rewrite the opening or accelerate Akira's power progression. It is to make Chapters 034–038 visibly different from one another: assessment, institutional decision, comparative failure, fundamentals training and the cost of overreaching. At the same time, keep Amaya's independent thread on the long-range production plan, and close the identified continuity gaps before they propagate.
 
 **No episode script was modified by this audit.** The findings above should guide targeted revisions and the next production chapters. Artwork, lettering, visual QC and publisher approval remain separate gates.
+
+## Historical panel-count clarification (2026-12-24)
+The 50-panel structure recorded in this audit describes the then-existing Chapters 001–033 only. It is not a continuing series quota. The current owner-approved standard for future episodes is 45–70 narrative panels inclusive, with the exact count selected independently for each chapter. Existing scripts remain valid at their current counts; visual-execution headings are not narrative panels.
