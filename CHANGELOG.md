@@ -950,3 +950,11 @@
 - Preserved Amaya's established silver-lavender hair, violet eyes, and star-shaped earrings as identity anchors.
 - Kept formal, coat, and hoodie looks as separate costume variations; they are not mixed into the default outfit.
 - Updated Amaya's character profile, character index, and master index. The sheet's biographical text does not replace existing repository biography or canon.
+
+
+## 2026-12-24 — Akira daily outfit revised
+- Added 04_CHARACTERS/akira_daily_outfit.md as the authoritative production specification for Akira's revised default daily outfit.
+- The owner-supplied reference supersedes the previous Standard Casual design: predominantly black zip-front hoodie, single subtle horizontal stripe on upper back only, white T-shirt, black cargo joggers with blue hanging straps and side pockets, and black-white-blue high-top sneakers.
+- Removed the previous broad white color blocking and blue sleeve patch from the default design.
+- Preserved Akira's identity and the other four approved wardrobe options as separate alternatives.
+- Updated Akira's character profile, character index, and Master Index.
