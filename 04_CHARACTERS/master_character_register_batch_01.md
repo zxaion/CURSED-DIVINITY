@@ -167,7 +167,7 @@ The 700-chapter story will be developed through seven character batches aligned 
 
 ### 14 — Seraphine Noctis
 - **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
-- **Planned debut window:** Saga III or IV; exact chapter not yet assigned.
+- **First on-page appearance:** Chapter 046 — The Forbidden Scholar (updated to match the active Saga I detailed outline).
 - **Function:** Researcher of curses and the Abyss; challenges the party's assumptions about dangerous knowledge.
 - **Personality/voice:** Intelligent, pragmatic, skeptical; speaks in qualified statements and asks for evidence.
 - **Visual direction:** Female adult, working age 24; tall narrow scholarly silhouette; dark plum hair cut in a sharp shoulder-length bob; pale gold eyes; layered field-scholar coat with asymmetrical archive pockets, dark plum/stone/antique-gold palette; ink-stained fingertips and a unique glass specimen capsule.
