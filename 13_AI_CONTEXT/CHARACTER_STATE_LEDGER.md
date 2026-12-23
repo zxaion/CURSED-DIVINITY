@@ -39,6 +39,7 @@
 | 180 | Akira | First TSUKUYOMI awakening | Initial awakening is not mastery | Memory/perception costs, control, recovery |
 
 | 026 | Akira | Accepts provisional cooperation with the Eclipse Order: temporary protection, supervised selected-record access, a requested Amaya search, and conditional future training after recovery/assessment | Knows the Order has not promised to find Amaya; remains suspicious of its secrecy. Does not learn the meaning of NULL SIGNATURE or the Divine Watchers' role | Injury persists; Stage 0; pendant remains in his custody; exact temporary accommodation and search progress to be tracked in later chapters |
+| 027 | Akira | Escorted by Soren through concealed access route into underground concourse; remains temporary guest with limited clearance | Learns that the Order maintains a hidden medical ward and containment infrastructure; observes spatial inconsistencies by ordinary reasoning; no knowledge of route mechanism or contained entity | Injury persists; Stage 0; latest outfit unchanged; Amaya missing; pendant wrapped, passive, and in his bag |
 
 ## 4. Power-state controls
 - Akira's NULL GENESIS stages: Stage 0 Dormant Irregularity → Stage I NULL SIGHT → Stage II NULL TRACE → Stage III NULL DOMAIN → Stage IV GENESIS NULL. Stages are not automatically unlocked by chapter number.
