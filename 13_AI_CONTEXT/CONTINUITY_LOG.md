@@ -1192,3 +1192,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya remains missing and off-page. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
 - The final display shows a blank Eidolon-path field. This is a classification absence, not a seventh path, hidden ability reveal or NULL GENESIS explanation.
 - Chapter 032 begins a controlled visual introduction to the six recognized Eidolon paths; Akira receives no path assignment.
+
+
+## 2026-12-24 — Chapter 032 continuity lock
+- Chapter 032 continues directly from Chapter 031's blank path field and intake wing; exact date, time and elapsed duration remain OPEN.
+- The six recognized Eidolon paths are demonstrated in this order: Aura, Arcana, Soul, Curse, Divine and Abyssal. Each station is controlled and distinct; none is ranked as universally superior.
+- Aura demonstrates close-body physical reinforcement; Arcana demonstrates prepared geometric formula construction; Soul uses a harmless non-sentient training signature; Curse binds only an inert target; Divine shows a modest blessing/authority-like effect without identifying a deity or bloodline; Abyssal shows a small spatial distortion contained within a safety frame.
+- Hybrid disciplines are mentioned only as requiring compatibility and training. No hybrid is demonstrated or assigned.
+- NULL GENESIS is not an Eidolon path or hybrid. Chapter 032 does not reveal or activate it.
+- Akira remains Stage 0, injured, unclassified and without a reliable supernatural ability or special perception. His temporary evaluation band is ordinary equipment and returns no path indicator; the cause remains unknown.
+- Akira's latest owner-approved outfit remains mandatory. He observes only; he does not participate in physical demonstrations.
+- Amaya remains missing and off-page. The existing Amaya search, Chapter 030 provenance request and Chapter 031 narrow information request remain separate and pending.
+- Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+- Chapter 033 begins with a supervised candidate group and social pressure around Akira's unclassified status; avoid introducing the full supporting cast at once.
