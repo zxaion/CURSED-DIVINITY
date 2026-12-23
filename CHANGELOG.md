@@ -1066,3 +1066,11 @@
 - Confirmed only that the Amaya search request was submitted; no result or rescue guarantee is implied.
 - Reserved registry results and the Astaroth identification for Chapter 029.
 - Updated current state, next tasks, continuity, character-state and chronology records. Artwork, lettering, visual QC and publisher approval remain pending.
+
+## 2026-12-24 — Chapter 029 — The Name Astaroth
+- Created `09_EPISODES/chapter_029_the_name_astaroth.md` as a new 50-panel English-master production script continuing from Chapter 028.
+- Identified Astaroth as the command authority attributed to Amaya's extraction through a restricted record and separate corroborating intercepted instruction.
+- Preserved the distinction between command responsibility and physical presence; no current location or rescue lead is revealed.
+- Limited the classification to “cursed fallen seraph” and kept Astaroth's appearance, full history, curse mechanics, Stone plan and faction hierarchy outside Akira's knowledge.
+- Preserved Akira's injury, latest outfit and Stage 0 status; Amaya remains missing and the pendant remains wrapped, passive and in Akira's custody.
+- Updated current state, next tasks, continuity, character-state and chronology records. Artwork, lettering, visual QC and publisher approval remain pending.
