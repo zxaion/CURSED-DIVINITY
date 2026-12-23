@@ -1180,3 +1180,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains injured, Stage 0, in his latest owner-approved black zip-front hooded jacket outfit, and a provisional guest rather than an Eclipse Order member.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody; no display, reaction or transfer occurs.
 - Chapter 030 closes Block I (001–030) with Akira choosing an evidence-led investigative method. Chapter 031 opens Block II from the same underground concourse; no time jump or new destination is implied.
+
+
+## 2026-12-24 — Chapter 031 continuity lock
+- Chapter 031 continues immediately from Chapter 030 at the underground concourse; exact date, time and elapsed duration remain OPEN.
+- Akira enters the Eclipse Order administrative/medical wing as a provisional guest under Soren's escort. He is not a member, officer or independent hunter.
+- The Order's public-facing mission is introduced as investigating supernatural threats, protecting civilians and containing dangerous incidents. Practical dispatch, evidence, medical and supervised-training functions are shown; full hierarchy and internal motives remain unresolved.
+- Akira completes preliminary identity verification, a brief non-invasive medical check and a preliminary statement about the Kurogane residence incident. He distinguishes direct observations from unknown entry/exit methods and unidentified intruders. The statement is not a final finding.
+- A narrow request for verified Amaya-related information is registered for review only. It is distinct from the pre-existing Amaya search request and the Chapter 030 provenance-comparison request; all three remain pending, with no result or lead.
+- Akira's injury persists. His latest owner-approved black zip-front hooded jacket outfit remains mandatory. He remains Stage 0 with no registered Eidolon path and no reliable supernatural ability.
+- Amaya remains missing and off-page. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+- The final display shows a blank Eidolon-path field. This is a classification absence, not a seventh path, hidden ability reveal or NULL GENESIS explanation.
+- Chapter 032 begins a controlled visual introduction to the six recognized Eidolon paths; Akira receives no path assignment.
