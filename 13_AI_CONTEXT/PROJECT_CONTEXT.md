@@ -162,3 +162,7 @@ SOLARIUS remains targeted for Chapters 070–100 and TSUKUYOMI for Chapters 150�
 
 ## Amaya daily outfit — 2026-12-24
 Amaya's owner-selected default daily outfit is a cool lavender-purple knitted button-front cardigan, plain black turtleneck, black pleated skirt, black tights, and understated black shoes. Preserve her silver-lavender wavy hair, violet-purple eyes, and dark-violet star earrings. Formal, coat, and hoodie looks are separate variations. Authoritative production details: 04_CHARACTERS/amaya_daily_outfit.md. This clothing update does not change her biography or story canon.
+
+
+## Akira daily outfit — 2026-12-24
+Akira's revised default daily outfit is a predominantly black zip-front hooded jacket with one subtle light horizontal stripe on the upper back only, plain white T-shirt, black cargo joggers with blue hanging straps and side cargo pockets, and black-white-blue high-top sneakers. This supersedes the previous Standard Casual color-blocked jacket design. Preserve his black layered hair, deep-black eyes, and established proportions. Other approved wardrobe looks remain separate alternatives. Production details: 04_CHARACTERS/akira_daily_outfit.md.
