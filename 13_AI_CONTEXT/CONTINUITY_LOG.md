@@ -1104,3 +1104,20 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Corridor geography remains continuous with Chapter 023: broken partition, sealed service-door area, maintenance corridor, alcove, empty crate stack, and side passage retain consistent relative positions.
 - The wrist instrument's final reading is preliminary and contradictory: outer trace at zero while a deeper line extends beyond scale. No cause, category, source, diagnosis, or awakening is established; Chapter 025's assessment remains reserved.
 - Chapter 025 — The Unclassified Boy is the next planned script task. The episode file was not present in `09_EPISODES` during the Chapter 024 revision; its outline beats remain recorded in NEXT_TASKS.
+
+
+## 2026-12-24 — Chapter 025 continuity lock
+
+- Chapter 025 begins immediately after Chapter 024's contradictory diagnostic reading; no unsupported calendar date or recovery interval is assigned.
+- Akira enters an Eclipse Order secure assessment suite with Soren. The suite is functional field infrastructure, not the hidden district entrance and not a new faction branch.
+- Akira remains Stage 0 and injured, with Chapter 024's worsened shoulder/side discomfort. His latest owner-approved daily outfit remains mandatory.
+- The basic Eidolon test finds no stable path. This is not proof that Akira has no soul, no life force, or no potential.
+- A second instrument briefly registers an absence in its local measured field. The room shows no visible void, aura, or spatial effect.
+- A contained reference sample briefly loses structural coherence as it approaches the test boundary. The capsule remains intact; whether Akira caused, triggered, absorbed, nullified, or merely coincided with the disruption is unresolved.
+- Akira experiences a brief headache and subjective gap of a few seconds only. No vision, flashback, voice, lost memory, diagnosis, or new ability.
+- “Defective,” “cursed,” “dormant,” and instrument fault remain competing hypotheses. None is confirmed.
+- Soren argues against detention without evidence but does not promise rescue, training, or unconditional protection.
+- Akira asks whether the Order can find Amaya. Soren says they can search but makes no guarantee. Amaya remains missing; no location or condition is shown.
+- Moonveil Pendant remains wrapped, passive, concealed in Akira's bag, and outside the active test bay. No scan or custody transfer occurs.
+- Final sealed display: `UNREGISTERED ANOMALY — NULL SIGNATURE`. This is an institutional warning, not a confirmed diagnosis or an explanation of NULL GENESIS.
+- Chapter 026 must develop from the assessment's unresolved findings and Akira's demand for information/search access; no instant trust or unconditional deal.
