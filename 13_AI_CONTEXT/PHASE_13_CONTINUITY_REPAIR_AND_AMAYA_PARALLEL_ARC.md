@@ -97,3 +97,9 @@ Internal designs may be known to production while reader-facing identities remai
 - [ ] Amaya's precise location and the encrypted-message recipient remain unrevealed until their planned evidence windows.
 - [ ] Mystery figures remain visually and functionally distinct without premature identity confirmation.
 - [ ] Every mystery clue changes a decision, risk, or understanding; no anonymous cameo is added only for atmosphere.
+
+## Chapter 043 execution result — 2026-12-24
+- [x] Amaya's first independent, verifiable, non-location-specific consequence is executed: she refuses to confirm a duplicated seal reference, placing a transfer instruction on HOLD pending reconciliation.
+- [x] The decision has a proportionate cost: temporary suspension of her review access.
+- [x] The scene does not reveal Amaya's location, route, captor, ally, staff identities, packet destination or contents, or the recipient of her Chapter 017 encrypted message.
+- [x] No new Lunar Authority use, escape, theft or direct contact with Akira is implied.
