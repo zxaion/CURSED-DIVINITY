@@ -158,3 +158,7 @@ Working allocation:
 - Saga VII — The Last Creation: 561–700
 
 SOLARIUS remains targeted for Chapters 070–100 and TSUKUYOMI for Chapters 150–200. The detailed structural contract and adaptation rules are in `08_STORY_ARCS/700_chapter_master_series_architecture.md`. The allocation is working master architecture under delegated creative authority; the 700-chapter target itself is creator-established.
+
+
+## Amaya daily outfit — 2026-12-24
+Amaya's owner-selected default daily outfit is a cool lavender-purple knitted button-front cardigan, plain black turtleneck, black pleated skirt, black tights, and understated black shoes. Preserve her silver-lavender wavy hair, violet-purple eyes, and dark-violet star earrings. Formal, coat, and hoodie looks are separate variations. Authoritative production details: 04_CHARACTERS/amaya_daily_outfit.md. This clothing update does not change her biography or story canon.
