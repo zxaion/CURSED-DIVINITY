@@ -147,7 +147,7 @@ The 700-chapter story will be developed through seven character batches aligned 
 
 ### 12 — Kael Veyron
 - **Status:** Main-canon supporting character; Soul Covenant / Soul Rebellion arc canon.
-- **Planned debut window:** Saga III or later; exact first appearance to be aligned with the existing 700-chapter roadmap before scripting.
+- **First on-page appearance:** Chapter 039 — The Silent Observer (Saga I). This reconciled debut supersedes the older Saga III-or-later planning note; Kael's full history and Covenant remain concealed at introduction.
 - **Function:** Former Shadow Guild Night Thread operative; central character for the Forced Soul Covenant and Soul Rebellion arc.
 - **Personality/voice:** Quiet, guarded, perceptive; distrusts unverified promises; reveals emotion through small choices rather than speeches.
 - **Visual direction:** Male, working age 19; compact agile operative silhouette; dark desaturated palette with a single muted teal or oxidized-silver signature detail. Hair and eye details should not resemble Akira, Soren, or Eryndor. Practical layered travel clothing, not a generic assassin hood.
