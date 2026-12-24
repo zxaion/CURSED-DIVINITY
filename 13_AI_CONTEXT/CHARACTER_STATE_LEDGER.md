@@ -216,3 +216,43 @@
 - **Amaya Kurogane:** Eye color is violet; hair remains silver-lavender. Independent decision beats now appear in Chapters 026, 034, 041 and 043. Chapter 041's review-copy delay is not the same event as Chapter 043's transfer HOLD. Location, captor identity and route remain unknown.
 - **Soren Vale / Reina Ashford / Lucien Valcrest / Seraphine Noctis / Miko:** Existing identities, roles and visual sheets remain authoritative; no new abilities or relationship changes are created by the repair pass.
 - **Chapter 032 candidate floor:** A mundane safety-boundary mismatch is corrected before a demonstration begins. It is not sabotage or an anomaly.
+
+
+## 2026-12-25 — Phase 19 Batch 09 integration state
+
+The following are approved main-series roles and planned placements. Except for Haruto Shimizu in Chapter 062, these entries are planned future debuts, not current on-page appearances.
+
+| Character | Main-series position | Planned first appearance | Current state / boundary |
+|---|---:|---:|---|
+| Aoi Akane | 64 | Ch104 | Independent evidence/testimony analyst; no truth-detection or automatic culprit identification. |
+| Shiori Amane | 65 | Ch107 | Dimensional cartographer; cannot open gates alone; romance remains uncommitted. |
+| Shirome Akio | 66 | Ch065 | Academy strategist/intellectual rival; active uploaded sheet reconciles the former Rika Saionji slot; no precognition. |
+| Reina Kurose | 67 | Ch229 | Independent contract antagonist; voluntary-agreement loopholes, not absolute mind control; distinct from Reina Ashford. |
+| Natsuki Kisaragi | 68 | Ch074 | Close-range fighter; Counterstep is learned technique; distinct from Haruna Kisaragi, no family tie implied. |
+| Mio Tachibana | 69 | Ch125 | Wildcard antihero; visual perception only, no memory rewrite or mind control. |
+| Haruto Shimizu | 70 | Ch062 | Introduced in revised Chapter 062; observes social/group dynamics, not thoughts; distinct from Hiroki's rank rivalry. |
+| Renji Takamura | 71 | Ch321 | Independent order-first ideological rival; no faction or Astaroth allegiance assigned. |
+| Daichi Moriyama | 72 | Ch067 | Logistics/survival specialist; distinct from Maren's navigation and observation. |
+| Kaito Fujimori | 73 | Ch112 | Information/infiltration specialist; limited access and knowledge; no presumed Shadow Guild membership. |
+
+**Protected existing cast:** All Batch 01–07 identities remain in the roster and retain their established roles. No Batch 09 role may replace or erase Akira, Amaya, Lucien, Reina Ashford, Kael, Miko, Seraphine, Soren, or the academy Batch 02 functions. Veil remains creator-reserved.
+
+
+## Phase 19 — Batch 09 planned main-cast states
+
+The following are planned main-series characters. Only Haruto Shimizu is already on-page (revised Ch062); all other debut locations are roadmap placements awaiting scripts.
+
+| Character | Roster no. | First planned chapter | Role / continuity limit |
+|---|---:|---:|---|
+| Aoi Akane | 64 | 104 | Evidence and testimony analyst; no automatic truth/culprit detection. |
+| Shiori Amane | 65 | 107 | Dimensional cartographer; cannot independently open gates; relationship path uncommitted. |
+| Shirome Akio | 66 | 065 | Academy strategist/intellectual rival; uploaded sheet replaces the former Rika Saionji working slot; no precognition. |
+| Reina Kurose | 67 | 229 | Independent contract antagonist; bounded voluntary-agreement loopholes; distinct from Reina Ashford. |
+| Natsuki Kisaragi | 68 | 074 | Close-range fighter; Counterstep learned technique; no relation to Haruna assumed. |
+| Mio Tachibana | 69 | 125 | Bounded visual-perception interference; no memory rewrite or mind control. |
+| Haruto Shimizu | 70 | 062 | Introduced; peer social strategist, not mind-reader; distinct from Hiroki's rank rivalry. |
+| Renji Takamura | 71 | 321 | Independent order-first ideological rival; no faction/Astaroth tie assigned. |
+| Daichi Moriyama | 72 | 067 | Logistics and survival support; distinct from Maren's map/navigation niche. |
+| Kaito Fujimori | 73 | 112 | Limited information/infiltration specialist; not omniscient and no Shadow Guild membership assumed. |
+
+**Existing cast protection:** No prior character is removed, merged, or downgraded. Akira, Amaya, Lucien, Reina Ashford, Kael, Miko, Seraphine, Soren, all Batch 02 staff/students, and Veil retain their approved functions.
