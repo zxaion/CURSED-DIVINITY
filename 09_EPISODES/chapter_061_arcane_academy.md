@@ -7,13 +7,13 @@
 **Continuity source:** Chapter 060; Saga II roadmap; 700-Chapter Master Series Architecture; Batch 02 character register.
 
 ## Chapter intent
-Bring Akira to Arcane Academy and establish its scale, rules, and institutional priorities. Oren Halewick formally receives him under conditional sponsorship. Akira is a provisional, unclassified entrant whose assessment is pending—not a fully cleared advanced student.
+Bring Akira to Arcane Academy and establish its scale, rules, and institutional priorities. Yuto Takamine formally receives him under conditional sponsorship. Akira is a provisional, unclassified entrant whose assessment is pending—not a fully cleared advanced student.
 
 ## Canon and continuity locks
 - Chapter 060's invitation status is INVITED — ASSESSMENT PENDING. Chapter 061 converts it only into conditional provisional intake under the headmaster's sponsorship; do not grant unrestricted student privileges.
 - Akira remains unclassified and has no reliable combat ability. No SOLARIUS awakening or NULL SIGHT repeat.
 - His persistent shoulder injury and Chapter 053 sensory overload remain separate unresolved records. No diagnosis or clearance.
-- Oren Halewick is the academy headmaster: measured, politically literate, protective of institutional independence, not omniscient or secretly villainous.
+- Yuto Takamine is the academy headmaster: measured, politically literate, protective of institutional independence, not omniscient or secretly villainous.
 - Lucien and Reina are returning characters, not new introductions. Their academy status does not make them Akira's automatic mentors.
 - The academy is not uniformly corrupt. Staff priorities may differ without making every disagreement a conspiracy.
 - Amaya's investigation remains active outside the academy. Akira's intake does not grant restricted Kurogane file access.
@@ -97,13 +97,13 @@ A bell sounds once. Students and staff move toward the assembly chamber.
 The escort leads Akira to a designated provisional seating area near the side aisle.
 
 ### Panel 26
-At the front of the chamber, Headmaster Oren Halewick steps to the lectern. His darkwood authority staff rests beside him.
+At the front of the chamber, Headmaster Yuto Takamine steps to the lectern. His darkwood authority staff rests beside him.
 
 ### Panel 27
 The room quiets without a shouted command.
 
 ### Panel 28
-Oren welcomes the students and states that the Academy exists to teach disciplined understanding, not to manufacture symbols for public admiration.
+Yuto welcomes the students and states that the Academy exists to teach disciplined understanding, not to manufacture symbols for public admiration.
 
 ### Panel 29
 He explains that the Academy's independence includes the right to assess referrals on their own evidence.
@@ -115,7 +115,7 @@ His gaze passes briefly over Akira's provisional badge. “A referral is a reaso
 A few students turn toward Akira. He keeps his eyes on the headmaster.
 
 ### Panel 32
-Oren says that students are measured by conduct, learning, reliability, and the consequences of their decisions—not by a label printed on an arrival card.
+Yuto says that students are measured by conduct, learning, reliability, and the consequences of their decisions—not by a label printed on an arrival card.
 
 ### Panel 33
 He warns that access to restricted research, field assignments, and advanced training is earned through separate reviews.
@@ -169,7 +169,7 @@ Akira answers: “No. I don't have a reliable classification to put there.”
 The administrator records his answer without adding a provisional path.
 
 ### Panel 50
-Oren reviews the final intake notice from the upper gallery. He signs the conditional sponsorship, then hands the file back to the registrar.
+Yuto reviews the final intake notice from the upper gallery. He signs the conditional sponsorship, then hands the file back to the registrar.
 
 ### Panel 51
 The registrar attaches a narrow card to Akira's guide: **PROVISIONAL STUDENT — ORIENTATION ACCESS ONLY**.
@@ -178,10 +178,10 @@ The registrar attaches a narrow card to Akira's guide: **PROVISIONAL STUDENT —
 Akira steps into the main courtyard as the assembly disperses. The academy is open to him, but almost every door still has a rule attached. **END CHAPTER 061.**
 
 ## End-state and QA
-- Akira arrives at Arcane Academy and receives conditional provisional intake under Oren Halewick's sponsorship.
+- Akira arrives at Arcane Academy and receives conditional provisional intake under Yuto Takamine's sponsorship.
 - His status remains assessment pending; current access is orientation-only and limited to permitted general areas.
 - His discipline field remains blank and marked unclassified; no false path is assigned.
-- Oren establishes institutional independence and measured standards without claiming omniscient knowledge of Akira.
+- Yuto establishes institutional independence and measured standards without claiming omniscient knowledge of Akira.
 - Lucien and Reina are present as returning academy-era characters; no instant mentor/friendship dynamic.
 - No combat training, ranking test, power activation, SOLARIUS, or repeat NULL SIGHT occurs.
 - No medical clearance is granted; shoulder injury and sensory-overload records remain separate.
