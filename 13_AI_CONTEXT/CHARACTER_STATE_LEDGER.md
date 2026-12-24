@@ -115,3 +115,13 @@
 - **Unnamed team leader:** Retains all command and tactical authority. No identity assigned.
 - **Amaya Kurogane:** Remains missing/off-page; Chapter 043 transfer HOLD remains unknown to Akira and unrelated to the field event.
 - **Kael Veyron / Miko:** No state change; Kael's conditional truce and unidentified trace remain unconnected; Miko remains at supervised base/visitor area.
+
+
+## Phase 17 — Injury and field-operation continuity
+- Akira's persistent injury originates in the Chapter 011 parking-structure ambush; the minor soreness/bruising from Chapter 010 is a separate earlier condition treated by Amaya in Chapter 011.
+- Chapter 024 aggravates the same persistent shoulder/adjacent-side discomfort. No diagnosis, exact side, treatment course, or recovery date is established.
+- Chapters 014–019 and 023 preserve guarded movement; Chapter 024 explicitly worsens the existing injury. Chapters 026–051 establish no documented recovery or medical clearance.
+- Detailed evidence-limited chronology: `13_AI_CONTEXT/AKIRA_INJURY_CONTINUITY_LEDGER_010-051.md`.
+- Chapter 051: Akira's unauthorized formation call displaces Reina and contributes to Lucien losing one barrier anchor; the leader orders fallback. The exact cause of the anchor loss remains unresolved. The corridor distortion is active at the chapter end. These are live Chapter 052 entry conditions.
+- The Chapter 038 orientation window expired and is closed. It is not a standing appointment or an outstanding rescheduling task.
+- Evidence objects remain separate under `13_AI_CONTEXT/SAGA_I_EVIDENCE_SEPARATION_REGISTER_005-051.md`.
