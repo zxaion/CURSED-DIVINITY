@@ -120,19 +120,19 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | Chapter | Working title | Planned story beat |
 |---:|---|---|
 | 061 | Arcane Academy | Akira arrives under conditional provisional intake; Yuto Takamine confirms orientation-only access and leaves his classification unassigned pending assessment. |
-| 062 | The New Student | Akira begins student orientation and meets Hiroki Arisawa, a competitive ranking-board rival; no rank or formal test is assigned yet. |
+| 062 | The New Student | Akira begins orientation and meets Hiroki Arisawa, whose status-focused ranking rivalry remains central. Haruto Shimizu also debuts as a socially perceptive peer who distinguishes group behavior from verified fact; he is not a mind-reader or Hiroki's replacement. |
 | 063 | Roommates | Introduce Maren Whitlock as Akira's assigned roommate; establish cautious peer rapport and her practical navigation/observation strengths. |
 | 064 | The Ranking Test | Elowen Calder oversees a multi-part assessment; Akira completes eligible written/observation sections while physical stations remain not assessed pending medical clearance. Rank review carries into Chapter 065. |
-| 065 | Lowest Rank | Akira receives a poor result. |
+| 065 | Lowest Rank | The review gives Akira a low provisional standing based only on completed eligible components; unassessed physical stations remain NOT ASSESSED, not failed. Shirome Akio enters as an academy strategist and intellectual rival who challenges how incomplete evidence should be interpreted, not as a new power-user or mentor. |
 | 066 | The Six Disciplines | Expand the explanation of the six Eidolon paths. |
-| 067 | The Training Ground | Akira begins intensive training. |
+| 067 | The Training Ground | The academy begins differentiated training rotations. Daichi Moriyama debuts as a logistics and survival-support student who checks supply readiness, route contingencies, and equipment accountability; Akira's own physical participation remains subject to written medical clearance. Daichi does not replace Maren's navigation/observation function. |
 | 068 | Unwanted Attention | Other students begin targeting him. |
 | 069 | The Duel Invitation | Lucien challenges Akira. |
 | 070 | A Prodigy's Pride | Akira loses to Lucien. |
 | 071 | The Cost of Failure | Akira confronts his weakness and past mistakes. |
 | 072 | NULL TRACE | After correctly reading one relation, Akira briefly interrupts a narrow connection between trigger and effect. |
 | 073 | The Unstable Trace | NULL TRACE strains Akira's Eidolon control and fine motor precision; he cannot repeat it safely. |
-| 074 | The Academy Tournament | The academy tournament begins. |
+| 074 | The Academy Tournament | The tournament opens with Natsuki Kisaragi introduced as an independent close-range specialist. Her Counterstep is a learned timing-and-footwork method, not a supernatural guarantee; she does not replace Reina Ashford's established combat role or grant Akira clearance to spar. |
 | 075 | First Round | Akira wins a match through strategy. |
 | 076 | Crimson vs Unwritten | Akira fights Reina. |
 | 077 | The Broken Gauntlet | Akira's equipment is destroyed. |
@@ -172,15 +172,15 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 101 | Beyond the Academy | Akira's group receives a new mission. |
 | 102 | The Northern Expedition | They travel to an ancient region. |
 | 103 | A Village Without Shadows | They find a village whose residents have lost their shadows. |
-| 104 | The Missing Expedition | A previous hunter team has disappeared. |
+| 104 | The Missing Expedition | The missing expedition's contradictory witness summaries bring in Aoi Akane, an independent evidence and testimony analyst. She identifies where accounts diverge and protects witness context; she cannot automatically identify a culprit or solve the mystery. |
 | 105 | The Ancient Map | A map to a lost kingdom is discovered. |
 | 106 | Into the Forbidden Forest | The group enters a forbidden forest. |
-| 107 | The Guardian Beast | They encounter an ancient guardian. |
+| 107 | The Guardian Beast | Shiori Amane joins the route survey as a dimensional cartographer. She maps threshold geometry and irregularities before the guardian encounter but cannot open gates by herself; any relationship with Akira remains uncommitted. |
 | 108 | A Test of Strength | Akira is defeated despite possessing SOLARIUS. |
 | 109 | The Solar Armor | Akira begins understanding SOLARIUS's advanced form. |
 | 110 | The White-Gold Flame | Solar Armor manifests imperfectly for the first time. |
 | 111 | The Price of Ascension | Solar Armor's energy consumption strains Akira. |
-| 112 | A Different Kind of Enemy | An enemy resistant to solar energy appears. |
+| 112 | A Different Kind of Enemy | Kaito Fujimori appears as a guarded information specialist with limited infiltration access. He offers a partial lead about the resistant enemy's route, but his source and motives require corroboration; he is not omniscient or presumed to belong to the Shadow Guild. |
 | 113 | The Silent Ruins | The group discovers ancient ruins. |
 | 114 | The Forgotten Language | Miko recognizes an ancient script. |
 | 115 | The Seven Thrones | They discover symbols of the Seven Divine Origins. |
@@ -193,7 +193,7 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 122 | The Unwritten Record | NULL GENESIS appears in the archive. |
 | 123 | Before Humanity | The records suggest the anomaly predates human history. |
 | 124 | The False History | The accepted history of the Divine Origins is shown to be incomplete. |
-| 125 | The Shadow Beneath | Zorielle begins observing Akira's group. |
+| 125 | The Shadow Beneath | As Zorielle begins observing the group, Mio Tachibana enters as a wildcard antihero using bounded Borrowed Perspective to distort visual perception temporarily. The effect does not rewrite memory, control minds, or establish a reliable false reality; the group must cross-check what it sees. |
 | 126 | The Broken Seal | An ancient seal begins to fail. |
 | 127 | The Abyssal Echo | Abyssal energy emerges within the kingdom. |
 | 128 | The Forgotten Guardian | The guardian reveals how the kingdom fell. |
