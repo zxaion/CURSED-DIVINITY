@@ -61,6 +61,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** Low barrier resonance
 - **Image prompt:** Tight close-up of the same composed black-clad Envoy from Chapter 015, calm unreadable expression, dim apartment lobby, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Tight continuation close-up on the Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** The Envoy's face remains composed after saying “Lunar Heir.” The lobby is quiet around him. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (Low barrier resonance). Image-generation focus: Tight close-up of the same composed black-clad Envoy from Chapter 015, calm unreadable expression, dim apartment lobby, painterly anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 02
 - **Camera:** Close-up Amaya.
@@ -68,6 +76,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “You don't get to name me.”
 - **SFX:** —
 - **Image prompt:** Amaya Kurogane close-up, silver-lavender hair, violet eyes, star earrings, exhausted but defiant expression, premium anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya's eyes remain fixed on him. Her fatigue is visible beneath the recognition. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya Kurogane close-up, silver-lavender hair, violet eyes, star earrings, exhausted but defiant expression, premium anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 03
 - **Camera:** Medium two-shot.
@@ -75,6 +91,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “Lunar what?”
 - **SFX:** —
 - **Image prompt:** Akira and Amaya in tense lobby standoff, Akira confused and alert, Amaya visibly drained, vertical manhwa composition.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium two-shot.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** Akira looks between Amaya and the Envoy, trying to understand the title. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira and Amaya in tense lobby standoff, Akira confused and alert, Amaya visibly drained, vertical manhwa composition.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 04
 - **Camera:** Medium close-up Envoy.
@@ -82,6 +106,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “A title does not require your permission to exist.”
 - **SFX:** —
 - **Image prompt:** Calm black-clad Envoy speaking formally, restrained face, dark lobby background, cinematic painterly manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy does not answer Akira immediately. His attention remains on Amaya. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Calm black-clad Envoy speaking formally, restrained face, dark lobby background, cinematic painterly manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 05
 - **Camera:** Close-up Akira.
@@ -89,6 +121,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “It does if you're using it to decide what happens to her.”
 - **SFX:** —
 - **Image prompt:** Akira Kurogane close-up, deep black eyes, layered black hair, controlled anger, premium anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira's expression hardens. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira Kurogane close-up, deep black eyes, layered black hair, controlled anger, premium anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 06
 - **Camera:** Over-the-shoulder from behind Amaya.
@@ -96,6 +136,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “Then let us be precise.”
 - **SFX:** —
 - **Image prompt:** Over-shoulder Amaya facing the Envoy in dark formal clothing, measured standoff, apartment lobby, vertical composition.
+- **Visual execution detail:**
+  - **Framing and camera:** Over-the-shoulder from behind Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** The Envoy inclines his head slightly, as if acknowledging a point without conceding it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Over-shoulder Amaya facing the Envoy in dark formal clothing, measured standoff, apartment lobby, vertical composition.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 07
 - **Camera:** Close-up Envoy.
@@ -103,6 +151,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “Tsukuyomi.”
 - **SFX:** —
 - **Image prompt:** Close-up black-clad Envoy speaking one ancient name with quiet certainty, no supernatural effects, restrained cinematic manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** His gaze settles on Amaya. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Close-up black-clad Envoy speaking one ancient name with quiet certainty, no supernatural effects, restrained cinematic manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 08
 - **Camera:** Extreme close-up Amaya's eyes.
@@ -110,6 +166,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** THM
 - **Image prompt:** Extreme close-up Amaya's violet eyes showing unmistakable recognition and alarm, detailed anime manhwa eye rendering.
+- **Visual execution detail:**
+  - **Framing and camera:** Extreme close-up Amaya's eyes.. Use a tightly controlled crop; keep the focal feature readable and avoid accidental extra facial or background detail.
+  - **Composition and blocking:** Her pupils tighten. Recognition arrives before she can hide it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (THM). Image-generation focus: Extreme close-up Amaya's violet eyes showing unmistakable recognition and alarm, detailed anime manhwa eye rendering.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 09
 - **Camera:** Close-up Akira.
@@ -117,6 +181,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “You know that name.”
 - **SFX:** —
 - **Image prompt:** Akira close-up observing Amaya's reaction, analytical expression, deep black eyes, painterly manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira notices her reaction immediately. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira close-up observing Amaya's reaction, analytical expression, deep black eyes, painterly manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 10
 - **Camera:** Close-up Amaya.
@@ -124,6 +196,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “Don't say it again.”
 - **SFX:** —
 - **Image prompt:** Amaya looking aside, jaw set, fatigue and recognition held in check, silver-lavender hair, manhwa close-up.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya turns her face slightly away from the Envoy. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya looking aside, jaw set, fatigue and recognition held in check, silver-lavender hair, manhwa close-up.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 11
 - **Camera:** Medium shot Envoy.
@@ -131,6 +211,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “It identifies the line from which you descend.”
 - **SFX:** —
 - **Image prompt:** Envoy explaining calmly in apartment lobby, plain black formal clothing, neutral posture, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** He remains still, neither apologizing nor escalating. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy explaining calmly in apartment lobby, plain black formal clothing, neutral posture, cinematic anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 12
 - **Camera:** Tight two-shot of Akira and Amaya.
@@ -138,6 +226,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “Descend from who?”
 - **SFX:** —
 - **Image prompt:** Tight sibling two-shot, Akira seeking an answer, Amaya avoiding his gaze, subdued lobby lighting.
+- **Visual execution detail:**
+  - **Framing and camera:** Tight two-shot of Akira and Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira looks at his sister. She does not meet his eyes. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Tight sibling two-shot, Akira seeking an answer, Amaya avoiding his gaze, subdued lobby lighting.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 13
 - **Camera:** Close-up Amaya.
@@ -145,6 +241,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “Not here.”
 - **SFX:** —
 - **Image prompt:** Amaya meeting Akira's eyes with a guarded, protective expression, exhausted posture, painterly manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya finally looks at Akira, but her expression closes before she can speak. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya meeting Akira's eyes with a guarded, protective expression, exhausted posture, painterly manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 14
 - **Camera:** Medium shot Envoy.
@@ -152,6 +256,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “You were not told because the knowledge was withheld.”
 - **SFX:** Shoe tap
 - **Image prompt:** Black-clad Envoy shifting position slightly in lobby, calm measured movement, no threat gesture, cinematic manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy takes a small step to one side, keeping both siblings in view. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Shoe tap). Image-generation focus: Black-clad Envoy shifting position slightly in lobby, calm measured movement, no threat gesture, cinematic manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 15
 - **Camera:** Close-up Akira.
@@ -159,6 +271,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “By whom?”
 - **SFX:** —
 - **Image prompt:** Akira close-up, questioning anger, deep black eyes, injured side guarded, anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira's eyes narrow at the implication. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira close-up, questioning anger, deep black eyes, injured side guarded, anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 16
 - **Camera:** Medium close-up Envoy.
@@ -166,6 +286,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “Your family was not the first to keep a dangerous inheritance quiet.”
 - **SFX:** —
 - **Image prompt:** Envoy speaking with restrained certainty, dark suit, softly shadowed lobby, painterly manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy gives no direct answer. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy speaking with restrained certainty, dark suit, softly shadowed lobby, painterly manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 17
 - **Camera:** Close-up Amaya's hand.
@@ -173,6 +301,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** Fabric creak
 - **Image prompt:** Close-up natural hand gripping bag strap, slight fatigue tremor, accurate fingers, muted cinematic lighting.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya's hand.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Her fingers press against the strap of her bag. She steadies a small tremor. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (Fabric creak). Image-generation focus: Close-up natural hand gripping bag strap, slight fatigue tremor, accurate fingers, muted cinematic lighting.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 18
 - **Camera:** Medium shot Envoy's hands.
@@ -180,6 +316,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “This is the reference used to identify the line.”
 - **SFX:** Soft leather movement
 - **Image prompt:** Close-up black-sleeved hand removing a small dark metal-and-leather record from inner coat pocket, accurate hand anatomy, no visible readable text.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium shot Envoy's hands.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy opens a narrow inner pocket and removes a small, dark carried record. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Soft leather movement). Image-generation focus: Close-up black-sleeved hand removing a small dark metal-and-leather record from inner coat pocket, accurate hand anatomy, no visible readable text.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 19
 - **Camera:** Insert shot of the carried record.
@@ -187,6 +331,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Stylized close-up of a small ancient-looking dark record plate, pale moon above unfamiliar old stone landscape, restrained etched illustration, no text, anime manhwa prop design.
+- **Visual execution detail:**
+  - **Framing and camera:** Insert shot of the carried record.. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
+  - **Composition and blocking:** A small plate bears a pale moon above an unfamiliar ancient landscape: distant stepped stone structures and a still plain. No labels or readable writing. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Stylized close-up of a small ancient-looking dark record plate, pale moon above unfamiliar old stone landscape, restrained etched illustration, no text, anime manhwa prop design.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 20
 - **Camera:** Akira's point of view.
@@ -194,6 +346,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “That's supposed to prove something?”
 - **SFX:** —
 - **Image prompt:** Point-of-view of small physical record held by black-clad man, pale moon and ancient landscape etched on surface, dim lobby background.
+- **Visual execution detail:**
+  - **Framing and camera:** Akira's point of view.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** The record is visible only briefly between the Envoy's fingers. It is clearly a physical object. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Point-of-view of small physical record held by black-clad man, pale moon and ancient landscape etched on surface, dim lobby background.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 21
 - **Camera:** Close-up Amaya.
@@ -201,6 +361,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “A picture doesn't make me belong to you.”
 - **SFX:** —
 - **Image prompt:** Amaya refusing to look at a small carried record, firm violet eyes, silver-lavender hair, premium anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya looks at the record, then deliberately looks away. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya refusing to look at a small carried record, firm violet eyes, silver-lavender hair, premium anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 22
 - **Camera:** Medium close-up Envoy.
@@ -208,6 +376,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “I did not say that it did.”
 - **SFX:** Click
 - **Image prompt:** Envoy closing a small dark record and returning it to his inner coat pocket, controlled hand movement, no insignia.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** He closes the record and returns it to his coat. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Click). Image-generation focus: Envoy closing a small dark record and returning it to his inner coat pocket, controlled hand movement, no insignia.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 23
 - **Camera:** Close-up Amaya.
@@ -215,6 +391,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “I'm not a chosen one. I'm not a vessel. I'm Amaya.”
 - **SFX:** —
 - **Image prompt:** Amaya speaking with firm self-possession, exhausted but resolute, violet eyes, silver-lavender hair, cinematic manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya's shoulders square despite her exhaustion. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya speaking with firm self-possession, exhausted but resolute, violet eyes, silver-lavender hair, cinematic manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 24
 - **Camera:** Medium shot Envoy.
@@ -222,6 +406,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “You may reject the description. The descent remains.”
 - **SFX:** —
 - **Image prompt:** Composed black-clad Envoy listening and replying evenly, restrained apartment lobby scene.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy listens without interrupting. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Composed black-clad Envoy listening and replying evenly, restrained apartment lobby scene.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 25
 - **Camera:** Close-up Akira.
@@ -229,6 +421,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “A bloodline isn't a contract.”
 - **SFX:** Soft shoe scrape
 - **Image prompt:** Akira shifting protectively beside Amaya, guarded injury, serious expression, accurate body mechanics, anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira steps a fraction closer to Amaya, careful with his injured side. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Soft shoe scrape). Image-generation focus: Akira shifting protectively beside Amaya, guarded injury, serious expression, accurate body mechanics, anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 26
 - **Camera:** Medium close-up Envoy.
@@ -236,6 +436,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “Bloodlines carry obligations whether their descendants accept them or not.”
 - **SFX:** —
 - **Image prompt:** Envoy delivering a cold institutional belief in a calm voice, black formal clothing, cinematic manhwa portrait.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy's expression remains courteous. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy delivering a cold institutional belief in a calm voice, black formal clothing, cinematic manhwa portrait.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 27
 - **Camera:** Close-up Amaya.
@@ -243,6 +451,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “That is what people say when they want ownership.”
 - **SFX:** —
 - **Image prompt:** Amaya confronting Envoy with controlled anger, violet eyes, fatigue visible, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya looks directly at him. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya confronting Envoy with controlled anger, violet eyes, fatigue visible, painterly anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 28
 - **Camera:** Close-up Envoy.
@@ -250,6 +466,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “You are free to interpret it that way.”
 - **SFX:** —
 - **Image prompt:** Envoy's unreadable close-up, slight pause, calm formal expression, restrained lighting.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** A small pause. He does not deny the coercion. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy's unreadable close-up, slight pause, calm formal expression, restrained lighting.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 29
 - **Camera:** Medium two-shot siblings.
@@ -257,6 +481,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “Why didn't you tell me any of this?”
 - **SFX:** —
 - **Image prompt:** Akira quietly questioning Amaya, intimate sibling two-shot amid threatening lobby, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium two-shot siblings.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** Akira turns toward Amaya, lowering his voice. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira quietly questioning Amaya, intimate sibling two-shot amid threatening lobby, cinematic anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 30
 - **Camera:** Close-up Amaya.
@@ -264,6 +496,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Amaya struggling to answer Akira, eyes lowered, exhausted expression, subtle emotional acting, manhwa close-up.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya opens her mouth, then stops. Her eyes drop. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Amaya struggling to answer Akira, eyes lowered, exhausted expression, subtle emotional acting, manhwa close-up.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 31
 - **Camera:** Tight close-up Akira.
@@ -271,6 +511,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “You knew there was something.”
 - **SFX:** —
 - **Image prompt:** Akira close-up with hurt beneath controlled anger, deep black eyes, restrained expression, painterly manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Tight close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira waits. His anger is mixed with hurt. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira close-up with hurt beneath controlled anger, deep black eyes, restrained expression, painterly manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 32
 - **Camera:** Close-up Amaya.
@@ -278,6 +526,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “I knew enough to be afraid.”
 - **SFX:** —
 - **Image prompt:** Amaya answering with quiet honesty, violet eyes, visible fatigue, intimate cinematic close-up.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** She meets his gaze again but does not offer an explanation. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya answering with quiet honesty, violet eyes, visible fatigue, intimate cinematic close-up.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 33
 - **Camera:** Medium shot Envoy.
@@ -285,6 +541,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “The family silence did not change what was inherited.”
 - **SFX:** —
 - **Image prompt:** Envoy observing siblings in silence, black formal clothes, distant lobby framing, restrained ominous mood.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy watches the exchange, allowing the silence to stretch. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy observing siblings in silence, black formal clothes, distant lobby framing, restrained ominous mood.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 34
 - **Camera:** Insert shot outside the glass entrance.
@@ -292,6 +556,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** VMMMM—
 - **Image prompt:** Subtle translucent barrier outside apartment entrance developing a long ripple from an unseen external pressure, night street, cinematic manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Insert shot outside the glass entrance.. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
+  - **Composition and blocking:** The street barrier ripples. A thin distortion travels across its surface from beyond the visible street. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (VMMMM—). Image-generation focus: Subtle translucent barrier outside apartment entrance developing a long ripple from an unseen external pressure, night street, cinematic manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 35
 - **Camera:** Close-up Akira.
@@ -299,6 +571,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “What was that?”
 - **SFX:** Low tremor
 - **Image prompt:** Akira turning sharply toward glass entrance, alert deep black eyes, injured posture, dim lobby.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira turns toward the entrance as the vibration reaches the lobby floor. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Low tremor). Image-generation focus: Akira turning sharply toward glass entrance, alert deep black eyes, injured posture, dim lobby.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 36
 - **Camera:** Close-up Amaya.
@@ -306,6 +586,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “Something is pressing against it.”
 - **SFX:** —
 - **Image prompt:** Amaya sensing the barrier's instability, exhausted face, violet eyes focused toward entrance, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya feels the change and looks toward the barrier. Her expression shifts from anger to concern. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya sensing the barrier's instability, exhausted face, violet eyes focused toward entrance, painterly anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 37
 - **Camera:** Wide exterior view through glass.
@@ -313,6 +601,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** KRRR…
 - **Image prompt:** Empty night street behind translucent barrier, two irregular ripples crossing its surface, no visible source, vertical cinematic manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Wide exterior view through glass.. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
+  - **Composition and blocking:** A second ripple crosses the barrier at a different angle. The street beyond remains empty to the eye. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (KRRR…). Image-generation focus: Empty night street behind translucent barrier, two irregular ripples crossing its surface, no visible source, vertical cinematic manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 38
 - **Camera:** Close-up on the Envoy's hand.
@@ -320,6 +616,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Close-up of Envoy's relaxed hand beside black coat, slight pause, accurate anatomy, subtle tension.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up on the Envoy's hand.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** He pauses with one hand near his coat, not reaching for a weapon. His fingers remain still. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Close-up of Envoy's relaxed hand beside black coat, slight pause, accurate anatomy, subtle tension.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 39
 - **Camera:** Medium close-up Envoy.
@@ -327,6 +631,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “That is inconvenient.”
 - **SFX:** —
 - **Image prompt:** Composed black-clad Envoy looking toward destabilizing barrier, restrained concern, no supernatural effects.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** For the first time, his attention shifts fully toward the barrier. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Composed black-clad Envoy looking toward destabilizing barrier, restrained concern, no supernatural effects.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 40
 - **Camera:** Wide shot of lobby.
@@ -334,6 +646,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** TZZK—
 - **Image prompt:** Apartment lobby facing glass entrance, barrier outside briefly forming a thin irregular gap and bending streetlight, no portal or figure, cinematic manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Wide shot of lobby.. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
+  - **Composition and blocking:** The barrier briefly develops a hairline gap. Cold streetlight bends through it, then the distortion closes unevenly. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (TZZK—). Image-generation focus: Apartment lobby facing glass entrance, barrier outside briefly forming a thin irregular gap and bending streetlight, no portal or figure, cinematic manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 41
 - **Camera:** Close-up Amaya.
@@ -341,6 +661,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira (off-panel): “Can you hold it?”
 - **SFX:** —
 - **Image prompt:** Exhausted Amaya bracing one hand against lobby wall, careful natural anatomy, silver-lavender hair, painterly manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya steadies herself against the wall, conserving what little strength remains. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Exhausted Amaya bracing one hand against lobby wall, careful natural anatomy, silver-lavender hair, painterly manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 42
 - **Camera:** Medium close-up Amaya.
@@ -348,6 +676,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “Not like this.”
 - **SFX:** —
 - **Image prompt:** Amaya giving a small exhausted head shake, violet eyes, restrained expression, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium close-up Amaya.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** She shakes her head once. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya giving a small exhausted head shake, violet eyes, restrained expression, cinematic anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 43
 - **Camera:** Medium shot Envoy and siblings.
@@ -355,6 +691,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “This conversation has reached its limit.”
 - **SFX:** Barrier hum fluctuates
 - **Image prompt:** Three-character lobby composition, Envoy facing Akira and Amaya, unstable barrier visible behind glass, painterly manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium shot Envoy and siblings.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** The Envoy turns back toward them. He keeps his voice even. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Barrier hum fluctuates). Image-generation focus: Three-character lobby composition, Envoy facing Akira and Amaya, unstable barrier visible behind glass, painterly manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 44
 - **Camera:** Close-up Akira.
@@ -362,6 +706,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “You still haven't answered who sent you.”
 - **SFX:** —
 - **Image prompt:** Akira defiant close-up, injured side guarded, deep black eyes, dim emergency-lit lobby.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira holds his ground despite his injury. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira defiant close-up, injured side guarded, deep black eyes, dim emergency-lit lobby.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 45
 - **Camera:** Close-up Envoy.
@@ -369,6 +721,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “The order did not originate with me.”
 - **SFX:** —
 - **Image prompt:** Calm Envoy close-up, formal neutral expression, black clothing, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** The Envoy studies Akira for a moment, then answers without embellishment. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Calm Envoy close-up, formal neutral expression, black clothing, cinematic anime manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 46
 - **Camera:** Medium shot.
@@ -376,6 +736,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Amaya: “Then whose order is it?”
 - **SFX:** —
 - **Image prompt:** Amaya positioning protectively before Akira despite exhaustion, black-clad Envoy facing them, accurate anatomy, manhwa.
+- **Visual execution detail:**
+  - **Framing and camera:** Medium shot.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Composition and blocking:** Amaya moves a fraction in front of Akira, though she is too exhausted to raise another defense. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya positioning protectively before Akira despite exhaustion, black-clad Envoy facing them, accurate anatomy, manhwa.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 47
 - **Camera:** Close-up Envoy.
@@ -383,6 +751,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Envoy: “It comes from the Fallen Seraph.”
 - **SFX:** Low barrier resonance
 - **Image prompt:** Extreme restrained close-up of Envoy speaking a formal title, calm face, deep lobby shadows, no insignia.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** The Envoy lowers his chin slightly. His words carry formal weight. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Low barrier resonance). Image-generation focus: Extreme restrained close-up of Envoy speaking a formal title, calm face, deep lobby shadows, no insignia.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 48
 - **Camera:** Close-up Akira.
@@ -390,6 +766,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** Akira: “The Fallen Seraph?”
 - **SFX:** —
 - **Image prompt:** Akira confused and wary, close-up deep black eyes, cinematic manhwa lighting.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Akira registers the title but has no context for it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira confused and wary, close-up deep black eyes, cinematic manhwa lighting.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 49
 - **Camera:** Close-up Amaya.
@@ -397,6 +781,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Amaya's violet eyes widening in recognition, exhausted silver-lavender-haired face, restrained ominous emotion, manhwa close-up.
+- **Visual execution detail:**
+  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Composition and blocking:** Amaya's face changes at the title. She recognizes its significance but does not speak. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
+  - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
+  - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
+  - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
+  - **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Amaya's violet eyes widening in recognition, exhausted silver-lavender-haired face, restrained ominous emotion, manhwa close-up.
+  - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 50
 - **Camera:** Extreme close-up Envoy, then narrow focus on Akira and Amaya in the background.
@@ -441,456 +833,6 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 ## 7. PANEL-BY-PANEL VISUAL EXECUTION
 
 **Execution standard:** Japanese-anime character design within premium painterly Korean manhwa panel composition. Generate clean lineart first, then a full-color pass matching the lineart composition exactly. Lettering is applied separately. The source panel's camera, action, dialogue, and SFX remain authoritative; the notes below clarify production staging rather than changing the story.
-
-#### PANEL 01 — VISUAL EXECUTION
-- **Framing and camera:** Tight continuation close-up on the Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** The Envoy's face remains composed after saying “Lunar Heir.” The lobby is quiet around him. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (Low barrier resonance). Image-generation focus: Tight close-up of the same composed black-clad Envoy from Chapter 015, calm unreadable expression, dim apartment lobby, painterly anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 02 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya's eyes remain fixed on him. Her fatigue is visible beneath the recognition. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya Kurogane close-up, silver-lavender hair, violet eyes, star earrings, exhausted but defiant expression, premium anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 03 — VISUAL EXECUTION
-- **Framing and camera:** Medium two-shot.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** Akira looks between Amaya and the Envoy, trying to understand the title. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira and Amaya in tense lobby standoff, Akira confused and alert, Amaya visibly drained, vertical manhwa composition.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 04 — VISUAL EXECUTION
-- **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy does not answer Akira immediately. His attention remains on Amaya. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Calm black-clad Envoy speaking formally, restrained face, dark lobby background, cinematic painterly manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 05 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira's expression hardens. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira Kurogane close-up, deep black eyes, layered black hair, controlled anger, premium anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 06 — VISUAL EXECUTION
-- **Framing and camera:** Over-the-shoulder from behind Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** The Envoy inclines his head slightly, as if acknowledging a point without conceding it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Over-shoulder Amaya facing the Envoy in dark formal clothing, measured standoff, apartment lobby, vertical composition.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 07 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** His gaze settles on Amaya. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Close-up black-clad Envoy speaking one ancient name with quiet certainty, no supernatural effects, restrained cinematic manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 08 — VISUAL EXECUTION
-- **Framing and camera:** Extreme close-up Amaya's eyes.. Use a tightly controlled crop; keep the focal feature readable and avoid accidental extra facial or background detail.
-- **Composition and blocking:** Her pupils tighten. Recognition arrives before she can hide it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (THM). Image-generation focus: Extreme close-up Amaya's violet eyes showing unmistakable recognition and alarm, detailed anime manhwa eye rendering.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 09 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira notices her reaction immediately. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira close-up observing Amaya's reaction, analytical expression, deep black eyes, painterly manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 10 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya turns her face slightly away from the Envoy. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya looking aside, jaw set, fatigue and recognition held in check, silver-lavender hair, manhwa close-up.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 11 — VISUAL EXECUTION
-- **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** He remains still, neither apologizing nor escalating. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy explaining calmly in apartment lobby, plain black formal clothing, neutral posture, cinematic anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 12 — VISUAL EXECUTION
-- **Framing and camera:** Tight two-shot of Akira and Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira looks at his sister. She does not meet his eyes. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Tight sibling two-shot, Akira seeking an answer, Amaya avoiding his gaze, subdued lobby lighting.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 13 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya finally looks at Akira, but her expression closes before she can speak. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya meeting Akira's eyes with a guarded, protective expression, exhausted posture, painterly manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 14 — VISUAL EXECUTION
-- **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy takes a small step to one side, keeping both siblings in view. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Shoe tap). Image-generation focus: Black-clad Envoy shifting position slightly in lobby, calm measured movement, no threat gesture, cinematic manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 15 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira's eyes narrow at the implication. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira close-up, questioning anger, deep black eyes, injured side guarded, anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 16 — VISUAL EXECUTION
-- **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy gives no direct answer. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy speaking with restrained certainty, dark suit, softly shadowed lobby, painterly manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 17 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya's hand.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Her fingers press against the strap of her bag. She steadies a small tremor. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (Fabric creak). Image-generation focus: Close-up natural hand gripping bag strap, slight fatigue tremor, accurate fingers, muted cinematic lighting.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 18 — VISUAL EXECUTION
-- **Framing and camera:** Medium shot Envoy's hands.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy opens a narrow inner pocket and removes a small, dark carried record. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Soft leather movement). Image-generation focus: Close-up black-sleeved hand removing a small dark metal-and-leather record from inner coat pocket, accurate hand anatomy, no visible readable text.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 19 — VISUAL EXECUTION
-- **Framing and camera:** Insert shot of the carried record.. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
-- **Composition and blocking:** A small plate bears a pale moon above an unfamiliar ancient landscape: distant stepped stone structures and a still plain. No labels or readable writing. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Stylized close-up of a small ancient-looking dark record plate, pale moon above unfamiliar old stone landscape, restrained etched illustration, no text, anime manhwa prop design.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 20 — VISUAL EXECUTION
-- **Framing and camera:** Akira's point of view.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** The record is visible only briefly between the Envoy's fingers. It is clearly a physical object. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Point-of-view of small physical record held by black-clad man, pale moon and ancient landscape etched on surface, dim lobby background.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 21 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya looks at the record, then deliberately looks away. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya refusing to look at a small carried record, firm violet eyes, silver-lavender hair, premium anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 22 — VISUAL EXECUTION
-- **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** He closes the record and returns it to his coat. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Click). Image-generation focus: Envoy closing a small dark record and returning it to his inner coat pocket, controlled hand movement, no insignia.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 23 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya's shoulders square despite her exhaustion. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya speaking with firm self-possession, exhausted but resolute, violet eyes, silver-lavender hair, cinematic manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 24 — VISUAL EXECUTION
-- **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy listens without interrupting. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Composed black-clad Envoy listening and replying evenly, restrained apartment lobby scene.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 25 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira steps a fraction closer to Amaya, careful with his injured side. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Soft shoe scrape). Image-generation focus: Akira shifting protectively beside Amaya, guarded injury, serious expression, accurate body mechanics, anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 26 — VISUAL EXECUTION
-- **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy's expression remains courteous. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy delivering a cold institutional belief in a calm voice, black formal clothing, cinematic manhwa portrait.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 27 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya looks directly at him. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya confronting Envoy with controlled anger, violet eyes, fatigue visible, painterly anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 28 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** A small pause. He does not deny the coercion. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy's unreadable close-up, slight pause, calm formal expression, restrained lighting.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 29 — VISUAL EXECUTION
-- **Framing and camera:** Medium two-shot siblings.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** Akira turns toward Amaya, lowering his voice. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira quietly questioning Amaya, intimate sibling two-shot amid threatening lobby, cinematic anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 30 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya opens her mouth, then stops. Her eyes drop. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Amaya struggling to answer Akira, eyes lowered, exhausted expression, subtle emotional acting, manhwa close-up.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 31 — VISUAL EXECUTION
-- **Framing and camera:** Tight close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira waits. His anger is mixed with hurt. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira close-up with hurt beneath controlled anger, deep black eyes, restrained expression, painterly manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 32 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** She meets his gaze again but does not offer an explanation. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya answering with quiet honesty, violet eyes, visible fatigue, intimate cinematic close-up.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 33 — VISUAL EXECUTION
-- **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy watches the exchange, allowing the silence to stretch. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Envoy observing siblings in silence, black formal clothes, distant lobby framing, restrained ominous mood.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 34 — VISUAL EXECUTION
-- **Framing and camera:** Insert shot outside the glass entrance.. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
-- **Composition and blocking:** The street barrier ripples. A thin distortion travels across its surface from beyond the visible street. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (VMMMM—). Image-generation focus: Subtle translucent barrier outside apartment entrance developing a long ripple from an unseen external pressure, night street, cinematic manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 35 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira turns toward the entrance as the vibration reaches the lobby floor. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Low tremor). Image-generation focus: Akira turning sharply toward glass entrance, alert deep black eyes, injured posture, dim lobby.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 36 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya feels the change and looks toward the barrier. Her expression shifts from anger to concern. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya sensing the barrier's instability, exhausted face, violet eyes focused toward entrance, painterly anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 37 — VISUAL EXECUTION
-- **Framing and camera:** Wide exterior view through glass.. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
-- **Composition and blocking:** A second ripple crosses the barrier at a different angle. The street beyond remains empty to the eye. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (KRRR…). Image-generation focus: Empty night street behind translucent barrier, two irregular ripples crossing its surface, no visible source, vertical cinematic manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 38 — VISUAL EXECUTION
-- **Framing and camera:** Close-up on the Envoy's hand.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** He pauses with one hand near his coat, not reaching for a weapon. His fingers remain still. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep the carried record small, physical, and in the Envoy's possession; render hands with five distinct fingers, correct thumb placement, and believable grip. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Close-up of Envoy's relaxed hand beside black coat, slight pause, accurate anatomy, subtle tension.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 39 — VISUAL EXECUTION
-- **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** For the first time, his attention shifts fully toward the barrier. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Composed black-clad Envoy looking toward destabilizing barrier, restrained concern, no supernatural effects.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 40 — VISUAL EXECUTION
-- **Framing and camera:** Wide shot of lobby.. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
-- **Composition and blocking:** The barrier briefly develops a hairline gap. Cold streetlight bends through it, then the distortion closes unevenly. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (TZZK—). Image-generation focus: Apartment lobby facing glass entrance, barrier outside briefly forming a thin irregular gap and bending streetlight, no portal or figure, cinematic manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 41 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya steadies herself against the wall, conserving what little strength remains. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Exhausted Amaya bracing one hand against lobby wall, careful natural anatomy, silver-lavender hair, painterly manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 42 — VISUAL EXECUTION
-- **Framing and camera:** Medium close-up Amaya.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** She shakes her head once. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya giving a small exhausted head shake, violet eyes, restrained expression, cinematic anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 43 — VISUAL EXECUTION
-- **Framing and camera:** Medium shot Envoy and siblings.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** The Envoy turns back toward them. He keeps his voice even. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Barrier hum fluctuates). Image-generation focus: Three-character lobby composition, Envoy facing Akira and Amaya, unstable barrier visible behind glass, painterly manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 44 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira holds his ground despite his injury. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira defiant close-up, injured side guarded, deep black eyes, dim emergency-lit lobby.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 45 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** The Envoy studies Akira for a moment, then answers without embellishment. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Calm Envoy close-up, formal neutral expression, black clothing, cinematic anime manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 46 — VISUAL EXECUTION
-- **Framing and camera:** Medium shot.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
-- **Composition and blocking:** Amaya moves a fraction in front of Akira, though she is too exhausted to raise another defense. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Amaya positioning protectively before Akira despite exhaustion, black-clad Envoy facing them, accurate anatomy, manhwa.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 47 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** The Envoy lowers his chin slightly. His words carry formal weight. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (Low barrier resonance). Image-generation focus: Extreme restrained close-up of Envoy speaking a formal title, calm face, deep lobby shadows, no insignia.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 48 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Akira registers the title but has no context for it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira confused and wary, close-up deep black eyes, cinematic manhwa lighting.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 49 — VISUAL EXECUTION
-- **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
-- **Composition and blocking:** Amaya's face changes at the title. She recognizes its significance but does not speak. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
-- **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Reserve a clean quiet area only if needed for the SFX; do not add dialogue or readable environmental text. Preserve SFX exactly as written (—). Image-generation focus: Amaya's violet eyes widening in recognition, exhausted silver-lavender-haired face, restrained ominous emotion, manhwa close-up.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
-
-#### PANEL 50 — VISUAL EXECUTION
-- **Framing and camera:** Extreme close-up Envoy, then narrow focus on Akira and Amaya in the background.. Use a tightly controlled crop; keep the focal feature readable and avoid accidental extra facial or background detail.
-- **Composition and blocking:** The Envoy states the name plainly. The barrier behind the siblings shudders again. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
-- **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
-- **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
-- **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-- **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (KRRR—THM). Image-generation focus: Extreme close-up composed black-clad Envoy speaking the name Astaroth, Akira and Amaya blurred behind him, barrier distortion trembling through glass, dramatic painterly anime manhwa, no text overlay.
-- **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ## 8. CHAPTER-WIDE GENERATION AND ACCEPTANCE CONTROLS
 
