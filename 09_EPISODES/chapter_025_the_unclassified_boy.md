@@ -144,8 +144,8 @@ Respect Akira's injury in every pose. Check five-finger hands, shoulder mechanic
 - **Visual:** Akira sits carefully, keeping his injured side protected.
 - **Dialogue:** Akira: “Non-invasive is doing a lot of work in that sentence.”
 - **SFX:** Chair creak.
-- **Image prompt:** Akira carefully sitting in assessment chair, guarded posture, solid-black hoodie and black cargo joggers, premium manhwa.
-- **Visual execution:** Accurate seated mechanics; no abrupt movement or strain on the injured side.
+- **Image prompt:** Akira carefully sitting in assessment chair, restrained posture, solid-black hoodie and black cargo joggers, premium manhwa.
+- **Visual execution:** Accurate seated mechanics; no abrupt movement or strain on the natural restrained posture.
 
 ### PANEL 11
 - **Camera:** Over-shoulder from the technician's side.
