@@ -275,3 +275,14 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Miko:** Offers incomplete structural familiarity in Ch059, not a translation or authoritative origin.
 - **Batch 09:** No new member is inserted into Saga I. Haruto Shimizu is introduced in Ch062; Shirome Akio and Daichi Moriyama remain planned for Ch065 and Ch067; Natsuki Kisaragi remains planned for Ch074.
 - **Veil:** Creator-reserved identity; absent from Ch051–060 and no new identity/origin/affiliation/motive/ability details are established.
+
+## Saga II state update — through Chapter 068
+- **Akira Kurogane:** Lowest current provisional cohort band based only on completed written/observation components; this is not a formal Eidolon rank. Physical stations remain NOT ASSESSED — CLEARANCE REQUIRED. No written medical clearance; no physical training or sparring.
+- **Shirome Akio:** Debuted in Ch065 as a 21-year-old academy strategist/intellectual rival. Her models are disciplined but bounded by incomplete inputs; no precognition or administrative authority.
+- **Haruna Kisaragi:** Debuted in Ch066 as Eidolon theory lecturer. Teaches the six recognized paths and preserves distinctions among paths, techniques, Personal Authority, Domain Manifestation, hybrid disciplines and Origins.
+- **Daichi Moriyama:** Debuted in Ch067 as logistics/survival-support student. Handles supply readiness, equipment accountability and contingencies; distinct from Maren's navigation/observation role.
+- **Haruto Shimizu:** Ch062 social strategist; identifies group dynamics/information flow but cannot read minds or prove rumor origins by intuition.
+- **Hiroki Arisawa:** Remains the status-conscious ranking rival; no villain/infiltrator reveal.
+- **Maren Whitlock:** Remains peer support/navigation/observation specialist; no shift into Daichi's logistics niche.
+- **Lucien Valcrest:** Remains Arcana prodigy and technical rival; any duel invitation must respect Akira's medical restriction.
+- **Veil / Amaya:** Veil remains absent under creator controls. Amaya's independent thread remains separate and undisclosed.
