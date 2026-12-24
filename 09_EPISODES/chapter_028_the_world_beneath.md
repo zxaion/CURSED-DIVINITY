@@ -284,7 +284,7 @@ Maintain Akira's injury-aware posture and exact outfit. Maintain Soren's face, c
 ### PANEL 28
 - **Camera:** Medium Soren.
 - **Visual:** Soren looks at the shoulder briefly, not touching him.
-- **Dialogue / narration:** Soren: “Your assessment comes first. Recovery does too.”
+- **Dialogue / narration:** Soren: “The candidate floor is elsewhere. This lane stays open to public traffic.”
 - **SFX:** —
 - **Image prompt:** Soren professional, no medical diagnosis. Premium anime-stylized Korean manhwa composition, Japanese anime character design, clean intentional lineart, painterly full-color finish, accurate anatomy, no text or watermark.
 - **Visual execution:** Preserve the established concourse geography and character identity. Akira's latest outfit and injury continuity apply; Soren's established appearance applies. Keep lettering clear of faces and essential props.
