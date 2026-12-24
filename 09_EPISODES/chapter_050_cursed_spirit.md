@@ -366,9 +366,20 @@ Introduce the field mission's active threat through a restrained, incomplete rev
 The team withdraws to the upper landing without pursuing. The entity remains below and unresolved. Akira notes one repeated return to the same floor patch, but the chapter does not establish a signal sequence, timing relationship, or causal mechanism. The team withdraws without pursuit. Chapter 052 owns the later discovery of the mark → buried signal → corridor-distortion sequence. Chapter 051 begins with the team resetting and reviewing the pattern; Akira's plausible inference will become a consequential, unauthorized tactical call.
 
 ## Visual and continuity QA
-- [ ] Exactly 48 narrative panels; numbering is sequential and no production note is counted as a panel.
+- [x] Exactly 48 narrative panels; numbering is sequential and no production note is counted as a panel.
 - [ ] Preserve screen geography, team positions, and clear action causality.
 - [ ] Akira never crosses the observer line, issues an authorized tactical order, fights, touches evidence, activates power, or receives status/medical clearance.
 - [ ] No unapproved identity, anatomy, lore, source, faction, or motive is assigned to the Cursed Spirit or curse anchor.
 - [ ] All injuries, equipment, custody, request statuses, and character knowledge states remain continuous.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 48 panels, sequential 01–48; 48 camera fields and 48 image-prompt fields.  
+**Finding:** The Cursed Spirit receives a restrained incomplete reveal. Team capabilities remain differentiated: Reina handles frontline defense, Lucien uses a limited Arcana barrier, Seraphine interprets only the observed pattern, and Akira records movement from the observer position. The team withdraws rather than pursuing.  
+**Continuity:** The entity's repeated return to a floor patch is an unresolved tactical clue only. Chapter 052 owns the later mark → buried signal → corridor-distortion discovery; Chapter 050 does not establish a signal sequence, timing relationship, cause, source, faction, or motive. Akira does not cross the observer line or issue an authorized tactical order.  
+**Batch 09:** No insertion is warranted in this first field encounter; preserve the established cast's agency and planned later debuts.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
