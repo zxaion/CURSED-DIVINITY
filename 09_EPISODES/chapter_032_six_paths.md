@@ -4,7 +4,7 @@
 **Saga:** I — The Awakening  
 **Block:** II — The Hidden World (Chapters 031–060)  
 **Status:** DRAFT — English master, newly authored from the approved detailed outline and current repository canon under delegated creative authority  
-**Target:** 50 vertical WEBTOON panels  
+**Target:** 53 vertical WEBTOON panels  
 **Chronology:** Immediate continuation from Chapter 031; exact date, time and elapsed duration remain OPEN.  
 **Primary location:** Eclipse Order demonstration hall  
 **Characters:** Akira Kurogane; Soren Vale; unnamed Eidolon instructor; six unnamed demonstration practitioners; background candidates and staff  
@@ -14,9 +14,9 @@
 
 Chapter 031 ends on Akira's blank registered Eidolon-path field. Chapter 032 takes him from administrative intake to a demonstration hall, where an instructor explains that Eidolon is not one generic energy with six cosmetic variations. Its expression depends on the relationship between body, mind and soul, and the six recognized paths use different methods and effects.
 
-The instructor demonstrates Aura, Arcana, Soul, Curse, Divine and Abyssal in six supervised stations. Each demonstration must be visually distinct, legible and tightly bounded. The demonstrations are educational, not combat spectacles. No one is injured, no station fails, and no technique is used against a person. Akira asks practical questions and makes one incorrect generalization, which the instructor corrects without humiliating him.
+The instructor demonstrates Aura, Arcana, Soul, Curse, Divine and Abyssal in six supervised stations. Each demonstration must be visually distinct, legible and tightly bounded. The demonstrations are educational, not combat spectacles. No one is injured and no technique is used against a person. One station is briefly paused when Akira notices a misaligned boundary strip; the discrepancy is corrected before the demonstration proceeds. Akira asks practical questions and makes one incorrect generalization, which the instructor corrects without humiliating him.
 
-The instructor briefly explains that hybrid disciplines exist but require compatibility, training and control; they are not automatically stronger. Akira asks which path suits someone with no measurable affinity. The answer is that no path should be assigned before assessment. The chapter ends by distinguishing a path from practical competence: a path describes an expression, not a person's readiness, judgment or physical fundamentals. The reader does not repeat the blank-path result from Chapter 031.
+The instructor briefly explains that hybrid disciplines exist but require compatibility, training and control; they are not automatically stronger. Akira asks which path suits someone with no measurable affinity. The answer is that no path should be assigned before assessment. The chapter ends by distinguishing a path from practical competence: a path describes an expression, not a person's readiness, judgment or physical fundamentals. Akira's only consequential contribution is noticing a mundane safety-boundary mismatch before the next demonstration; it does not reveal a power or special perception. The reader does not repeat the blank-path result from Chapter 031.
 
 ## 2. Canon and continuity locks
 
@@ -274,6 +274,30 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Visual execution:** No extra spell category or lore.
 
 ### PANEL 25
+- **Camera:** Insert close-up, floor level.
+- **Visual:** While the next practitioner prepares the Curse station, Akira notices that the removable boundary strip sits one tile-width out of alignment with the station's marked edge. The mismatch is small but visible from the observation side.
+- **Dialogue / narration:** Akira: “That boundary strip doesn't line up with the station.”
+- **SFX:** — 
+- **Image prompt:** Floor-level insert of a slightly misaligned removable safety boundary strip beside a controlled Eidolon demonstration station, Akira's pointing hand visible from behind the visitor line, premium anime manhwa, clean lineart, no magic effects.
+- **Visual execution:** Akira uses ordinary sight and spatial comparison only. Do not imply supernatural perception.
+
+### PANEL 26
+- **Camera:** Medium three-shot, instructor, station attendant and Akira.
+- **Visual:** The instructor follows Akira's line of sight, checks the floor markers, and raises a hand to pause the next demonstration before the practitioner enters the marked area.
+- **Dialogue / narration:** Instructor: “Hold the next station. Let's check the boundary before it opens.”
+- **SFX:** Short station tone.
+- **Image prompt:** Instructor pausing a supervised demonstration while checking a floor boundary strip, Akira visible behind the visitor marker, practitioner waiting at a safe distance, premium anime manhwa.
+- **Visual execution:** No one enters the misaligned area; no injury or equipment failure occurs.
+
+### PANEL 27
+- **Camera:** Overhead insert on the corrected floor layout.
+- **Visual:** The attendant resets the removable strip to match the station edge. The practitioner waits; the schedule board receives a small delay marker. The demonstration resumes only after the instructor confirms the alignment.
+- **Dialogue / narration:** Station Attendant: “Boundary restored.” Instructor: “Proceed when ready.”
+- **SFX:** Tape press; soft confirmation tone.
+- **Image prompt:** Overhead view of a safety boundary strip being realigned with a demonstration station, attendant's hands, waiting practitioner and small generic delay marker, no readable private text.
+- **Visual execution:** This is a mundane setup discrepancy, not sabotage, a hidden clue, or an ability manifestation.
+
+### PANEL 28
 - **Camera:** Wide shot, Soul station.
 - **Visual:** A third practitioner stands beside a shallow glass vessel containing a faint, harmless spirit-signature: a small drifting point of pale light.
 - **Dialogue / narration:** Instructor: “Soul.”
@@ -281,7 +305,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Soul demonstration station, transparent vessel with tiny pale spirit-signature light, calm safe atmosphere, no ghost face.
 - **Visual execution:** The light is a simple controlled signature, not a named or sentient spirit.
 
-### PANEL 26
+### PANEL 29
 - **Camera:** Medium close-up practitioner.
 - **Visual:** The practitioner closes their eyes briefly, then opens them as the pale point drifts toward a marked side of the vessel.
 - **Dialogue / narration:** Instructor (off): “Soul disciplines can interact with spiritual signatures and perception.”
@@ -289,7 +313,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Practitioner observing tiny pale spirit-signature shifting inside clear vessel, restrained spectral effect.
 - **Visual execution:** No voice, memory, personality or independent action is assigned to the signature.
 
-### PANEL 27
+### PANEL 30
 - **Camera:** Close-up vessel and Akira in background.
 - **Visual:** The light responds to the demonstrator's controlled attention, moving only within the vessel.
 - **Dialogue / narration:** Akira: “Is that a living spirit?”
@@ -297,7 +321,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Close-up sealed clear vessel with tiny pale light, Akira watching from behind.
 - **Visual execution:** Keep the signature's nature unspecified; no new spirit lore.
 
-### PANEL 28
+### PANEL 31
 - **Camera:** Medium instructor.
 - **Visual:** Instructor answers while the demonstrator returns the point to the center.
 - **Dialogue / narration:** Instructor: “A harmless training signature. It demonstrates interaction, not a person's soul.”
@@ -305,7 +329,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Instructor beside Soul station, tiny pale light centered in vessel.
 - **Visual execution:** Explicitly avoid implying a trapped person or harmed spirit.
 
-### PANEL 29
+### PANEL 32
 - **Camera:** Wide shot, Curse station.
 - **Visual:** An inert practice post stands inside a clear boundary. A fourth practitioner prepares a restrained binding pattern.
 - **Dialogue / narration:** Instructor: “Curse.”
@@ -313,7 +337,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Curse demonstration station, inert training post within clear safety boundary, practitioner preparing dark muted binding marks.
 - **Visual execution:** The target is visibly artificial and inert. No living target or body imagery.
 
-### PANEL 30
+### PANEL 33
 - **Camera:** Close-up of the post.
 - **Visual:** A few muted dark bands form around the post and hold it in place. No cracks or damage appear.
 - **Dialogue / narration:** Instructor (off): “Curse techniques can bind, hinder or impose a negative condition.”
@@ -321,7 +345,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Inert practice post held by restrained dark binding bands, non-graphic, controlled curse construct.
 - **Visual execution:** Do not show corruption spreading, pain or destructive effects.
 
-### PANEL 31
+### PANEL 34
 - **Camera:** Medium Akira.
 - **Visual:** Akira studies the post and asks without alarm.
 - **Dialogue / narration:** Akira: “So it doesn't have to be an attack.”
@@ -329,7 +353,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Akira observing curse demonstration, serious analytical expression.
 - **Visual execution:** No supernatural perception; he simply sees the binding effect.
 
-### PANEL 32
+### PANEL 35
 - **Camera:** Medium instructor.
 - **Visual:** Instructor nods; the demonstrator releases the binding.
 - **Dialogue / narration:** Instructor: “Correct. The effect depends on the technique. Control and consent matter when people are involved.”
@@ -337,7 +361,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Instructor explaining as harmless binding marks release from inert post.
 - **Visual execution:** Keep the ethical statement grounded; do not introduce a new organization rule.
 
-### PANEL 33
+### PANEL 36
 - **Camera:** Wide shot, Divine station.
 - **Visual:** A fifth practitioner stands beside a plain unmarked stone tile on a waist-high plinth.
 - **Dialogue / narration:** Instructor: “Divine.”
@@ -345,7 +369,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Divine demonstration station with plain stone tile, practitioner, restrained celestial geometry, no religious iconography.
 - **Visual execution:** Do not use wings, halos, deity imagery or recognizable real-world religious symbols.
 
-### PANEL 34
+### PANEL 37
 - **Camera:** Close-up on practitioner's hand and tile.
 - **Visual:** A small, precise luminous geometric pattern appears on the tile's surface, then settles into a steady gentle light.
 - **Dialogue / narration:** Instructor (off): “Divine expressions may appear as blessings or inherited authority.”
@@ -353,7 +377,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Subtle luminous geometric blessing on plain stone tile, practitioner's hand nearby, restrained celestial light.
 - **Visual execution:** Effect stays on tile. No healing of a person or bloodline recognition.
 
-### PANEL 35
+### PANEL 38
 - **Camera:** Medium Akira and instructor.
 - **Visual:** Akira compares the geometry with the Arcana station from a distance.
 - **Dialogue / narration:** Akira: “That looks structured too. How is it different from Arcana?”
@@ -361,7 +385,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Akira asking instructor, Divine tile softly glowing in foreground, Arcana station distant.
 - **Visual execution:** Akira asks a reasonable question; no connection to Amaya or his family is suggested.
 
-### PANEL 36
+### PANEL 39
 - **Camera:** Close-up instructor.
 - **Visual:** Instructor indicates the tile, then the distant Arcana platform.
 - **Dialogue / narration:** Instructor: “A formula can be learned and assembled. A Divine expression is tied to blessing or authority. Similar shapes don't mean the same source.”
@@ -369,7 +393,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Instructor explaining distinction between Divine tile and Arcana construct, clear background separation.
 - **Visual execution:** Do not identify a deity, source lineage or specific authority.
 
-### PANEL 37
+### PANEL 40
 - **Camera:** Wide shot, Abyssal station.
 - **Visual:** A sixth practitioner stands beside a transparent containment frame with a small empty center.
 - **Dialogue / narration:** Instructor: “Abyssal.”
@@ -377,7 +401,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Abyssal demonstration station, transparent square containment frame, practitioner, restrained dark spatial motif.
 - **Visual execution:** Frame is a safety apparatus. No portal or realm opening.
 
-### PANEL 38
+### PANEL 41
 - **Camera:** Tight close-up through the frame.
 - **Visual:** A small region inside the frame bends the apparent alignment of two parallel lines. The lines remain intact.
 - **Dialogue / narration:** Instructor (off): “Abyssal expressions can involve void energy and distortion.”
@@ -385,7 +409,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Small bounded spatial perspective distortion inside transparent safety frame, parallel lines subtly misaligned, no portal.
 - **Visual execution:** Distortion is local, stable and contained. No destructive event.
 
-### PANEL 39
+### PANEL 42
 - **Camera:** Medium Akira.
 - **Visual:** Akira leans slightly to compare the distorted region from another angle.
 - **Dialogue / narration:** Akira: “The space looks wrong, but the frame hasn't moved.”
@@ -393,7 +417,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Akira observing bounded Abyssal distortion from outside safety line, curious analytical expression.
 - **Visual execution:** His inference is ordinary visual comparison. Do not portray special sight.
 
-### PANEL 40
+### PANEL 43
 - **Camera:** Medium instructor and demonstrator.
 - **Visual:** The demonstrator ends the effect; the lines return to normal alignment.
 - **Dialogue / narration:** Instructor: “A controlled distortion. Not every Abyssal technique has the same form, and none should be treated casually.”
@@ -401,7 +425,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Abyssal station returning to normal after small controlled distortion, practitioner lowering hand.
 - **Visual execution:** No residue, portal, damage or lingering anomaly remains.
 
-### PANEL 41
+### PANEL 44
 - **Camera:** Wide shot across all six stations.
 - **Visual:** The stations are now quiet. The instructor stands at the center, with Akira and Soren near the observation boundary.
 - **Dialogue / narration:** Instructor: “Those are six paths. Not six levels of strength.”
@@ -409,7 +433,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Wide view of six inactive demonstration stations, instructor central, Akira and Soren observing.
 - **Visual execution:** All six stations remain in established positions; effects are off.
 
-### PANEL 42
+### PANEL 45
 - **Camera:** Medium instructor.
 - **Visual:** Instructor raises one finger, emphasizing a qualification.
 - **Dialogue / narration:** Instructor: “Some practitioners develop hybrid disciplines. Compatibility and training come first.”
@@ -417,7 +441,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Instructor explaining hybrid disciplines in demonstration hall, calm professional stance.
 - **Visual execution:** No seventh station or hybrid demonstration. Do not list or rank hybrids.
 
-### PANEL 43
+### PANEL 46
 - **Camera:** Medium Akira.
 - **Visual:** Akira looks down at his temporary evaluation band.
 - **Dialogue / narration:** Akira: “And someone with no measurable affinity?”
@@ -425,7 +449,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Akira looking at plain temporary evaluation band, thoughtful expression, canonical outfit.
 - **Visual execution:** Band remains a standard device; no activation effect.
 
-### PANEL 44
+### PANEL 47
 - **Camera:** Close-up instructor.
 - **Visual:** Instructor answers without speculation.
 - **Dialogue / narration:** Instructor: “Then the assessment comes first. We don't assign a path because someone wants an answer.”
@@ -433,7 +457,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Instructor close-up, measured expression, no dramatic lighting.
 - **Visual execution:** Do not suggest that Akira is secretly a special seventh path.
 
-### PANEL 45
+### PANEL 48
 - **Camera:** Medium-wide, instructor beside the six stations.
 - **Visual:** The instructor asks each practitioner to reset their station. Akira watches how each person checks spacing, posture and containment before moving.
 - **Dialogue / narration:** Instructor: “A path tells you how an ability is expressed. It doesn't tell you whether the person can use it well.”
@@ -441,7 +465,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Six orderly Eidolon demonstration stations being reset by practitioners, instructor explaining fundamentals to Akira and Soren, premium anime manhwa.
 - **Visual execution:** Keep all six stations visually distinct and inactive. This is a practical lesson, not another diagnostic.
 
-### PANEL 46
+### PANEL 49
 - **Camera:** Close-up on an Aura practitioner’s feet and stance.
 - **Visual:** The practitioner makes a small adjustment to balance before beginning a simple controlled movement.
 - **Dialogue / narration:** Instructor (off): “Control starts before the technique.”
@@ -449,7 +473,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Close-up of practical training footwear and balanced stance on a marked floor lane, precise anatomy, cinematic manhwa.
 - **Visual execution:** No aura flare or power effect. Emphasize ordinary posture and weight distribution.
 
-### PANEL 47
+### PANEL 50
 - **Camera:** Medium close-up Akira.
 - **Visual:** Akira studies the practitioner's stance, then glances at his own guarded shoulder and adjusts his posture without testing the injury.
 - **Dialogue / narration:** Akira: “So knowing the name of a path doesn't make someone capable.”
@@ -457,7 +481,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Akira in latest canonical black outfit observing a training stance, thoughtful expression, subtle guarded shoulder posture, painterly manhwa.
 - **Visual execution:** His observation is ordinary visual reasoning. Do not imply supernatural perception or sudden physical insight.
 
-### PANEL 48
+### PANEL 51
 - **Camera:** Two-shot, instructor and Akira.
 - **Visual:** The instructor nods once, neither praising nor dismissing him.
 - **Dialogue / narration:** Instructor: “Correct. Technique, conditioning and judgment are separate things.”
@@ -465,7 +489,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Calm instructor answering Akira beside the demonstration floor, restrained professional interaction, anime manhwa.
 - **Visual execution:** Keep the explanation concise. Do not introduce ranks, advanced training doctrine or new system terminology.
 
-### PANEL 49
+### PANEL 52
 - **Camera:** Tracking medium from the observation boundary.
 - **Visual:** Soren gestures toward the adjoining candidate floor. Several trainees are visible preparing basic drills beyond a glass partition.
 - **Dialogue / narration:** Soren: “You'll see what that means in practice.”
@@ -473,7 +497,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 - **Image prompt:** Soren guiding Akira along observation boundary toward an adjoining candidate training floor, a few trainees preparing basic drills beyond glass, premium manhwa.
 - **Visual execution:** Establish the exact next-room geography for Chapter 033. Soren remains a limited escort, not a mentor.
 
-### PANEL 50
+### PANEL 53
 - **Camera:** Vertical wide reveal through the observation window.
 - **Visual:** The candidate floor comes into view: marked lanes, padded surfaces, equipment racks and a small supervised group preparing drills. Akira remains outside the training area.
 - **Dialogue / narration:** Akira: “Then let's see the difference.”
@@ -484,6 +508,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 ## 5. Chapter-end state
 
 - Akira receives an introductory explanation of Eidolon as a body–mind–soul capacity and observes six controlled demonstrations.
+- Akira notices a misaligned floor boundary strip before a station opens. The instructor pauses the demonstration, the attendant corrects the strip, and the schedule is briefly delayed. No sabotage or deeper cause is inferred.
 - Aura, Arcana, Soul, Curse, Divine and Abyssal are visually distinguished without ranking them.
 - Hybrid disciplines are introduced only as requiring compatibility and training; no hybrid is demonstrated or assigned.
 - Akira remains Stage 0 with no registered path, no reliable supernatural ability and no special perception.
@@ -500,7 +525,7 @@ Continue from the observation-window reveal at Chapter 032 Panel 50. Akira is pl
 
 ## 7. Production acceptance checklist
 
-- [ ] Exactly 50 panels, sequentially numbered 01–50.
+- [ ] Exactly 53 panels, sequentially numbered 01–53.
 - [ ] Every panel includes camera, visual, dialogue/narration, SFX, image prompt and visual-execution direction.
 - [ ] Six stations demonstrate exactly the six recognized Eidolon paths.
 - [ ] Each demonstration is controlled, visually distinct and safely bounded.
