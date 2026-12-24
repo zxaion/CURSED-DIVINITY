@@ -183,3 +183,7 @@ On the console record, the primary link shows a brief interruption while the ind
 - No NULL DOMAIN, GENESIS NULL, SOLARIUS, Amaya location reveal, or Veil appearance.
 - Chapter 073 must address the consequences and demonstrate that Akira cannot safely repeat NULL TRACE. Do not grant control or a second successful activation.
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## Phase 20 re-audit — Chapter 072
+**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Single involuntary Stage II event interrupts one narrow maintained link; redundant anchor holds and source remains. Immediate strain, fine-motor impairment, and weakened reinforcement are carried forward without invented recovery timing. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
