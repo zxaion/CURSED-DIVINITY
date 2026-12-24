@@ -133,10 +133,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Visual:** Akira leans back, wincing as his injured side protests. He pauses rather than forcing himself upright.
 - **Dialogue:** Akira: “Right. Still injured.”
 - **SFX:** Short breath
-- **Image prompt:** Akira pausing with discomfort and guarded side, black layered hair, ordinary dark outfit, non-graphic injury portrayal, anime manhwa.
+- **Image prompt:** Akira pausing with discomfort and restrained posture, black layered hair, ordinary dark outfit, non-graphic injury portrayal, anime manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Medium side shot of Akira leaning back on the couch, torso and face visible.
-  - **Pose/acting:** He winces and stops, one hand briefly protecting the injured side. Do not show a wound, blood, bandage change, or detailed pain depiction. “Right. Still injured.” should be dry and understated.
+  - **Pose/acting:** He winces and stops, one hand briefly protecting the natural restrained posture. Do not show a wound, blood, bandage change, or detailed pain depiction. “Right. Still injured.” should be dry and understated.
   - **Costume:** Latest approved outfit; hoodie fabric compresses naturally at shoulder and waist. Cargo straps and sneaker design remain consistent.
 
 ### PANEL 09
@@ -309,7 +309,7 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Visual:** Akira steps away from the witness. He looks back once, troubled by the missing details.
 - **Dialogue:** Akira (thought): “A gap isn't an answer.”
 - **SFX:** Passing traffic
-- **Image prompt:** Akira walking away from civilian witness on city sidewalk, thoughtful guarded posture, subdued urban anime manhwa.
+- **Image prompt:** Akira walking away from civilian witness on city sidewalk, thoughtful restrained posture, subdued urban anime manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Wide vertical sidewalk view, Akira moving away from the witness. The witness remains in the background and does not follow.
   - **Pose/acting:** Akira looks back once, then turns forward. Keep stride careful and compact due to injury.
@@ -433,7 +433,7 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Image prompt:** Akira walking through ordinary city street, careful injured posture, muted afternoon light, vertical painterly manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Wide vertical return-journey shot with Akira walking through an ordinary city street.
-  - **Pose/costume:** Latest outfit fully consistent. Show the black-white-blue high-top sneakers and loose cargo joggers with blue hanging straps when framing permits. He walks slowly and occasionally guards his injured side.
+  - **Pose/costume:** Latest outfit fully consistent. Show the black-white-blue high-top sneakers and loose cargo joggers with blue hanging straps when framing permits. He walks slowly and occasionally guards his natural restrained posture.
   - **Environment:** Muted afternoon-like daylight is acceptable as an impression only; do not add clocks, dates, or precise elapsed time.
 
 ### PANEL 36
@@ -452,7 +452,7 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Visual:** Akira unlocks the damaged apartment door with the spare key, then enters carefully.
 - **Dialogue:** —
 - **SFX:** Key turn, door creak
-- **Image prompt:** Akira unlocking damaged apartment door with plain spare key, careful guarded posture, modern manhwa.
+- **Image prompt:** Akira unlocking damaged apartment door with plain spare key, careful restrained posture, modern manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Medium view from the apartment interior toward the damaged entry door. Akira uses the key and eases the door open.
   - **Action/continuity:** Preserve the damaged door's crooked position and existing hardware; the key operates the ordinary lock, not the damage itself. He enters carefully.
