@@ -1387,3 +1387,12 @@
 - Marked the absent publisher pacing reference as unverified; 2.6 pages/minute and 90–110 minutes are planning assumptions only.
 - Renamed Shiosaki Emergency Control Room to Shiomori Emergency Control Room.
 - Added FILM-S01_AUDIT_REPAIR_LOG.md. Artwork, visual QC, full page script, continuity re-review, and publisher approval remain pending.
+
+## 2026-12-25 — Batch 09 character approval and naming correction
+- Added `04_CHARACTERS/master_character_register_batch_09.md` with ten creator-approved supplementary characters: six women and four men, each with an explicit story role, bounded story function, full-color visual design, and dedicated character-sheet prompt.
+- Approved Aoi Akane as the final name for the former Aoi Kanzaki proposal; the former name is superseded and is not an active alias.
+- Recorded the six female roles: heroine/investigator; love-interest candidate/cartographer; female foil/intellectual rival; independent villain/contract manipulator; action heroine/fighter; wildcard/antihero/perception specialist.
+- Recorded the four male roles: male foil/social strategist; independent ideological villain; supporting hero/logistician/survival specialist; mystery antihero/information specialist.
+- Updated the Character Index with all ten names and roles. Reina Kurose remains distinct from Reina Ashford; Natsuki Kisaragi remains distinct from Haruna Kisaragi.
+- Kept saga placement, debut chapters, faction membership, relationship outcomes, and main-series roster numbering unassigned. The 63-character main-series count is unchanged.
+- Character-sheet artwork, visual QC, and publisher approval remain separate pending production gates.
