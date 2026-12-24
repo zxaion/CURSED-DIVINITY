@@ -286,118 +286,111 @@ The ending is a conditional agreement to repeat the observation under stricter c
 **Image prompt:** Close-up of shoe stopping just inside a marked training boundary, precise floor geometry, no motion blur.
 
 ### Panel 34
-**Camera:** Medium close-up on Akira.  
-**Visual:** Akira's attention shifts from the foot marker to Reina's posture. He remains behind the boundary.  
-**Dialogue:** Akira: “So the shoulder cue was a correction, not the opening.”  
-**SFX:** None.  
-**Image prompt:** Akira thoughtful behind gallery barrier, black hair and eyes, accurate approved outfit, no physical participation.
+**Camera:** Balanced two-shot across the training boundary.
+**Visual:** Akira's attention moves from the floor marker to Reina's posture. Reina acknowledges that the shoulder cue in her first pass was a mistake and that she corrected it; Akira stays behind the gallery barrier.
+**Dialogue:** Akira: “So the shoulder cue was a correction, not the opening.” Reina: “Yes. I got that part wrong on the first pass.”
+**SFX:** None.
+**Image prompt:** Akira thoughtful behind the gallery barrier and Reina on the mat side acknowledging a technical correction, clear spatial separation, accurate approved outfit and established Reina design, premium anime manhwa.
 
 ### Panel 35
-**Camera:** Medium shot on Reina, three-quarter angle.  
-**Visual:** Reina looks at him with a more measured expression.  
-**Dialogue:** Reina: “It was a mistake in my first pass. I corrected it.”  
-**SFX:** None.  
-**Image prompt:** Reina acknowledging a technical correction without losing confidence, controlled facial acting.
-
-### Panel 36
 **Camera:** Two-shot of instructor and Reina.  
 **Visual:** Instructor points toward the gallery, then toward the mat.  
 **Dialogue:** Instructor: “He identified a visible cue. He did not demonstrate he could reach the position, maintain balance, or execute a safe response.”  
 **SFX:** None.  
 **Image prompt:** Instructor explaining distinction between observation and execution, Reina listening, training hall clear background.
 
-### Panel 37
+### Panel 36
 **Camera:** Close-up on Akira.  
 **Visual:** The explanation lands. His expression loses its defensive edge.  
 **Dialogue:** Akira: “I know.”  
 **SFX:** None.  
 **Image prompt:** Akira in restrained close-up, quiet acceptance, no sarcasm, soft light from training hall.
 
-### Panel 38
+### Panel 37
 **Camera:** Medium close-up on Reina.  
 **Visual:** Reina folds her arms, but her posture is less confrontational.  
 **Dialogue:** Reina: “Do you? You were ready to turn a note into a challenge.”  
 **SFX:** None.  
 **Image prompt:** Reina with folded arms, serious and direct, not villainous, clean lineart and expressive eyes.
 
-### Panel 39
+### Panel 38
 **Camera:** Medium shot on Akira and Soren.  
 **Visual:** Akira glances at the written restriction on the session board, then back to the mat.  
 **Dialogue:** Akira: “I wasn't going to move.” Soren: “That is the correct answer. Keep it that way.”  
 **SFX:** None.  
 **Image prompt:** Akira and Soren in observation gallery, session board visible, quiet practical exchange.
 
-### Panel 40
+### Panel 39
 **Camera:** Wide shot, instructor closes the demonstration.  
 **Visual:** The partner steps away. Reina checks the floor marker and signals that the mat is clear.  
 **Dialogue:** Instructor: “Sequence complete. No contact, no boundary breach.”  
 **SFX:** *THK* as the session timer stops.  
 **Image prompt:** Training session conclusion, Reina and partner separated, instructor checking safe perimeter, orderly hall.
 
-### Panel 41
+### Panel 40
 **Camera:** Medium shot on Reina approaching the gallery boundary but stopping several feet short.  
 **Visual:** She does not enter the observation area or cross the marked line.  
 **Dialogue:** Reina: “You saw the first cue. Then you changed your read.”  
 **SFX:** None.  
 **Image prompt:** Reina standing on mat side near but not crossing gallery boundary, speaking toward Akira, clear spatial separation.
 
-### Panel 42
+### Panel 41
 **Camera:** Medium shot on Akira from the gallery.  
 **Visual:** Akira gives a small, honest nod.  
 **Dialogue:** Akira: “The first explanation didn't survive the third pass.”  
 **SFX:** None.  
 **Image prompt:** Akira acknowledging correction from behind barrier, restrained expression, approved outfit continuity.
 
-### Panel 43
+### Panel 42
 **Camera:** Close-up on Reina.  
 **Visual:** A brief pause. Her face remains stern, but the irritation has eased.  
 **Dialogue:** Reina: “Good. Don't get attached to being right.”  
 **SFX:** None.  
 **Image prompt:** Reina's focused face, stern but fair expression, warm training hall light.
 
-### Panel 44
+### Panel 43
 **Camera:** Medium two-shot, Akira and Reina separated by the transparent barrier.  
 **Visual:** Akira looks at the floor marker, then back at Reina.  
 **Dialogue:** Akira: “And you don't get attached to being obeyed.” Reina: “I get attached to people going home in one piece.”  
 **SFX:** None.  
 **Image prompt:** Two characters separated by safety glass, meaningful exchange, no romantic framing, clear emotional acting.
 
-### Panel 45
+### Panel 44
 **Camera:** Close-up on Reina's hands as she removes the training wraps.  
 **Visual:** Her hands move efficiently; no injury or fatigue is implied.  
 **Dialogue:** Reina: “A drill is not an argument. The point is to make the next decision safer.”  
 **SFX:** *RIP—RIP.*  
 **Image prompt:** Reina removing simple training wraps, precise hand anatomy, practical costume detail, cinematic close-up.
 
-### Panel 46
+### Panel 45
 **Camera:** Medium shot on instructor, Akira and Reina in separate depth planes.  
 **Visual:** Instructor records the session as complete. Akira remains in the gallery; Reina remains on the mat.  
 **Dialogue:** Instructor: “If this is repeated, it will remain observation-led until written clearance changes his restriction.”  
 **SFX:** *CLICK* from the session tablet.  
 **Image prompt:** Instructor logging completed session, Akira behind gallery barrier and Reina on mat, distinct spatial planes.
 
-### Panel 47
+### Panel 46
 **Camera:** Close-up on Akira's session note, viewed from his side of the glass.  
 **Visual:** A simple note reads: “Observed: weight transfer precedes shoulder rotation. Not tested by observer.” The note is factual and limited.  
 **Dialogue:** Akira (off): “That's annoyingly accurate.”  
 **SFX:** None.  
 **Image prompt:** Close-up of a concise observation note on a tablet, clean legible text only, no personal data beyond the observation.
 
-### Panel 48
+### Panel 47
 **Camera:** Wide tracking shot in the common corridor after the session.  
 **Visual:** Soren and Akira leave together. Reina remains in the hall speaking briefly with the instructor.  
 **Dialogue:** Soren: “You did not prove you can fight.” Akira: “I wasn't under the impression I had.”  
 **SFX:** *TAP… TAP…*  
 **Image prompt:** Common corridor outside training hall, Akira and Soren walking away, Reina visible through open hall doorway in background, consistent wardrobe.
 
-### Panel 49
+### Panel 48
 **Camera:** Medium close-up on Reina, alone with the instructor after Akira has left.  
 **Visual:** Reina glances at the observation note on the session tablet. She taps the line “Not tested by observer,” considering it.  
 **Dialogue:** Instructor: “Your assessment?” Reina: “He noticed something. That isn't the same as being ready.”  
 **SFX:** *TIK.*  
 **Image prompt:** Reina reviewing factual observation note on tablet, thoughtful rather than dismissive, training hall quieting behind.
 
-### Panel 50
+### Panel 49
 **Camera:** Vertical-scroll ending composition, close-up on Reina in foreground with the empty marked mat receding behind her.  
 **Visual:** Reina sets the wraps down, then looks toward the gallery exit Akira used. Her expression is firm, not contemptuous.  
 **Dialogue:** Reina: “If he wants to survive outside this place, he has to stop treating training like an argument.”  
@@ -424,7 +417,7 @@ Chapter 041 — A Bad First Impression should turn this first friction into a co
 
 ## Production QA checklist
 
-- [x] 50 sequential narrative panels, numbered 01–50.
+- [x] 49 sequential narrative panels, numbered 01–49.
 - [x] Chapter title and dramatic function match Saga I outline.
 - [x] Reina introduced through practical demonstration and safety values.
 - [x] Akira remains behind observation boundary throughout.
