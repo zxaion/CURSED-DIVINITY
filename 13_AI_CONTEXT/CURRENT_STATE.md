@@ -729,7 +729,7 @@ Last updated: 2026-12-23
 
 
 ## Character register — Batch 02
-- Completed `04_CHARACTERS/master_character_register_batch_02.md`: eight Arcane Academy additions (Yuto Takamine, Elowen Calder, Haruna Kisaragi, Eveline Ketteridge, Hiroki Arisawa, Maren Whitlock, Kengo Nishimura, Nagi Kirishima), each with an AI character-sheet prompt and continuity safeguards.
+- Completed `04_CHARACTERS/master_character_register_batch_02.md`: eight Arcane Academy additions (Yuto Takamine, Elowen Calder, Haruna Kisaragi, Eveline Ketteridge, Hiroki Arisawa, Maren Whitlock, Kengo Nishimura, Pell Ardin), each with an AI character-sheet prompt and continuity safeguards.
 - Batch 01 returning characters remain unchanged. Saga II chapter beats and SOLARIUS timing remain as recorded in the master roadmap.
 - Character artwork for Batch 02 has not yet been generated or publisher-QC approved.
 
