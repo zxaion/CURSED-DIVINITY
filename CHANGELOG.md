@@ -1263,3 +1263,10 @@
 - Added Chapter 058 — The Black Seraphim (53 panels): traceable courier testimony and faction marker association without identifying the operative.
 - Added Chapter 059 — The Unwritten Symbol (55 panels): competing, unconfirmed readings of an ancient fragment; source image preserved.
 - Updated Saga I outline, character state, evidence separation, current state, next tasks, continuity log and master index.
+
+
+## 2026-12-24 — Chapter 060 and Saga I completion
+- Added Chapter 060 — Invitation to the Academy (58 narrative panels).
+- Closed Saga I — The Broken Moon (Chapters 001–060) at script-development stage.
+- Updated Saga I outline, character-state ledger, current state, next tasks, continuity log and master index.
+- Set full Saga I audit as the next gate before separate film adaptation FILM-S01.
