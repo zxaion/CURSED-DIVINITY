@@ -137,8 +137,8 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 076 | Crimson vs Unwritten | Reina Ashford debuts as Akira's physical/ethical rival. Their match is a non-contact written tactical scenario because Akira remains medically uncleared; Akira wins narrowly on the scenario's full objective, not in physical combat. |
 | 077 | The Broken Gauntlet | Akira's reserved training gauntlet is destroyed in a non-combat storage failure; the equipment-accountability issue is investigated while his medical restrictions remain active. |
 | 078 | The Second Round | Akira faces a more difficult written tactical scenario and loses narrowly to Shirome; no physical tournament participation or clearance change. |
-| 079 | The Unseen Technique | Akira develops a new combat approach. |
-| 080 | The Intruder | A Black Seraphim infiltrator enters the academy. |
+| 079 | The Unseen Technique | Akira develops a provisional written combat-planning framework; no physical training or technique test before clearance. |
+| 080 | The Intruder | An unidentified Black Seraphim infiltrator breaches the records annex; Akira reports a verifiable schedule discrepancy, while academy security handles the response. |
 | 081 | The False Student | The infiltrator's identity is exposed. |
 | 082 | Emergency Bell | The academy enters emergency lockdown. |
 | 083 | The Sealed Hall | Students are trapped in a restricted area. |
