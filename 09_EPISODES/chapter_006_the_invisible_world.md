@@ -781,3 +781,15 @@ This pass clarifies visual execution while preserving every existing story beat,
 - [ ] Hands, phone grip, pencil grip, window reflection, and rooftop perspective pass anatomy/geometry QC.
 - [ ] Lineart and color versions match exactly in composition.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separately tracked.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 006 — The Invisible World  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Akira and Amaya discuss the event without prematurely exposing hidden-world mechanics; the rooftop observer remains unidentified.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
