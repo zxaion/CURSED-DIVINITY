@@ -222,7 +222,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 ### PANEL 20
 - **Camera:** Medium shot on Candidate A.
 - **Visual:** Candidate A releases the close-body Aura and steps away from the target, breathing evenly.
-- **Dialogue / narration:** Candidate A: “Understood.”
+- **Dialogue / narration:** Candidate A: “I will reset.”
 - **SFX:** Soft exhale.
 - **Image prompt:** Young adult Aura trainee ending a controlled exercise, restrained neutral expression, no visible fatigue spectacle.
 - **Visual execution:** Keep Candidate A's established silhouette consistent.
@@ -390,7 +390,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 ### PANEL 41
 - **Camera:** Medium on the instructor approaching the gallery boundary.
 - **Visual:** The instructor addresses Akira from the training-floor side, keeping the boundary intact.
-- **Dialogue / narration:** Instructor: “You understood the sequence. That doesn't authorize a trial.”
+- **Dialogue / narration:** Instructor: “You followed the sequence. That does not authorize a trial.”
 - **SFX:** Footsteps stop.
 - **Image prompt:** Adult instructor speaking across an observation boundary to Akira, calm professional manner.
 - **Visual execution:** Keep the instructor's authority procedural, not antagonistic.
@@ -406,7 +406,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 ### PANEL 43
 - **Camera:** Medium on the instructor.
 - **Visual:** The instructor looks at the notes, then back at Akira.
-- **Dialogue / narration:** Instructor: “Good. Keep recording what you can verify.”
+- **Dialogue / narration:** Instructor: “Good. Remember the reset as part of the sequence.”
 - **SFX:** —
 - **Image prompt:** Instructor acknowledging careful observation, practical training floor background.
 - **Visual execution:** No promise of admission to training.
