@@ -135,3 +135,14 @@
 - **Soren Vale:** Maintains direct escort and keeps Akira within the observer boundary; no scope expansion.
 - **Unnamed team leader:** Retains all command and tactical authority. Akira's report is treated as one observation, not an instruction or repeatable field tool.
 - **Field threat / evidence:** The Cursed Spirit and localized corridor distortion remain active at the end of Chapter 053. E-12 now includes the single NULL SIGHT observation in this local encounter; it remains separate from E-01–E-11 and does not identify the spirit or anchor.
+
+
+## Chapter 054–055 state update — 2026-12-24
+- **Akira Kurogane:** Chapter 054 remains behind the observer boundary with Soren; contributes a qualified timing observation from ordinary observation and explicitly labels his remembered NULL SIGHT sketch unverified. No second NULL SIGHT. In Chapter 055, after leader authorization and Soren's supervision, performs one limited mechanical release from the safe boundary. This is not combat, field clearance, independent tactical authority, or a new power. Chapter 053 sensory overload remains distinct from the unresolved Chapter 011/024 shoulder injury; no diagnosis or recovery interval is established.
+- **Reina Ashford:** Executes the leader's diversion plan, maintains the marked lane, and uses the agreed retreat signal. In Chapter 055 she draws the weakened Cursed Spirit away from the hatch and does not pursue beyond containment marks.
+- **Lucien Valcrest:** Uses a short-lived, incomplete barrier diversion in Chapter 054 and a limited Arcana brace in Chapter 055. The lost barrier anchor remains lost; no restoration or full capacity is implied.
+- **Seraphine Noctis:** Independently supports the fixed relay location and local signal timing. Identifies the relay as a local curse-support mechanism only; maker, source, purpose and deeper pulse destination remain unknown. Records E-13 as a separate casing trace.
+- **Soren Vale:** Maintains direct escort and observer-boundary control; supervises Akira's one authorized mechanical action.
+- **Unnamed team leader:** Retains all field command and tactical authority, including stop conditions and authorization.
+- **Field threat / evidence:** Local relay output is interrupted; corridor distortion ends locally; the Cursed Spirit is weakened and contained, not erased or identified. E-13 relay-casing trace is separate from E-01–E-12. The deeper source remains unresolved.
+- **Amaya Kurogane, Kael Veyron, Miko:** No on-page state change in Chapters 054–055; existing independent threads and knowledge boundaries remain intact.
