@@ -342,7 +342,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 ### Panel 44
 **Camera:** Medium slate  
 **Visual:** Lucien changes the label to “variation buffer.”  
-**Dialogue:** Lucien: “Terminology matters.”  
+**Dialogue:** Lucien: “I'll relabel it before the next demonstration.”  
 **SFX:** TIK  
 **Image prompt:** Lucien correcting technical diagram.
 
