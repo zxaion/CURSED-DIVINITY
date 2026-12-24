@@ -111,7 +111,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Visual:** Akira leans back carefully, discomfort visible from his lingering injury. He pauses before continuing.
 - **Dialogue:** Akira: “Slow down. Think.”
 - **SFX:** Chair creak
-- **Image prompt:** Akira pausing at desk and guarding injured side, restrained fatigue, black layered hair, painterly anime manhwa.
+- **Image prompt:** Akira pausing at desk and guarding restrained posture, restrained fatigue, black layered hair, painterly anime manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Medium profile shot at desk height, keeping Akira's upper body, chair, and laptop in frame.
   - **Pose/acting:** He leans back only slightly, pauses, and protects the injured side with a small guarded movement. His expression shows fatigue and deliberate self-control.
@@ -323,7 +323,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Image prompt:** Akira carefully taking cover behind concrete utility cabinet, distant creature blurred in background, restrained manhwa suspense.
 - **Visual execution detail:**
   - **Camera/composition:** Low wide shot from behind a concrete utility cabinet, using the cabinet as a strong foreground block and Akira as a partially concealed figure.
-  - **Blocking/pose:** Akira lowers himself carefully behind cover without dropping to the ground or straining his injured side. Keep the creature's distant position readable but indistinct.
+  - **Blocking/pose:** Akira lowers himself carefully behind cover without dropping to the ground or straining his natural restrained posture. Keep the creature's distant position readable but indistinct.
   - **Continuity:** He avoids the creature rather than preparing to fight. No improvised weapon, power stance, or dramatic leap.
 
 ### PANEL 26
@@ -499,7 +499,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Image prompt:** Close-up shoe nudging a small loose pebble on dusty concrete, subtle movement, cinematic manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Extreme close-up at ground level on Akira's shoe and dusty concrete. Keep only the shoe edge, pebble, and floor plane in focus.
-  - **Action/costume:** Akira shifts weight carefully to ease his injured side; the sole nudges a small loose pebble accidentally. Use the approved black-white-blue high-top sneaker design.
+  - **Action/costume:** Akira shifts weight carefully to ease his natural restrained posture; the sole nudges a small loose pebble accidentally. Use the approved black-white-blue high-top sneaker design.
   - **SFX:** “Tik” is the only sound. No exaggerated impact or sudden athletic movement.
 
 ### PANEL 42
@@ -529,7 +529,7 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Visual:** Akira realizes the sound came from his position. He stays still, measuring the distance to the exit.
 - **Dialogue:** Akira (thought): “Don't move.”
 - **SFX:** —
-- **Image prompt:** Close-up Akira holding still behind concrete cover, tense controlled expression, injured side guarded, painterly manhwa.
+- **Image prompt:** Close-up Akira holding still behind concrete cover, tense controlled expression, restrained posture guarded, painterly manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Close-up of Akira crouched or held low behind the concrete cover, camera level with his face.
   - **Pose/acting:** He freezes, jaw set, eyes fixed toward the passage. Keep one shoulder guarded and avoid a strained deep crouch that contradicts his injury.
