@@ -202,7 +202,7 @@ Maintain injury-aware posture, natural five-finger anatomy, correct reflections,
 - **Visual:** Soren continues at a measured pace. Akira follows, keeping his injured side steady.
 - **Dialogue:** Soren: “Longer than it looks from the other side.”
 - **SFX:** Footsteps.
-- **Image prompt:** Soren and Akira walking down concealed corridor, measured pace, injury-aware posture, premium anime manhwa.
+- **Image prompt:** Soren and Akira walking down concealed corridor, measured pace, restrained posture, premium anime manhwa.
 - **Visual execution:** Akira does not run or stride freely. Keep both figures proportionate to corridor.
 
 ### PANEL 17
