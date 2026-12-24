@@ -334,3 +334,8 @@
 ## Chapters 056–057 — Saga I
 - [Chapter 056 — Something Is Wrong](09_EPISODES/chapter_056_something_is_wrong.md) — 52 narrative panels. Bounded medical review; single-event anomaly comparison; no repeat NULL SIGHT or unsupported classification.
 - [Chapter 057 — The Hidden Report](09_EPISODES/chapter_057_the_hidden_report.md) — 54 narrative panels. Records-office cross-reference, missing archive sleeve and restricted-file access-order discrepancy; no sealed content disclosed.
+
+
+## Chapters 058–059 — Saga I
+- [Chapter 058 — The Black Seraphim](09_EPISODES/chapter_058_the_black_seraphim.md) — 53 narrative panels. Courier route and faction marker established with attribution limits; no proof of Amaya's location.
+- [Chapter 059 — The Unwritten Symbol](09_EPISODES/chapter_059_the_unwritten_symbol.md) — 55 narrative panels. Ancient symbol research with four unconfirmed readings; original evidence preserved separately from reconstruction.
