@@ -1343,3 +1343,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Saga/Block naming across the 031–060 outline and episode headers requires harmonization. Procedural scene repetition across Chapters 031–047 should be reduced through differentiated scene engines, not by removing character functions.
 - Veil remains absent from Chapters 001–051 and must not be retroactively merged with any existing anonymous figure.
 - Full findings and revision order: `13_AI_CONTEXT/PHASE_17_CHAPTER_001-051_REAUDIT.md`. No episode script was rewritten in this audit.
+
+
+## Phase 17 implementation — Chapters 014–051
+- Chapter 017 already establishes the side-access route to the nearby diner during a temporary lull, explicitly preserving the street-facing barrier and unresolved extraction threat. Chapter 019 continues from the temporary resting place; no barrier-transition rewrite is needed.
+- Akira's injury chronology is now recorded in `13_AI_CONTEXT/AKIRA_INJURY_CONTINUITY_LEDGER_010-051.md`; unknown diagnosis, exact side, recovery date and treatment remain OPEN.
+- Chapter 023's perception event is explicitly an ordinary visual comparison of an externally produced optical misalignment. It is not NULL SIGHT or a repeatable Akira ability.
+- Chapter 038's short orientation window is closed and not rescheduled. A later orientation requires a new story need and authorization.
+- Chapter 051 end-state and Chapter 052 handoff now explicitly preserve Akira's unauthorized call, Reina's displacement, Lucien's lost anchor, fallback, unresolved anchor hypothesis, and active corridor distortion.
+- Evidence labels and separation rules are recorded in `13_AI_CONTEXT/SAGA_I_EVIDENCE_SEPARATION_REGISTER_005-051.md`.
