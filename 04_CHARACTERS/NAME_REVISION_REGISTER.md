@@ -1,21 +1,23 @@
 # MAIN-SERIES CHARACTER NAME REVISION REGISTER
 
 **Status:** Current naming authority for the 79 approved main-series character-sheet identities (Batches 01–08).  
+**Revision count:** 64 of 79 identities revised; 15 identities preserved.
+
 **Scope:** Names only. This revision does not change character identity, role, design, personality, debut timing, relationships, faction alignment, or story canon.
 
 ## Revision rule
 
-- Batch 01 remains unchanged as the Saga I foundation cast. These characters are already established in Saga I or are protected core identities.
+- Batch 01 remains unchanged as the Saga I foundation cast. These characters are already established in Saga I or are protected core identities. Pell Ardin is also preserved because the Batch 02 register allows a brief Chapter 059 archive/research presence, while the Saga I script contains an unnamed junior researcher; the identity match remains unconfirmed.
 - Akira Kurogane, Amaya Kurogane, Astaroth, and Veil remain explicitly protected.
-- All 48 names in Batches 02–07 and all 17 names in supplementary Batch 08 are revised below.
+- All 47 names in Batches 02–07 other than Pell Ardin, plus all 17 names in supplementary Batch 08, are revised below.
 - No family relationship is created or inferred from naming similarity. Within the currently documented 79 identities, Akira Kurogane and Amaya Kurogane remain the explicit sibling pair. Their shared surname is retained.
-- No sibling pair is recorded among the 65 revised identities. Their names are therefore deliberately distinct in sound and spelling.
+- No sibling pair is recorded among the 64 revised identities. Their names are therefore deliberately distinct in sound and spelling.
 - Japanese-style and fantasy-style names may coexist, but each complete name follows one naming style; hybrid first-name/surname constructions are avoided.
 - Old names in this document are historical cross-reference labels only. They are not active aliases or alternate canon names.
 
 ## Protected names — unchanged
 
-Akira Kurogane; Amaya Kurogane; Astaroth; Cassian Veyr; Eryndor Kest; Mirelle Sable; Alaric Voss; Nhalvek; Soren Vale; Lucien Valcrest; Reina Ashford; Kael Veyron; Miko; Seraphine Noctis; Veil.
+Akira Kurogane; Amaya Kurogane; Astaroth; Cassian Veyr; Eryndor Kest; Mirelle Sable; Alaric Voss; Nhalvek; Soren Vale; Lucien Valcrest; Reina Ashford; Kael Veyron; Miko; Seraphine Noctis; Pell Ardin; Veil.
 
 ## Batch 02 — Arcane Academy
 
@@ -28,7 +30,6 @@ Akira Kurogane; Amaya Kurogane; Astaroth; Cassian Veyr; Eryndor Kest; Mirelle Sa
 | Darius Kade | Hiroki Arisawa |
 | Tamsin Wren | Maren Whitlock |
 | Corvin Drae | Kengo Nishimura |
-| Pell Ardin | Nagi Kirishima |
 
 ## Batch 03 — Lost Kingdom & Lunar Legacy
 
