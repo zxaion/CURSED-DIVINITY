@@ -653,3 +653,16 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate status gates.
 
 **Status:** DRAFT — script created; artwork, lettering, visual QC, and publisher approval pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 013 — The Old Pendant  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Injury restriction and passive pendant behavior persist; custody and knowledge state remain consistent. No diagnosis or recovery interval is invented.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
