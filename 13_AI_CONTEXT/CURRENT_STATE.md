@@ -245,7 +245,7 @@ Last updated: 2026-12-23
 
 ## 2026-12-20 — Shadow Guild and Kael Veyron canon lock
 - Creator instructed that the complete Shadow Guild expansion be treated as CANON; all formerly proposed faction structures and operating rules were reconciled into `06_FACTIONS/shadow_guild.md`.
-- Canonized the Night of Unclaimed Names, founders Ilyra Venn/Tarin Edev/Orren Vale, the Lantern Quarter, five-seat Convening Table, First Ledger Rule, network-severance penalty, and current Ledger/Open Hand/Black Ledger influence balance.
+- Canonized the Night of Unclaimed Names, founders Ritsuko Amano/Cedric Hallowmere/Yoshinori Aoyama, the Lantern Quarter, five-seat Convening Table, First Ledger Rule, network-severance penalty, and current Ledger/Open Hand/Black Ledger influence balance.
 - Canonized the Guild's partial Astaroth infiltration without making the whole Guild his organization.
 - Canonized Kael's Night Thread service, Operation Glass Reliquary, Ash Register, voluntary resignation, two missing Open Hand operatives, false compromised-operative notice, forced direct-transfer Covenant, and conditional soul-signature trace.
 - Added authoritative Kael arc at `04_CHARACTERS/kael_veyron_soul_rebellion_arc.md`; former proposal files are marked SUPERSEDED.
@@ -253,25 +253,25 @@ Last updated: 2026-12-23
 
 
 ## 2026-12-20 — Shadow Guild character roster canon lock
-- Added `06_FACTIONS/shadow_guild_character_dossier.md` as the authoritative canon dossier for the five current Convening Table seat-holders, three bloc voices, compromised broker Veyr Salk, and missing Open Hand operatives Tessa Ruun and Iven Marr.
-- Established the current Ash Register inquiry alignment: Dain Orrel, Corven Hale, and Neris Quill form a working containment majority on this issue; Neris remains Black Ledger-aligned and this is tactical, not a permanent bloc pact.
-- Tessa and Iven remain MISSING — NOT CONFIRMED DEAD. Their location, condition, loyalties under pressure, and eventual outcomes remain open.
+- Added `06_FACTIONS/shadow_guild_character_dossier.md` as the authoritative canon dossier for the five current Convening Table seat-holders, three bloc voices, compromised broker Armand Solberg, and missing Open Hand operatives Yuzuki Shinohara and Roland Grimsby.
+- Established the current Ash Register inquiry alignment: Masato Sugiyama, Emmerich Vaust, and Megumi Kondo form a working containment majority on this issue; Neris remains Black Ledger-aligned and this is tactical, not a permanent bloc pact.
+- Yuzuki and Roland remain MISSING — NOT CONFIRMED DEAD. Their location, condition, loyalties under pressure, and eventual outcomes remain open.
 - No new Eidolon path, Origin, universal technique, or Stone rule was introduced.
 
 
 ## 2026-12-20 — The Ash Register Incident story arc canon lock
 - Added `08_STORY_ARCS/shadow_guild_ash_register_incident.md` as the canonical story-arc blueprint for the Shadow Guild's response to Operation Glass Reliquary.
-- Established five movements: renewed Claims discrepancy; Convening Table division; route inquiry into Tessa Ruun and Iven Marr; evidence-based confirmation of Veyr Salk's compromised broker channel; and a bounded confrontation around a prepared relay exploiting Kael's already-established conditional soul-signature trace.
-- The arc's limited outcome: Veyr's channel is formally recognized as a deliberate First Ledger Rule breach; Kael's report is recognized as credible; protected identities remain sealed; the Ash Register remains fragmented; the Guild's internal trust remains damaged.
+- Established five movements: renewed Claims discrepancy; Convening Table division; route inquiry into Yuzuki Shinohara and Roland Grimsby; evidence-based confirmation of Armand Solberg's compromised broker channel; and a bounded confrontation around a prepared relay exploiting Kael's already-established conditional soul-signature trace.
+- The arc's limited outcome: Armand's channel is formally recognized as a deliberate First Ledger Rule breach; Kael's report is recognized as credible; protected identities remain sealed; the Ash Register remains fragmented; the Guild's internal trust remains damaged.
 - No Guild-wide purge, official bounty against Kael, universal anti-Covenant capability, or defeat of Astaroth's network is established.
-- Tessa Ruun and Iven Marr remain MISSING — NOT CONFIRMED DEAD. Veyr's whereabouts, the full compromised-broker list, and a separate Covenant-severance mechanism remain open.
+- Yuzuki Shinohara and Roland Grimsby remain MISSING — NOT CONFIRMED DEAD. Armand's whereabouts, the full compromised-broker list, and a separate Covenant-severance mechanism remain open.
 - Exact saga/chapter placement remains unassigned pending the seven-saga boundary and roadmap reconciliation.
 
 
 ## 2026-12-20 — Black Seraphim faction canon lock
 - Added `06_FACTIONS/black_seraphim.md` as the authoritative faction dossier.
 - Established the Black Seraphim as Astaroth's organized cadre, distinct from all fallen beings, temporary associates, and people coerced into offerings.
-- Established the six-member Inner Choir: Vael Teryn (First Voice), Seris Vhal (Warden of Vows), Odran Kair (Ash Marshal), Elyra Sorn (Keeper of Names), Malrec Thane (Stone Theorist), and Caelis Ruun (Veil Envoy).
+- Established the six-member Inner Choir: Rhaldor Cairn (First Voice), Iseult Draven (Warden of Vows), Merek Durn (Ash Marshal), Meridia Vask (Keeper of Names), Edmund Kalt (Stone Theorist), and Orithan Wex (Veil Envoy).
 - Defined distributed operational layers, command limits, recruitment, resources, internal ideological fractures, and faction relationships.
 - Updated Astaroth's character profile to align his objective with creator-approved canon and link the faction dossier.
 - Preserved all Eternal Soul Stone, Threefold Offering, Amaya/Lunar Anchor, and Soul Rebellion rules. No new Origin, Eidolon path, or universal ability was introduced.
@@ -303,7 +303,7 @@ Last updated: 2026-12-23
 - Demonstrated one bounded ordinary Nullification with a specific memory offering; long-term fate of that memory remains unresolved.
 - Demonstrated all three awakening components distributed among participants, with the forced Covenant recognized but disrupted by Resistance.
 - Amaya altered the threshold phase and prevented Threshold Opening; she did not erase offerings or free the Bound Witness.
-- Malrec's evidence distinguishes the Stone's observed operation from Astaroth's interpretation.
+- Edmund's evidence distinguishes the Stone's observed operation from Astaroth's interpretation.
 - Connected the chamber route to partial Shadow Guild compromise without faction-wide blame.
 - Kael's separate Forced Soul Covenant remains unchanged. Saga/chapter placement remains OPEN.
 
@@ -362,7 +362,7 @@ Last updated: 2026-12-23
 - [x] Reviewed supporting-cast, relationship, Kael, Shadow Guild, Nameless Subject, timeline, visual bible, and production workflow sources.
 - [x] Corrected the timeline's obsolete note that saga boundaries were still awaiting Phase 10.
 - [x] Confirmed Kael's age, voluntary resignation, Covenant/Soul Rebellion limits, and independent objective remain aligned across reviewed sources.
-- [x] Confirmed the Shadow Guild remains decentralized and only partially infiltrated; Tessa Ruun and Iven Marr remain missing, not confirmed dead.
+- [x] Confirmed the Shadow Guild remains decentralized and only partially infiltrated; Yuzuki Shinohara and Roland Grimsby remain missing, not confirmed dead.
 - [x] Confirmed visual authority remains owner-approved anime-forward references; generated art is not canon until accepted.
 - [ ] Continue line-by-line audit of remaining character, faction, artifact, episode, and historical planning documents.
 
@@ -729,19 +729,19 @@ Last updated: 2026-12-23
 
 
 ## Character register — Batch 02
-- Completed `04_CHARACTERS/master_character_register_batch_02.md`: eight Arcane Academy additions (Oren Halewick, Maelis Rook, Ilyra Fen, Nessa Quill, Darius Kade, Tamsin Wren, Corvin Drae, Pell Ardin), each with an AI character-sheet prompt and continuity safeguards.
+- Completed `04_CHARACTERS/master_character_register_batch_02.md`: eight Arcane Academy additions (Yuto Takamine, Elowen Calder, Haruna Kisaragi, Eveline Ketteridge, Hiroki Arisawa, Maren Whitlock, Kengo Nishimura, Nagi Kirishima), each with an AI character-sheet prompt and continuity safeguards.
 - Batch 01 returning characters remain unchanged. Saga II chapter beats and SOLARIUS timing remain as recorded in the master roadmap.
 - Character artwork for Batch 02 has not yet been generated or publisher-QC approved.
 
 ## Character register — Batch 03
-- Completed `04_CHARACTERS/master_character_register_batch_03.md` with eight detailed Lost Kingdom and Lunar Legacy entries: Nyxara, Belial, Vesper, Edrin Solmere, Rhea Thorn, Hadrik Vale, Orveth, and King Avarren.
-- Nyxara, Belial, and Vesper were already named in the 001–200 roadmap; this batch adds visual and character specifications without silently assigning faction status.
+- Completed `04_CHARACTERS/master_character_register_batch_03.md` with eight detailed Lost Kingdom and Lunar Legacy entries: Zorielle, Varkesh, Avelune, Daichi Shindou, Lysandra Fenwick, Shoma Nakajima, Targul, and King Theron Caulfield.
+- Zorielle, Varkesh, and Avelune were already named in the 001–200 roadmap; this batch adds visual and character specifications without silently assigning faction status.
 - Preserved realm/Origin distinctions, Amaya's independent storyline, Eternal Soul Stone constraints, and TSUKUYOMI's planned Chapter 180 awakening.
 - Written prompts are complete; character-sheet artwork and publisher visual QC are pending.
 
 ## 2026-12-23 — Character register Batch 04 integrated
 - Batch 04 is documented in `04_CHARACTERS/master_character_register_batch_04.md`.
-- Eight new author-side character identities cover the Saga IV Abyssal Descent planning range: Liora Venn, Bram Orrel, Ysolde Marr, Caedran Voss, Ithrek, Nemea Rusk, Olyss Vey, and Maera Seln.
+- Eight new author-side character identities cover the Saga IV Abyssal Descent planning range: Saki Tachikawa, Bertram Haldane, Natsumi Naruse, Tristan Wycliffe, Krythos, Sayaka Hoshino, Vionne Arkwell, and Chisato Morimoto.
 - Their functions cover boundary access, community maintenance, living testimony, memory-echo brokerage, a bounded individual cursed-entity threat, archive provenance, Black Seraphim retrieval operations, and return-route custody.
 - All eight have written visual locks and individual English character-sheet prompts. No generated artwork or visual approval is implied.
 - Continuity preserved: the Abyss is not universally hostile; the Quiet Country remains independent; the Black Seraphim hierarchy is unchanged; no one bypasses Veil Accord crossing requirements or Amaya's independent storyline.
@@ -749,7 +749,7 @@ Last updated: 2026-12-23
 
 ## 2026-12-23 — Character register Batch 05 integrated
 - Batch 05 is documented in `04_CHARACTERS/master_character_register_batch_05.md`.
-- Eight new author-side identities cover Saga V — The Divine War (Chapters 301–420): Elian Marrow, Saela Vey, Drevak Sol, Aurelian Dast, Nima Korr, Oryn Tal, Ivara Sen, and Minae Park.
+- Eight new author-side identities cover Saga V — The Divine War (Chapters 301–420): Naoki Fujisawa, Cressida Brackenmere, Renji Kuramoto, Magnus Valtier, Emi Wakabayashi, Corbett Waverly, Violetta Marceau, and Maho Nagasawa.
 - The roster contains six realm delegates with distinct mandates, a local Accord route-seal registrar, and a Human Realm civilian witness.
 - Existing Black Seraphim Inner Choir and Shadow Guild Convening Table names and hierarchy remain unchanged.
 - All eight have written visual locks and individual English character-sheet prompts. Generated artwork, visual QC, and publisher approval are not implied.
@@ -758,7 +758,7 @@ Last updated: 2026-12-23
 
 ## Character register — Batch 06 completed (2026-12-23)
 - Added `04_CHARACTERS/master_character_register_batch_06.md`: eight Saga VI characters, numbered 47–54.
-- Names: Ilyan Merrow, Thessa Orwyn, Othric Vael, Caldra Nivane, Veyra Solenne, Rovan Kestrel, Neris Aven, and Dema Rill.
+- Names: Satoru Hayase, Aurelia Westcott, Dominic Varnell, Koharu Shiraishi, Odette Devereux, Tadashi Minamoto, Claudine Bellamy, and Atsuko Kagawa.
 - The register includes roles, planned debuts, arcs, visual locks, English AI sheet prompts, differentiation, relationships, and continuity safeguards.
 - Canon guardrails preserve Amaya's agency and bounded Lunar Accord, Phase Debt, Stone limits, unresolved Nameless Subject, and incomplete Quiet Assembly records.
 - Artwork and visual approval are not complete; only written character designs are complete.
@@ -766,7 +766,7 @@ Last updated: 2026-12-23
 
 ## Character register — Batch 07 completed (2026-12-23)
 - Added `04_CHARACTERS/master_character_register_batch_07.md`: eight Saga VII characters, numbered 55–62.
-- Names: Elaris Vennor, Tovan Rell, Seryn Olt, Varek Thorne, Isolde Marrin, Halen Voss, Maelin Orra, and Rennic Vale.
+- Names: Selwynne Greymere, Makoto Sakakibara, Eirwen Blackthorne, Kazuya Onodera, Marielle Vauclair, Shigeru Tsukishima, Catriona Everleigh, and Tetsuya Komatsu.
 - The register includes roles, planned debuts, arcs, visual locks, English AI sheet prompts, differentiation, relationships, and continuity safeguards.
 - The seven-batch main-series roster now contains 62 registered identities. This is written roster completion under the current plan, not a claim that all incidental roles are registered.
 - Canon guardrails preserve the Seven Origins / Genesis distinction, First Creator and Subject mysteries, bounded GENESIS NULL and Stone, and Amaya's Lunar Accord agency and costs.
@@ -1348,10 +1348,10 @@ Last updated: 2026-12-23
 
 
 ## 2026-12-24 — Saga II Chapters 061–062 completed
-- Chapter 061 — Arcane Academy: 52 narrative panels. Akira arrives under conditional provisional sponsorship; Oren Halewick confirms orientation-only access and leaves classification pending.
-- Chapter 062 — The New Student: 54 narrative panels. Akira meets Darius Kade, a competitive foil; no ranking test or rank assignment occurs before Chapter 064.
+- Chapter 061 — Arcane Academy: 52 narrative panels. Akira arrives under conditional provisional sponsorship; Yuto Takamine confirms orientation-only access and leaves classification pending.
+- Chapter 062 — The New Student: 54 narrative panels. Akira meets Hiroki Arisawa, a competitive foil; no ranking test or rank assignment occurs before Chapter 064.
 - Akira remains provisional and unclassified. No combat training, NULL SIGHT repeat, SOLARIUS awakening, or medical clearance.
-- Next main-series batch: Chapters 063–064. Chapter 063 introduces Tamsin Wren through the planned residential/roommate beat; Chapter 064 introduces Maelis Rook in the ranking-test oversight role.
+- Next main-series batch: Chapters 063–064. Chapter 063 introduces Maren Whitlock through the planned residential/roommate beat; Chapter 064 introduces Elowen Calder in the ranking-test oversight role.
 
 
 ## 2026-12-24 — FILM-S01 concept revision
