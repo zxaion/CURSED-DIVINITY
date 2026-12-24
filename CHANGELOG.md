@@ -1486,3 +1486,10 @@
 - Added Chapter 074 — The Academy Tournament (50 panels), introducing Natsuki Kisaragi as an independent close-range specialist and demonstrating Counterstep as a learned, fallible method.
 - Maintained Akira's review restrictions: no tournament participation, active-demonstration observation, sparring, apparatus handling, or written medical clearance.
 - Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapters 075–076; Phase 20 audit for 071–080 remains pending.
+
+
+## 2026-12-25 — Saga II Chapters 075–076
+- Added Chapter 075 — First Round (50 panels): Akira wins a supplemental written tactical round against Hiroki through timestamp/source scrutiny and a verified-route decision.
+- Added Chapter 076 — Crimson vs Unwritten (50 panels): Reina Ashford debuts as a disciplined hunter-clan martial artist and physical/ethical rival. Her contest with Akira is non-contact and written; her physical skill is not tested or diminished.
+- Updated the 001–200 chapter roadmap to reconcile the original “Akira fights Reina” beat with his active medical restrictions. The rivalry advances without a physical duel or clearance loophole.
+- Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapters 077–078; Phase 20 audit of 071–080 remains pending.
