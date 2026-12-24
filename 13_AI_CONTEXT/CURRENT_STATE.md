@@ -1361,3 +1361,11 @@ Last updated: 2026-12-23
 - New cast: Mizutani Sota, Kijima Yui, Enomoto Gaku, Tachibana Misato, Kawase Shinya, Ogawa Ryoji, and Ishida Kazuya. They remain film-only draft identities and are not added to the main-series character index.
 - Target manga length: 260 pages; hard maximum 700. Panel layouts are flexible per page. The webtoon format remains undecided.
 - Created a separate film character/environment design prompt file. No image sheets or publisher approval are implied by prompt completion.
+
+
+## 2026-12-24 — FILM-S01 mixed-origin cast and pacing revision
+- Replaced the all-Japanese-style film-only cast names with a deliberate mixed-origin set: Mateo Alvarez, Yui Navarro, Daniel Mercer, Aiko Laurent, Hugo Okabe, Rafael Costa, and Kenji Adler. Character roles, ages, motivations, and visual designs remain unchanged.
+- Updated the film package and all seven design prompts; film-only names remain outside the main-series character index.
+- Aligned the 260-page structure with the publisher-supplied *Peta Pacing Adaptasi Manga ke Anime Movie* (2 pages): Act I pages 1–65; Act II-A pages 66–140; Act II-B pages 141–205; Act III pages 206–260. Working runtime approximately 100 minutes (90–110 range; about 2.6 pages/minute average).
+- Genre-specific pacing keeps the mystery/drama investigation runway broad through approximately page 150 and makes the final resolution concise; midpoint around pages 130–140, All Is Lost by page 205, followed by a short aftermath.
+- Webtoon adaptation remains undecided.
