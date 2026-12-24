@@ -329,3 +329,8 @@
 - [Chapter 053 — NULL SIGHT](09_EPISODES/chapter_053_null_sight.md) — 56 panels
 - [Chapter 054 — One Opening](09_EPISODES/chapter_054_one_opening.md) — 50 panels
 - [Chapter 055 — The First Counter](09_EPISODES/chapter_055_the_first_counter.md) — 52 panels
+
+
+## Chapters 056–057 — Saga I
+- [Chapter 056 — Something Is Wrong](09_EPISODES/chapter_056_something_is_wrong.md) — 52 narrative panels. Bounded medical review; single-event anomaly comparison; no repeat NULL SIGHT or unsupported classification.
+- [Chapter 057 — The Hidden Report](09_EPISODES/chapter_057_the_hidden_report.md) — 54 narrative panels. Records-office cross-reference, missing archive sleeve and restricted-file access-order discrepancy; no sealed content disclosed.
