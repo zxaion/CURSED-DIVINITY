@@ -30,7 +30,7 @@ At home, Akira asks about the old pendant. Amaya gives only the already-establis
 
 - Akira is 17 (working profile) and wears the same approved revised canonical daily outfit established for Chapter 001: predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white T-shirt, dark trousers, blue accent/strap, and black-white-blue high-top sneakers. Preserve the exact Chapter 001 outfit design.
 - Akira's identity remains consistent: layered messy deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build.
-- Amaya is 21 (working profile) and uses the approved identity reference: long silver-lavender layered hair, lavender-purple eyes, elegant facial identity, and dark-violet star-shaped dangling earrings. For the home scene, use her established Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, and minimalist black ankle boots.
+- Amaya is 21 (working profile) and uses the approved identity reference: long silver-lavender layered hair, violet eyes, elegant facial identity, and dark-violet star-shaped dangling earrings. For the home scene, use her established Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, and minimalist black ankle boots.
 - The pendant is described only as an old family object. Do not establish who made it, when it was made, why Amaya has it, or what it does.
 - The pendant does not speak, project symbols, show memories, provide coordinates, reveal a hidden image, or reliably respond to Akira.
 - No supernatural power, transformation, aura, curse, or unexplained visual effect occurs in this chapter.
@@ -53,7 +53,7 @@ Use the project-wide owner-approved premium anime-stylized illustration directio
 
 **AKIRA ANCHOR:** Match the owner-approved Akira reference and Chapter 001. Medium-length layered messy deep-black hair with irregular fringe, deep-black eyes, refined youthful face, tall lean-athletic proportions. revised canonical daily outfit predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only) over a plain white T-shirt, black cargo joggers with blue hanging straps, blue accent/strap, black-white-blue high-top sneakers. Calm observant gaze; dry, understated expressions.
 
-**AMAYA ANCHOR:** Match the owner-approved Amaya reference. Long, voluminous silver-lavender layered hair, luminous lavender-purple eyes, elegant mature-young facial identity, dark-violet star-shaped dangling earrings with metallic details. Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots. Her expression is natural and scene-dependent.
+**AMAYA ANCHOR:** Match the owner-approved Amaya reference. Long, voluminous silver-lavender layered hair, luminous violet eyes, elegant mature-young facial identity, dark-violet star-shaped dangling earrings with metallic details. Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots. Her expression is natural and scene-dependent.
 
 **GENERAL NEGATIVE:** no photorealistic/live-action shift, no 3D game render, no chibi, no exaggerated facial distortion, no malformed hands, no extra or missing fingers, no duplicate people, no inconsistent faces, no outfit changes, no supernatural effects, no text, no watermark, no logo, no speech balloons.
 
@@ -818,7 +818,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 ## 7. Art and lettering QC checklist
 
 - [ ] Akira's face, hair, eyes, proportions, and revised canonical daily outfit match the approved reference and Chapter 001.
-- [ ] Amaya's face, silver-lavender hair, lavender eyes, earrings, and Elegant Casual Design 01 match the approved reference.
+- [ ] Amaya's face, silver-lavender hair, violet eyes, earrings, and Elegant Casual Design 01 match the approved reference.
 - [ ] School and apartment environments remain contemporary and visually consistent.
 - [ ] The display-board mechanism is visually understandable and remains consistent across Panels 03–04 and 10–24.
 - [ ] No supernatural effects, symbols, or pendant activation are introduced.
