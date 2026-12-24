@@ -45,7 +45,7 @@ The story takes place approximately five years before Chapter 001 in Shiomori Ci
 
 The city incident is handled by its own civilian cast and a newly introduced regional Eclipse Order liaison. The event is local in scale. Its records are kept separate from Saga I's evidence groups. No connection is drawn to E-13, the Black Seraphim token, the Kurogane sealed case, the ancient symbol, the Moonveil Pendant, Akira's NULL SIGHT, Astaroth, or Veil.
 
-The film may establish that a regional response office exists, but it must not define the complete hierarchy, full power system, or secret history of the Eclipse Order. Ishida Kazuya's work is limited to this incident and is not used to retroactively explain actions by Soren, Seraphine, or other established characters.
+The film may establish that a regional response office exists, but it must not define the complete hierarchy, full power system, or secret history of the Eclipse Order. Kenji Adler's work is limited to this incident and is not used to retroactively explain actions by Soren, Seraphine, or other established characters.
 
 No creator-reserved mystery is opened or foreshadowed.
 
@@ -57,13 +57,13 @@ When a decommissioned harbor siren begins broadcasting an obsolete evacuation wa
 
 ### Short synopsis
 
-Shiomori City is preparing to redevelop its aging harbor district. Five years before the events of the main series, a contract electrician, Mizutani Sota, is assigned to document and certify the remaining equipment around Hamane Siren Tower No. 4 before the site is cleared. The tower has been disconnected for years. Its public warning equipment is supposed to be inert.
+Shiomori City is preparing to redevelop its aging harbor district. Five years before the events of the main series, a contract electrician, Mateo Alvarez, is assigned to document and certify the remaining equipment around Hamane Siren Tower No. 4 before the site is cleared. The tower has been disconnected for years. Its public warning equipment is supposed to be inert.
 
-At 20:17 on his first evening at the site, the tower broadcasts a short evacuation announcement. The message is old, its route instructions are obsolete, and no active municipal system records the transmission. Kijima Yui, a night-shift dispatcher at the Shiosaki Emergency Control Room, discovers that the same message has appeared on several disconnected receivers. She logs it as an unexplained signal rather than dismissing it as a prank.
+At 20:17 on his first evening at the site, the tower broadcasts a short evacuation announcement. The message is old, its route instructions are obsolete, and no active municipal system records the transmission. Yui Navarro, a night-shift dispatcher at the Shiosaki Emergency Control Room, discovers that the same message has appeared on several disconnected receivers. She logs it as an unexplained signal rather than dismissing it as a prank.
 
-Their investigation brings them to Enomoto Gaku, a retired harbor-siren technician who recognizes the recording as an old test announcement. He remembers the voice, the cadence, and the route number—but cannot explain how a disconnected tower could broadcast it. The city disaster-prevention supervisor, Tachibana Misato, wants the reports verified before issuing public statements. Port maintenance supervisor Kawase Shinya refuses unscheduled access to the tower because its structure is unsafe. Redevelopment director Ogawa Ryoji argues that a speculative incident should not freeze a major civic project.
+Their investigation brings them to Daniel Mercer, a retired harbor-siren technician who recognizes the recording as an old test announcement. He remembers the voice, the cadence, and the route number—but cannot explain how a disconnected tower could broadcast it. The city disaster-prevention supervisor, Aiko Laurent, wants the reports verified before issuing public statements. Port maintenance supervisor Hugo Okabe refuses unscheduled access to the tower because its structure is unsafe. Redevelopment director Rafael Costa argues that a speculative incident should not freeze a major civic project.
 
-As the signal repeats, the city begins to lose confidence in its emergency warnings. Residents hear the obsolete route instructions and start asking which evacuation map is still valid. A discreet regional Eclipse Order liaison, Ishida Kazuya, arrives to preserve evidence and assess whether the signal is an anomalous event. He warns the team not to call it a prediction, a message from the future, or a deliberate warning. The only confirmed fact is that the recording is appearing where it should not.
+As the signal repeats, the city begins to lose confidence in its emergency warnings. Residents hear the obsolete route instructions and start asking which evacuation map is still valid. A discreet regional Eclipse Order liaison, Kenji Adler, arrives to preserve evidence and assess whether the signal is an anomalous event. He warns the team not to call it a prediction, a message from the future, or a deliberate warning. The only confirmed fact is that the recording is appearing where it should not.
 
 A severe coastal storm approaches. This time, a real hazard requires a coordinated public response. The false broadcast threatens to direct residents toward an outdated route that is partially blocked by construction. Yui must decide whether to remain inside the approved script or ask Misato to authorize a clear correction. Sota and Gaku must distinguish the usable parts of the old infrastructure from equipment that should never be trusted again. Shinya must choose between protecting the redevelopment schedule and supporting a safe inspection. Ryoji must face the public consequences of treating uncertainty as a reason for silence.
 
@@ -90,7 +90,7 @@ The story begins with characters who treat infrastructure as background: a syste
 
 All names below are film-only and are not to be added to the main-series character index unless explicitly promoted by the publisher. Official display order is Japanese surname-first order.
 
-### 1) Mizutani Sota — protagonist
+### 1) Mateo Alvarez — protagonist
 - **Age:** 26.
 - **Role:** Municipal electrical restoration contractor; lead investigator from the infrastructure side.
 - **Objective:** Complete the tower's decommissioning audit and determine why equipment recorded as disconnected is still producing a signal.
@@ -101,9 +101,9 @@ All names below are film-only and are not to be added to the main-series charact
 - **Visual identity:** Lean working build, slightly long limbs, narrow shoulders, sun-warmed skin, short dark chestnut hair with a single stubborn cowlick at the back-right, dark brown eyes, straight nose, faint under-eye tiredness. Navy maintenance jacket with copper-brown zipper pulls, slate work shirt, charcoal work trousers, orange utility pouch, scuffed safety shoes, analog wristwatch. No fantasy accessories.
 - **Silhouette anchor:** Narrow vertical silhouette, orange utility pouch, rolled inspection plan.
 - **Palette:** Navy, slate, muted copper, workwear orange.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Mizutani Sota, a 26-year-old municipal electrical restoration contractor. Show one consistent character in front, side, back, and three-quarter full-body views; face close-up; neutral, skeptical, focused, embarrassed, and quietly resolved expressions; and separate workwear details. He has a lean practical build, sun-warmed skin, narrow shoulders, slightly long limbs, short dark chestnut hair with one stubborn cowlick at the back-right, dark brown eyes, and a straight, understated face. His outfit is a navy maintenance jacket with copper-brown zipper pulls, slate work shirt, charcoal work trousers, a compact orange utility pouch at the right hip, scuffed dark safety shoes, and a plain analog wristwatch. Include a folded inspection plan, flashlight, and ordinary voltage tester as prop callouts; do not depict technical operating instructions. Keep the design grounded, contemporary, and occupationally believable. Do not add armor, robes, glowing eyes, magic, weapons, oversized accessories, or a generic fantasy hero silhouette. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Mateo Alvarez, a 26-year-old municipal electrical restoration contractor. Show one consistent character in front, side, back, and three-quarter full-body views; face close-up; neutral, skeptical, focused, embarrassed, and quietly resolved expressions; and separate workwear details. He has a lean practical build, sun-warmed skin, narrow shoulders, slightly long limbs, short dark chestnut hair with one stubborn cowlick at the back-right, dark brown eyes, and a straight, understated face. His outfit is a navy maintenance jacket with copper-brown zipper pulls, slate work shirt, charcoal work trousers, a compact orange utility pouch at the right hip, scuffed dark safety shoes, and a plain analog wristwatch. Include a folded inspection plan, flashlight, and ordinary voltage tester as prop callouts; do not depict technical operating instructions. Keep the design grounded, contemporary, and occupationally believable. Do not add armor, robes, glowing eyes, magic, weapons, oversized accessories, or a generic fantasy hero silhouette. Clean black-and-white manga linework with a restrained color palette reference.
 
-### 2) Kijima Yui — co-protagonist
+### 2) Yui Navarro — co-protagonist
 - **Age:** 24.
 - **Role:** Night-shift emergency-dispatch operator; the film's public-communication and human-safety point of view.
 - **Objective:** Establish whether the tower's broadcast is entering the emergency system and prevent conflicting instructions from reaching residents.
@@ -114,9 +114,9 @@ All names below are film-only and are not to be added to the main-series charact
 - **Visual identity:** Compact athletic build, warm beige skin, short ink-black bob cut just below the jaw with a clean blunt fringe, dark hazel eyes, small mole below the left eye. Moss-green dispatch jacket over an ivory knit top, deep burgundy straight-leg trousers, black low-profile shoes, a simple red hair clip on the right side, and a practical single-ear headset.
 - **Silhouette anchor:** Jaw-length bob, moss-green jacket, single-ear headset.
 - **Palette:** Moss green, ivory, burgundy, soft black.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Kijima Yui, a 24-year-old emergency-dispatch operator. Show front, side, back, and three-quarter full-body turnarounds of the same woman, face close-up, and expressions for concentration, concern, impatience, professional calm, and relief. She has a compact athletic build, warm beige skin, short ink-black bob hair ending just below the jaw, a precise blunt fringe, dark hazel eyes, and one small mole below the left eye. Her contemporary work outfit is a moss-green dispatch jacket over an ivory knit top, deep burgundy straight-leg trousers, black low-profile shoes, a small red hair clip on the right side, and a single-ear communication headset. Include headset, ID holder, desk radio, and shift notebook callouts. Make her silhouette clearly different from every other female character: compact, practical, short-haired, and visibly occupational rather than ornamental. No fantasy jewelry, flowing gowns, glowing effects, weapons, or decorative armor. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Yui Navarro, a 24-year-old emergency-dispatch operator. Show front, side, back, and three-quarter full-body turnarounds of the same woman, face close-up, and expressions for concentration, concern, impatience, professional calm, and relief. She has a compact athletic build, warm beige skin, short ink-black bob hair ending just below the jaw, a precise blunt fringe, dark hazel eyes, and one small mole below the left eye. Her contemporary work outfit is a moss-green dispatch jacket over an ivory knit top, deep burgundy straight-leg trousers, black low-profile shoes, a small red hair clip on the right side, and a single-ear communication headset. Include headset, ID holder, desk radio, and shift notebook callouts. Make her silhouette clearly different from every other female character: compact, practical, short-haired, and visibly occupational rather than ornamental. No fantasy jewelry, flowing gowns, glowing effects, weapons, or decorative armor. Clean black-and-white manga linework with a restrained color palette reference.
 
-### 3) Enomoto Gaku — retired technician
+### 3) Daniel Mercer — retired technician
 - **Age:** 63.
 - **Role:** Retired harbor-siren technician and keeper of the system's local maintenance history.
 - **Objective:** Help identify the recording and establish which equipment was actually removed or disconnected.
@@ -127,9 +127,9 @@ All names below are film-only and are not to be added to the main-series charact
 - **Visual identity:** Short, sturdy build; weathered tan skin; broad nose; deep smile lines; salt-and-pepper hair cropped close; thick grey brows; dark eyes; faded rust-orange harbor jacket, navy wool scarf, charcoal trousers, old brown work shoes, and a plain flat cap. His hands are visibly aged but not exaggerated.
 - **Silhouette anchor:** Stocky frame, flat cap, rust-orange jacket, navy scarf.
 - **Palette:** Faded rust, navy, tobacco brown, grey.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Enomoto Gaku, a 63-year-old retired harbor-siren technician. Show full-body front, side, back, and three-quarter views, face close-up, and expressions for dry humor, guarded worry, technical concentration, regret, and acceptance. He is short and sturdy, with weathered tan skin, a broad nose, deep smile lines, close-cropped salt-and-pepper hair, thick grey brows, and dark eyes. His everyday outfit is a faded rust-orange harbor jacket, navy wool scarf, charcoal work trousers, worn brown shoes, and a plain dark flat cap. Add a small canvas tool pouch, old maintenance notebook, and cassette case as prop callouts. His design should communicate age and practical experience without making him a caricature. No robes, armor, supernatural ornament, oversized tools, weapons, or fantasy effects. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Daniel Mercer, a 63-year-old retired harbor-siren technician. Show full-body front, side, back, and three-quarter views, face close-up, and expressions for dry humor, guarded worry, technical concentration, regret, and acceptance. He is short and sturdy, with weathered tan skin, a broad nose, deep smile lines, close-cropped salt-and-pepper hair, thick grey brows, and dark eyes. His everyday outfit is a faded rust-orange harbor jacket, navy wool scarf, charcoal work trousers, worn brown shoes, and a plain dark flat cap. Add a small canvas tool pouch, old maintenance notebook, and cassette case as prop callouts. His design should communicate age and practical experience without making him a caricature. No robes, armor, supernatural ornament, oversized tools, weapons, or fantasy effects. Clean black-and-white manga linework with a restrained color palette reference.
 
-### 4) Tachibana Misato — municipal disaster-prevention supervisor
+### 4) Aiko Laurent — municipal disaster-prevention supervisor
 - **Age:** 41.
 - **Role:** Public-safety authority who must decide what the city can responsibly announce.
 - **Objective:** Protect residents while keeping official instructions accurate and legally accountable.
@@ -140,9 +140,9 @@ All names below are film-only and are not to be added to the main-series charact
 - **Visual identity:** Average height, upright posture, softly angular face, dark brown eyes, shoulder-length dark brown hair tied in a low knot, thin rectangular glasses. Taupe-grey office blazer, pale blue blouse, dark navy tapered trousers, modest black flats, silver analog watch, and a structured document folder.
 - **Silhouette anchor:** Low hair knot, rectangular glasses, structured folder.
 - **Palette:** Taupe, pale blue, navy, silver.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Tachibana Misato, a 41-year-old municipal disaster-prevention supervisor. Show front, side, back, and three-quarter full-body views; face close-up; and expressions for measured concern, formal authority, skepticism, difficult decision, and relief. She has an average-height build and upright posture, a softly angular face, dark brown eyes, shoulder-length dark brown hair tied into a low knot, and thin rectangular glasses. Her work outfit is a taupe-grey office blazer, pale blue blouse, dark navy tapered trousers, modest black flats, a simple silver analog watch, and a structured document folder. Include office ID, route map folder, and pen details. Avoid making her a generic fantasy scholar or aristocrat; she is a contemporary public official. No flowing cape, ornate accessories, glowing effects, armor, or weapons. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Aiko Laurent, a 41-year-old municipal disaster-prevention supervisor. Show front, side, back, and three-quarter full-body views; face close-up; and expressions for measured concern, formal authority, skepticism, difficult decision, and relief. She has an average-height build and upright posture, a softly angular face, dark brown eyes, shoulder-length dark brown hair tied into a low knot, and thin rectangular glasses. Her work outfit is a taupe-grey office blazer, pale blue blouse, dark navy tapered trousers, modest black flats, a simple silver analog watch, and a structured document folder. Include office ID, route map folder, and pen details. Avoid making her a generic fantasy scholar or aristocrat; she is a contemporary public official. No flowing cape, ornate accessories, glowing effects, armor, or weapons. Clean black-and-white manga linework with a restrained color palette reference.
 
-### 5) Kawase Shinya — port maintenance supervisor
+### 5) Hugo Okabe — port maintenance supervisor
 - **Age:** 35.
 - **Role:** Port facility maintenance supervisor; controls safe physical access to the old tower and harbor yard.
 - **Objective:** Prevent workers from entering an unsafe structure or disrupting active port operations.
@@ -153,9 +153,9 @@ All names below are film-only and are not to be added to the main-series charact
 - **Visual identity:** Broad-shouldered, sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, square jaw. Olive work jacket with graphite shoulder panels, faded grey coverall trousers, yellow reflective bands only at cuffs and lower legs, black safety boots, and a metal key clip.
 - **Silhouette anchor:** Broad shoulders, olive jacket, reflective cuff bands.
 - **Palette:** Olive, graphite, muted safety yellow, black.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Kawase Shinya, a 35-year-old port maintenance supervisor. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for professional caution, irritation, concentration, protectiveness, and reluctant agreement. He has a broad-shouldered sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, and a square jaw. His work clothes are an olive maintenance jacket with graphite shoulder panels, faded grey coverall trousers, restrained yellow reflective bands only at cuffs and lower legs, black safety boots, and a simple metal key clip. Include work ID, key clip, maintenance log, and safety helmet as practical props. Keep the reflective markings realistic and limited. No tactical armor, combat gear, magical markings, weapons, or exaggerated muscles. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Hugo Okabe, a 35-year-old port maintenance supervisor. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for professional caution, irritation, concentration, protectiveness, and reluctant agreement. He has a broad-shouldered sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, and a square jaw. His work clothes are an olive maintenance jacket with graphite shoulder panels, faded grey coverall trousers, restrained yellow reflective bands only at cuffs and lower legs, black safety boots, and a simple metal key clip. Include work ID, key clip, maintenance log, and safety helmet as practical props. Keep the reflective markings realistic and limited. No tactical armor, combat gear, magical markings, weapons, or exaggerated muscles. Clean black-and-white manga linework with a restrained color palette reference.
 
-### 6) Ogawa Ryoji — redevelopment director and human opposition
+### 6) Rafael Costa — redevelopment director and human opposition
 - **Age:** 48.
 - **Role:** Director of the harbor redevelopment project; institutional and schedule pressure opposing the investigation.
 - **Objective:** Keep the project on schedule, protect its funding, and avoid causing public panic over a signal that has not been verified.
@@ -166,9 +166,9 @@ All names below are film-only and are not to be added to the main-series charact
 - **Visual identity:** Tall average build, neat side-parted black hair with subtle grey at both temples, narrow dark eyes, long oval face, clean-shaven. Dark chocolate-brown overcoat, white shirt, muted steel-blue tie, charcoal trousers, polished dark shoes, and a restrained steel wristwatch.
 - **Silhouette anchor:** Long dark overcoat, precise side part, slim document case.
 - **Palette:** Chocolate brown, white, steel blue, charcoal.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Ogawa Ryoji, a 48-year-old harbor redevelopment director. Show front, side, back, and three-quarter full-body views, face close-up, and expressions for diplomatic confidence, impatience, strategic concern, defensiveness, and accountability. He is tall with an average build, a long oval face, narrow dark eyes, neat side-parted black hair with subtle grey at both temples, and a clean-shaven face. His outfit is a dark chocolate-brown overcoat over a white shirt and muted steel-blue tie, charcoal trousers, polished dark shoes, and a restrained steel wristwatch. Add a slim document case and redevelopment plan roll as props. His design should be polished and corporate, not villainous fantasy styling. No black armor, capes, glowing eyes, weapons, horns, or supernatural motifs. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Rafael Costa, a 48-year-old harbor redevelopment director. Show front, side, back, and three-quarter full-body views, face close-up, and expressions for diplomatic confidence, impatience, strategic concern, defensiveness, and accountability. He is tall with an average build, a long oval face, narrow dark eyes, neat side-parted black hair with subtle grey at both temples, and a clean-shaven face. His outfit is a dark chocolate-brown overcoat over a white shirt and muted steel-blue tie, charcoal trousers, polished dark shoes, and a restrained steel wristwatch. Add a slim document case and redevelopment plan roll as props. His design should be polished and corporate, not villainous fantasy styling. No black armor, capes, glowing eyes, weapons, horns, or supernatural motifs. Clean black-and-white manga linework with a restrained color palette reference.
 
-### 7) Ishida Kazuya — regional Eclipse Order liaison
+### 7) Kenji Adler — regional Eclipse Order liaison
 - **Age:** 32.
 - **Role:** A newly introduced regional field liaison assigned to assess and preserve evidence of the local anomaly. He is not a combat mentor and does not solve the civic crisis for the protagonists.
 - **Objective:** Determine whether the signal qualifies for a restricted incident record and keep unsupported explanations out of the report.
@@ -179,7 +179,7 @@ All names below are film-only and are not to be added to the main-series charact
 - **Visual identity:** Medium height, slim but not delicate, neutral light-olive skin, straight dark eyes, short black hair with a soft side part and natural volume, no unusual eye or hair color. Slate-grey civilian coat, muted burgundy scarf, dark crew-neck sweater, straight black trousers, ordinary leather shoes, discreet field ID wallet, and compact notebook. No visible insignia.
 - **Silhouette anchor:** Slate coat, burgundy scarf, compact notebook.
 - **Palette:** Slate grey, muted burgundy, charcoal, faded silver.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Ishida Kazuya, a 32-year-old regional field liaison for a discreet organization. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for neutral attention, quiet concern, careful skepticism, restrained urgency, and empathy. He has a medium-height slim build, light-olive skin, straight dark eyes, short natural black hair with a soft side part, and ordinary contemporary facial features. His civilian outfit is a slate-grey coat, muted burgundy scarf, dark crew-neck sweater, straight black trousers, ordinary leather shoes, a discreet field ID wallet, and compact notebook. He must look like a believable professional who could pass unnoticed in a Japanese coastal city, not a fantasy agent. No insignia, robes, armor, glowing effects, weapons, unusual eye colors, or supernatural accessories. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Kenji Adler, a 32-year-old regional field liaison for a discreet organization. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for neutral attention, quiet concern, careful skepticism, restrained urgency, and empathy. He has a medium-height slim build, light-olive skin, straight dark eyes, short natural black hair with a soft side part, and ordinary contemporary facial features. His civilian outfit is a slate-grey coat, muted burgundy scarf, dark crew-neck sweater, straight black trousers, ordinary leather shoes, a discreet field ID wallet, and compact notebook. He must look like a believable professional who could pass unnoticed in a Japanese coastal city, not a fantasy agent. No insignia, robes, armor, glowing effects, weapons, unusual eye colors, or supernatural accessories. Clean black-and-white manga linework with a restrained color palette reference.
 
 ## 6. New city and locations
 
@@ -209,7 +209,7 @@ A fictional Japanese coastal port city with a commuter rail link, older resident
 The central opposing force is the **unexplained broadcast anomaly**, provisionally called the “No. 4 Signal” by the cast. This is only a local working label, not a universal curse classification.
 
 ### Secondary opposition
-The human opposition is the conflict between schedule, reputation, public safety, and uncertain evidence. Ogawa Ryoji pressures the group to avoid delaying redevelopment without proof. He is not secretly behind the anomaly and is not a supernatural villain.
+The human opposition is the conflict between schedule, reputation, public safety, and uncertain evidence. Rafael Costa pressures the group to avoid delaying redevelopment without proof. He is not secretly behind the anomaly and is not a supernatural villain.
 
 ### Local phenomenon boundaries
 - The signal is a short emergency recording that appears from a decommissioned tower and a small number of old receivers.
@@ -225,74 +225,77 @@ The human opposition is the conflict between schedule, reputation, public safety
 They can verify which route information is current, preserve and compare the recordings, coordinate a transparent public message, protect residents from conflicting instructions, and ensure the old infrastructure is no longer treated as a reliable warning source.
 
 ### What remains unresolved
-They do not identify who or what caused the anomalous signal. Ishida Kazuya records the incident as unresolved and transfers the evidence under controlled custody. The community's response is complete even though the supernatural explanation is not.
+They do not identify who or what caused the anomalous signal. Kenji Adler records the incident as unresolved and transfers the evidence under controlled custody. The community's response is complete even though the supernatural explanation is not.
 
 ## 8. Feature structure and page budget
 
 **Target total: 260 pages. Hard maximum: 700 pages.**  
-Panel layouts are flexible on every page. Manga page design is not governed by the main-series webtoon chapter panel count.
+**Pacing reference:** *Peta Pacing Adaptasi Manga ke Anime Movie*, supplied by the publisher, pages 1–2. The reference uses a three-act feature structure, an approximate 2.6 manga-pages-per-minute planning ratio, and a 90–110 minute runtime (100 minutes as its working benchmark). This package adopts its page curve while retaining flexibility for the mystery/drama genre.
 
-### Part I — A Warning from an Empty Tower (Pages 1–52)
-- **Opening image:** A wet harbor before dawn. The siren tower stands above a neighborhood that has learned to ignore it.
-- Establish Sota's decommissioning assignment, Yui's night shift, and the city's redevelopment plan.
-- At 20:17 the tower broadcasts an old evacuation message.
-- Yui logs a matching signal from an old receiver.
-- Gaku identifies the recording as a former municipal test message.
-- **Turning point:** The city confirms that no active system should be able to produce the signal.
+**Proposed runtime:** approximately 100 minutes, with a working range of 90–110 minutes. The 2.6 pages/minute figure is a planning average, not a rigid conversion formula. Dialogue-heavy scenes may need more screen time per page; wide visual or action pages may move faster.
 
-### Part II — A Map Left Behind (Pages 53–112)
-- Sota and Yui compare equipment records, old route maps, and receiver logs.
-- Gaku explains what he remembers, carefully separating memory from written records.
-- Misato demands verification before any public announcement.
-- Shinya refuses unsafe access until the inspection is authorized.
-- Ogawa presses for the redevelopment schedule to remain intact.
-- Ishida arrives and establishes the distinction between a recorded observation and an explanation.
-- **Midpoint:** The old message directs residents to a route that no longer matches the current evacuation plan.
+| Structural unit | Manga pages | Approx. share | Runtime guide | Narrative function |
+|---|---:|---:|---:|---|
+| Act I — Setup & Inciting Incident | 1–65 | 25% | 20–25 min | Establish Shiomori, the cast, the decommissioned tower, and the first impossible broadcast that forces investigation. |
+| Act II-A — Exploration & Rising Action | 66–140 | 29% | 25–30 min | Compare records and testimony, introduce institutional resistance, and reach the midpoint revelation around pages 130–140: the obsolete route is still being transmitted and is materially unsafe. |
+| Act II-B — Pressure & All Is Lost | 141–205 | 25% | 20–25 min | Public trust fractures, the real storm deadline closes in, the construction barrier exposes the route danger, and the group's first communication plan fails. |
+| Act III — Climax & Resolution | 206–260 | 21% | 20–25 min | Coordinate a verified public response, isolate the old tower, show consequences, and allow a short reflective aftermath. |
 
-### Part III — When the Sea Changes (Pages 113–190)
-- The signal repeats and public confidence begins to fracture.
-- The group finds that copies of the recording survive on devices that should not be receiving the tower.
-- The approaching storm creates an actual public-safety deadline, independent of the anomaly.
-- Sota recognizes that the tower's technical state and its social authority are different problems.
-- Yui and Misato disagree about when and how to correct the public record.
-- Ogawa's schedule pressure becomes untenable as the construction barrier blocks part of the obsolete route.
-- **Crisis:** A real storm warning arrives while the No. 4 Signal repeats. The city cannot let residents confuse the old message with the verified warning.
+This is a three-act structure with Act II divided into two production movements. The midpoint belongs around pages 130–145; the Act II low point must land by page 205 so the final act has room for action and resolution.
 
-### Part IV — The Message We Choose (Pages 191–252)
-- Misato authorizes a clear correction that distinguishes the unverified recording from the real storm instructions.
-- Yui coordinates the message with current route information and neighborhood contacts.
-- Sota and Shinya verify that the old tower will not be used as an authoritative source.
-- Gaku hands over his original maintenance records and the test cassette.
-- Ogawa approves a limited construction pause and releases historical site records.
-- The public follows the current verified route; the city responds through human coordination rather than a supernatural victory.
-- Ishida and the regional team isolate the remaining evidence without claiming to know its origin.
-- **Climax:** The city completes the storm response without relying on the old broadcast. The tower falls silent during the controlled post-event procedure; the reason for the original anomaly remains unknown.
+Because the story is a supernatural mystery / civic drama, preserve a relatively broad setup and investigation runway through approximately page 150, then keep the final resolution concise and decisive. Do not extend the ending merely to use the page budget. If an emotional gap or time jump needs bridging, use a 60–90 second montage at an act transition rather than adding repetitive pages.
 
-### Epilogue — A Record That Stays Open (Pages 253–260)
-- The tower is formally retired and its recording stored with a clear unresolved label.
-- Sota accepts continued local work.
-- Yui begins helping revise emergency communication procedures.
-- Gaku visits the new public route map and sees his old route corrected rather than erased.
-- Ishida submits a short report to the regional office: observed, corroborated, unresolved.
-- **Final image:** The harbor at sunrise. The tower is silent; a new evacuation map is visible at street level, where residents can actually use it.
+### Act I — Setup & Inciting Incident (Pages 1–65)
+- Establish Mateo's decommissioning assignment, Yui's night shift, and Shiomori's redevelopment plan through concrete work routines.
+- At 20:17, Hamane Siren Tower No. 4 broadcasts an obsolete evacuation message.
+- Yui logs a matching signal from a receiver that should be disconnected.
+- Daniel recognizes the recording as an old municipal test announcement but cannot explain the transmission.
+- **Act I turn:** the city verifies that no active system should be able to produce the signal; the team commits to a documented investigation.
 
+### Act II-A — Exploration & Rising Action (Pages 66–140)
+- Mateo and Yui compare equipment records, route maps, and receiver logs.
+- Daniel separates his memory of the old test from what the surviving records actually prove.
+- Aiko requires verification before a public statement; Hugo refuses unsafe tower access until an authorized inspection is arranged.
+- Rafael presses to protect the redevelopment schedule.
+- Kenji arrives as a limited regional liaison and distinguishes observation from explanation.
+- **Midpoint (around pages 130–140):** the group confirms that the obsolete evacuation route is still being broadcast and no longer matches the safe current route. The incident is no longer a harmless technical curiosity; it has a direct public consequence.
+
+### Act II-B — Pressure & All Is Lost (Pages 141–205)
+- Repeated broadcasts erode public confidence in the city's warning systems.
+- A severe coastal storm approaches independently of the anomaly.
+- The team finds that copies of the old message appear on receivers that should not be receiving the tower.
+- A construction barrier partially blocks the obsolete route, making the broadcast actively dangerous if followed.
+- Yui and Aiko attempt to prepare a correction, but the city's channels and approval process cannot yet deliver one consistent message.
+- Rafael's schedule pressure and the city's reluctance to speak before verification deepen the delay.
+- **All Is Lost (by page 205):** the genuine storm warning arrives while the No. 4 Signal repeats; the old route is visibly compromised, the public is hearing two conflicting warnings, and the team's first response plan has failed. The characters must abandon the assumption that one central announcement will restore trust.
+
+### Act III — Climax & Resolution (Pages 206–260)
+- Aiko authorizes a transparent correction that clearly separates the unverified recording from the real storm instructions.
+- Yui coordinates current route information through staffed control points, neighborhood contacts, and direct announcements.
+- Mateo and Hugo verify that the old tower cannot be treated as an authoritative source.
+- Daniel hands over the surviving maintenance records and test cassette.
+- Rafael approves a limited construction pause and releases relevant site records.
+- Residents follow the verified route through coordinated human channels rather than a supernatural victory.
+- Kenji and the regional team preserve and isolate the remaining evidence without claiming to know its origin.
+- **Climax:** the city completes its storm response without relying on the obsolete broadcast. The tower falls silent during a controlled post-event procedure; the original anomaly remains unresolved.
+- **Denouement / aftermath (final 5–10 minutes):** the tower is formally retired, records are preserved, and the characters show what changed in their civic responsibilities. End on a quiet harbor image rather than another mystery escalation.
 ## 9. Sequence outline
 
-1. **The Assignment** — Pages 1–12; Hamane Siren Tower No. 4. Sota inspects the decommissioning file and finds a mismatch between the map and the visible equipment.
-2. **Twenty-Seventeen** — Pages 13–25; tower and Shiosaki control room. The first unexplained announcement is heard and logged.
-3. **A Voice from the Test Tape** — Pages 26–39; Gaku's home workshop. Gaku recognizes the recording but refuses to claim more than he remembers.
-4. **The Route That No Longer Exists** — Pages 40–52; Tohama Arcade and municipal route boards. Residents discuss conflicting route information.
-5. **Records Against Memory** — Pages 53–71; Municipal Records Annex. Sota and Yui compare old plans and current revisions.
-6. **The Locked Gate** — Pages 72–88; Kurose Harbor Yard. Shinya refuses unsafe access; Misato establishes an authorized inspection window.
-7. **A Quiet Observer** — Pages 89–104; temporary municipal office. Ishida arrives, preserves the evidence, and challenges premature explanations.
-8. **The Wrong Map** — Pages 105–112; Aritani Hill approach. The group confirms that the broadcast route is obsolete.
-9. **The City Hears It Again** — Pages 113–134; market arcade, station concourse, and residential streets. Public confidence begins to erode.
-10. **Two Warnings** — Pages 135–157; emergency control room. The actual storm warning is verified while the anomalous broadcast repeats.
-11. **The Construction Barrier** — Pages 158–176; Nishiura Breakwater Road and port yard. Ogawa's project conflicts with the current evacuation route.
-12. **A Message Without Certainty** — Pages 177–190; control room. Yui and Misato negotiate a transparent public correction.
-13. **The City Moves Together** — Pages 191–221; city-wide. Current route instructions are communicated by several ordinary, coordinated channels.
-14. **No. 4 Falls Silent** — Pages 222–252; tower and harbor yard. The tower is taken out of public service under controlled custody; origin remains unresolved.
-15. **A Record That Stays Open** — Pages 253–260; records annex and harbor. The city preserves what is known and clearly labels what is not.
+1. **The Assignment** — Pages 1–15; Hamane Siren Tower No. 4. Mateo inspects the decommissioning file and finds a mismatch between the map and the visible equipment.
+2. **Twenty-Seventeen** — Pages 16–30; tower and Shiosaki control room. The first unexplained announcement is heard and logged.
+3. **A Voice from the Test Tape** — Pages 31–47; Daniel's home workshop. Daniel recognizes the recording but refuses to claim more than he remembers.
+4. **The Route That No Longer Exists** — Pages 48–65; Tohama Arcade and municipal route boards. Residents discuss conflicting route information; the first-act commitment to investigate is made.
+5. **Records Against Memory** — Pages 66–84; Municipal Records Annex. Mateo and Yui compare old plans and current revisions.
+6. **The Locked Gate** — Pages 85–102; Kurose Harbor Yard. Hugo refuses unsafe access; Aiko establishes an authorized inspection window.
+7. **A Quiet Observer** — Pages 103–121; temporary municipal office. Kenji arrives, preserves the evidence, and challenges premature explanations.
+8. **The Wrong Map** — Pages 122–140; Aritani Hill approach. The team confirms that the obsolete route is still being transmitted and no longer matches the safe current route. **Midpoint.**
+9. **The City Hears It Again** — Pages 141–158; market arcade, station concourse, and residential streets. Public confidence begins to fracture.
+10. **Two Warnings** — Pages 159–178; emergency control room. The real storm warning is verified while the anomalous broadcast repeats.
+11. **The Construction Barrier** — Pages 179–192; Nishiura Breakwater Road and port yard. The obsolete route is visibly compromised; the first response plan cannot be implemented cleanly.
+12. **A Message Without Certainty** — Pages 193–205; control room. The public channels remain divided, and the first attempt at a correction fails. **All Is Lost / Act II break.**
+13. **The City Moves Together** — Pages 206–230; city-wide. Aiko authorizes a transparent correction; Yui coordinates current route instructions through several ordinary channels.
+14. **No. 4 Falls Silent** — Pages 231–250; tower and harbor yard. Mateo and Hugo secure the old system under controlled custody; the origin remains unresolved.
+15. **A Record That Stays Open** — Pages 251–260; records annex and harbor. The city preserves what is known and clearly labels what is not; the final pages provide quiet aftermath.
 
 ## 10. Canon-connection ledger
 
@@ -302,7 +305,7 @@ Panel layouts are flexible on every page. Manga page design is not governed by t
 | Localized curse phenomena | Established series premise | One unresolved broadcast anomaly | New local incident | Do not universalize its behavior |
 | Evidence discipline | Saga I research and investigation standards | Characters separate observation, verification, and hypothesis | Thematic reinforcement | Do not imply this event is the source of Saga I evidence |
 | Civic consequences | Broader main-series world | City workers and residents respond to a hidden-world disturbance | New companion material | Do not retell any Saga I crisis |
-| Regional Eclipse Order response | Organization already exists | Ishida Kazuya acts as a limited liaison | New character and local role | No unsupported hierarchy reveal |
+| Regional Eclipse Order response | Organization already exists | Kenji Adler acts as a limited liaison | New character and local role | No unsupported hierarchy reveal |
 | Shiomori City and locations | None | Entirely new geography | Proposed original addition | Keep the city distinct from established settings |
 | Seven film-only characters | None | Entirely new cast | Proposed original additions | Do not add to main roster without promotion |
 | No. 4 Signal | None | One bounded anomalous incident | Proposed original addition | No causal link to E-13 or other mysteries |
@@ -310,18 +313,22 @@ Panel layouts are flexible on every page. Manga page design is not governed by t
 ## 11. Naming and visual-distinctiveness audit
 
 - **Reference checked:** Current deduplicated character index, including the main-series roster, named faction personnel, historical founders, and creator-reserved Veil entry.
-- **New full names:** Mizutani Sota; Kijima Yui; Enomoto Gaku; Tachibana Misato; Kawase Shinya; Ogawa Ryoji; Ishida Kazuya.
-- **Exact full-name collision:** None identified against the checked index.
-- **Distinctive given-name/surname collision:** None identified against the checked index.
-- **Sound-alike review:** Names are grounded Japanese-style forms and are not phonetic variants of the current fantasy-leaning main roster names.
+- **New full names:** Mateo Alvarez; Yui Navarro; Daniel Mercer; Aiko Laurent; Hugo Okabe; Rafael Costa; Kenji Adler.
+- **Naming mix:** The cast deliberately combines Spanish-, English-/German-, French-, and Japanese-influenced naming patterns. The mix is grounded in individual backgrounds and the contemporary port-city setting; the cast is not uniformly Japanese-named.
+- **Exact full-name collision:** None identified against the checked main-series index and Batch 01–08 registers.
+- **Given-name/surname collision:** No exact reuse of a registered main-series given name or surname was identified in the checked registers.
+- **Sound-alike review:** The seven combinations were selected to avoid obvious near-homophones and distinctive syllable-pattern overlap with registered identities. This is a documented editorial collision check, not a claim that no person anywhere shares these names.
 - **Visual separation:** The cast uses occupational clothing, different body silhouettes, age ranges, hairstyles, palettes, and everyday props. None uses the main cast's signature hair/eye/outfit combinations.
 - **Main-series promotion:** None. These identities remain film-only draft characters.
-- **Review status:** Initial pass. Repeat the name and visual comparison whenever a new design sheet is generated or a name is revised.
+- **Review status:** Revised pass after publisher request. Recheck against all current and future film-only casts whenever a name or design changes.
 
 ## 12. Production approach
 
 ### Manga page rhythm
-- Target 260 pages.
+- Target 260 pages; never exceed 700 pages.
+- Follow the supplied *Peta Pacing Adaptasi Manga ke Anime Movie* page curve: Act I 1–65, Act II-A 66–140, Act II-B 141–205, Act III 206–260.
+- Plan for approximately 100 minutes (90–110 minute range) at an average of about 2.6 pages per minute, adjusting for dialogue density and visual pacing.
+- Keep the mystery/drama investigation runway broad through roughly page 150; keep the resolution economical.
 - Use flexible panel counts and page compositions.
 - Use full-page harbor or tower images sparingly at major turns.
 - Let control-room and records scenes use controlled, readable dialogue grids.
@@ -356,7 +363,8 @@ Panel layouts are flexible on every page. Manga page design is not governed by t
 - [x] Saga I completion and Phase 18 audit existed before film development.
 - [x] Film concept changed from saga retelling to original companion narrative.
 - [x] New city, locations, conflict, and principal cast established.
-- [x] Initial name-collision check against the current character index completed.
+- [x] Revised mixed-origin name set checked against the current main-series character index and Batch 01–08 registers.
+- [x] Three-act page pacing aligned with the publisher-supplied two-page pacing reference.
 - [x] Target page budget set at 260; maximum 700.
 - [x] Manga panel arrangement made flexible; webtoon format left undecided.
 - [ ] Character design sheets generated and reviewed.
