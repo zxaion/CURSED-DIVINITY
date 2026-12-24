@@ -769,3 +769,15 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - [ ] All hands, bag handling, reflections, gate geometry, and perspective pass anatomy/continuity QC.
 - [ ] Lineart and matching full-color pass preserve identical composition.
 - [ ] Lettering, artwork QC, and publisher approval remain separate gates.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 008 — Someone Is Watching  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Surveillance remains partial and does not reveal the watcher; Amaya's warning preserves her independent knowledge boundary.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
