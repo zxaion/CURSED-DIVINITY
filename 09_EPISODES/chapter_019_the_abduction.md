@@ -177,7 +177,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 - **Visual:** Akira notices a cleaning trolley beside the wall. He positions himself between it and the pursuer.
 - **Dialogue:** Akira: “Left.”
 - **SFX:** Wheel squeak
-- **Image prompt:** Akira spotting cleaning trolley in service corridor, guarded injured posture, calculating expression, ordinary environment, painterly anime manhwa.
+- **Image prompt:** Akira spotting cleaning trolley in service corridor, restrained posture, calculating expression, ordinary environment, painterly anime manhwa.
 - **Visual execution detail:**
   Medium side shot. Akira notices the ordinary cleaning trolley against the wall and positions himself between it and the pursuer. His stance is defensive and physically limited; the trolley is a mundane object, not a prepared weapon.
 
@@ -240,9 +240,9 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 - **Visual:** Akira shifts slightly in front of Amaya despite his injury.
 - **Dialogue:** Akira: “Then leave.”
 - **SFX:** —
-- **Image prompt:** Akira standing protectively in front of Amaya, injured side guarded, defiant but physically strained, deep black eyes, manhwa close-up.
+- **Image prompt:** Akira standing protectively in front of Amaya, restrained posture, defiant but physically strained, deep black eyes, manhwa close-up.
 - **Visual execution detail:**
-  Close-up of Akira shifting half a step in front of Amaya. He protects her despite his injury, shoulders tense and injured side guarded. His expression is defiant but strained; no combat stance upgrade or supernatural aura.
+  Close-up of Akira shifting half a step in front of Amaya. He protects her despite his injury, shoulders tense and natural restrained posture. His expression is defiant but strained; no combat stance upgrade or supernatural aura.
 
 ### PANEL 22
 - **Camera:** Medium shot of the Envoy.
@@ -483,7 +483,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 - **Visual:** Akira slowly reaches the pendant and closes his hand around it. He remains down, unable to stand immediately.
 - **Dialogue:** —
 - **SFX:** Soft metal touch
-- **Image prompt:** Akira lying on corridor floor closing hand around Moonveil Pendant, accurate hand anatomy, guarded injured posture, subdued cinematic manhwa.
+- **Image prompt:** Akira lying on corridor floor closing hand around Moonveil Pendant, accurate hand anatomy, restrained posture, subdued cinematic manhwa.
 - **Visual execution detail:**
   Floor-level medium close-up. Akira slowly reaches the pendant and closes his hand around it while still down. His old injury prevents him from standing immediately. Show a correct grip and preserve the pendant's inactive surface.
 
