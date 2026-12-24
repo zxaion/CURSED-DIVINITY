@@ -47,6 +47,18 @@
 
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
+- [Batch 09 Character Register](04_CHARACTERS/master_character_register_batch_09.md)
+- [Batch 09 Integration Architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md)
+- [Batch 09 Character Sheet Assets](New%20character/README.md)
+- [FILM-S01 Character Sheet Assets](12_ADAPTATIONS/Adaptation%20sheet%20char/README.md)
+- [Batch 09 Character Register](04_CHARACTERS/master_character_register_batch_09.md)
+- [Batch 09 Integration Architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md)
+- [Batch 09 Character Sheet Assets](New%20character/README.md)
+- [FILM-S01 Character Sheet Assets](12_ADAPTATIONS/Adaptation%20sheet%20char/README.md)
+- [Batch 09 Main Cast Register](04_CHARACTERS/master_character_register_batch_09.md)
+- [Batch 09 Main Cast Integration Architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md)
+- [Batch 09 Uploaded Character Sheets](New%20character/README.md)
+- [FILM-S01 Uploaded Character Sheets](12_ADAPTATIONS/Adaptation%20sheet%20char/README.md)
 - [Main-Series Character Name Revision Register — 79 Character-Sheet Identities](04_CHARACTERS/NAME_REVISION_REGISTER.md)
 - [Master Character Register — Batch 01 (14 Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_01.md)
 - [Master Character Register — Batch 02 (8 Arcane Academy Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_02.md)
@@ -394,3 +406,25 @@
 - Chapter 051 audit correction: Saga I metadata now consistently reads The Broken Moon; malformed escaped line breaks in its QA checklist were repaired.
 
 - FILM-S01 audit repair log: A1–A4 and B1–B6 applied at package/outline level; conditional page-scripting gate, design prompts, storm setup, midpoint proof, Alden admission, physical climax, and dialogue controls recorded. See `12_ADAPTATIONS/FILM-S01_SAGA-I/FILM-S01_AUDIT_REPAIR_LOG.md`.
+
+
+## 2026-12-25 — Batch 09 main-cast integration
+- Main-series roster expanded from 63 to 73 identities (72 numbered characters plus Veil); all former roster members retained.
+- [Batch 09 main-cast integration architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md) records placements, role boundaries, and saga carry-forward controls.
+- [Batch 09 asset index](New%20character/README.md) maps ten uploaded main-series PNG sheets; [FILM-S01 asset index](12_ADAPTATIONS/Adaptation%20sheet%20char/README.md) maps the separate seven film-only sheets.
+- Haruto Shimizu is already introduced in Chapter 062. Remaining Batch 09 debuts are planned and must be scripted before being treated as on-page appearances.
+
+
+## Phase 19 — Batch 09 main-series integration
+- **Main roster:** 73 identities (72 numbered characters + Veil). Existing 63 identities retained; Batch 09 is integrated additively.
+- **Integration architecture:** [Batch 09 Main Cast Integration Architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md).
+- **New main-series assets:** [Ten Batch 09 sheets](New%20character/README.md).
+- **Film-only assets:** [Seven FILM-S01 sheets](12_ADAPTATIONS/Adaptation%20sheet%20char/README.md); separate from main-series characters.
+- Chapter 062 is updated for Haruto Shimizu. Remaining nine debut appearances are planned, not yet scripted.
+
+
+## Phase 19 — Batch 09 main-series integration
+- Main-series roster: 73 identities (72 numbered characters + Veil); all previous cast retained.
+- See [Batch 09 integration architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md) and [Phase 19 audit](13_AI_CONTEXT/PHASE_19_BATCH09_MAIN_CAST_INTEGRATION_AUDIT.md).
+- Ten main-story PNG sheets and seven FILM-S01 PNG sheets are indexed separately.
+- Haruto Shimizu has been added to Chapter 062; other nine new debuts are scheduled but not yet scripted.
