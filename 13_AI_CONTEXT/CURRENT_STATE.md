@@ -1313,3 +1313,13 @@ Last updated: 2026-12-23
 - Next main-series batch: Chapters 058–059, followed by Chapter 060 to close Saga I.
 - Supplementary story framework remains separate; no supplementary work is scheduled until a meaningful narrative gap exists.
 - Artwork, lettering, visual QC and publisher approval remain pending for Chapters 056–057.
+
+
+## 2026-12-24 — Chapters 058–059 completed
+- Chapter 058 — The Black Seraphim: 53 narrative panels. A courier statement, signed handover and token custody support a faction-marker association, not identification of an operative or proof of Amaya's abduction. The east archive district is only a route lead.
+- Chapter 059 — The Unwritten Symbol: 55 narrative panels. Miko notes a structural resemblance; Seraphine confirms no direct match to the six current Eidolon path marks. Four interpretations remain unconfirmed. The original fragment and working overlay are preserved separately.
+- E-13 remains distinct from the faction token, courier route slip, recovered archival fragment and Akira's Chapter 053 memory sketch.
+- An unnamed intermediary observes the Order's handling of the fragment but does not make contact. No identity is revealed.
+- Next main-series task: Chapter 060 — Invitation to the Academy; close Saga I without resolving the larger mysteries.
+- After Chapter 060: complete Saga I continuity/subplot audit, then create separate film package FILM-S01 under 12_ADAPTATIONS before treating Saga II as the sole active story.
+- Artwork, lettering, visual QC and publisher approval remain pending for Chapters 058–059.
