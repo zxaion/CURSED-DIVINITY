@@ -179,3 +179,6 @@ Akira closes the notebook. The board's three unlit patterns wait between them, a
 - Elowen retains safety authority; Daichi checks equipment readiness; Maren checks schedule/navigation; Haruto observes social rumor dynamics.
 - No NULL SIGHT repeat, NULL TRACE, SOLARIUS, new ability, Amaya location reveal, or Veil appearance.
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
+
+## Phase 20 re-audit — Chapter 069
+**Verdict: PASS WITH CONTROLS.** The 50 narrative panels are sequential (01–50) and within the 45–70 rule. Lucien's duel invitation does not bypass Akira's medical restriction: Elowen refuses a physical duel, and the parties agree only to a bounded non-contact Arcana pattern-reading contest. The exercise has three short rounds, explicit scoring, supervision, and stop conditions; Akira need not activate Eidolon. Lucien's pride remains credible without turning him into a bully. No story rewrite was warranted.
