@@ -111,7 +111,7 @@
 - **Character-sheet prompt:** Create a premium Japanese anime character-design sheet for Kengo Nishimura, a male-presenting adult Black Seraphim infiltrator in SEVEN SAGA. Show two clearly labeled visual states on one design sheet: (A) undercover academy student disguise in a restrained dark-navy student uniform, neatly arranged black hair, muted brown-grey eyes; (B) true identity with lean long-limbed build, cool beige skin, jaw-length straight ink-black hair tucked behind both ears, narrow muted-garnet eyes, a small vertical scar centred on the chin, matte-charcoal field coat with high split collar, dark oxblood lining, narrow black gloves, and a tiny broken-wing insignia concealed beneath the left lapel. Keep both states recognizably the same person. Include front/side/back/three-quarter views for the true form, face close-up, and a smaller disguise comparison. Expressions: bland friendliness, alert calculation, cold focus, irritation. No halo, no glowing red aura, no oversized weapon, no gore. Accurate anatomy and five fingers. Japanese anime lineart first, then matching full color; no text, watermark, photorealism, or 3D.
 - **Continuity safeguards:** Reader-facing identity stays hidden until Chapter 081. Do not conflate him with Cassian Veyr (the Envoy), Eryndor Kest (Red-Eyed Stranger), or Mirelle Sable (Rooftop Watcher). Do not grant him knowledge of Akira's full anomaly or Astaroth's complete endgame.
 
-### 22 — Archivist Nagi Kirishima
+### 22 — Archivist Pell Ardin
 - **Role:** Academy archive custodian and restricted-records clerk.
 - **Debut:** Chapter 059 as a brief archive presence may be retroactively staged only if the Chapter 059 script supports it; otherwise first full introduction Chapter 062.
 - **Story function:** Maintains access logs and the provenance of academy records. Provides a credible institutional route for the investigation after the false-student incident without becoming an all-knowing exposition source.
@@ -121,7 +121,7 @@
 - **Relationships:** Reports to Oren on archive security; consults Ilyra about technical records; has no pre-existing family or faction tie.
 - **Visual lock:** Nonbinary adult, apparent age early 30s; average height, slim build; light brown skin; soft ash-grey curls cropped close at the sides and slightly longer on top; dark teal eyes; thin round dark-metal glasses. Wears a muted plum archivist coat with asymmetrical button line, charcoal high-neck shirt, dark trousers, and a narrow leather key-loop at the waist. Carries a flat paper ledger with a green cloth spine. No spectacles like Ilyra's rectangular bronze frames; no long hair.
 - **Palette/anchor:** Muted plum, charcoal, green cloth, dark metal. Anchor: close-cropped ash curls and green-spined ledger.
-- **Character-sheet prompt:** Create a premium Japanese anime character-design sheet for Nagi Kirishima, a nonbinary academy archivist in their early 30s. Give them light-brown skin, a slim average-height build, ash-grey curls cropped close at the sides and slightly longer on top, dark-teal eyes, and thin round dark-metal glasses. Outfit: muted-plum archivist coat with an asymmetrical button line, charcoal high-neck shirt, dark trousers, narrow leather key-loop at the waist; signature prop is a flat paper ledger with a green cloth spine. Show front, side, back, three-quarter full-body views, face close-up, expressions: attentive, cautious, mildly disapproving, conflicted, resolved; detail insets for glasses, keys, ledger. Distinguish clearly from Haruna Kisaragi's indigo bob and rectangular bronze glasses. Correct anatomy and five fingers. Japanese anime lineart first then matching full color; neutral background, no text, watermark, photorealism, or 3D.
+- **Character-sheet prompt:** Create a premium Japanese anime character-design sheet for Pell Ardin, a nonbinary academy archivist in their early 30s. Give them light-brown skin, a slim average-height build, ash-grey curls cropped close at the sides and slightly longer on top, dark-teal eyes, and thin round dark-metal glasses. Outfit: muted-plum archivist coat with an asymmetrical button line, charcoal high-neck shirt, dark trousers, narrow leather key-loop at the waist; signature prop is a flat paper ledger with a green cloth spine. Show front, side, back, three-quarter full-body views, face close-up, expressions: attentive, cautious, mildly disapproving, conflicted, resolved; detail insets for glasses, keys, ledger. Distinguish clearly from Haruna Kisaragi's indigo bob and rectangular bronze glasses. Correct anatomy and five fingers. Japanese anime lineart first then matching full color; neutral background, no text, watermark, photorealism, or 3D.
 - **Continuity safeguards:** Pell can verify records and access trails, not magically know who altered them. Do not use Pell to reveal unresolved family or pendant lore without evidence.
 
 ## 3. Visual differentiation matrix
@@ -135,7 +135,7 @@
 | Hiroki Arisawa | Broad athletic, close-cropped brown | Pale-grey eyes | Forest-green training jacket | Brass rank tag |
 | Maren Whitlock | Petite wiry, short wavy copper | Sea-green eyes, left beauty mark | Beige field-support overshirt | Brass compass |
 | Kengo Nishimura | Lean long-limbed, jaw-length black | Garnet eyes, chin scar | Charcoal/oxblood covert coat | Hidden broken-wing insignia |
-| Nagi Kirishima | Slim, close ash-grey curls | Dark-teal eyes, round glasses | Plum archivist coat | Green-spined ledger |
+| Pell Ardin | Slim, close ash-grey curls | Dark-teal eyes, round glasses | Plum archivist coat | Green-spined ledger |
 
 ## 4. Academy cast relationship and function map
 
@@ -146,7 +146,7 @@
 - Hiroki Arisawa — competitive ranking pressure and student rivalry.
 - Maren Whitlock — field logistics, observation, and peer support.
 - Kengo Nishimura — external infiltration and security crisis.
-- Nagi Kirishima — archive provenance and record access.
+- Pell Ardin — archive provenance and record access.
 
 These functions are intentionally non-interchangeable. Lucien remains the arcane prodigy; Reina remains the martial-arts fighter; Kael retains his established observer/operative role; Miko remains the spirit; Seraphine remains the forbidden scholar/curse researcher.
 
