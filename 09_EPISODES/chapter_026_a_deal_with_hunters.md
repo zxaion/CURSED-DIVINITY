@@ -558,3 +558,16 @@ Required continuity:
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate production gates.
 
 **Production status:** Script newly authored and continuity-checked. Artwork has not been generated; lettering, visual QC, and publisher approval remain pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 026 — A Deal with Hunters  
+**Audit verdict:** PASS  
+**Structural verification:** 55 numbered panels; sequential numbering 01–55; within the 45–70-panel rule.  
+**Finding:** PASS. The hunter agreement remains bounded by stated terms and does not grant unrestricted trust, authority, or access. Akira's incomplete classification remains intact.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
