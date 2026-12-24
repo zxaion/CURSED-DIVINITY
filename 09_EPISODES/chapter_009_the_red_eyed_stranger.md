@@ -676,3 +676,15 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 - **Artwork:** Not started / not verified.
 - **Artwork QC:** Not started.
 - **Publisher approval:** Pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 009 — The Red-Eyed Stranger  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. The stranger encounter remains bounded; no lasting injury or premature identity/faction reveal is introduced.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
