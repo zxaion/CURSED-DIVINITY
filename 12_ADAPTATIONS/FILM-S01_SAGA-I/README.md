@@ -17,7 +17,7 @@ Naming direction: three Japanese-style names and four fantasy-style names. These
 - Bastian Crowe — harbor redevelopment director
 - Edric Halvern — regional Eclipse Order liaison
 
-All seven remain film-only draft identities; no main-series character-index entries are created.
+All seven remain film-only draft identities; no main-series character-index entries are created. They are indexed separately at `12_ADAPTATIONS/Adaptation sheet char/README.md`. Main-series Haruto Shimizu and film-only Haruto Saeki are different people.
 
 ## Production gate — conditional page scripting
 
