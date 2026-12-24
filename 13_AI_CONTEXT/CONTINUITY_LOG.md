@@ -1532,3 +1532,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Added Chapter 066 — The Six Disciplines (50 panels): Professor Haruna Kisaragi debuts and teaches Aura, Arcana, Soul, Curse, Divine and Abyssal. The lesson distinguishes paths from techniques, Personal Authority, Domain Manifestation, hybrid disciplines and Origins; no anomalous classification is assigned to Akira.
 - Akira's older shoulder injury and Chapter 053 sensory overload remain separate; no physical training, medical clearance, NULL SIGHT repeat, NULL TRACE, or SOLARIUS.
 - Next: Chapter 067 introduces Daichi Moriyama through logistics and survival support; Chapter 068 advances academy social pressure. Daichi must not replace Maren's navigation role.
+
+## 2026-12-25 — Saga II Chapters 067–068
+- Added Chapter 067 — The Training Ground (50 panels): Daichi Moriyama's first appearance is a practical logistics problem. He identifies supply/return-status discrepancies, arranges a supervised handover, and accepts the removal of an optional station when a repair kit cannot be verified. No combat-specialist role is assigned.
+- Added Chapter 068 — Unwanted Attention (50 panels): social pressure around Akira's provisional standing is shown through rumor and group exclusion. Haruto reads information flow but not minds; Shirome uses a structured evidence exercise; Hiroki remains a competitive, status-conscious peer.
+- Akira remains observer/written-role only and medically uncleared. No physical training, sparring, power use, or clearance.
+- Phase 20 audit notes for Chapters 061–064 are in place; the 061–070 batch report will be completed after Chapters 069–070 are scripted and audited.
+- Next: Chapters 069–070. A challenge from Lucien must not become an actual physical duel involving Akira while clearance is absent.
