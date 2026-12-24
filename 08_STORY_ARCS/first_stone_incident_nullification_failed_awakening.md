@@ -8,7 +8,7 @@
 
 Astaroth authorizes a controlled Stone operation to test two assumptions: that the Stone can suspend a defined condition beyond the Seven Origins, and that a forced Soul Covenant can provide a dependable foundation for the Nameless Subject's awakening.
 
-Malrec Thane is assigned to observe and record the Stone's behavior. Seris Vhal oversees the coerced Covenant participant. Elyra Sorn verifies the ritual identity reference. Amaya is held as the Lunar Anchor, but Astaroth intends to use her authority as a stabilizing instrument rather than allow her to define the operation.
+Edmund Kalt is assigned to observe and record the Stone's behavior. Iseult Draven oversees the coerced Covenant participant. Meridia Vask verifies the ritual identity reference. Amaya is held as the Lunar Anchor, but Astaroth intends to use her authority as a stabilizing instrument rather than allow her to define the operation.
 
 The test produces one genuine success and one consequential failure:
 
@@ -29,13 +29,13 @@ The incident proves that the Stone has real extra-Origin operating capacity. It 
 ### Astaroth — the intended architect
 He wants a controlled demonstration before committing more resources to the full awakening. He accepts a limited failure if it reveals a repeatable weakness, but he underestimates how much information the participants can learn from the same event.
 
-### Malrec Thane — the Stone Theorist
+### Edmund Kalt — the Stone Theorist
 Malrec wants an observable result that can distinguish the Stone's own operation from the Nameless Subject's possible influence. He is not a neutral researcher: he serves Astaroth, but his professional integrity makes him record evidence that undermines Astaroth's preferred conclusion.
 
-### Seris Vhal — Warden of Vows
+### Iseult Draven — Warden of Vows
 Seris wants to prove that a correctly structured forced Covenant can hold through ritual pressure. She regards the Bound Witness's resistance as a problem to contain, not as evidence that the person remains an independent agent.
 
-### Elyra Sorn — Keeper of Names
+### Meridia Vask — Keeper of Names
 Elyra is responsible for verifying the True Name component and preserving its provenance. She refuses to let Malrec substitute an alias, copied record, or convenient identity guess. Her strictness protects ritual integrity while also making her complicit in an operation that violates the participant's agency.
 
 ### Amaya Kurogane — The Lunar Anchor
@@ -131,13 +131,13 @@ Malrec preserves a restricted observation record outside the central ritual ledg
 
 The chamber was reached through an obsolete route associated with a broker chain later examined during the Ash Register inquiry. The route connection establishes that Astaroth's network reused compromised infrastructure; it does not prove that the Shadow Guild as a whole knew of or supported the Stone operation.
 
-A surviving route marker matches a fragment in the Ash Register's event evidence. Maelin Rusk can use this as an independent lead, but it does not expose the protected identity key or establish the location of Tessa Ruun and Iven Marr.
+A surviving route marker matches a fragment in the Ash Register's event evidence. Ayaka Narita can use this as an independent lead, but it does not expose the protected identity key or establish the location of Yuzuki Shinohara and Roland Grimsby.
 
 Kael Veyron is not made the source of the ritual's Soul Covenant component in this incident. His separate Forced Soul Covenant remains governed by his character dossier. This prevents the Stone incident from silently changing his existing contract terms or prematurely resolving his Soul Rebellion arc.
 
 ## 10. Character consequences
 
-### Malrec Thane
+### Edmund Kalt
 His loyalty to Astaroth remains, but his certainty weakens. He begins separating three categories in his reports: Stone-observed behavior, participant testimony, and Astaroth's interpretation. This makes him more valuable as a researcher and more dangerous as a potential source of unwelcome truth.
 
 ### Amaya Kurogane
@@ -149,10 +149,10 @@ Resistance is not framed as a victory montage. The participant gains one brief r
 ### Astaroth
 He learns that coercion can supply a ritual component but cannot guarantee its stable execution. He adapts by seeking tighter external control and more reliable timing. His ideological contradiction deepens: the more he tries to perfect the ritual by controlling people, the more the ritual exposes the limits of that control.
 
-### Seris Vhal
+### Iseult Draven
 Her operational doctrine is challenged. She can still organize coercive Covenants, but she must report that Resistance affects execution and that ritual accounting is not identical to obedience.
 
-### Elyra Sorn
+### Meridia Vask
 She becomes more exacting about the difference between identity verification and permission. She remains complicit in the coercive operation, which leaves room for future conflict rather than granting her automatic moral absolution.
 
 ## 11. Verified outcomes versus unresolved questions
