@@ -1055,3 +1055,5 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Continue main series with Chapter 061, Saga II — Arcane Academy. Begin with provisional intake/assessment, not full admission or instant combat readiness.
 - [ ] Keep all Saga I carry-forward mysteries and character states active; see PHASE_18_SAGA_I_FINAL_AUDIT.md.
 - [ ] Artwork, visual continuity, lettering, and publisher approval remain separate pending gates for Saga I and FILM-S01.
+
+- [x] Complete panel-count check for all Saga I scripts 001–060; all chapters meet the 45–70 requirement (verified range 48–58).
