@@ -563,3 +563,16 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - [ ] Artwork, lettering, visual QC, and publisher approval are tracked as separate pending stages.
 
 **Visual execution status:** SCRIPT DETAIL PASS COMPLETE — artwork generation, lettering, visual QC, and publisher approval remain pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 018 — Fallen Light  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. The hidden-chamber interlude does not depict the abduction early; resting-room, spare-key and sibling positions hand off consistently to Chapter 019.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
