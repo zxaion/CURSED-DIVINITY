@@ -1558,3 +1558,11 @@ Last updated: 2026-12-25
 - The roadmap's original “Akira fights Reina” beat was reconciled with the established medical restriction: no physical duel, sparring, active demonstration, apparatus handling, or combat participation occurs. The rivalry is established through a bounded tactical contest, not a clearance loophole.
 - Akira's NULL TRACE costs, fine-motor impairment, provisional cohort standing, unclassified status, and review restrictions remain unchanged. No second NULL TRACE, NULL SIGHT, SOLARIUS, or new ability is used.
 - Next: Chapters 077–078. Do not destroy Akira's equipment or stage physical combat involving him unless a credible, explicit written medical clearance and story-supported transition are established. Phase 20 audit of 071–080 remains pending until 077–080 are scripted.
+
+
+## Saga II continuation — through Chapter 078 (2026-12-25)
+- **Chapter 077 — The Broken Gauntlet:** Akira's reserved, unused training gauntlet is destroyed when a storage rack fails during supervised inventory. Akira remains outside the equipment area and never wears, handles, or tests it. Daichi traces the incident to a transposed inspection-bay record and a failed bracket; deliberate sabotage is not established. The gauntlet is quarantined and the rack is held for review.
+- **Chapter 078 — The Second Round:** Akira faces Shirome Akio in a more complex written tactical scenario and loses narrowly. Shirome meets a fixed relay deadline while accepting an explicit contingency risk; Akira overweights preservation of the fallback resource. The result is not a physical tournament result or formal-rank change.
+- Akira remains provisional, unclassified, without written medical clearance, and excluded from physical assessment, training, sparring, combat, apparatus handling, and active-demonstration observation. Fine-motor impairment, Eidolon strain, and weakened reinforcement from Ch072 remain unresolved; no exact recovery interval or diagnosis is asserted.
+- The Chapter 077 equipment damage does not authorize a replacement fitting or training. No NULL TRACE repeat, NULL SIGHT, power activation, Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
+- Phase 20 re-audit of Chapters 071–080 remains pending until Chapters 079–080 are scripted.
