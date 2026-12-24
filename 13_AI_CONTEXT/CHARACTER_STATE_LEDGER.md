@@ -296,3 +296,13 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Natsuki Kisaragi:** Not yet debuted; planned Chapter 074 independent close-range specialist with learned Counterstep technique. No relation to Haruna is assumed.
 - **Hiroki, Haruto, Maren:** Their respective ranking rivalry, social-dynamics reading, and navigation/observation roles remain intact.
 - **Veil / Amaya:** Veil remains absent under creator controls. Amaya's independent thread remains separate and undisclosed.
+
+## Saga II state update — through Chapter 072
+- **Akira Kurogane:** Remains provisional, unclassified, lowest current provisional cohort band, observer-only and without written medical clearance. Chapter 071 accepts Lucien's 5/9 contest win and identifies a specific reasoning error. Chapter 072 produces the first involuntary Stage II NULL TRACE manifestation: one narrow trigger-to-effect link is briefly interrupted after Akira identifies it; a separate redundant anchor holds and the source/formula remains. Immediate costs: substantial Eidolon strain, loss of fine motor precision, and temporary weakening of his own reinforcement. No exact recovery duration, diagnosis, repeatability, or control is established. The older shoulder injury and Chapter 053 sensory-overload record remain separate.
+- **Lucien Valcrest:** Retains technical superiority and pride; no rematch arranged. His formula analysis helps distinguish one interrupted link from the full Arcana structure.
+- **Haruna Kisaragi:** Supervises the low-output observation demonstration and treats NULL TRACE as an event with unknown conditions, not a student technique.
+- **Elowen Calder:** Safety supervisor; isolates the apparatus and suspends Akira from further active-demonstration observation pending review.
+- **Shirome Akio:** Records primary and redundant routes separately; correctly limits conclusions to the timing record.
+- **Haruto Shimizu:** Records Akira's dictated observation without adding interpretation.
+- **Maren/Hiroki/Daichi:** Their established functions remain unchanged.
+- **Veil / Amaya:** Veil remains absent under creator controls. Amaya's independent thread remains separate and undisclosed.
