@@ -1138,3 +1138,33 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Verify the Chapter 051 saga metadata and QA formatting correction.
 - [x] Verify Chapter 051–060 handoffs, NULL SIGHT limits, injury continuity, evidence separation, Amaya's independent thread and Veil restrictions.
 - [ ] Artwork, lettering, visual continuity QC and publisher approval remain pending.
+
+
+## Phase 19 — Batch 09 main-series cast integration
+- [x] Promote ten approved Batch 09 identities into the main-series roster (72 numbered characters plus Veil).
+- [x] Reconcile Shirome Akio's uploaded sheet with the former Rika Saionji strategist slot as one identity, not an eleventh character; retain creator override option.
+- [x] Assign cross-saga debut placements and role boundaries in `batch_09_main_cast_integration_001-700.md`.
+- [x] Revise Chapter 062 to introduce Haruto Shimizu without displacing Hiroki Arisawa.
+- [x] Update Saga II/III, Saga IV and Saga V roadmap beats.
+- [x] Add separate asset indexes for main-series Batch 09 and FILM-S01 cast PNGs.
+- [ ] Conduct continuity re-audit from Chapter 001 through 060 for setup/payoff compatibility; keep the original sibling-centred opening intact unless a concrete reason for revision is found.
+- [ ] Develop Chapter 065 with Shirome Akio, Chapter 067 with Daichi Moriyama, and Chapter 074 with Natsuki Kisaragi before progressing beyond their debut windows.
+- [ ] Re-audit and revise Saga III chapters around Aoi Akane, Shiori Amane, Kaito Fujimori and Mio Tachibana; then integrate Reina Kurose at Ch229 and Renji Takamura at Ch321.
+- [ ] Run a full 001–700 character-function overlap, relationship, visual identity, ability-boundary and faction-affiliation audit; retain all pre-existing characters.
+- [ ] Complete visual QC and publisher approval for all uploaded character sheets.
+
+
+## Phase 19 — Batch 09 integration follow-through
+- [x] Integrate ten new main-story characters into the 73-identity roster, preserving all previous characters.
+- [x] Add detailed cross-saga integration architecture and role-boundary matrix.
+- [x] Update debut rows in the Saga II/III, Saga IV and Saga V roadmaps.
+- [x] Add Haruto Shimizu to Chapter 062; Hiroki remains the ranking rival.
+- [x] Index the ten main-series character sheets and the seven film-only character sheets separately.
+- [ ] Re-audit Saga I scripts from Chapter 001 for setup/payoff compatibility; rewrite only where a concrete continuity benefit exists, not to force cameos.
+- [ ] Script Chapter 065 with Shirome Akio, retaining correct treatment of incomplete physical assessment.
+- [ ] Script Chapter 066 with Haruna Kisaragi's six-discipline lecture; preserve her role distinct from Shirome.
+- [ ] Script Chapter 067 with Daichi Moriyama's logistics/support role, keeping Maren's navigation niche distinct.
+- [ ] Rework Chapter 074 to debut Natsuki Kisaragi; Counterstep remains a learned technique.
+- [ ] Continue Saga III integration at Chapters 104, 107, 112 and 125; later integrate Reina Kurose at 229 and Renji Takamura at 321.
+- [ ] Run a full 001–700 overlap audit for all old and new cast, relationships, visual identities, abilities and faction links.
+- [ ] Character-sheet visual QC and publisher approvals remain separate pending gates.
