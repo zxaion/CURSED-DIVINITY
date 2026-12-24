@@ -1168,3 +1168,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Continue Saga III integration at Chapters 104, 107, 112 and 125; later integrate Reina Kurose at 229 and Renji Takamura at 321.
 - [ ] Run a full 001–700 overlap audit for all old and new cast, relationships, visual identities, abilities and faction links.
 - [ ] Character-sheet visual QC and publisher approvals remain separate pending gates.
+
+
+## Phase 20 — sequential chapter-by-chapter re-audit
+- [x] Audit Chapters 001–010 individually; record verdict, structural verification and rationale in each script.
+- [x] Confirm all ten chapters have 50 sequential panels and require no narrative rewrite in this pass.
+- [ ] Next batch: audit Chapters 011–020 for injury continuity, action geography, power/ability boundaries, character knowledge, outfit locks, cast function, and panel structure.
+- [ ] Continue in sequential ten-chapter batches. Only revise script content when a specific continuity, pacing, characterization, or production defect is evidenced; document PASS chapters without adding unnecessary cameos or filler.
+- [ ] Keep the Batch 09 debut plan and all prior cast functions intact while re-auditing the 700-chapter series.
