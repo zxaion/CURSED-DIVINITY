@@ -1331,3 +1331,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Pre-finale scenes use no reader-facing nameplate or identifying face. The designation Veil remains author-side only until creator approval.
 - Veil's mystery clue chain is limited to a physical trace, independent repeatability, and final relevance to an established Astaroth limitation. No causal links to Saga I clues are implied.
 - Corrected duplicate mystery ID: Veil is M-28, not M-13. M-13 remains Amaya's Chapter 043 transfer-HOLD evidence.
+
+## 2026-12-24 — Phase 17 comprehensive re-audit, Chapters 001–051
+- Re-audited all 51 episode scripts against Saga I outlines and the active continuity/mystery controls. Overall verdict: pass with targeted revisions; no wholesale rewrite required.
+- Chapter 051's panel body establishes Akira's unauthorized formation call, Reina's displacement, Lucien's lost barrier anchor, team fallback, and renewed corridor distortion. Its end-state summary should preserve all of those consequences explicitly.
+- Akira's injury originates in Chapter 011, is aggravated in Chapter 024, and remains a restriction through Chapter 051. A clearer elapsed-time and symptom-state ledger is required; no diagnosis or exact recovery date is canonized.
+- Chapter 014–019 needs a clearer physical/time bridge for the temporary diner lull under the still-active extraction threat.
+- Keep the early watcher sightings, red-eyed stranger, Chapter 005 hand-residue event, Chapter 011 site-residue event, Moonveil Pendant imprint, Chapter 023–025 instrument anomalies, Chapter 043 transfer HOLD, Kael's sealed-case trace, archive fragment, lab sample, district readings, and Cursed Spirit/anchor evidence separate until a supported link is established.
+- Chapter 023 must not function as an early or repeatable NULL SIGHT manifestation; Chapter 053 remains the first bounded NULL SIGHT event.
+- The Chapter 038 orientation slot remains unresolved in later continuity notes; reschedule it for a concrete purpose or explicitly retire it.
+- Saga/Block naming across the 031–060 outline and episode headers requires harmonization. Procedural scene repetition across Chapters 031–047 should be reduced through differentiated scene engines, not by removing character functions.
+- Veil remains absent from Chapters 001–051 and must not be retroactively merged with any existing anonymous figure.
+- Full findings and revision order: `13_AI_CONTEXT/PHASE_17_CHAPTER_001-051_REAUDIT.md`. No episode script was rewritten in this audit.
