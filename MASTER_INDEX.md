@@ -495,4 +495,7 @@
 - [Chapter 077 — The Broken Gauntlet](09_EPISODES/chapter_077_the_broken_gauntlet.md) — 50 panels; Akira's reserved gauntlet is destroyed in a non-combat storage failure; medical restrictions remain active.
 - [Chapter 078 — The Second Round](09_EPISODES/chapter_078_the_second_round.md) — 50 panels; Shirome defeats Akira narrowly in a written tactical scenario; no physical participation or clearance change.
 - Roadmap reconciliation: the equipment-loss beat is a storage failure, not combat sabotage; the second round remains non-contact while Akira is restricted.
-- Next: Chapters 079–080, then Phase 20 audit of 071–080.
+- [Chapter 079 — The Unseen Technique](09_EPISODES/chapter_079_the_unseen_technique.md) — 50 panels; Akira develops a provisional written planning framework, not a physical technique.
+- [Chapter 080 — The Intruder](09_EPISODES/chapter_080_the_intruder.md) — 50 panels; unidentified Black Seraphim infiltrator breaches the records annex; Akira reports a schedule discrepancy and security responds.
+- Roadmap reconciliation: Akira's framework remains paper-only under medical restriction; the intrusion is handled by academy security and establishes only a faction-level marker association.
+- Next: Phase 20 re-audit of Chapters 071–080.
