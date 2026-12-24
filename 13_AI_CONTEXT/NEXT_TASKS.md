@@ -1120,8 +1120,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Apply publisher repair instructions to Chapters 001–050 where specified.
 - [x] Standardize the main-chapter panel rule to 45–70 narrative panels inclusive in the roadmap and continuation guide.
 - [x] Preserve the 700-chapter structure and keep film/side-story material separate.
-- [ ] Finish the final structural audit for every Chapter 001–050 file: one panel block per number, sequential numbering, no leftover duplicate visual pass, required Camera/Image prompt fields where specified.
-- [ ] Verify no non-violet Amaya eye-color terms remain in Chapters 001–050.
-- [ ] Verify no repeated return-point discovery or signal-sequence inference remains in Chapter 050; confirm Chapter 052 owns the sequence discovery.
-- [ ] Verify chapter-state references, roadmap panel counts and index entries after the final audit.
+- [x] Final structural audit for Chapters 001–050: one panel block per number, sequential numbering, no leftover duplicate visual pass, required Camera/Image prompt fields where specified.
+- [x] Verify Amaya's eye-color wording is violet throughout Chapters 001–050.
+- [x] Verify Chapter 050 retains only the repeated return-point observation and Chapter 052 owns the mark → buried signal → corridor-distortion sequence.
+- [x] Verify chapter-state references, roadmap beats, panel counts and index entries after the final audit.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## Final verification result — Chapters 001–050
+- [x] Structural and continuity repair is complete. Every chapter has sequential panels and remains within 45–70 narrative panels.
+- [x] Required Camera/Image prompt coverage, Amaya violet-eye canon, injury-callout reduction, Amaya parallel-arc cadence, and Chapter 050/052 sequence ownership are verified.
+- [ ] Remaining production gates only: artwork generation, lettering, anatomy/continuity visual QC and publisher approval.
