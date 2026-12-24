@@ -389,3 +389,4 @@
 - Chapter 044 — A Strange Little Spirit: 45 panels; ration-negotiation repetition compressed.
 - Chapter 046 — The Forbidden Scholar: 45 panels; terminology consolidated into one visual diagram.
 - Chapter 050 — Cursed Spirit: 48 panels; all panels include Camera and Image prompt; signal-sequence discovery reserved for Chapter 052.
+- Final outfit sweep removed the last superseded Akira casual-jacket prompt in Chapter 015 and corrected Chapter 001's negative outfit lock.
