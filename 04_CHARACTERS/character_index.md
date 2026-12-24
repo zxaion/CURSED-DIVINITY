@@ -2,7 +2,7 @@
 
 **Authority:** This is the deduplicated directory of named characters for the 700-chapter main series. The seven batch registers are authoritative for individual character details, debut windows, visual locks, and prompts. Faction dossiers are authoritative for faction offices and membership.
 
-## Main-series roster — 62 characters
+## Main-series roster — 63 characters (62 batch-registered identities + Veil, the tritagonist)
 
 ### Batch 01 — Foundation cast (14)
 1. Akira Kurogane
@@ -150,3 +150,8 @@ These 17 identities already existed in the faction and historical sources above.
 - [Supporting-cast file status](supporting_cast.md)
 
 Miko's first on-page appearance is Chapter 044. Its exact species and age remain unknown; its official spirit design and partial-knowledge limits are preserved.
+
+
+## Central tritagonist — Veil
+
+- **Veil** — official male tritagonist; rare appearances; identity and all further personal details are creator-reserved. His final-conflict payoff is one devastating punch that weakens Astaroth. He is not assigned to Batch 01–07 and is not a duplicate identity for any existing watcher, witness, or envoy. See [Veil — Secret Tritagonist Dossier](veil.md).
