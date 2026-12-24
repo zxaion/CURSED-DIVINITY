@@ -59,17 +59,17 @@ When a decommissioned harbor siren begins broadcasting an obsolete evacuation wa
 
 Shiomori City is preparing to redevelop its aging harbor district. Five years before the events of the main series, a contract electrician, Haruto Saeki, is assigned to document and certify the remaining equipment around Hamane Siren Tower No. 4 before the site is cleared. The tower has been disconnected for years. Its public warning equipment is supposed to be inert.
 
-At 20:17 on his first evening at the site, the tower broadcasts a short evacuation announcement. The message is old, its route instructions are obsolete, and no active municipal system records the transmission. Nao Shibata, a night-shift dispatcher at the Shiosaki Emergency Control Room, discovers that the same message has appeared on several disconnected receivers. She logs it as an unexplained signal rather than dismissing it as a prank.
+At 20:17 on his first evening at the site, the tower broadcasts a short evacuation announcement. The message is old, its route instructions are obsolete, and no active municipal system records the transmission. Nao Shibata, a night-shift dispatcher at the Shiomori Emergency Control Room, discovers that the same message has appeared on several disconnected receivers. She logs it as an unexplained signal rather than dismissing it as a prank.
 
 Their investigation brings them to Alden Marlowe, a retired harbor-siren technician who recognizes the recording as an old test announcement. He remembers the voice, the cadence, and the route number—but cannot explain how a disconnected tower could broadcast it. The city disaster-prevention supervisor, Chihiro Matsuda, wants the reports verified before issuing public statements. Port maintenance supervisor Garrick Holt refuses unscheduled access to the tower because its structure is unsafe. Redevelopment director Bastian Crowe argues that a speculative incident should not freeze a major civic project.
 
 As the signal repeats, the city begins to lose confidence in its emergency warnings. Residents hear the obsolete route instructions and start asking which evacuation map is still valid. A discreet regional Eclipse Order liaison, Edric Halvern, arrives to preserve evidence and assess whether the signal is an anomalous event. He warns the team not to call it a prediction, a message from the future, or a deliberate warning. The only confirmed fact is that the recording is appearing where it should not.
 
-A severe coastal storm approaches. This time, a real hazard requires a coordinated public response. The false broadcast threatens to direct residents toward an outdated route that is partially blocked by construction. Nao must decide whether to remain inside the approved script or ask Misato to authorize a clear correction. Sota and Gaku must distinguish the usable parts of the old infrastructure from equipment that should never be trusted again. Shinya must choose between protecting the redevelopment schedule and supporting a safe inspection. Ryoji must face the public consequences of treating uncertainty as a reason for silence.
+A severe coastal storm approaches. This time, a real hazard requires a coordinated public response. The false broadcast threatens to direct residents toward an outdated route that is partially blocked by construction. Nao must decide whether to remain inside the approved script or request a plain-language correction. Haruto and Alden must distinguish usable infrastructure from equipment that should never be trusted again. Bastian must choose between protecting the redevelopment schedule and supporting a safe inspection. Chihiro must accept that delaying a clear statement has consequences, then take responsibility for correcting the public record.
 
-The climax is not a supernatural duel. It is a city-wide test of communication and trust. The team coordinates a verified route update through staffed control points, neighborhood contacts, current maps, and direct public announcements. The anomalous signal is documented and isolated under the regional liaison's supervision, but its ultimate source is not identified. The storm passes without the obsolete message becoming the city's only guide.
+The climax combines a visible, immediate rescue with the city's communication response. When the storm surge begins flooding the low service approach, an older market vendor and a port worker are cut off behind a construction barrier on the obsolete route. Haruto chooses to leave the safe observation point and lead a controlled retrieval from the landward maintenance access; Garrick joins him because he knows the worksite boundaries. The physical rescue succeeds through teamwork and a verified access route, not supernatural force. At the same time, Nao and Chihiro coordinate clear, current evacuation information. The anomalous signal is documented and isolated under Edric's limited supervision, but its ultimate source remains unknown.
 
-Afterward, Shiomori formally retires the old warning tower, preserves the original recording and incident log, and publishes corrected evacuation information. Sota chooses to remain in the city for the next infrastructure review. Nao begins training in emergency communication. Gaku gives the city his surviving maintenance records. The incident becomes a quiet reminder that a warning is not useful merely because it is loud; it must be verified, understood, and communicated responsibly.
+Afterward, Shiomori formally retires the old warning tower, preserves the original recording and incident log, and publishes corrected evacuation information. Haruto remains for the infrastructure review and signs his field report with the construction pause recorded as his recommendation. Nao begins training in emergency communication. Alden gives the city his surviving maintenance records, including the page he had once withheld. Chihiro publishes a correction that names the delay as an administrative failure without pretending the signal's source is known. The incident becomes a reminder that a warning is useful only when it is verified, understood, and communicated responsibly.
 
 ### Central dramatic question
 
@@ -77,7 +77,7 @@ Can a city retain public trust when its most familiar warning system begins spea
 
 ### Emotional throughline
 
-The story begins with characters who treat infrastructure as background: a system that works until it fails. The siren forces them to confront the people behind every warning. Sota learns that maintenance includes knowing what must be retired. Nao learns that silence can be as misleading as a false announcement. Gaku accepts that preserving a record also means admitting what he cannot explain. Misato and Shinya choose transparent caution over institutional convenience. The city ends not with every mystery solved, but with a more reliable way to act together.
+The story begins with characters who treat infrastructure as background: a system that works until it fails. The siren forces them to confront the people behind every warning. Haruto learns that maintenance includes knowing what must be retired and when a safe pause is worth the schedule cost. Nao learns that silence can be as misleading as a false announcement. Alden accepts that preserving a record also means admitting the maintenance decision he concealed. Chihiro learns that cautious silence can still harm the public; Bastian learns to accept a pause without controlling the narrative. The city ends not with every mystery solved, but with a more reliable way to act together.
 
 ### Thematic axis
 
@@ -120,8 +120,8 @@ All names below are film-only and are not to be added to the main-series charact
 - **Age:** 63.
 - **Role:** Retired harbor-siren technician and keeper of the system's local maintenance history.
 - **Objective:** Help identify the recording and establish which equipment was actually removed or disconnected.
-- **Internal conflict:** He is afraid that an old maintenance decision of his will be blamed for the current anomaly. He is proud of his work but knows that his memory is not a substitute for documentation.
-- **Voice/behavior:** Dry, patient, precise about dates, dislikes being hurried, uses short anecdotes rather than explanations.
+- **Internal conflict:** Years earlier, he signed off on retaining a secondary cable pair for future inspection while the tower's horn circuit was decommissioned. A later summary described the entire signal path as removed. He concealed the annotated notebook page because he feared blame, even though a later continuity check found the retained pair electrically isolated. He must admit the decision without claiming it explains the anomaly.
+- **Voice/behavior:** Dry, patient, precise about dates; uses brief workshop anecdotes and physical details instead of abstract explanations. When uncomfortable, he corrects a date or remembers who signed a form.
 - **Key choice:** Donates his private maintenance notebook and original test cassette to the municipal archive instead of keeping them as personal proof.
 - **Arc:** From guarded pride to accountable memory.
 - **Visual identity:** Short, sturdy build; weathered tan skin; broad nose; deep smile lines; salt-and-pepper hair cropped close; thick grey brows; dark eyes; faded rust-orange harbor jacket, navy wool scarf, charcoal trousers, old brown work shoes, and a plain flat cap. His hands are visibly aged but not exaggerated.
@@ -134,7 +134,7 @@ All names below are film-only and are not to be added to the main-series charact
 - **Role:** Public-safety authority who must decide what the city can responsibly announce.
 - **Objective:** Protect residents while keeping official instructions accurate and legally accountable.
 - **Internal conflict:** She has learned to avoid public statements until every fact is verified. The siren forces her to distinguish useful caution from harmful delay.
-- **Voice/behavior:** Calm, formal, organized, listens fully before answering, never wastes words.
+- **Voice/behavior:** Speaks in complete, formally structured sentences; names the responsible office or decision before stating the action. She avoids rhetorical sparring and accepts explicit ownership when a delay is hers.
 - **Key choice:** Authorizes a correction that clearly labels the recording as unverified while preserving the separate, verified storm warning.
 - **Arc:** From procedural caution to transparent leadership.
 - **Visual identity:** Average height, upright posture, softly angular face, dark brown eyes, shoulder-length dark brown hair tied in a low knot, thin rectangular glasses. Taupe-grey office blazer, pale blue blouse, dark navy tapered trousers, modest black flats, silver analog watch, and a structured document folder.
@@ -146,13 +146,13 @@ All names below are film-only and are not to be added to the main-series charact
 - **Age:** 35.
 - **Role:** Port facility maintenance supervisor; controls safe physical access to the old tower and harbor yard.
 - **Objective:** Prevent workers from entering an unsafe structure or disrupting active port operations.
-- **Internal conflict:** He initially sees Sota's request as an unnecessary risk and worries that the city will blame maintenance staff for an old system's failure.
+- **Internal conflict:** He initially sees Haruto's request as an unnecessary risk and worries that the city will blame maintenance staff for an old system's failure.
 - **Voice/behavior:** Direct, low-key, practical, blunt when rushed, protective of his crew.
 - **Key choice:** Suspends a section of redevelopment work and supplies the access records needed for an inspection.
 - **Arc:** From defensive gatekeeping to shared responsibility.
-- **Visual identity:** Broad-shouldered, sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, square jaw. Olive work jacket with graphite shoulder panels, faded grey coverall trousers, yellow reflective bands only at cuffs and lower legs, black safety boots, and a metal key clip.
+- **Visual identity:** Broad-shouldered, sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, square jaw. Deep slate-blue work jacket with graphite shoulder panels and a muted rust canvas reinforcement panel across the upper back, faded grey coverall trousers, restrained yellow reflective bands only at cuffs and lower legs, black safety boots, and a metal key clip. The blue-grey/rust palette separates him from Nao's moss-green dispatch jacket.
 - **Silhouette anchor:** Broad shoulders, olive jacket, reflective cuff bands.
-- **Palette:** Olive, graphite, muted safety yellow, black.
+- **Palette:** Deep slate blue, graphite, muted rust, safety yellow, black.
 - **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Garrick Holt, a 35-year-old port maintenance supervisor. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for professional caution, irritation, concentration, protectiveness, and reluctant agreement. He has a broad-shouldered sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, and a square jaw. His work clothes are an olive maintenance jacket with graphite shoulder panels, faded grey coverall trousers, restrained yellow reflective bands only at cuffs and lower legs, black safety boots, and a simple metal key clip. Include work ID, key clip, maintenance log, and safety helmet as practical props. Keep the reflective markings realistic and limited. No tactical armor, combat gear, magical markings, weapons, or exaggerated muscles. Clean black-and-white manga linework with a restrained color palette reference.
 
 ### 6) Bastian Crowe — redevelopment director and human opposition
@@ -160,7 +160,7 @@ All names below are film-only and are not to be added to the main-series charact
 - **Role:** Director of the harbor redevelopment project; institutional and schedule pressure opposing the investigation.
 - **Objective:** Keep the project on schedule, protect its funding, and avoid causing public panic over a signal that has not been verified.
 - **Internal conflict:** He believes that uncertainty should not stop public work, but gradually sees that refusing to communicate uncertainty can create a larger failure of trust.
-- **Voice/behavior:** Polite, persuasive, controlled, rarely raises his voice, frames choices in costs and consequences.
+- **Voice/behavior:** Polite and persuasive; frames decisions through budgets, deadlines, contracts, and who bears the cost. He sometimes offers a calculated concession or personal observation rather than another counterargument.
 - **Key choice:** Approves a limited construction pause and releases the site's historical access records to the official review.
 - **Arc:** From protecting the project narrative to accepting public accountability.
 - **Visual identity:** Tall average build, neat side-parted black hair with subtle grey at both temples, narrow dark eyes, long oval face, clean-shaven. Dark chocolate-brown overcoat, white shirt, muted steel-blue tie, charcoal trousers, polished dark shoes, and a restrained steel wristwatch.
@@ -173,13 +173,27 @@ All names below are film-only and are not to be added to the main-series charact
 - **Role:** A newly introduced regional field liaison assigned to assess and preserve evidence of the local anomaly. He is not a combat mentor and does not solve the civic crisis for the protagonists.
 - **Objective:** Determine whether the signal qualifies for a restricted incident record and keep unsupported explanations out of the report.
 - **Internal conflict:** He knows the Order's procedures can protect people but can also make ordinary residents feel excluded from decisions affecting them.
-- **Voice/behavior:** Reserved, courteous, exact, asks questions rather than giving lectures, rarely speculates aloud.
+- **Voice/behavior:** Uses short questions, carefully qualified observations, and plain comparisons; he does not answer every challenge with a counterstatement. His key warning is framed as a limit on what the evidence can prove.
 - **Key choice:** Shares a limited, practical warning with the civilian team: the sound is not proof of a future event, and the city must use independently verified public-safety information.
 - **Arc:** Learns to treat the community as a partner in response rather than merely a source of evidence.
-- **Visual identity:** Medium height, slim but not delicate, neutral light-olive skin, straight dark eyes, short black hair with a soft side part and natural volume, no unusual eye or hair color. Slate-grey civilian coat, muted burgundy scarf, dark crew-neck sweater, straight black trousers, ordinary leather shoes, discreet field ID wallet, and compact notebook. No visible insignia.
-- **Silhouette anchor:** Slate coat, burgundy scarf, compact notebook.
-- **Palette:** Slate grey, muted burgundy, charcoal, faded silver.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Edric Halvern, a 32-year-old regional field liaison for a discreet organization. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for neutral attention, quiet concern, careful skepticism, restrained urgency, and empathy. He has a medium-height slim build, light-olive skin, straight dark eyes, short natural black hair with a soft side part, and ordinary contemporary facial features. His civilian outfit is a slate-grey coat, muted burgundy scarf, dark crew-neck sweater, straight black trousers, ordinary leather shoes, a discreet field ID wallet, and compact notebook. He must look like a believable professional who could pass unnoticed in a Japanese coastal city, not a fantasy agent. No insignia, robes, armor, glowing effects, weapons, unusual eye colors, or supernatural accessories. Clean black-and-white manga linework with a restrained color palette reference.
+- **Visual identity:** Medium height, slim but not delicate, neutral light-olive skin, straight dark eyes, very short unevenly cropped black hair with a forward-textured fringe and no side part. Dark umber weatherproof field parka with a high practical collar, muted ochre scarf, charcoal crew-neck sweater, straight black trousers, ordinary leather shoes, discreet field ID wallet, and compact notebook. No visible insignia. The cropped, uncombed hair and dark parka distinguish him from Bastian's neat side-part and long chocolate overcoat, and from Chihiro's taupe office tailoring.
+- **Silhouette anchor:** Short textured crop, dark weatherproof parka, compact notebook.
+- **Palette:** Dark umber, charcoal, muted ochre, black.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Edric Halvern, a 32-year-old regional field liaison for a discreet organization. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for neutral attention, quiet concern, careful skepticism, restrained urgency, and empathy. He has a medium-height slim build, light-olive skin, straight dark eyes, very short unevenly cropped black hair with a forward-textured fringe and no side part. His civilian outfit is a dark umber weatherproof field parka with a high practical collar, muted ochre scarf, charcoal crew-neck sweater, straight black trousers, ordinary leather shoes, a discreet field ID wallet, and compact notebook. His silhouette must be distinct from Bastian Crowe's neat side-part and chocolate overcoat, and from Chihiro Matsuda's taupe office blazer. He must look like a believable professional who could pass unnoticed in a Japanese coastal city, not a fantasy agent. No insignia, robes, armor, glowing effects, weapons, unusual eye colors, or supernatural accessories. Clean black-and-white manga linework with a restrained color palette reference.
+
+## 5A. Dialogue signatures and scene texture
+
+The cast must not share one clipped debate rhythm. Use the following speech engines as a drafting rule:
+
+- **Haruto:** concrete nouns, measurements, and work observations; short practical humor when tension permits. He states what he checked before stating what he thinks.
+- **Nao:** concise dispatch language, clear sequencing, and attention to how a message will sound to a resident hearing it once. Under stress she becomes faster, not colder.
+- **Alden:** dates, remembered work routines, small workshop anecdotes, and self-corrections. He may pause or tell a brief story rather than answer with a rebuttal.
+- **Chihiro:** complete formal sentences that identify responsibility, authorization, and public consequence. Her turning point is shown by taking ownership, not by trading sharp one-line replies.
+- **Garrick:** practical site language, crew safety, access limits, and blunt observations. He does not debate abstractions when a physical condition can be pointed out.
+- **Bastian:** budgets, deadlines, contracts, and the distribution of costs. His language is polished and persuasive; he sometimes offers a calculated concession or personal observation rather than another counterargument.
+- **Edric:** questions, careful qualifiers, and plain comparisons. He states evidentiary limits without lecturing or claiming authority over the civilian response.
+
+**Scene rule:** Every sequence must contain at least one line that is not a direct rebuttal to the previous speaker: an observation, memory, question, dry aside, sensory detail, or unsolicited practical fact. Avoid long runs of alternating one-sentence contradiction. Let silence, work activity, and the physical environment carry part of the exchange.
 
 ## 6. New city and locations
 
@@ -189,7 +203,7 @@ A fictional Japanese coastal port city with a commuter rail link, older resident
 ### Districts and locations
 1. **Higashihama Ward** — older waterfront homes, small fish-processing businesses, repair shops, and the site of the abandoned siren.
 2. **Hamane Siren Tower No. 4** — a decommissioned coastal-warning tower with weathered concrete, an old maintenance stair, and a public address horn. It is a local landmark, not a magical monument.
-3. **Shiosaki Emergency Control Room** — a practical municipal operations room with analogue maps, modern dispatch consoles, wall clocks, shift logs, and a radio rack.
+3. **Shiomori Emergency Control Room** — a practical municipal operations room with analogue maps, modern dispatch consoles, wall clocks, shift logs, and a radio rack.
 4. **Aritani Hill Evacuation Deck** — a raised public evacuation point above the older port district, connected by ordinary roads and pedestrian access.
 5. **Kurose Harbor Yard** — fenced port maintenance grounds, storage sheds, cranes, and worker access gates.
 6. **Tohama Market Arcade** — a covered shopping street where residents exchange information and where public trust is visible in everyday conversations.
@@ -199,7 +213,7 @@ A fictional Japanese coastal port city with a commuter rail link, older resident
 ### Environment-design prompts
 - **Shiomori City establishing sheet:** Create a Japanese manga environment reference sheet for a grounded regional coastal city. Show a wide harbor panorama, the older Higashihama residential waterfront, commuter rail approach, compact commercial blocks, inland slope, and distant Aritani Hill. Keep architecture contemporary and plausible; avoid fantasy towers, giant modern skylines, or exaggerated neon.
 - **Hamane Siren Tower No. 4:** Create front, side, rear, and top-down environment views of an aging decommissioned coastal-warning tower with weathered concrete, a modest public-address horn, practical maintenance access, salt corrosion, and ordinary safety fencing. It should look like real municipal infrastructure, not a supernatural shrine.
-- **Shiosaki Emergency Control Room:** Create an interior layout sheet with dispatch desks, radios, map boards, wall clocks, windows, shift log shelves, and modest municipal furnishings. Use believable workstations and signage shapes; do not include readable fictional operating instructions.
+- **Shiomori Emergency Control Room:** Create an interior layout sheet with dispatch desks, radios, map boards, wall clocks, windows, shift log shelves, and modest municipal furnishings. Use believable workstations and signage shapes; do not include readable fictional operating instructions.
 - **Aritani Hill Evacuation Deck:** Create a grounded public evacuation area above a coastal neighborhood, with a simple open deck, route signs, a sheltered waiting area, pedestrian approach, and clear views over the harbor. Keep it practical and accessible.
 - **Tohama Market Arcade:** Create a lived-in Japanese shopping arcade with shuttered storefronts, small grocers, a repair shop, overhead signs, bicycles, rain reflections, and everyday local details. Avoid tourist-postcard clichés.
 
@@ -230,7 +244,7 @@ They do not identify who or what caused the anomalous signal. Edric Halvern reco
 ## 8. Feature structure and page budget
 
 **Target total: 260 pages. Hard maximum: 700 pages.**  
-**Pacing reference:** *Peta Pacing Adaptasi Manga ke Anime Movie*, supplied by the publisher, pages 1–2. The reference uses a three-act feature structure, an approximate 2.6 manga-pages-per-minute planning ratio, and a 90–110 minute runtime (100 minutes as its working benchmark). This package adopts its page curve while retaining flexibility for the mystery/drama genre.
+**Pacing reference status:** The project cites a publisher-provided document titled *Peta Pacing Adaptasi Manga ke Anime Movie*, reportedly pages 1–2, but the source file and complete bibliographic details are not present in the repository and have not been independently verified. Until the publisher copy is attached or its source details are recorded, the 2.6 pages-per-minute ratio and 90–110 minute runtime are planning assumptions only, not a verified requirement.
 
 **Proposed runtime:** approximately 100 minutes, with a working range of 90–110 minutes. The 2.6 pages/minute figure is a planning average, not a rigid conversion formula. Dialogue-heavy scenes may need more screen time per page; wide visual or action pages may move faster.
 
@@ -246,7 +260,7 @@ This is a three-act structure with Act II divided into two production movements.
 Because the story is a supernatural mystery / civic drama, preserve the broader setup and investigation runway through page 150, then keep the final resolution concise and decisive. Do not extend the ending merely to use the page budget. If an emotional gap or time jump needs bridging, use a 60–90 second montage at an act transition rather than adding repetitive pages.
 
 ### Act I — Setup & Inciting Incident (Pages 1–65)
-- Establish Haruto's decommissioning assignment, Nao's night shift, and Shiomori's redevelopment plan through concrete work routines.
+- Establish Haruto's decommissioning assignment, Nao's night shift, and Shiomori's redevelopment plan through concrete work routines. In the control room, a routine coastal-weather bulletin mentions a developing offshore low-pressure system and advises monitoring later updates; it is not yet an evacuation warning.
 - At 20:17, Hamane Siren Tower No. 4 broadcasts an obsolete evacuation message.
 - Nao logs a matching signal from a receiver that should be disconnected.
 - Alden recognizes the recording as an old municipal test announcement but cannot explain the transmission.
@@ -255,10 +269,10 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 ### Act II-A — Exploration & Rising Action (Pages 66–150)
 - Haruto and Nao compare equipment records, route maps, and receiver logs.
 - Alden separates his memory of the old test from what the surviving records actually prove.
-- Chihiro requires verification before a public statement; Garrick refuses unsafe tower access until an authorized inspection is arranged.
+- Chihiro requires verification before a public statement; Garrick refuses unsafe tower access until an authorized inspection is arranged. A second municipal bulletin during the records/inspection window upgrades the coastal outlook and gives the team a credible storm deadline without yet triggering evacuation.
 - Bastian presses to protect the redevelopment schedule.
 - Edric arrives as a limited regional liaison and distinguishes observation from explanation.
-- **Midpoint (around pages 130–140):** the group confirms that the obsolete evacuation route is still being broadcast and no longer matches the safe current route. The incident is no longer a harmless technical curiosity; it has a direct public consequence.
+- **Midpoint (around pages 130–140):** Nao's time-stamped recording from the Aritani Hill approach receiver captures the obsolete route identifier and instruction at 20:17. Haruto independently confirms that the receiver is outside the tower's disconnected horn circuit; Alden matches the wording and cadence to the archived test cassette; Chihiro's current route map shows that the named lower walkway is closed behind a construction barrier. The synchronized recording, physical separation, archived match, and current map establish that the obsolete instruction is still reaching a public receiver and no longer matches the safe route. The source of the transmission remains unknown.
 
 ### Act II-B — Pressure & All Is Lost (Pages 151–205)
 - Repeated broadcasts erode public confidence in the city's warning systems.
@@ -267,35 +281,39 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 - A construction barrier partially blocks the obsolete route, making the broadcast actively dangerous if followed.
 - Nao and Chihiro attempt to prepare a correction, but the city's channels and approval process cannot yet deliver one consistent message.
 - Bastian's schedule pressure and the city's reluctance to speak before verification deepen the delay.
-- **All Is Lost (by page 205):** the genuine storm warning arrives while the No. 4 Signal repeats; the old route is visibly compromised, the public is hearing two conflicting warnings, and the team's first response plan has failed. The characters must abandon the assumption that one central announcement will restore trust.
+- **All Is Lost (by page 205):** the genuine storm warning arrives while the No. 4 Signal repeats; the old route is visibly compromised, the public is hearing two conflicting warnings, and the team's first response plan has failed. A small group of market and port workers is cut off on the lower service approach by the construction barrier as water begins to cover the route edge. The characters must abandon the assumption that one central announcement will restore trust.
 
 ### Act III — Climax & Resolution (Pages 206–260)
 - Chihiro authorizes a transparent correction that clearly separates the unverified recording from the real storm instructions.
+- Haruto makes the first physical decision: he leaves the observation point and leads a controlled retrieval of the stranded workers from the landward maintenance access, with Garrick confirming the worksite boundary and joining him. The scene is tense and physical but avoids reckless improvisation; the route is checked and the pair work within the authorized safe access.
 - Nao coordinates current route information through staffed control points, neighborhood contacts, and direct announcements.
-- Haruto and Garrick verify that the old tower cannot be treated as an authoritative source.
+- Chihiro authorizes a clear correction that separates the unverified recording from the independently verified storm warning.
 - Alden hands over the surviving maintenance records and test cassette.
 - Bastian approves a limited construction pause and releases relevant site records.
 - Residents follow the verified route through coordinated human channels rather than a supernatural victory.
 - Edric and the regional team preserve and isolate the remaining evidence without claiming to know its origin.
-- **Climax:** the city completes its storm response without relying on the obsolete broadcast. The tower falls silent during a controlled post-event procedure; the original anomaly remains unresolved.
+- **Climax:** Haruto and Garrick bring the stranded workers to the safe landward route while Nao's corrected instructions reach the neighborhood through staffed control points and direct contact. The rescue is the visible set piece; the wider civic response gives it meaning. The tower falls silent only during a later controlled post-event procedure, and the original anomaly remains unresolved.
 - **Denouement / aftermath (final 5–10 minutes):** the tower is formally retired, records are preserved, and the characters show what changed in their civic responsibilities. End on a quiet harbor image rather than another mystery escalation.
 ## 9. Sequence outline
 
-1. **The Assignment** — Pages 1–15; Hamane Siren Tower No. 4. Haruto inspects the decommissioning file and finds a mismatch between the map and the visible equipment.
-2. **Twenty-Seventeen** — Pages 16–30; tower and Shiosaki control room. The first unexplained announcement is heard and logged.
-3. **A Voice from the Test Tape** — Pages 31–47; Alden's home workshop. Alden recognizes the recording but refuses to claim more than he remembers.
+1. **The Assignment** — Pages 1–15; Hamane Siren Tower No. 4. Haruto inspects the decommissioning file and finds a mismatch between the map and visible equipment. A routine coastal-weather bulletin mentions an offshore low-pressure system; no evacuation warning is active.
+2. **Twenty-Seventeen** — Pages 16–30; tower and Shiomori Emergency Control Room. The first unexplained announcement is heard and logged. Nao records the time and keeps the signal separate from official storm information.
+3. **A Voice from the Test Tape** — Pages 31–47; Alden's home workshop. Alden recognizes the recording and admits that he signed off on retaining a secondary cable pair for future inspection while the horn circuit was decommissioned. He shows the annotated notebook page he had withheld. Haruto's later continuity check shows the retained pair is isolated; the old decision is a real documentation failure, not a proven explanation for the signal.
 4. **The Route That No Longer Exists** — Pages 48–65; Tohama Arcade and municipal route boards. Residents discuss conflicting route information; the first-act commitment to investigate is made.
-5. **Records Against Memory** — Pages 66–84; Municipal Records Annex. Haruto and Nao compare old plans and current revisions.
-6. **The Locked Gate** — Pages 85–102; Kurose Harbor Yard. Garrick refuses unsafe access; Chihiro establishes an authorized inspection window.
-7. **A Quiet Observer** — Pages 103–121; temporary municipal office. Edric arrives, preserves the evidence, and challenges premature explanations.
-8. **The Wrong Map** — Pages 122–150; Aritani Hill approach and municipal route network. The team confirms that the obsolete route is still being transmitted and no longer matches the safe current route. **Midpoint.**
-9. **The City Hears It Again** — Pages 151–164; market arcade, station concourse, and residential streets. Public confidence begins to fracture.
-10. **Two Warnings** — Pages 165–180; emergency control room. The real storm warning is verified while the anomalous broadcast repeats.
-11. **The Construction Barrier** — Pages 181–193; Nishiura Breakwater Road and port yard. The obsolete route is visibly compromised; the first response plan cannot be implemented cleanly.
-12. **A Message Without Certainty** — Pages 194–205; control room. The public channels remain divided, and the first attempt at a correction fails. **All Is Lost / Act II break.**
-13. **The City Moves Together** — Pages 206–230; city-wide. Chihiro authorizes a transparent correction; Nao coordinates current route instructions through several ordinary channels.
-14. **No. 4 Falls Silent** — Pages 231–250; tower and harbor yard. Haruto and Garrick secure the old system under controlled custody; the origin remains unresolved.
-15. **A Record That Stays Open** — Pages 251–260; records annex and harbor. The city preserves what is known and clearly labels what is not; the final pages provide quiet aftermath.
+5. **Records Against Memory** — Pages 66–82; Shiomori Municipal Records Annex. Haruto and Nao compare old plans, current revisions, and the surviving cable annotation. A second weather bulletin upgrades the coastal outlook and gives the investigation a credible deadline.
+6. **The Locked Gate** — Pages 83–99; Kurose Harbor Yard. Garrick refuses unsafe tower access; Chihiro establishes an authorized inspection window. A route inspection shows that the lower walkway is scheduled for construction closure.
+7. **The Worksite Pause** — Pages 100–113; redevelopment site office and harbor yard. Haruto formally recommends a temporary pause to work affecting the old route until its current safety status is verified. He accepts the cost to his own assignment and signs the recommendation himself; Bastian contests the schedule impact but cannot dismiss the documented risk.
+8. **A Quiet Observer** — Pages 114–125; temporary municipal office. Edric arrives, preserves the evidence, and asks the team to separate what was heard from what they believe it means.
+9. **Not a Forecast** — Pages 126–137; control room and tower perimeter. Edric makes his key choice in a dedicated sequence: he tells the team that the recording is not evidence of a future event, and that a real storm warning must be verified independently. He gives the civilians the practical limits of his assessment without taking over their decisions.
+10. **The Wrong Map** — Pages 138–150; Aritani Hill approach and municipal route network. Nao's time-stamped recording from a receiver outside the tower's disconnected horn circuit captures the obsolete route identifier at 20:17; Alden matches the words to the old test cassette, and Chihiro's current map confirms the named lower walkway is closed. **Midpoint.**
+11. **The City Hears It Again** — Pages 151–164; market arcade, station concourse, and residential streets. Public confidence begins to fracture as residents compare conflicting instructions.
+12. **Two Warnings** — Pages 165–179; Shiomori Emergency Control Room. The real storm warning is independently verified while the anomalous broadcast repeats. Nao and Chihiro prepare a correction, but approval and channel coordination lag.
+13. **The Construction Barrier** — Pages 180–193; Nishiura Breakwater Road and port yard. The obsolete route is visibly compromised; a construction barrier and rising water isolate a small group on the lower service approach. The first response plan cannot be implemented cleanly.
+14. **A Message Without Certainty** — Pages 194–205; control room. Public channels remain divided and the first correction attempt fails. The genuine storm warning and false route message overlap. **All Is Lost / Act II break.**
+15. **The Lower Walkway** — Pages 206–222; landward maintenance access and lower service approach. Haruto chooses to lead a controlled retrieval of the stranded market vendor and port worker, with Garrick confirming the safe worksite boundary. This is the film's physical set piece: a narrow time window, difficult access, weather pressure, and a visible human objective. It is not a fight and does not reveal the signal's source.
+16. **The City Moves Together** — Pages 223–238; city-wide. Chihiro owns the correction publicly; Nao coordinates current route information through staffed control points, neighborhood contacts, and direct announcements. The rescued workers join the safe route and help pass on the verified information.
+17. **No. 4 Falls Silent** — Pages 239–250; tower and harbor yard. Haruto and Garrick secure the old system under controlled custody; Edric preserves the evidence without claiming an explanation. The tower is retired only after the storm response.
+18. **A Record That Stays Open** — Pages 251–260; records annex and harbor. Alden's notebook and test cassette are archived; Chihiro records the delayed correction as an institutional lesson; the city preserves what is known and clearly labels what is not. The final pages provide quiet aftermath.
 
 ## 10. Canon-connection ledger
 
@@ -318,7 +336,7 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 - **Exact full-name collision:** None identified against the checked main-series index and Batch 01–08 registers.
 - **Given-name/surname collision:** No exact reuse of a registered main-series given name or surname was identified in the checked registers.
 - **Sound-alike review:** The seven combinations were selected to avoid obvious near-homophones and distinctive syllable-pattern overlap with registered identities. This is a documented editorial collision check, not a claim that no person anywhere shares these names.
-- **Visual separation:** The cast uses occupational clothing, different body silhouettes, age ranges, hairstyles, palettes, and everyday props. None uses the main cast's signature hair/eye/outfit combinations.
+- **Visual separation:** The cast uses occupational clothing, different body silhouettes, age ranges, hairstyles, palettes, and everyday props. Garrick's deep slate-blue/rust workwear separates him from Nao's moss-green dispatch jacket; Edric's short textured crop and dark umber parka separate him from Bastian's neat side-part and chocolate overcoat and from Chihiro's taupe office tailoring. None uses the main cast's signature hair/eye/outfit combinations.
 - **Main-series promotion:** None. These identities remain film-only draft characters.
 - **Review status:** Revised pass after publisher request. Recheck against all current and future film-only casts whenever a name or design changes.
 
@@ -326,8 +344,8 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 
 ### Manga page rhythm
 - Target 260 pages; never exceed 700 pages.
-- Follow the supplied *Peta Pacing Adaptasi Manga ke Anime Movie* page curve: Act I 1–65, Act II-A 66–150, Act II-B 151–205, Act III 206–260.
-- Plan for approximately 100 minutes (90–110 minute range) at an average of about 2.6 pages per minute, adjusting for dialogue density and visual pacing.
+- Use the provisional planning curve: Act I 1–65, Act II-A 66–150, Act II-B 151–205, Act III 206–260. The cited publisher pacing reference has not been attached or bibliographically verified; do not describe this curve or the 2.6 pages/minute ratio as a confirmed publisher requirement.
+- For rough scheduling only, use approximately 100 minutes (90–110 minute range) and about 2.6 pages per minute as planning assumptions. Recalculate after a timed page/script sample and receipt of the publisher reference.
 - Keep the mystery/drama investigation runway broad through roughly page 150; keep the resolution economical.
 - Use flexible panel counts and page compositions.
 - Use full-page harbor or tower images sparingly at major turns.
@@ -360,11 +378,11 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 
 ## 14. Review gates
 
-- [x] Saga I completion and Phase 18 audit existed before film development.
+- [ ] **PARTIAL — Phase 18 PASS WITH CARRY-FORWARD CONTROLS.** The historical Chapter 010, 050–051, and Akira-outfit blockers identified in the 24 Dec audit have since received targeted revisions/owner-approved outfit control; the post-repair Saga I re-audit and visual-production gates are still required before treating the saga handoff as fully closed. Page production may begin only on sequences that do not depend on unresolved Saga I carry-forward controls.
 - [x] Film concept changed from saga retelling to original companion narrative.
 - [x] New city, locations, conflict, and principal cast established.
 - [x] Revised mixed-origin name set checked against the current main-series character index and Batch 01–08 registers.
-- [x] Three-act page pacing aligned with the publisher-supplied two-page pacing reference.
+- [ ] Three-act page curve is a provisional planning allocation; publisher pacing reference and bibliographic details are not yet verified. The 2.6 pages/minute ratio is an assumption only.
 - [x] Target page budget set at 260; maximum 700.
 - [x] Manga panel arrangement made flexible; webtoon format left undecided.
 - [ ] Character design sheets generated and reviewed.
