@@ -143,7 +143,7 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 - **Visual:** Akira checks the small bedroom. The bed is empty; the curtains move slightly in the draft.
 - **Dialogue:** Akira: “Amaya?”
 - **SFX:** Curtain rustle
-- **Image prompt:** Akira checking empty bedroom, unmade bed, curtain moving in draft, guarded injured posture, quiet anime manhwa.
+- **Image prompt:** Akira checking empty bedroom, unmade bed, curtain moving in draft, restrained posture, quiet anime manhwa.
 - **Visual execution detail:**
   - **Composition/camera:** Medium shot from the bedroom doorway, framing Akira in profile as he checks the empty bed. Keep the curtain visible at the far side to establish the slight draft.
   - **Pose/action:** He pauses at the threshold rather than entering quickly; his near hand may rest lightly on the door edge, not on the injury.
