@@ -282,7 +282,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 36
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine answers without hesitation.
-**Dialogue:** Seraphine: “Correct. No result would grant a path, a clearance, or a field role.”
+**Dialogue:** Seraphine: “That remains true. No result would grant a path, a clearance, or a field role.”
 **SFX:** —
 **Image prompt:** Seraphine direct, precise expression.
 
