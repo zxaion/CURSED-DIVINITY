@@ -639,3 +639,16 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 - [x] Amaya checks locks and prepares an emergency bag.
 - [x] Final encrypted message matches the outline exactly.
 - [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 012 — A Normal Lie  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. The Chapter 011 injury persists with guarded movement; Akira remains Stage 0 and no power activation is implied. NULL SIGHT/NULL TRACE references are explicit exclusions, not uses.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
