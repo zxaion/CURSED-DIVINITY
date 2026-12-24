@@ -1404,3 +1404,5 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Next main-series chapter is Chapter 061, opening Saga II — Arcane Academy.
 
 - Completed a fresh panel-heading count for all Saga I scripts 001–060; every chapter is within the 45–70 narrative-panel range (range 48–58). Repeated visual-execution headings were deduplicated by panel number.
+
+- Reconciled the 001–200 roadmap with Chapters 054–060: corrected relay outcome, medical/anomaly review, restricted-record discovery, Black Seraphim marker, unconfirmed symbol readings, and provisional academy intake. Removed the premature NULL GENESIS conclusion.
