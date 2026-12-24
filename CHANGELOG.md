@@ -1316,3 +1316,12 @@
 - Applied the new names to the character index, batch registers, faction dossiers, relationship map, 001–200 roadmap, Saga II Chapters 061–062, and current continuity/state documents.
 - Added `04_CHARACTERS/NAME_REVISION_REGISTER.md` as the controlled former-name cross-reference. Former names are not active aliases.
 - No sibling relationship was added. Akira and Amaya remain the explicitly documented sibling pair and retain the Kurogane surname.
+
+
+
+## 2026-12-25 — Saga II Chapters 063–064
+- Added `09_EPISODES/chapter_063_roommates.md` (50 narrative panels): Maren Whitlock debuts as Akira's assigned roommate; their dynamic begins through practical cooperation, route awareness, and cautious peer rapport.
+- Added `09_EPISODES/chapter_064_the_ranking_test.md` (56 narrative panels): Elowen Calder debuts as ranking-test overseer; Akira completes eligible written judgment and observation sections only.
+- Preserved Akira's provisional/unclassified status and unresolved shoulder restriction. Physical stations are **NOT ASSESSED — CLEARANCE REQUIRED**, not failed; no medical clearance or ability progression occurs.
+- Isolated a north-gate/west-gate route-card label discrepancy for fair scoring review without inferring sabotage or a culprit.
+- Updated the Saga II roadmap, character-state ledger, current state, next tasks, continuity log, and master index. Artwork, lettering, visual QC, and publisher approval remain pending.
