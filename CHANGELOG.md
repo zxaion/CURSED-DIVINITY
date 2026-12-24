@@ -1211,3 +1211,11 @@
 - Added `09_EPISODES/chapter_051_the_wrong_move.md` (51 sequential narrative panels): Akira's unverified, unauthorized formation call displaces Reina and costs Lucien one barrier anchor; the team retreats and the localized curse distortion activates.
 - Preserved Akira's observer-only status, Stage 0/unclassified state, injury restriction, passive pendant custody, three separate request processes, Soren's access suspension, Amaya's off-page state, and supporting-character boundaries.
 - Updated current state, next tasks, continuity, character state, chronology, mystery evidence, and master index. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## 2026-12-24 — Veil canon and Phase 15 series-wide audit
+- Added 04_CHARACTERS/veil.md as the authoritative dossier for the creator-confirmed male tritagonist Veil.
+- Updated the character index to include Veil as the 63rd main-series character outside the seven numbered character batches; identity and undisclosed details remain creator-reserved.
+- Added Veil to the Mystery & Payoff Ledger with rare-appearance limits and the final one-punch weakening payoff.
+- Added Phase 15 series-wide audit covering the seven-saga architecture, Chapters 001–051, pacing risks, mystery convergence, and final-conflict integration.
+- Added forward continuity notes to the Saga VII architecture and roadmap. No existing episode was retroactively changed.
