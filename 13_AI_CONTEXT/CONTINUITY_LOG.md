@@ -1423,3 +1423,19 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Hiroki completes controlled fundamentals competently; his rank is not revealed. Elowen's assessment method is safety-led and evidence-based. Maren provides schedule orientation only and does not supply answers.
 - No NULL SIGHT repeat, NULL TRACE, SOLARIUS, duel, or new power. Lucien and Reina retain independent roles. Amaya's location/custody and transfer-HOLD thread remain unchanged. Veil remains absent.
 - Chapter 065 must resolve the assessment review and initial standing while preserving the distinction between low scored performance and stations not assessed.
+
+
+## 2026-12-25 — Saga I Chapters 001–050 repair pass
+- Integrated the duplicated panel-production blocks in Chapter 009 and Chapters 011–024 into one authoritative panel sequence per chapter; Chapters 012–013 had their residual second visual-execution pass removed after its details were folded into the matching panels.
+- Chapter 010 now has one authoritative 50-panel script with expanded panel-specific visual descriptions; its former standalone blueprint is retained under `09_EPISODES/ARCHIVE/` as a superseded source.
+- Completed Camera and Image prompt fields for Chapters 004–009 and 050; Chapter 001's obsolete blue sleeve patch reference was removed, and its current owner-approved Akira outfit is applied.
+- Corrected Amaya eye-color wording to violet across affected Chapter 001–050 scripts.
+- Replaced Chapter 037's repeated evidence lesson with a 48-panel common-room character chapter. Chapter 032 now includes a mundane, consequential safety-boundary discrepancy noticed by Akira; Chapter 033's existing station shutdown remains a separate practical consequence.
+- Added non-identifying Amaya agency beats in Chapters 026, 034 and 041; Chapter 043 remains the first explicit transfer-level HOLD. No Amaya location, captor identity or route is disclosed.
+- Compressed repetitive beats in Chapters 040, 044 and 046; Chapter 044 and 046 now use 45 panels each. Chapter 050 now has 48 panels and defers the mark → buried signal → corridor-distortion sequence to Chapter 052.
+- Replaced continuity instructions leaking into the visuals of Chapters 029–030 with direct panel descriptions. Repetitive evaluation/terminology dialogue was varied in Chapters 034–035 and 042; Seraphine's repeated role statement was shortened in Chapter 048.
+- Project-wide main-chapter panel rule remains 45–70 inclusive. All visual generation, lettering, visual QC and publisher approval remain separate production gates.
+
+- **Amaya cadence:** Chapter 026 includes her refusal to certify an incomplete mark sequence; Chapter 034 shows her postponing an unexplained procedure; Chapter 041 shows her requesting the original before signing a review copy; Chapter 043 creates the first explicit transfer-level HOLD. Her location, captors and route remain undisclosed.
+- **Akira / academy:** Chapter 032 includes a mundane misaligned safety boundary that Akira notices before a station opens; Chapter 033's controlled station shutdown remains distinct. Chapter 037 is a social/common-room chapter, not a repeat of the observation lesson.
+- **Chapter 050 → 052:** Chapter 050 retains only the repeated return-point observation. The mark, buried signal and corridor-distortion sequence is discovered in Chapter 052, not Chapter 050.
