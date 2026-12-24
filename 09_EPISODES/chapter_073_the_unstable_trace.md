@@ -168,3 +168,7 @@ The sealed classroom remains quiet. The timing record preserves the interruption
 - Chapter 074 may open the academy tournament and introduce Natsuki Kisaragi, but Akira must not physically participate or observe active demonstrations while the restriction remains.
 - No Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## Phase 20 re-audit — Chapter 073
+**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 48 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Aftermath preserves the single-event limit; no repeat attempt, mastery, diagnosis, or recovery interval. Elowen's interim restrictions remain active. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
