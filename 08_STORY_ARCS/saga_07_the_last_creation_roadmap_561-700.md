@@ -254,3 +254,8 @@ At Chapter 700:
 - Akira and Amaya remain connected while carrying lasting costs;
 - the realms continue in an imperfect but viable state;
 - the future is not fixed by a single authority.
+
+
+## Veil integration — creator-confirmed final-conflict beat
+
+Veil is the official male tritagonist. Keep his appearances rare: no more than three brief pre-finale appearances are planned, plus his final-conflict appearance. During the final conflict, he delivers one devastating punch that weakens Astaroth. The blow is not the complete victory; it creates a limited opening for the established protagonists and allies to complete the final operation. Do not reveal Veil's identity or invent the strike's mechanism, source, costs, or limits. Exact chapter placement is deferred until the detailed final-conflict scripts are developed. See 04_CHARACTERS/veil.md.
