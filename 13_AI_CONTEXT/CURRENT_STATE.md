@@ -1266,3 +1266,11 @@ Last updated: 2026-12-23
 - [x] Veil mystery/payoff blueprint created; mechanism, costs and limits remain creator-reserved/open.
 - [x] Mystery ledger ID collision corrected: Veil is M-28; M-13 remains the Chapter 043 Amaya evidence.
 - [ ] Before Chapter 052, apply the Phase 16 scene-level agency controls and keep Veil out of Saga I.
+
+## 2026-12-24 — Phase 17 comprehensive re-audit of Chapters 001–051
+- [x] Re-read the 51 episode scripts and cross-checked the relevant Saga I outlines, current-state notes, continuity log, and mystery/payoff controls.
+- [x] Verdict: PASS WITH REQUIRED TARGETED REVISIONS; no wholesale rewrite is recommended.
+- [x] Recorded priority fixes: Chapter 051 consequence summary/handoff; Akira injury chronology; Chapter 014–019 diner/barrier transition; early watcher identity boundaries; Chapter 023 anomaly boundary versus Chapter 053 NULL SIGHT; procedural pacing across Chapters 031–047; Saga/Block naming; and the unresolved Chapter 038 orientation slot.
+- [x] Added `13_AI_CONTEXT/PHASE_17_CHAPTER_001-051_REAUDIT.md` with chapter-range triage, character/power-system findings, evidence-separation controls, and revision order.
+- [ ] Apply targeted revisions before developing Chapter 052. No episode script was rewritten during Phase 17.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
