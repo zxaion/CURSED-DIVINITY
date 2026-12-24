@@ -130,7 +130,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 
 ### Panel 13
 **Camera:** Close-up Amaya eyes  
-**Visual:** Lavender eyes move between the two references; expression composed and attentive.  
+**Visual:** violet eyes move between the two references; expression composed and attentive.  
 **Dialogue:** Amaya: “That number appears twice.”  
 **SFX:** —  
 **Image prompt:** Amaya violet eyes, silver-lavender hair, star earring edge.
