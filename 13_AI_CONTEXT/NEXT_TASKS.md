@@ -1219,3 +1219,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop Chapter 067 — The Training Ground (45–70 panels) with Daichi Moriyama's logistics/survival-support debut. Keep his role distinct from Maren's navigation/observation and do not place Akira in physical training without written medical clearance.
 - [ ] Develop Chapter 068 — Unwanted Attention (45–70 panels), escalating academy social pressure without turning every student into a villain or making Haruto omniscient.
 - [ ] Complete the Phase 20 report for Chapters 061–070 after Chapters 067–070 are scripted and audited. Preserve Natsuki Kisaragi's Chapter 074 debut.
+
+## Saga II continuation — Chapters 067–068 completed (2026-12-25)
+- [x] Chapter 067 — The Training Ground: 50 sequential panels; Daichi Moriyama debuts as a logistics/survival-support student. Keep Maren's navigation/observation role distinct.
+- [x] Chapter 068 — Unwanted Attention: 50 sequential panels; social pressure develops through inaccurate interpretations of Akira's provisional standing without making the academy uniformly hostile.
+- [ ] Develop Chapter 069 — The Duel Invitation (45–70 panels). Lucien may issue a formal challenge, but Akira cannot physically participate while his shoulder injury remains uncleared. The conflict must produce a credible alternative or deferred condition, not a loophole that bypasses medical restrictions.
+- [ ] Develop Chapter 070 — A Prodigy's Pride (45–70 panels). Preserve Lucien's technical excellence and pride without making him a caricature; Akira must not fight or be injured to prove a point. Any result must be achieved through a permitted non-physical/academic format or the challenge remains pending.
+- [ ] After Chapters 069–070 are drafted, complete Phase 20 audit report for Chapters 061–070 and append chapter-specific notes to 065–070.
+- [ ] Keep Natsuki Kisaragi's debut at Chapter 074; Counterstep remains a learned technique and does not clear Akira for sparring.
