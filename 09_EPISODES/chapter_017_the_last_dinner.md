@@ -139,7 +139,7 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Visual:** Akira holds the door open for Amaya, then briefly steadies it when his injured side pulls.
 - **Dialogue:** —
 - **SFX:** Door hinge
-- **Image prompt:** Close-up natural hand holding diner door, subtle guarded movement from injury, accurate fingers and thumb, warm light, no malformed anatomy.
+- **Image prompt:** Close-up natural hand holding diner door, subtle restrained posture, accurate fingers and thumb, warm light, no malformed anatomy.
 - **Visual execution detail:**
   - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
   - **Staging and composition:**  Prioritize a natural door-holding hand and the small adjustment caused by Akira's injury. Show the shoulder/torso compensation subtly; no exaggerated pain pose.
@@ -167,7 +167,7 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Visual:** Akira slides into the seat carefully, avoiding pressure on his injury.
 - **Dialogue:** Akira: “It's a useful habit.”
 - **SFX:** —
-- **Image prompt:** Akira sitting carefully in diner booth, guarded injured side, quiet observant expression, cinematic manhwa.
+- **Image prompt:** Akira sitting carefully in diner booth, restrained posture, quiet observant expression, cinematic manhwa.
 - **Visual execution detail:**
   - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
   - **Staging and composition:**  Frame Akira lowering himself into the booth carefully. His guarded side should not press hard against the seat; do not remove or relocate his injury.
