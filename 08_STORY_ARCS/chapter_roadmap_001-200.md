@@ -99,7 +99,7 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 048 | Field Assignment | A supervised team briefing assigns distinct roles and boundaries; missing surveillance records remain an unexplained data gap, not proof of sabotage. |
 | 049 | The Abandoned District | The team verifies recent activity and a partial signature match in the abandoned service district, ending at a maintenance access door found ajar from inside. |
 | 050 | Cursed Spirit | The team encounters an incompletely seen Cursed Spirit and withdraws; Akira records one repeated return point only. The mark–signal–distortion sequence is reserved for Chapter 052. |
-| 051 | The Wrong Move | Akira makes a tactical mistake. |
+| 051 | The Wrong Move | Akira mistakes three similar returns for a stable cycle and issues an unauthorized formation call; Reina is displaced, Lucien loses one barrier anchor, and the team falls back as the localized corridor distortion reactivates. Chapter 052 must preserve every consequence. |
 | 052 | Broken Formation | The team is pushed into a losing position. |
 | 053 | NULL SIGHT | Akira begins perceiving one active supernatural relation through its trigger, anchor, and effect. He can identify a dependency but cannot cancel it. |
 | 054 | One Opening | The team uses the single Chapter 053 observation and Seraphine's independent readings to locate a protected local relay; the Cursed Spirit and distortion remain active. |
