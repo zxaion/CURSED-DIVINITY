@@ -413,7 +413,7 @@ Assemble the first supervised field team and establish its mission objectives, i
 The team enters the unnamed abandoned service district under the stated perimeter and escort rules. Establish recent activity despite official abandonment, verify the immediate zone is clear of civilians while keeping the perimeter watched, and let Akira contribute by recording that contamination readings cluster along a route rather than a single building. Lucien maps visible residue with a controlled Arcana marker; Reina checks access points; Seraphine identifies only a partial signature match to the laboratory sample. End at a sealed maintenance access door found ajar from the inside.
 
 ## QA checklist
-- [ ] 52 narrative panels, sequential 01–52.
+- [x] 52 narrative panels, sequential 01–52.
 - [ ] Akira's assignment remains observer/evidence recorder only under direct supervision.
 - [ ] No field-combat capability, path, power, clearance, or membership is granted.
 - [ ] Reina, Lucien, Seraphine, Soren, and Miko retain established roles and designs.
@@ -423,3 +423,14 @@ The team enters the unnamed abandoned service district under the stated perimete
 - [ ] Kael is a brief observer, not recruited or subordinated.
 - [ ] Amaya, three requests, injury, pendant custody, and other mysteries remain unchanged.
 - [ ] English lettering remains separate from artwork.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 52 panels, sequential 01–52; 52 camera fields and 52 image-prompt fields.  
+**Finding:** The assignment defines objectives, roles, communications, retreat conditions, and prohibited actions. Akira's role is observation, route notes and evidence logging under direct supervision; his personal urgency does not expand his authorization. Miko remains a non-combat visitor. Kael observes briefly but does not join.  
+**Continuity:** Missing surveillance records remain an unexplained gap, not proof of sabotage or Black Seraphim involvement. Akira's injury, Stage 0 status, medical restriction, Amaya boundaries, three requests and passive pendant custody remain intact.  
+**Batch 09:** No insertion is needed; future logistics specialist Daichi must not be inserted before his planned debut or used to displace Maren's existing functions.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
