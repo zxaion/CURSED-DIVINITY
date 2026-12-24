@@ -1,4 +1,4 @@
-# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–053)
+# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–055)
 
 **Purpose:** Prevent distinct physical traces, records, anomalies, and investigative threads from being conflated by similar appearance or terminology.  
 **Rule:** Similarity is not proof of common source. A link requires an on-page comparison, custody chain, or independently supported causal observation.
@@ -48,3 +48,10 @@ Without these elements, keep the evidence groups separate.
 - Seraphine independently supports the signal timing and approximate conduit region only. The perceived causal relation remains a provisional field observation.
 - Do not merge E-12 with E-10 (Chapter 047 lab specimen) or E-11 (Chapter 049 district readings) on the basis of partial similarity.
 - The Cursed Spirit remains unidentified and incompletely seen. The buried anchor may be a relay or another mechanism; Chapter 053 does not settle that question.
+
+
+## Chapter 054–055 evidence update
+- **E-12 local relay encounter:** Chapter 054 visually locates a likely relay beneath the street-side conduit, protected by a secondary layer. Chapter 055 interrupts its local output; this ends the local corridor distortion and weakens the Cursed Spirit, which is contained rather than erased. The relay is not established as the entity's source.
+- **E-13 relay-casing trace (first observed Chapter 055):** A thin branching pattern beneath the relay casing sealant, recorded by Seraphine after local output collapses. It differs from the local curse signature. Its composition, maker, meaning, destination and relationship to any other evidence remain unknown. Custody is assigned to the team under documented procedure; do not infer a faction or individual from the pattern.
+- E-13 must remain separate from E-01–E-12, including the Chapter 047 lab specimen, Chapter 049 district readings, Amaya's transfer HOLD, Kael's sealed-case trace, and Veil.
+- The faint deeper pulse seen in Chapter 054 is an unresolved observation, not proof of a network or source identity.
