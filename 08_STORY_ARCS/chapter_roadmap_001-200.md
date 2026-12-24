@@ -119,8 +119,8 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 
 | Chapter | Working title | Planned story beat |
 |---:|---|---|
-| 061 | Arcane Academy | Akira arrives under conditional provisional intake; Oren Halewick confirms orientation-only access and leaves his classification unassigned pending assessment. |
-| 062 | The New Student | Akira begins student orientation and meets Darius Kade, a competitive ranking-board rival; no rank or formal test is assigned yet. |
+| 061 | Arcane Academy | Akira arrives under conditional provisional intake; Yuto Takamine confirms orientation-only access and leaves his classification unassigned pending assessment. |
+| 062 | The New Student | Akira begins student orientation and meets Hiroki Arisawa, a competitive ranking-board rival; no rank or formal test is assigned yet. |
 | 063 | Roommates | Build everyday comedy and relationships. |
 | 064 | The Ranking Test | First academy assessment. |
 | 065 | Lowest Rank | Akira receives a poor result. |
@@ -193,17 +193,17 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 122 | The Unwritten Record | NULL GENESIS appears in the archive. |
 | 123 | Before Humanity | The records suggest the anomaly predates human history. |
 | 124 | The False History | The accepted history of the Divine Origins is shown to be incomplete. |
-| 125 | The Shadow Beneath | Nyxara begins observing Akira's group. |
+| 125 | The Shadow Beneath | Zorielle begins observing Akira's group. |
 | 126 | The Broken Seal | An ancient seal begins to fail. |
 | 127 | The Abyssal Echo | Abyssal energy emerges within the kingdom. |
 | 128 | The Forgotten Guardian | The guardian reveals how the kingdom fell. |
 | 129 | The King's Last Memory | Akira experiences the memory of an ancient king. |
 | 130 | The First Betrayal | An ally's hidden intentions are exposed. |
 | 131 | The Black Seraphim's Hunt | The Black Seraphim attack the group. |
-| 132 | The Devourer | Belial appears. |
-| 133 | A Soul Eater | Belial begins consuming hunters' energy. |
+| 132 | The Devourer | Varkesh appears. |
+| 133 | A Soul Eater | Varkesh begins consuming hunters' energy. |
 | 134 | The Unbreakable Will | Akira attempts to fight using SOLARIUS. |
-| 135 | A Sun Against the Abyss | Solar attacks fail to break Belial's defense. |
+| 135 | A Sun Against the Abyss | Solar attacks fail to break Varkesh's defense. |
 | 136 | The Last Defense | Reina and Kael protect the group. |
 | 137 | The Cost of Victory | Akira nearly loses control through excessive energy use. |
 | 138 | The Broken Kingdom | The ruins begin collapsing. |
@@ -251,7 +251,7 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 170 | The Crescent Blade | His katana reacts to lunar energy. |
 | 171 | The Moon's Balance | Akira learns that lunar power requires balance, not aggression alone. |
 | 172 | The Black Seraphim's Arrival | Enemies attack the lunar sanctuary. |
-| 173 | The Dream Eater | Vesper appears and attacks the group's consciousness. |
+| 173 | The Dream Eater | Avelune appears and attacks the group's consciousness. |
 | 174 | The False Reality | Akira becomes trapped in an illusion. |
 | 175 | The Forgotten Face | Akira confronts his most precious memories of Amaya. |
 | 176 | The Last Memory | He faces a choice between preserving a memory and saving another person. |
