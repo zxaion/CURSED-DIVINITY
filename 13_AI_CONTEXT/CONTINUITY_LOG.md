@@ -1389,3 +1389,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Added Chapter 059 — The Unwritten Symbol (55 panels): ancient fragment research, Miko's limited structural resemblance, Seraphine's six-path comparison, and four unconfirmed hypotheses. Original scan and working overlay remain separate.
 - Updated Saga I outline, character-state ledger, evidence separation register, current state, next tasks, master index and changelog.
 - Next: Chapter 060, then Saga I audit and separate film adaptation package FILM-S01.
+
+
+## 2026-12-24 — Chapter 060 and Saga I closeout
+- Added Chapter 060 — Invitation to the Academy (58 panels). Akira accepts a provisional supervised intake invitation with assessment pending; Amaya's investigation remains active and separate.
+- Saga I Chapters 001–060 are complete at script-development stage. No claim of finished artwork, lettering, visual QC or publisher approval.
+- Next: full Saga I continuity/subplot audit, then separate FILM-S01 adaptation package.
