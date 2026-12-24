@@ -1514,3 +1514,10 @@
 - Appended chapter-specific audit notes to all ten scripts and created `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md`.
 - Confirmed Akira's medical restrictions, single NULL TRACE manifestation and unresolved costs; approved Batch 09 debuts; written-only tactical matches; separate equipment-storage failure and Black Seraphim intrusion; bounded faction evidence; and Veil/Amaya reveal controls.
 - No wholesale narrative rewrite warranted. Camera breakdown and image-prompt fields remain separate production backlog items. Next: Chapter 081.
+
+
+## 2026-12-25 — Saga II Chapters 081–082
+- Added Chapter 081 — The False Student (50 panels): false student identity Itsuki Arai exposed as Shunpei Kanda, former temporary facilities contractor with revoked access; he is detained. Intermediary and final recipient remain unknown.
+- Added Chapter 082 — Emergency Bell (50 panels): second east-wing access event triggers staged lockdown; Nao Fujita is unaccounted for, with location and condition unknown.
+- Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Preserved Akira's medical restrictions, Black Seraphim evidence limits, and separation between the Chapter 077 gauntlet incident and Chapter 080 archive breach.
+- Next: Chapters 083–084.
