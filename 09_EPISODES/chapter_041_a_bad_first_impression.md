@@ -4,7 +4,7 @@
 **Saga:** I — The Hidden World  
 **Production language:** English master  
 **Status:** DRAFT — script development complete; publisher review pending  
-**Narrative panels:** 54 (Panels 01–54, sequential)  
+**Narrative panels:** 58 (Panels 01–58, sequential)  
 **Primary location:** Eclipse Order candidate training hall, observation gallery and adjacent common corridor  
 **POV:** Akira Kurogane, with limited Reina Ashford reaction beats  
 **Chapter function:** Convert Akira and Reina's initial friction into earned practical respect through a controlled team exercise, while preserving Akira's medical and institutional restrictions.
@@ -432,6 +432,35 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 
 ---
 
+
+### Panel 55
+**Camera:** Extreme close-up on a plain document, top-down.
+**Visual:** A review copy rests on a featureless pale surface. Two seal impressions appear identical, but the lower edge of the second is partly hidden by the paper fold. No heading, location, date, name or destination is visible.
+**Dialogue:** —
+**SFX:** Paper placed down.
+**Image prompt:** Restrained anime manhwa insert of a plain unmarked review copy with two similar seal impressions, one partly obscured by a paper fold, featureless neutral surface, no readable text or identifying details.
+
+### Panel 56
+**Camera:** Tight close-up on Amaya's violet eyes and the paper edge.
+**Visual:** Amaya compares the two impressions without touching the document. Her expression becomes attentive, not alarmed.
+**Dialogue:** Amaya (thought): “Those marks are too similar to accept at a glance.”
+**SFX:** Quiet paper movement.
+**Image prompt:** Close-up of Amaya Kurogane with silver-lavender hair and violet eyes studying a cropped paper with two similar seal marks, neutral featureless background, no location clues.
+
+### Panel 57
+**Camera:** Medium detail shot on Amaya's hand and the unsigned page.
+**Visual:** An unseen speaker slides a pen toward the signature line. Amaya does not take it; she turns the page slightly toward the light to inspect the fold.
+**Dialogue:** Voice (off): “Sign the copy.” Amaya: “I need the original before I can verify it.”
+**SFX:** Pen rolls a short distance and stops.
+**Image prompt:** Minimalist anime manhwa detail of an unsigned review document and pen beside Amaya's steady hand, paper turned toward a neutral light source, no visible room or other person.
+
+### Panel 58
+**Camera:** Insert close-up on the blank signature line.
+**Visual:** The copy is withdrawn. A small neutral notation appears: “ORIGINAL REQUESTED — REVIEW DEFERRED.” Amaya's signature line remains empty.
+**Dialogue:** Amaya (thought): “Not until I can compare them.”
+**SFX:** Paper slides away.
+**Image prompt:** Close-up of an unsigned review copy with a small neutral original-requested review-deferred notation, blank signature line, featureless background, no names or destination.
+
 ## Chapter-end state
 
 - Akira and Reina have practical grounds for mutual respect, but are not friends, teammates outside the exercise, mentor/student, or declared rivals.
@@ -451,11 +480,11 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 
 ## Amaya parallel-arc requirement — Chapter 043 gate
 
-Chapter 041 does not introduce an Amaya cutaway or an unsupported trace. Chapter 043 must nevertheless deliver one verifiable, non-location-specific consequence of a decision Amaya made or influenced. It must change a record, risk, transfer instruction or available option. Do not reveal her exact location, the recipient of the Chapter 017 encrypted message, a captor identity, or an escape route. Do not use the Moonveil Pendant as a locator or communicator.
+Chapter 041 adds a non-identifying review-copy decision: Amaya refuses to sign before comparing the original, causing a review delay. Chapter 043 must deliver the first explicit transfer-level HOLD based on a verified duplicated seal reference. It must change a record, risk, transfer instruction or available option. Do not reveal her exact location, the recipient of the Chapter 017 encrypted message, a captor identity, or an escape route. Do not use the Moonveil Pendant as a locator or communicator.
 
 ## Production QA checklist
 
-- [x] 54 sequential narrative panels, numbered 01–54.
+- [x] 58 sequential narrative panels, numbered 01–58.
 - [x] Original team-exercise conflict preserved without violating Akira's medical restriction.
 - [x] Akira remains at a fixed observation station behind the gallery boundary.
 - [x] No physical activity, equipment handling, sparring, stance test, Aura use or exertion by Akira.
@@ -463,7 +492,7 @@ Chapter 041 does not introduce an Amaya cutaway or an unsupported trace. Chapter
 - [x] Reina's safety-first character and Chapter 040 relationship state preserved.
 - [x] First exercise fails for a clear communication breakdown; simplified repeat succeeds after specific corrections.
 - [x] Soren's escort scope and access suspension preserved.
-- [x] Amaya remains off-page; Chapter 043 independent-consequence gate explicitly retained.
+- [x] A four-panel, non-identifying Amaya beat is included; her location, condition, captors, route and the document's destination remain unknown. Chapter 043's transfer-HOLD gate is retained.
 - [x] Three request processes remain separate and unchanged.
 - [x] Pendant remains wrapped, passive and in Akira's custody.
 - [ ] Character-sheet artwork, panel artwork, lettering, visual QC and publisher approval pending.
