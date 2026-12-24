@@ -24,7 +24,7 @@ These five people are the current office-holders at the time of the Ash Register
 - **Strength:** Contract analysis, chain-of-custody review, and detecting inconsistencies between a client's stated objective and the payment structure.
 - **Limit:** He tends to prioritize network stability and can mistake delay for neutrality.
 - **Position on the Ash Register:** Supports a controlled investigation and recovery of the identity key before any public disclosure. He did not authorize the compromised contracts.
-- **Conflict:** His containment-first stance contributed to Kael's decision to resign. Dain regards Kael's departure as understandable but operationally damaging.
+- **Conflict:** His containment-first stance contributed to Kael's decision to resign. Masato regards Kael's departure as understandable but operationally damaging.
 
 ### 1.3 Megumi Kondo — Archives Seat
 - **Affiliation:** Black Ledger; publicly presents herself as a neutral records custodian.
@@ -42,7 +42,7 @@ These five people are the current office-holders at the time of the Ash Register
 - **Strength:** Witness interviewing, evidence comparison, and distinguishing a deliberate breach from a coerced or misled action.
 - **Limit:** Claims hearings can establish responsibility only from available evidence; Maelin cannot compel testimony from every affiliate or expose protected identities without cause.
 - **Position on the Ash Register:** She accepted Kael's report as sufficient to open an inquiry and opposed treating him as a thief without a hearing. She considers the inquiry's containment decision incomplete, not a final exoneration of the Guild.
-- **Conflict:** She is willing to challenge Dain and Neris, but will not release the Register's identity key merely to prove the Guild is taking action.
+- **Conflict:** She is willing to challenge Masato and Neris, but will not release the Register's identity key merely to prove the Guild is taking action.
 
 ### 1.5 Emmerich Vaust — External Relations Seat and current Convener
 - **Affiliation:** The Ledger.
@@ -53,14 +53,14 @@ These five people are the current office-holders at the time of the Ash Register
 - **Position on the Ash Register:** Supports quiet containment while the compromised channel is identified. He fears that an uncontrolled disclosure would trigger reprisals against protected contacts.
 - **Conflict:** He is blamed by Open Hand members for allowing the inquiry to stall, although the Table's decision was collective and contested.
 
-**Governance note:** The current working majority on the Ash Register containment agenda is Dain, Corven, and Neris. Neris remains Black Ledger-aligned, but she has supported the Ledger's procedural-containment position on this issue; this is a tactical alignment, not a transfer of affiliation or a permanent voting pact. Maelin is aligned with Open Hand, while Sera often votes independently. The Table's majority is issue-dependent; no permanent bloc allocation is created by this roster.
+**Governance note:** The current working majority on the Ash Register containment agenda is Masato, Emmerich, and Neris. Neris remains Black Ledger-aligned, but she has supported the Ledger's procedural-containment position on this issue; this is a tactical alignment, not a transfer of affiliation or a permanent voting pact. Maelin is aligned with Open Hand, while Noriko often votes independently. The Table's majority is issue-dependent; no permanent bloc allocation is created by this roster.
 
 ## 2. The three bloc voices
 
 The bloc voices coordinate their respective networks but do not command every member.
 
 ### 2.1 Masato Sugiyama — The Ledger
-Dain is both Contracts seat-holder and the Ledger's most visible policy voice. He believes the Guild survives by keeping promises measurable and avoiding spectacular retaliation. He is not indifferent to victims, but he believes a failed Guild can no longer protect anyone. His central flaw is treating institutional continuity as a prerequisite for justice even when delay causes further harm.
+Masato is both Contracts seat-holder and the Ledger's most visible policy voice. He believes the Guild survives by keeping promises measurable and avoiding spectacular retaliation. He is not indifferent to victims, but he believes a failed Guild can no longer protect anyone. His central flaw is treating institutional continuity as a prerequisite for justice even when delay causes further harm.
 
 ### 2.2 Ayaka Narita — The Open Hand
 Maelin is both Claims seat-holder and the Open Hand's principal organizer among senior members. She argues that the First Ledger Rule is the Guild's moral foundation, not merely a reputation policy. She supports independent cells that protect vulnerable clients, but refuses to turn the Open Hand into a private army. Her central flaw is that she can underestimate the cost of confronting a compromised network before its reach is mapped.
@@ -73,10 +73,10 @@ Neris is the Black Ledger's most influential institutional representative, thoug
 - **Affiliation:** Black Ledger-linked contract channel.
 - **Former function:** Senior intermediary handling discreet retrieval and identity-lead contracts across several regional cells.
 - **Conduct:** Knowingly sold access and identity leads to an Astaroth-aligned intermediary while concealing the final client behind layered brokers.
-- **Motivation:** Veyr wanted leverage over rival brokers and a private reserve of favors. He convinced himself that he was selling information, not delivering people into coercion.
+- **Motivation:** Armand wanted leverage over rival brokers and a private reserve of favors. He convinced himself that he was selling information, not delivering people into coercion.
 - **Connection to Glass Reliquary:** His broker chain routed Kael's final assignment and attempted to obtain the Ash Register's identity key.
 - **Current status:** His exact location, custody, and whether he remains active are deliberately unresolved. The Guild has evidence against his channel but not a complete map of every participant.
-- **Limits:** Veyr does not possess the full Ash Register, cannot validate the Threefold Offering, and is not the architect of Astaroth's entire operation.
+- **Limits:** Armand does not possess the full Ash Register, cannot validate the Threefold Offering, and is not the architect of Astaroth's entire operation.
 - **Story function:** A human-scale antagonist whose rationalizations expose how greed and compartmentalization can make a decentralized institution vulnerable.
 
 ## 4. The two missing Open Hand operatives
@@ -86,28 +86,28 @@ Both assisted Kael during the extraction in Operation Glass Reliquary and stayed
 ### 4.1 Yuzuki Shinohara — route-breaker
 - **Specialty:** Improvised escape routes, decoy trails, and reading movement through crowded or unstable districts.
 - **Temperament:** Quick-witted, irreverent under pressure, and protective of inexperienced operatives.
-- **Connection to Kael:** Tessa trusted Kael's judgment when he refused the identity-key handover. She chose to remain behind because she knew the pursuit team was tracking the obvious route.
+- **Connection to Kael:** Yuzuki trusted Kael's judgment when he refused the identity-key handover. She chose to remain behind because she knew the pursuit team was tracking the obvious route.
 - **Distinctive skill:** Can build a convincing false trail from ordinary environmental details, but cannot erase a supernatural trace by ordinary misdirection.
 - **Unresolved thread:** Her final decoy route appears in one surviving fragment of the Ash Register evidence, but the record ends before confirming where she went.
 
 ### 4.2 Roland Grimsby — witness-keeper
 - **Specialty:** Extraction support, witness care, and preserving testimony without exposing the witness's identity.
 - **Temperament:** Quiet, steady, and more willing to listen than to speak.
-- **Connection to Kael:** Iven helped separate the identity key from the event evidence and understood why Kael would not trade protected names for his own safety.
+- **Connection to Kael:** Roland helped separate the identity key from the event evidence and understood why Kael would not trade protected names for his own safety.
 - **Distinctive skill:** Strong evidence discipline and practical defensive ward-reading; he can identify some prepared ward patterns but cannot automatically dismantle them.
-- **Unresolved thread:** A later relay carried a brief confirmation phrase associated with Iven's old cell protocol. Its authenticity has not been established, so it is not proof of survival.
+- **Unresolved thread:** A later relay carried a brief confirmation phrase associated with Roland's old cell protocol. Its authenticity has not been established, so it is not proof of survival.
 
 ## 5. Relationship and conflict map
 
-- **Dain ↔ Maelin:** Institutional stability versus the First Ledger Rule's immediate moral obligations. They can cooperate on evidence while disagreeing on disclosure and timing.
-- **Dain ↔ Corven:** Shared preference for controlled diplomacy, but Corven is more sensitive to external political consequences.
-- **Neris ↔ Dain:** Transactional cooperation. Dain wants verifiable records; Neris controls access to fragments he needs.
+- **Masato ↔ Maelin:** Institutional stability versus the First Ledger Rule's immediate moral obligations. They can cooperate on evidence while disagreeing on disclosure and timing.
+- **Masato ↔ Emmerich:** Shared preference for controlled diplomacy, but Emmerich is more sensitive to external political consequences.
+- **Neris ↔ Masato:** Transactional cooperation. Masato wants verifiable records; Neris controls access to fragments he needs.
 - **Neris ↔ Maelin:** Persistent distrust over Archive access and the limits of confidentiality.
-- **Sera ↔ Tessa/Iven:** Sera maintains the route network used by Open Hand cells and refuses to classify the pair as lost without evidence.
-- **Veyr ↔ Neris:** Veyr exploited archive-adjacent channels; Neris's exact knowledge of his conduct remains incomplete and contested.
-- **Veyr ↔ Kael:** Veyr's broker chain tried to obtain the identity key and helped place Kael in the path of Astaroth's retrieval network.
+- **Noriko ↔ Yuzuki/Roland:** Noriko maintains the route network used by Open Hand cells and refuses to classify the pair as lost without evidence.
+- **Armand ↔ Neris:** Armand exploited archive-adjacent channels; Neris's exact knowledge of his conduct remains incomplete and contested.
+- **Armand ↔ Kael:** Armand's broker chain tried to obtain the identity key and helped place Kael in the path of Astaroth's retrieval network.
 - **Maelin ↔ Kael:** Maelin recognizes that Kael reported the breach and resigned voluntarily; she does not promise that the Guild can clear his name quickly.
-- **Corven ↔ Kael:** Corven regards Kael as a source and a risk to the Guild's containment strategy, not as an officially declared enemy.
+- **Emmerich ↔ Kael:** Emmerich regards Kael as a source and a risk to the Guild's containment strategy, not as an officially declared enemy.
 
 ## 6. Canon boundaries
 
@@ -115,7 +115,7 @@ Both assisted Kael during the extraction in Operation Glass Reliquary and stayed
 2. The Guild remains decentralized. None of these characters can command every cell or affiliate.
 3. No character here is assigned a new Eidolon path, Divine Origin, or universal supernatural technique. Their listed specialties are learned operational skills unless another authoritative profile later establishes otherwise.
 4. Neris is Black Ledger-aligned, but her knowledge or participation in each compromised contract must be established by evidence in-story.
-5. Veyr's current whereabouts and the complete list of compromised brokers remain unresolved.
+5. Armand's current whereabouts and the complete list of compromised brokers remain unresolved.
 6. Yuzuki Shinohara and Roland Grimsby remain missing, not confirmed dead. No rescue, death, betrayal, or return is pre-decided.
 7. The Ash Register remains fragmented; no individual in this dossier holds the complete record.
 8. The dossier does not change the Threefold Offering requirements or Soul Rebellion rules.
