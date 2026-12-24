@@ -2,7 +2,7 @@
 
 **Main canon target:** 700 numbered chapters, 001–700. Development chapters and movie/animation adaptation material are excluded from this count.
 
-## I — The Awakening (001–060)
+## I — The Broken Moon (001–060)
 Introduce Akira, Amaya, ordinary life, Broken Moon incident, abduction, Eclipse Order, and first perception of Eidolon. Develop Akira from an inexperienced protector into a committed seeker. Amaya's parallel thread must show independent decisions and resistance.
 
 ## II — Arcane Academy (061–100)
