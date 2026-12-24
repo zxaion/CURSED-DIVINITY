@@ -1407,5 +1407,17 @@ Last updated: 2026-12-23
 - [x] Added Amaya agency beats in Chapters 026, 034 and 041; Chapter 043 remains the first explicit transfer-level HOLD.
 - [x] Revised Chapters 032, 040, 041, 044, 046 and 050 to address stakes, repetition and production completeness.
 - [x] Corrected continuity-note leakage in Chapters 029–030 and varied repeated dialogue in Chapters 034–035, 042 and 048.
-- [ ] Complete final cross-chapter audit of panel counts, single-block panel structure, Camera/Image prompt coverage, injury wording and formula dialogue before declaring the entire repair package production-ready.
+- [x] Complete final cross-chapter audit of panel counts, single-block panel structure, Camera/Image prompt coverage, injury wording and formula dialogue. All 50 scripts remain within the 45–70 panel rule.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## 2026-12-25 — Final structural verification of Chapter 001–050 repair
+- [x] All 50 chapter scripts were checked for sequential panel numbering and a single active panel block per number. No residual second-level duplicate panel sequence remains.
+- [x] Every Chapter 001–050 script remains within the approved 45–70 narrative-panel range. Revised counts include Ch026 55, Ch032 53, Ch034 60, Ch035 58, Ch037 48, Ch040 49, Ch041 58, Ch044 45, Ch046 45 and Ch050 48; other chapters remain within range.
+- [x] Camera and Image prompt coverage was verified for the chapters requiring explicit completion, including Ch001, Ch004–024 and Ch026, Ch032, Ch034–050. Chapter 050 has both fields in all 48 panels.
+- [x] Amaya eye-color wording is standardized to violet; her silver-lavender hair remains unchanged.
+- [x] Repeated formula dialogue was checked at dialogue-field level; no chapter contains more than one use of the same targeted formula phrase.
+- [x] Injury reminders were reduced in repeated visual-execution and image-prompt fields; scene-specific physical continuity and the unresolved injury itself remain intact.
+- [x] Chapter 050 contains only the repeated return-point observation; Chapter 052 owns the mark → buried signal → corridor-distortion sequence.
+- [x] Roadmap rows 031–050 now match the current authoritative scripts and the 45–70 panel rule.
+- [ ] Artwork generation, lettering, anatomy/continuity visual QC and publisher approval remain separate production gates.
