@@ -1494,3 +1494,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 023's hunter encounter remains ordinary observation/physical restraint, not NULL SIGHT. NULL SIGHT/NULL TRACE references in this range remain negative constraints or exclusions.
 - The main cast remains the original Saga I cast; no Batch 09 cameo or retroactive identity is introduced.
 - Continue with Chapters 031–040.
+
+## 2026-12-25 — Phase 20: Chapters 031–040 re-audit
+- Individually audited Chapters 031–040 and appended chapter-specific verdicts to the authoritative scripts.
+- Verified panel counts: Ch031 50; Ch032 53; Ch033 50; Ch034 60; Ch035 58; Ch036 54; Ch037 48; Ch038 48; Ch039 52; Ch040 49. All headings are sequential, no duplicate panel numbers, and all counts satisfy 45–70.
+- Confirmed the six Eidolon paths remain distinct from Seven Origins and NULL GENESIS; Akira receives no path assignment, ability, physical-training clearance, or field status.
+- Confirmed observer-only access, unresolved injury, Soren's registry restriction, three separate information processes, and passive Moonveil Pendant custody.
+- Kael's independent sealed-case objective remains distinct from Reina Ashford's academy thread; Reina Ashford remains distinct from Reina Kurose.
+- Corrected a literal escaped newline in Chapter 038's QA checklist; no story/dialogue changes.
+- No Batch 09 cameo was added to Chapters 031–040. Next audit batch: Chapters 041–050.
+- See 13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_031-040.md.
