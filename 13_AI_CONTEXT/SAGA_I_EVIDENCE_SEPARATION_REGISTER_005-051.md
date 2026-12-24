@@ -1,4 +1,4 @@
-# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–051)
+# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–053)
 
 **Purpose:** Prevent distinct physical traces, records, anomalies, and investigative threads from being conflated by similar appearance or terminology.  
 **Rule:** Similarity is not proof of common source. A link requires an on-page comparison, custody chain, or independently supported causal observation.
@@ -18,7 +18,7 @@
 | E-09 | 045 | **Archive fragment / partial old mark.** | Incomplete historical record; not proof of a present entity or case identity. | Laboratory specimen, district trace, or Amaya's HOLD. |
 | E-10 | 047 | **Contained laboratory specimen and monitoring discrepancy.** | Specimen remains inert; monitoring discrepancy is a separate record. Seraphine's later partial comparison does not establish identical source. | E-01/E-02 or any field entity identity. |
 | E-11 | 049 | **District readings and missing surveillance records.** | Route-clustered readings and a data gap; no culprit, faction, or sabotage attribution. | E-07/E-08/E-10 without corroboration. |
-| E-12 | 050–051 | **Cursed Spirit return pattern and suspected fixed curse anchor.** | Three local returns and signal timing support a working hypothesis only; exact location, mechanism, identity, and causality remain unresolved. | Hollow Wraith identity, earlier residues, Veil, or any unrelated mystery. |
+| E-12 | 050–053 | **Cursed Spirit return pattern, suspected fixed curse anchor, and first NULL SIGHT observation.** | Chapters 050–052 establish a local return pattern, signal timing and a fixed-region correlation. Chapter 053 records one brief perception of a trigger mark → likely buried anchor → return-path/corridor-distortion effects. Seraphine independently supports only timing and approximate location. The buried object's identity, source, mechanism, and relation to the entity's origin remain unresolved. NULL SIGHT is not a physical sample and does not alter the curse. | Hollow Wraith identity, earlier dark traces, Chapter 047 lab specimen, Chapter 049 district readings as an exact source match, Veil, or any unrelated mystery. |
 
 ## Required language discipline
 
@@ -27,7 +27,7 @@
 - Do not describe the Chapter 011 blood-contact event as Akira erasing, cancelling, cleansing, or nullifying anything. The trace disappeared after contact; mechanism unknown.
 - The Chapter 047 partial signature comparison and Chapter 049 field reading cluster are not an exact identity match.
 - The Cursed Spirit is not confirmed as the Hollow Wraith. The fixed curse anchor is not confirmed as the source or core of the entity.
-- Veil is absent from Chapters 001–051 and is not connected to any entry above.
+- Veil is absent from Chapters 001–053 and is not connected to any entry above.
 - Chapter 023's perception test is an externally produced optical misalignment noticed through ordinary comparison; it is not NULL SIGHT and not a precursor ability.
 
 ## Update protocol
@@ -40,3 +40,11 @@ For any future proposed link, record:
 5. what alternative explanations remain.
 
 Without these elements, keep the evidence groups separate.
+
+
+## Chapter 052–053 evidence update
+- The floor mark, Seraphine's signal rise, and corridor shift are three separately recorded events until the single Chapter 053 NULL SIGHT perception suggests a relation.
+- NULL SIGHT is a perception event, not a physical trace, sample, or proof of the buried object's identity.
+- Seraphine independently supports the signal timing and approximate conduit region only. The perceived causal relation remains a provisional field observation.
+- Do not merge E-12 with E-10 (Chapter 047 lab specimen) or E-11 (Chapter 049 district readings) on the basis of partial similarity.
+- The Cursed Spirit remains unidentified and incompletely seen. The buried anchor may be a relay or another mechanism; Chapter 053 does not settle that question.
