@@ -1614,3 +1614,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Established a mandatory 16-field per-panel visual execution standard, linked to the episode template.
 - Chapter 001 Panels 01–10 received expanded visual locks. Specific corrections include Akira's sleepwear continuity (plain white sleep T-shirt before dressing; no black jacket sleeve in Panels 03–06) and explicit left/right hand continuity for Amaya's curtain action.
 - Chapter 001 Panels 11–50 remain pending. Subsequent scripts are to be rebuilt in numerical order, preserving narrative canon and character identities.
+
+## 2026-12-25 — CH001 visual execution continuity, Panels 11–20
+- P11: Akira remains in plain white sleep T-shirt; right hand grips pillow; sunlight catches pillow edge, face remains shaded.
+- P12–P14: Bedroom reverse-shot axis retained: Akira seated screen-left, Amaya doorway screen-right. Akira remains in sleepwear through P14. Amaya's canonical cardigan outfit and silver-lavender hair/violet eyes/star earrings remain fixed.
+- P15: First fully dressed Akira appearance. Canonical black zip-front jacket, white T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. This outfit remains fixed for subsequent daytime/evening scenes unless explicitly changed.
+- P15–P18: Same compact kitchen, same ceiling fixture above work area. P16 shows one fixture flicker; P17 stable chair placement and right-hand inspection; P18 close-up of right hand securing only the intact outer cover. No exposed wiring, sparks or magic.
+- P19–P20: Breakfast table axis established and retained: Akira screen-left, Amaya screen-right, receipt between plates, fixture steady in background. P20 is a closer view of Akira from Amaya's side.
+- Visual locks completed: CH001 Panels 01–20. Panels 21–50 remain pending.
