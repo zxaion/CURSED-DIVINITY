@@ -17,13 +17,13 @@ Track trust, resentment, debts, secrets, promises, injuries, knowledge, and shar
 
 ## Shadow Guild leadership dynamics — CANON
 
-- **Dain Orrel ↔ Maelin Rusk:** controlled institutional inquiry versus immediate enforcement of the First Ledger Rule.
-- **Dain Orrel ↔ Corven Hale:** Ledger-aligned cooperation on containment and diplomacy.
-- **Neris Quill ↔ Dain/Corven:** Neris remains Black Ledger-aligned but tactically supports their containment position on the Ash Register.
-- **Neris Quill ↔ Maelin Rusk:** distrust over Archive access, evidence custody, and disclosure.
-- **Sera Venn ↔ Tessa Ruun / Iven Marr:** Sera maintains route intelligence and refuses to classify either missing operative as dead without evidence.
-- **Veyr Salk ↔ Kael Veyron:** Veyr's compromised broker chain attempted to obtain the Ash Register identity key and contributed to Kael's exposure.
-- **Maelin Rusk ↔ Kael Veyron:** Maelin recognizes his breach report and voluntary resignation but cannot promise a rapid institutional vindication.
-- **Corven Hale ↔ Kael Veyron:** Corven treats Kael as a valuable source and a risk to the containment strategy, not as an officially declared enemy.
+- **Masato Sugiyama ↔ Ayaka Narita:** controlled institutional inquiry versus immediate enforcement of the First Ledger Rule.
+- **Masato Sugiyama ↔ Emmerich Vaust:** Ledger-aligned cooperation on containment and diplomacy.
+- **Megumi Kondo ↔ Dain/Corven:** Neris remains Black Ledger-aligned but tactically supports their containment position on the Ash Register.
+- **Megumi Kondo ↔ Ayaka Narita:** distrust over Archive access, evidence custody, and disclosure.
+- **Noriko Ueda ↔ Yuzuki Shinohara / Roland Grimsby:** Sera maintains route intelligence and refuses to classify either missing operative as dead without evidence.
+- **Armand Solberg ↔ Kael Veyron:** Veyr's compromised broker chain attempted to obtain the Ash Register identity key and contributed to Kael's exposure.
+- **Ayaka Narita ↔ Kael Veyron:** Maelin recognizes his breach report and voluntary resignation but cannot promise a rapid institutional vindication.
+- **Emmerich Vaust ↔ Kael Veyron:** Corven treats Kael as a valuable source and a risk to the containment strategy, not as an officially declared enemy.
 
 See `06_FACTIONS/shadow_guild_character_dossier.md` for authoritative roles and boundaries.
