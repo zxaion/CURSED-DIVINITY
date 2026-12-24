@@ -1591,3 +1591,12 @@ Last updated: 2026-12-25
 - Akira remains provisional, unclassified, without written medical clearance. Physical training, sparring, combat, apparatus handling, and active-demonstration observation remain prohibited. Chapter 072 NULL TRACE costs remain unresolved; no repeat activation or SOLARIUS awakening.
 - The original catalog card remains in the archive; only a photograph was taken. No Amaya location or Kurogane-family target is confirmed. Veil does not appear.
 - Next: Chapters 083–084. Preserve the staged lockdown and Nao's unresolved whereabouts; any protection beat must not bypass Akira's medical restrictions.
+
+
+## Saga II — Chapters 083–084 developed (2026-12-25)
+- [x] Chapter 083 — The Sealed Hall: 45-panel English production script created. Students remain in sealed Lecture Hall E-3; Nao Fujita remains unaccounted for with location and condition unknown.
+- [x] Chapter 084 — Protect Them: 45-panel English production script created. Akira makes a bounded protective contribution by identifying a public evacuation-map labeling ambiguity and reporting it to authorized staff; he does not cross his medical/access restrictions.
+- [x] Preserved the east-wing structural fault as an unresolved safety issue, not a confirmed collapse or sabotage event.
+- [x] Preserved Akira's unresolved Chapter 072–073 costs and lack of written medical clearance. No power use or SOLARIUS awakening occurs.
+- [ ] Develop Chapters 085–086 next, reconciling the roadmap's serious injury and emerging energy beats with the active medical restrictions.
+- [ ] Complete the Phase 20 individual chapter re-audit for Chapters 081–090 only after all ten scripts exist.
