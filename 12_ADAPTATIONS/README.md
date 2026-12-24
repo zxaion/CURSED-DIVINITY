@@ -74,3 +74,9 @@ Suggested file structure:
 Use explicit status labels: `PLANNED`, `IN DEVELOPMENT`, `DRAFT`, `CONTINUITY REVIEW`, `PUBLISHER REVIEW`, `APPROVED`, or `ON HOLD`.
 
 No adaptation is considered final merely because its outline exists. Publisher approval remains a separate gate.
+
+
+## FILM-S01 workspace
+- [FILM-S01 — The Broken Moon](FILM-S01_SAGA-I/FILM-S01_THE_BROKEN_MOON_PACKAGE.md) — initial animated feature package, DRAFT; estimated runtime 125–135 minutes.
+- Source saga: Saga I — The Broken Moon, Chapters 001–060.
+- Phase 18 Saga I audit completed before this package was created. The film remains separate from main canon and requires screenplay, pacing, production, and publisher review.
