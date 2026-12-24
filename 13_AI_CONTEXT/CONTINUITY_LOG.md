@@ -1586,3 +1586,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The Chapter 077 gauntlet storage failure remains separate from the Chapter 080 intrusion. No evidence establishes sabotage or a shared perpetrator. No Kurogane-family record or Amaya location is confirmed.
 - Akira's restrictions and unresolved Chapter 072 costs remain active. No NULL TRACE repeat, NULL SIGHT, power activation, physical participation, apparatus handling, or active-demo observation.
 - All scripts 071–080 are now present. Next: Phase 20 individual re-audit of all ten scripts and a batch report.
+
+
+## 2026-12-25 — Phase 20 Chapters 071–080 re-audit
+- Individually re-audited all ten scripts and appended chapter-specific Phase 20 notes. Overall verdict: PASS WITH CARRY-FORWARD CONTROLS; no wholesale narrative rewrite warranted.
+- Verified sequential narrative panels: Ch071 50; Ch072 50; Ch073 48; Ch074 50; Ch075 50; Ch076 50; Ch077 50; Ch078 50; Ch079 50; Ch080 50. All ten satisfy the 45–70 rule; no duplicate or missing panel numbers.
+- Confirmed Akira's medical restrictions and the single Chapter 072 NULL TRACE event remain intact; Batch 09 debuts and cast roles remain distinct; equipment failure and academy intrusion remain separate; Black Seraphim evidence remains faction-level only; Amaya's location and Veil's creator-reserved details remain undisclosed.
+- Camera breakdown and image-prompt fields are absent across this batch; retain as separate visual-production work.
+- Report: `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md`. Next: continue Saga II from Chapter 081 under current continuity controls.
