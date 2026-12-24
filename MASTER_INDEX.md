@@ -492,4 +492,7 @@
 - [Chapter 075 — First Round](09_EPISODES/chapter_075_first_round.md) — 50 panels; Akira wins a supplemental written tactical round against Hiroki; no physical participation or clearance change.
 - [Chapter 076 — Crimson vs Unwritten](09_EPISODES/chapter_076_crimson_vs_unwritten.md) — 50 panels; Reina Ashford debuts; rivalry with Akira is established through a non-contact tactical scenario, preserving her physical martial-arts role.
 - Roadmap reconciliation: “Akira fights Reina” is adapted to a written scenario while his medical restriction remains active. Do not stage a physical duel until explicit written clearance exists.
-- Next: Chapters 077–078. Phase 20 audit of 071–080 remains pending.
+- [Chapter 077 — The Broken Gauntlet](09_EPISODES/chapter_077_the_broken_gauntlet.md) — 50 panels; Akira's reserved gauntlet is destroyed in a non-combat storage failure; medical restrictions remain active.
+- [Chapter 078 — The Second Round](09_EPISODES/chapter_078_the_second_round.md) — 50 panels; Shirome defeats Akira narrowly in a written tactical scenario; no physical participation or clearance change.
+- Roadmap reconciliation: the equipment-loss beat is a storage failure, not combat sabotage; the second round remains non-contact while Akira is restricted.
+- Next: Chapters 079–080, then Phase 20 audit of 071–080.
