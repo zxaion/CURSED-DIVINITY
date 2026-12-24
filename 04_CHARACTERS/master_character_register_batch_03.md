@@ -94,11 +94,11 @@
 - **Personality/voice:** Warm but cautious, patient, quietly firm; uses local sayings sparingly and avoids melodrama.
 - **Motivation:** Keep the village intact and protect its residents from outsiders who might treat them as specimens or threats.
 - **Flaw/arc:** Hides too much information to prevent panic. Learns that the village needs informed allies, not only secrecy.
-- **Relationships:** Local authority by trust and responsibility, not hereditary monarchy. Cooperates with Rhea once her account is verified.
+- **Relationships:** Local authority by trust and responsibility, not hereditary monarchy. Cooperates with Lysandra once her account is verified.
 - **Visual lock:** Male, early 60s; short and sturdy build; deep copper-brown skin; salt-and-pepper hair cut close with a soft widow's peak; thick white-grey eyebrows; dark amber eyes; weathered face. Wears a layered rust-brown wool coat, faded teal scarf, charcoal trousers, and handmade leather shoes. Holds a flat cedar board with a set of small brass tally markers. No staff, no crown, no mystical glowing eyes.
 - **Palette/anchor:** Rust brown, faded teal, cedar, brass. Anchor: broad grey eyebrows and cedar tally board.
 - **Character-sheet prompt:** Create a premium Japanese anime character-design sheet for Shoma Nakajima, a village record keeper in his early 60s in SEVEN SAGA. He is short and sturdy with deep copper-brown skin, close-cut salt-and-pepper hair with a soft widow's peak, thick white-grey eyebrows, dark-amber eyes, and a weathered but kind face. Outfit: layered rust-brown wool coat, faded teal scarf, charcoal trousers, handmade leather shoes. Include a flat cedar tally board with small brass markers. Show front, side, back, three-quarter full-body views, face close-up, expressions: welcoming, cautious, troubled, firm, relieved. Keep him a grounded community elder, not a wizard or king. Accurate hands and five fingers. Japanese anime lineart first then matching full color; neutral background, no text, watermark, photorealism, or 3D.
-- **Continuity safeguards:** The village's shadow condition is not proof of a curse or possession. Hadrik cannot explain the entire phenomenon before the group investigates it.
+- **Continuity safeguards:** The village's shadow condition is not proof of a curse or possession. Shoma cannot explain the entire phenomenon before the group investigates it.
 
 ### 29 — Targul
 - **Role:** Individual ancient guardian beast protecting the forest approach to the Lost Kingdom.
@@ -120,11 +120,11 @@
 - **Personality/voice:** Formal, articulate, regretful but defensive; speaks like a ruler used to having his words recorded.
 - **Motivation:** In the memory, he attempts to justify the choices that preserved the court while exposing ordinary people to the consequences of soul experimentation.
 - **Flaw/arc:** Mistakes a coherent explanation for moral absolution. The memory reveals more through omissions and contradictions than through confession.
-- **Relationships:** Historical ruler of the Lost Kingdom; no direct bloodline to Edrin is asserted unless separately verified. Miko recognizes the period's language, not the king's soul.
+- **Relationships:** Historical ruler of the Lost Kingdom; no direct bloodline to Daichi is asserted unless separately verified. Miko recognizes the period's language, not the king's soul.
 - **Visual lock:** Male, recorded age early 50s; average-tall, slender courtly build; warm beige skin; dark auburn hair brushed back with silver at the temples; dark hazel eyes; trimmed short beard. Wears a deep wine-red ceremonial coat with narrow black embroidery, ivory inner collar, restrained bronze clasp shaped like a closed arch. His memory manifestation has a subtle edge flicker and incomplete lower-body detail; do not depict him as a solid living person.
 - **Palette/anchor:** Wine red, ivory, black, bronze. Anchor: silver-templed swept-back hair and closed-arch clasp.
 - **Character-sheet prompt:** Create a premium Japanese anime character-design sheet for King Theron Caulfield as a historical memory-record, not a living present-day person. He appears in his early 50s, average-tall and slender with warm beige skin, dark-auburn hair brushed back with silver at the temples, dark-hazel eyes, and a neatly trimmed short beard. Outfit: deep wine-red ceremonial coat with narrow black embroidery, ivory inner collar, restrained bronze clasp shaped like a closed arch. Show front, side, back, three-quarter views and face close-up; add subtle memory-record edge flicker and incomplete lower-body fade only in a separate manifestation view. Expressions: composed authority, guarded regret, defensiveness, private grief. Avoid crown-heavy royal fantasy styling. Japanese anime lineart first then matching full color; neutral design background, no text, watermark, photorealism, or 3D.
-- **Continuity safeguards:** This is an echo/record of a past memory, not proof of the king's surviving soul. His narration is biased and must be corroborated. Do not assert that Edrin is his direct descendant without explicit evidence.
+- **Continuity safeguards:** This is an echo/record of a past memory, not proof of the king's surviving soul. His narration is biased and must be corroborated. Do not assert that Daichi is his direct descendant without explicit evidence.
 
 ## 3. Visual differentiation matrix
 
@@ -144,9 +144,9 @@
 - **Zorielle:** independent watcher; keeps her motive and allegiance unresolved.
 - **Varkesh:** major hostile encounter; tests team tactics and the limits of solar attacks.
 - **Avelune:** consciousness and memory adversary; tests the group's ability to distinguish recollection from present evidence.
-- **Edrin:** local descendant and conditional guide; provides living testimony with limited knowledge.
-- **Rhea:** missing-expedition survivor; supplies field evidence and a second account of events.
-- **Hadrik:** village record keeper; represents the shadowless community's agency and safety concerns.
+- **Daichi:** local descendant and conditional guide; provides living testimony with limited knowledge.
+- **Lysandra:** missing-expedition survivor; supplies field evidence and a second account of events.
+- **Shoma:** village record keeper; represents the shadowless community's agency and safety concerns.
 - **Targul:** individual guardian of a forest threshold; tests restraint and intent.
 - **King Theron Caulfield:** biased historical memory record; supplies evidence, not objective omniscient narration.
 
