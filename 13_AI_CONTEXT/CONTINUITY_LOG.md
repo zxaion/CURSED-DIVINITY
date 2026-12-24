@@ -1594,3 +1594,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Confirmed Akira's medical restrictions and the single Chapter 072 NULL TRACE event remain intact; Batch 09 debuts and cast roles remain distinct; equipment failure and academy intrusion remain separate; Black Seraphim evidence remains faction-level only; Amaya's location and Veil's creator-reserved details remain undisclosed.
 - Camera breakdown and image-prompt fields are absent across this batch; retain as separate visual-production work.
 - Report: `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md`. Next: continue Saga II from Chapter 081 under current continuity controls.
+
+
+## 2026-12-25 — Saga II Chapters 081–082
+- Chapter 081 — The False Student: 50 sequential panels. The person using the false student identity Itsuki Arai is verified as Shunpei Kanda, a former temporary facilities contractor whose access was revoked. He is detained. His statement that an intermediary paid him to photograph one catalog index card is recorded but not independently corroborated; intermediary, payment source, final recipient, and card significance remain unknown. Token/job evidence supports only Black Seraphim marker association, not proven membership or command.
+- Chapter 082 — Emergency Bell: 50 sequential panels. A copied-key audit confirms an earlier internal-door access event; a second east-wing access event triggers staged lockdown. Cause and relationship to Kanda remain unknown. Nao Fujita is the one unaccounted student in the linked class group; location and condition remain unknown.
+- Akira remains in permitted areas and contributes only through a pre-existing public schedule report and roster-based headcount. No restricted-corridor access, apparatus handling, physical participation, combat, or ability use. No medical clearance or SOLARIUS awakening.
+- Original catalog card remains in the archive; only a photograph was taken. No Kurogane-family target, Amaya location, NULL TRACE repeat, or Veil appearance is established.
+- Next: Chapters 083–084; maintain lockdown continuity and Akira's restrictions.
