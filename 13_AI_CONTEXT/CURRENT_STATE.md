@@ -254,7 +254,7 @@ Last updated: 2026-12-23
 
 ## 2026-12-20 — Shadow Guild character roster canon lock
 - Added `06_FACTIONS/shadow_guild_character_dossier.md` as the authoritative canon dossier for the five current Convening Table seat-holders, three bloc voices, compromised broker Armand Solberg, and missing Open Hand operatives Yuzuki Shinohara and Roland Grimsby.
-- Established the current Ash Register inquiry alignment: Masato Sugiyama, Emmerich Vaust, and Megumi Kondo form a working containment majority on this issue; Neris remains Black Ledger-aligned and this is tactical, not a permanent bloc pact.
+- Established the current Ash Register inquiry alignment: Masato Sugiyama, Emmerich Vaust, and Megumi Kondo form a working containment majority on this issue; Megumi remains Black Ledger-aligned and this is tactical, not a permanent bloc pact.
 - Yuzuki and Roland remain MISSING — NOT CONFIRMED DEAD. Their location, condition, loyalties under pressure, and eventual outcomes remain open.
 - No new Eidolon path, Origin, universal technique, or Stone rule was introduced.
 
