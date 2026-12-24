@@ -4,14 +4,15 @@
 **Block:** The First Sun  
 **Script status:** English-master production script — development draft  
 **Narrative panel count:** 54  
-**Continuity source:** Chapter 061; Saga II roadmap; Batch 02 character register; Phase 18 Saga I handoff.
+**Continuity source:** Chapter 061; Saga II roadmap; Batch 02 and Batch 09 character registers; Phase 18 Saga I handoff.
 
 ## Chapter intent
 Introduce Akira to the student body through varied reactions rather than a lecture. Hiroki Arisawa becomes the first clear student foil: competitive, status-conscious, and skeptical of an unranked provisional entrant, but not secretly malicious. Akira's response should reveal restraint and self-awareness, not sudden confidence.
 
 ## Canon and continuity locks
 - Akira remains provisional, orientation-access only, and unclassified. The ranking test is Chapter 064; do not assign him a rank here.
-- Hiroki Arisawa debuts in Chapter 062. He is an 18-year-old academy student and competitive foil, not the infiltrator and not secretly evil.
+- Hiroki Arisawa debuts in Chapter 062. He is an 18-year-old academy student and competitive status/ranking foil, not the infiltrator and not secretly evil.
+- Haruto Shimizu debuts in Chapter 062 as a peer social strategist. He notices group behavior and conversation dynamics; he does not read thoughts, control people, or automatically know private motives. His function is distinct from Hiroki's ranking rivalry.
 - Maren Whitlock's planned debut is Chapter 063; do not introduce or name her here.
 - Elowen Calder debuts in Chapter 064; Haruna Kisaragi in Chapter 066; Dr. Eveline Ketteridge in later medical chapters. Do not move their debuts forward.
 - Lucien and Reina remain established characters. Their existing status and relationship to Akira are not reset.
@@ -39,13 +40,13 @@ He folds the page and heads toward the central courtyard.
 The courtyard is busier than the previous day. Students move between classes in uniforms and training clothes that reflect different disciplines.
 
 ### Panel 06
-A pair of students debate whether the morning's theory lecture will include a practical demonstration.
+A small group of students debate whether the morning's theory lecture will include a practical demonstration. Two speak over each other while a third tries to ask about the schedule.
 
 ### Panel 07
-Another student carries a compact equipment case and carefully avoids a group crossing the path.
+A young man with messy black hair and grey-blue eyes pauses beside the group. His dark academy jacket is worn slightly open over a muted slate shirt; a small pocket notebook rests in one hand.
 
 ### Panel 08
-Akira watches the movement around him, noting how students make room for one another without being told.
+The young man asks, “Are you arguing about whether the lecture has a practical session, or whether provisional students can attend it? Those are two different questions.” The group pauses. He has simply separated the issues they were mixing together.
 
 ### Panel 09
 He checks the campus map and follows the route toward the student services hall.
@@ -120,7 +121,7 @@ Hiroki gives a short, skeptical laugh. “We'll see what the board says.”
 Akira looks at the ranking display. “The test hasn't happened yet.”
 
 ### Panel 33
-A nearby student notices the exchange and turns away, not wanting to get involved.
+The young man notices Hiroki's exchange with Akira and approaches without taking either side. “Haruto Shimizu,” he says. “I keep track of how people move through groups here. It saves time when a conversation starts drawing an audience.”
 
 ### Panel 34
 Hiroki taps the brass tag on his collar. “Some of us have already spent years earning a place here.”
@@ -129,7 +130,7 @@ Hiroki taps the brass tag on his collar. “Some of us have already spent years 
 Akira does not dismiss that effort. “Then you have more to lose if you stop improving.”
 
 ### Panel 36
-Hiroki's expression shifts, caught between irritation and interest.
+Haruto glances at the students who have gathered around the board. “Half the group is watching the ranking board now. The other half has stopped listening. You have an audience, not an answer.” Hiroki gives him a narrowed look.
 
 ### Panel 37
 Before he can answer, a bell sounds from the adjoining hall.
@@ -147,7 +148,7 @@ Akira replies: “I won't.”
 The students begin moving toward the briefing room. Akira lets the crowd pass before joining the line.
 
 ### Panel 42
-He notices that Hiroki walks with a group who already know one another. Their conversation turns to training schedules and the upcoming ranking test.
+He notices that Hiroki walks with a group who already know one another. Haruto does not follow them; he exchanges brief greetings with two unrelated groups and notes the orientation schedule in his small notebook.
 
 ### Panel 43
 At the briefing, the clerk explains that academy rankings are based on scheduled assessments, not informal challenges or reputation alone.
@@ -189,6 +190,7 @@ He pauses at the third heading, then writes: “A blank field is not proof of fa
 - Akira begins student orientation but remains provisional, unclassified, and without a rank.
 - The formal ranking test remains Chapter 064; no score or rank is assigned in this chapter.
 - Hiroki Arisawa is introduced as a competitive foil with a merit/status worldview, not as a villain or infiltrator.
+- Haruto Shimizu is introduced as a socially perceptive peer who separates group dynamics and circulating opinions from verified facts; he is not a mind-reader or an automatic ally.
 - Hiroki and Akira have a brief ideological friction, not a duel or physical confrontation.
 - Maren Whitlock, Elowen Calder, Haruna Kisaragi, and Dr. Eveline Ketteridge do not debut early.
 - No roommate assignment; Chapter 063 retains that beat.
