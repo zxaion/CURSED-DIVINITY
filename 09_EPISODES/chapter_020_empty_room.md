@@ -671,3 +671,16 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 - [ ] Lineart and full-color versions match camera, pose, props, lighting direction, and panel crop exactly.
 - [ ] Lettering is applied separately and remains mobile-readable without covering faces, hands, or evidence.
 - [ ] Artwork generation, visual QC, and publisher approval are tracked as separate pending stages.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 020 — Empty Room  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Direct aftermath follows Chapter 019; authorities use only ordinary visible evidence, and Akira remains exhausted and injured without diagnosis or sudden recovery.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
