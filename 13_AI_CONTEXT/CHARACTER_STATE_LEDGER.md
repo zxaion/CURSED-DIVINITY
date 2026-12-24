@@ -146,3 +146,14 @@
 - **Unnamed team leader:** Retains all field command and tactical authority, including stop conditions and authorization.
 - **Field threat / evidence:** Local relay output is interrupted; corridor distortion ends locally; the Cursed Spirit is weakened and contained, not erased or identified. E-13 relay-casing trace is separate from E-01–E-12. The deeper source remains unresolved.
 - **Amaya Kurogane, Kael Veyron, Miko:** No on-page state change in Chapters 054–055; existing independent threads and knowledge boundaries remain intact.
+
+
+## Chapter 056–057 state update — 2026-12-24
+- **Akira Kurogane:** Chapter 056 receives a bounded medical review for reported post-event sensory sensitivity. No diagnosis, exact recovery interval, permanent damage, or full training clearance is established. The older shoulder injury is assessed separately; no new impact or obvious aggravation is reported, but its diagnosis and clearance remain unresolved. Akira consents only to a limited, non-invasive review of ordinary responses and existing records; he does not attempt to recreate NULL SIGHT. In Chapter 057, he is told only that the Kurogane family reference appears in an escalated case; the hunter cannot verify whether Amaya is named in the restricted report.
+- **Seraphine Noctis:** Compares Chapter 053's single field recording with Chapter 034 evaluation material. A partial irregular resemblance is recorded, but no mechanism, seventh Eidolon path, or repeatability is established. Preserves the original record and writes uncertainty explicitly.
+- **Soren Vale:** Remains with Akira during the medical/research review and safeguards the agreed observer boundary.
+- **Medical staff / research supervisor:** Record only observable responses and the limits of the review. No supernatural diagnosis or forced activation procedure.
+- **Security office / records office:** Restricts access to the anomaly report. A second-copy request from outside research remains pending verification; no copy is released in Chapter 057.
+- **Junior records clerk:** Uses authorized metadata and access logs only. Records a cross-reference to an older sealed case and a missing archive sleeve as discrepancies; does not open or copy sealed content.
+- **Hunter/investigator:** Receives a formal escalation notice only. Does not receive the restricted report and does not confirm that Amaya is named.
+- **Evidence / institutional state:** Access log shows restricted file access before formal system entry of the Kurogane residence incident. The cause, user identity, and any preliminary intake explanation remain unknown. The absent archive document's contents and remover remain unknown.
