@@ -187,3 +187,13 @@
 - **Lucien Valcrest / Reina Ashford:** Continue their academy-era roles as established characters; neither becomes Akira's automatic mentor.
 - **Amaya Kurogane:** No new location or captivity information. Her investigation remains separate from Akira's academy status.
 - **Institutional state:** Akira's permitted areas are limited to orientation/general access. Restricted research, records, practical training and ranking test remain unavailable or pending.
+
+## Chapter 063–064 state update — 2026-12-25
+- **Akira Kurogane:** Receives a provisional residence placement and is assigned Maren Whitlock as roommate. Remains **PROVISIONAL — ASSESSMENT PENDING**, unclassified and without rank. In Chapter 064 he completes eligible written judgment and observation components only; physical stations are **NOT ASSESSED — CLEARANCE REQUIRED**. Shoulder injury remains unresolved and uncleared; Chapter 053 sensory-overload record remains separate. No physical training or ability use.
+- **Maren Whitlock:** Debuts as Akira's roommate and support-oriented student peer. Demonstrates route checking, practical record-keeping, and map awareness; no combat capability or special knowledge is introduced.
+- **Elowen Calder:** Debuts as the ranking-test overseer and field-safety instructor. Enforces uniform clearance requirements and separates an unassessed station from a failed result.
+- **Hiroki Arisawa:** Participates in the practical assessment and demonstrates competent controlled fundamentals. His rivalry with Akira remains competitive and unresolved; no rank result is disclosed.
+- **Yuto Takamine:** No new action or policy change; conditional sponsorship and academy independence remain in force.
+- **Lucien Valcrest / Reina Ashford:** Present in their established academy roles; neither becomes Akira's automatic mentor.
+- **Amaya Kurogane:** No new location, custody, or transfer information. Her independent thread remains unchanged.
+- **Institutional/test state:** A route-card label mismatch (north gate versus west gate) is verified between the printed packet and master key. It is referred for scoring review; no sabotage, responsible party, or larger conspiracy is inferred.
