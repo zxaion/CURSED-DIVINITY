@@ -38,7 +38,7 @@
 - [x] Act II-A, Sequence 5 contains an upgraded coastal outlook that creates a credible deadline without prematurely triggering evacuation.
 
 ### B2 — Verifiable midpoint evidence
-- [x] Sequence 10 specifies a time-stamped 20:17 recording from the Aritani Hill approach receiver, outside the tower's disconnected horn circuit.
+- [x] Sequence 10 specifies a time-stamped 20:17 recording from a battery-powered, freestanding municipal receiver at the Aritani Hill approach, outside the tower's disconnected horn circuit.
 - [x] The obsolete route identifier is matched to Alden's archived test cassette.
 - [x] Chihiro's current route map confirms that the named lower walkway is closed behind a construction barrier.
 - [x] The combined evidence proves the obsolete instruction reaches a public receiver and conflicts with the current safe route; it does not identify the signal's source.
