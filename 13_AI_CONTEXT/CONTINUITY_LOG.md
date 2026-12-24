@@ -1570,3 +1570,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Continuity reconciliation: roadmap wording “Akira fights Reina” is retained as a rivalry/match beat but adapted to non-contact format. No physical duel, sparring, apparatus handling, active demonstration, or combat participation occurs.
 - Akira's NULL TRACE consequences, fine-motor impairment, provisional status, unclassified state, and review restrictions remain unchanged. No power activation or medical clearance.
 - Next: Chapters 077–078; Phase 20 audit for 071–080 remains pending until 077–080 are complete.
+
+
+## 2026-12-25 — Saga II Chapters 077–078
+- Chapter 077 — The Broken Gauntlet: 50 sequential panels. Akira's reserved, unused training gauntlet is destroyed in a supervised non-combat storage failure. Daichi identifies a transposed inspection-bay record and failed rack bracket; the evidence does not establish sabotage. The gauntlet is quarantined and the rack is held for review.
+- Chapter 078 — The Second Round: 50 sequential panels. Akira loses narrowly to Shirome Akio in a written tactical scenario. Shirome prioritizes a fixed relay deadline while accepting a stated contingency risk; Akira overweights the fallback resource. The result is not a physical tournament result or formal-rank change.
+- Akira remains provisional, unclassified, physically restricted, and without written medical clearance. Fine-motor impairment, Eidolon strain, and weakened reinforcement from Ch072 remain unresolved. No NULL TRACE repeat, NULL SIGHT, apparatus handling, active demonstration, or power activation.
+- Daichi's equipment-accountability function, Shirome's bounded strategic function, Haruto's social-information role, Maren's navigation/observation niche, Hiroki's status rivalry, and Reina Ashford's martial/ethical rival function remain distinct.
+- Next: develop Chapters 079–080, then complete Phase 20 re-audit of Chapters 071–080.
