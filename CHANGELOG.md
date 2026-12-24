@@ -1243,3 +1243,11 @@
 - Verified Chapter 017 already explains the side-access route, continuing street barrier, temporary diner lull and unresolved extraction threat; no rewrite was needed.
 - Added `09_EPISODES/README_PRODUCTION_AUTHORITY.md` defining main-script authority over subordinate visual execution passes and production blueprints.
 - No artwork, lettering, visual QC or publisher approval status was changed.
+
+
+## 2026-12-24 — Chapters 054–055 and supplementary story separation
+- Added Chapter 054 — One Opening (50 panels): one leader-authorized attempt reaches a protected local relay; NULL SIGHT is not repeated.
+- Added Chapter 055 — The First Counter (52 panels): coordinated intervention interrupts local relay output; the corridor distortion ends locally and the Cursed Spirit is weakened and contained, not erased.
+- Added E-13 relay-casing trace as a separate unresolved evidence item. No source or link to other evidence is inferred.
+- Updated Saga I outline, character-state ledger, evidence separation register, current state, next tasks, continuity log and master index.
+- Established `14_SUPPLEMENTARY_STORIES/` with governance and a package template. Side stories, bonus chapters and spin-offs are separate from the main-series episode directory and excluded from the 700-chapter count.
