@@ -511,3 +511,15 @@ Continue from the blank Eidolon-path field at the end of Chapter 031. Akira is e
 - [ ] Final panel shows a blank registered Eidolon-path field, not a seventh path or hidden ability.
 - [ ] Chapter 032 handoff preserves the six-path demonstration and all unresolved states.
 - [ ] Lineart-first and composition-matched full-color artwork remain separate production gates; lettering, visual QC and publisher approval are not implied by script completion.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 031 — The Eclipse Order  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 50 numbered panels; sequential 01–50; 100 camera/image-prompt fields counted.  
+**Finding:** The Order is introduced as a functional but restrictive institution rather than a benevolent exposition device or a monolithic villain. Intake status remains civilian/provisional; the three information processes are explicitly separate. Akira's path field remains blank. Soren's grey-green eyes are correct and are not an Akira visual inconsistency.  
+**Continuity gate:** Akira's injury, provisional status, pendant custody, Amaya search boundaries, and restricted-record permissions remain intact.  
+**Batch 09 integration:** No insertion is justified in this institutional intake chapter; later academy cast retain planned debuts.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
