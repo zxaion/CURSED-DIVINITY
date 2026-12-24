@@ -463,3 +463,15 @@ His recovery is measured by what he does after correction: he stops, states what
 - [x] Akira's latest approved outfit and Soren's established design are preserved.
 - [x] No power, path, supernatural perception, faction, named character, or new lore mechanic is introduced.\n- [x] The expired orientation window is closed; no unfulfilled rescheduling obligation carries into later chapters.
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate pending gates.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 038 — The Stopping Point  
+**Audit verdict:** PASS WITH MINOR PRODUCTION-FORMAT FIX.  
+**Structural verification:** 48 numbered panels; sequential 01–48; 96 camera/image-prompt fields counted.  
+**Finding:** The supervised handover exercise is distinct from the common-room scene and gives Akira a specific procedural mistake, correction, and consequence. The literal escaped newline in the final QA checklist was corrected to a real line break; no story event or dialogue changed. The orientation window is explicitly expired and does not create a rescheduling obligation.  
+**Continuity gate:** Akira remains observer-only, injured, and without clearance; Soren's access restriction and all Amaya-search boundaries persist.  
+**Batch 09 integration:** Kael's Chapter 039 introduction remains a separate independent thread; no retroactive link to the exercise is added.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
