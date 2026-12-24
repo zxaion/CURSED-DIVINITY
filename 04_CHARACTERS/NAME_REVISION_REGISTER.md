@@ -17,7 +17,9 @@
 
 ## Protected names — unchanged
 
-Akira Kurogane; Amaya Kurogane; Astaroth; Cassian Veyr; Eryndor Kest; Mirelle Sable; Alaric Voss; Nhalvek; Soren Vale; Lucien Valcrest; Reina Ashford; Kael Veyron; Miko; Seraphine Noctis; Pell Ardin; Veil.
+**15 identities counted within the 79:** Akira Kurogane; Amaya Kurogane; Astaroth; Cassian Veyr; Eryndor Kest; Mirelle Sable; Alaric Voss; Nhalvek; Soren Vale; Lucien Valcrest; Reina Ashford; Kael Veyron; Miko; Seraphine Noctis; Pell Ardin.
+
+**Veil:** also unchanged and creator-reserved, but remains outside the 79 character-sheet identities.
 
 ## Batch 02 — Arcane Academy
 
