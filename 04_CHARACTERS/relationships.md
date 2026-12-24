@@ -19,11 +19,11 @@ Track trust, resentment, debts, secrets, promises, injuries, knowledge, and shar
 
 - **Masato Sugiyama ↔ Ayaka Narita:** controlled institutional inquiry versus immediate enforcement of the First Ledger Rule.
 - **Masato Sugiyama ↔ Emmerich Vaust:** Ledger-aligned cooperation on containment and diplomacy.
-- **Megumi Kondo ↔ Masato/Emmerich:** Neris remains Black Ledger-aligned but tactically supports their containment position on the Ash Register.
+- **Megumi Kondo ↔ Masato/Emmerich:** Megumi remains Black Ledger-aligned but tactically supports their containment position on the Ash Register.
 - **Megumi Kondo ↔ Ayaka Narita:** distrust over Archive access, evidence custody, and disclosure.
 - **Noriko Ueda ↔ Yuzuki Shinohara / Roland Grimsby:** Noriko maintains route intelligence and refuses to classify either missing operative as dead without evidence.
 - **Armand Solberg ↔ Kael Veyron:** Armand's compromised broker chain attempted to obtain the Ash Register identity key and contributed to Kael's exposure.
-- **Ayaka Narita ↔ Kael Veyron:** Maelin recognizes his breach report and voluntary resignation but cannot promise a rapid institutional vindication.
+- **Ayaka Narita ↔ Kael Veyron:** Ayaka recognizes his breach report and voluntary resignation but cannot promise a rapid institutional vindication.
 - **Emmerich Vaust ↔ Kael Veyron:** Emmerich treats Kael as a valuable source and a risk to the containment strategy, not as an officially declared enemy.
 
 See `06_FACTIONS/shadow_guild_character_dossier.md` for authoritative roles and boundaries.
