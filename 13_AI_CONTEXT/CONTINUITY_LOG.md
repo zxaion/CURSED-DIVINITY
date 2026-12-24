@@ -1485,3 +1485,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - No Batch 09 character is inserted into the opening ten chapters. The planned debut order is preserved to avoid weakening the original opening arc.
 - Chapter 007's “Veil Accord” is a setting/lore reference, not an appearance by Veil. Veil remains absent from this chapter.
 - Each script now contains a Phase 20 audit record with its specific verdict and rationale. Continue with Chapters 011–020.
+
+
+## Phase 20 — Chapters 011–030 re-audit (2026-12-25)
+- Chapters 011–020: all ten scripts pass with 50 sequential panels each. Chapter 016 received punctuation-only cleanup of repeated periods in production framing labels; no dialogue or story beat changed.
+- Injury continuity confirmed: Chapter 010 soreness/bruising is distinct from the parking-structure injury in Chapter 011; the latter persists through Chapters 012–023, is aggravated in Chapter 024, and remains a constraint in Chapters 025–030. No diagnosis or precise recovery timeline is invented.
+- Chapters 021–030: all ten scripts pass. Panel counts are 50 except Chapter 026 (55), all sequential and within 45–70.
+- Chapter 023's hunter encounter remains ordinary observation/physical restraint, not NULL SIGHT. NULL SIGHT/NULL TRACE references in this range remain negative constraints or exclusions.
+- The main cast remains the original Saga I cast; no Batch 09 cameo or retroactive identity is introduced.
+- Continue with Chapters 031–040.
