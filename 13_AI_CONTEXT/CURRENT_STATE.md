@@ -1461,3 +1461,12 @@ Last updated: 2026-12-25
 - [ ] Script the remaining Batch 09 debuts in order before advancing beyond their planned windows.
 - [ ] Full 001–700 cast-function, relationship, faction and ability-boundary audit remains open.
 - [ ] Visual QC and publisher approval for both uploaded image groups remain pending.
+
+
+## Phase 20 — Chapter re-audit batch 001–010 (2026-12-25)
+- [x] Re-audited Chapters 001–010 individually against opening-story function, sibling relationship continuity, hidden-world reveal boundaries, power/identity limits, Batch 09 integration, and production structure.
+- [x] All ten scripts retain 50 sequential panels (01–50); no panel-count repair was necessary.
+- [x] All ten chapters pass without a story rewrite in this pass. Audit verdicts and reasons are appended to each respective chapter file.
+- [x] Confirmed no Batch 09 cameo is needed in Chapters 001–010; the original Akira–Amaya opening remains focused.
+- [x] Clarified that the “Veil Accord” mention in Chapter 007 is a lore term, not a Veil appearance.
+- [ ] Continue individual audit and evidence-based revision with Chapters 011–020, then proceed in order through Chapter 700.
