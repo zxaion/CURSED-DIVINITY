@@ -49,7 +49,7 @@ Premium anime-stylized Korean manhwa rendering; clean intentional linework, pain
 - **Image prompt:** Two-shot Akira turning toward a calm unknown male hunter in a dark practical coat, abandoned station corridor, painterly manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Medium side two-shot, with both characters visible from mid-thigh upward and enough corridor background to preserve geography.
-  - **Action:** Soren releases Akira and steps just beyond arm's reach. Akira turns carefully, leading with his head and shoulders while protecting his injured side.
+  - **Action:** Soren releases Akira and steps just beyond arm's reach. Akira turns carefully, leading with his head and shoulders while natural restrained posture.
   - **Identity/costume:** Keep Soren's ash-brown hair, grey-green eyes, dark practical coat, and restrained silhouette. Akira wears the latest approved outfit; the upper-back stripe is visible only if the angle shows his back.
 
 ### PANEL 03
@@ -79,7 +79,7 @@ Premium anime-stylized Korean manhwa rendering; clean intentional linework, pain
 - **Visual:** Akira takes one step back, jaw tight. The hunter does not pursue.
 - **Dialogue:** Akira: “You could have asked.”
 - **SFX:** —
-- **Image prompt:** Akira facing composed hunter at a cautious distance, guarded posture and injured side, abandoned service corridor, anime manhwa.
+- **Image prompt:** Akira facing composed hunter at a cautious distance, restrained posture and injured side, abandoned service corridor, anime manhwa.
 - **Visual execution detail:**
   - **Camera/composition:** Frontal medium shot with a clear strip of empty floor between the two characters to establish the cautious distance.
   - **Acting:** Akira steps back once, jaw tight and torso guarded. Soren remains where he stopped and does not pursue or raise his hands.
