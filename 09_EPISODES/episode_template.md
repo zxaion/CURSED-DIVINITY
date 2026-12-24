@@ -87,3 +87,7 @@ Each panel must include:
 - [ ] Publisher approval recorded.
 
 **Rule:** A roadmap is not a script; a script is not completed artwork; generated artwork is not approved until it passes QC and publisher review.
+
+
+## 8. Expanded visual execution requirement (mandatory)
+Use `11_VISUAL_BIBLE/panel_visual_execution_standard.md` as the governing standard. Every panel must explicitly document all 16 fields in that standard. Do not leave camera, POV, pose, expression, location, props, lighting, dialogue, SFX, image prompt, negative constraints, or continuity implicit. Use **NONE** where not applicable. Every image prompt must be self-contained and must not rely on “same as previous panel” for character identity or wardrobe. Attach actual approved character/environment references at generation time.
