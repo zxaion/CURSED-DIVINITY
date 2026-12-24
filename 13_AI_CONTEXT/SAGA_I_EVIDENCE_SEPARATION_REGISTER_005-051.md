@@ -1,0 +1,42 @@
+# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–051)
+
+**Purpose:** Prevent distinct physical traces, records, anomalies, and investigative threads from being conflated by similar appearance or terminology.  
+**Rule:** Similarity is not proof of common source. A link requires an on-page comparison, custody chain, or independently supported causal observation.
+
+## Evidence groups
+
+| ID | First chapter | Evidence object / event | Known status | Must not be conflated with |
+|---|---:|---|---|---|
+| E-01 | 005 | **Hand fleck:** tiny matte charcoal trace acquired after Akira touches the damaged pavement; it thins, apparently disappears, reappears, moves upward against gravity, and vanishes beneath intact skin. | Origin and relation to Akira's anomaly OPEN. No controlled ability or awakening established. | E-02 site trace; E-04 pendant imprint; E-05 lab specimen. |
+| E-02 | 011 | **Apartment-entrance site trace:** small dull irregular dark trace associated with the location where the first hostile stranger stood. A drop of Akira's blood contacts it and the trace silently contracts/disappears. | Composition, origin, and reason for disappearance OPEN. Blood contact is an observation, not a nullification ability. | E-01 hand fleck; parking-structure injury; later lab specimen. |
+| E-03 | 011 | **Parking-structure ambush trace / injury event:** a second trace is noticed from a distance; Akira is ambushed by a different unidentified hostile presence and sustains the persistent injury. | Trace identity and attacker identity OPEN. No proven connection to E-02. | E-02 and the anonymous early watcher sightings. |
+| E-04 | 012–019 | **Moonveil Pendant:** pre-existing incomplete phase-imprint; custody moves from Amaya to Akira after the abduction sequence. | Passive; no activation or causal link to other evidence established. | All residue, lab, route, and curse-anchor evidence. |
+| E-05 | 024 | **Akira diagnostic split reading:** instrument reports an outer energy trace at zero and a deeper measurement beyond its normal scale during an initial treatment check. | Unexplained instrument result, not a diagnosis, path, or confirmed ability. | E-01/E-02 and later NULL SIGHT. |
+| E-06 | 025 | **Sample disruption:** sample-related anomaly in the controlled assessment sequence. | Preserve only the event and result stated in Chapter 025; no source identity or link inferred. | E-01/E-02/E-05 unless independently demonstrated. |
+| E-07 | 039 onward | **Kael sealed-case trace / Ash Register thread.** | Independent and unresolved. | Amaya's transfer HOLD and Cursed Spirit investigation. |
+| E-08 | 043 | **Amaya transfer HOLD (M-13).** | Separate action/evidence in Amaya's thread; contents, destination, and recipient remain unknown to Akira. | Kael's sealed-case trace and field curse evidence. |
+| E-09 | 045 | **Archive fragment / partial old mark.** | Incomplete historical record; not proof of a present entity or case identity. | Laboratory specimen, district trace, or Amaya's HOLD. |
+| E-10 | 047 | **Contained laboratory specimen and monitoring discrepancy.** | Specimen remains inert; monitoring discrepancy is a separate record. Seraphine's later partial comparison does not establish identical source. | E-01/E-02 or any field entity identity. |
+| E-11 | 049 | **District readings and missing surveillance records.** | Route-clustered readings and a data gap; no culprit, faction, or sabotage attribution. | E-07/E-08/E-10 without corroboration. |
+| E-12 | 050–051 | **Cursed Spirit return pattern and suspected fixed curse anchor.** | Three local returns and signal timing support a working hypothesis only; exact location, mechanism, identity, and causality remain unresolved. | Hollow Wraith identity, earlier residues, Veil, or any unrelated mystery. |
+
+## Required language discipline
+
+- Use **hand fleck** for E-01, **site trace** for E-02, **parking-structure trace** for E-03, and **lab specimen** for E-10.
+- Do not use the unqualified word “residue” when two or more evidence groups are present in the same scene or paragraph.
+- Do not describe the Chapter 011 blood-contact event as Akira erasing, cancelling, cleansing, or nullifying anything. The trace disappeared after contact; mechanism unknown.
+- The Chapter 047 partial signature comparison and Chapter 049 field reading cluster are not an exact identity match.
+- The Cursed Spirit is not confirmed as the Hollow Wraith. The fixed curse anchor is not confirmed as the source or core of the entity.
+- Veil is absent from Chapters 001–051 and is not connected to any entry above.
+- Chapter 023's perception test is an externally produced optical misalignment noticed through ordinary comparison; it is not NULL SIGHT and not a precursor ability.
+
+## Update protocol
+
+For any future proposed link, record:
+1. the two evidence IDs;
+2. the exact observation or record that supports the link;
+3. who observed it and what they actually know;
+4. whether the link is confirmed, probable, or merely hypothesized;
+5. what alternative explanations remain.
+
+Without these elements, keep the evidence groups separate.
