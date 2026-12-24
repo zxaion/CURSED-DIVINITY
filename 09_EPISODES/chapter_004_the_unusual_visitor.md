@@ -44,7 +44,7 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 
 **AKIRA:** Match approved reference exactly: layered messy deep-black hair, deep-black eyes, youthful refined face, lean build. Approved revised canonical daily outfit when outside; the revised canonical daily outfit in all scenes. No new permanent accessories.
 
-**AMAYA:** Match approved reference: long silver-lavender layered hair, lavender-purple eyes, dark-violet star-shaped dangling earrings. Preserve Elegant Casual identity. No pendant close-up or glow.
+**AMAYA:** Match approved reference: long silver-lavender layered hair, violet eyes, dark-violet star-shaped dangling earrings. Preserve Elegant Casual identity. No pendant close-up or glow.
 
 **VISITOR:** New anonymous figure, formally dressed in a neat dark coat and understated neutral clothing. Face visible only in partial, non-distinct angles; do not establish identifying scars, insignia, unusual eyes, or signature accessories. Their appearance should be memorable through composure, not a detailed character design. No visible faction mark.
 
@@ -61,84 +61,84 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Visual:** The apartment building sits in an ordinary neighborhood. Akira approaches from the sidewalk with his bag over one shoulder.
 - **Dialogue:** None.
 - **SFX:** Distant traffic.
-- **Prompt:** Premium anime-stylized vertical WEBTOON establishing shot of a modest contemporary apartment building on an ordinary neighborhood street, Akira approaching with a shoulder bag, calm daylight, cinematic but grounded, no text.
+- **Image prompt:** Premium anime-stylized vertical WEBTOON establishing shot of a modest contemporary apartment building on an ordinary neighborhood street, Akira approaching with a shoulder bag, calm daylight, cinematic but grounded, no text.
 
 ### PANEL 02
 - **Camera:** Medium rear three-quarter shot.
 - **Visual:** Akira reaches the entrance and checks his phone before putting it away.
 - **Dialogue:** Akira (thought): “She should be back by now.”
 - **SFX:** Phone tap.
-- **Prompt:** Vertical manhwa medium rear three-quarter view of Akira at an apartment entrance, checking a smartphone with an unreadable screen, layered black hair and casual outfit consistent, no text.
+- **Image prompt:** Vertical manhwa medium rear three-quarter view of Akira at an apartment entrance, checking a smartphone with an unreadable screen, layered black hair and casual outfit consistent, no text.
 
 ### PANEL 03
 - **Camera:** Close-up on the apartment door lock.
 - **Visual:** The lock appears intact. Akira inserts his key.
 - **Dialogue:** None.
 - **SFX:** CLICK.
-- **Prompt:** Detailed vertical WEBTOON close-up of a normal apartment door lock as a key turns, realistic metal and wood texture, no damage, no text.
+- **Image prompt:** Detailed vertical WEBTOON close-up of a normal apartment door lock as a key turns, realistic metal and wood texture, no damage, no text.
 
 ### PANEL 04
 - **Camera:** Interior wide shot from behind the door.
 - **Visual:** Akira enters. The apartment looks normal at first glance.
 - **Dialogue:** Akira: “I'm home.”
 - **SFX:** Door closes softly.
-- **Prompt:** Premium anime-stylized wide interior view from behind an apartment door as Akira enters a modest, familiar home, kitchen and hallway layout consistent with prior chapters, no text.
+- **Image prompt:** Premium anime-stylized wide interior view from behind an apartment door as Akira enters a modest, familiar home, kitchen and hallway layout consistent with prior chapters, no text.
 
 ### PANEL 05
 - **Camera:** Low close-up at floor level.
 - **Visual:** Akira pauses. Near the entrance is a faint shoe mark in a trace of dust.
 - **Dialogue:** None.
 - **SFX:** Room tone drops.
-- **Prompt:** Vertical close-up at floor level showing a faint unfamiliar shoe mark in a thin patch of dust near an apartment entrance, subtle clue, no text.
+- **Image prompt:** Vertical close-up at floor level showing a faint unfamiliar shoe mark in a thin patch of dust near an apartment entrance, subtle clue, no text.
 
 ### PANEL 06
 - **Camera:** Insert shot, top-down.
 - **Visual:** Akira places his own shoe beside the mark without stepping on it. The tread patterns do not match.
 - **Dialogue:** Akira (thought): “Not mine.”
 - **SFX:** Soft fabric movement.
-- **Prompt:** Top-down manhwa insert of Akira's shoe positioned beside a different faint shoe print in dust, clear tread contrast, careful observation, no text.
+- **Image prompt:** Top-down manhwa insert of Akira's shoe positioned beside a different faint shoe print in dust, clear tread contrast, careful observation, no text.
 
 ### PANEL 07
 - **Camera:** Close-up on Akira's eyes.
 - **Visual:** His sleepy expression disappears; he studies the floor.
 - **Dialogue:** None.
 - **SFX:** None.
-- **Prompt:** Premium anime WEBTOON close-up of Akira's deep-black eyes narrowing slightly in focused observation, black fringe partly framing his face, no supernatural glow, no text.
+- **Image prompt:** Premium anime WEBTOON close-up of Akira's deep-black eyes narrowing slightly in focused observation, black fringe partly framing his face, no supernatural glow, no text.
 
 ### PANEL 08
 - **Camera:** Medium shot, hallway perspective.
 - **Visual:** Akira checks the living room and kitchen without touching anything.
 - **Dialogue:** Akira: “Amaya?”
 - **SFX:** Footsteps.
-- **Prompt:** Vertical medium shot of Akira carefully looking through a familiar modest apartment living room and kitchen, restrained tension, no other person visible, no text.
+- **Image prompt:** Vertical medium shot of Akira carefully looking through a familiar modest apartment living room and kitchen, restrained tension, no other person visible, no text.
 
 ### PANEL 09
 - **Camera:** Close-up on cupboard.
 - **Visual:** A cupboard door is open by a few centimeters.
 - **Dialogue:** None.
 - **SFX:** Tiny hinge creak.
-- **Prompt:** Detailed vertical WEBTOON close-up of a slightly ajar ordinary cupboard door in a modest kitchen, quiet unsettling composition, no text.
+- **Image prompt:** Detailed vertical WEBTOON close-up of a slightly ajar ordinary cupboard door in a modest kitchen, quiet unsettling composition, no text.
 
 ### PANEL 10
 - **Camera:** Over-the-shoulder from behind Akira.
 - **Visual:** Akira looks at the cupboard, then at the counter. Nothing appears taken or scattered.
 - **Dialogue:** Akira (thought): “Why leave it open?”
 - **SFX:** None.
-- **Prompt:** Over-the-shoulder manhwa shot of Akira inspecting a slightly open cupboard and orderly kitchen counter, subtle mystery, no text.
+- **Image prompt:** Over-the-shoulder manhwa shot of Akira inspecting a slightly open cupboard and orderly kitchen counter, subtle mystery, no text.
 
 ### PANEL 11
 - **Camera:** Medium close-up, side angle.
 - **Visual:** He checks the contents visually, then closes the cupboard gently.
 - **Dialogue:** None.
 - **SFX:** TOK.
-- **Prompt:** Premium anime WEBTOON side medium close-up of Akira checking an ordinary kitchen cupboard and closing it carefully, controlled body language, no text.
+- **Image prompt:** Premium anime WEBTOON side medium close-up of Akira checking an ordinary kitchen cupboard and closing it carefully, controlled body language, no text.
 
 ### PANEL 12
 - **Camera:** Tall close-up on Akira's hand at hallway cabinet.
 - **Visual:** He notices the drawer where Amaya keeps the old pendant is not fully shut.
 - **Dialogue:** None.
 - **SFX:** Soft wooden creak.
-- **Prompt:** Vertical close-up of a slightly open small wooden drawer in an apartment cabinet, Akira's hand hovering nearby without touching the contents, restrained suspense, no visible pendant, no text.
+- **Image prompt:** Vertical close-up of a slightly open small wooden drawer in an apartment cabinet, Akira's hand hovering nearby without touching the contents, restrained suspense, no visible pendant, no text.
 
 ## Sequence B — The disturbed drawer (Panels 13–22)
 
@@ -147,7 +147,7 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Visual:** Inside the drawer, the pendant's familiar wrapping has been shifted. The object remains inside and partly obscured.
 - **Dialogue:** None.
 - **SFX:** None.
-- **Prompt:** Top-down close-up inside a small drawer showing a familiar folded cloth wrapping slightly displaced around an old small family keepsake, object mostly obscured, no symbols or glow, no text.
+- **Image prompt:** Top-down close-up inside a small drawer showing a familiar folded cloth wrapping slightly displaced around an old small family keepsake, object mostly obscured, no symbols or glow, no text.
 - **Continuity:** Do not reveal new pendant design details or imply activation.
 
 ### PANEL 14
@@ -155,63 +155,63 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Visual:** He looks at the drawer, then checks the surrounding surface for signs of damage.
 - **Dialogue:** Akira: “Someone was here.”
 - **SFX:** None.
-- **Prompt:** Close-up of Akira studying an open drawer with a serious, analytical expression, modest apartment background, no text.
+- **Image prompt:** Close-up of Akira studying an open drawer with a serious, analytical expression, modest apartment background, no text.
 
 ### PANEL 15
 - **Camera:** Insert, side close-up.
 - **Visual:** Akira compares the dust line along the drawer edge with the shifted cloth. He does not touch the pendant.
 - **Dialogue:** Akira (thought): “Moved. Not taken.”
 - **SFX:** Light fingertip tap on cabinet edge.
-- **Prompt:** Detailed manhwa insert of a drawer edge, thin dust line and displaced cloth wrapping, Akira's finger pointing beside the evidence but not touching the keepsake, no text.
+- **Image prompt:** Detailed manhwa insert of a drawer edge, thin dust line and displaced cloth wrapping, Akira's finger pointing beside the evidence but not touching the keepsake, no text.
 
 ### PANEL 16
 - **Camera:** Medium shot, frontal.
 - **Visual:** Akira takes a photo of the drawer with his phone for comparison later.
 - **Dialogue:** None.
 - **SFX:** SHUTTER.
-- **Prompt:** Premium anime WEBTOON medium shot of Akira photographing a slightly disturbed drawer with a smartphone, screen not readable, no text.
+- **Image prompt:** Premium anime WEBTOON medium shot of Akira photographing a slightly disturbed drawer with a smartphone, screen not readable, no text.
 
 ### PANEL 17
 - **Camera:** Close-up on door chain and deadbolt.
 - **Visual:** Both are intact. Akira tests them once.
 - **Dialogue:** Akira (thought): “No damage.”
 - **SFX:** CLACK.
-- **Prompt:** Vertical close-up of an intact apartment deadbolt and door chain as a hand checks them, realistic details, no text.
+- **Image prompt:** Vertical close-up of an intact apartment deadbolt and door chain as a hand checks them, realistic details, no text.
 
 ### PANEL 18
 - **Camera:** Medium shot, living room.
 - **Visual:** Akira crouches near the small home security camera mounted toward the entrance.
 - **Dialogue:** Akira: “Let's see.”
 - **SFX:** Chair scrape.
-- **Prompt:** Manhwa medium shot of Akira examining a small ordinary home security camera mounted near the apartment entrance, no futuristic equipment, no text.
+- **Image prompt:** Manhwa medium shot of Akira examining a small ordinary home security camera mounted near the apartment entrance, no futuristic equipment, no text.
 
 ### PANEL 19
 - **Camera:** Close-up on phone screen over Akira's shoulder.
 - **Visual:** The local recording timeline shows a short corrupted interval between otherwise ordinary segments. No image or silhouette is visible in the gap.
 - **Dialogue:** None.
 - **SFX:** Digital static tick.
-- **Prompt:** Over-the-shoulder close-up of smartphone showing a generic security-video timeline with one brief corrupted blank interval, all interface text abstract and unreadable, no person or silhouette, no text.
+- **Image prompt:** Over-the-shoulder close-up of smartphone showing a generic security-video timeline with one brief corrupted blank interval, all interface text abstract and unreadable, no person or silhouette, no text.
 
 ### PANEL 20
 - **Camera:** Extreme close-up on Akira's eyes reflected faintly in the screen.
 - **Visual:** He replays the seconds before and after the gap. The recording offers no answer.
 - **Dialogue:** Akira: “Convenient.”
 - **SFX:** TAP. TAP.
-- **Prompt:** Extreme close-up of Akira's focused eyes reflected on a smartphone screen, generic blurred security timeline, no readable data, no supernatural effects, no text.
+- **Image prompt:** Extreme close-up of Akira's focused eyes reflected on a smartphone screen, generic blurred security timeline, no readable data, no supernatural effects, no text.
 
 ### PANEL 21
 - **Camera:** Medium shot, slight overhead.
 - **Visual:** Akira writes three short notes in a pocket notebook: shoe mark, drawer moved, recording gap. Writing must be illegible.
 - **Dialogue:** Akira (thought): “Three facts. No conclusion.”
 - **SFX:** Pencil scratch.
-- **Prompt:** Vertical overhead medium shot of Akira recording three observations in a small notebook, handwritten marks intentionally illegible, phone and keys on table, no text.
+- **Image prompt:** Vertical overhead medium shot of Akira recording three observations in a small notebook, handwritten marks intentionally illegible, phone and keys on table, no text.
 
 ### PANEL 22
 - **Camera:** Tall narrow shot toward apartment door.
 - **Visual:** Three measured knocks interrupt him. Akira looks up.
 - **Dialogue:** None.
 - **SFX:** KNOCK. KNOCK. KNOCK.
-- **Prompt:** Tall vertical composition of Akira turning toward the apartment door after three knocks, notebook in foreground, tension rising, no text.
+- **Image prompt:** Tall vertical composition of Akira turning toward the apartment door after three knocks, notebook in foreground, tension rising, no text.
 
 ## Sequence C — A name he has never heard (Panels 23–36)
 
@@ -220,98 +220,98 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Visual:** Akira approaches the door but stops short of opening it.
 - **Dialogue:** Akira: “Who is it?”
 - **SFX:** Footsteps stop.
-- **Prompt:** Rear medium shot of Akira standing a short distance from the apartment door, cautious posture, familiar hallway, no text.
+- **Image prompt:** Rear medium shot of Akira standing a short distance from the apartment door, cautious posture, familiar hallway, no text.
 
 ### PANEL 24
 - **Camera:** Close-up on door peephole.
 - **Visual:** Through the peephole, a formally dressed visitor waits calmly in the corridor.
 - **Dialogue:** Visitor (off): “Good afternoon.”
 - **SFX:** Quiet hallway ambience.
-- **Prompt:** Circular peephole-style view of an anonymous formally dressed visitor waiting calmly outside an apartment door, face partially obscured by lens distortion, no text.
+- **Image prompt:** Circular peephole-style view of an anonymous formally dressed visitor waiting calmly outside an apartment door, face partially obscured by lens distortion, no text.
 
 ### PANEL 25
 - **Camera:** Medium shot from inside, door partly open with chain secured.
 - **Visual:** Akira opens the door only a narrow distance. The visitor stands at a respectful distance.
 - **Dialogue:** Visitor: “I apologize for the interruption.”
 - **SFX:** Chain rattle.
-- **Prompt:** Vertical medium shot from inside an apartment of Akira opening the door a narrow distance with the security chain still engaged, a neat formally dressed anonymous visitor in the corridor, respectful distance, no text.
+- **Image prompt:** Vertical medium shot from inside an apartment of Akira opening the door a narrow distance with the security chain still engaged, a neat formally dressed anonymous visitor in the corridor, respectful distance, no text.
 
 ### PANEL 26
 - **Camera:** Close-up on visitor's hand.
 - **Visual:** The visitor holds a plain card between two fingers, no visible logo or readable writing.
 - **Dialogue:** Visitor: “I'm looking for someone.”
 - **SFX:** Card edge flick.
-- **Prompt:** Close-up of a formally dressed visitor's hand holding a plain unmarked card, neutral sleeve, no insignia, no readable text.
+- **Image prompt:** Close-up of a formally dressed visitor's hand holding a plain unmarked card, neutral sleeve, no insignia, no readable text.
 
 ### PANEL 27
 - **Camera:** Medium close-up on Akira.
 - **Visual:** Akira does not reach for the card.
 - **Dialogue:** Akira: “Then you have the wrong apartment.”
 - **SFX:** None.
-- **Prompt:** Premium anime WEBTOON medium close-up of Akira calmly refusing a visitor, chain-secured door visible, composed guarded expression, no text.
+- **Image prompt:** Premium anime WEBTOON medium close-up of Akira calmly refusing a visitor, chain-secured door visible, composed guarded expression, no text.
 
 ### PANEL 28
 - **Camera:** Visitor medium close-up, straight-on but face partly shaded.
 - **Visual:** The visitor remains polite and does not react with anger.
 - **Dialogue:** Visitor: “Perhaps. I was told to ask for Miss Amahara.”
 - **SFX:** Quiet hallway tone.
-- **Prompt:** Restrained manhwa medium close-up of a formally dressed anonymous visitor speaking politely, upper face partly shaded, no distinctive features, no symbols, no text.
+- **Image prompt:** Restrained manhwa medium close-up of a formally dressed anonymous visitor speaking politely, upper face partly shaded, no distinctive features, no symbols, no text.
 
 ### PANEL 29
 - **Camera:** Close-up on Akira.
 - **Visual:** A tiny pause. The unfamiliar name registers.
 - **Dialogue:** Akira: “Who?”
 - **SFX:** Silence.
-- **Prompt:** Close-up of Akira's face showing a brief genuine flicker of confusion, deep-black eyes, no text.
+- **Image prompt:** Close-up of Akira's face showing a brief genuine flicker of confusion, deep-black eyes, no text.
 
 ### PANEL 30
 - **Camera:** Two-shot through the narrow door opening.
 - **Visual:** The visitor studies Akira's reaction, not aggressively, as if confirming he has never heard the name.
 - **Dialogue:** Visitor: “You are her brother?”
 - **SFX:** None.
-- **Prompt:** Vertical two-shot through a narrow chain-secured doorway, anonymous visitor calmly observing Akira, restrained psychological tension, no text.
+- **Image prompt:** Vertical two-shot through a narrow chain-secured doorway, anonymous visitor calmly observing Akira, restrained psychological tension, no text.
 
 ### PANEL 31
 - **Camera:** Close-up on Akira's hand holding door edge.
 - **Visual:** His grip tightens slightly, but he keeps his voice even.
 - **Dialogue:** Akira: “I didn't say that.”
 - **SFX:** Wood creak.
-- **Prompt:** Close-up of Akira's hand holding an apartment door edge, slight tension in fingers, chain lock visible, no malformed hands, no text.
+- **Image prompt:** Close-up of Akira's hand holding an apartment door edge, slight tension in fingers, chain lock visible, no malformed hands, no text.
 
 ### PANEL 32
 - **Camera:** Visitor close-up, profile.
 - **Visual:** The visitor glances once toward the interior, but does not attempt to look past the door.
 - **Dialogue:** Visitor: “Understood.”
 - **SFX:** Fabric shift.
-- **Prompt:** Side-profile close-up of anonymous visitor in understated formal clothing, gaze briefly lowered toward the threshold but remaining outside, no face details, no text.
+- **Image prompt:** Side-profile close-up of anonymous visitor in understated formal clothing, gaze briefly lowered toward the threshold but remaining outside, no face details, no text.
 
 ### PANEL 33
 - **Camera:** Medium two-shot.
 - **Visual:** The visitor places the plain card on the floor just outside the threshold and steps back.
 - **Dialogue:** Visitor: “If she wishes to speak, she will know how to find me.”
 - **SFX:** CARD TAP.
-- **Prompt:** Medium vertical shot of anonymous visitor placing an unmarked card on the corridor floor outside a chain-secured apartment door, then stepping back, no readable text.
+- **Image prompt:** Medium vertical shot of anonymous visitor placing an unmarked card on the corridor floor outside a chain-secured apartment door, then stepping back, no readable text.
 
 ### PANEL 34
 - **Camera:** Close-up on Akira.
 - **Visual:** Akira looks at the card, then back at the visitor.
 - **Dialogue:** Akira: “You haven't told me your name.”
 - **SFX:** None.
-- **Prompt:** Close-up of Akira looking from an unmarked card on the floor toward the visitor, controlled suspicion, no text.
+- **Image prompt:** Close-up of Akira looking from an unmarked card on the floor toward the visitor, controlled suspicion, no text.
 
 ### PANEL 35
 - **Camera:** Long hallway shot.
 - **Visual:** The visitor gives a small courteous nod and walks away. No dramatic exit, no visible symbol.
 - **Dialogue:** Visitor: “That was intentional.”
 - **SFX:** Footsteps receding.
-- **Prompt:** Long vertical corridor shot of an anonymous formally dressed visitor walking away after a courteous nod, face not visible, ordinary apartment hallway, no text.
+- **Image prompt:** Long vertical corridor shot of an anonymous formally dressed visitor walking away after a courteous nod, face not visible, ordinary apartment hallway, no text.
 
 ### PANEL 36
 - **Camera:** Low close-up from inside the apartment.
 - **Visual:** Akira closes the door, secures the chain and deadbolt, then looks down at the card through the gap before picking it up with a tissue.
 - **Dialogue:** None.
 - **SFX:** CLICK. CLACK.
-- **Prompt:** Low close-up from inside an apartment of Akira securing the door and carefully lifting a plain unmarked card from the threshold with a tissue, no readable text, no text.
+- **Image prompt:** Low close-up from inside an apartment of Akira securing the door and carefully lifting a plain unmarked card from the threshold with a tissue, no readable text, no text.
 
 ## Sequence D — Amaya returns (Panels 37–44)
 
@@ -320,49 +320,49 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Visual:** The card lies inside a clear sleeve or beneath a clean glass on the table. Akira's notebook is open beside it.
 - **Dialogue:** Akira (thought): “No name. No number.”
 - **SFX:** Clock tick.
-- **Prompt:** Vertical medium shot of a plain unmarked card protected beneath a clear glass on a kitchen table beside Akira's small notebook, no readable writing, quiet tension, no text.
+- **Image prompt:** Vertical medium shot of a plain unmarked card protected beneath a clear glass on a kitchen table beside Akira's small notebook, no readable writing, quiet tension, no text.
 
 ### PANEL 38
 - **Camera:** Close-up on apartment door.
 - **Visual:** A key turns from outside. Akira looks up sharply.
 - **Dialogue:** None.
 - **SFX:** KEY TURN.
-- **Prompt:** Close-up of an apartment lock turning from outside, Akira blurred in the background turning toward the door, no text.
+- **Image prompt:** Close-up of an apartment lock turning from outside, Akira blurred in the background turning toward the door, no text.
 
 ### PANEL 39
 - **Camera:** Medium doorway shot.
 - **Visual:** Amaya enters. She looks tired from the day but unharmed. Akira stands nearby.
 - **Dialogue:** Amaya: “I'm back.”
 - **SFX:** Door closes.
-- **Prompt:** Premium anime WEBTOON medium doorway shot of Amaya returning to the apartment, approved silver-lavender hair and violet eyes, star earrings, everyday outfit, Akira waiting inside, no text.
+- **Image prompt:** Premium anime WEBTOON medium doorway shot of Amaya returning to the apartment, approved silver-lavender hair and violet eyes, star earrings, everyday outfit, Akira waiting inside, no text.
 
 ### PANEL 40
 - **Camera:** Medium two-shot.
 - **Visual:** Akira points to the table without approaching her.
 - **Dialogue:** Akira: “Someone came looking for you.”
 - **SFX:** None.
-- **Prompt:** Vertical medium two-shot in the apartment hallway, Akira gesturing toward a table while Amaya pauses after entering, subtle tension, no text.
+- **Image prompt:** Vertical medium two-shot in the apartment hallway, Akira gesturing toward a table while Amaya pauses after entering, subtle tension, no text.
 
 ### PANEL 41
 - **Camera:** Close-up on Amaya.
 - **Visual:** Her expression changes at once when she sees the card. Keep it subtle: a stillness, not panic.
 - **Dialogue:** Amaya: “What did they say?”
 - **SFX:** Silence.
-- **Prompt:** Close-up of Amaya seeing a plain card on a table, her calm expression becoming still and guarded, preserve exact approved facial identity, no text.
+- **Image prompt:** Close-up of Amaya seeing a plain card on a table, her calm expression becoming still and guarded, preserve exact approved facial identity, no text.
 
 ### PANEL 42
 - **Camera:** Over-the-shoulder from Amaya toward Akira.
 - **Visual:** Akira answers, watching her reaction.
 - **Dialogue:** Akira: “They asked for someone called Miss Amahara.”
 - **SFX:** None.
-- **Prompt:** Over-the-shoulder shot from behind Amaya toward Akira explaining the visitor's words, domestic background, restrained tension, no text.
+- **Image prompt:** Over-the-shoulder shot from behind Amaya toward Akira explaining the visitor's words, domestic background, restrained tension, no text.
 
 ### PANEL 43
 - **Camera:** Close-up on Amaya's hand.
 - **Visual:** Her fingers stop just short of touching the card. She withdraws her hand.
 - **Dialogue:** Amaya: “Did they come inside?”
 - **SFX:** Sleeve movement.
-- **Prompt:** Close-up of Amaya's hand hovering near a plain unmarked card on a table and stopping before contact, subtle tension, no pendant visible, no text.
+- **Image prompt:** Close-up of Amaya's hand hovering near a plain unmarked card on a table and stopping before contact, subtle tension, no pendant visible, no text.
 
 ### PANEL 44
 - **Camera:** Medium two-shot, eye-level.
@@ -370,7 +370,7 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Dialogue:** Akira: “No. They knew enough to ask the wrong question.”
   Amaya: “It wasn't the wrong question.”
 - **SFX:** None.
-- **Prompt:** Eye-level vertical two-shot of Akira and Amaya facing each other across the kitchen table, serious sibling exchange, no text.
+- **Image prompt:** Eye-level vertical two-shot of Akira and Amaya facing each other across the kitchen table, serious sibling exchange, no text.
 
 ## Sequence E — The warning (Panels 45–50)
 
@@ -379,14 +379,14 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Visual:** Akira's expression sharpens.
 - **Dialogue:** Akira: “Then who is Miss Amahara?”
 - **SFX:** Silence.
-- **Prompt:** Close-up of Akira asking a direct question, controlled frustration and concern, black eyes, no text.
+- **Image prompt:** Close-up of Akira asking a direct question, controlled frustration and concern, black eyes, no text.
 
 ### PANEL 46
 - **Camera:** Close-up on Amaya, slight high angle.
 - **Visual:** Amaya looks toward the apartment door rather than answering.
 - **Dialogue:** Amaya: “I can't explain it yet.”
 - **SFX:** Distant hallway sound.
-- **Prompt:** Premium anime WEBTOON close-up of Amaya looking toward the closed apartment door, guarded and concerned, lavender eyes, no supernatural glow, no text.
+- **Image prompt:** Premium anime WEBTOON close-up of Amaya looking toward the closed apartment door, guarded and concerned, violet eyes, no supernatural glow, no text.
 
 ### PANEL 47
 - **Camera:** Medium shot, side angle.
@@ -394,28 +394,28 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 - **Dialogue:** Akira: “You know who sent them.”
   Amaya: “I know what this means.”
 - **SFX:** Paper fold.
-- **Prompt:** Side medium shot of Amaya carefully handling a plain unmarked card with a tissue and placing it into an envelope, Akira watching, no readable text, no text.
+- **Image prompt:** Side medium shot of Amaya carefully handling a plain unmarked card with a tissue and placing it into an envelope, Akira watching, no readable text, no text.
 
 ### PANEL 48
 - **Camera:** Medium two-shot, doorway in background.
 - **Visual:** Amaya locks the door, checks the chain, then turns to Akira.
 - **Dialogue:** None.
 - **SFX:** CLICK. CLACK.
-- **Prompt:** Vertical medium shot of Amaya securing the apartment deadbolt and chain, then turning toward Akira, familiar hallway layout, quiet urgency, no text.
+- **Image prompt:** Vertical medium shot of Amaya securing the apartment deadbolt and chain, then turning toward Akira, familiar hallway layout, quiet urgency, no text.
 
 ### PANEL 49
 - **Camera:** Close-up on Amaya, eye-level.
 - **Visual:** She holds Akira's gaze. Her voice is firm, not angry.
 - **Dialogue:** Amaya: “If anyone asks about our family, you know nothing.”
 - **SFX:** None.
-- **Prompt:** Intimate but non-romantic close-up of Amaya speaking firmly to her younger brother, protective seriousness, approved silver-lavender hair and violet eyes, no text.
+- **Image prompt:** Intimate but non-romantic close-up of Amaya speaking firmly to her younger brother, protective seriousness, approved silver-lavender hair and violet eyes, no text.
 
 ### PANEL 50
 - **Camera:** Tall final panel, two-shot with negative space.
 - **Visual:** Akira stands silent in the foreground. Amaya remains by the locked door in the background. The plain envelope rests on the table between them. Neither explains further.
 - **Dialogue:** Akira (thought): “What did you bring into our lives, Amaya?”
 - **SFX:** Low room tone.
-- **Prompt:** Tall vertical premium anime WEBTOON final composition, Akira in foreground with a conflicted thoughtful expression, Amaya near the locked apartment door in the background, plain envelope on table between them, strong negative space and quiet suspense, no supernatural effects, no text.
+- **Image prompt:** Tall vertical premium anime WEBTOON final composition, Akira in foreground with a conflicted thoughtful expression, Amaya near the locked apartment door in the background, plain envelope on table between them, strong negative space and quiet suspense, no supernatural effects, no text.
 
 ---
 
@@ -676,7 +676,7 @@ The following pass refines staging and image-generation consistency only. It doe
 - Keep the card and notebook out of the immediate doorway area.
 
 **PANEL 39 — Amaya enters**
-- Match Amaya's approved identity exactly: long silver-lavender layered hair, lavender-purple eyes, dark-violet star-shaped dangling earrings, and approved Elegant Casual outfit.
+- Match Amaya's approved identity exactly: long silver-lavender layered hair, violet eyes, dark-violet star-shaped dangling earrings, and approved Elegant Casual outfit.
 - She appears tired from an ordinary day but unharmed. Do not imply she has been followed or attacked.
 - Akira remains inside and gives her clear space to close the door.
 
@@ -742,7 +742,7 @@ The following pass refines staging and image-generation consistency only. It doe
 
 ### Character identity locks
 - Akira: use the approved Akira Kurogane reference as the single identity authority. Preserve deep-black layered hair, deep-black eyes, youthful face, lean proportions, and the approved revised canonical daily outfit/homewear choice appropriate to the scene. Do not blend him with another character design.
-- Amaya: use the approved Amaya Kurogane reference as the single identity authority. Preserve long silver-lavender layered hair, lavender-purple eyes, star-shaped dark-violet dangling earrings, face shape, and approved Elegant Casual wardrobe. Do not shift her hair to black or pure white.
+- Amaya: use the approved Amaya Kurogane reference as the single identity authority. Preserve long silver-lavender layered hair, violet eyes, star-shaped dark-violet dangling earrings, face shape, and approved Elegant Casual wardrobe. Do not shift her hair to black or pure white.
 - Visitor: treat as the anonymous design associated with the Unidentified Visitor dossier only at the level of broad formal silhouette. Do not expose the registered identity Alaric Voss or add any identifying visual signature before the story's reveal point. Keep the visitor's exact age, affiliation, species, motive, and method of access unresolved.
 
 ### Prop and environment ledger
