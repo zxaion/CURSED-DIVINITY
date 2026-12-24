@@ -237,13 +237,13 @@ They do not identify who or what caused the anomalous signal. Kenji Adler record
 | Structural unit | Manga pages | Approx. share | Runtime guide | Narrative function |
 |---|---:|---:|---:|---|
 | Act I — Setup & Inciting Incident | 1–65 | 25% | 20–25 min | Establish Shiomori, the cast, the decommissioned tower, and the first impossible broadcast that forces investigation. |
-| Act II-A — Exploration & Rising Action | 66–140 | 29% | 25–30 min | Compare records and testimony, introduce institutional resistance, and reach the midpoint revelation around pages 130–140: the obsolete route is still being transmitted and is materially unsafe. |
-| Act II-B — Pressure & All Is Lost | 141–205 | 25% | 20–25 min | Public trust fractures, the real storm deadline closes in, the construction barrier exposes the route danger, and the group's first communication plan fails. |
+| Act II-A — Exploration & Rising Action | 66–150 | 33% | 25–30 min | Compare records and testimony, introduce institutional resistance, and reach the midpoint revelation around pages 130–140: the obsolete route is still being transmitted and is materially unsafe. |
+| Act II-B — Pressure & All Is Lost | 151–205 | 21% | 20–25 min | Public trust fractures, the real storm deadline closes in, the construction barrier exposes the route danger, and the group's first communication plan fails. |
 | Act III — Climax & Resolution | 206–260 | 21% | 20–25 min | Coordinate a verified public response, isolate the old tower, show consequences, and allow a short reflective aftermath. |
 
-This is a three-act structure with Act II divided into two production movements. The midpoint belongs around pages 130–145; the Act II low point must land by page 205 so the final act has room for action and resolution.
+This is a three-act structure with Act II divided into two production movements. Applying the reference's mystery/drama adjustment, Act I and Act II-A together occupy pages 1–150. The midpoint belongs around pages 130–145; the Act II low point must land by page 205 so the final act has room for action and resolution.
 
-Because the story is a supernatural mystery / civic drama, preserve a relatively broad setup and investigation runway through approximately page 150, then keep the final resolution concise and decisive. Do not extend the ending merely to use the page budget. If an emotional gap or time jump needs bridging, use a 60–90 second montage at an act transition rather than adding repetitive pages.
+Because the story is a supernatural mystery / civic drama, preserve the broader setup and investigation runway through page 150, then keep the final resolution concise and decisive. Do not extend the ending merely to use the page budget. If an emotional gap or time jump needs bridging, use a 60–90 second montage at an act transition rather than adding repetitive pages.
 
 ### Act I — Setup & Inciting Incident (Pages 1–65)
 - Establish Mateo's decommissioning assignment, Yui's night shift, and Shiomori's redevelopment plan through concrete work routines.
@@ -252,7 +252,7 @@ Because the story is a supernatural mystery / civic drama, preserve a relatively
 - Daniel recognizes the recording as an old municipal test announcement but cannot explain the transmission.
 - **Act I turn:** the city verifies that no active system should be able to produce the signal; the team commits to a documented investigation.
 
-### Act II-A — Exploration & Rising Action (Pages 66–140)
+### Act II-A — Exploration & Rising Action (Pages 66–150)
 - Mateo and Yui compare equipment records, route maps, and receiver logs.
 - Daniel separates his memory of the old test from what the surviving records actually prove.
 - Aiko requires verification before a public statement; Hugo refuses unsafe tower access until an authorized inspection is arranged.
@@ -260,7 +260,7 @@ Because the story is a supernatural mystery / civic drama, preserve a relatively
 - Kenji arrives as a limited regional liaison and distinguishes observation from explanation.
 - **Midpoint (around pages 130–140):** the group confirms that the obsolete evacuation route is still being broadcast and no longer matches the safe current route. The incident is no longer a harmless technical curiosity; it has a direct public consequence.
 
-### Act II-B — Pressure & All Is Lost (Pages 141–205)
+### Act II-B — Pressure & All Is Lost (Pages 151–205)
 - Repeated broadcasts erode public confidence in the city's warning systems.
 - A severe coastal storm approaches independently of the anomaly.
 - The team finds that copies of the old message appear on receivers that should not be receiving the tower.
@@ -288,11 +288,11 @@ Because the story is a supernatural mystery / civic drama, preserve a relatively
 5. **Records Against Memory** — Pages 66–84; Municipal Records Annex. Mateo and Yui compare old plans and current revisions.
 6. **The Locked Gate** — Pages 85–102; Kurose Harbor Yard. Hugo refuses unsafe access; Aiko establishes an authorized inspection window.
 7. **A Quiet Observer** — Pages 103–121; temporary municipal office. Kenji arrives, preserves the evidence, and challenges premature explanations.
-8. **The Wrong Map** — Pages 122–140; Aritani Hill approach. The team confirms that the obsolete route is still being transmitted and no longer matches the safe current route. **Midpoint.**
-9. **The City Hears It Again** — Pages 141–158; market arcade, station concourse, and residential streets. Public confidence begins to fracture.
-10. **Two Warnings** — Pages 159–178; emergency control room. The real storm warning is verified while the anomalous broadcast repeats.
-11. **The Construction Barrier** — Pages 179–192; Nishiura Breakwater Road and port yard. The obsolete route is visibly compromised; the first response plan cannot be implemented cleanly.
-12. **A Message Without Certainty** — Pages 193–205; control room. The public channels remain divided, and the first attempt at a correction fails. **All Is Lost / Act II break.**
+8. **The Wrong Map** — Pages 122–150; Aritani Hill approach and municipal route network. The team confirms that the obsolete route is still being transmitted and no longer matches the safe current route. **Midpoint.**
+9. **The City Hears It Again** — Pages 151–164; market arcade, station concourse, and residential streets. Public confidence begins to fracture.
+10. **Two Warnings** — Pages 165–180; emergency control room. The real storm warning is verified while the anomalous broadcast repeats.
+11. **The Construction Barrier** — Pages 181–193; Nishiura Breakwater Road and port yard. The obsolete route is visibly compromised; the first response plan cannot be implemented cleanly.
+12. **A Message Without Certainty** — Pages 194–205; control room. The public channels remain divided, and the first attempt at a correction fails. **All Is Lost / Act II break.**
 13. **The City Moves Together** — Pages 206–230; city-wide. Aiko authorizes a transparent correction; Yui coordinates current route instructions through several ordinary channels.
 14. **No. 4 Falls Silent** — Pages 231–250; tower and harbor yard. Mateo and Hugo secure the old system under controlled custody; the origin remains unresolved.
 15. **A Record That Stays Open** — Pages 251–260; records annex and harbor. The city preserves what is known and clearly labels what is not; the final pages provide quiet aftermath.
