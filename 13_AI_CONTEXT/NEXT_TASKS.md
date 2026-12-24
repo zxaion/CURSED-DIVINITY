@@ -1176,3 +1176,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Next batch: audit Chapters 011–020 for injury continuity, action geography, power/ability boundaries, character knowledge, outfit locks, cast function, and panel structure.
 - [ ] Continue in sequential ten-chapter batches. Only revise script content when a specific continuity, pacing, characterization, or production defect is evidenced; document PASS chapters without adding unnecessary cameos or filler.
 - [ ] Keep the Batch 09 debut plan and all prior cast functions intact while re-auditing the 700-chapter series.
+
+
+## Phase 20 — sequential chapter audit status
+- [x] Chapters 001–010 individually audited and recorded; all PASS, 50 panels each.
+- [x] Chapters 011–020 individually audited and recorded; all PASS, 50 panels each; Chapter 016 had punctuation-only production cleanup.
+- [x] Chapters 021–030 individually audited and recorded; all PASS; 50 panels each except Chapter 026 (55); all within 45–70.
+- [x] Injury, Stage 0/unclassified status, NULL SIGHT/NULL TRACE limits, evidence knowledge and scene handoffs reviewed through Chapter 030.
+- [ ] Next batch: Chapters 031–040; check the restricted-record/academy transition, injury status, Amaya evidence/consent boundaries, and all existing mystery-payoff controls.
+- [ ] Continue in order through Chapter 700; rewrite only where a concrete defect is found, and document PASS chapters without forced cameos.
