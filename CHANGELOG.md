@@ -1479,3 +1479,10 @@
 - Added Chapter 071 — The Cost of Failure (50 panels), preserving the specific consequence of Akira's loss to Lucien.
 - Added Chapter 072 — NULL TRACE (50 panels), introducing the first involuntary Stage II manifestation with a narrow interruption, redundant-anchor counter, and immediate Eidolon/fine-control cost.
 - Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapter 073 consequences and Chapter 074 Natsuki Kisaragi debut; Akira remains physically restricted.
+
+
+## 2026-12-25 — Saga II Chapters 073–074
+- Added Chapter 073 — The Unstable Trace (48 panels), preserving NULL TRACE as a single involuntary and costly event with no repeat attempt, cause, or recovery estimate.
+- Added Chapter 074 — The Academy Tournament (50 panels), introducing Natsuki Kisaragi as an independent close-range specialist and demonstrating Counterstep as a learned, fallible method.
+- Maintained Akira's review restrictions: no tournament participation, active-demonstration observation, sparring, apparatus handling, or written medical clearance.
+- Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapters 075–076; Phase 20 audit for 071–080 remains pending.
