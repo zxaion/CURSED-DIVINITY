@@ -63,7 +63,7 @@
 
 | Chapter | Working title | Planned story beat |
 |---:|---|---|
-| 321 | Six Seats, No Unity | The six realm representatives open the assembly with conflicting priorities. |
+| 321 | Six Seats, No Unity | The six realm representatives open the assembly with conflicting priorities. Renji Takamura debuts as an independent order-first ideological rival who argues that a single authority would prevent further fracture; he is not a realm delegate, faction subordinate, or presumed Astaroth loyalist. |
 | 322 | The Human Demand | Human Realm delegates demand stronger protection against supernatural spillover. |
 | 323 | The Spirit's Objection | Spirit Realm custodians warn against treating memory traces as legal testimony or living identity. |
 | 324 | The Cursed Petition | Cursed Realm residents demand an end to collective suspicion and punitive route closures. |
