@@ -475,3 +475,8 @@
 - Chapters 061–070 are all sequential and within 45–70 panels; counts: 52, 54, 50, 56, 50, 50, 50, 50, 50, 50.
 - Batch 09 debuts integrated: Haruto Shimizu 062, Shirome Akio 065, Daichi Moriyama 067. Natsuki Kisaragi remains planned for 074.
 - Next Phase 20 range: Chapters 071–080, beginning with 071–072.
+
+## Saga II — Chapters 071–072
+- `09_EPISODES/chapter_071_the_cost_of_failure.md` — 50 panels; Akira processes the loss to Lucien and identifies his reasoning error.
+- `09_EPISODES/chapter_072_null_trace.md` — 50 panels; first involuntary Stage II NULL TRACE manifestation, one narrow link interrupted while a redundant anchor holds.
+- Next: Chapter 073 — The Unstable Trace; Chapter 074 — The Academy Tournament (Natsuki Kisaragi debut). Akira remains medically uncleared and physically restricted.
