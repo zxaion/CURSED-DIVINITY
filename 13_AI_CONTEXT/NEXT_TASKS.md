@@ -1280,3 +1280,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 2. Chapter 086 may introduce only the first unexplained emergence of unfamiliar energy; preserve the SOLARIUS awakening target at Chapter 088 and do not grant control or mastery early.
 3. Keep Nao Fujita's location and condition unknown until verified on-page evidence establishes them.
 4. After Chapters 081–090 are all complete, run Phase 20 individual chapter re-audits and verify 45–70 panels, sequence, continuity, and QA blocks.
+
+
+## New priority — sequential visual rebuild from Chapter 001
+- [ ] Complete Chapter 001 Panels 11–50 using all 16 fields in `11_VISUAL_BIBLE/panel_visual_execution_standard.md`.
+- [ ] Continue Chapters 002–700 in numerical order, rebuilding every panel prompt to the same level of specificity. Existing story scripts remain the narrative source unless continuity corrections are required.
+- [ ] For each panel, explicitly state POV/camera, shot size/angle, composition/blocking, character identity and exact outfit, pose/action, facial expression, location/time, props, lighting/palette, motion/effects, exact dialogue/narration/SFX, self-contained image prompt, negative constraints, continuity handoff, and QC checks.
+- [ ] Use actual approved character/environment/prop reference files at generation time. Never invent reference assets or let text prompts override owner-approved character sheets.
+- [ ] Keep English master lettering separate from generated art; no baked-in text.
+- [ ] Track per-chapter completion and verification. A chapter is complete only when every panel has all required fields and passes sequential continuity review.
+- [ ] Resume normal latest-chapter story development only after the requested earlier-chapter visual rebuild reaches the relevant point or the publisher changes priority.
