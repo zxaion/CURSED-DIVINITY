@@ -1550,3 +1550,11 @@ Last updated: 2026-12-25
 - Akira does not enter or observe active tournament demonstrations; he remains under administrative review without written medical clearance. No second NULL TRACE activation, recovery estimate, or new classification.
 - Existing cast roles remain distinct. Natsuki does not replace Reina Ashford; no family tie to Haruna Kisaragi is assumed. Veil and Amaya mystery controls remain unchanged.
 - Next development: Chapters 075–076, then 077–078 and 079–080. Complete Phase 20 re-audit of Chapters 071–080 after all ten scripts are available.
+
+
+## 2026-12-25 — Saga II Chapters 075–076
+- Added Chapter 075 — First Round (50 sequential narrative panels): Akira wins a supplemental written tactical scenario against Hiroki through source/timestamp scrutiny and route selection. The written bracket is separate from the physical tournament; clerk transcription is disclosed and confirmed because Akira's fine-motor impairment remains unresolved.
+- Added Chapter 076 — Crimson vs Unwritten (50 sequential narrative panels): Reina Ashford debuts as a disciplined hunter-clan martial artist and Akira's physical/ethical rival. Their “match” is a non-contact written tactical scenario; Akira wins narrowly by meeting the full objective, while Reina's physical martial-arts competence remains untested and intact.
+- The roadmap's original “Akira fights Reina” beat was reconciled with the established medical restriction: no physical duel, sparring, active demonstration, apparatus handling, or combat participation occurs. The rivalry is established through a bounded tactical contest, not a clearance loophole.
+- Akira's NULL TRACE costs, fine-motor impairment, provisional cohort standing, unclassified status, and review restrictions remain unchanged. No second NULL TRACE, NULL SIGHT, SOLARIUS, or new ability is used.
+- Next: Chapters 077–078. Do not destroy Akira's equipment or stage physical combat involving him unless a credible, explicit written medical clearance and story-supported transition are established. Phase 20 audit of 071–080 remains pending until 077–080 are scripted.
