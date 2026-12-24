@@ -1303,3 +1303,9 @@
 - Updated the character/environment design prompt file, FILM-S01 README, adaptation naming policy, Master Index, and AI handoff documents.
 - Applied the supplied two-page *Peta Pacing Adaptasi Manga ke Anime Movie* reference to the 260-page manga plan: Act I 1–65; Act II-A 66–150; Act II-B 151–205; Act III 206–260; approximately 100 minutes (90–110 range, about 2.6 pages/minute average).
 - Adjusted midpoint to pages 130–145, All Is Lost by page 205, and preserved a concise 5–10-minute denouement. The webtoon format remains undecided.
+
+
+## 2026-12-24 — FILM-S01 naming-style correction
+- Replaced the prior active cast names with three Japanese-style full names (Haruto Saeki, Nao Shibata, Chihiro Matsuda) and four fantasy-style full names (Alden Marlowe, Garrick Holt, Bastian Crowe, Edric Halvern).
+- Clarified that Japanese and fantasy naming styles must remain separate within each full name; no hybrid combinations.
+- Updated the film story package, design prompts, project README, and AI handoff documents. Character roles and visual identities remain unchanged.
