@@ -70,7 +70,7 @@
 | 226 | A Dispute at the Well | Two local groups disagree over whether to shelter new arrivals or close the outer route. |
 | 227 | The Uncounted | A missing resident is absent from the public register, but the omission may be political rather than supernatural. |
 | 228 | A Witness, Not a Record | Reina protects a witness who refuses to have their account reduced to a copied archive entry. |
-| 229 | The Debt Collector | A broker demands payment for a route service that the settlement considers coercive. |
+| 229 | The Debt Collector | Reina Kurose debuts as an independent contract manipulator who exploits the broker's voluntary route-service agreement and its loopholes. Her terms create social pressure and difficult consent questions, not absolute mind control. She is distinct from Reina Ashford, has no assigned faction, and is not presumed to serve Astaroth. |
 | 230 | A Deal Without Chains | Akira proposes a transparent exchange with defined terms and an exit clause. |
 | 231 | The Outer Marker | Kael identifies a Shadow Guild-style method in a compromised route marker, without claiming the Guild as a whole is responsible. |
 | 232 | The Cost of Shelter | The party contributes labor to repair a damaged boundary instead of receiving free passage. |
