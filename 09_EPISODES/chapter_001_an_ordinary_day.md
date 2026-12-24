@@ -94,7 +94,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 
 ## Sequence A — Morning city and Akira's alarm (Panels 01–08)
 
-### VISUAL LOCK — PANEL 01 — The city wakes
+### PANEL 01 — The city wakes
 - **Panel shape / crop:** Tall establishing panel, approximately 2:3. Keep the skyline and street readable in one downward visual flow.
 - **Camera:** High wide view from an elevated building corner, angled down toward a modest apartment-lined street. Strong depth perspective; no extreme fisheye.
 - **Composition:** Upper third: pale morning sky and rooflines. Middle: apartment facades and utility lines. Lower third: a bus entering the street and a few commuters. Leave a clean patch of sky or pale wall for narration placement.
@@ -105,7 +105,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text / SFX:** Narration: “Another ordinary morning.” SFX: distant traffic and birds, added in lettering.
 - **Image prompt:** Premium anime-film WEBTOON establishing illustration, high wide elevated view down a modest contemporary Southeast Asian urban street at early morning, mid-rise apartment blocks, ordinary sidewalks, overhead utility cables, a few pedestrians and one city bus moving left to right, pale blue sky, soft pale-gold sunlight, layered painterly background depth, clean intentional linework, carefully composed architecture, no recognizable landmarks, no legible signage, no text, no watermark.
 
-### VISUAL LOCK — PANEL 02 — One window
+### PANEL 02 — One window
 - **Panel shape / crop:** Tall narrow exterior panel, approximately 1:2.5. This is a downward visual bridge from Panel 01.
 - **Camera:** Medium-wide exterior view, slightly elevated, looking toward the same apartment facade from across the street.
 - **Composition:** Repeat the same building language and color palette from Panel 01. The camera visually descends toward one dark window in the upper-middle area; neighboring windows catch sunlight. Do not invent a distinctive balcony or building sign.
@@ -116,7 +116,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text / SFX:** None. Distant city ambience fades slightly.
 - **Image prompt:** Premium anime-film WEBTOON illustration, tall narrow exterior view of the same modest contemporary apartment building from across the street, camera composition guiding the eye down toward one dark closed apartment window among neighboring sunlit windows, consistent facade geometry, pale morning daylight, restrained blue and warm concrete palette, painterly anime background, no supernatural symbols, no text, no watermark.
 
-### VISUAL LOCK — PANEL 03 — Alarm ignored
+### PANEL 03 — Alarm ignored
 - **Panel shape / crop:** Medium-wide horizontal-feeling interior panel, approximately 16:10.
 - **Camera:** Eye-level view from the bedroom doorway, lens feel equivalent to a natural 35mm illustration perspective. Camera faces the bed at a slight diagonal.
 - **Composition:** Bed occupies center-left. Bedside table and smartphone sit on the near side of the bed. Window and curtains are in the background on the same wall established for this room. Leave negative space above the bed for later lettering if needed.
@@ -128,7 +128,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text / SFX:** SFX: “BEEP. BEEP. BEEP.” Add separately.
 - **Image prompt:** Premium anime-stylized WEBTOON interior, modest slightly untidy bedroom viewed from doorway at eye level, Akira Kurogane matching the approved reference asleep diagonally across a simple bed in a plain white crew-neck T-shirt under the canonical black hooded jacket, one knee slightly bent under a rumpled blanket, one arm resting outside it, smartphone vibrating on bedside table beside a pen, cool dim early-morning window light, consistent natural anatomy, no text.
 
-### VISUAL LOCK — PANEL 04 — The missed reach
+### PANEL 04 — The missed reach
 - **Panel shape / crop:** Tight close-up, approximately 4:3.
 - **Camera:** Low bedside-table angle, close to the tabletop, looking diagonally toward the phone.
 - **Composition:** Akira's right hand enters from the lower-left edge, palm down and fingers loosely spread. Smartphone is at upper-right, just beyond his fingertips. Pen is near the table edge, beginning to roll.
@@ -139,7 +139,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text / SFX:** Akira: “...Three more minutes.” SFX: “TIK—CLATTER.”
 - **Image prompt:** Premium anime-stylized WEBTOON close-up from low bedside-table level, Akira's right hand sleepily reaching from lower left toward a smartphone at upper right but missing it by a small gap, fingertips brushing a pen that tips off the table, full natural five-finger hand anatomy and visible thumb, black hooded jacket sleeve, soft cool morning shadows, no text.
 
-### VISUAL LOCK — PANEL 05 — Alarm silenced
+### PANEL 05 — Alarm silenced
 - **Panel shape / crop:** Small insert panel, approximately 1:1.
 - **Camera:** Slight top-down close-up focused on phone and fingertips.
 - **Composition:** Smartphone centered. Akira's right index finger presses the alarm-dismiss area; other fingers curl naturally above the phone edge. Keep the screen simple, abstract, and unreadable.
@@ -150,7 +150,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text / SFX:** SFX: “BEEP—click.”
 - **Image prompt:** Premium anime-stylized WEBTOON insert, slight top-down close-up of the same smartphone on the same bedside table as Akira's right index finger taps the alarm-dismiss area, other fingers curled naturally, screen interface abstract and unreadable, pen no longer on table, soft cool morning light, clean hand anatomy, no text.
 
-### VISUAL LOCK — PANEL 06 — Blanket strategy
+### PANEL 06 — Blanket strategy
 - **Panel shape / crop:** Medium panel, approximately 5:4.
 - **Camera:** View from the foot of the bed, slightly above mattress height.
 - **Composition:** Bed fills most of frame. Akira is now almost entirely covered by the blanket, forming a low mound near the center. Only the top of his messy black hair and a small section of pillow are visible.
@@ -161,7 +161,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text / SFX:** SFX: “FWUMP.”
 - **Image prompt:** Premium anime-stylized WEBTOON medium bedroom view from foot of bed, Akira hiding almost completely beneath the same rumpled blanket, only messy deep-black hair visible above pillow, one hand gripping blanket edge naturally, modest bedroom unchanged, pale cool morning light, quiet dry comedy, no text.
 
-### VISUAL LOCK — PANEL 07 — Amaya at the doorway
+### PANEL 07 — Amaya at the doorway
 - **Panel shape / crop:** Medium vertical panel, approximately 3:4.
 - **Camera:** From inside the bedroom, looking toward the open doorway at slightly low eye level.
 - **Composition:** Amaya stands in the doorway on the right third; the blanket-covered bed occupies the lower-left foreground. The hallway behind her is short and modest, not a long corridor.
@@ -172,7 +172,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text:** Amaya: “Akira. You have three minutes.”
 - **Image prompt:** Premium anime-stylized WEBTOON medium vertical shot from inside a modest bedroom toward its open doorway, Amaya Kurogane matching approved identity reference standing on the right third with arms loosely folded, long voluminous silver-lavender hair, violet eyes, violet star earrings, black high-neck top and soft lavender cardigan, calm firm expression looking at blanket-covered bed in lower-left foreground, warm hallway rim light against cool bedroom shadows, no text.
 
-### VISUAL LOCK — PANEL 08 — One eye open
+### PANEL 08 — One eye open
 - **Panel shape / crop:** Tight face close-up, approximately 5:4.
 - **Camera:** Slightly above pillow level, three-quarter front angle.
 - **Composition:** Akira's face fills frame, framed by blanket and pillow. One deep-black eye is half-open; the other remains hidden by hair and blanket edge.
@@ -185,7 +185,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 
 ## Sequence B — Curtains, chores, and kitchen light (Panels 09–18)
 
-### VISUAL LOCK — PANEL 09 — The curtain cord
+### PANEL 09 — The curtain cord
 - **Panel shape / crop:** Narrow vertical detail panel, approximately 1:3.
 - **Camera:** Side view from hallway, focused on Amaya's upper body and the curtain cord near the bedroom window.
 - **Composition:** Amaya's hand and curtain cord are the visual focal point. Part of her lavender cardigan sleeve and silver-lavender hair establish identity; do not show a disembodied hand.
@@ -195,7 +195,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Text:** Amaya: “Until I open these.”
 - **Image prompt:** Premium anime-stylized WEBTOON narrow vertical side view of Amaya Kurogane beside the same bedroom window, silver-lavender hair and lavender cardigan visible, left arm reaching up to grasp a simple curtain cord with natural hand anatomy, focused calm profile, cool morning light behind the curtain, no text.
 
-### VISUAL LOCK — PANEL 10 — Morning floods the room
+### PANEL 10 — Morning floods the room
 - **Panel shape / crop:** Tall dramatic panel, approximately 2:3.
 - **Camera:** Medium-wide from inside bedroom, positioned near the bed and aimed toward the window.
 - **Composition:** Amaya is at the window on the left side, pulling the curtain open. A broad shaft of sunlight travels diagonally toward Akira's bed in the lower-right foreground. Keep window geometry simple and consistent.
