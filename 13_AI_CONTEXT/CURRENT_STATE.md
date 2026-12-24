@@ -1323,3 +1323,12 @@ Last updated: 2026-12-23
 - Next main-series task: Chapter 060 — Invitation to the Academy; close Saga I without resolving the larger mysteries.
 - After Chapter 060: complete Saga I continuity/subplot audit, then create separate film package FILM-S01 under 12_ADAPTATIONS before treating Saga II as the sole active story.
 - Artwork, lettering, visual QC and publisher approval remain pending for Chapters 058–059.
+
+
+## 2026-12-24 — Chapter 060 complete; Saga I closed
+- Chapter 060 — Invitation to the Academy: 58 narrative panels. Akira accepts a provisional, supervised intake invitation; assessment and full admission remain pending.
+- Akira records two conditions: preserve verified leads about Amaya, and do not describe NULL SIGHT as a usable ability without reliable evidence.
+- The anomaly report enters supervised academic review without a mechanism or classification reveal. Akira's classification field remains blank.
+- Reina recognizes improved communication, not combat mastery. Lucien remains standards-focused. Kael's independent investigation continues without revealing the Ash Register.
+- Saga I — The Broken Moon, Chapters 001–060, is complete at script-development stage. Artwork, lettering, visual QC and publisher approval are still separate pending production gates.
+- Next gate: full Saga I continuity, character, evidence, mystery and subplot audit. After the audit, develop the separate FILM-S01 adaptation package under 12_ADAPTATIONS.
