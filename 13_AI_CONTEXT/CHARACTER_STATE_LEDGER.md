@@ -167,3 +167,14 @@
 - **Records auditor / senior officer:** Maintains exhibit custody and treats the marker as faction association only, not personal identity or rank.
 - **Unnamed Black Seraphim intermediary:** Receives an observation assignment concerning the ancient record fragment and is instructed to preserve distance and avoid direct confrontation. Identity and rank remain unknown.
 - **Amaya Kurogane:** No new confirmed location or captivity information is established. Her case remains distinct from the records-route lead.
+
+
+## Chapter 060 state update — 2026-12-24
+- **Akira Kurogane:** Accepts a provisional, supervised academy intake invitation; assessment and full admission remain pending. Sets two recorded conditions: preserve verified leads concerning Amaya and do not label NULL SIGHT a usable ability without reliable establishment. His Chapter 053 sensory overload and older shoulder injury remain distinct unresolved matters; no clearance or repeat manifestation.
+- **Amaya Kurogane:** No new location or case-file disclosure. Her investigation remains active and separate from Akira's academy intake.
+- **Reina Ashford:** Acknowledges Akira's improved communication and ability to wait for team agreement, while stating that he still needs fundamentals.
+- **Lucien Valcrest:** Treats the invitation as an assessment opportunity, not proof of readiness; no mentor relationship is established.
+- **Seraphine Noctis:** Submits the bounded anomaly report for supervised academic review; original field record remains preserved and the classification unresolved.
+- **Miko:** Briefly raises the practical food-hall question; no new ancient knowledge is established.
+- **Kael Veyron:** Independently reads the public summary of the Black Seraphim courier incident and reacts to the east archive district reference. The Ash Register remains concealed.
+- **Institutional state:** Akira's record reads **INVITED — ASSESSMENT PENDING**. Classification field remains blank. Academy intake does not grant restricted Kurogane file access.
