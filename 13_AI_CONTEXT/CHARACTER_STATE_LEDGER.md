@@ -340,3 +340,15 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Elowen Calder:** Maintains Akira's restrictions and quarantines damaged equipment pending review; no clearance or diagnosis.
 - **Hiroki Arisawa / Reina Ashford / Maren Whitlock:** Their status rivalry, martial/ethical rival function, and navigation/observation niche remain distinct and unchanged.
 - **Veil / Amaya:** No change to creator-reserved appearance controls or Amaya's undisclosed location and independent thread.
+
+
+## Saga II state update — through Chapter 080
+- **Akira Kurogane:** Ch079's four-part planning framework is a provisional written analytical aid only. Ch080 he reports a documented schedule mismatch from a permitted public area; he does not pursue or confront the intruder. He remains provisional, unclassified, without written medical clearance, and physically restricted. Chapter 072 fine-motor impairment, Eidolon strain, and weakened reinforcement remain unresolved. No NULL TRACE repeat, NULL SIGHT, power activation, apparatus handling, or active-demo observation.
+- **Shirome Akio:** Her Chapter 078 tactical win remains bounded to the written scenario; Chapter 079's critique adds uncertainty and model limitations without granting authority or precognition.
+- **Daichi Moriyama:** Keeps logistics/equipment accountability distinct; Chapter 077 rack failure and Chapter 080 access breach are separately documented incidents.
+- **Haruto Shimizu:** Corrects unsupported student rumors; does not identify the intruder or read minds.
+- **Maren Whitlock:** Maintains navigation/observation and peer-support function; provides ordinary route/environmental caveats to Akira's written framework.
+- **Reina Ashford:** Retains physical/ethical rival and martial-arts role; explains the limits of paper planning without becoming Akira's mentor.
+- **Elowen Calder / Yuto Takamine:** Maintain Akira's restrictions and academy security boundaries; no clearance, diagnosis, or unsupported culprit attribution.
+- **Black Seraphim:** Chapter 080 provides a faction-level marker association only. Infiltrator identity, rank, cell, command, motive, and target remain unknown.
+- **Veil / Amaya:** No change to creator-reserved appearance controls or Amaya's undisclosed location and independent thread.
