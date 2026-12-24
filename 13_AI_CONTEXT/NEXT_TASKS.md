@@ -984,3 +984,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Verify the production authority relationship between main episode scripts and visual execution supplements before artwork generation.
 - [ ] Apply visual outfit references per scene rather than assuming one daily outfit is universal across home/school/field contexts.
 - [ ] Develop Chapter 052 only after using the updated Chapter 051 handoff and injury/evidence ledgers.
+
+
+## Phase 17 closeout — remaining forward gate
+- [x] Targeted corrections 1–8 from the Phase 17 audit are implemented or verified as already present (Chapter 017 transition).
+- [x] Main episode script authority versus visual execution/production blueprint supplements documented in `09_EPISODES/README_PRODUCTION_AUTHORITY.md`.
+- [x] Akira's global daily-outfit directive remains governed by `04_CHARACTERS/akira_daily_outfit.md`; no outfit redesign was made during this audit.
+- [ ] Before Chapter 052, reread its detailed outline and use the updated Chapter 051 handoff, injury ledger, and evidence separation register. Chapter 052 must resolve the field operation's immediate consequences without resetting them.
+- [ ] Chapter 053 must remain the first bounded NULL SIGHT manifestation and must not retroactively validate Akira's Chapter 051 mistake.
