@@ -429,7 +429,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 The team must confirm the threshold and respond to an active cursed entity emerging from the maintenance passage. Keep Akira behind the marked line, with the team leader controlling any movement. Reina handles the front line, Lucien uses a limited Arcana barrier, and Seraphine identifies the pattern without claiming the source. Akira may record movement and report observable repetition only. The entity should remain visually incomplete in its first reveal, and its repeated return to a patch below street level should become an unresolved tactical clue.
 
 ## QA checklist
-- [ ] 54 narrative panels, sequential 01–54.
+- [x] 54 narrative panels, sequential 01–54.
 - [ ] District geography and team screen direction remain consistent.
 - [ ] Immediate search zone clear only for this sweep; outer perimeter remains watched.
 - [ ] Recent activity is shown without identifying a culprit.
@@ -441,3 +441,14 @@ The team must confirm the threshold and respond to an active cursed entity emerg
 - [ ] Missing surveillance records remain unresolved and not attributed to sabotage.
 - [ ] Amaya, three requests, pendant, injury, Soren, and Kael continuity preserved.
 - [ ] English lettering remains separate from artwork.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 54 panels, sequential 01–54; 54 camera fields and 54 image-prompt fields.  
+**Finding:** Suspense is built from physical traces and spatial readings rather than immediate enemy exposition. The immediate search zone is clear only for this sweep; the outer perimeter remains watched. Seraphine's match is partial, not an identity claim. Akira records the route pattern from the observer lane and does not enter the hazard area.  
+**Continuity:** The archive fragment, lab sample and district readings remain unlinked. The open maintenance door reveals no entity until Chapter 050. Missing surveillance records remain unresolved.  
+**Batch 09:** No insertion is needed; Shiori's later dimensional cartography and Kaito's later information role must not pre-empt the grounded field evidence here.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
