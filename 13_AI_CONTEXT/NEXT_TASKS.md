@@ -1264,4 +1264,5 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Develop Chapter 078 — The Second Round (50 panels): Shirome defeats Akira narrowly in a written tactical scenario; no physical participation or clearance change.
 - [x] Develop Chapter 079 — The Unseen Technique (50 panels): Akira forms a provisional written planning framework; no physical training or technique test.
 - [x] Develop Chapter 080 — The Intruder (50 panels): an unidentified Black Seraphim infiltrator breaches the records annex; Akira reports a verifiable schedule discrepancy and security handles the response.
-- [ ] Complete Phase 20 sequential re-audit of Chapters 071–080; verify panel counts, continuity, cast roles, medical restrictions, evidence boundaries, and QA notes.
+- [x] Complete Phase 20 sequential re-audit of Chapters 071–080; all ten chapters PASS WITH CARRY-FORWARD CONTROLS. Verify panel counts, continuity, cast roles, medical restrictions, evidence boundaries, and QA notes; report: `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md`.
+- [ ] Continue Saga II from Chapter 081. Preserve Akira's medical restrictions and keep the Chapter 080 Black Seraphim investigation evidence-led.
