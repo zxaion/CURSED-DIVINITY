@@ -1247,3 +1247,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop Chapter 074 — The Academy Tournament, introducing Natsuki Kisaragi as an independent close-range specialist. Counterstep remains a learned timing-and-footwork method; Natsuki does not replace Reina and does not clear Akira for sparring.
 - [ ] After Chapters 073–074, continue the 071–080 range, then complete Phase 20 re-audit of all ten chapters.
 - [ ] Akira remains observer-only and medically uncleared until explicit written clearance. No physical participation in tournament events.
+
+
+## Immediate next batch — Saga II Chapters 075–076
+- [x] Chapter 073 — The Unstable Trace: consequences of the first NULL TRACE event; no repeat attempt or mastery.
+- [x] Chapter 074 — The Academy Tournament: Natsuki Kisaragi debut; Counterstep remains a learned, fallible method; Akira remains excluded from physical participation and active demonstrations.
+- [ ] Develop Chapters 075–076, preserving Akira's review restrictions and Natsuki's independent role.
+- [ ] Develop Chapters 077–078 and 079–080.
+- [ ] Complete Phase 20 individual re-audit and batch report for Chapters 071–080 only after all ten scripts are present.
