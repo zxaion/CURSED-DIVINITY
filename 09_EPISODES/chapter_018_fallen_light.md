@@ -54,6 +54,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Low subterranean resonance
 - **Image prompt:** Vast secret stone chamber, long vertical architecture, narrow bridge over dark still pool, damaged celestial emblem suspended above center, restrained painterly anime manhwa, no characters.
+- **Visual execution detail:**
+  Establish the chamber's vertical scale before introducing people. Keep the bridge as a narrow central axis, pool occupying the lower visual field, emblem suspended on the far centerline. Use a long downward perspective and deep negative space; no extra doors, statues, banners, or readable markings.
 
 ### PANEL 02
 - **Camera:** Extreme close-up of the emblem.
@@ -61,6 +63,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Faint metallic vibration
 - **Image prompt:** Close-up damaged celestial emblem suspended in darkness, incomplete fractured surface, subtle cold highlights, mysterious anime manhwa artifact design, no readable symbols.
+- **Visual execution detail:**
+  Frame only the emblem's damaged material. Show one missing section and fine fractures with believable thickness and attachment. Keep its silhouette identical in every later appearance; do not add runes, lettering, a recognizable religious symbol, or repair details.
 
 ### PANEL 03
 - **Camera:** Low angle from pool level.
@@ -68,6 +72,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Drip
 - **Image prompt:** Low angle across black reflective pool, damaged hanging celestial emblem reflected imperfectly, single ripple distorting reflection, atmospheric painterly manhwa.
+- **Visual execution detail:**
+  Place camera almost at water level. The reflection should correspond to the emblem's actual position and remain optically plausible; only one small ripple interrupts it. No second light source, submerged object, or reflected figure.
 
 ### PANEL 04
 - **Camera:** Wide shot toward the far end of the bridge.
@@ -75,6 +81,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Three sets of footsteps stop
 - **Image prompt:** Three unnamed dark-uniformed operatives standing on narrow bridge in enormous hidden chamber, faces indistinct, vertical composition, cinematic anime manhwa.
+- **Visual execution detail:**
+  Keep all three figures on the same bridge plane, spaced evenly enough to read as a subordinate and two operatives without assigning visible rank. Faces remain unreadable. Establish left/right screen positions now and preserve them in later two-shots.
 
 ### PANEL 05
 - **Camera:** Medium shot of the reporting subordinate.
@@ -82,6 +90,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “The report is ready.”
 - **SFX:** Cloth movement
 - **Image prompt:** Anonymous subordinate in restrained dark uniform stepping forward on stone bridge, respectful posture, face concealed, dark pool behind, manhwa.
+- **Visual execution detail:**
+  Show the subordinate taking one measured step forward, shoulders controlled and head lowered. Slate may be present but should not dominate. Keep both hands anatomically correct and visible only if naturally framed; no insignia or unique personal features.
 
 ### PANEL 06
 - **Camera:** Close-up of the pool surface.
@@ -89,6 +99,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Soft harmonic distortion
 - **Image prompt:** Close-up black pool surface with a thin pale light distortion appearing in reflection, subtle supernatural atmosphere, no visible source.
+- **Visual execution detail:**
+  Use a tight water-surface crop. The pale line exists only in the reflection at first; do not reveal a source above the pool. Maintain the pool's black, still surface outside the narrow disturbance.
 
 ### PANEL 07
 - **Camera:** Medium-wide shot.
@@ -96,6 +108,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** VMMMM
 - **Image prompt:** Vertical distortion of pale light forming above dark pool, architecture subtly bending at edges, damaged emblem suspended overhead, restrained anime manhwa.
+- **Visual execution detail:**
+  Reveal the pale vertical distortion directly above the pool, aligned with its reflection. Bend architecture only subtly at its edges; keep the emblem fixed and the bridge physically straight. No beam, portal opening, sparks, or expanding shockwave.
 
 ### PANEL 08
 - **Camera:** Tight shot on the operatives' silhouettes.
@@ -103,6 +117,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Silence
 - **Image prompt:** Three dark-clad operatives bowing toward an unseen luminous presence, faces hidden, severe stone chamber, cinematic manhwa.
+- **Visual execution detail:**
+  Return to the established three silhouettes. All lower their heads in one restrained synchronized movement; none kneels or looks into the light. Maintain their relative positions and keep faces obscured.
 
 ### PANEL 09
 - **Camera:** Close-up of the light distortion.
@@ -110,6 +126,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “Speak.”
 - **SFX:** A low layered resonance
 - **Image prompt:** Formless vertical pale light distortion over dark pool, no body or face, subtle bent architecture, ominous controlled atmosphere, painterly manhwa.
+- **Visual execution detail:**
+  Frame the distortion alone with ample negative space. It remains entirely formless; one restrained pulse at its edges, then stillness. Dialogue lettering should sit in clean dark space and must not overlap the light.
 
 ### PANEL 10
 - **Camera:** Medium close-up of the subordinate.
@@ -117,6 +135,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “The lunar descendant has been located.”
 - **SFX:** —
 - **Image prompt:** Anonymous subordinate reporting with head bowed, dark uniform, pale light reflected on shoulder, hidden chamber, anime manhwa.
+- **Visual execution detail:**
+  Medium close-up on the subordinate from a slightly low three-quarter angle. Chin remains lowered; the report is formal and controlled. Pale reflected light touches only one shoulder edge, not the face as a supernatural mark.
 
 ### PANEL 11
 - **Camera:** Wide shot, emblem and light in the same frame.
@@ -124,6 +144,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “Confirmed?”
 - **SFX:** —
 - **Image prompt:** Damaged celestial emblem foreground, formless pale light behind it over dark pool, vast chamber, restrained ominous manhwa.
+- **Visual execution detail:**
+  Use emblem in near foreground and distortion behind it, preserving their vertical alignment. The emblem partially occludes the light; no recognizable face or body can be inferred through the distortion.
 
 ### PANEL 12
 - **Camera:** Close-up subordinate profile.
@@ -131,6 +153,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “The Envoy made visual confirmation. The bloodline designation is consistent.”
 - **SFX:** —
 - **Image prompt:** Side profile of anonymous dark-uniformed subordinate, face mostly shadowed, formal report, pale reflected light, painterly manhwa.
+- **Visual execution detail:**
+  Profile crop of the subordinate, gaze still lowered. Keep facial detail generic and partially shadowed; no gender-specific embellishment, age cue, distinctive scar, hairstyle reveal, or individual identity clue.
 
 ### PANEL 13
 - **Camera:** Close-up of the light.
@@ -138,6 +162,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “And the pendant?”
 - **SFX:** Subtle crystalline hum
 - **Image prompt:** Pale light bending around fractured edge of hanging celestial emblem, dark pool below, minimal mysterious visual, anime manhwa.
+- **Visual execution detail:**
+  Close framing on the light as a narrow pale band bends around the emblem's existing broken edge. The metal does not move or change shape. Keep the pool and emblem positions consistent with earlier panels.
 
 ### PANEL 14
 - **Camera:** Medium shot of subordinate.
@@ -145,6 +171,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “It has not responded.”
 - **SFX:** —
 - **Image prompt:** Anonymous subordinate hesitating before answering, restrained posture, dark stone chamber, cold pale rim light, manhwa.
+- **Visual execution detail:**
+  Medium shot of the subordinate with a short hesitation visible in a slight pause of posture, not exaggerated fear. Keep hands still and shoulders level; do not introduce a new gesture or new report information.
 
 ### PANEL 15
 - **Camera:** Extreme close-up of the pool.
@@ -152,6 +180,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Single water ripple
 - **Image prompt:** Dark pool reflecting only the damaged celestial emblem, fractured reflection, no glyphs or images, atmospheric manhwa detail.
+- **Visual execution detail:**
+  Extreme close-up of the pool. Show only the emblem's broken reflection and one small ripple; no glyph, image, face, pendant, moon, or extra symbol may appear in the water.
 
 ### PANEL 16
 - **Camera:** Close-up of the light distortion.
@@ -159,6 +189,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “Has the other anomaly awakened?”
 - **SFX:** Low resonance deepens
 - **Image prompt:** Formless pale light narrowing over black pool, no face or body, controlled ominous presence, painterly anime manhwa.
+- **Visual execution detail:**
+  Keep the light distortion formless while narrowing it slightly along its vertical axis. The architecture remains subtly bent at the same edges. Avoid suggesting a head, torso, wings, or an awakening event.
 
 ### PANEL 17
 - **Camera:** Medium close-up subordinate.
@@ -166,6 +198,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “No awakening has been observed.”
 - **SFX:** —
 - **Image prompt:** Anonymous subordinate glancing briefly toward another operative before lowering gaze, restrained tension, dark chamber, manhwa.
+- **Visual execution detail:**
+  Subordinate's brief glance toward Operative Two must be a small eye-line shift, then return downward. Preserve Operative Two's established screen position; this glance does not identify either figure.
 
 ### PANEL 18
 - **Camera:** Close-up of subordinate's gloved hand.
@@ -173,6 +207,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “The boy remains unclassified.”
 - **SFX:** Soft slate tap
 - **Image prompt:** Close-up gloved hand holding plain dark report slate with no visible writing, accurate fingers, dark uniform sleeve, cinematic manhwa.
+- **Visual execution detail:**
+  Close-up of the report slate and subordinate's gloved hand. Slate is plain, dark, angled away, with no readable interface or symbols. Five natural fingers, correct thumb placement, no fused glove or extra digits.
 
 ### PANEL 19
 - **Camera:** Medium shot of the second operative.
@@ -180,6 +216,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Boot shifts on stone
 - **Image prompt:** Second anonymous dark-uniformed operative shifting stance with restrained impatience, face obscured, severe hidden chamber, anime manhwa.
+- **Visual execution detail:**
+  Medium shot of Operative Two shifting weight once. Keep the movement small and contained in the hips/boots, with shoulders tense; face remains mostly hidden. Do not give this operative a distinctive costume element.
 
 ### PANEL 20
 - **Camera:** Close-up subordinate.
@@ -187,6 +225,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “No measurable ability. Apparently powerless.”
 - **SFX:** —
 - **Image prompt:** Anonymous subordinate delivering clinical assessment, face in shadow, pale light edge on uniform, painterly manhwa.
+- **Visual execution detail:**
+  Return to subordinate in restrained close-up. The clinical report is delivered without triumph or certainty beyond the stated assessment. Avoid a visual overlay, scan graphic, status icon, or evidence that the report is objectively complete.
 
 ### PANEL 21
 - **Camera:** Tight shot of the second operative.
@@ -194,6 +234,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative Two: “Then why is the boy part of this operation?”
 - **SFX:** —
 - **Image prompt:** Anonymous dark-uniformed operative turning toward colleague with restrained objection, face hidden, dramatic chamber lighting, manhwa.
+- **Visual execution detail:**
+  Isolate Operative Two in a tight three-quarter frame. Turn the head toward Operative One without stepping forward. The question is a controlled objection, not an aggressive challenge; preserve anonymity.
 
 ### PANEL 22
 - **Camera:** Medium two-shot of the operatives.
@@ -201,6 +243,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative One: “The order includes him.”
 - **SFX:** —
 - **Image prompt:** Two anonymous Black Seraphim operatives facing each other across narrow bridge, one rigid and one questioning, dark uniforms, cinematic manhwa.
+- **Visual execution detail:**
+  Two-shot across the bridge. Operative One stays rigid and squared toward the light; Operative Two faces slightly inward. Maintain their established left/right positions and the bridge's narrow width; no physical confrontation.
 
 ### PANEL 23
 - **Camera:** Close-up Operative Two.
@@ -208,6 +252,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative Two: “There are civilians in that district.”
 - **SFX:** —
 - **Image prompt:** Anonymous operative in profile, subtle concern, face partly obscured by shadow, cold reflected light, painterly anime manhwa.
+- **Visual execution detail:**
+  Close-up profile of Operative Two. A thin reflected strip catches the cheek and reveals concern, not panic. Keep the eyes natural and partially shadowed; no glowing iris or supernatural mark.
 
 ### PANEL 24
 - **Camera:** Medium shot Operative One.
@@ -215,6 +261,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative One: “The perimeter was established to contain interference.”
 - **SFX:** —
 - **Image prompt:** Rigid anonymous operative standing squarely on stone bridge, dark uniform, formal posture, dark pool and emblem behind, manhwa.
+- **Visual execution detail:**
+  Medium shot of Operative One from a slightly low angle. The torso remains square, head only partly turned. Keep the uniform plain and dark, with no insignia, armor plates, cape, or rank decoration.
 
 ### PANEL 25
 - **Camera:** Close-up Operative Two.
@@ -222,6 +270,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative Two: “Containment does not make every person inside it a target.”
 - **SFX:** Glove creak
 - **Image prompt:** Close-up restrained gloved hand tightening at side, accurate fingers, dark uniform, subtle tension, painterly manhwa.
+- **Visual execution detail:**
+  Close-up on Operative Two's gloved hand tightening once at their side. Show a natural five-finger silhouette and believable glove folds. Keep the gesture restrained; no fist raised toward another character.
 
 ### PANEL 26
 - **Camera:** Medium-wide shot of all figures.
@@ -229,6 +279,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** VMMMM
 - **Image prompt:** Three anonymous operatives in tense silence before pale light distortion above dark pool, damaged emblem overhead, vertical cinematic manhwa.
+- **Visual execution detail:**
+  Medium-wide composition includes all three figures, pool, emblem, and light. Subordinate remains bowed; operatives stop speaking as the distortion shifts. Preserve the chamber geometry and avoid enlarging the light into a blast.
 
 ### PANEL 27
 - **Camera:** Extreme close-up of the light.
@@ -236,6 +288,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “The order is absolute.”
 - **SFX:** Layered low tone
 - **Image prompt:** Formless pale light briefly suggesting broken halo silhouette, no visible head or body, dark pool, restrained supernatural manhwa.
+- **Visual execution detail:**
+  Extreme close-up of the distortion. For a fraction of a second its edge suggests only a broken circular halo arc, abstract and incomplete. No head, face, shoulders, torso, or complete angelic anatomy.
 
 ### PANEL 28
 - **Camera:** Close-up Operative Two.
@@ -243,6 +297,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Anonymous operative lowering gaze in reluctant silence, face shadowed, pale rim light, dark cinematic manhwa.
+- **Visual execution detail:**
+  Close-up of Operative Two lowering their eyes. The objection is visibly suppressed rather than resolved; slight tension remains in brow and jaw. Keep facial identity concealed and pose continuous with Panel 23.
 
 ### PANEL 29
 - **Camera:** Medium shot subordinate.
@@ -250,6 +306,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “The extraction team is prepared.”
 - **SFX:** —
 - **Image prompt:** Anonymous subordinate holding plain report slate, formal posture before light distortion, hidden chamber, anime manhwa.
+- **Visual execution detail:**
+  Medium shot of the subordinate holding the slate steady at torso height. The slate stays turned away, blank to the viewer. No visible writing, hologram, projected map, or extra subordinate enters frame.
 
 ### PANEL 30
 - **Camera:** Close-up of the light distortion.
@@ -257,6 +315,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “Proceed with the extraction.”
 - **SFX:** Deep resonant pulse
 - **Image prompt:** Pale vertical light distortion expanding slightly above black pool, broken celestial emblem lit at fractured edges, ominous controlled manhwa.
+- **Visual execution detail:**
+  Close-up on the formless light as it expands only a fraction. The increased brightness catches the emblem's fractured edges but does not alter the chamber, pool, or characters. No flash or explosive pulse.
 
 ### PANEL 31
 - **Camera:** Medium close-up of Operative One.
@@ -264,6 +324,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative One: “Understood.”
 - **SFX:** Cloth movement
 - **Image prompt:** Anonymous operative bowing in obedience, dark formal uniform, severe stone chamber, cinematic anime manhwa.
+- **Visual execution detail:**
+  Medium close-up of Operative One bowing more deeply from the shoulders and neck. Feet remain planted on the bridge; the motion is formal obedience, not kneeling. Keep the face obscured.
 
 ### PANEL 32
 - **Camera:** Close-up of the light.
@@ -271,6 +333,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “The boy is not to be killed without cause.”
 - **SFX:** Low hum cuts briefly
 - **Image prompt:** Formless pale light with a sharp narrow edge above black pool, no body or face, ominous authoritative presence, manhwa.
+- **Visual execution detail:**
+  Frame the light with a narrow, sharper edge after a brief dimming. It remains formless and physically unseen. Keep the dialogue lettering outside the brightest region; no visual depiction of the command's intended target.
 
 ### PANEL 33
 - **Camera:** Close-up Operative Two.
@@ -278,6 +342,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Anonymous operative looking up slightly in restrained surprise, face mostly shadowed, pale light reflected in eyes, anime manhwa.
+- **Visual execution detail:**
+  Close-up of Operative Two raising their eyes slightly. Surprise is minimal and contained in eye-line and brow; no open-mouth shock. Preserve anonymity and do not imply secret knowledge.
 
 ### PANEL 34
 - **Camera:** Medium shot of subordinate.
@@ -285,6 +351,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “The restriction will be relayed.”
 - **SFX:** Soft slate tap
 - **Image prompt:** Anonymous subordinate acknowledging an order while holding a plain dark slate, accurate hands, cold chamber lighting, painterly manhwa.
+- **Visual execution detail:**
+  Medium shot of subordinate recording the restriction on the slate. The slate remains unreadable; one small thumb movement is sufficient. Check hand anatomy, wrist alignment, and sleeve continuity.
 
 ### PANEL 35
 - **Camera:** Wide shot from behind the operatives.
@@ -292,6 +360,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Deep waterless resonance
 - **Image prompt:** Rear view of three dark operatives facing vertical pale light above vast black pool, damaged emblem overhead, monumental hidden chamber, manhwa.
+- **Visual execution detail:**
+  Rear wide shot from behind the three figures. Their silhouettes face the distortion; the pool stretches toward the viewer. The light may resemble a vertical tear in air but must not become a literal wound, doorway, or portal.
 
 ### PANEL 36
 - **Camera:** Extreme close-up of the emblem's fractured edge.
@@ -299,6 +369,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Faint metallic tick
 - **Image prompt:** Fractured edge of damaged celestial emblem catching a pale reflection, broken material remains unchanged, detailed anime manhwa artifact close-up.
+- **Visual execution detail:**
+  Macro view of the emblem's existing fractured edge. A pale reflection passes across it; material remains broken and stationary. No restoration, new fracture, inscription, or transformation.
 
 ### PANEL 37
 - **Camera:** Low angle toward the light.
@@ -306,6 +378,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Soft pressure wave
 - **Image prompt:** Brief abstract silhouette impression of fractured wing and broken halo within pale light distortion, no full angel body, no face, dark chamber, restrained manhwa.
+- **Visual execution detail:**
+  Low-angle view toward the distortion. The fractured-wing and broken-halo impression appears for a fraction only, abstract and partial. Do not show feathers in detail, a head, face, body, limbs, or complete wings.
 
 ### PANEL 38
 - **Camera:** Medium close-up of Operative Two.
@@ -313,6 +387,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Anonymous operative observing a brief abstract light silhouette, expression unreadable, face mostly hidden, cinematic anime manhwa.
+- **Visual execution detail:**
+  Medium close-up of Operative Two watching the fleeting impression, then lowering their head. Keep the movement subtle and the figure's position fixed; do not let the silhouette become reflected in their eyes as a new symbol.
 
 ### PANEL 39
 - **Camera:** Close-up of the subordinate.
@@ -320,6 +396,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Subordinate: “The Envoy is already in position.”
 - **SFX:** —
 - **Image prompt:** Anonymous subordinate reporting with head lowered, plain slate held close, dark uniform, pale light reflection, manhwa.
+- **Visual execution detail:**
+  Close-up of the subordinate glancing down to the slate. The report remains calm and concise. Preserve the same glove, sleeve, and slate orientation; no readable text is permitted.
 
 ### PANEL 40
 - **Camera:** Close-up of the light distortion.
@@ -327,6 +405,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “He will carry out the order.”
 - **SFX:** Low harmonic pulse
 - **Image prompt:** Formless pale light subtly shifting toward bridge, no face or body, dark pool and damaged emblem, controlled ominous anime manhwa.
+- **Visual execution detail:**
+  Close-up of the light subtly angling toward the bridge without acquiring a face or directional anatomy. The movement is a slight shift in its axis, not a beam aimed at an individual.
 
 ### PANEL 41
 - **Camera:** Medium shot of both operatives.
@@ -334,6 +414,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative One: “Move.”
 - **SFX:** Boots turn on stone
 - **Image prompt:** Two anonymous dark operatives, one turning to depart and one hesitating, bridge over dark pool, painterly manhwa.
+- **Visual execution detail:**
+  Two-shot of both operatives. Operative One turns to leave along the bridge; Operative Two remains still for one beat. Maintain established screen direction and keep the pool edge and bridge rails absent unless already established.
 
 ### PANEL 42
 - **Camera:** Close-up Operative Two.
@@ -341,6 +423,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative Two: “And the civilians?”
 - **SFX:** —
 - **Image prompt:** Anonymous operative looking toward distant chamber entrance, restrained moral unease, face in shadow, dark cinematic manhwa.
+- **Visual execution detail:**
+  Close-up of Operative Two looking toward the distant chamber entrance. Show only a dark, indistinct opening consistent with the established architecture; do not add guards, silhouettes, corridors, or a new location.
 
 ### PANEL 43
 - **Camera:** Wide shot, light and operatives.
@@ -348,6 +432,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “Do not create a reason.”
 - **SFX:** Silence
 - **Image prompt:** Vast chamber dwarfs three dark operatives before a still pale light distortion, dark pool and broken emblem, severe atmospheric anime manhwa.
+- **Visual execution detail:**
+  Wide shot makes the operatives small against the chamber. The distortion remains still and formless. Leave generous negative space around the figures; the command is delivered without a new visual effect.
 
 ### PANEL 44
 - **Camera:** Close-up Operative Two.
@@ -355,6 +441,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Operative Two: “Understood.”
 - **SFX:** —
 - **Image prompt:** Anonymous operative giving restrained acknowledgment, conflicted expression barely visible, dark uniform, painterly manhwa close-up.
+- **Visual execution detail:**
+  Close-up of Operative Two accepting the boundary of the command. Expression remains conflicted but controlled; the acknowledgment is not satisfaction or a change of allegiance. No tears or exaggerated facial acting.
 
 ### PANEL 45
 - **Camera:** Transition shot, exterior of the temporary resting place.
@@ -362,6 +450,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Night insects
 - **Image prompt:** Quiet modest building exterior at night, one softly lit window, still street, no visible threat, painterly anime manhwa background.
+- **Visual execution detail:**
+  Exterior transition to the same modest temporary resting building established at the end of Chapter 017. One window is lit; street layout remains quiet and ordinary. Do not add a visible pursuer, vehicle, barrier effect, or new landmark.
 
 ### PANEL 46
 - **Camera:** Interior medium shot through the window.
@@ -369,6 +459,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Soft room ambience
 - **Image prompt:** Akira asleep in modest room, Amaya seated awake nearby, plain spare key beside phone, warm low light, quiet emotional manhwa.
+- **Visual execution detail:**
+  Interior view through the same window into the resting room. Akira sleeps in a natural guarded posture compatible with his continuing injury; Amaya remains awake nearby and visibly tired. The plain spare key sits beside his phone, not attached to a chain or glowing.
 
 ### PANEL 47
 - **Camera:** Close-up Amaya.
@@ -376,6 +468,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Amaya watching sleeping Akira with worried exhausted violet eyes, silver-lavender hair, restrained emotion, painterly anime manhwa.
+- **Visual execution detail:**
+  Close-up on Amaya with silver-lavender hair, violet eyes, and star-shaped earrings matching her approved reference. Her gaze rests on Akira, then lowers. Exhaustion is subtle and continuous; no silver defense or pendant activation.
 
 ### PANEL 48
 - **Camera:** Cut back to hidden chamber, close-up of the pool.
@@ -383,6 +477,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** —
 - **SFX:** Low hum
 - **Image prompt:** Dark still pool reflecting damaged celestial emblem, hidden chamber in deep shadow, restrained ominous anime manhwa.
+- **Visual execution detail:**
+  Cut back to the established hidden chamber and the same pool/emblem axis. The water is still; broken reflection remains unchanged. No new ripple, symbol, or evidence of the resting-room scene appears in the water.
 
 ### PANEL 49
 - **Camera:** Medium-wide shot of the light and emblem.
@@ -390,6 +486,8 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Dialogue:** Astaroth: “Bring me the moon.”
 - **SFX:** Deep resonant pulse
 - **Image prompt:** Pale light distortion narrowing above dark pool beneath fractured celestial emblem, no visible body or face, ominous restrained manhwa.
+- **Visual execution detail:**
+  Medium-wide framing of the distortion and emblem. The pale column narrows; the broken-halo impression is barely perceptible and not a stable shape. Astaroth remains entirely unseen.
 
 ### PANEL 50
 - **Camera:** Extreme wide vertical shot, then visual emphasis on the light.
@@ -450,206 +548,6 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 - **Chapter 017 handoff:** Panels 45–47 return to the same temporary resting place. Akira sleeps with his Chapter 011 injury still present; Amaya stays awake and exhausted. The plain spare key remains beside Akira's phone, consistent with Chapter 017. Do not show the pendant or imply it moved from Amaya's custody.
 - **Lettering and anatomy:** Preserve clear negative space for dialogue and SFX; no lettering baked into generated art. Hands must have five correctly articulated fingers, correct thumbs, natural wrists, and consistent gloves. No malformed anatomy, duplicate limbs, random text, logos, or watermarks.
 - **Rendering:** Use controlled cold values in the chamber and restrained warm interior light in the resting room. Avoid excessive bloom, particle effects, explosive energy, or high-contrast spectacle that changes the scale of the event.
-
-### PANEL 01 — VISUAL EXECUTION
-
-Establish the chamber's vertical scale before introducing people. Keep the bridge as a narrow central axis, pool occupying the lower visual field, emblem suspended on the far centerline. Use a long downward perspective and deep negative space; no extra doors, statues, banners, or readable markings.
-
-### PANEL 02 — VISUAL EXECUTION
-
-Frame only the emblem's damaged material. Show one missing section and fine fractures with believable thickness and attachment. Keep its silhouette identical in every later appearance; do not add runes, lettering, a recognizable religious symbol, or repair details.
-
-### PANEL 03 — VISUAL EXECUTION
-
-Place camera almost at water level. The reflection should correspond to the emblem's actual position and remain optically plausible; only one small ripple interrupts it. No second light source, submerged object, or reflected figure.
-
-### PANEL 04 — VISUAL EXECUTION
-
-Keep all three figures on the same bridge plane, spaced evenly enough to read as a subordinate and two operatives without assigning visible rank. Faces remain unreadable. Establish left/right screen positions now and preserve them in later two-shots.
-
-### PANEL 05 — VISUAL EXECUTION
-
-Show the subordinate taking one measured step forward, shoulders controlled and head lowered. Slate may be present but should not dominate. Keep both hands anatomically correct and visible only if naturally framed; no insignia or unique personal features.
-
-### PANEL 06 — VISUAL EXECUTION
-
-Use a tight water-surface crop. The pale line exists only in the reflection at first; do not reveal a source above the pool. Maintain the pool's black, still surface outside the narrow disturbance.
-
-### PANEL 07 — VISUAL EXECUTION
-
-Reveal the pale vertical distortion directly above the pool, aligned with its reflection. Bend architecture only subtly at its edges; keep the emblem fixed and the bridge physically straight. No beam, portal opening, sparks, or expanding shockwave.
-
-### PANEL 08 — VISUAL EXECUTION
-
-Return to the established three silhouettes. All lower their heads in one restrained synchronized movement; none kneels or looks into the light. Maintain their relative positions and keep faces obscured.
-
-### PANEL 09 — VISUAL EXECUTION
-
-Frame the distortion alone with ample negative space. It remains entirely formless; one restrained pulse at its edges, then stillness. Dialogue lettering should sit in clean dark space and must not overlap the light.
-
-### PANEL 10 — VISUAL EXECUTION
-
-Medium close-up on the subordinate from a slightly low three-quarter angle. Chin remains lowered; the report is formal and controlled. Pale reflected light touches only one shoulder edge, not the face as a supernatural mark.
-
-### PANEL 11 — VISUAL EXECUTION
-
-Use emblem in near foreground and distortion behind it, preserving their vertical alignment. The emblem partially occludes the light; no recognizable face or body can be inferred through the distortion.
-
-### PANEL 12 — VISUAL EXECUTION
-
-Profile crop of the subordinate, gaze still lowered. Keep facial detail generic and partially shadowed; no gender-specific embellishment, age cue, distinctive scar, hairstyle reveal, or individual identity clue.
-
-### PANEL 13 — VISUAL EXECUTION
-
-Close framing on the light as a narrow pale band bends around the emblem's existing broken edge. The metal does not move or change shape. Keep the pool and emblem positions consistent with earlier panels.
-
-### PANEL 14 — VISUAL EXECUTION
-
-Medium shot of the subordinate with a short hesitation visible in a slight pause of posture, not exaggerated fear. Keep hands still and shoulders level; do not introduce a new gesture or new report information.
-
-### PANEL 15 — VISUAL EXECUTION
-
-Extreme close-up of the pool. Show only the emblem's broken reflection and one small ripple; no glyph, image, face, pendant, moon, or extra symbol may appear in the water.
-
-### PANEL 16 — VISUAL EXECUTION
-
-Keep the light distortion formless while narrowing it slightly along its vertical axis. The architecture remains subtly bent at the same edges. Avoid suggesting a head, torso, wings, or an awakening event.
-
-### PANEL 17 — VISUAL EXECUTION
-
-Subordinate's brief glance toward Operative Two must be a small eye-line shift, then return downward. Preserve Operative Two's established screen position; this glance does not identify either figure.
-
-### PANEL 18 — VISUAL EXECUTION
-
-Close-up of the report slate and subordinate's gloved hand. Slate is plain, dark, angled away, with no readable interface or symbols. Five natural fingers, correct thumb placement, no fused glove or extra digits.
-
-### PANEL 19 — VISUAL EXECUTION
-
-Medium shot of Operative Two shifting weight once. Keep the movement small and contained in the hips/boots, with shoulders tense; face remains mostly hidden. Do not give this operative a distinctive costume element.
-
-### PANEL 20 — VISUAL EXECUTION
-
-Return to subordinate in restrained close-up. The clinical report is delivered without triumph or certainty beyond the stated assessment. Avoid a visual overlay, scan graphic, status icon, or evidence that the report is objectively complete.
-
-### PANEL 21 — VISUAL EXECUTION
-
-Isolate Operative Two in a tight three-quarter frame. Turn the head toward Operative One without stepping forward. The question is a controlled objection, not an aggressive challenge; preserve anonymity.
-
-### PANEL 22 — VISUAL EXECUTION
-
-Two-shot across the bridge. Operative One stays rigid and squared toward the light; Operative Two faces slightly inward. Maintain their established left/right positions and the bridge's narrow width; no physical confrontation.
-
-### PANEL 23 — VISUAL EXECUTION
-
-Close-up profile of Operative Two. A thin reflected strip catches the cheek and reveals concern, not panic. Keep the eyes natural and partially shadowed; no glowing iris or supernatural mark.
-
-### PANEL 24 — VISUAL EXECUTION
-
-Medium shot of Operative One from a slightly low angle. The torso remains square, head only partly turned. Keep the uniform plain and dark, with no insignia, armor plates, cape, or rank decoration.
-
-### PANEL 25 — VISUAL EXECUTION
-
-Close-up on Operative Two's gloved hand tightening once at their side. Show a natural five-finger silhouette and believable glove folds. Keep the gesture restrained; no fist raised toward another character.
-
-### PANEL 26 — VISUAL EXECUTION
-
-Medium-wide composition includes all three figures, pool, emblem, and light. Subordinate remains bowed; operatives stop speaking as the distortion shifts. Preserve the chamber geometry and avoid enlarging the light into a blast.
-
-### PANEL 27 — VISUAL EXECUTION
-
-Extreme close-up of the distortion. For a fraction of a second its edge suggests only a broken circular halo arc, abstract and incomplete. No head, face, shoulders, torso, or complete angelic anatomy.
-
-### PANEL 28 — VISUAL EXECUTION
-
-Close-up of Operative Two lowering their eyes. The objection is visibly suppressed rather than resolved; slight tension remains in brow and jaw. Keep facial identity concealed and pose continuous with Panel 23.
-
-### PANEL 29 — VISUAL EXECUTION
-
-Medium shot of the subordinate holding the slate steady at torso height. The slate stays turned away, blank to the viewer. No visible writing, hologram, projected map, or extra subordinate enters frame.
-
-### PANEL 30 — VISUAL EXECUTION
-
-Close-up on the formless light as it expands only a fraction. The increased brightness catches the emblem's fractured edges but does not alter the chamber, pool, or characters. No flash or explosive pulse.
-
-### PANEL 31 — VISUAL EXECUTION
-
-Medium close-up of Operative One bowing more deeply from the shoulders and neck. Feet remain planted on the bridge; the motion is formal obedience, not kneeling. Keep the face obscured.
-
-### PANEL 32 — VISUAL EXECUTION
-
-Frame the light with a narrow, sharper edge after a brief dimming. It remains formless and physically unseen. Keep the dialogue lettering outside the brightest region; no visual depiction of the command's intended target.
-
-### PANEL 33 — VISUAL EXECUTION
-
-Close-up of Operative Two raising their eyes slightly. Surprise is minimal and contained in eye-line and brow; no open-mouth shock. Preserve anonymity and do not imply secret knowledge.
-
-### PANEL 34 — VISUAL EXECUTION
-
-Medium shot of subordinate recording the restriction on the slate. The slate remains unreadable; one small thumb movement is sufficient. Check hand anatomy, wrist alignment, and sleeve continuity.
-
-### PANEL 35 — VISUAL EXECUTION
-
-Rear wide shot from behind the three figures. Their silhouettes face the distortion; the pool stretches toward the viewer. The light may resemble a vertical tear in air but must not become a literal wound, doorway, or portal.
-
-### PANEL 36 — VISUAL EXECUTION
-
-Macro view of the emblem's existing fractured edge. A pale reflection passes across it; material remains broken and stationary. No restoration, new fracture, inscription, or transformation.
-
-### PANEL 37 — VISUAL EXECUTION
-
-Low-angle view toward the distortion. The fractured-wing and broken-halo impression appears for a fraction only, abstract and partial. Do not show feathers in detail, a head, face, body, limbs, or complete wings.
-
-### PANEL 38 — VISUAL EXECUTION
-
-Medium close-up of Operative Two watching the fleeting impression, then lowering their head. Keep the movement subtle and the figure's position fixed; do not let the silhouette become reflected in their eyes as a new symbol.
-
-### PANEL 39 — VISUAL EXECUTION
-
-Close-up of the subordinate glancing down to the slate. The report remains calm and concise. Preserve the same glove, sleeve, and slate orientation; no readable text is permitted.
-
-### PANEL 40 — VISUAL EXECUTION
-
-Close-up of the light subtly angling toward the bridge without acquiring a face or directional anatomy. The movement is a slight shift in its axis, not a beam aimed at an individual.
-
-### PANEL 41 — VISUAL EXECUTION
-
-Two-shot of both operatives. Operative One turns to leave along the bridge; Operative Two remains still for one beat. Maintain established screen direction and keep the pool edge and bridge rails absent unless already established.
-
-### PANEL 42 — VISUAL EXECUTION
-
-Close-up of Operative Two looking toward the distant chamber entrance. Show only a dark, indistinct opening consistent with the established architecture; do not add guards, silhouettes, corridors, or a new location.
-
-### PANEL 43 — VISUAL EXECUTION
-
-Wide shot makes the operatives small against the chamber. The distortion remains still and formless. Leave generous negative space around the figures; the command is delivered without a new visual effect.
-
-### PANEL 44 — VISUAL EXECUTION
-
-Close-up of Operative Two accepting the boundary of the command. Expression remains conflicted but controlled; the acknowledgment is not satisfaction or a change of allegiance. No tears or exaggerated facial acting.
-
-### PANEL 45 — VISUAL EXECUTION
-
-Exterior transition to the same modest temporary resting building established at the end of Chapter 017. One window is lit; street layout remains quiet and ordinary. Do not add a visible pursuer, vehicle, barrier effect, or new landmark.
-
-### PANEL 46 — VISUAL EXECUTION
-
-Interior view through the same window into the resting room. Akira sleeps in a natural guarded posture compatible with his continuing injury; Amaya remains awake nearby and visibly tired. The plain spare key sits beside his phone, not attached to a chain or glowing.
-
-### PANEL 47 — VISUAL EXECUTION
-
-Close-up on Amaya with silver-lavender hair, violet eyes, and star-shaped earrings matching her approved reference. Her gaze rests on Akira, then lowers. Exhaustion is subtle and continuous; no silver defense or pendant activation.
-
-### PANEL 48 — VISUAL EXECUTION
-
-Cut back to the established hidden chamber and the same pool/emblem axis. The water is still; broken reflection remains unchanged. No new ripple, symbol, or evidence of the resting-room scene appears in the water.
-
-### PANEL 49 — VISUAL EXECUTION
-
-Medium-wide framing of the distortion and emblem. The pale column narrows; the broken-halo impression is barely perceptible and not a stable shape. Astaroth remains entirely unseen.
-
-### PANEL 50 — VISUAL EXECUTION
-
-Extreme wide vertical composition. Operatives remain small silhouettes beneath the damaged emblem; the formless light dominates without revealing anatomy. Reserve clean dark space for the final dialogue and cut to black only after the final line.
 
 ## Panel-level acceptance checklist
 
