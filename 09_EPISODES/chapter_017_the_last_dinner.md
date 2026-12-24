@@ -803,3 +803,16 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - Use clean lineart and composition-matched color. Avoid excessive bloom, noisy textures, malformed faces, duplicated props, random text, logos, and watermarks.
 - Keep dialogue and SFX separate from generated artwork. Verify reading order, vertical-scroll pacing, mobile lettering size, and safe margins.
 - Artwork generation, lettering, visual QC, and publisher approval are separate gates. This script revision does not constitute artwork generation or approval.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 017 — The Last Dinner  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. The diner sequence is an intentional emotional cooldown; the barrier and extraction threat remain unresolved. Akira's injury and Amaya's exhaustion are both carried through the scene.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
