@@ -1382,3 +1382,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Added Chapter 057 — The Hidden Report (54 panels): authorized index-only discovery, unresolved missing archive sleeve, and restricted-file access predating formal incident entry. No sealed content is exposed.
 - Updated character-state, evidence separation, injury continuity, Saga I outline, current state, next tasks, master index and changelog.
 - Next batch is Chapters 058–059, then Chapter 060. Saga I film package FILM-S01 follows only after Chapter 060 and the saga audit.
+
+
+## 2026-12-24 — Chapters 058–059
+- Added Chapter 058 — The Black Seraphim (53 panels): courier statement, documented token custody and false-authorized route attempt establish faction association only; no operative identity or proof of Amaya's location.
+- Added Chapter 059 — The Unwritten Symbol (55 panels): ancient fragment research, Miko's limited structural resemblance, Seraphine's six-path comparison, and four unconfirmed hypotheses. Original scan and working overlay remain separate.
+- Updated Saga I outline, character-state ledger, evidence separation register, current state, next tasks, master index and changelog.
+- Next: Chapter 060, then Saga I audit and separate film adaptation package FILM-S01.
