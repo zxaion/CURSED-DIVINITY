@@ -165,3 +165,15 @@ The Cursed Spirit is not confirmed as the Hollow Wraith. The Chapter 049 partial
 ## 7. Final recommendation
 
 Do not rewrite all 51 chapters. The story architecture is serviceable and the field-operation arc is a strong setup for Chapter 052. Apply the targeted fixes above, then proceed with Chapter 052 only after the Chapter 051 consequences and Akira's injury/authorization state are carried forward accurately.
+
+
+## Phase 17 implementation record
+- Chapter 051 end-state and Chapter 052 handoff: revised and committed.
+- Chapter 023 perception-test boundary: clarified and committed.
+- Chapter 038 orientation slot: closed; active stale references removed.
+- Injury chronology: documented in `13_AI_CONTEXT/AKIRA_INJURY_CONTINUITY_LEDGER_010-051.md`.
+- Evidence separation: documented in `13_AI_CONTEXT/SAGA_I_EVIDENCE_SEPARATION_REGISTER_005-051.md`.
+- Saga/block naming and scene-engine differentiation: added to the Chapters 031–060 detailed outline.
+- Chapter 014–019 transition: verified as already clear in Chapter 017; no rewrite required.
+- Production source authority: documented in `09_EPISODES/README_PRODUCTION_AUTHORITY.md`.
+- No episode-wide rewrite or artwork update was performed.
