@@ -49,6 +49,7 @@
 - [Character Index](04_CHARACTERS/character_index.md)
 - [Batch 09 Character Register](04_CHARACTERS/master_character_register_batch_09.md)
 - [Batch 09 Integration Architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md)
+- [Phase 19 Batch 09 Integration Audit](13_AI_CONTEXT/PHASE_19_BATCH09_MAIN_CAST_INTEGRATION_AUDIT.md)
 - [Batch 09 Character Sheet Assets](New%20character/README.md)
 - [FILM-S01 Character Sheet Assets](12_ADAPTATIONS/Adaptation%20sheet%20char/README.md)
 - [Batch 09 Character Register](04_CHARACTERS/master_character_register_batch_09.md)
