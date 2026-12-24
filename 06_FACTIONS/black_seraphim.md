@@ -28,7 +28,7 @@ His authority is political and personal, not proof that he can automatically con
 
 The Inner Choir is a six-member strategic council. Its members direct specialized networks; they do not each command the entire organization. Astaroth may overrule their operational recommendations, but doing so can damage the information and cooperation on which his campaign depends.
 
-#### Vael Teryn — First Voice
+#### Rhaldor Cairn — First Voice
 - **Office:** Chief strategist and coordinator of the Inner Choir.
 - **Function:** Converts Astaroth's broad objective into staged priorities, assigns inter-office dependencies, and evaluates strategic risk.
 - **Belief:** The existing order must be replaced, but the replacement needs enough structure to survive its first generation.
@@ -36,7 +36,7 @@ The Inner Choir is a six-member strategic council. Its members direct specialize
 - **Conflict:** He believes Astaroth's vision requires limits on the use of force. Astaroth values his planning but does not promise to accept his restraint.
 - **Blind spot:** Vael assumes that a sufficiently coherent system can prevent the Nameless Subject from becoming an uncontrollable contradiction.
 
-#### Seris Vhal — Warden of Vows
+#### Iseult Draven — Warden of Vows
 - **Office:** Overseer of Soul Covenant operations and coercive recruitment.
 - **Function:** Organizes Covenant handlers, tracks imposed obligations, and reports on resistance patterns. She does not personally validate every Stone offering.
 - **Belief:** A promise has meaning only when it survives pressure; she rationalizes forced covenants as necessary instruments for a future she considers better.
@@ -44,7 +44,7 @@ The Inner Choir is a six-member strategic council. Its members direct specialize
 - **Conflict:** She views Soul Rebellion as a defect to contain, but its existence challenges her belief that a person's will can be reduced to a contract.
 - **Limits:** She cannot erase Sovereignty, guarantee a coerced Covenant will satisfy the Stone, or make a forced offering automatically valid.
 
-#### Odran Kair — Ash Marshal
+#### Merek Durn — Ash Marshal
 - **Office:** Field operations commander.
 - **Function:** Coordinates extraction teams, protective details, route security, and the recovery of compromised assets.
 - **Belief:** A campaign survives through logistics, not declarations. He supports Astaroth's objective but resists operations whose costs exceed their strategic value.
@@ -52,7 +52,7 @@ The Inner Choir is a six-member strategic council. Its members direct specialize
 - **Conflict:** He considers the search for the missing pieces of the Ash Register a resource drain unless those pieces can change the Stone operation.
 - **Limits:** His authority ends at assigned Black Seraphim operations; he cannot command independent factions or every Astaroth-aligned intermediary.
 
-#### Elyra Sorn — Keeper of Names
+#### Meridia Vask — Keeper of Names
 - **Office:** Custodian of identity records and ritual-reference archives.
 - **Function:** Maintains separated records of true-name leads, memory references, lineage research, and the provenance of intelligence.
 - **Belief:** Names are not mere labels; they are the boundary between a person and the role an institution tries to impose on them.
@@ -60,7 +60,7 @@ The Inner Choir is a six-member strategic council. Its members direct specialize
 - **Conflict:** She serves a plan that requires True Names while understanding that careless collection can destroy the very identity the ritual claims to recognize. She argues for strict access controls, not out of compassion alone but because corrupted records can invalidate the operation.
 - **Limits:** She does not possess a complete registry of all living beings and cannot identify a true name by intuition or omniscient perception.
 
-#### Malrec Thane — Stone Theorist
+#### Edmund Kalt — Stone Theorist
 - **Office:** Chief researcher of the Eternal Soul Stone and extra-Origin phenomena.
 - **Function:** Compares ritual records, studies threshold responses, and identifies gaps between Astaroth's theory and observed evidence.
 - **Belief:** The Stone is a means of access, not a guarantee of command over what lies beyond the Seven Origins.
@@ -68,7 +68,7 @@ The Inner Choir is a six-member strategic council. Its members direct specialize
 - **Conflict:** He suspects the Nameless Subject may not obey Astaroth's intended design. He continues the research because he believes ignorance is more dangerous than a controlled attempt to understand it.
 - **Limits:** He cannot command the Stone, create extra-Origin power, or prove the Subject's final nature from incomplete records.
 
-#### Caelis Ruun — Veil Envoy
+#### Orithan Wex — Veil Envoy
 - **Office:** Diplomatic and recruitment intermediary.
 - **Function:** Builds temporary agreements, recruits specialists, and conceals the organization's involvement behind layered intermediaries.
 - **Belief:** The old order will not change through isolated force; it must be weakened by making its institutions doubt one another.
@@ -113,7 +113,7 @@ Coerced offering participants are not thereby recruits. A person forced to provi
 - access to selected artifacts and ritual sites, none of which grants automatic control over the Stone;
 - compromised or temporary contacts inside other organizations.
 
-The Black Seraphim do not own every route or broker used by Astaroth. The Shadow Guild infiltration remains partial: Veyr Salk's channel and a small Black Ledger-linked channel knowingly served the Astaroth-aligned network, while other brokers and cells were deceived or resisted.
+The Black Seraphim do not own every route or broker used by Astaroth. The Shadow Guild infiltration remains partial: Armand Solberg's channel and a small Black Ledger-linked channel knowingly served the Astaroth-aligned network, while other brokers and cells were deceived or resisted.
 
 ## 5. Relationship to the Eternal Soul Stone
 
