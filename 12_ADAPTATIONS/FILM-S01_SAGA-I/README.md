@@ -25,6 +25,10 @@ Phase 18 remains **PASS WITH CARRY-FORWARD CONTROLS**, not an unconditional Saga
 
 **Pacing source status:** The cited *Peta Pacing Adaptasi Manga ke Anime Movie* reference is not present in the repository and its full bibliographic details are unverified. The 2.6 pages/minute ratio and 90–110 minute runtime are planning assumptions only until the source is supplied.
 
+## Audit record
+
+- [FILM-S01 audit repair log](FILM-S01_AUDIT_REPAIR_LOG.md) — item-by-item implementation status for the 24 Dec audit, including open production gates.
+
 ## Active files
 - FILM-S01_BEFORE_THE_SIREN_PACKAGE.md — authoritative current story package.
 - DESIGN_SHEETS/FILM-S01_CHARACTER_AND_ENVIRONMENT_SHEETS.md — seven new mixed-origin cast designs and new location/environment prompts.
