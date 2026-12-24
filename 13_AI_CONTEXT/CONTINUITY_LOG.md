@@ -1547,3 +1547,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Batch 09 debuts: Haruto Shimizu Ch062, Shirome Akio Ch065, Daichi Moriyama Ch067. Natsuki Kisaragi remains planned for Ch074.
 - Akira's lowest provisional cohort band is not a formal Eidolon rank; physical stations remain NOT ASSESSED — CLEARANCE REQUIRED. Lucien's challenge became a non-contact Arcana pattern-reading contest; Lucien wins and Akira scores 5/9. No physical duel, power activation, or medical clearance occurs.
 - Next: Chapters 071–072, then 073–074 before moving beyond Natsuki's approved debut window. NULL TRACE must observe the established balance specification.
+
+## 2026-12-25 — Saga II Chapters 071–072
+- Chapter 071 — The Cost of Failure: 50 sequential panels. Akira accepts Lucien's 5/9 win and identifies the specific error in his boundary analysis. No NULL TRACE or NULL SIGHT activation occurs.
+- Chapter 072 — NULL TRACE: 50 sequential panels. First Stage II manifestation occurs involuntarily after Akira correctly identifies one visible relation. He briefly interrupts one narrow maintained trigger-to-effect link; an independent redundant anchor holds the harmless projection, and the source remains intact.
+- The Stage II cost is immediate: substantial Eidolon strain, fine-motor impairment/loss of precision, and temporary weakening of Akira's own reinforcement. No exact duration, diagnosis, or repeatability is claimed.
+- Akira remains seated/observer-only, provisional, unclassified, and without written medical clearance. The Ch011/024 shoulder injury and Ch053 sensory-overload record remain separate. No combat, physical training, sparring, or equipment contact.
+- Elowen suspends further active-demonstration observation pending review. Chapter 073 must handle consequences and inability to repeat safely; Chapter 074 introduces Natsuki Kisaragi without involving Akira physically.
