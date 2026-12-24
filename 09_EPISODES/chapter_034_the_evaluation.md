@@ -151,7 +151,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Visual:** Akira considers the question, choosing his words carefully.
 - **Dialogue / narration:** Akira: “Reaching across, twisting hard, and putting weight through it too quickly.”
 - **SFX:** —
-- **Image prompt:** Akira answering carefully, subtle guarded posture, deep-black eyes, canonical black jacket, neutral assessment-room background.
+- **Image prompt:** Akira answering carefully, subtle restrained posture, deep-black eyes, canonical black jacket, neutral assessment-room background.
 - **Visual execution:** He reports sensations, not a medical label. Do not specify left or right.
 
 ### PANEL 10
@@ -215,7 +215,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Visual:** Akira's expression tightens briefly as he resets his stance. He is frustrated with the slowness, not overwhelmed by pain.
 - **Dialogue / narration:** Akira: “This is taking longer than it should.”
 - **SFX:** Quiet breath.
-- **Image prompt:** Akira pausing after a controlled movement test, frustrated but composed, guarded posture, premium manhwa.
+- **Image prompt:** Akira pausing after a controlled movement test, frustrated but composed, restrained posture, premium manhwa.
 - **Visual execution:** Emotional beat is restrained. Do not show injury detail.
 
 ### PANEL 18
