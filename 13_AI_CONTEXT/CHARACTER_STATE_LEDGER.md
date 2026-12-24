@@ -365,3 +365,15 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Nao Fujita:** Marked present earlier in Chapter 082 but remains the single unaccounted person in the linked class group after the east annex seals. Location and condition unknown; no abduction or injury confirmed.
 - **Black Seraphim:** Token and job instructions support marker association only. Kanda's membership, intermediary identity, cell, command, and target remain unknown.
 - **Amaya / Veil:** No change to Amaya's undisclosed location or Veil's creator-reserved appearance controls.
+
+
+## Chapter 083–084 — East-wing lockdown / Akira Kurogane and academy cohort
+- **Akira:** Remains in the permitted general classroom, provisional and unclassified, without written medical clearance. His Chapter 072–073 fine-motor impairment, Eidolon strain, and weakened reinforcement remain unresolved. He identifies a confusing public-map label and reports it to authorized staff; he does not enter the east wing, handle equipment, or use an ability.
+- **Nao Fujita:** Remains the single unaccounted student in the linked group. Location and condition are UNKNOWN. No abduction or injury is established.
+- **E-3 occupants:** Headcount is confirmed; students remain in the marked safe area behind a sealed door. A localized ceiling-support fault near the service partition is under review; no collapse is confirmed.
+- **Elowen Calder / Yuto Takamine:** Retain authority over access restrictions, structural inspection, and route release. No student-led override or entry is permitted.
+- **Haruto Shimizu:** Corrects rumor and relays the verified distinction between student evacuation routes and staff-only access; does not infer private thoughts.
+- **Maren Whitlock:** Uses posted map markers and confirms that students remain clear of the affected ceiling section.
+- **Daichi Moriyama:** Confirms roster and accessible supply accountability; restricted response equipment remains unopened.
+- **Shirome Akio:** Separates confirmed headcount/status from assumptions about Nao's location.
+- **Open causal questions:** The ceiling-support fault, sealed-door behavior, copied-key audit, and Kanda's alleged intermediary remain unconnected absent evidence.
