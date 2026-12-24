@@ -351,3 +351,8 @@
 - [Chapter 060 — Invitation to the Academy](09_EPISODES/chapter_060_invitation_to_the_academy.md) — 58 panels; closes Saga I with provisional academy assessment pending.
 
 - [Updated Chapters 054–060 roadmap alignment](08_STORY_ARCS/chapter_roadmap_001-200.md) — stale beats corrected to match the completed scripts; no premature NULL GENESIS explanation.
+
+
+## Saga II — Arcane Academy opening
+- [Chapter 061 — Arcane Academy](09_EPISODES/chapter_061_arcane_academy.md) — 52 narrative panels. Akira enters under conditional provisional sponsorship; orientation-only access and unclassified status remain.
+- [Chapter 062 — The New Student](09_EPISODES/chapter_062_the_new_student.md) — 54 narrative panels. Darius Kade debuts as a competitive foil; no ranking test or rank is assigned.
