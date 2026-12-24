@@ -239,7 +239,7 @@
 ## 2026-12-20 — Shadow Guild leadership and operative roster canon lock
 - Added `06_FACTIONS/shadow_guild_character_dossier.md` with five current Convening Table seat-holders: Noriko Ueda (Routes), Masato Sugiyama (Contracts), Megumi Kondo (Archives), Ayaka Narita (Claims), and Emmerich Vaust (External Relations/current convener).
 - Established Masato Sugiyama, Ayaka Narita, and Megumi Kondo as the principal voices of the Ledger, Open Hand, and Black Ledger respectively; Emmerich is Ledger-aligned and Noriko is an independent Routes seat-holder.
-- Clarified that Masato, Emmerich, and Neris form a working majority for containment on the Ash Register inquiry; Neris's tactical vote does not change her Black Ledger affiliation.
+- Clarified that Masato, Emmerich, and Megumi form a working majority for containment on the Ash Register inquiry; Megumi's tactical vote does not change her Black Ledger affiliation.
 - Established Armand Solberg as a compromised broker who sold identity leads to an Astaroth-aligned intermediary, without making him the mastermind.
 - Named the two missing Open Hand operatives as Yuzuki Shinohara and Roland Grimsby. Both remain MISSING — NOT CONFIRMED DEAD; their fate and location remain open.
 - Recorded operational skills as learned specialties only; no new Eidolon path, Origin, or universal supernatural technique was created.
@@ -812,7 +812,7 @@ Batch 06 is complete as written design documentation. See `04_CHARACTERS/master_
 - Kept route verification distinct from route authorization; no character bypasses the Origin Anchor, Destination Signature, and Threshold Window requirements.
 - Preserved Amaya's agency, Lunar Accord milestone and costs, and the distinction between her authority and the Stone's Threefold Offering.
 - Preserved the Stone's bounded diagnostic/regulatory function and the Nameless Subject's unresolved response.
-- Tadashi's employer and faction status remain unknown; Neris remains a living person during the identity-reference anomaly.
+- Tadashi's employer and faction status remain unknown; Claudine Bellamy remains a living person during the identity-reference anomaly.
 - All eight entries have written prompts only. Artwork, visual QC, and publisher approval remain pending.
 
 ### Next character batch
