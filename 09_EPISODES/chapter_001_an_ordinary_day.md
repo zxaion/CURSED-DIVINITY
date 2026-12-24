@@ -647,3 +647,362 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 **Finding:** PASS. Opening domestic baseline and Akira–Amaya sibling dynamic remain focused; current Akira outfit lock is explicit; no Batch 09 cameo is needed.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
+
+
+---
+
+# 8. VISUAL EXECUTION REBUILD — PANEL LOCKS 01–10
+
+**Authority:** This section expands and, where necessary, corrects the shorter descriptions above. If an older image prompt conflicts with these execution locks or the canonical character/outfit files, follow this section and the canonical files. The story beats and dialogue remain unchanged.
+
+## Shared generation lock for Panels 01–10
+- **Style:** owner-approved premium anime-film illustration; clearly stylized anime characters, clean controlled linework, painterly detailed backgrounds, layered atmospheric depth, rich but restrained color, coherent perspective, no photorealism or 3D-render appearance.
+- **Output:** one standalone vertical-webtoon panel image per panel. Do not combine panels, create a storyboard grid, or add gutters.
+- **Lettering:** no generated text, dialogue balloons, captions, SFX glyphs, logos, watermarks, or readable signage. Exact lettering is supplied separately below.
+- **Location continuity:** the exterior is one modest contemporary Southeast Asian urban neighborhood and one ordinary mid-rise apartment building. The bedroom is compact and modest: bed centered slightly left, bedside table on the near side, window/curtains on the far wall, open bedroom door on the right side of the room. Do not invent a floor plan beyond these visible anchors.
+- **Character references:** attach the approved Akira identity sheet whenever he appears and the approved Amaya identity sheet whenever she appears. Attach the approved comic-wide style references. The reference images control identity; this text controls the panel-specific performance.
+- **No supernatural content:** no aura, symbols, magical particles, moon imagery, hidden watchers, or unexplained effects in Panels 01–10.
+
+### PANEL 01 — THE CITY WAKES
+
+**1. Story beat / purpose:** Establish a familiar city morning before introducing the Kurogane apartment. The image should feel ordinary, calm, and inhabited.
+
+**2. Scroll role / format:** Tall establishing panel, approximately 2:3. It opens the chapter and should give the reader a broad breath before the tighter apartment shots.
+
+**3. Location / time:** Exterior, generic contemporary Southeast Asian urban neighborhood, early morning shortly after sunrise. Dry weather; no rain or dramatic cloud formation.
+
+**4. POV / camera:** Objective environmental POV from an elevated building corner, approximately four to five storeys above street level. High wide shot angled down at roughly 25–30 degrees; natural perspective, no fisheye or drone-like distortion.
+
+**5. Composition / blocking:** Upper third: pale blue morning sky and modest rooflines. Middle third: apartment facades, overhead utility cables, a few roadside trees. Lower third: ordinary sidewalk, several small commuters, and one city bus entering from screen-left and traveling toward screen-right. The street should lead diagonally into depth. Keep one uncluttered pale area in the upper-left quadrant for a narration balloon added later. No single pedestrian is a focal character.
+
+**6. Character / appearance:** No featured cast member. Background pedestrians are small, generic adult silhouettes with varied ordinary clothing and no readable faces. No one looks directly at the camera.
+
+**7. Pose / action:** Bus is captured mid-roll moving left-to-right; pedestrians walk naturally in different directions. Avoid synchronized crowd poses or exaggerated gestures. Wheels remain aligned with the road.
+
+**8. Expression / performance:** Background faces are too small to read. The overall mood is routine and unhurried.
+
+**9. Environment / props:** Modest mid-rise apartment blocks, small ground-floor shops with abstract unreadable signs, sidewalks, overhead cables, ordinary parked scooters/cars if needed but not crowded. No famous landmark, shrine, fantasy architecture, luxury tower, or distinctive real-world brand.
+
+**10. Lighting / palette:** Soft pale-gold sunrise from upper-left; cool blue-grey shadows on the street; gentle warm reflections on a few windows. Medium-low contrast, clear morning air.
+
+**11. Motion / effects:** Subtle bus movement and pedestrian motion only. No motion streaks, lens flare, magical particles, or exaggerated wind.
+
+**12. Lettering / sound:** Narration, upper-left safe area: **“Another ordinary morning.”** Ambient SFX to be lettered separately near the lower street area: **“CITY AMBIENCE”** (small, unobtrusive). No character dialogue.
+
+**13. Self-contained image prompt:** “Single tall 2:3 vertical WEBTOON establishing illustration, objective high wide view from an elevated apartment-building corner looking down at a modest contemporary Southeast Asian city street just after sunrise. Pale blue sky and simple rooflines in upper third, ordinary mid-rise apartment facades and overhead utility cables in middle, sidewalks, a few roadside trees, small distant commuters and one city bus moving from screen-left to screen-right in lower third. Soft pale-gold sunlight from upper left, cool blue-grey street shadows, painterly anime-film background detail, clear architectural perspective, calm everyday atmosphere, controlled clean linework and rich but restrained color. No recognizable real city landmark, no readable shop signs, no featured character, no supernatural elements, no text, no speech balloons, no logo, no watermark.”
+
+**14. Negative constraints:** No photorealism, no 3D render, no fantasy skyline, no giant billboard, no legible text, no dramatic storm, no night lighting, no empty deserted street, no exaggerated fisheye, no duplicated bus, no malformed vehicles, no floating pedestrians.
+
+**15. Continuity handoff:** This establishes the neighborhood visual language and morning light direction. Panel 02 must move closer to the same apartment building, retaining the same sun direction and concrete/blue palette. No character or prop state changes.
+
+**16. QC acceptance:** (a) Street reads as a contemporary Southeast Asian neighborhood, not a named city. (b) Bus travels left-to-right. (c) Morning light comes from upper-left. (d) Architecture is modest and repeatable. (e) No readable signage or supernatural clue.
+
+### PANEL 02 — ONE WINDOW
+
+**1. Story beat / purpose:** Narrow the reader's attention from the city to one ordinary apartment window. Isolation is created by framing, not by supernatural visual effects.
+
+**2. Scroll role / format:** Tall narrow transition panel, approximately 1:2.5. It should visually pull the reader downward from Panel 01.
+
+**3. Location / time:** Exterior of the same apartment building established in Panel 01, early morning, moments later.
+
+**4. POV / camera:** Objective exterior POV from across the street, slightly elevated, medium-wide shot. Camera faces the facade at a mild upward angle; no extreme perspective.
+
+**5. Composition / blocking:** The apartment facade fills nearly the entire vertical frame. Guide the eye toward one closed, naturally shadowed window positioned in the upper-middle area. Neighboring windows catch the morning light. Keep facade lines vertical and parallel; no balcony or decorative feature that was not established in Panel 01.
+
+**6. Character / appearance:** No character visible. No silhouette behind the glass, no face, no watcher, no movement in the selected window.
+
+**7. Pose / action:** Curtains behind the selected window remain closed and still. Other windows remain ordinary and unremarkable.
+
+**8. Expression / performance:** NONE. The window is not sentient or ominous.
+
+**9. Environment / props:** Same modest concrete facade, simple window frames, subtle weathering, a few neighboring windows. Avoid signs, house numbers, building names, or identifiable landmarks.
+
+**10. Lighting / palette:** Same pale-gold morning sunlight from upper-left. Selected window is darker only because it sits in natural shade; neighboring facade surfaces are softly sunlit. Muted warm concrete and cool blue-grey shadows.
+
+**11. Motion / effects:** NONE. Do not add drifting particles, flicker, glow, or curtain movement.
+
+**12. Lettering / sound:** No dialogue, narration, or visible SFX. Ambient city sound continues faintly off-panel; no lettering required.
+
+**13. Self-contained image prompt:** “Single tall narrow 1:2.5 vertical WEBTOON exterior panel of the same modest contemporary apartment building established in the previous city view, seen from across the street at a slightly elevated angle. The simple concrete facade fills the frame; camera composition guides the eye to one closed apartment window in natural shade near the upper-middle, while neighboring windows catch soft pale-gold morning sunlight from upper left. Stable rectangular window geometry, understated urban architecture, restrained warm concrete and cool blue-grey palette, painterly anime-film background rendering, coherent perspective. The selected window is completely ordinary: curtains closed, no figure or silhouette, no glow, no supernatural mood effect, no text, no signage, no logo, no watermark.”
+
+**14. Negative constraints:** No watcher silhouette, no face behind glass, no glowing window, no moon symbol, no ominous red light, no balcony invention, no readable building number, no distorted facade.
+
+**15. Continuity handoff:** Panel 03 cuts inside this apartment to Akira's bedroom. The exterior window establishes the morning source of cool daylight. Do not imply that the selected window is a supernatural portal or surveillance point.
+
+**16. QC acceptance:** (a) Same building language as Panel 01. (b) One closed shaded window is the focal point. (c) Neighboring windows remain ordinary. (d) No figure or mystery clue is visible. (e) Morning light direction matches Panel 01.
+
+### PANEL 03 — ALARM IGNORED
+
+**1. Story beat / purpose:** Introduce Akira in an unguarded, sleepy state and establish his bedroom geography.
+
+**2. Scroll role / format:** Standard horizontal-feeling panel, approximately 16:10. After the tall exterior panels, this is a calm interior cut.
+
+**3. Location / time:** Interior, Akira's modest bedroom, early morning. This is the same room used through Panels 03–12.
+
+**4. POV / camera:** Objective POV from just inside the open bedroom doorway, eye-level to a standing adult, medium-wide shot with a natural 35mm-lens feel. Camera looks diagonally toward the bed; no top-down angle.
+
+**5. Composition / blocking:** Bed occupies center-left, headboard against the far wall. Akira's head rests near the headboard, feet angled toward lower-right. Bedside table sits beside the near side of the bed, with smartphone and pen on top. Window and closed curtains remain on the far wall. Leave a little negative space above the bed for later SFX lettering.
+
+**6. Character / appearance:** Akira Kurogane, exact approved face and proportions: 17-year-old youthful but not childlike, tall lean-athletic build, medium-length heavily layered messy deep-black hair with irregular fringe, deep-black eyes currently closed, refined youthful face. Sleepwear only: plain white crew-neck T-shirt. No jacket, no pants detail visible beyond blanket, no jewelry. His canonical black jacket is not worn while asleep.
+
+**7. Pose / action:** Akira lies diagonally on his back, head on pillow, left knee slightly bent beneath the blanket. His right arm rests outside the blanket along the mattress edge, palm relaxed. Capture the still instant while the phone alarm vibrates on the bedside table. Blanket covers him from waist downward; do not make him fully covered yet.
+
+**8. Expression / performance:** Fully asleep. Both eyelids closed, brows loose, jaw relaxed, lips gently closed. No smile, frown, or exaggerated sleeping expression.
+
+**9. Environment / props:** Modest bed, plain pillow, rumpled neutral blanket, simple bedside table, one smartphone, one ordinary pen, plain curtains, simple walls. No posters, gaming setup, luxury furniture, weapons, or extra clutter. Phone screen must be abstract and unreadable.
+
+**10. Lighting / palette:** Dim cool morning daylight filters through closed curtains from the window side. Soft blue-grey ambient fill with gentle neutral shadows; no warm ceiling light yet.
+
+**11. Motion / effects:** Small vibration indication on the phone only, represented visually by a subtle shift or tiny motion marks if desired. No motion blur on Akira.
+
+**12. Lettering / sound:** SFX above or beside the phone: **“BEEP. BEEP. BEEP.”** No dialogue or narration.
+
+**13. Self-contained image prompt:** “Single 16:10 horizontal-feeling WEBTOON interior panel, objective eye-level view from the open doorway into a modest slightly untidy bedroom in early morning. Akira Kurogane, matching the attached approved identity sheet exactly, lies diagonally on a simple bed with head near the headboard, left knee slightly bent beneath a rumpled neutral blanket, right arm resting outside the blanket along the mattress edge. He wears only a plain white crew-neck sleep T-shirt; his canonical black hooded jacket is not on his body. Medium-length layered messy deep-black hair is slightly flattened on one side, both deep-black eyes closed, youthful refined face peacefully asleep. A simple bedside table beside the bed holds one vibrating smartphone and one pen; plain curtains and window remain on the far wall. Cool dim morning light through curtains, restrained blue-grey palette, premium anime-film character rendering and painterly background, anatomically natural, no text.”
+
+**14. Negative constraints:** No canonical jacket on sleeping Akira; no broad white panels, blue sleeve patch, jewelry, weapon, aura, open eyes, dramatic pose, additional phones, duplicate pens, readable phone UI, luxury bedroom, text or watermark.
+
+**15. Continuity handoff:** Phone and pen begin on the bedside table. Akira's right hand is the reaching hand in Panel 04. The pen falls from the table in Panel 04 and must not reappear on the tabletop in Panel 05. The room layout and curtain position remain unchanged.
+
+**16. QC acceptance:** (a) Correct approved Akira identity. (b) Plain white sleep T-shirt only. (c) Bed/table/window positions match the room lock. (d) Phone and pen both present before the reach. (e) Cool dim morning light.
+
+### PANEL 04 — THE MISSED REACH
+
+**1. Story beat / purpose:** Deliver a small physical-comedy beat showing Akira trying to silence the alarm without fully waking.
+
+**2. Scroll role / format:** Tight detail panel, approximately 4:3. Fast visual beat following Panel 03.
+
+**3. Location / time:** Same bedroom, same bedside table, seconds after Panel 03.
+
+**4. POV / camera:** Object-level camera at bedside-table height, close-up looking diagonally across the tabletop toward the bed. This is not Akira's literal POV; it is an objective insert.
+
+**5. Composition / blocking:** Tabletop fills foreground. Smartphone is at upper-right, screen facing up. Akira's right hand enters from lower-left, reaching toward the phone. Pen lies near the outer table edge, between his hand and the phone. Keep the fingertips visibly short of the phone; the hand brushes the pen instead. No face in frame.
+
+**6. Character / appearance:** Only Akira's right forearm and hand are visible, emerging from the plain white sleep T-shirt sleeve. Do not show the black jacket sleeve; he has not dressed yet. Skin tone and hand proportions must match his approved identity reference.
+
+**7. Pose / action:** Right arm extends lazily from off-frame; wrist slightly bent but not twisted. Palm faces down, fingers loosely spread, thumb visible on the near side. Index and middle fingertips brush the pen, tipping it off the table. Capture the single instant before the pen falls completely. The smartphone remains just beyond his reach.
+
+**8. Expression / performance:** Face is off-frame. Sleepiness is conveyed through the loose, imprecise reach, not a visible facial expression.
+
+**9. Environment / props:** Same bedside table, same phone, same pen from Panel 03. Table edge and floor direction should make the pen's fall path obvious. No extra objects.
+
+**10. Lighting / palette:** Same cool window light and soft bedside shadow. Slight glass reflection on phone; no bright UI glow.
+
+**11. Motion / effects:** Pen tilts over the table edge with a small directional motion cue. Hand remains the sharp focal point. No exaggerated impact burst.
+
+**12. Lettering / sound:** Akira, off-panel: **“...Three more minutes.”** SFX near the falling pen: **“TIK—CLATTER.”** Balloon order: dialogue first, small SFX second.
+
+**13. Self-contained image prompt:** “Single 4:3 close-up WEBTOON panel from an objective camera at bedside-table height, looking diagonally across the same modest bedroom bedside table. Akira Kurogane's right forearm enters from lower-left wearing a plain white sleep T-shirt sleeve, not his black jacket. His right hand reaches lazily palm-down toward a smartphone at upper-right but misses it by a small visible gap; the fingertips brush one pen near the table edge, tipping it outward just before it falls. Show a complete anatomically correct right hand with five distinct fingers and a visible naturally placed thumb, relaxed wrist alignment. Phone screen is abstract and unreadable. Cool soft morning window light, quiet dry comedy, painterly premium anime style, no text.”
+
+**14. Negative constraints:** No black jacket sleeve, no extra fingers, no fused fingers, no left hand, no hand touching the phone, no pen already on floor, no second pen, no face, no sparks, no readable screen, no text.
+
+**15. Continuity handoff:** Pen leaves the tabletop and falls out of frame. In Panel 05 it is no longer on the table. Phone remains in its original position. Akira's right hand is now close enough to silence the phone.
+
+**16. QC acceptance:** (a) Right hand only. (b) White sleep-shirt sleeve visible. (c) Fingers miss the phone. (d) Pen is visibly tipping off the edge. (e) Phone and table orientation match Panel 03.
+
+### PANEL 05 — ALARM SILENCED
+
+**1. Story beat / purpose:** Complete the alarm gag with a precise, small action.
+
+**2. Scroll role / format:** Small square insert, approximately 1:1. A quick close-up with minimal background.
+
+**3. Location / time:** Same bedside table, immediately after Panel 04.
+
+**4. POV / camera:** Slight top-down objective close-up, approximately 25 degrees above tabletop level.
+
+**5. Composition / blocking:** Smartphone centered, angled slightly so its upper edge points toward the far side of frame. Akira's right hand enters from lower-left. Index fingertip contacts the phone's generic alarm-dismiss area; middle finger hovers nearby. Crop out most of the forearm but retain enough sleeve to show the plain white sleep T-shirt. Keep the phone as the dominant object.
+
+**6. Character / appearance:** Only Akira's right hand and a small portion of right forearm are visible. White sleep-shirt cuff, no jacket sleeve, no accessory.
+
+**7. Pose / action:** Right index finger presses once. Thumb rests naturally near the phone's lower edge; remaining fingers curve loosely without clipping through the device. This is the moment of contact, not a swipe.
+
+**8. Expression / performance:** Face is not visible. The action is efficient but sleepy.
+
+**9. Environment / props:** Same bedside table and same smartphone. Pen is absent from tabletop because it fell in Panel 04. Phone UI is abstract shapes only; no digits, words, app icons, or legible time.
+
+**10. Lighting / palette:** Cool morning fill, subtle pale reflection on glass, restrained contrast.
+
+**11. Motion / effects:** None beyond the single press. No glowing UI, no spark, no exaggerated vibration.
+
+**12. Lettering / sound:** SFX: **“BEEP—click.”** Place small near the phone edge; no dialogue.
+
+**13. Self-contained image prompt:** “Single square 1:1 premium anime-style WEBTOON insert, slight top-down close-up of the same smartphone centered on the same modest wooden bedside table. Akira Kurogane's right hand enters from lower-left in a plain white sleep-T-shirt sleeve; his right index fingertip presses the generic alarm-dismiss area once, thumb resting naturally near the phone edge and other fingers gently curved. Keep full visible digits anatomically correct. Phone screen contains only abstract unreadable interface shapes, no numbers or words. The pen is absent from the tabletop. Cool soft morning light and subtle glass reflection, clean composition, no text.”
+
+**14. Negative constraints:** No black jacket sleeve, no pen on table, no readable phone UI, no extra fingers, no left hand, no swipe gesture, no bright glow, no logo, no text or watermark.
+
+**15. Continuity handoff:** Alarm stops. Phone remains on the table. Pen remains off the table. The next action is Akira retreating under the blanket.
+
+**16. QC acceptance:** (a) Right index finger makes one clear press. (b) White sleep-shirt sleeve. (c) Pen absent. (d) Phone remains in same orientation. (e) No readable UI.
+
+### PANEL 06 — BLANKET STRATEGY
+
+**1. Story beat / purpose:** Show Akira choosing to retreat into sleep instead of getting up; understated physical comedy.
+
+**2. Scroll role / format:** Standard medium panel, approximately 5:4. A pause after the tight phone insert.
+
+**3. Location / time:** Same bedroom, moments after Panel 05.
+
+**4. POV / camera:** Objective view from the foot of the bed, camera slightly above mattress height, looking toward the headboard. Medium shot; avoid overhead bird's-eye view.
+
+**5. Composition / blocking:** Bed fills most of frame. Akira is centered beneath the blanket, which forms a low mound from shoulders to feet. Only the top of his messy black hair and a small part of pillow remain visible. Bedside table stays in the same side position in the background; do not show the pen back on it.
+
+**6. Character / appearance:** Akira's identity is indicated by the approved deep-black layered hair. He remains in the plain white sleep T-shirt under the blanket. No black jacket yet.
+
+**7. Pose / action:** Akira has pulled the blanket up over his head. If the hand is visible, it is his left hand gripping the near blanket edge at mattress level; show five distinct fingers and natural thumb placement. Do not show both hands emerging. His body remains lying down.
+
+**8. Expression / performance:** Face fully hidden. Humor comes from the decisive blanket retreat. No visible smile or exaggerated cartoon expression.
+
+**9. Environment / props:** Same bed, pillow, blanket, bedside table, phone, window and curtains. Keep furniture positions stable. The phone is now silent.
+
+**10. Lighting / palette:** Cool morning light remains soft and low; no new light source.
+
+**11. Motion / effects:** Blanket has just settled, with one small fabric fold suggesting movement. No motion blur or comic impact marks.
+
+**12. Lettering / sound:** SFX: **“FWUMP.”** No dialogue.
+
+**13. Self-contained image prompt:** “Single 5:4 medium WEBTOON bedroom panel from the foot of the same modest bed, camera just above mattress height. Akira Kurogane has retreated almost completely beneath the same rumpled neutral blanket, forming a low mound near the center; only the top of his recognizable messy deep-black layered hair and a small pillow section remain visible. He is still wearing the plain white sleep T-shirt and has not put on his canonical black jacket. If a hand appears, show only his left hand gripping the near blanket edge at mattress level with five natural fingers. Same bedside table and quiet bedroom layout, cool soft morning daylight, dry understated humor, premium painterly anime style, no text.”
+
+**14. Negative constraints:** No face visible, no black jacket, no duplicate hand, no extra limbs, no new furniture, no pen restored to tabletop, no exaggerated chibi mound, no text.
+
+**15. Continuity handoff:** Akira remains under the blanket. Amaya appears at the open bedroom doorway in Panel 07. Keep bed and doorway positions stable.
+
+**16. QC acceptance:** (a) Blanket covers almost all of Akira. (b) Only hair and optional left hand visible. (c) Same bed/table/window geography. (d) No black jacket. (e) Cool morning light.
+
+### PANEL 07 — AMAYA AT THE DOORWAY
+
+**1. Story beat / purpose:** Introduce Amaya's composed authority and affectionate familiarity with Akira.
+
+**2. Scroll role / format:** Standard vertical panel, approximately 3:4. The doorway creates a clean visual frame around her.
+
+**3. Location / time:** Same bedroom, open doorway at the right side of the room, early morning.
+
+**4. POV / camera:** Objective POV from inside the bedroom at slightly low eye level, facing the doorway. The camera remains on the bedroom side of the established axis.
+
+**5. Composition / blocking:** Amaya stands on the right third inside the open doorway. Blanket-covered bed occupies lower-left foreground. Short modest hallway visible behind Amaya; it must not look like a long hotel corridor. Keep her full head and upper body within safe crop, including hair ends and earrings where possible.
+
+**6. Character / appearance:** Amaya Kurogane, exact approved identity reference: mature-young elegant facial design, long voluminous layered silver-lavender hair with soft face-framing strands, luminous violet eyes, dark-violet star-shaped dangling earrings with small metallic details. Outfit: fitted black high-neck top, cool lavender-purple knitted cardigan with front buttons and ribbed cuffs, dark charcoal pleated skirt, black tights, understated black shoes. No alternate coat or black high-collar costume.
+
+**7. Pose / action:** She stands balanced in the doorway, shoulders relaxed. Arms loosely folded at mid-torso; right hand rests over left forearm, fingers relaxed and visible if crop permits. Head tilts only slightly toward the bed. No pointing or hands-on-hips pose.
+
+**8. Expression / performance:** Patient and mildly amused. Brows relaxed with a slight lift; violet eyes look down toward the blanket mound; lips neutral with a tiny restrained smile. She is firm but not angry.
+
+**9. Environment / props:** Same open bedroom door and short hallway. Door frame is plain; no decorative carvings or luxury finishes. Bed remains lower-left.
+
+**10. Lighting / palette:** Warm hallway light behind Amaya creates a soft rim on silver-lavender hair. Bedroom foreground stays cool blue-grey. Avoid blown highlights on hair.
+
+**11. Motion / effects:** None. Hair rests naturally; no wind.
+
+**12. Lettering / sound:** Amaya dialogue: **“Akira. You have three minutes.”** Place balloon in upper-left or upper-center negative space, tail clearly to Amaya. No SFX.
+
+**13. Self-contained image prompt:** “Single 3:4 vertical WEBTOON panel from inside a modest bedroom looking toward its open doorway at slightly low eye level. Amaya Kurogane stands on the right third, matching attached approved identity sheet: long voluminous layered silver-lavender hair, luminous violet eyes, dark-violet star-shaped dangling earrings. She wears her canonical everyday outfit: fitted black high-neck top, cool lavender knitted cardigan with buttons and ribbed cuffs, dark charcoal pleated skirt, black tights, simple black shoes. Her shoulders are relaxed, arms loosely folded at mid-torso, right hand resting over left forearm, head tilted only slightly toward the bed. She looks at the blanket-covered bed in lower-left with patient firm eyes, gently raised brows, and a tiny restrained smile. Short simple hallway behind her, warm hallway rim light on hair, cool bedroom shadows, premium anime-film character rendering and painterly environment, no text.”
+
+**14. Negative constraints:** No alternate costume, no missing star earrings, no changed hair color/length, no exaggerated smile, no angry scolding, no long corridor, no extra jewelry, no aura, no text or watermark.
+
+**15. Continuity handoff:** Amaya remains at the doorway. Her gaze is directed toward Akira in bed. Panel 08 cuts to Akira's response from the same bedroom axis; Amaya is off-camera.
+
+**16. QC acceptance:** (a) Correct Amaya face/hair/eyes/earrings. (b) Correct cardigan outfit. (c) Amaya screen-right, bed lower-left. (d) Relaxed folded-arm pose. (e) Warm hallway rim / cool bedroom contrast.
+
+### PANEL 08 — ONE EYE OPEN
+
+**1. Story beat / purpose:** Give Akira his first spoken response and establish his dry, understated humor.
+
+**2. Scroll role / format:** Tight face close-up, approximately 5:4. A quick reaction shot after Amaya's doorway framing.
+
+**3. Location / time:** Same bedroom, same bed, continuous moment.
+
+**4. POV / camera:** Objective close-up from slightly above pillow level, three-quarter front angle toward Akira. Camera remains on the same side of the bedroom axis; do not reverse the room.
+
+**5. Composition / blocking:** Akira's face fills the center. Pillow occupies lower frame; blanket edge frames one cheek. One eye is visible and half-open; the other eye is obscured naturally by messy fringe and blanket edge, not erased. Leave small negative space near upper-right for dialogue balloon.
+
+**6. Character / appearance:** Akira's approved youthful face, medium-length layered messy deep-black hair with irregular fringe, deep-black eye with subtle iris reflection. He is still in plain white sleep T-shirt, though clothing is mostly outside crop. No black jacket.
+
+**7. Pose / action:** Head barely lifts from pillow, chin remains low. Neck and shoulders remain under blanket. No sitting up yet.
+
+**8. Expression / performance:** Sleepy deadpan. Visible upper eyelid heavy; brow nearly flat; mouth relaxed and slightly parted only enough to speak. No grin, scowl, or exaggerated eye size.
+
+**9. Environment / props:** Same pillow, blanket and bed. Background soft and indistinct; no new objects.
+
+**10. Lighting / palette:** Soft cool morning light falls across the visible cheek and eye. Gentle neutral shadows; preserve eye readability.
+
+**11. Motion / effects:** None. Still reaction frame.
+
+**12. Lettering / sound:** Akira dialogue: **“Until what?”** Balloon tail to Akira; no SFX.
+
+**13. Self-contained image prompt:** “Single 5:4 tight anime-film WEBTOON close-up of Akira Kurogane still lying on the same pillow, viewed from slightly above pillow height at a three-quarter front angle. Match the attached approved Akira identity sheet: youthful refined face, medium-length layered messy deep-black fringe, deep-black eyes with subtle iris detail. His head has barely lifted; chin stays low and shoulders remain under the blanket. Only one eye is half-open and heavy with sleep while the other is naturally obscured by fringe and blanket edge. Relaxed brows, nearly straight mouth, dry deadpan expression. Plain white sleep T-shirt only, no jacket. Cool soft morning light across one cheek, neutral bedroom blur, no text.”
+
+**14. Negative constraints:** No black jacket, no fully awake expression, no glowing eyes, no missing iris detail, no oversized anime reaction, no face identity drift, no supernatural effect, no text.
+
+**15. Continuity handoff:** Akira is still lying down. Amaya begins opening the bedroom curtains in Panel 09. His gaze remains directed toward her off-camera position.
+
+**16. QC acceptance:** (a) Correct Akira face and hair. (b) Only one half-open eye visible. (c) Still lying down. (d) Plain sleep shirt, no jacket. (e) Cool morning light.
+
+### PANEL 09 — THE CURTAIN CORD
+
+**1. Story beat / purpose:** Amaya turns the wake-up ultimatum into action; the curtain cord is introduced as a simple physical prop.
+
+**2. Scroll role / format:** Narrow vertical detail panel, approximately 1:3. A quick action insert before the larger sunlight reveal.
+
+**3. Location / time:** Same bedroom beside the same window and curtains, immediately after Panel 08.
+
+**4. POV / camera:** Objective side view from the hallway/bedroom threshold, camera at Amaya's upper-torso height. Keep enough of her profile and shoulder visible to avoid a floating-hand composition.
+
+**5. Composition / blocking:** Amaya's upper torso and left arm occupy the near side of frame; curtain cord hangs beside the window. Her left hand is the focal point near upper-middle. Silver-lavender hair and lavender cardigan sleeve remain visible as identity anchors. Window frame and curtain edge establish exact location.
+
+**6. Character / appearance:** Amaya's approved silver-lavender hair, violet eye in partial profile, dark-violet star earring if angle permits. Canonical black high-neck top and lavender knitted cardigan sleeve visible. Do not alter outfit.
+
+**7. Pose / action:** She turns torso slightly toward the window, extends left arm upward, and closes left fingers naturally around the curtain cord. Elbow stays softly bent; wrist aligned with forearm. Right arm remains relaxed and outside the crop. This is the instant before she pulls.
+
+**8. Expression / performance:** Calm and matter-of-fact. Her visible eye focuses on the cord; mouth neutral. No mischievous grin.
+
+**9. Environment / props:** Same bedroom window, curtain fabric and simple cord. Cord is attached to the window-side mechanism; do not add modern motorized controls or ornate tiebacks.
+
+**10. Lighting / palette:** Cool morning daylight glows softly through the closed curtain. Amaya's cardigan receives a mild warm edge from hallway spill.
+
+**11. Motion / effects:** No pull movement yet. Curtain remains mostly closed and still.
+
+**12. Lettering / sound:** Amaya dialogue: **“Until I open these.”** Balloon tail to Amaya; no SFX.
+
+**13. Self-contained image prompt:** “Single narrow 1:3 vertical anime-style WEBTOON detail panel from a side view at upper-torso height beside the same modest bedroom window. Show Amaya Kurogane from upper torso to partial profile so the hand is visibly connected to her body. Her long silver-lavender hair, one violet eye and lavender knitted cardigan sleeve identify her. She extends her left arm upward and gently closes her left hand around the simple curtain cord, elbow softly bent and wrist naturally aligned. The curtain remains closed; she has not pulled it yet. Her expression is composed and matter-of-fact, eye focused on the cord. Cool morning daylight softly diffuses through fabric, understated bedroom geometry, premium painterly anime style, no text.”
+
+**14. Negative constraints:** No disembodied hand, no right-hand swap, no pulled-open curtain yet, no extra fingers, no altered cardigan, no motorized blind, no magical light, no text or watermark.
+
+**15. Continuity handoff:** Amaya's left hand holds the cord. Panel 10 continues with her pulling the curtains open; maintain the same hand and window position.
+
+**16. QC acceptance:** (a) Left hand on cord. (b) Hand visibly attached to Amaya's arm. (c) Curtain still closed. (d) Correct cardigan/hair identity. (e) Same window as Panel 03.
+
+### PANEL 10 — MORNING FLOODS THE ROOM
+
+**1. Story beat / purpose:** A bright visual payoff to Amaya's line; sunlight defeats Akira's attempt to remain asleep.
+
+**2. Scroll role / format:** Tall dramatic interior panel, approximately 2:3. Use a larger panel to contrast with Panel 09's narrow detail.
+
+**3. Location / time:** Same bedroom, continuous moment after Panel 09, early morning.
+
+**4. POV / camera:** Objective medium-wide view from inside the bedroom near the bed's side, camera aimed diagonally toward the window. Slightly below Amaya's shoulder height; no overhead angle.
+
+**5. Composition / blocking:** Window and Amaya occupy left half. Bed and Akira's blanket-covered form occupy lower-right foreground. The open curtains create a clear diagonal sunlight path from upper-left window toward the bed. Preserve the same bed/window relationship from Panels 03–09. Keep Amaya's full head and both hands visible if crop permits.
+
+**6. Character / appearance:** Amaya matches approved identity sheet and canonical everyday outfit: silver-lavender hair, violet eyes, star earrings, black high-neck top, lavender cardigan, charcoal pleated skirt, black tights, simple black shoes. Akira remains under blanket in the lower-right; only hair/blanket silhouette visible, still in sleepwear beneath.
+
+**7. Pose / action:** Amaya stands at the window. Left hand pulls the left curtain panel outward; right hand holds the opposite curtain edge to keep it open. Arms are naturally extended without strain; shoulders level. Akira remains lying in bed, not yet sitting up.
+
+**8. Expression / performance:** Amaya's expression is composed and faintly satisfied, not triumphant. Her gaze is toward the curtain/window rather than directly at Akira. Akira's face remains hidden.
+
+**9. Environment / props:** Same window frame, curtains, bed, pillow, blanket, bedside table. Do not add plants, ornaments, extra windows, or new furniture.
+
+**10. Lighting / palette:** Strong but natural warm morning sunlight enters from the window, forming one broad diagonal shaft across the room. Dust motes are ordinary airborne particles, subtle and sparse. Room gains warm cream/gold highlights; corners retain cool blue-grey shadows. No magical rays.
+
+**11. Motion / effects:** Curtain fabric moves outward from the pull. Dust motes float naturally in the sunbeam. No motion blur on faces, no supernatural particles.
+
+**12. Lettering / sound:** SFX near the curtain edge: **“SHHK.”** No dialogue. Balloon-safe space may remain upper-right but no lettering is required.
+
+**13. Self-contained image prompt:** “Single tall 2:3 premium anime-film WEBTOON interior panel in the same modest bedroom, medium-wide objective camera near the bed's side aimed diagonally toward the window. Amaya Kurogane stands at the window on the left half, matching the approved identity sheet and wearing her canonical lavender knitted cardigan over a black high-neck top with charcoal pleated skirt, black tights and simple black shoes. Her left hand pulls one curtain panel outward while her right hand holds the opposite edge; both hands are anatomically natural, shoulders level. Long silver-lavender hair and violet star earrings catch warm morning rim light. The same bed sits in lower-right foreground with Akira still hidden beneath the rumpled blanket, only a small area of messy black hair visible. A broad natural diagonal shaft of warm sunlight enters from upper-left window toward the bed; a few subtle ordinary dust motes are visible. Painterly anime background, clean linework, stable room geometry, warm gold highlights and cool blue-grey corners, no magical effects, no text.”
+
+**14. Negative constraints:** No sunlight aura, no moonlight, no magical particles, no altered bedroom layout, no extra windows, no new furniture, no Akira sitting up, no missing curtain hand, no extra fingers, no changed Amaya outfit, no text or watermark.
+
+**15. Continuity handoff:** Curtains are now open and remain open for subsequent bedroom panels. Morning light is brighter and warmer from the window direction. Akira remains in bed and will react to the sunlight in Panel 11.
+
+**16. QC acceptance:** (a) Amaya uses left hand on one curtain and right hand on the other. (b) Same window and bed geography. (c) Akira remains under blanket. (d) Natural sunlight, not magic. (e) Warm light direction matches the established window.
+
+---
+
+**Rebuild progress:** Chapter 001 — Panels 01–10 have expanded execution locks. Panels 11–50 remain in the existing detailed draft and are queued for the same full-field rebuild. This is a staged visual-production rewrite, not a claim that all 50 panels are complete.
