@@ -286,3 +286,13 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Maren Whitlock:** Remains peer support/navigation/observation specialist; no shift into Daichi's logistics niche.
 - **Lucien Valcrest:** Remains Arcana prodigy and technical rival; any duel invitation must respect Akira's medical restriction.
 - **Veil / Amaya:** Veil remains absent under creator controls. Amaya's independent thread remains separate and undisclosed.
+
+## Saga II state update — through Chapter 070
+- **Akira Kurogane:** Lowest current provisional cohort band, based only on completed written/observation components; this is not a formal Eidolon rank. Physical stations remain NOT ASSESSED — CLEARANCE REQUIRED. He loses the non-contact Arcana pattern-reading contest to Lucien (5/9); no physical duel, power activation, or clearance. Shoulder injury and Chapter 053 sensory-overload record remain separate.
+- **Lucien Valcrest:** Wins the non-contact pattern-reading contest through practiced Arcana formula control and timing. Retains pride and technical superiority without becoming a bully or automatic mentor.
+- **Shirome Akio:** Strategist/intellectual rival; structured models are bounded by missing inputs. Not precognitive or administrative authority.
+- **Haruna Kisaragi:** Six-path theory lecturer; preserves taxonomy boundaries and accepts evidence-based uncertainty.
+- **Daichi Moriyama:** Logistics/survival-support student; practical supply and equipment role distinct from Maren's navigation/observation.
+- **Natsuki Kisaragi:** Not yet debuted; planned Chapter 074 independent close-range specialist with learned Counterstep technique. No relation to Haruna is assumed.
+- **Hiroki, Haruto, Maren:** Their respective ranking rivalry, social-dynamics reading, and navigation/observation roles remain intact.
+- **Veil / Amaya:** Veil remains absent under creator controls. Amaya's independent thread remains separate and undisclosed.
