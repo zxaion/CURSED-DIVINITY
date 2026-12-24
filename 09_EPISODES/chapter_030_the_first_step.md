@@ -135,7 +135,7 @@ Keep Akira's bag closed and beside him unless a panel explicitly stages it. Main
 ### PANEL 09
 - **Camera:** Medium Soren.
 - **Visual:** Soren nods once.
-- **Dialogue / narration:** Soren: “Correct. The visible extracts don't expose the underlying chain.”
+- **Dialogue / narration:** Soren: “Exactly. The designation survives in both copies; the authentication trail remains sealed.”
 - **SFX:** —
 - **Image prompt:** Soren acknowledging limits in the registry booth.
 - **Visual execution:** Avoid suggesting concealed knowledge beyond what he says.
