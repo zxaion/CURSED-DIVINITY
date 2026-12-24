@@ -1227,3 +1227,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop Chapter 070 — A Prodigy's Pride (45–70 panels). Preserve Lucien's technical excellence and pride without making him a caricature; Akira must not fight or be injured to prove a point. Any result must be achieved through a permitted non-physical/academic format or the challenge remains pending.
 - [ ] After Chapters 069–070 are drafted, complete Phase 20 audit report for Chapters 061–070 and append chapter-specific notes to 065–070.
 - [ ] Keep Natsuki Kisaragi's debut at Chapter 074; Counterstep remains a learned technique and does not clear Akira for sparring.
+
+## Phase 20 — Saga II Chapters 061–070 completed (2026-12-25)
+- [x] Re-audit Chapters 061–064; verify their chapter-specific PASS notes and panel counts.
+- [x] Develop and audit Chapters 065–070; append chapter-specific audit notes to each script.
+- [x] Verify sequential panel counts: 52, 54, 50, 56, 50, 50, 50, 50, 50, 50; all within 45–70.
+- [x] Create `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_061-070.md`.
+- [x] Integrate Haruto Shimizu (062), Shirome Akio (065), and Daichi Moriyama (067) without replacing existing cast functions.
+- [x] Preserve Akira's unassessed physical stations and lack of medical clearance; resolve Lucien's challenge as a non-contact contest only.
+- [ ] Continue Phase 20 with Chapters 071–080. First develop Chapters 071–072 in sequence; preserve the emotional/academic consequence of Akira's loss and apply the approved NULL TRACE stage limits, costs, failure conditions and counterplay.
+- [ ] Develop Chapters 073–074 before passing the Natsuki Kisaragi debut window. Natsuki's Counterstep remains a learned timing/footwork method, not a supernatural guarantee or medical-clearance shortcut.
+- [ ] Keep Akira's physical participation restricted until explicit written medical clearance. Do not turn a theory exercise into physical training.
