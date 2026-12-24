@@ -429,3 +429,8 @@
 - See [Batch 09 integration architecture](08_STORY_ARCS/batch_09_main_cast_integration_001-700.md) and [Phase 19 audit](13_AI_CONTEXT/PHASE_19_BATCH09_MAIN_CAST_INTEGRATION_AUDIT.md).
 - Ten main-story PNG sheets and seven FILM-S01 PNG sheets are indexed separately.
 - Haruto Shimizu has been added to Chapter 062; other nine new debuts are scheduled but not yet scripted.
+
+
+## Phase 20 — Chapter-by-chapter audit progress
+- Chapters 001–010: individually audited and recorded in each script; all PASS, 50 sequential panels each, no narrative rewrite justified.
+- Next in order: Chapters 011–020. See `13_AI_CONTEXT/CURRENT_STATE.md`, `NEXT_TASKS.md` and `CONTINUITY_LOG.md` for audit progress.
