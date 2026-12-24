@@ -1358,7 +1358,7 @@ Last updated: 2026-12-23
 - Publisher clarified that saga-linked films must be original companion stories that deepen and expand the main narrative, not retell or compress the associated saga.
 - Retired the earlier FILM-S01 concept that retold Saga I's Kurogane/Amaya plot.
 - Replaced it with FILM-S01 — SEVEN SAGA: BEFORE THE SIREN, a standalone local incident set approximately five years before Chapter 001 in the new fictional port city of Shiomori.
-- New cast: Mizutani Sota, Kijima Yui, Enomoto Gaku, Tachibana Misato, Kawase Shinya, Ogawa Ryoji, and Ishida Kazuya. They remain film-only draft identities and are not added to the main-series character index.
+- The initial all-Japanese-style name set was later superseded by the mixed-origin cast names recorded in the 2026-12-24 FILM-S01 name and pacing revision below. The seven character roles remain film-only draft identities and are not added to the main-series character index.
 - Target manga length: 260 pages; hard maximum 700. Panel layouts are flexible per page. The webtoon format remains undecided.
 - Created a separate film character/environment design prompt file. No image sheets or publisher approval are implied by prompt completion.
 
