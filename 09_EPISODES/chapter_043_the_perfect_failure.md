@@ -25,7 +25,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 - Lucien acknowledges that the external reference was not verified and records his own omission. He remains proud and perfectionistic, not instantly transformed.
 - Amaya's parallel scene is deliberately non-identifying: no location, window, landscape, architecture, insignia, staff faces, faction name, destination, recipient or packet contents.
 - Amaya refuses to confirm a duplicated seal reference, asks for reconciliation and causes the transfer instruction to be placed on HOLD. The transfer copy is retained for review; no theft, escape or rescue occurs.
-- The administrative hold is the first verifiable, non-location-specific consequence of Amaya's independent decision. It does not establish packet contents or destination.
+- The administrative hold is the first explicit transfer-level HOLD consequence of Amaya's independent decision. It does not establish packet contents or destination.
 - The temporary withdrawal of Amaya's supervised access to the folio is the direct cost of her choice. Do not depict physical punishment or graphic harm.
 - Soren's escort scope and restricted-registry access suspension remain unchanged; Chapter 038's orientation slot still needs rescheduling.
 - Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. This new Amaya-side hold is not a result from any Akira-side request.
