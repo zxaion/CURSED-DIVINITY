@@ -157,3 +157,13 @@
 - **Junior records clerk:** Uses authorized metadata and access logs only. Records a cross-reference to an older sealed case and a missing archive sleeve as discrepancies; does not open or copy sealed content.
 - **Hunter/investigator:** Receives a formal escalation notice only. Does not receive the restricted report and does not confirm that Amaya is named.
 - **Evidence / institutional state:** Access log shows restricted file access before formal system entry of the Kurogane residence incident. The cause, user identity, and any preliminary intake explanation remain unknown. The absent archive document's contents and remover remain unknown.
+
+
+## Chapter 058–059 state update — 2026-12-24
+- **Akira Kurogane:** Receives one verified lead about a compromised courier route to the east archive district, not Amaya's location. Does not treat the Black Seraphim marker as proof of her abduction or as identification of a specific operative. In Chapter 059, distinguishes a resemblance between his Chapter 053 memory sketch and the recovered symbol from proof; requests preservation of the original evidence and keeps his sketch separate.
+- **Seraphine Noctis:** Keeps E-13 casing trace separate from the Black Seraphim token and courier route slip. In Chapter 059, confirms only that the symbol does not directly match the six current Eidolon path marks; preserves the original scan and labels the four interpretations unconfirmed.
+- **Miko:** Recognizes a limited structural resemblance in the symbol but cannot identify the source, translate it, or supply its full context.
+- **Hunter/investigator:** Receives the courier's first-hand statement and verified route lead; does not expose courier identity to Akira or grant field permission.
+- **Records auditor / senior officer:** Maintains exhibit custody and treats the marker as faction association only, not personal identity or rank.
+- **Unnamed Black Seraphim intermediary:** Receives an observation assignment concerning the ancient record fragment and is instructed to preserve distance and avoid direct confrontation. Identity and rank remain unknown.
+- **Amaya Kurogane:** No new confirmed location or captivity information is established. Her case remains distinct from the records-route lead.
