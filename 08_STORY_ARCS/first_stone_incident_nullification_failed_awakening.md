@@ -22,7 +22,7 @@ The incident proves that the Stone has real extra-Origin operating capacity. It 
 1. Can an artifact suspend a condition without overpowering or replacing the Origin that sustains the wider system?
 2. Does a forced Soul Covenant make a person a reliable ritual component?
 3. Can Amaya influence the threshold without becoming its owner or controller?
-4. What does Malrec do when the evidence contradicts the theory he was ordered to support?
+4. What does Edmund do when the evidence contradicts the theory he was ordered to support?
 
 ## 3. Participants and independent objectives
 
@@ -30,13 +30,13 @@ The incident proves that the Stone has real extra-Origin operating capacity. It 
 He wants a controlled demonstration before committing more resources to the full awakening. He accepts a limited failure if it reveals a repeatable weakness, but he underestimates how much information the participants can learn from the same event.
 
 ### Edmund Kalt — the Stone Theorist
-Malrec wants an observable result that can distinguish the Stone's own operation from the Nameless Subject's possible influence. He is not a neutral researcher: he serves Astaroth, but his professional integrity makes him record evidence that undermines Astaroth's preferred conclusion.
+Edmund wants an observable result that can distinguish the Stone's own operation from the Nameless Subject's possible influence. He is not a neutral researcher: he serves Astaroth, but his professional integrity makes him record evidence that undermines Astaroth's preferred conclusion.
 
 ### Iseult Draven — Warden of Vows
-Seris wants to prove that a correctly structured forced Covenant can hold through ritual pressure. She regards the Bound Witness's resistance as a problem to contain, not as evidence that the person remains an independent agent.
+Iseult wants to prove that a correctly structured forced Covenant can hold through ritual pressure. She regards the Bound Witness's resistance as a problem to contain, not as evidence that the person remains an independent agent.
 
 ### Meridia Vask — Keeper of Names
-Elyra is responsible for verifying the True Name component and preserving its provenance. She refuses to let Malrec substitute an alias, copied record, or convenient identity guess. Her strictness protects ritual integrity while also making her complicit in an operation that violates the participant's agency.
+Meridia is responsible for verifying the True Name component and preserving its provenance. She refuses to let Edmund substitute an alias, copied record, or convenient identity guess. Her strictness protects ritual integrity while also making her complicit in an operation that violates the participant's agency.
 
 ### Amaya Kurogane — The Lunar Anchor
 Amaya wants to understand the Stone's actual threshold behavior and prevent Astaroth from using her Lunar Authority as a permanent stabilizer. She studies the interval between component registration and threshold opening, looking for a point where she can change the conditions without pretending she can command the Subject.
@@ -46,11 +46,11 @@ The Bound Witness is a former courier taken through an Astaroth-aligned route. T
 
 The Bound Witness is a role designation, not their True Name. Their identity and eventual fate remain protected story questions.
 
-## 4. Movement I — The proof Malrec can measure
+## 4. Movement I — The proof Edmund can measure
 
 A concealed chamber contains an old threshold ward. It is not an Origin itself; it is a constructed supernatural boundary with one clearly defined trigger condition: it recognizes and rejects unauthorized passage.
 
-Malrec proposes a limited ordinary activation. He offers one personally meaningful memory: the remembered sound of the first mentor who taught him to distinguish a genuine Stone response from a ritual imitation. The Stone accepts the offering for this single test. Malrec can no longer consciously retrieve that memory after the transaction. Whether it is stored, recoverable, or permanently lost remains unknown.
+Edmund proposes a limited ordinary activation. He offers one personally meaningful memory: the remembered sound of the first mentor who taught him to distinguish a genuine Stone response from a ritual imitation. The Stone accepts the offering for this single test. Edmund can no longer consciously retrieve that memory after the transaction. Whether it is stored, recoverable, or permanently lost remains unknown.
 
 The Stone's ordinary activation performs **Nullification** on one condition of the ward: for eight heartbeats, the ward does not execute its unauthorized-passage rejection against the designated threshold line.
 
@@ -59,17 +59,17 @@ Boundaries of the result:
 - The chamber's other protections remain active.
 - The Stone does not suppress the Origin that underlies the ward's wider supernatural context.
 - The condition returns when the interval ends.
-- Malrec's loss of access to the offered memory is a cost of this one observed transaction, not a universal rule for every ordinary activation.
+- Edmund's loss of access to the offered memory is a cost of this one observed transaction, not a universal rule for every ordinary activation.
 
-**Movement turn:** Malrec records a genuine, narrow Nullification. Astaroth interprets it as proof that the Stone can make the existing order yield. Malrec's report is more cautious: the Stone suspended one constructed condition; it did not defeat an Origin or rewrite a law of existence.
+**Movement turn:** Edmund records a genuine, narrow Nullification. Astaroth interprets it as proof that the Stone can make the existing order yield. Edmund's report is more cautious: the Stone suspended one constructed condition; it did not defeat an Origin or rewrite a law of existence.
 
 ## 5. Movement II — Three components, one unstable configuration
 
 Astaroth orders the awakening test to proceed. The three components are distributed across participants:
 
 - **Memory:** a separate detained participant supplies an authentic lived memory under coercion. The memory is personally meaningful and verifiable as their own.
-- **True Name:** the Bound Witness's True Name is verified by Elyra from a provenance-controlled identity record. The name itself is not spoken or exposed in the public account.
-- **Soul Covenant:** Seris imposes a defined Covenant on the Bound Witness. Its ritual clause requires the participant to maintain the assigned threshold position and not voluntarily withdraw their soul-agency from the registration while the awakening sequence is active.
+- **True Name:** the Bound Witness's True Name is verified by Meridia from a provenance-controlled identity record. The name itself is not spoken or exposed in the public account.
+- **Soul Covenant:** Iseult imposes a defined Covenant on the Bound Witness. Its ritual clause requires the participant to maintain the assigned threshold position and not voluntarily withdraw their soul-agency from the registration while the awakening sequence is active.
 
 The three components are complementary and all are present. The Stone recognizes the Memory, registers the True Name, and records the forced Covenant as a real soul-agency link. Recognition does not mean consent, stable compliance, or guaranteed success.
 
@@ -79,7 +79,7 @@ Amaya observes that the Stone's registration is not a single instant. Each compo
 
 ## 6. Movement III — The command that fails to own its subject
 
-During Lunar Alignment, Seris activates the Covenant clause. The Bound Witness experiences the pressure to maintain the assigned position. They do not defeat the Covenant or escape it outright. They use a specific personal anchor: a promise made to someone they helped move beyond the broker network, that the person would never be returned through the same route.
+During Lunar Alignment, Iseult activates the Covenant clause. The Bound Witness experiences the pressure to maintain the assigned position. They do not defeat the Covenant or escape it outright. They use a specific personal anchor: a promise made to someone they helped move beyond the broker network, that the person would never be returned through the same route.
 
 The Bound Witness enters **Resistance**.
 
@@ -90,9 +90,9 @@ The Resistance is limited:
 - It does not automatically sever the Covenant or make the Bound Witness immune to all other effects.
 - It imposes the established Soul Force exhaustion and temporary instability in the participant's own supernatural control.
 
-Seris attempts to reassert the clause. The direct command does not complete as expected. She recognizes that repeating the command before the participant recovers is less effective, but she still believes the problem can be contained through external control.
+Iseult attempts to reassert the clause. The direct command does not complete as expected. She recognizes that repeating the command before the participant recovers is less effective, but she still believes the problem can be contained through external control.
 
-Malrec records the crucial distinction: the Stone recognized a forced Covenant, but the Covenant's execution became unstable when the participant resisted. The Stone did not convert coercion into ownership.
+Edmund records the crucial distinction: the Stone recognized a forced Covenant, but the Covenant's execution became unstable when the participant resisted. The Stone did not convert coercion into ownership.
 
 **Movement turn:** The awakening sequence can no longer proceed as a stable configuration. Astaroth orders the operation to continue rather than concede the test.
 
@@ -119,13 +119,13 @@ The sequence stops between Lunar Alignment and Threshold Opening. No full manife
 The operation ends with competing interpretations:
 
 - **Astaroth** concludes that the ritual failed because the Lunar Anchor and the Covenant participant were not adequately controlled. He does not abandon the plan; he changes how he intends to isolate and manage those dependencies.
-- **Seris** classifies the Bound Witness's Resistance as a containment failure. She proposes more external safeguards, but cannot claim that a stronger command would defeat later Reversal or Sovereignty.
-- **Elyra** confirms that the True Name reference was authentic. She refuses to certify that authenticity equals consent or obedience.
-- **Malrec** records two findings Astaroth would rather keep separate: the Stone can perform a bounded extra-Origin expression, and a recognized forced Covenant does not guarantee a stable awakening.
+- **Iseult** classifies the Bound Witness's Resistance as a containment failure. She proposes more external safeguards, but cannot claim that a stronger command would defeat later Reversal or Sovereignty.
+- **Meridia** confirms that the True Name reference was authentic. She refuses to certify that authenticity equals consent or obedience.
+- **Edmund** records two findings Astaroth would rather keep separate: the Stone can perform a bounded extra-Origin expression, and a recognized forced Covenant does not guarantee a stable awakening.
 - **Amaya** retains her discovery: the Lunar Anchor can alter phase alignment and prevent a threshold from progressing. She does not yet know whether the same intervention can stop every later attempt.
 - **The Bound Witness** survives the immediate operation but remains under coercive control. Their next choice, escape, and final fate remain unresolved.
 
-Malrec preserves a restricted observation record outside the central ritual ledger. It contains no True Name and no protected identity key. Its purpose is to preserve the distinction between what the Stone demonstrably did and what Astaroth claims it proves.
+Edmund preserves a restricted observation record outside the central ritual ledger. It contains no True Name and no protected identity key. Its purpose is to preserve the distinction between what the Stone demonstrably did and what Astaroth claims it proves.
 
 ## 9. Connection to the Shadow Guild and Ash Register
 
@@ -186,6 +186,6 @@ She becomes more exacting about the difference between identity verification and
 5. Resistance does not automatically erase the other two components or sever the Covenant.
 6. Amaya changes threshold conditions; she does not command the Subject, erase the offerings, or rescue every participant.
 7. No full Nameless Subject manifestation occurs, and Astaroth does not achieve his world-reordering objective.
-8. Malrec's theory remains an interpretation; the observed result does not reveal the Subject's complete nature.
+8. Edmund's theory remains an interpretation; the observed result does not reveal the Subject's complete nature.
 9. Kael's established Covenant clause and Soul Rebellion progression are not altered by this incident.
 10. Preserve the Saga III integration: the operation belongs to Amaya's captivity thread in the Lunar Legacy arc (working placement Chapters 154–158); Chapters 189–191 carry later information about the Threefold Offering and Amaya's threshold role. Do not depict the later record reveal as the first occurrence of the operation.
