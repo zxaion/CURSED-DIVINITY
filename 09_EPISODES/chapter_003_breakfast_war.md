@@ -825,3 +825,15 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 - **Artwork QC:** Not started.
 - **Publisher approval:** Pending.
 - **Next script:** Chapter 004 — The Unusual Visitor.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 003 — Breakfast War  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Domestic relationship and routine remain coherent with Chapters 001–002; no new-cast insertion is justified.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
