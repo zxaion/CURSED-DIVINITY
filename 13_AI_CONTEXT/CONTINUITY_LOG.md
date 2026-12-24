@@ -1321,3 +1321,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Veil is not the early watcher, Mirelle Sable, the Veiled Witness, the Envoy, or another established mystery figure unless later creator-approved evidence proves otherwise.
 - Do not retroactively add Veil to Chapters 001–051. The existing file Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png is not treated as an approved male character sheet until its contents are checked.
 - Phase 15 reviewed the 700-chapter structure and current scripts through Chapter 051. Immediate forward gates: Chapter 052 consequence/recovery, Chapter 053 bounded NULL SIGHT, and Amaya's continuing independent arc.
+
+
+## 2026-12-24 — Phase 16 character balance and Veil mystery controls
+- Character hierarchy remains Akira (primary protagonist), Amaya (co-protagonist), Veil (tritagonist), Astaroth (principal antagonist), with Kael as a major parallel recurring arc. Veil does not replace either protagonist.
+- Supporting characters must make consequential choices and not function only as lore, archive, permission, or technical delivery devices.
+- Distinguish archive custodian, archivist, provenance examiner, witness, historian, route surveyor, and delegate in scene design.
+- Veil's only planned pre-finale appearances are Chapter 300, Chapter 420 and Chapter 560; final-conflict appearance is the fourth and last planned slot. Do not add hidden cameos elsewhere.
+- Pre-finale scenes use no reader-facing nameplate or identifying face. The designation Veil remains author-side only until creator approval.
+- Veil's mystery clue chain is limited to a physical trace, independent repeatability, and final relevance to an established Astaroth limitation. No causal links to Saga I clues are implied.
+- Corrected duplicate mystery ID: Veil is M-28, not M-13. M-13 remains Amaya's Chapter 043 transfer-HOLD evidence.
