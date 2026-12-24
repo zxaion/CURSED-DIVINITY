@@ -12,7 +12,7 @@ Use the supplied 2026-12-24 Amaya character sheet as the visual reference for th
 - **Legwear:** dark black tights, rendered consistently from panel to panel; do not introduce fishnets, patterns, or color changes.
 - **Footwear:** simple understated black shoes matching the character sheet's school/casual styling.
 - **Signature accessories:** matching dark-violet star-shaped dangling earrings with small metallic details.
-- **Hair and eyes:** long, voluminous, wavy silver-lavender hair with layered strands and loose face-framing bangs; luminous violet-purple eyes. Preserve the established face and hair identity.
+- **Hair and eyes:** long, voluminous, wavy silver-lavender hair with layered strands and loose face-framing bangs; luminous violet eyes. Preserve the established face and hair identity.
 
 ## Silhouette and palette
 
@@ -35,7 +35,7 @@ The black high-collar outfit with purple accents and restrained gold trim docume
 
 ## Production prompt — daily outfit
 
-“Amaya Kurogane, preserving her established character identity: long voluminous wavy silver-lavender hair with layered flowing strands and soft face-framing bangs, luminous violet-purple eyes, elegant facial design, and matching dark-violet star-shaped dangling earrings with subtle metallic details. She wears her canonical everyday outfit: a cool lavender-purple knitted button-front cardigan with ribbed cuffs and hem, a plain black turtleneck top, a black pleated skirt, dark black tights, and understated black shoes. Maintain exact costume colors, garment construction, and accessory continuity. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly light and material rendering, expressive but controlled facial acting, consistent anatomy and character proportions. Plain neutral background for reference-sheet use; no text, no logos, no extra accessories, no supernatural effects.”
+“Amaya Kurogane, preserving her established character identity: long voluminous wavy silver-lavender hair with layered flowing strands and soft face-framing bangs, luminous violet eyes, elegant facial design, and matching dark-violet star-shaped dangling earrings with subtle metallic details. She wears her canonical everyday outfit: a cool lavender-purple knitted button-front cardigan with ribbed cuffs and hem, a plain black turtleneck top, a black pleated skirt, dark black tights, and understated black shoes. Maintain exact costume colors, garment construction, and accessory continuity. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly light and material rendering, expressive but controlled facial acting, consistent anatomy and character proportions. Plain neutral background for reference-sheet use; no text, no logos, no extra accessories, no supernatural effects.”
 
 ## Negative continuity prompt
 
