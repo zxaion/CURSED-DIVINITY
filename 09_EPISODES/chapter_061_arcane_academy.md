@@ -188,3 +188,6 @@ Akira steps into the main courtyard as the assembly disperses. The academy is op
 - Restricted research and records access remain unavailable.
 - Amaya's case remains active and separate from academy admission.
 - No Veil appearance or inference.
+
+## Phase 20 re-audit — Chapter 061
+**Verdict: PASS WITH CONTROLS.** The 52 narrative panels are sequential (01–52) and within the 45–70 rule. Chapter 060's invitation correctly becomes only conditional provisional intake under Yuto Takamine; Akira remains unclassified with orientation-only access. His older shoulder injury and Chapter 053 sensory-overload record remain separate, with no diagnosis or clearance. Lucien and Reina remain returning characters rather than instant mentors. Amaya's investigation remains separate; no restricted access, SOLARIUS, NULL SIGHT repeat, or Veil appearance is introduced. No Batch 09 debut is moved forward. No story rewrite was warranted.
