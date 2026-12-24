@@ -1255,3 +1255,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop Chapters 075–076, preserving Akira's review restrictions and Natsuki's independent role.
 - [ ] Develop Chapters 077–078 and 079–080.
 - [ ] Complete Phase 20 individual re-audit and batch report for Chapters 071–080 only after all ten scripts are present.
+
+
+## Immediate next batch — Saga II Chapters 077–078
+- [x] Chapter 075 — First Round: Akira wins a supplemental written tactical scenario against Hiroki; no physical participation or clearance change.
+- [x] Chapter 076 — Crimson vs Unwritten: Reina Ashford debuts; her rivalry with Akira begins through a non-contact tactical scenario, not a physical fight.
+- [ ] Develop Chapters 077–078. Preserve Akira's unresolved NULL TRACE costs and medical restrictions. Any equipment damage must be grounded in a plausible non-combat event or apply to another character; do not use it to imply Akira has resumed combat.
+- [ ] Develop Chapters 079–080, then complete Phase 20 re-audit of Chapters 071–080.
