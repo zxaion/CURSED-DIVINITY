@@ -12,7 +12,7 @@
 
 - **Kael Veyron:** first on-page appearance is planned for Chapter 039, “The Silent Observer.” His pre-story Operation Glass Reliquary and later Ash Register inquiry remain separate from that debut; update his exact location, knowledge, Covenant stage, and objective when the chapter is scripted.
 - **Lucien Valcrest, Reina Ashford, Miko, and Seraphine Noctis:** owner-approved main-series character identities and written designs. Their exact debut chapters and in-story introduction status remain governed by the chapter roadmap and locked episode scripts; approval does not mean they have already appeared on-page.
-- **Tessa Ruun and Iven Marr:** missing, not confirmed dead, in the Shadow Guild continuity. Their fate remains unresolved.
+- **Yuzuki Shinohara and Roland Grimsby:** missing, not confirmed dead, in the Shadow Guild continuity. Their fate remains unresolved.
 
 ## Episode update protocol
 
