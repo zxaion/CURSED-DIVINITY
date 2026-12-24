@@ -294,7 +294,7 @@ Respect Akira's injury in every pose. Check five-finger hands, shoulder mechanic
 ### PANEL 29
 - **Camera:** Medium shot, assessment lead.
 - **Visual:** The lead explains the next test and points to the sample station, not Akira.
-- **Dialogue:** Assessment Lead: “We will bring a contained reference sample near your hand. It will not make contact.”
+- **Dialogue:** Assessment Lead: “The reference stays sealed while the field is measured.”
 - **SFX:** —
 - **Image prompt:** Assessment lead explaining controlled sample test to seated Akira, sample capsule visible at a separate station.
 - **Visual execution:** Clear physical separation. No staff member carries an exposed sample by hand.
