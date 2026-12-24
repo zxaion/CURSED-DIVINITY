@@ -1,4 +1,4 @@
-# SEVEN SAGA — SAGA I: THE HIDDEN WORLD
+# SEVEN SAGA — SAGA I: THE BROKEN MOON
 ## Detailed Chapter Outline — Chapters 031–060
 
 **Status:** Assistant-authored detailed planning outline under delegated creative authority; individual scripts remain unproduced and publisher approval remains outstanding.  
@@ -758,3 +758,30 @@ Before each chapter is promoted from outline to script, add:
 - Chapter 045 preserves the wrong-aisle beat while keeping Akira outside the restricted archive boundary. Only a damaged public index copy is consulted under attendant supervision.
 - The surviving mark identifies only an old category associated with curse contamination; it does not establish a case, person, culprit, victim, location, faction or mechanism.
 - The scripts preserve Miko's incomplete/biased knowledge and Akira's current observer-only restrictions.
+
+
+## Phase 17 — Scene-engine differentiation for Chapters 031–047
+
+The block remains titled **The Hidden World** as a block subtitle, not as a competing Saga I name. The canonical saga title is **Saga I — The Broken Moon**. Keep the following chapter engines distinct; do not solve pacing by deleting necessary cast introductions or evidence:
+
+| Chapter | Primary scene engine | Required dramatic movement |
+|---|---|---|
+| 031 — The Eclipse Order | Negotiation / intake | Akira accepts limited terms while retaining a specific objection or boundary. |
+| 032 — Six Paths | Demonstration / comparison | Six paths are distinguished visually and conceptually; Akira's blank result changes his expectations. |
+| 033 — The Awakened | Social observation / candidate contrast | Akira sees how status and field readiness differ through people, not another lecture. |
+| 034 — The Evaluation | Multi-axis assessment | Conflicting/incomplete results create a decision about what can responsibly be claimed. |
+| 035 — The Decision | Personal choice / conditional agreement | Akira chooses the provisional route and accepts its costs; avoid repeating the intake explanation. |
+| 036 — The First Measure | Practical observation challenge | Akira's interpretation is tested against a changing physical demonstration. |
+| 037 — Observation Discipline | Correction / evidence logging | The key movement is revising an interpretation and documenting uncertainty, not repeating the prior demonstration. |
+| 038 — The Stopping Point | Public-service handover / role boundary | Akira recognizes the limit, stops, and accepts the expired orientation window as a consequence. |
+| 039 — The Silent Observer | Parallel mystery / controlled witnessing | Kael's independent thread changes what the reader suspects without making him Akira's mentor. |
+| 040 — The Crimson Fist | Character demonstration / contrast | Reina's values and controlled capability are shown through a choice, not a catalogue of techniques. |
+| 041 — A Bad First Impression | Interpersonal friction | Relationship tension creates the chapter's movement; avoid another institutional explanation scene. |
+| 042 — The Arcane Prodigy | Rival introduction / intellectual challenge | Lucien's distinct worldview and competence create a new interpersonal problem. |
+| 043 — The Perfect Failure | Parallel agency / evidence handoff | Amaya makes an independent consequential choice; preserve the transfer HOLD and its cost. |
+| 044 — A Strange Little Spirit | Character encounter / tonal counterweight | Miko changes the emotional rhythm while her knowledge remains incomplete. |
+| 045 — The Hungry Spirit | Escalating field evidence / containment concern | The mystery advances through observable consequences, not another archive explanation. |
+| 046 — The Forbidden Scholar | Ethical disagreement / research boundary | Seraphine's introduction is driven by consent and classification decisions, not a generic lore lecture. |
+| 047 — The Cursed Laboratory | Controlled experiment / discrepancy | Separate specimen, monitoring discrepancy, and district report; end with a concrete investigation consequence. |
+
+**Cross-chapter rule:** If a scene only repeats a rule, permission status, or definition already established and changes no decision, relationship, risk, or evidence state, shorten or remove that repetition. Every procedural scene must carry at least one visible consequence. Do not add new facts merely to make scenes feel different.
