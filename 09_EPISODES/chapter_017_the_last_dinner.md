@@ -56,6 +56,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Side passage. Stay close. We don't know how long this holds.”
 - **SFX:** Distant electrical hum
 - **Image prompt:** Nighttime apartment street after a tense supernatural confrontation, Akira and Amaya leaving the building entrance, faint uncertain distortion far down the road, painterly anime manhwa, quiet cinematic atmosphere.
+- **Visual execution detail:**
+  - **Camera and framing:**  Use a vertical establishing composition with readable foreground, middle distance, and street depth.
+  - **Staging and composition:**  Establish the apartment entrance behind the siblings and the street depth ahead. Keep the residual distortion extremely distant, faint, and visually ambiguous; it must not resemble a person, portal, or active attack.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 02
 - **Camera:** Medium side shot.
@@ -63,6 +71,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “You can lean on me if you need to.”
 - **SFX:** Soft footsteps
 - **Image prompt:** Akira and Amaya walking side by side at night, both fatigued, Akira guarding his injured side, understated sibling concern, accurate anatomy, vertical manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Track both siblings in profile moving in the same direction. Akira's injured side stays guarded and his stride short; Amaya walks slowly from exhaustion without leaning on him.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 03
 - **Camera:** Close-up Amaya.
@@ -70,6 +86,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You're the one who should be leaning on someone.”
 - **SFX:** —
 - **Image prompt:** Amaya close-up, silver-lavender hair, violet eyes, tired but familiar teasing expression, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Isolate Amaya's tired sideways glance. Her annoyance is affectionate and familiar, not anger; keep her star earrings and violet eyes visible.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 04
 - **Camera:** Close-up Akira.
@@ -77,6 +101,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “I'm managing.”
 - **SFX:** —
 - **Image prompt:** Akira Kurogane close-up, layered black hair, deep black eyes, restrained sarcastic expression, fatigue visible, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Hold Akira's faint dry expression. His posture should still betray discomfort despite the understated line.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 05
 - **Camera:** Wide shot across the street.
@@ -84,6 +116,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Distant traffic
 - **Image prompt:** Small familiar neighborhood late-night diner with warm windows, quiet wet pavement, no readable signage or logos, anime manhwa background art.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Show the diner from across the street as an ordinary neighborhood location. Use generic unreadable signage, warm windows, wet pavement, and no distinctive real-world branding.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 06
 - **Camera:** Medium shot from inside the diner.
@@ -91,6 +131,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Door chime — DING
 - **Image prompt:** Interior of modest late-night diner, warm practical lights, worn wooden counter, empty booths, Akira and Amaya entering, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Place the camera inside the diner facing the entrance. Keep the stacked chairs far wall, counter, booths, and door in consistent positions for all later diner panels.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 07
 - **Camera:** Close-up Akira's hand.
@@ -98,6 +146,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Door hinge
 - **Image prompt:** Close-up natural hand holding diner door, subtle guarded movement from injury, accurate fingers and thumb, warm light, no malformed anatomy.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Prioritize a natural door-holding hand and the small adjustment caused by Akira's injury. Show the shoulder/torso compensation subtly; no exaggerated pain pose.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 08
 - **Camera:** Medium two-shot at a booth.
@@ -105,6 +161,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You still check every exit.”
 - **SFX:** Vinyl seat creak
 - **Image prompt:** Siblings settling into a familiar diner booth by rain-dark window, Akira checking street before sitting, warm subdued lighting, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Seat both characters at the window-side booth. Akira checks the street before sitting; preserve their left-right seating positions in subsequent table shots.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 09
 - **Camera:** Close-up Akira.
@@ -112,6 +176,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “It's a useful habit.”
 - **SFX:** —
 - **Image prompt:** Akira sitting carefully in diner booth, guarded injured side, quiet observant expression, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Frame Akira lowering himself into the booth carefully. His guarded side should not press hard against the seat; do not remove or relocate his injury.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 10
 - **Camera:** Close-up Amaya.
@@ -119,6 +191,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “It's an exhausting habit.”
 - **SFX:** —
 - **Image prompt:** Amaya resting tired hands on diner table, subtle fatigue tremor, violet eyes, warm overhead light, accurate natural hands.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Show both hands resting naturally on the table with only a slight fatigue tremor in Amaya's fingers. No silver light, energy, or supernatural effect.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 11
 - **Camera:** Medium shot, table-level.
@@ -126,6 +206,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Pick something before you fall asleep on the table.”
 - **SFX:** Menu rustle
 - **Image prompt:** Akira sliding a simple diner menu toward Amaya, familiar sibling interaction, warm booth lighting, no readable menu text.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira turns the menu toward Amaya across the table. Keep the menu design generic and all print unreadable.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 12
 - **Camera:** Close-up Amaya.
@@ -133,6 +221,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You choose. You always complain about my choices.”
 - **SFX:** —
 - **Image prompt:** Amaya looking at menu with tired amused expression, silver-lavender hair, warm diner lighting, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya's attention drifts over the menu rather than reading it closely. Her fatigue should be visible in eyelids and relaxed shoulders.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 13
 - **Camera:** Close-up Akira.
@@ -140,6 +236,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Because your idea of a balanced meal is ordering three desserts.”
 - **SFX:** Page flip
 - **Image prompt:** Akira studying menu with exaggerated seriousness, subtle dry humor, black hair, warm diner booth, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Use mock-serious concentration on Akira as he scans the menu. The comedy comes from his overly formal scrutiny, not a broad cartoon expression.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 14
 - **Camera:** Tight two-shot.
@@ -147,6 +251,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “And you think instant noodles count as cooking?”
 - **SFX:** —
 - **Image prompt:** Sibling two-shot in diner booth, Amaya teasing Akira, understated warmth, expressive anime manhwa acting.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Keep both faces in a tight shared frame so Amaya's raised eyebrow and Akira's reaction read as sibling banter.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 15
 - **Camera:** Medium shot.
@@ -154,6 +266,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “They count as a financial strategy.”
 - **SFX:** TAP
 - **Image prompt:** Akira setting down diner menu with deadpan expression, warm intimate booth scene, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira closes the menu and sets it flat on the table. Maintain the same menu orientation and table layout.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 16
 - **Camera:** Insert shot of table.
@@ -161,6 +281,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Coin clink
 - **Image prompt:** Close-up modest bills and coins arranged on diner table beside a menu, grounded everyday detail, no readable currency text.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Show only the modest bills and coins Akira can spend, arranged in a small countable group beside the menu. Currency must remain generic and unreadable.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 17
 - **Camera:** Close-up Amaya.
@@ -168,6 +296,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You don't have to count every coin.”
 - **SFX:** —
 - **Image prompt:** Amaya noticing coins on table, gentle concern, warm diner light, silver-lavender hair, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya notices the small amount and looks up toward Akira; make concern subtle, without pity or embarrassment.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 18
 - **Camera:** Close-up Akira.
@@ -175,6 +311,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “I do when the coins are the budget.”
 - **SFX:** TINK
 - **Image prompt:** Akira's hand nudging a coin into a small pile, natural accurate fingers, dry humor, warm cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Focus on Akira nudging exactly one coin into the existing pile. Five fingers and thumb must be clear; do not add extra coins.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 19
 - **Camera:** Medium shot, booth profile.
@@ -182,6 +326,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Plates set down
 - **Image prompt:** Two modest hot diner meals and a shared side dish placed on booth table, gentle steam, warm late-night ambience, anime manhwa food illustration.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Food arrives at the booth: two simple meals and one shared side dish. Establish exact plate positions and keep them consistent through panels 20–24 and 38–42.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 20
 - **Camera:** Close-up Amaya.
@@ -189,6 +341,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You should eat slowly.”
 - **SFX:** —
 - **Image prompt:** Amaya looking toward Akira's meal with quiet concern, tired but attentive expression, warm booth light.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya's gaze moves from Akira's plate to his guarded posture. She is attentive but still visibly exhausted.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 21
 - **Camera:** Close-up Akira.
@@ -196,6 +356,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “I know how to eat.”
 - **SFX:** —
 - **Image prompt:** Akira holding chopsticks carefully at diner table, accurate hand anatomy, guarded posture, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Show Akira lifting chopsticks with a careful grip that does not strain his injured side. Correct finger placement and utensil orientation.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 22
 - **Camera:** Medium two-shot.
@@ -203,6 +371,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You once burned water.”
 - **SFX:** —
 - **Image prompt:** Amaya giving Akira a familiar unimpressed look across diner table, subtle comedy, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Hold Amaya's unimpressed look across the table. The expression is familiar, dry, and affectionate.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 23
 - **Camera:** Close-up Akira.
@@ -210,6 +386,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “The pot was defective.”
 - **SFX:** —
 - **Image prompt:** Akira deadpan looking away, understated comedic beat, black layered hair, warm diner interior.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira looks aside with a deadpan expression. Preserve the same hairstyle, eye color, and warm practical diner lighting.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 24
 - **Camera:** Wide booth shot.
@@ -217,6 +401,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Quiet cutlery
 - **Image prompt:** Wide quiet diner booth, siblings eating in comfortable silence, warm interior against dark rainy window, atmospheric anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Pull back to the whole booth. Their eating is quiet and comfortable; the dark window reflects the booth and lights without showing a separate figure or supernatural reflection.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 25
 - **Camera:** Close-up Akira's phone and notebook.
@@ -224,6 +416,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya (off-panel): “You still haven't finished those things?”
 - **SFX:** Phone tap
 - **Image prompt:** Phone beside small task notebook on diner table, screen and writing unreadable, grounded everyday prop detail, warm lighting.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Insert the phone and small notebook beside Akira's meal. Phone display and notebook writing must be unreadable; these are ordinary reminders and unfinished tasks only.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 26
 - **Camera:** Medium close-up Akira.
@@ -231,6 +431,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Tomorrow.”
 - **SFX:** —
 - **Image prompt:** Akira placing phone face down, casual evasive expression, diner booth, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira places the phone face down in its established position. Keep notebook and tableware where they were; his motion is restrained by injury.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 27
 - **Camera:** Close-up Amaya.
@@ -238,6 +446,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You said that yesterday.”
 - **SFX:** —
 - **Image prompt:** Amaya giving Akira a knowing look, faint restrained amusement, warm booth light, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya watches him with a knowing, gently teasing expression. Avoid implying she knows the contents of his reminders.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 28
 - **Camera:** Medium two-shot.
@@ -245,6 +461,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Tomorrow is a flexible concept.”
 - **SFX:** Seat creak
 - **Image prompt:** Akira leaning back then carefully adjusting his injured side, dry humor, realistic body mechanics, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira leans back then adjusts because of discomfort. Keep the movement small and physically plausible; no injury recovery.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 29
 - **Camera:** Close-up Amaya.
@@ -252,6 +476,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You should take a day off sometime.”
 - **SFX:** —
 - **Image prompt:** Amaya speaking softly, tired violet eyes, gentle concern, warm diner lighting, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya looks down at her food as her expression softens. The emotional shift is quiet and does not become a confession.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 30
 - **Camera:** Close-up Akira.
@@ -259,6 +491,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “You first. Take a day off from being overprotective.”
 - **SFX:** —
 - **Image prompt:** Akira giving Amaya a dry teasing look, intimate sibling exchange, deep black eyes, warm booth scene.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira's skeptical look is restrained; he is teasing her about overprotectiveness, not dismissing her concern.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 31
 - **Camera:** Medium two-shot.
@@ -266,6 +506,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “I don't think I remember how.”
 - **SFX:** —
 - **Image prompt:** Amaya's almost-smile fading into quiet thought, silver-lavender hair, violet eyes, emotional subtlety, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya almost smiles, then lets it fade into a quieter expression. Her fatigue and emotional restraint remain present.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 32
 - **Camera:** Close-up Akira.
@@ -273,6 +521,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “You could start with one day.”
 - **SFX:** —
 - **Image prompt:** Akira looking at Amaya with sincere concern beneath a calm expression, warm cinematic manhwa close-up.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira's joking expression eases as he studies her. Use a slight change in eye focus and brow tension rather than dramatic realization.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 33
 - **Camera:** Close-up Amaya.
@@ -280,6 +536,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “What would you do if I wasn't around?”
 - **SFX:** Cup softly touches table
 - **Image prompt:** Amaya holding a warm cup with both hands, asking a serious question, tired violet eyes, intimate diner close-up.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya slowly turns her cup between both hands. Keep cup position and grip consistent; her question should feel tentative, not theatrical.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 34
 - **Camera:** Medium shot Akira.
@@ -287,6 +551,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Enjoy the silence. Finally get the good side of the blanket.”
 - **SFX:** —
 - **Image prompt:** Akira delivering a flippant answer with deadpan face, warm diner booth, restrained sibling comedy.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira answers too quickly with a small defensive joke. His posture remains guarded; no sudden energetic movement.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 35
 - **Camera:** Close-up Amaya.
@@ -294,6 +566,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Distant refrigerator hum
 - **Image prompt:** Amaya silently watching Akira after his joke, tired and searching expression, painterly manhwa close-up.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya holds her gaze on Akira and does not laugh. Let the pause carry the beat; do not add dialogue or an invented reaction.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 36
 - **Camera:** Close-up Akira.
@@ -301,6 +581,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “I don't know. I've never seriously thought about it.”
 - **SFX:** —
 - **Image prompt:** Akira looking down, sincere vulnerability beneath restrained expression, warm low diner lighting, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira looks down at the table as the joke falls away. His honesty is quiet and unperformed; preserve the intimacy of the booth.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 37
 - **Camera:** Tight two-shot.
@@ -308,6 +596,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “Good.”
 - **SFX:** —
 - **Image prompt:** Quiet sibling two-shot holding eye contact across diner table, restrained emotion, warm cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Compose both siblings in a tight two-shot with their eyes meeting. Amaya's “Good” is understated, with no tears or overt melodrama.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 38
 - **Camera:** Insert shot, table-level.
@@ -315,6 +611,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Single final bite of shared diner food on a small plate, warm light, simple food detail, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Show the single remaining piece centered on the shared side plate. The two meals and cups remain in the background in their established positions.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 39
 - **Camera:** Close-up two hands.
@@ -322,6 +626,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Two siblings' hands reaching for the same final piece of food, accurate five-finger anatomy and thumbs, natural hand poses, close-up manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Frame both hands approaching the same piece and stopping just before contact. Keep wrists, thumbs, and all fingers anatomically distinct; neither hand should overlap unnaturally.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 40
 - **Camera:** Medium two-shot.
@@ -329,6 +641,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “There. A fair settlement.”
 - **SFX:** Soft plate scrape
 - **Image prompt:** Akira splitting the last piece of food and sharing it equally, familiar sibling ritual, warm diner booth, accurate hands.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira breaks the piece cleanly into two comparable halves and slides one toward Amaya. Do not make the gesture ceremonial or symbolic beyond their familiar routine.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 41
 - **Camera:** Close-up Amaya.
@@ -336,6 +656,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “You always take the smaller half.”
 - **SFX:** —
 - **Image prompt:** Amaya accepting half the last bite, subtle affection and restrained emotion, violet eyes, warm manhwa close-up.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya accepts her half and looks away before her emotion becomes obvious. Her eyes soften slightly; avoid tears or exaggerated blush.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 42
 - **Camera:** Close-up Akira.
@@ -343,6 +671,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “I have expensive taste.”
 - **SFX:** —
 - **Image prompt:** Akira shrugging with a dry expression, warm diner light, black hair, understated sibling humor.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira gives a small shrug with his usual dry composure. Keep his injured side from lifting or twisting sharply.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 43
 - **Camera:** Wide shot, later.
@@ -350,6 +686,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Door chime — DING
 - **Image prompt:** Akira and Amaya leaving a modest diner late at night with small takeaway bag, empty quiet street, one distant flickering light, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Use a calm wide composition to signal elapsed time through the diner closing state, not a time-of-day jump beyond late night.
+  - **Staging and composition:**  Show the diner later in the night as it closes. The siblings leave together with one small paper bag of leftovers; the distant light flickers once, with no source or supernatural explanation.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 44
 - **Camera:** Medium shot in a modest resting room.
@@ -357,6 +701,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Wake me if anything changes.”
 - **SFX:** Paper bag rustle
 - **Image prompt:** Modest temporary resting room, Akira sitting carefully on bed edge, Amaya setting down takeaway bag, subdued night lighting, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Transition to a modest temporary resting room with neutral furnishings and no identifying signage. Akira sits at the edge of a low bed or couch; Amaya places the leftovers nearby. Do not establish ownership or introduce another occupant.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 45
 - **Camera:** Close-up Amaya's hand.
@@ -364,6 +716,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “Keep this somewhere safe.”
 - **SFX:** TINK
 - **Image prompt:** Close-up plain spare apartment key on simple key ring placed beside phone, accurate hand anatomy, no symbols or writing, soft room light.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Show Amaya's hand setting down one plain spare apartment key on a simple, unmarked ring beside Akira's phone. It is an ordinary key, not an artifact or clue.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 46
 - **Camera:** Close-up Akira.
@@ -371,6 +731,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “You giving me a key to a place I already live?”
 - **SFX:** —
 - **Image prompt:** Akira looking at a plain spare key with mild confusion, tired face, warm dim room, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira looks from the key to Amaya. Keep the key and phone in the same positions as Panel 45; his expression is mildly puzzled, not alarmed.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 47
 - **Camera:** Medium close-up Amaya.
@@ -378,6 +746,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Amaya: “Just promise you'll keep it.”
 - **SFX:** —
 - **Image prompt:** Amaya asking a small practical promise, exhausted but gentle expression, silver-lavender hair, violet eyes, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Amaya gives a small sincere expression. Her fatigue remains visible; do not turn this into a farewell scene or explain the key's deeper meaning.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 48
 - **Camera:** Close-up Akira, then slight pullback.
@@ -385,6 +761,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** Akira: “Fine. I promise.”
 - **SFX:** Fabric rustle
 - **Image prompt:** Akira putting plain spare key into pocket and nodding, ordinary sibling moment, guarded injury, warm low lighting.
+- **Visual execution detail:**
+  - **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
+  - **Staging and composition:**  Akira puts the key into his pocket and gives a simple nod. Make the pocket insertion physically clear and keep the key in his possession afterward.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 49
 - **Camera:** Wide quiet shot.
@@ -392,6 +776,14 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 - **Dialogue:** —
 - **SFX:** Soft room ambience
 - **Image prompt:** Akira asleep on modest bed or couch, Amaya sitting awake beside him with phone in hand, dark window, quiet fragile safety, anime manhwa.
+- **Visual execution detail:**
+  - **Camera and framing:**  Use a quiet wide frame with visual separation between sleeping Akira and awake Amaya.
+  - **Staging and composition:**  Show Akira asleep in the resting room while Amaya remains awake nearby, looking toward the dark window. The pendant stays concealed and inactive; do not reveal its outline or emit light.
+  - **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
+  - **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
+  - **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
+  - **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
+  - **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ### PANEL 50
 - **Camera:** Extreme close-up of Amaya's phone, her face reflected faintly on the dark screen.
@@ -437,456 +829,6 @@ Akira shows care through practical actions rather than declarations. Amaya consi
 ## 7. PANEL-BY-PANEL VISUAL EXECUTION
 
 **Production standard:** Japanese-anime character design within premium painterly Korean manhwa panel composition. Generate clean lineart first, then a full-color version matching the lineart camera, pose, crop, expression, prop placement, and background exactly. Apply lettering separately. The original 50-panel story, dialogue, SFX, and sequence remain authoritative.
-
-#### PANEL 01 — VISUAL EXECUTION
-- **Camera and framing:**  Use a vertical establishing composition with readable foreground, middle distance, and street depth.
-- **Staging and composition:**  Establish the apartment entrance behind the siblings and the street depth ahead. Keep the residual distortion extremely distant, faint, and visually ambiguous; it must not resemble a person, portal, or active attack.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 02 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Track both siblings in profile moving in the same direction. Akira's injured side stays guarded and his stride short; Amaya walks slowly from exhaustion without leaning on him.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 03 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Isolate Amaya's tired sideways glance. Her annoyance is affectionate and familiar, not anger; keep her star earrings and violet eyes visible.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 04 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Hold Akira's faint dry expression. His posture should still betray discomfort despite the understated line.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 05 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Show the diner from across the street as an ordinary neighborhood location. Use generic unreadable signage, warm windows, wet pavement, and no distinctive real-world branding.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain the same apartment-exit street geography; the faint distant distortion remains ambiguous. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 06 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Place the camera inside the diner facing the entrance. Keep the stacked chairs far wall, counter, booths, and door in consistent positions for all later diner panels.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 07 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Prioritize a natural door-holding hand and the small adjustment caused by Akira's injury. Show the shoulder/torso compensation subtly; no exaggerated pain pose.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 08 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Seat both characters at the window-side booth. Akira checks the street before sitting; preserve their left-right seating positions in subsequent table shots.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 09 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Frame Akira lowering himself into the booth carefully. His guarded side should not press hard against the seat; do not remove or relocate his injury.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 10 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Show both hands resting naturally on the table with only a slight fatigue tremor in Amaya's fingers. No silver light, energy, or supernatural effect.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 11 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira turns the menu toward Amaya across the table. Keep the menu design generic and all print unreadable.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 12 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya's attention drifts over the menu rather than reading it closely. Her fatigue should be visible in eyelids and relaxed shoulders.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 13 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Use mock-serious concentration on Akira as he scans the menu. The comedy comes from his overly formal scrutiny, not a broad cartoon expression.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 14 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Keep both faces in a tight shared frame so Amaya's raised eyebrow and Akira's reaction read as sibling banter.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 15 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira closes the menu and sets it flat on the table. Maintain the same menu orientation and table layout.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 16 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Show only the modest bills and coins Akira can spend, arranged in a small countable group beside the menu. Currency must remain generic and unreadable.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 17 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya notices the small amount and looks up toward Akira; make concern subtle, without pity or embarrassment.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 18 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Focus on Akira nudging exactly one coin into the existing pile. Five fingers and thumb must be clear; do not add extra coins.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 19 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Food arrives at the booth: two simple meals and one shared side dish. Establish exact plate positions and keep them consistent through panels 20–24 and 38–42.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 20 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya's gaze moves from Akira's plate to his guarded posture. She is attentive but still visibly exhausted.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 21 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Show Akira lifting chopsticks with a careful grip that does not strain his injured side. Correct finger placement and utensil orientation.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 22 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Hold Amaya's unimpressed look across the table. The expression is familiar, dry, and affectionate.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 23 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira looks aside with a deadpan expression. Preserve the same hairstyle, eye color, and warm practical diner lighting.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 24 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Pull back to the whole booth. Their eating is quiet and comfortable; the dark window reflects the booth and lights without showing a separate figure or supernatural reflection.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 25 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Insert the phone and small notebook beside Akira's meal. Phone display and notebook writing must be unreadable; these are ordinary reminders and unfinished tasks only.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 26 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira places the phone face down in its established position. Keep notebook and tableware where they were; his motion is restrained by injury.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 27 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya watches him with a knowing, gently teasing expression. Avoid implying she knows the contents of his reminders.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 28 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira leans back then adjusts because of discomfort. Keep the movement small and physically plausible; no injury recovery.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 29 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya looks down at her food as her expression softens. The emotional shift is quiet and does not become a confession.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 30 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira's skeptical look is restrained; he is teasing her about overprotectiveness, not dismissing her concern.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 31 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya almost smiles, then lets it fade into a quieter expression. Her fatigue and emotional restraint remain present.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 32 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira's joking expression eases as he studies her. Use a slight change in eye focus and brow tension rather than dramatic realization.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 33 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya slowly turns her cup between both hands. Keep cup position and grip consistent; her question should feel tentative, not theatrical.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 34 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira answers too quickly with a small defensive joke. His posture remains guarded; no sudden energetic movement.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 35 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya holds her gaze on Akira and does not laugh. Let the pause carry the beat; do not add dialogue or an invented reaction.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 36 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira looks down at the table as the joke falls away. His honesty is quiet and unperformed; preserve the intimacy of the booth.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 37 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Compose both siblings in a tight two-shot with their eyes meeting. Amaya's “Good” is understated, with no tears or overt melodrama.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 38 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Show the single remaining piece centered on the shared side plate. The two meals and cups remain in the background in their established positions.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 39 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Frame both hands approaching the same piece and stopping just before contact. Keep wrists, thumbs, and all fingers anatomically distinct; neither hand should overlap unnaturally.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 40 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira breaks the piece cleanly into two comparable halves and slides one toward Amaya. Do not make the gesture ceremonial or symbolic beyond their familiar routine.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 41 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya accepts her half and looks away before her emotion becomes obvious. Her eyes soften slightly; avoid tears or exaggerated blush.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 42 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira gives a small shrug with his usual dry composure. Keep his injured side from lifting or twisting sharply.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 43 — VISUAL EXECUTION
-- **Camera and framing:**  Use a calm wide composition to signal elapsed time through the diner closing state, not a time-of-day jump beyond late night.
-- **Staging and composition:**  Show the diner later in the night as it closes. The siblings leave together with one small paper bag of leftovers; the distant light flickers once, with no source or supernatural explanation.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one consistent modest diner layout: window-side booth, table, menu, phone, notebook, plates, cups, and shared side dish. Warm practical light contrasts with the dark exterior but does not imply safety. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 44 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Transition to a modest temporary resting room with neutral furnishings and no identifying signage. Akira sits at the edge of a low bed or couch; Amaya places the leftovers nearby. Do not establish ownership or introduce another occupant.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 45 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Show Amaya's hand setting down one plain spare apartment key on a simple, unmarked ring beside Akira's phone. It is an ordinary key, not an artifact or clue.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 46 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira looks from the key to Amaya. Keep the key and phone in the same positions as Panel 45; his expression is mildly puzzled, not alarmed.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 47 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Amaya gives a small sincere expression. Her fatigue remains visible; do not turn this into a farewell scene or explain the key's deeper meaning.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 48 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Akira puts the key into his pocket and gives a simple nod. Make the pocket insertion physically clear and keep the key in his possession afterward.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 49 — VISUAL EXECUTION
-- **Camera and framing:**  Use a quiet wide frame with visual separation between sleeping Akira and awake Amaya.
-- **Staging and composition:**  Show Akira asleep in the resting room while Amaya remains awake nearby, looking toward the dark window. The pendant stays concealed and inactive; do not reveal its outline or emit light.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
-
-#### PANEL 50 — VISUAL EXECUTION
-- **Camera and framing:**  Keep the focal subject immediately readable on a phone screen; avoid unnecessary background detail.
-- **Staging and composition:**  Use an extreme close-up of Amaya's phone with a faint, natural reflection of her face. The message text is the sole readable text; no recipient, profile, delivery indicator, notification, or reply.
-- **Character acting and continuity:** Akira retains his approved face, layered black hair, deep-black eyes, and revised canonical daily outfit. His Chapter 011 injury persists throughout; show guarded movement and careful posture, never a sudden recovery. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings, and established outfit; exhaustion persists and her warmth remains understated. Maintain consistent height, facial proportions, clothing folds, and screen direction.
-- **Location, props, and lighting:** Maintain one modest temporary resting room with neutral furnishings. Track the phone, plain spare key, leftovers, and character positions exactly; do not establish the room's ownership. Use natural cinematic lighting and restrained painterly Korean manhwa rendering with Japanese anime character design.
-- **Anatomy and object check:** Hands must have five distinct fingers and one correctly placed thumb, with natural joints and believable contact. Keep utensils, coins, plates, cup, key, phone, and paper bag at plausible scale. No fused/duplicated digits, warped wrists, or floating objects.
-- **Lettering and image-generation focus:** Preserve the exact dialogue and punctuation. Leave clean lettering space away from eyes, hands, phone, key, food, and other focal props. Preserve SFX exactly: . Image prompt reference: 
-- **Do not add:** no new characters, no new lore, no supernatural ability or silver defense, no pendant activation, no readable signage/menu/phone text except the exact final message in Panel 50, no logos, watermark, or graphic injury.
 
 ## 8. CHAPTER-WIDE GENERATION AND ACCEPTANCE CONTROLS
 
