@@ -88,7 +88,7 @@ The story begins with characters who treat infrastructure as background: a syste
 
 ## 5. New character register
 
-All names below are film-only and are not to be added to the main-series character index unless explicitly promoted by the publisher. Official display order is Japanese surname-first order.
+All names below are film-only and are not to be added to the main-series character index unless explicitly promoted by the publisher. Names are displayed in given-name–surname order, while their naming traditions vary by character background.
 
 ### 1) Mateo Alvarez — protagonist
 - **Age:** 26.
@@ -326,7 +326,7 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 
 ### Manga page rhythm
 - Target 260 pages; never exceed 700 pages.
-- Follow the supplied *Peta Pacing Adaptasi Manga ke Anime Movie* page curve: Act I 1–65, Act II-A 66–140, Act II-B 141–205, Act III 206–260.
+- Follow the supplied *Peta Pacing Adaptasi Manga ke Anime Movie* page curve: Act I 1–65, Act II-A 66–150, Act II-B 151–205, Act III 206–260.
 - Plan for approximately 100 minutes (90–110 minute range) at an average of about 2.6 pages per minute, adjusting for dialogue density and visual pacing.
 - Keep the mystery/drama investigation runway broad through roughly page 150; keep the resolution economical.
 - Use flexible panel counts and page compositions.
@@ -352,8 +352,8 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 - Do not introduce Akira, Amaya, Soren, Lucien, Reina, Kael, Miko, Seraphine, Astaroth, Veil, or any other main-series character as a hidden helper or cameo.
 - Do not connect the signal to E-13, the Chapter 053 NULL SIGHT event, the Black Seraphim marker, the Kurogane records, or any other unrelated mystery.
 - Do not identify the anomaly's source or claim it predicts the future.
-- Do not make Ogawa the secret creator of the anomaly.
-- Do not let Ishida explain the entire power system or take over the climax.
+- Do not make Rafael the secret creator of the anomaly.
+- Do not let Kenji explain the entire power system or take over the climax.
 - Do not present a new classification label as a universal curse taxonomy.
 - Do not use the film to resolve any Saga I mystery or change any main-series outcome.
 - Do not expand beyond the 700-page ceiling. The 260-page target is sufficient unless a later complete script demonstrates a genuine need for revision.
