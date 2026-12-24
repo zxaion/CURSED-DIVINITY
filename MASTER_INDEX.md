@@ -37,6 +37,10 @@
 - [Eternal Soul Stone — History & Offering Ledger](07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md)
 - [The First Stone Incident — Nullification & Failed Awakening](08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md)
 
+## Film adaptations (separate from the 700-chapter main series)
+- [Film Adaptation Workflow & Canon Separation](12_ADAPTATIONS/README.md)
+- [Film Adaptation Package Template](12_ADAPTATIONS/FILM_ADAPTATION_PACKAGE_TEMPLATE.md)
+
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
 - [Master Character Register — Batch 01 (14 Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_01.md)
