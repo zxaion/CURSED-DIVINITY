@@ -510,3 +510,10 @@
 - [Chapter 081 — The False Student](09_EPISODES/chapter_081_the_false_student.md) — 50 panels; false student Itsuki Arai exposed as Shunpei Kanda; intermediary and final recipient unknown.
 - [Chapter 082 — Emergency Bell](09_EPISODES/chapter_082_emergency_bell.md) — 50 panels; east-wing access event triggers staged lockdown; Nao Fujita remains unaccounted for, with location and condition unknown.
 - Next: Chapters 083–084. Preserve Akira's medical restrictions and the unresolved lockdown status.
+
+
+### Saga II — Arcane Academy (continued)
+- [Chapter 081 — The False Student](09_EPISODES/chapter_081_the_false_student.md)
+- [Chapter 082 — Emergency Bell](09_EPISODES/chapter_082_emergency_bell.md)
+- [Chapter 083 — The Sealed Hall](09_EPISODES/chapter_083_the_sealed_hall.md)
+- [Chapter 084 — Protect Them](09_EPISODES/chapter_084_protect_them.md)
