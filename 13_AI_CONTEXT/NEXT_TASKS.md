@@ -1238,3 +1238,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Continue Phase 20 with Chapters 071–080. First develop Chapters 071–072 in sequence; preserve the emotional/academic consequence of Akira's loss and apply the approved NULL TRACE stage limits, costs, failure conditions and counterplay.
 - [ ] Develop Chapters 073–074 before passing the Natsuki Kisaragi debut window. Natsuki's Counterstep remains a learned timing/footwork method, not a supernatural guarantee or medical-clearance shortcut.
 - [ ] Keep Akira's physical participation restricted until explicit written medical clearance. Do not turn a theory exercise into physical training.
+
+## Saga II continuation — Chapters 071–072 completed (2026-12-25)
+- [x] Chapter 071 — The Cost of Failure: 50 sequential panels; Akira accepts the contest loss and identifies the exact analytical error without a power-up or instant breakthrough.
+- [x] Chapter 072 — NULL TRACE: 50 sequential panels; first involuntary Stage II manifestation briefly interrupts one narrow trigger-to-effect link. A redundant anchor holds; the source is not erased.
+- [x] Preserve the authoritative Stage II costs: substantial Eidolon strain, loss of fine control, and temporary weakening of Akira's own reinforcement. Immediate fine-motor impairment is visible; no exact recovery duration or diagnosis is invented.
+- [ ] Develop Chapter 073 — The Unstable Trace. Show the cost and instability of the first manifestation; Akira cannot safely repeat NULL TRACE. Do not grant mastery, a successful second activation, or a shortcut around the academy review.
+- [ ] Develop Chapter 074 — The Academy Tournament, introducing Natsuki Kisaragi as an independent close-range specialist. Counterstep remains a learned timing-and-footwork method; Natsuki does not replace Reina and does not clear Akira for sparring.
+- [ ] After Chapters 073–074, continue the 071–080 range, then complete Phase 20 re-audit of all ten chapters.
+- [ ] Akira remains observer-only and medically uncleared until explicit written clearance. No physical participation in tournament events.
