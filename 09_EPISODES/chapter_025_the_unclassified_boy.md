@@ -512,3 +512,16 @@ Required continuity:
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate production gates.
 
 **Production status:** Script authored and continuity-checked. Artwork has not been generated; lettering, visual QC, and publisher approval remain pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 025 — The Unclassified Boy  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50; within the 45–70-panel rule.  
+**Finding:** PASS. The unclassified status is treated as an institutional condition; NULL SIGHT and NULL TRACE remain excluded, not active abilities.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
