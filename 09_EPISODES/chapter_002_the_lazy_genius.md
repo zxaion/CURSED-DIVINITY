@@ -836,3 +836,15 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - **Artwork QC:** Not started.
 - **Publisher approval:** Pending.
 - **Next script:** Chapter 003, after Chapter 002 review and continuity update.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 002 — The Lazy Genius  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. School/social baseline develops Akira's established temperament without prematurely importing the later academy cast; outfit lock retained.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
