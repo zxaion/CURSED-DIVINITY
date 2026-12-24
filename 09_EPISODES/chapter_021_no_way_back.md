@@ -676,3 +676,16 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - [ ] Lineart and full-color versions match exactly in camera, pose, outfit, prop placement, and crop.
 - [ ] Lettering is separate, mobile-readable, and does not obscure faces, hands, evidence, or exact message text.
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate production gates.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 021 — No Way Back  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50; within the 45–70-panel rule.  
+**Finding:** PASS. The post-abduction threat message follows the empty-room aftermath; Akira's injury and uncertainty remain active, with no premature rescue or new power.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
