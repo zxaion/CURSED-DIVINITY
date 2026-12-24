@@ -220,7 +220,7 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 - **Visual:** Akira shifts his weight carefully, wincing almost imperceptibly as his injury pulls.
 - **Dialogue:** Akira: “So you can't assure it.”
 - **SFX:** Cloth movement
-- **Image prompt:** Akira in approved black-white-blue casual jacket, restrained posture, controlled posture, dim apartment lobby.
+- **Image prompt:** Akira in the current predominantly black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers, restrained posture, dim apartment lobby.
 - **Visual execution detail:**
   - **Camera / composition:** Medium shot Akira from three-quarter side; include torso and one guarded hand near his injured side.
   - **Blocking / continuity / acting:** He shifts weight carefully and shows a restrained wince. Keep the injury non-graphic and do not add bandages or new visible damage.
