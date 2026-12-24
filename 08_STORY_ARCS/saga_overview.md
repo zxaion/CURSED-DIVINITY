@@ -6,7 +6,7 @@ The seven sagas form one continuous main narrative. The first 200 chapters are a
 
 | Saga | Range | Chapters | Core function |
 |---|---:|---:|---|
-| I — The Awakening | 001–060 | 60 | Akira's ordinary life breaks after Amaya is abducted; the hidden world and Eidolon are revealed. |
+| I — The Broken Moon | 001–060 | 60 | Akira's ordinary life breaks after Amaya is abducted; the hidden world and Eidolon are revealed. |
 | II — Arcane Academy | 061–100 | 40 | Training, rivalries, teamwork, academy politics, and SOLARIUS's first awakening. |
 | III — The Lost Kingdom | 101–200 | 100 | Ancient civilization, suppressed history, lunar inheritance, Amaya's parallel thread, and TSUKUYOMI's first awakening. |
 | IV — Abyssal Descent | 201–300 | 100 | Abyss survival, cursed entities, identity costs, and deeper Astaroth history. |
