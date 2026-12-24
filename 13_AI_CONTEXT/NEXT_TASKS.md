@@ -1079,3 +1079,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop the full manga page script and verify the final page count is at or below 700.
 - [ ] Run a continuity review to confirm the local No. 4 Signal incident remains separate from all Saga I mysteries and evidence groups.
 - [ ] Submit FILM-S01 for publisher review only after script and visual reviews.
+
+
+## 2026-12-24 — FILM-S01 name and pacing revision
+- [x] Replace the all-Japanese-style film cast names with a mixed-origin naming set: Mateo Alvarez, Yui Navarro, Daniel Mercer, Aiko Laurent, Hugo Okabe, Rafael Costa, and Kenji Adler.
+- [x] Update every character design prompt and film package reference without changing character functions or approved visual identity details.
+- [x] Align the 260-page manga pacing with the supplied reference: Act I 1–65; Act II-A 66–140; Act II-B 141–205; Act III 206–260; approx. 100-minute runtime (90–110 range).
+- [ ] Continue detailed FILM-S01 page scripting using the act/sequence map; check page rhythm against dialogue density, visual beats, midpoint, All Is Lost, climax, and aftermath.
+- [ ] Generate and review the revised character and environment sheets; publisher approval remains pending.
