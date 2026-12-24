@@ -580,7 +580,7 @@ Begin with the provisional evaluation record moving into an institutional review
 
 ## 7. Production acceptance checklist
 
-- [x] 56 narrative panels, sequentially numbered 01–56; within the 45–70 range.
+- [x] 60 narrative panels, sequentially numbered 01–60; within the 45–70 range.
 - [x] Physical baseline, focus/decision task and controlled Eidolon-response observation have distinct purposes and outcomes.
 - [x] Akira's injury is handled conservatively, with no diagnosis, side assumption or recovery timeline.
 - [x] Physical weakness is not attributed entirely to injury; lack of conditioning and technique is also established.
