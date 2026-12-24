@@ -30,7 +30,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - Deep-black eyes. Preserve visible iris structure and small highlights so expressions remain readable; do not turn the eyes into featureless black voids.
 - Refined youthful face, defined but not exaggerated jawline, straight nose, balanced cheekbones. Tall, lean-athletic, long-limbed silhouette; do not make him bulky or childlike.
 - Baseline expression: relaxed, observant, slightly tired, subtly sarcastic. He is not emotionless; use small changes in eyelids, brows, mouth corners, and gaze.
-- Chapter 001 wardrobe: approved revised canonical daily outfit — predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white T-shirt, dark trousers, blue accent/strap, black-white-blue high-top sneakers. Keep the exact same outfit during the morning exit, street sequence, daytime routine, and evening return. The jacket may be removed only if the panel explicitly shows it being removed; this script does not require that.
+- Chapter 001 wardrobe: approved revised canonical daily outfit — predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white T-shirt, loose black cargo joggers with side cargo pockets and narrow cobalt-blue hanging straps, black-white-blue high-top sneakers. Keep the exact same outfit during the morning exit, street sequence, daytime routine, and evening return. The jacket may be removed only if the panel explicitly shows it being removed; this script does not require that.
 - Bedroom wake-up sequence may show him in a plain sleep shirt only while under the blanket / before dressing. Once he enters the kitchen dressed, retain the revised canonical daily outfit for the rest of the chapter.
 - No weapon, armor, combat stance, aura, transformation, supernatural ability, or implied combat skill.
 
@@ -38,7 +38,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - Age 21 (working profile; do not place age text in artwork).
 - Use the owner-approved Amaya reference as the identity authority.
 - Long, voluminous, flowing silver-lavender layered hair; softly curved strands and loose face-framing bangs. Cool violet-grey shadows with pale silver highlights. Keep hair length and overall silhouette stable.
-- Luminous lavender-purple eyes with clear iris detail.
+- violet eyes with clear iris detail.
 - Elegant mature-young facial design. Her expression changes naturally; do not keep the reference smile in every panel.
 - Signature dark-violet star-shaped dangling earrings with small metallic details. Keep both earrings consistent when the angle allows them to be seen; do not duplicate or redesign them.
 - Everyday outfit: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots, signature violet star earrings. Do not switch to the alternate black high-collar reference outfit in this domestic chapter.
@@ -121,7 +121,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Camera:** Eye-level view from the bedroom doorway, lens feel equivalent to a natural 35mm illustration perspective. Camera faces the bed at a slight diagonal.
 - **Composition:** Bed occupies center-left. Bedside table and smartphone sit on the near side of the bed. Window and curtains are in the background on the same wall established for this room. Leave negative space above the bed for later lettering if needed.
 - **Akira pose:** He lies diagonally across the bed, head on pillow near the headboard, one knee slightly bent beneath the blanket. One arm rests outside the blanket. His face is turned partly toward the bedside table but eyes remain shut.
-- **Clothing / hair:** plain white crew-neck T-shirt under the canonical black hooded jacket, no jacket. Messy deep-black hair flattened slightly on one side from sleep; keep the same face and hair color.
+- **Clothing / hair:** plain white crew-neck T-shirt only while asleep; the canonical black zip-front hooded jacket is off-frame and is put on before leaving the bedroom. Messy deep-black hair flattened slightly on one side from sleep; keep the same face and hair color.
 - **Expression:** Fully asleep; relaxed brows, closed mouth, no smile.
 - **Props:** Smartphone on bedside table vibrates with a simple alarm glow; one pen lies beside it. No readable phone text.
 - **Lighting:** Cool, low morning light through curtains; room still mostly dim.
@@ -170,7 +170,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Expression / gaze:** Patient, firm, mildly amused eyes directed at the blanket mound; lips neutral with a tiny restrained smile.
 - **Lighting:** Warm hallway light behind her creates a soft rim on hair; bedroom remains cooler.
 - **Text:** Amaya: “Akira. You have three minutes.”
-- **Image prompt:** Premium anime-stylized WEBTOON medium vertical shot from inside a modest bedroom toward its open doorway, Amaya Kurogane matching approved identity reference standing on the right third with arms loosely folded, long voluminous silver-lavender hair, lavender-purple eyes, violet star earrings, black high-neck top and soft lavender cardigan, calm firm expression looking at blanket-covered bed in lower-left foreground, warm hallway rim light against cool bedroom shadows, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium vertical shot from inside a modest bedroom toward its open doorway, Amaya Kurogane matching approved identity reference standing on the right third with arms loosely folded, long voluminous silver-lavender hair, violet eyes, violet star earrings, black high-neck top and soft lavender cardigan, calm firm expression looking at blanket-covered bed in lower-left foreground, warm hallway rim light against cool bedroom shadows, no text.
 
 ### PANEL 08 — One eye open
 - **Panel shape / crop:** Tight face close-up, approximately 5:4.
@@ -234,7 +234,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Gaze:** Directly toward Akira, just off-camera left.
 - **Lighting:** Warm soft daylight across the face; gentle lavender shadow under hair.
 - **Text:** Amaya: “You looked at it yesterday.”
-- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya Kurogane from eye level, approved silver-lavender layered hair, luminous lavender-purple eyes, violet star earring, elegant youthful face, chin slightly lowered and brows gently raised in a patient knowing expression with a restrained one-sided smile, looking just off-camera toward Akira, soft warm daylight, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya Kurogane from eye level, approved silver-lavender layered hair, violet eyes, violet star earring, elegant youthful face, chin slightly lowered and brows gently raised in a patient knowing expression with a restrained one-sided smile, looking just off-camera toward Akira, soft warm daylight, no text.
 
 ### PANEL 14 — Technical distinction
 - **Panel shape / crop:** Face close-up, approximately 5:4.
@@ -249,7 +249,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Panel shape / crop:** Medium-wide interior panel, approximately 16:10.
 - **Camera:** Eye-level from the living/dining side looking into the compact kitchen.
 - **Composition:** Kitchen counter and breakfast preparation occupy background-left. Akira enters from the short corridor on the right. The ceiling light fixture is visible near upper center. Amaya stands near the counter.
-- **Akira pose:** Walking in with shoulders relaxed, one hand brushing the doorframe or hanging naturally. Now wearing the complete revised canonical daily outfit: predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), white T-shirt, dark trousers, blue accent/strap, black-white-blue high-top sneakers. Do not show a partial or alternate outfit.
+- **Akira pose:** Walking in with shoulders relaxed, one hand brushing the doorframe or hanging naturally. Now wearing the complete revised canonical daily outfit: predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), white T-shirt, loose black cargo joggers with side cargo pockets and narrow cobalt-blue hanging straps, black-white-blue high-top sneakers. Do not show a partial or alternate outfit.
 - **Amaya pose:** Standing side-on at the counter, preparing a simple breakfast; one hand near a plate, the other near a pan or serving dish.
 - **Expressions:** Akira neutral and still waking up; Amaya focused on breakfast.
 - **Lighting:** Morning sunlight mixed with warm kitchen practical light.
@@ -340,7 +340,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Pose:** Amaya's left hand gently slides the small plate across the table. Her right hand rests near her own plate. Shoulders remain relaxed.
 - **Expression:** Practical, affectionate, matter-of-fact; slight softness around eyes, no sentimental smile.
 - **Text:** Amaya: “Eat first. Save the economy later.”
-- **Image prompt:** Premium anime-stylized WEBTOON medium close-up of Amaya Kurogane at breakfast, silver-lavender hair, lavender-purple eyes and violet star earrings consistent, gently sliding an extra small breakfast plate toward Akira with her left hand, composed affectionate expression, warm morning light, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON medium close-up of Amaya Kurogane at breakfast, silver-lavender hair, violet eyes and violet star earrings consistent, gently sliding an extra small breakfast plate toward Akira with her left hand, composed affectionate expression, warm morning light, no text.
 
 ### PANEL 25 — Quiet acceptance
 - **Panel shape / crop:** Face close-up with plate foreground, approximately 5:4.
@@ -531,7 +531,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Expression:** Warmth becomes careful seriousness. Brows settle, smile fades, eyes hold a question she has not fully decided to ask.
 - **Gaze:** Directly toward Akira off-camera left.
 - **Text:** Amaya: “Have you noticed anything strange lately?”
-- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya Kurogane at dinner, three-quarter angle from Akira's side, silver-lavender hair, lavender-purple eyes and violet star earring consistent, utensil lowered near plate, gaze lifting toward Akira with careful serious concern as her small smile fades, warm light with cool shadow at hair edge, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya Kurogane at dinner, three-quarter angle from Akira's side, silver-lavender hair, violet eyes and violet star earring consistent, utensil lowered near plate, gaze lifting toward Akira with careful serious concern as her small smile fades, warm light with cool shadow at hair edge, no text.
 
 ### PANEL 45 — Define strange
 - **Panel shape / crop:** Face close-up, approximately 5:4.
@@ -568,7 +568,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - **Expression:** She does not smile or laugh. Concern remains behind composed eyes; lips close gently. Avoid tears or overt distress.
 - **Lighting:** Warm key light remains, but one side of her face falls into a soft cool shadow.
 - **Text:** None. Let the held beat carry the meaning.
-- **Image prompt:** Premium anime-stylized WEBTOON static close-up of Amaya Kurogane holding Akira's gaze for a brief beat without laughing, composed lavender-purple eyes carrying restrained concern, lips gently closed, then gaze lowering slightly, silver-lavender hair framing her face, warm practical light with a soft cool shadow, no tears, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON static close-up of Amaya Kurogane holding Akira's gaze for a brief beat without laughing, composed violet eyes carrying restrained concern, lips gently closed, then gaze lowering slightly, silver-lavender hair framing her face, warm practical light with a soft cool shadow, no tears, no text.
 
 ### PANEL 49 — Separate rooms
 - **Panel shape / crop:** Tall corridor panel, approximately 2:3.
@@ -607,7 +607,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 ### Character QC
 - [ ] Akira face, hair silhouette, deep-black eyes, height/build, and revised canonical daily outfit match approved reference in every panel.
 - [ ] Akira wears only a plain sleep shirt during the wake-up sequence; the revised canonical daily outfit is consistent in every Akira panel.
-- [ ] Amaya's silver-lavender hair, lavender-purple eyes, violet star earrings, face identity, and Elegant Casual Design 01 remain consistent.
+- [ ] Amaya's silver-lavender hair, violet eyes, violet star earrings, face identity, and Elegant Casual Design 01 remain consistent.
 - [ ] Expressions vary according to the panel; no permanent smile or permanently emotionless face.
 - [ ] Hands show correct five-finger anatomy, natural thumb placement, and plausible wrist alignment.
 
