@@ -323,8 +323,8 @@ These are proposed setup/payoff placements, not immutable answers. Keep a separa
 
 ## Episode and panel production guidance
 
-- Standard target remains 40–60 vertical WEBTOON panels per episode.
-- A 45–55 panel average is a planning estimate, not a rigid rule.
+- Every main-series chapter must contain 45–70 narrative panels inclusive. Choose the count naturally for the chapter; 45 is the minimum and 70 is the maximum.
+- Production notes, visual-execution instructions, handoffs and chapter-end summaries are not counted as narrative panels.
 - Possible pacing pattern: opening hook, character/development, central conflict, escalation, ending hook or resolution.
 - Vary pacing for comedy, mystery, exploration, emotional scenes, and action. Do not force every chapter to end on a cliffhanger or contain a fight.
 - Each detailed chapter outline should specify: objective, POV, location, cast, conflict, emotional turn, new information, continuity changes, panel/scroll rhythm, and ending beat.
@@ -351,3 +351,15 @@ Do not silently promote these open questions to canon.
 - The 700-chapter allocation is: Saga I 001–060; Saga II 061–100; Saga III 101–200; Saga IV 201–300; Saga V 301–420; Saga VI 421–560; Saga VII 561–700.
 - Chapters 201–700 remain to be expanded in the master roadmap; their story material is not yet a finalized chapter list.
 - Development chapters, bonus/side stories, and movie/animation adaptation material use separate identifiers and do not count toward the 700 main chapters.
+
+
+## 2026-12-25 — Saga I Chapters 001–050 repair pass
+- Integrated the duplicated panel-production blocks in Chapter 009 and Chapters 011–024 into one authoritative panel sequence per chapter; Chapters 012–013 had their residual second visual-execution pass removed after its details were folded into the matching panels.
+- Chapter 010 now has one authoritative 50-panel script with expanded panel-specific visual descriptions; its former standalone blueprint is retained under `09_EPISODES/ARCHIVE/` as a superseded source.
+- Completed Camera and Image prompt fields for Chapters 004–009 and 050; Chapter 001's obsolete blue sleeve patch reference was removed, and its current owner-approved Akira outfit is applied.
+- Corrected Amaya eye-color wording to violet across affected Chapter 001–050 scripts.
+- Replaced Chapter 037's repeated evidence lesson with a 48-panel common-room character chapter. Chapter 032 now includes a mundane, consequential safety-boundary discrepancy noticed by Akira; Chapter 033's existing station shutdown remains a separate practical consequence.
+- Added non-identifying Amaya agency beats in Chapters 026, 034 and 041; Chapter 043 remains the first explicit transfer-level HOLD. No Amaya location, captor identity or route is disclosed.
+- Compressed repetitive beats in Chapters 040, 044 and 046; Chapter 044 and 046 now use 45 panels each. Chapter 050 now has 48 panels and defers the mark → buried signal → corridor-distortion sequence to Chapter 052.
+- Replaced continuity instructions leaking into the visuals of Chapters 029–030 with direct panel descriptions. Repetitive evaluation/terminology dialogue was varied in Chapters 034–035 and 042; Seraphine's repeated role statement was shortened in Chapter 048.
+- Project-wide main-chapter panel rule remains 45–70 inclusive. All visual generation, lettering, visual QC and publisher approval remain separate production gates.
