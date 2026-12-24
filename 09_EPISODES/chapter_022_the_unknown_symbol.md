@@ -57,6 +57,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** [SILENCE]
 - **Image prompt:** Akira Kurogane in a damaged modern apartment studying notebook and evidence, small practical bag nearby, subdued daylight, hand-painted anime manhwa, vertical composition.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide vertical establishing view from the living-room entrance toward the table. Keep the damaged apartment geometry recognizable and place Akira beside the table, with the small practical bag ready within reach.
+  - **Blocking/acting:** Akira stands with a guarded torso and slight weight shift away from his injured side. The notebook and two evidence sources are arranged deliberately, not scattered as a new clue.
+  - **Continuity:** Latest approved outfit. Pendant remains wrapped inside the bag; do not expose it. Subdued neutral daylight, no precise clock or date.
 
 ### PANEL 02
 - **Camera:** Close-up, notebook.
@@ -64,6 +68,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “A mark. That's all I have.”
 - **SFX:** Paper shift
 - **Image prompt:** Macro view of incomplete matching insignia fragments in pencil sketch and saved incident record, no complete emblem, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Macro tabletop insert with the notebook sketch and surviving incident-record fragment side by side. Keep both source materials visibly distinct in texture and edge shape.
+  - **Evidence lock:** Only the incomplete curved line and broken cross-stroke align. The marks remain rough and partial; no finished emblem, label, or added symbol geometry.
+  - **Lettering/props:** Preserve the exact thought, “A mark. That's all I have.” Paper movement is subtle; no magical alignment or overlay.
 
 ### PANEL 03
 - **Camera:** Medium close-up.
@@ -71,6 +79,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Camera click
 - **Image prompt:** Akira using smartphone to photograph notebook evidence, accurate hands, focused expression, grounded anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium close-up from a three-quarter angle, framing Akira's phone, notebook, and the two references in one readable composition.
+  - **Action/anatomy:** Akira photographs the references without lifting or rearranging the originals. Correct five-finger phone grip; keep the phone lens oriented toward the evidence.
+  - **UI:** No readable photo metadata, date, location, or app branding. The camera click is the only SFX.
 
 ### PANEL 04
 - **Camera:** Over-the-shoulder, laptop.
@@ -78,6 +90,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Keyboard taps
 - **Image prompt:** Over shoulder Akira at ordinary laptop searching public archive pages, generic interface without legible private data, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder shot from behind Akira toward an ordinary laptop on the apartment table. His shoulder and the upper-back stripe may be visible only if the angle naturally shows the jacket back.
+  - **UI/acting:** Plain public archive search page with generic fields and blurred results. Akira types a partial-shape query; no hacking interface, private records, or supernatural detection.
+  - **Continuity:** Keep the notebook and source pages near the laptop without merging them into the screen.
 
 ### PANEL 05
 - **Camera:** Close-up, screen.
@@ -85,6 +101,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira: “Nothing.”
 - **SFX:** —
 - **Image prompt:** Computer display with inconclusive public archive search results and simple generic thumbnails, no readable text, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Tight screen insert with a narrow edge of Akira's face reflected naturally in the display.
+  - **UI lock:** Show several unrelated generic results with no complete match. No legible personal data, named institution, exact place, or hidden result.
+  - **Acting:** “Nothing.” is a restrained conclusion, not a dramatic defeat. Do not add a new clue or a reaction from the pendant.
 
 ### PANEL 06
 - **Camera:** Medium profile.
@@ -92,6 +112,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira: “Slow down. Think.”
 - **SFX:** Chair creak
 - **Image prompt:** Akira pausing at desk and guarding injured side, restrained fatigue, black layered hair, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium profile shot at desk height, keeping Akira's upper body, chair, and laptop in frame.
+  - **Pose/acting:** He leans back only slightly, pauses, and protects the injured side with a small guarded movement. His expression shows fatigue and deliberate self-control.
+  - **Lettering:** Preserve “Slow down. Think.” as quiet self-direction. No visible wound or invented medical equipment.
 
 ### PANEL 07
 - **Camera:** Insert shot, old digital map.
@@ -99,6 +123,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Mouse click
 - **Image prompt:** Scanned aged municipal utility map on computer screen, faded lines and maintenance routes, no legible addresses, grounded manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Insert of the laptop screen at a shallow angle, with the scanned municipal utility map occupying most of the frame.
+  - **Map design:** Faded paper scan, thin utility lines, old transit spur, small maintenance marks, and labels too faded or small to read. Avoid legible street names, addresses, coordinates, or modern live-map markers.
+  - **Continuity:** This is an ordinary public map, not a supernatural diagram or a secret blueprint.
 
 ### PANEL 08
 - **Camera:** Extreme close-up, map detail.
@@ -106,6 +134,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Close-up faded utility map showing an incomplete curved maintenance symbol near an old transit line, paper texture, no readable place names, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme close-up of one small map region. The old transit spur should be identifiable through line geometry, not readable place names.
+  - **Evidence lock:** The partial curved mark resembles the sketch fragment but is not identical. Do not add the broken cross-stroke unless it is already visibly present in the source map; do not complete the symbol.
+  - **Mood:** Quiet discovery through careful comparison, with no glow, pulse, highlight effect, or animated overlay.
 
 ### PANEL 09
 - **Camera:** Close-up Akira, three-quarter angle.
@@ -113,6 +145,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira: “Similar. Not identical.”
 - **SFX:** —
 - **Image prompt:** Akira comparing phone photo with old utility map, thoughtful focused expression, natural lighting, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Three-quarter close-up of Akira, with the map and phone photograph visible as separate objects near the lower frame edge.
+  - **Acting:** His gaze alternates between the two references. Expression is cautious interest rather than certainty or excitement.
+  - **Lettering:** “Similar. Not identical.” is spoken softly. Keep deep-black eyes natural and unchanged.
 
 ### PANEL 10
 - **Camera:** Over-the-shoulder, notebook.
@@ -120,6 +156,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “Check the place. Don't assume.”
 - **SFX:** Pencil scratch
 - **Image prompt:** Notebook with simple map reference and handwritten question mark, Akira's hand, no exact address, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder insert of the notebook as Akira writes the district/transit-spur reference.
+  - **Writing:** The note may indicate an unverified lead and a question mark, but no exact address, readable street name, or definitive location label. Keep the handwriting modest and consistent with earlier notebook pages.
+  - **Anatomy/acting:** Natural pencil grip; his wrist and torso remain relaxed but guarded.
 
 ### PANEL 11
 - **Camera:** Close-up, bag.
@@ -127,6 +167,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Zipper
 - **Image prompt:** Practical small bag with notebook, phone, water and folded cloth containing a pendant, ordinary items, no glow, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up looking into the open small practical bag from slightly above. Phone, notebook, water, and folded pendant cloth are visible in a tidy, plausible arrangement.
+  - **Artifact lock:** The pendant stays fully concealed inside its cloth. No metallic edge, glow, symbol, or special reflection is visible.
+  - **Continuity:** This is the same bag that remains with Akira throughout the field sequence. No weapon or specialized equipment is added.
 
 ### PANEL 12
 - **Camera:** Wide shot, apartment doorway.
@@ -134,6 +178,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Key turn
 - **Image prompt:** Akira locking damaged apartment door with plain key, guarded injured posture, modern urban anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide view from just inside the apartment toward the damaged doorway, with Akira framed in profile as he locks it.
+  - **Action/props:** The plain spare key from Amaya turns the ordinary lock. Keep the key unmarked and the door damage unchanged; do not imply the key repairs or alters the door.
+  - **Pose/costume:** Akira leaves at a measured pace with the bag secured. Latest outfit remains exact; movement is guarded due to injury.
 
 ### PANEL 13
 - **Camera:** Wide establishing shot.
@@ -141,6 +189,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Distant traffic
 - **Image prompt:** Weathered urban transit district with closed station access, aging buildings and ordinary shops, overcast afternoon, cinematic vertical manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide establishing shot down an older city street. Layer ordinary shops and aging apartment blocks in the foreground; place the disused station entrance far enough back to feel like a destination, not a dramatic fortress.
+  - **Environment:** Weathered but inhabited urban district, modest signage rendered unreadable, practical utility poles and transit infrastructure. No ominous faction markings or abandoned-city apocalypse.
+  - **Lighting:** Overcast afternoon-like neutral daylight, without a precise time claim.
 
 ### PANEL 14
 - **Camera:** Medium tracking shot.
@@ -148,6 +200,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Footsteps, traffic
 - **Image prompt:** Akira walking cautiously through older city district while checking phone map, black hair, dark everyday outfit, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium tracking view from the sidewalk side, keeping Akira's full walking silhouette and the surrounding street context readable.
+  - **Pose/props:** He checks the phone map briefly while walking slowly. Bag strap sits naturally over the hoodie; notebook and pendant remain secured inside.
+  - **Injury/costume:** Compact stride and guarded torso. Show cargo joggers and high-top shoes consistently; back stripe only if camera sees the jacket back.
 
 ### PANEL 15
 - **Camera:** Low angle, ground detail.
@@ -155,6 +211,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Wind through fence
 - **Image prompt:** Cracked concrete, weeds and rusted maintenance fence near disused station, grounded atmospheric manhwa environment.
+- **Visual execution detail:**
+  - **Camera/composition:** Low ground-level insert along cracked concrete, weeds, and the rusted maintenance fence. Let the fence recede diagonally to establish the route.
+  - **Environment lock:** Weeds and cracks are ordinary neglect. Do not add footprints, blood, drag marks, scorch marks, residue, or evidence of a struggle.
+  - **SFX/mood:** Wind through the fence only. Keep the location grounded and quiet.
 
 ### PANEL 16
 - **Camera:** Medium shot, fence line.
@@ -162,6 +222,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira: “This should be it.”
 - **SFX:** Fence rattle
 - **Image prompt:** Akira examining faded maintenance marker on rusted fence beside abandoned transit service route, cautious posture, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium shot along the fence line, with Akira at one side and the faded maintenance marker in the same visual plane.
+  - **Blocking/acting:** Akira stops without leaning heavily on the fence. He checks the marker against the district reference on his phone, maintaining a careful distance.
+  - **Lettering:** “This should be it.” is tentative, not proof. Keep the fence and marker orientation consistent with later close-ups.
 
 ### PANEL 17
 - **Camera:** Close-up, marker.
@@ -169,6 +233,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Macro close-up of weathered metal maintenance marker with incomplete curved symbol, rust and scratches, no full emblem, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Macro close-up of the weathered metal marker, viewed nearly straight-on so its scratches remain legible as shapes.
+  - **Evidence lock:** Show only a worn partial curve. Rust, abrasion, and age obscure the mark; do not add a complete crest, text, or matching cross-stroke that the script does not specify.
+  - **Continuity:** This is a physical marker fixed to the fence, not a loose artifact or removable plate.
 
 ### PANEL 18
 - **Camera:** Over-the-shoulder.
@@ -176,6 +244,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “Three fragments. Still not a name.”
 - **SFX:** Camera click
 - **Image prompt:** Akira photographing worn symbol and comparing with notebook sketch, careful hands, realistic urban manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder view with the marker in the midground and Akira's notebook open in the foreground.
+  - **Action/anatomy:** Akira photographs the marker and compares it with his sketch while keeping a respectful gap from the fence. Correct phone grip and natural page handling.
+  - **Acting/evidence:** “Three fragments. Still not a name.” remains internal. The three references are visibly separate; do not merge them into a finished symbol.
 
 ### PANEL 19
 - **Camera:** Wide shot, station access.
@@ -183,6 +255,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Low wind
 - **Image prompt:** Abandoned transit service entrance descending into shadow, rusted railings and concrete walls, no people, atmospheric manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide establishing view beyond the fence toward the descending service entrance. Use railings and concrete planes to lead the eye down toward the sealed maintenance corridor.
+  - **Environment:** The access is disused and weathered but physically plausible. No visible portal, supernatural threshold, moving architecture, or readable station name.
+  - **Continuity:** This is the same entrance Akira approaches in Panels 20–22 and the same site later seen from the passage.
 
 ### PANEL 20
 - **Camera:** Medium shot.
@@ -190,6 +266,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira: “Someone's been here.”
 - **SFX:** Metal creak
 - **Image prompt:** Akira inspecting an existing bent opening in rusted fence, cautious body language, disused station, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium shot at the existing bent opening in the fence. Keep the bent metal edges and surrounding posts in frame to establish a single continuous gap.
+  - **Blocking/acting:** Akira inspects the gap before stepping through; he does not bend or cut the fence further. His expression registers prior access by someone else, not certainty about who.
+  - **Lettering/SFX:** “Someone's been here.” and the metal creak remain exact. No new footprints or identifiable tracks.
 
 ### PANEL 21
 - **Camera:** Close-up, Akira's hand.
@@ -197,6 +277,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Metal tick
 - **Image prompt:** Close-up hand lightly holding rusted fence for balance, anatomically correct five fingers, guarded movement, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close insert on Akira's hand touching the fence lightly, with enough wrist and sleeve visible to orient the contact.
+  - **Anatomy/pose:** Five fingers including thumb, natural pressure on the metal, no extra digits. His other arm stays near his torso to protect the injury.
+  - **Artifact continuity:** Bag remains on Akira; pendant remains wrapped and hidden. Do not show it reacting to the fence or marker.
 
 ### PANEL 22
 - **Camera:** Wide vertical shot, inner service yard.
@@ -204,6 +288,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Distant traffic fades
 - **Image prompt:** Akira entering overgrown disused transit service yard enclosed by concrete walls, muted urban light, vertical anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide vertical view from inside the service yard, looking back toward the fence as Akira steps in. Concrete walls and utility cabinets define the yard's boundaries.
+  - **Blocking:** Akira remains near the entry route rather than walking deep into the yard. His bag is secure and his posture cautious.
+  - **Sound/environment:** City traffic becomes muted through the concrete enclosure. No supernatural sound treatment or sudden lighting change.
 
 ### PANEL 23
 - **Camera:** Long lens, deep background.
@@ -211,6 +299,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Heavy scrape, distant
 - **Image prompt:** Distant partially obscured hostile creature silhouette moving behind utility cabinets in abandoned station yard, no gore, no clear species, atmospheric manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Long-lens view through a narrow gap between utility cabinets. Keep the creature small in frame and partially blocked by the cabinet edges.
+  - **Creature design:** A tall, narrow, asymmetrical charcoal silhouette passes behind the cabinets. Allow only a fleeting fractured pale-mask fragment and the faint suggestion of narrow crimson eye slits to register; one shoulder line may appear uneven. Do not reveal the chest core or full anatomy.
+  - **Continuity/mood:** The creature is distant and moving across the far end of the yard, not approaching Akira. No attack, gore, wings, horns, tail, weapon, or explicit species cue.
 
 ### PANEL 24
 - **Camera:** Close-up Akira.
@@ -218,6 +310,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “That isn't a stray dog.”
 - **SFX:** [SILENCE]
 - **Image prompt:** Close-up Akira freezing in wary alertness, deep-black eyes, subtle tension, no supernatural eye effects, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up on Akira from a slightly low three-quarter angle, with the cabinet edge soft in the foreground.
+  - **Acting:** His curiosity stops immediately; eyes widen a fraction and his shoulders become still. He does not shout or reach for a weapon.
+  - **Lettering:** “That isn't a stray dog.” is internal. Keep his eyes deep black and ordinary; no special perception effect.
 
 ### PANEL 25
 - **Camera:** Low wide shot, cover.
@@ -225,6 +321,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Shoe scrape
 - **Image prompt:** Akira carefully taking cover behind concrete utility cabinet, distant creature blurred in background, restrained manhwa suspense.
+- **Visual execution detail:**
+  - **Camera/composition:** Low wide shot from behind a concrete utility cabinet, using the cabinet as a strong foreground block and Akira as a partially concealed figure.
+  - **Blocking/pose:** Akira lowers himself carefully behind cover without dropping to the ground or straining his injured side. Keep the creature's distant position readable but indistinct.
+  - **Continuity:** He avoids the creature rather than preparing to fight. No improvised weapon, power stance, or dramatic leap.
 
 ### PANEL 26
 - **Camera:** Long shot through structural gap.
@@ -232,6 +332,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Slow uneven footsteps
 - **Image prompt:** Partially obscured creature silhouette patrolling far side of abandoned service yard, concrete structures, no attack, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Long shot across the yard through a structural gap. Cabinet rows and a maintenance structure create layered depth.
+  - **Creature movement:** The same tall narrow silhouette patrols laterally along the far side, briefly exposing the fractured mask profile before passing behind the maintenance structure. Preserve the asymmetrical shoulder and charcoal surface; keep the chest area hidden.
+  - **Action lock:** The creature does not see, chase, attack, or approach Akira. Slow uneven footsteps remain distant; no additional SFX.
 
 ### PANEL 27
 - **Camera:** Close-up, Akira's phone.
@@ -239,6 +343,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Soft tap
 - **Image prompt:** Close-up smartphone being silenced in Akira's hand, generic interface, accurate fingers, muted lighting, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of Akira's phone in one hand, framed against the dark concrete cover.
+  - **Action/UI:** He silences the phone and lowers brightness using an ordinary control. Screen content is generic and unreadable; no tracking, detection, or special device function.
+  - **Anatomy/continuity:** Correct five-finger grip. His other hand remains close to his injured side; bag strap remains visible where practical.
 
 ### PANEL 28
 - **Camera:** Medium tracking shot.
@@ -246,6 +354,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Cloth rustle
 - **Image prompt:** Akira moving cautiously along concrete wall toward abandoned service entrance, careful injured posture, suspenseful manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium tracking shot parallel to the concrete wall, camera slightly behind Akira to show the route toward the service entrance.
+  - **Movement:** Akira moves only after the creature is out of sight. Steps are short and quiet; one hand may hover near the wall for balance without making him appear superhuman.
+  - **Environment:** Keep the same wall, cabinet line, and yard direction. No sudden location jump or new cover object.
 
 ### PANEL 29
 - **Camera:** Wide shot, sealed door.
@@ -253,6 +365,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Faint wind
 - **Image prompt:** Heavy sealed maintenance door at end of narrow abandoned station passage, old sealant and metal braces, cinematic vertical manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide shot down the narrow passage toward the heavy sealed service door. Use converging concrete lines to make the door the clear endpoint.
+  - **Door continuity:** Old sealant and newer metal braces remain visible around the frame. The door is closed and stationary, with no light leaking through.
+  - **Mood:** Low practical ambient light and muted cool shadows. Do not frame it as a portal or imply it is already opening.
 
 ### PANEL 30
 - **Camera:** Close-up, door surface.
@@ -260,6 +376,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Macro view of incomplete scratched symbol on old sealed service door, curved stroke and broken cross mark, no glow, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Macro close-up of the door surface beside the frame, with scratches and metal grain in crisp focus.
+  - **Evidence lock:** The partial mark consists of the curved stroke and broken cross-stroke resemblance described in the script. It remains scratched into the surface, incomplete, and physically inert.
+  - **Negative constraints:** No glow, light emission, moving scratches, complete crest, readable inscription, or pendant connection.
 
 ### PANEL 31
 - **Camera:** Over-the-shoulder.
@@ -267,6 +387,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira: “There you are.”
 - **SFX:** Paper rustle
 - **Image prompt:** Akira comparing notebook sketch to incomplete mark on sealed service door, ordinary visual matching, no magic, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder composition from behind Akira, notebook held beside the door at a slight angle. Both the page and the scratched fragment should be visible at comparable scale.
+  - **Blocking/anatomy:** Akira holds the notebook without touching the mark or door. Hands are anatomically correct; the injured side remains guarded.
+  - **Acting:** “There you are.” is a quiet recognition of a visual resemblance, not proof of the symbol's meaning.
 
 ### PANEL 32
 - **Camera:** Close-up Akira.
@@ -274,6 +398,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “Sealed from this side… or reinforced after?”
 - **SFX:** —
 - **Image prompt:** Close-up Akira examining sealed maintenance door and metal braces, thoughtful expression, grounded manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up three-quarter profile of Akira with the reinforced door blurred behind him.
+  - **Acting:** His gaze shifts from the mark to the braces and sealant. He looks analytical but uncertain; no attempt to open or damage the door.
+  - **Lettering:** Preserve the exact internal question. Keep the sealed door closed and all hardware unchanged.
 
 ### PANEL 33
 - **Camera:** Insert shot, door frame.
@@ -281,6 +409,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Close-up door latch and frame showing a small disturbed strip amid dust and rust, realistic texture, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Tight insert on the latch-side door frame, with dust and rust texture clearly differentiated.
+  - **Evidence:** A narrow strip near the latch is disturbed amid older dust. Keep it small and ambiguous; no fingerprints, tool marks, fresh footprints, or identifiable access method.
+  - **Continuity:** The door remains shut, sealed, and undamaged. Do not imply who disturbed the strip or when.
 
 ### PANEL 34
 - **Camera:** Medium shot, Akira's profile.
@@ -288,6 +420,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “I'm not alone here.”
 - **SFX:** Distant metallic knock
 - **Image prompt:** Akira looking back down empty abandoned station passage, cautious profile, deep shadows, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium profile shot of Akira looking back down the passage toward the yard. The door remains behind him in soft focus.
+  - **Acting/blocking:** He pauses and listens without turning his whole body sharply. His hand stays near the wall for balance; posture shows caution and injury.
+  - **SFX/mood:** The distant metallic knock comes from an unspecified direction. Do not show its source or connect it to the creature or figures.
 
 ### PANEL 35
 - **Camera:** Long shot, through broken partition.
@@ -295,6 +431,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Low indistinct voices
 - **Image prompt:** Two unidentified distant human silhouettes talking behind broken concrete partition in abandoned transit service corridor, faces obscured, manhwa suspense.
+- **Visual execution detail:**
+  - **Camera/composition:** Long shot through the broken partition into the parallel maintenance passage. The two figures are small and separated by the concrete framing.
+  - **Identity lock:** Both are anonymous human silhouettes in practical dark clothing. Keep faces, hair, accessories, insignia, weapons, and species traits unreadable.
+  - **Geography:** Their passage runs parallel to Akira's route; do not place them inside the sealed door or reveal a connecting doorway.
 
 ### PANEL 36
 - **Camera:** Akira POV, narrow gap.
@@ -302,6 +442,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** View through narrow concrete gap toward two indistinct figures in dark practical clothing, no visible symbols or faces, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Akira's POV through the narrow concrete gap. Use a natural partial obstruction from the broken partition.
+  - **Visual restraint:** Show only fragments of sleeves, shoulders, stance, and movement. No facial close-up, logo, badge, unique color accent, or identifying equipment.
+  - **Continuity:** The figures remain at a distance. Akira has not been noticed yet.
 
 ### PANEL 37
 - **Camera:** Medium close-up on first figure, distant.
@@ -309,6 +453,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Figure 1: “The lunar extraction is complete.”
 - **SFX:** —
 - **Image prompt:** Distant unidentified figure speaking quietly in abandoned maintenance corridor, face obscured, subdued shadow, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Distant medium close-up of Figure 1, framed by the partition so the face remains obscured. The sealed corridor may sit as a soft background direction.
+  - **Acting/lettering:** Figure 1 speaks quietly and matter-of-factly. Preserve the exact line: “The lunar extraction is complete.” Do not add emphasis, explanatory gesture, or visual flashback.
+  - **Identity lock:** No distinguishing features or faction details. The phrase is heard but not interpreted.
 
 ### PANEL 38
 - **Camera:** Medium close-up on second figure.
@@ -316,6 +464,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Figure 2: “Then why is the perimeter still marked as failed?”
 - **SFX:** —
 - **Image prompt:** Distant second unidentified figure responding tensely, face obscured by shadow, practical dark clothing, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Distant medium close-up of Figure 2, with a slightly different partition edge to keep the two silhouettes spatially distinct.
+  - **Acting/lettering:** Figure 2 turns sharply with restrained dissatisfaction. Preserve the exact line: “Then why is the perimeter still marked as failed?”
+  - **Continuity:** Do not show a screen, map, emblem, or object that explains “perimeter” or “failed.” No identity cues.
 
 ### PANEL 39
 - **Camera:** Close-up Akira behind cover.
@@ -323,6 +475,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “Lunar… extraction?”
 - **SFX:** —
 - **Image prompt:** Close-up Akira listening from cover, focused eyes, restrained tension, no supernatural visual effects, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of Akira behind cover, with one eye and part of the partition edge in frame.
+  - **Acting:** He processes the phrase without understanding it; slight brow tension, no sudden realization. His gaze remains fixed on the distant figures.
+  - **Thought/continuity:** “Lunar… extraction?” remains internal. No Amaya cutaway, pendant insert, memory image, or lore visualization.
 
 ### PANEL 40
 - **Camera:** Two-shot, distant figures.
@@ -330,6 +486,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Figure 1: “Someone was supposed to clear this access.”
 - **SFX:** —
 - **Image prompt:** Two unidentified figures conversing in shadowed abandoned station corridor, one glancing toward yard, faces unreadable, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Two-figure distant composition, with Figure 1 slightly nearer the sealed corridor and Figure 2 offset behind.
+  - **Acting/lettering:** Figure 1 glances toward the yard and lowers their voice. Preserve the exact line: “Someone was supposed to clear this access.”
+  - **Identity/geography:** Keep faces hidden and the parallel passage layout stable. Do not reveal who was meant to clear the access or what access means.
 
 ### PANEL 41
 - **Camera:** Extreme close-up, Akira's shoe.
@@ -337,6 +497,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Tik
 - **Image prompt:** Close-up shoe nudging a small loose pebble on dusty concrete, subtle movement, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme close-up at ground level on Akira's shoe and dusty concrete. Keep only the shoe edge, pebble, and floor plane in focus.
+  - **Action/costume:** Akira shifts weight carefully to ease his injured side; the sole nudges a small loose pebble accidentally. Use the approved black-white-blue high-top sneaker design.
+  - **SFX:** “Tik” is the only sound. No exaggerated impact or sudden athletic movement.
 
 ### PANEL 42
 - **Camera:** Close-up, pebble.
@@ -344,6 +508,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** TINK
 - **Image prompt:** Small pebble rolling into metal drain cover on dusty abandoned corridor floor, macro perspective, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Macro floor-level tracking composition following the pebble toward a fixed metal drain cover.
+  - **Action/environment:** Pebble rolls a short plausible distance and taps the drain cover. The drain remains fixed; no hidden passage or opening is revealed.
+  - **SFX:** Preserve “TINK” exactly. No additional debris or secondary movement.
 
 ### PANEL 43
 - **Camera:** Medium shot, figures turn.
@@ -351,6 +519,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Figure 2: “Did you hear that?”
 - **SFX:** [SILENCE]
 - **Image prompt:** Two unidentified figures abruptly turning toward a faint sound in abandoned corridor, faces hidden, tense anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium distant shot of both figures turning toward the sound, framed by the same broken partition.
+  - **Acting:** Their conversation stops simultaneously; one turns first and the other follows. Keep the response human and restrained, not supernatural.
+  - **Lettering:** Figure 2 says exactly, “Did you hear that?” Do not show either figure spotting Akira yet.
 
 ### PANEL 44
 - **Camera:** Close-up Akira.
@@ -358,6 +530,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira (thought): “Don't move.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira holding still behind concrete cover, tense controlled expression, injured side guarded, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of Akira crouched or held low behind the concrete cover, camera level with his face.
+  - **Pose/acting:** He freezes, jaw set, eyes fixed toward the passage. Keep one shoulder guarded and avoid a strained deep crouch that contradicts his injury.
+  - **Thought:** “Don't move.” is internal. No aura, breath mist, special hearing visual, or supernatural awareness.
 
 ### PANEL 45
 - **Camera:** Wide shot, corridor depth.
@@ -365,6 +541,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Footsteps fade
 - **Image prompt:** Empty abandoned station maintenance corridor after two silhouettes disappear, deep perspective and concrete shadows, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide shot down the parallel corridor after the figures move out of sight. Keep the broken partition in the foreground and the corridor's depth empty.
+  - **Movement lock:** Their departure is shown only through fading footsteps and absence. Do not reveal a door, tunnel, teleportation, route, or exact direction.
+  - **Mood:** Empty space and uncertainty, not a confirmed disappearance. Preserve ordinary concrete geometry.
 
 ### PANEL 46
 - **Camera:** Medium shot from behind Akira.
@@ -372,6 +552,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** Quiet shoe movement
 - **Image prompt:** Rear view Akira cautiously retreating along narrow concrete passage, guarded injury, abandoned station, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium rear view of Akira beginning to retreat toward the yard. Include the wall as a continuous guide toward the known entry route.
+  - **Movement/continuity:** He keeps one hand near the wall for balance and takes a careful step. Bag remains on his shoulder; notebook and pendant stay secured.
+  - **Costume:** Back stripe may be visible because this is a rear angle; keep it narrow and only on the upper back. No extra jacket markings.
 
 ### PANEL 47
 - **Camera:** Extreme close-up, shoulder and hand.
@@ -379,6 +563,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** GRIP
 - **Image prompt:** Close-up unknown hand gripping Akira's shoulder from behind, nonviolent capture, accurate hand anatomy, suspenseful painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme close-up of an unknown hand closing around Akira's shoulder from behind. Crop the arm and person so identity remains concealed.
+  - **Contact/anatomy:** The grip stops Akira without a strike, twist, or visible injury. Show five fingers and a natural thumb placement over the hoodie fabric.
+  - **Continuity:** No Soren-specific glove, insignia, wrist device, sleeve accent, or identifiable costume feature. Preserve the bag strap and jacket construction.
 
 ### PANEL 48
 - **Camera:** Close-up Akira, side angle.
@@ -386,6 +574,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Akira: “—!”
 - **SFX:** Fabric pull
 - **Image prompt:** Close-up Akira startled as someone restrains his shoulder from behind, no injury detail, deep-black eyes, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Tight side close-up on Akira's face and shoulder, with the unknown hand still holding him at the frame edge.
+  - **Acting:** His eyes widen and he begins a restrained turn but cannot complete it. The surprise is immediate, not a power response.
+  - **Physical continuity:** The grip is controlled and non-injurious. Keep his injured side protected and preserve the exact fabric pull SFX.
 
 ### PANEL 49
 - **Camera:** Over-the-shoulder, unknown person's silhouette.
@@ -393,6 +585,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** Unknown person: “If I wanted you dead, you wouldn't have heard me.”
 - **SFX:** [SILENCE]
 - **Image prompt:** Over shoulder view of Akira and an unidentified person standing behind him in abandoned station corridor, face concealed beyond frame, tense restrained encounter, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder shot from behind Akira toward the unknown person's cropped silhouette. Keep the face entirely outside the frame.
+  - **Blocking/lettering:** The hand remains on Akira's shoulder without tightening. Deliver the exact line: “If I wanted you dead, you wouldn't have heard me.” Use a calm, low, controlled delivery.
+  - **Reveal lock:** No hair, eye color, insignia, face, field device, or distinctive feature that would identify Soren before Chapter 023.
 
 ### PANEL 50
 - **Camera:** Extreme close-up on Akira's eyes, with the unknown figure blurred behind.
@@ -400,6 +596,10 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **Dialogue:** —
 - **SFX:** [SILENCE]
 - **Image prompt:** Extreme close-up Akira's alert deep-black eyes, blurred unknown figure behind, partial marked sealed door in background, dramatic vertical manhwa cliffhanger.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme close-up on Akira's alert deep-black eyes. Keep the unknown figure blurred behind him and the sealed door's partial mark faintly visible in the soft background.
+  - **Acting:** Akira realizes the person approached without him noticing. Show alert surprise and physical stillness, not supernatural perception or fear exaggeration.
+  - **Cliffhanger/continuity:** End on the unidentified presence. Preserve the door and incomplete mark as background anchors; do not show the person's face, reveal a name, add dialogue, or imply the pendant detected them.
 
 ## 5. Chapter-end state
 
@@ -457,256 +657,6 @@ A hostile creature patrols the perimeter. Akira avoids it rather than fighting. 
 - **No premature reveals:** Do not name Soren Vale or the Eclipse Order, explain the symbol, open the sealed door, identify the two figures, explain the creature, reveal Amaya's location, explain the pendant, or define either overheard phrase.
 
 ## 7.2 Panel-specific visual execution
-
-#### PANEL 01 — VISUAL EXECUTION
-- **Camera/composition:** Wide vertical establishing view from the living-room entrance toward the table. Keep the damaged apartment geometry recognizable and place Akira beside the table, with the small practical bag ready within reach.
-- **Blocking/acting:** Akira stands with a guarded torso and slight weight shift away from his injured side. The notebook and two evidence sources are arranged deliberately, not scattered as a new clue.
-- **Continuity:** Latest approved outfit. Pendant remains wrapped inside the bag; do not expose it. Subdued neutral daylight, no precise clock or date.
-
-#### PANEL 02 — VISUAL EXECUTION
-- **Camera/composition:** Macro tabletop insert with the notebook sketch and surviving incident-record fragment side by side. Keep both source materials visibly distinct in texture and edge shape.
-- **Evidence lock:** Only the incomplete curved line and broken cross-stroke align. The marks remain rough and partial; no finished emblem, label, or added symbol geometry.
-- **Lettering/props:** Preserve the exact thought, “A mark. That's all I have.” Paper movement is subtle; no magical alignment or overlay.
-
-#### PANEL 03 — VISUAL EXECUTION
-- **Camera/composition:** Medium close-up from a three-quarter angle, framing Akira's phone, notebook, and the two references in one readable composition.
-- **Action/anatomy:** Akira photographs the references without lifting or rearranging the originals. Correct five-finger phone grip; keep the phone lens oriented toward the evidence.
-- **UI:** No readable photo metadata, date, location, or app branding. The camera click is the only SFX.
-
-#### PANEL 04 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder shot from behind Akira toward an ordinary laptop on the apartment table. His shoulder and the upper-back stripe may be visible only if the angle naturally shows the jacket back.
-- **UI/acting:** Plain public archive search page with generic fields and blurred results. Akira types a partial-shape query; no hacking interface, private records, or supernatural detection.
-- **Continuity:** Keep the notebook and source pages near the laptop without merging them into the screen.
-
-#### PANEL 05 — VISUAL EXECUTION
-- **Camera/composition:** Tight screen insert with a narrow edge of Akira's face reflected naturally in the display.
-- **UI lock:** Show several unrelated generic results with no complete match. No legible personal data, named institution, exact place, or hidden result.
-- **Acting:** “Nothing.” is a restrained conclusion, not a dramatic defeat. Do not add a new clue or a reaction from the pendant.
-
-#### PANEL 06 — VISUAL EXECUTION
-- **Camera/composition:** Medium profile shot at desk height, keeping Akira's upper body, chair, and laptop in frame.
-- **Pose/acting:** He leans back only slightly, pauses, and protects the injured side with a small guarded movement. His expression shows fatigue and deliberate self-control.
-- **Lettering:** Preserve “Slow down. Think.” as quiet self-direction. No visible wound or invented medical equipment.
-
-#### PANEL 07 — VISUAL EXECUTION
-- **Camera/composition:** Insert of the laptop screen at a shallow angle, with the scanned municipal utility map occupying most of the frame.
-- **Map design:** Faded paper scan, thin utility lines, old transit spur, small maintenance marks, and labels too faded or small to read. Avoid legible street names, addresses, coordinates, or modern live-map markers.
-- **Continuity:** This is an ordinary public map, not a supernatural diagram or a secret blueprint.
-
-#### PANEL 08 — VISUAL EXECUTION
-- **Camera/composition:** Extreme close-up of one small map region. The old transit spur should be identifiable through line geometry, not readable place names.
-- **Evidence lock:** The partial curved mark resembles the sketch fragment but is not identical. Do not add the broken cross-stroke unless it is already visibly present in the source map; do not complete the symbol.
-- **Mood:** Quiet discovery through careful comparison, with no glow, pulse, highlight effect, or animated overlay.
-
-#### PANEL 09 — VISUAL EXECUTION
-- **Camera/composition:** Three-quarter close-up of Akira, with the map and phone photograph visible as separate objects near the lower frame edge.
-- **Acting:** His gaze alternates between the two references. Expression is cautious interest rather than certainty or excitement.
-- **Lettering:** “Similar. Not identical.” is spoken softly. Keep deep-black eyes natural and unchanged.
-
-#### PANEL 10 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder insert of the notebook as Akira writes the district/transit-spur reference.
-- **Writing:** The note may indicate an unverified lead and a question mark, but no exact address, readable street name, or definitive location label. Keep the handwriting modest and consistent with earlier notebook pages.
-- **Anatomy/acting:** Natural pencil grip; his wrist and torso remain relaxed but guarded.
-
-#### PANEL 11 — VISUAL EXECUTION
-- **Camera/composition:** Close-up looking into the open small practical bag from slightly above. Phone, notebook, water, and folded pendant cloth are visible in a tidy, plausible arrangement.
-- **Artifact lock:** The pendant stays fully concealed inside its cloth. No metallic edge, glow, symbol, or special reflection is visible.
-- **Continuity:** This is the same bag that remains with Akira throughout the field sequence. No weapon or specialized equipment is added.
-
-#### PANEL 12 — VISUAL EXECUTION
-- **Camera/composition:** Wide view from just inside the apartment toward the damaged doorway, with Akira framed in profile as he locks it.
-- **Action/props:** The plain spare key from Amaya turns the ordinary lock. Keep the key unmarked and the door damage unchanged; do not imply the key repairs or alters the door.
-- **Pose/costume:** Akira leaves at a measured pace with the bag secured. Latest outfit remains exact; movement is guarded due to injury.
-
-#### PANEL 13 — VISUAL EXECUTION
-- **Camera/composition:** Wide establishing shot down an older city street. Layer ordinary shops and aging apartment blocks in the foreground; place the disused station entrance far enough back to feel like a destination, not a dramatic fortress.
-- **Environment:** Weathered but inhabited urban district, modest signage rendered unreadable, practical utility poles and transit infrastructure. No ominous faction markings or abandoned-city apocalypse.
-- **Lighting:** Overcast afternoon-like neutral daylight, without a precise time claim.
-
-#### PANEL 14 — VISUAL EXECUTION
-- **Camera/composition:** Medium tracking view from the sidewalk side, keeping Akira's full walking silhouette and the surrounding street context readable.
-- **Pose/props:** He checks the phone map briefly while walking slowly. Bag strap sits naturally over the hoodie; notebook and pendant remain secured inside.
-- **Injury/costume:** Compact stride and guarded torso. Show cargo joggers and high-top shoes consistently; back stripe only if camera sees the jacket back.
-
-#### PANEL 15 — VISUAL EXECUTION
-- **Camera/composition:** Low ground-level insert along cracked concrete, weeds, and the rusted maintenance fence. Let the fence recede diagonally to establish the route.
-- **Environment lock:** Weeds and cracks are ordinary neglect. Do not add footprints, blood, drag marks, scorch marks, residue, or evidence of a struggle.
-- **SFX/mood:** Wind through the fence only. Keep the location grounded and quiet.
-
-#### PANEL 16 — VISUAL EXECUTION
-- **Camera/composition:** Medium shot along the fence line, with Akira at one side and the faded maintenance marker in the same visual plane.
-- **Blocking/acting:** Akira stops without leaning heavily on the fence. He checks the marker against the district reference on his phone, maintaining a careful distance.
-- **Lettering:** “This should be it.” is tentative, not proof. Keep the fence and marker orientation consistent with later close-ups.
-
-#### PANEL 17 — VISUAL EXECUTION
-- **Camera/composition:** Macro close-up of the weathered metal marker, viewed nearly straight-on so its scratches remain legible as shapes.
-- **Evidence lock:** Show only a worn partial curve. Rust, abrasion, and age obscure the mark; do not add a complete crest, text, or matching cross-stroke that the script does not specify.
-- **Continuity:** This is a physical marker fixed to the fence, not a loose artifact or removable plate.
-
-#### PANEL 18 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder view with the marker in the midground and Akira's notebook open in the foreground.
-- **Action/anatomy:** Akira photographs the marker and compares it with his sketch while keeping a respectful gap from the fence. Correct phone grip and natural page handling.
-- **Acting/evidence:** “Three fragments. Still not a name.” remains internal. The three references are visibly separate; do not merge them into a finished symbol.
-
-#### PANEL 19 — VISUAL EXECUTION
-- **Camera/composition:** Wide establishing view beyond the fence toward the descending service entrance. Use railings and concrete planes to lead the eye down toward the sealed maintenance corridor.
-- **Environment:** The access is disused and weathered but physically plausible. No visible portal, supernatural threshold, moving architecture, or readable station name.
-- **Continuity:** This is the same entrance Akira approaches in Panels 20–22 and the same site later seen from the passage.
-
-#### PANEL 20 — VISUAL EXECUTION
-- **Camera/composition:** Medium shot at the existing bent opening in the fence. Keep the bent metal edges and surrounding posts in frame to establish a single continuous gap.
-- **Blocking/acting:** Akira inspects the gap before stepping through; he does not bend or cut the fence further. His expression registers prior access by someone else, not certainty about who.
-- **Lettering/SFX:** “Someone's been here.” and the metal creak remain exact. No new footprints or identifiable tracks.
-
-#### PANEL 21 — VISUAL EXECUTION
-- **Camera/composition:** Close insert on Akira's hand touching the fence lightly, with enough wrist and sleeve visible to orient the contact.
-- **Anatomy/pose:** Five fingers including thumb, natural pressure on the metal, no extra digits. His other arm stays near his torso to protect the injury.
-- **Artifact continuity:** Bag remains on Akira; pendant remains wrapped and hidden. Do not show it reacting to the fence or marker.
-
-#### PANEL 22 — VISUAL EXECUTION
-- **Camera/composition:** Wide vertical view from inside the service yard, looking back toward the fence as Akira steps in. Concrete walls and utility cabinets define the yard's boundaries.
-- **Blocking:** Akira remains near the entry route rather than walking deep into the yard. His bag is secure and his posture cautious.
-- **Sound/environment:** City traffic becomes muted through the concrete enclosure. No supernatural sound treatment or sudden lighting change.
-
-#### PANEL 23 — VISUAL EXECUTION
-- **Camera/composition:** Long-lens view through a narrow gap between utility cabinets. Keep the creature small in frame and partially blocked by the cabinet edges.
-- **Creature design:** A tall, narrow, asymmetrical charcoal silhouette passes behind the cabinets. Allow only a fleeting fractured pale-mask fragment and the faint suggestion of narrow crimson eye slits to register; one shoulder line may appear uneven. Do not reveal the chest core or full anatomy.
-- **Continuity/mood:** The creature is distant and moving across the far end of the yard, not approaching Akira. No attack, gore, wings, horns, tail, weapon, or explicit species cue.
-
-#### PANEL 24 — VISUAL EXECUTION
-- **Camera/composition:** Close-up on Akira from a slightly low three-quarter angle, with the cabinet edge soft in the foreground.
-- **Acting:** His curiosity stops immediately; eyes widen a fraction and his shoulders become still. He does not shout or reach for a weapon.
-- **Lettering:** “That isn't a stray dog.” is internal. Keep his eyes deep black and ordinary; no special perception effect.
-
-#### PANEL 25 — VISUAL EXECUTION
-- **Camera/composition:** Low wide shot from behind a concrete utility cabinet, using the cabinet as a strong foreground block and Akira as a partially concealed figure.
-- **Blocking/pose:** Akira lowers himself carefully behind cover without dropping to the ground or straining his injured side. Keep the creature's distant position readable but indistinct.
-- **Continuity:** He avoids the creature rather than preparing to fight. No improvised weapon, power stance, or dramatic leap.
-
-#### PANEL 26 — VISUAL EXECUTION
-- **Camera/composition:** Long shot across the yard through a structural gap. Cabinet rows and a maintenance structure create layered depth.
-- **Creature movement:** The same tall narrow silhouette patrols laterally along the far side, briefly exposing the fractured mask profile before passing behind the maintenance structure. Preserve the asymmetrical shoulder and charcoal surface; keep the chest area hidden.
-- **Action lock:** The creature does not see, chase, attack, or approach Akira. Slow uneven footsteps remain distant; no additional SFX.
-
-#### PANEL 27 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of Akira's phone in one hand, framed against the dark concrete cover.
-- **Action/UI:** He silences the phone and lowers brightness using an ordinary control. Screen content is generic and unreadable; no tracking, detection, or special device function.
-- **Anatomy/continuity:** Correct five-finger grip. His other hand remains close to his injured side; bag strap remains visible where practical.
-
-#### PANEL 28 — VISUAL EXECUTION
-- **Camera/composition:** Medium tracking shot parallel to the concrete wall, camera slightly behind Akira to show the route toward the service entrance.
-- **Movement:** Akira moves only after the creature is out of sight. Steps are short and quiet; one hand may hover near the wall for balance without making him appear superhuman.
-- **Environment:** Keep the same wall, cabinet line, and yard direction. No sudden location jump or new cover object.
-
-#### PANEL 29 — VISUAL EXECUTION
-- **Camera/composition:** Wide shot down the narrow passage toward the heavy sealed service door. Use converging concrete lines to make the door the clear endpoint.
-- **Door continuity:** Old sealant and newer metal braces remain visible around the frame. The door is closed and stationary, with no light leaking through.
-- **Mood:** Low practical ambient light and muted cool shadows. Do not frame it as a portal or imply it is already opening.
-
-#### PANEL 30 — VISUAL EXECUTION
-- **Camera/composition:** Macro close-up of the door surface beside the frame, with scratches and metal grain in crisp focus.
-- **Evidence lock:** The partial mark consists of the curved stroke and broken cross-stroke resemblance described in the script. It remains scratched into the surface, incomplete, and physically inert.
-- **Negative constraints:** No glow, light emission, moving scratches, complete crest, readable inscription, or pendant connection.
-
-#### PANEL 31 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder composition from behind Akira, notebook held beside the door at a slight angle. Both the page and the scratched fragment should be visible at comparable scale.
-- **Blocking/anatomy:** Akira holds the notebook without touching the mark or door. Hands are anatomically correct; the injured side remains guarded.
-- **Acting:** “There you are.” is a quiet recognition of a visual resemblance, not proof of the symbol's meaning.
-
-#### PANEL 32 — VISUAL EXECUTION
-- **Camera/composition:** Close-up three-quarter profile of Akira with the reinforced door blurred behind him.
-- **Acting:** His gaze shifts from the mark to the braces and sealant. He looks analytical but uncertain; no attempt to open or damage the door.
-- **Lettering:** Preserve the exact internal question. Keep the sealed door closed and all hardware unchanged.
-
-#### PANEL 33 — VISUAL EXECUTION
-- **Camera/composition:** Tight insert on the latch-side door frame, with dust and rust texture clearly differentiated.
-- **Evidence:** A narrow strip near the latch is disturbed amid older dust. Keep it small and ambiguous; no fingerprints, tool marks, fresh footprints, or identifiable access method.
-- **Continuity:** The door remains shut, sealed, and undamaged. Do not imply who disturbed the strip or when.
-
-#### PANEL 34 — VISUAL EXECUTION
-- **Camera/composition:** Medium profile shot of Akira looking back down the passage toward the yard. The door remains behind him in soft focus.
-- **Acting/blocking:** He pauses and listens without turning his whole body sharply. His hand stays near the wall for balance; posture shows caution and injury.
-- **SFX/mood:** The distant metallic knock comes from an unspecified direction. Do not show its source or connect it to the creature or figures.
-
-#### PANEL 35 — VISUAL EXECUTION
-- **Camera/composition:** Long shot through the broken partition into the parallel maintenance passage. The two figures are small and separated by the concrete framing.
-- **Identity lock:** Both are anonymous human silhouettes in practical dark clothing. Keep faces, hair, accessories, insignia, weapons, and species traits unreadable.
-- **Geography:** Their passage runs parallel to Akira's route; do not place them inside the sealed door or reveal a connecting doorway.
-
-#### PANEL 36 — VISUAL EXECUTION
-- **Camera/composition:** Akira's POV through the narrow concrete gap. Use a natural partial obstruction from the broken partition.
-- **Visual restraint:** Show only fragments of sleeves, shoulders, stance, and movement. No facial close-up, logo, badge, unique color accent, or identifying equipment.
-- **Continuity:** The figures remain at a distance. Akira has not been noticed yet.
-
-#### PANEL 37 — VISUAL EXECUTION
-- **Camera/composition:** Distant medium close-up of Figure 1, framed by the partition so the face remains obscured. The sealed corridor may sit as a soft background direction.
-- **Acting/lettering:** Figure 1 speaks quietly and matter-of-factly. Preserve the exact line: “The lunar extraction is complete.” Do not add emphasis, explanatory gesture, or visual flashback.
-- **Identity lock:** No distinguishing features or faction details. The phrase is heard but not interpreted.
-
-#### PANEL 38 — VISUAL EXECUTION
-- **Camera/composition:** Distant medium close-up of Figure 2, with a slightly different partition edge to keep the two silhouettes spatially distinct.
-- **Acting/lettering:** Figure 2 turns sharply with restrained dissatisfaction. Preserve the exact line: “Then why is the perimeter still marked as failed?”
-- **Continuity:** Do not show a screen, map, emblem, or object that explains “perimeter” or “failed.” No identity cues.
-
-#### PANEL 39 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of Akira behind cover, with one eye and part of the partition edge in frame.
-- **Acting:** He processes the phrase without understanding it; slight brow tension, no sudden realization. His gaze remains fixed on the distant figures.
-- **Thought/continuity:** “Lunar… extraction?” remains internal. No Amaya cutaway, pendant insert, memory image, or lore visualization.
-
-#### PANEL 40 — VISUAL EXECUTION
-- **Camera/composition:** Two-figure distant composition, with Figure 1 slightly nearer the sealed corridor and Figure 2 offset behind.
-- **Acting/lettering:** Figure 1 glances toward the yard and lowers their voice. Preserve the exact line: “Someone was supposed to clear this access.”
-- **Identity/geography:** Keep faces hidden and the parallel passage layout stable. Do not reveal who was meant to clear the access or what access means.
-
-#### PANEL 41 — VISUAL EXECUTION
-- **Camera/composition:** Extreme close-up at ground level on Akira's shoe and dusty concrete. Keep only the shoe edge, pebble, and floor plane in focus.
-- **Action/costume:** Akira shifts weight carefully to ease his injured side; the sole nudges a small loose pebble accidentally. Use the approved black-white-blue high-top sneaker design.
-- **SFX:** “Tik” is the only sound. No exaggerated impact or sudden athletic movement.
-
-#### PANEL 42 — VISUAL EXECUTION
-- **Camera/composition:** Macro floor-level tracking composition following the pebble toward a fixed metal drain cover.
-- **Action/environment:** Pebble rolls a short plausible distance and taps the drain cover. The drain remains fixed; no hidden passage or opening is revealed.
-- **SFX:** Preserve “TINK” exactly. No additional debris or secondary movement.
-
-#### PANEL 43 — VISUAL EXECUTION
-- **Camera/composition:** Medium distant shot of both figures turning toward the sound, framed by the same broken partition.
-- **Acting:** Their conversation stops simultaneously; one turns first and the other follows. Keep the response human and restrained, not supernatural.
-- **Lettering:** Figure 2 says exactly, “Did you hear that?” Do not show either figure spotting Akira yet.
-
-#### PANEL 44 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of Akira crouched or held low behind the concrete cover, camera level with his face.
-- **Pose/acting:** He freezes, jaw set, eyes fixed toward the passage. Keep one shoulder guarded and avoid a strained deep crouch that contradicts his injury.
-- **Thought:** “Don't move.” is internal. No aura, breath mist, special hearing visual, or supernatural awareness.
-
-#### PANEL 45 — VISUAL EXECUTION
-- **Camera/composition:** Wide shot down the parallel corridor after the figures move out of sight. Keep the broken partition in the foreground and the corridor's depth empty.
-- **Movement lock:** Their departure is shown only through fading footsteps and absence. Do not reveal a door, tunnel, teleportation, route, or exact direction.
-- **Mood:** Empty space and uncertainty, not a confirmed disappearance. Preserve ordinary concrete geometry.
-
-#### PANEL 46 — VISUAL EXECUTION
-- **Camera/composition:** Medium rear view of Akira beginning to retreat toward the yard. Include the wall as a continuous guide toward the known entry route.
-- **Movement/continuity:** He keeps one hand near the wall for balance and takes a careful step. Bag remains on his shoulder; notebook and pendant stay secured.
-- **Costume:** Back stripe may be visible because this is a rear angle; keep it narrow and only on the upper back. No extra jacket markings.
-
-#### PANEL 47 — VISUAL EXECUTION
-- **Camera/composition:** Extreme close-up of an unknown hand closing around Akira's shoulder from behind. Crop the arm and person so identity remains concealed.
-- **Contact/anatomy:** The grip stops Akira without a strike, twist, or visible injury. Show five fingers and a natural thumb placement over the hoodie fabric.
-- **Continuity:** No Soren-specific glove, insignia, wrist device, sleeve accent, or identifiable costume feature. Preserve the bag strap and jacket construction.
-
-#### PANEL 48 — VISUAL EXECUTION
-- **Camera/composition:** Tight side close-up on Akira's face and shoulder, with the unknown hand still holding him at the frame edge.
-- **Acting:** His eyes widen and he begins a restrained turn but cannot complete it. The surprise is immediate, not a power response.
-- **Physical continuity:** The grip is controlled and non-injurious. Keep his injured side protected and preserve the exact fabric pull SFX.
-
-#### PANEL 49 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder shot from behind Akira toward the unknown person's cropped silhouette. Keep the face entirely outside the frame.
-- **Blocking/lettering:** The hand remains on Akira's shoulder without tightening. Deliver the exact line: “If I wanted you dead, you wouldn't have heard me.” Use a calm, low, controlled delivery.
-- **Reveal lock:** No hair, eye color, insignia, face, field device, or distinctive feature that would identify Soren before Chapter 023.
-
-#### PANEL 50 — VISUAL EXECUTION
-- **Camera/composition:** Extreme close-up on Akira's alert deep-black eyes. Keep the unknown figure blurred behind him and the sealed door's partial mark faintly visible in the soft background.
-- **Acting:** Akira realizes the person approached without him noticing. Show alert surprise and physical stillness, not supernatural perception or fear exaggeration.
-- **Cliffhanger/continuity:** End on the unidentified presence. Preserve the door and incomplete mark as background anchors; do not show the person's face, reveal a name, add dialogue, or imply the pendant detected them.
 
 ## 7.3 Panel acceptance checklist
 
