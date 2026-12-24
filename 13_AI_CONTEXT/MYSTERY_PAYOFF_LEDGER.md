@@ -85,3 +85,14 @@ Before scripting a reveal, verify:
 | M-25 | Chapter 051 — fixed curse-anchor indication | Seraphine observes a signal pattern consistent with a fixed anchor; a pulse appears before the entity's return. | Exact location, mechanism, source, entity identity, and causal direction remain unresolved. Do not connect it to the Chapter 047 sample beyond the already documented partial resemblance. |
 | M-26 | Chapter 051 — unauthorized formation call | Akira's unverified instruction causes Reina to shift, the formation to open, and Lucien to lose one barrier anchor. | Does not grant Akira tactical authority or field-candidate status; the error is procedural and must have consequences in Chapter 052. |
 | M-27 | Chapter 051 — corridor distortion onset | A localized spatial-looking distortion begins at the retreat corridor's third utility light as the curse-anchor signal rises. | Not realm crossing, time manipulation, portal creation, or proof of the anchor's exact location. Chapter 052 controls the continuation. |
+
+
+## M-13 — Veil, the hidden tritagonist
+
+- **Status:** CANON role and final-payoff outcome; identity/mechanics OPEN and creator-reserved.
+- **Locked facts:** male; official tritagonist; appears rarely; during the final conflict lands one devastating punch that weakens Astaroth.
+- **Reveal boundary:** do not disclose identity, origin, affiliation, history, motive, or full capability profile. Do not merge Veil with existing watcher/witness/Envoy identities.
+- **Appearance ceiling:** up to three brief pre-finale appearances plus the final-conflict appearance; exact chapters remain OPEN.
+- **Payoff requirement:** the strike weakens Astaroth's immediate capacity but does not automatically defeat him or replace Akira/Amaya's final choices. The Closed-Gate Edict, Cinder feedback and locality limits remain valid.
+- **Unresolved:** strike mechanism, source, cost, conditions, counterplay, lasting consequence, exact appearance chapters, and whether an identity reveal occurs.
+- **Authority:** 04_CHARACTERS/veil.md.
