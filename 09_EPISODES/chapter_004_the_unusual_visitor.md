@@ -775,3 +775,15 @@ The following pass refines staging and image-generation consistency only. It doe
 - [ ] No unauthorized lore, supernatural effect, or extra evidence appears.
 - [ ] Lettering is applied separately and remains readable on mobile.
 - [ ] Creator visual QC and publisher approval remain pending until explicitly granted.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 004 — The Unusual Visitor  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Visitor remains anonymous and non-identifiable; evidence and apartment-prop continuity are explicitly constrained; no identity is retroactively assigned to Batch 09.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
