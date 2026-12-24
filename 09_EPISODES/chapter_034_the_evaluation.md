@@ -4,7 +4,7 @@
 **Saga:** I — The Awakening  
 **Block:** II — The Hidden World (Chapters 031–060)  
 **Status:** DRAFT — English-master production script authored under delegated creative development  
-**Narrative panel count:** 56 (within the owner-approved 45–70 range)  
+**Narrative panel count:** 60 (within the owner-approved 45–70 range)  
 **Chronology:** Immediate continuation from Chapter 033; exact date, time and elapsed duration remain OPEN.  
 **Primary location:** Eclipse Order candidate facility — evaluation room, movement lane, focus room and controlled-response chamber  
 **Characters:** Akira Kurogane; Soren Vale; evaluation instructor; medical assessor; test operator; two background staff  
@@ -483,6 +483,38 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Visual execution:** Exact wording matters. Do not label Akira powerless, defective or permanently incompatible.
 
 ### PANEL 51
+- **Camera:** Overhead insert on a plain procedure card and a small inactive measuring instrument.
+- **Visual:** A redacted form lists a proposed measurement, a range and a stopping condition, but the purpose and intended use are obscured. Amaya's hand rests beside the card; no surrounding environment is visible.
+- **Dialogue:** Voice (off): “Review the procedure.”
+- **SFX:** Paper placed on surface.
+- **Continuity:** Non-identifying parallel scene. No face, location, room, captor identity, insignia or route is shown.
+- **Image prompt:** Restrained anime manhwa overhead close-up of a plain redacted procedure card beside a small inactive measuring instrument, a young woman's hand at the page edge, all environment absent, no readable names.
+
+### PANEL 52
+- **Camera:** Tight close-up on Amaya's violet eyes and the card's visible headings.
+- **Visual:** Amaya reads the listed range and stop condition, then looks toward the unseen speaker. Her silver-lavender hair frames the top edge.
+- **Dialogue:** Amaya: “What outcome are you measuring, and what happens if I decline?”
+- **SFX:** Quiet paper movement.
+- **Continuity:** Keep the procedure's purpose unknown. Amaya asks for informed terms; no supernatural perception or ability is used.
+- **Image prompt:** Anime manhwa close-up of Amaya Kurogane with silver-lavender hair and violet eyes reading a cropped form, composed and questioning expression, featureless neutral background.
+
+### PANEL 53
+- **Camera:** Detail shot of Amaya's hand sliding the unsigned card back.
+- **Visual:** The signature line remains blank. An anonymous hand waits outside the crop; no contact occurs.
+- **Dialogue:** Voice (off): “The procedure is standard.” Amaya: “That is not an explanation.”
+- **SFX:** Paper slides softly.
+- **Continuity:** Do not show or imply threats, force, injury or the identity of the person speaking.
+- **Image prompt:** Minimalist anime manhwa detail of an unsigned paper procedure card being returned across an unseen surface, young woman's hand calm and steady, anonymous hand at crop edge, no identifiable setting or text.
+
+### PANEL 54
+- **Camera:** Insert close-up on the card after it is withdrawn.
+- **Visual:** A neutral status notation appears: “POSTPONED — EXPLANATION REQUESTED.” The inactive instrument is removed from frame; Amaya's signature line remains blank.
+- **Dialogue:** Amaya (thought): “I decide what I agree to.”
+- **SFX:** Soft click as the instrument is lifted away.
+- **Continuity:** Her refusal postpones this specific procedure. It does not establish the procedure's real purpose, her location, or any new ability.
+- **Image prompt:** Anime manhwa insert of a plain procedure card marked postponed and explanation requested, blank signature line, an inactive measuring instrument being removed, featureless pale background, restrained composition.
+
+### PANEL 55
 - **Camera:** Wide shot, chamber door open.
 - **Visual:** Akira exits. The instructor waits outside and points to the observation alcove where his bag remains.
 - **Dialogue / narration:** Instructor: “That's all three. You can collect your things.”
@@ -490,7 +522,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Image prompt:** Akira exiting shielded response chamber into observation alcove, instructor waiting, closed bag visible on shelf.
 - **Visual execution:** Preserve room geography and screen direction. No one handles the bag.
 
-### PANEL 52
+### PANEL 56
 - **Camera:** Medium close-up on the medical assessor.
 - **Visual:** The assessor explains that the movement portion was stopped because higher-load activity is not appropriate today; no diagnosis is given.
 - **Dialogue / narration:** Assessor: “Your movement tolerance is limited today. I can only report what I observed.”
@@ -498,7 +530,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Image prompt:** Medical assessor explaining observed movement limits to Akira in a calm professional tone, plain clipboard, neutral corridor.
 - **Visual execution:** Do not imply a formal medical condition or recovery estimate.
 
-### PANEL 53
+### PANEL 57
 - **Camera:** Three-shot, instructor, Akira and Soren.
 - **Visual:** The instructor summarizes the practical outcome: Akira has no demonstrated path response, needs foundational conditioning and should not enter live partner drills.
 - **Dialogue / narration:** Instructor: “For now: no live partner drills and no unsupervised exposure. Observation continues. Low-intensity fundamentals can be considered after written medical clearance.”
@@ -506,15 +538,15 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Image prompt:** Instructor delivering a provisional safety recommendation to Akira and Soren in assessment corridor, restrained institutional setting.
 - **Visual execution:** This is a provisional recommendation, not final committee policy. Chapter 035 decides institutional terms.
 
-### PANEL 54
+### PANEL 58
 - **Camera:** Close-up on Akira.
 - **Visual:** Akira absorbs the restriction. He is frustrated, but does not argue with the safety basis.
 - **Dialogue / narration:** Akira: “I came here to get closer to finding her. Today I only learned what I can't do.”
 - **SFX:** —
 - **Image prompt:** Akira in close-up, quiet frustration and vulnerability, canonical black outfit, soft neutral corridor lighting.
-- **Visual execution:** His goal remains Amaya. Do not show her in a cutaway or flashback.
+- **Visual execution:** His goal remains Amaya. An anonymous, detail-only Amaya scene appears in Panels 51–54; it reveals no location, captor identity or route and does not communicate with Akira.
 
-### PANEL 55
+### PANEL 59
 - **Camera:** Medium two-shot, Akira and Soren near the exit.
 - **Visual:** Soren stands beside Akira, leaving a small space between them. Akira retrieves his closed bag from the shelf.
 - **Dialogue / narration:** Soren: “You also learned where the limits are. That's information, even if it's not the answer you wanted.”
@@ -522,7 +554,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Image prompt:** Akira retrieving his closed bag while Soren speaks beside him, understated professional interaction, canonical outfits.
 - **Visual execution:** Bag remains closed; pendant stays wrapped and passive. Soren does not touch Akira.
 
-### PANEL 56
+### PANEL 60
 - **Camera:** Vertical wide shot down the corridor, characters moving toward the administrative wing.
 - **Visual:** Akira walks with his bag, slower but deliberate. Ahead, a closed door marked only by a neutral blank plaque leads to the review offices. Soren walks beside him, not ahead.
 - **Dialogue / narration:** Akira: “Then I need the next step to matter.”
