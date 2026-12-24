@@ -8,7 +8,7 @@ This document records the **initial Chapters 001–200 planning tranche** for th
 
 ## Critical continuity note
 
-The 200-chapter tranche now maps directly to three of the seven major sagas: Saga I — The Awakening (001–060), Saga II — Arcane Academy (061–100), and Saga III — The Lost Kingdom (101–200). The Lunar Legacy material at 146–200 is an arc within Saga III, not Saga VI — The Eternal Moon. Saga VI remains a later, separate culmination of Amaya's lunar inheritance and the siblings' choices.
+The 200-chapter tranche now maps directly to three of the seven major sagas: Saga I — The Broken Moon (001–060), Saga II — Arcane Academy (061–100), and Saga III — The Lost Kingdom (101–200). The Lunar Legacy material at 146–200 is an arc within Saga III, not Saga VI — The Eternal Moon. Saga VI remains a later, separate culmination of Amaya's lunar inheritance and the siblings' choices.
 
 ## Fixed owner-approved planning constraints
 
@@ -25,7 +25,7 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 
 | Planning arc | Chapters | Saga | Main focus |
 |---|---:|---|---|
-| The Broken Moon / Hidden World | 001–060 | I — The Awakening | Ordinary life, Amaya's abduction, hidden supernatural world, Eclipse Order, Eidolon, allies, first missions |
+| The Broken Moon / Hidden World | 001–060 | I — The Broken Moon | Ordinary life, Amaya's abduction, hidden supernatural world, Eclipse Order, Eidolon, allies, first missions |
 | The First Sun | 061–100 | II — Arcane Academy | Academy entry, training, rivalries, first SOLARIUS awakening |
 | The Lost Kingdom | 101–145 | III — The Lost Kingdom | Ancient civilization, NULL GENESIS clues, lunar bloodline, evidence Amaya is alive |
 | The Lunar Legacy | 146–200 | III — The Lost Kingdom | Amaya's parallel story, Tsukuyomi mysteries, Stone research, TSUKUYOMI awakening |
@@ -102,15 +102,15 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 051 | The Wrong Move | Akira makes a tactical mistake. |
 | 052 | Broken Formation | The team is pushed into a losing position. |
 | 053 | NULL SIGHT | Akira begins perceiving one active supernatural relation through its trigger, anchor, and effect. He can identify a dependency but cannot cancel it. |
-| 054 | One Opening | He identifies a weakness in the enemy's defense. |
-| 055 | The First Counter | Akira wins a small exchange through analysis. |
-| 056 | Something Is Wrong | Seraphine detects an anomaly in Akira's soul. |
-| 057 | The Hidden Report | A confidential report about the Kurogane family is discovered. |
-| 058 | The Black Seraphim | The antagonist faction begins moving openly. |
-| 059 | The Unwritten Symbol | An unfamiliar symbol appears in an ancient record. |
-| 060 | Invitation to the Academy | Akira receives an opportunity to enter Arcane Academy. |
+| 054 | One Opening | The team uses the single Chapter 053 observation and Seraphine's independent readings to locate a protected local relay; the Cursed Spirit and distortion remain active. |
+| 055 | The First Counter | A coordinated, leader-authorized intervention interrupts the local relay output; the distortion ends locally and the Cursed Spirit is weakened and contained, not erased. Akira makes one limited authorized mechanical release from the safe boundary. |
+| 056 | Something Is Wrong | A bounded review records post-event sensory sensitivity separately from Akira's unresolved shoulder injury; Seraphine notes only a partial irregular resemblance between two records, with no mechanism or repeatability established. |
+| 057 | The Hidden Report | A junior records clerk sees authorized index metadata, a missing archive sleeve, and a restricted-file access-order discrepancy; sealed contents remain unopened and the cause is unknown. |
+| 058 | The Black Seraphim | A courier statement and documented token custody support a Black Seraphim faction-marker association; the carrier, rank, and Amaya's location remain unknown. |
+| 059 | The Unwritten Symbol | A recovered archival fragment produces four competing, unconfirmed readings; Miko's structural resemblance and the six-path comparison do not establish a translation or seventh path. |
+| 060 | Invitation to the Academy | Akira accepts a provisional, supervised academy intake invitation; assessment and full admission remain pending, and Amaya's investigation stays active. |
 
-**Block endpoint:** Akira begins to understand that NULL GENESIS is not one of the six ordinary Eidolon paths.
+**Block endpoint:** Akira has experienced one bounded NULL SIGHT perception, but its mechanism and relation to any larger anomaly remain unknown. His classification remains unresolved; he has accepted only a provisional academy intake invitation.
 
 # BLOCK III — THE FIRST SUN (061–100)
 
