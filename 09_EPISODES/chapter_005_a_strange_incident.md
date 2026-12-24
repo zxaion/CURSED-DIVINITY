@@ -781,3 +781,15 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 - [ ] Hands, feet, crowd anatomy, and props pass visual QC.
 - [ ] Lettering is separate and readable on mobile.
 - [ ] Creator visual QC and publisher approval remain pending until explicitly granted.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 005 — A Strange Incident  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. The public incident remains inconclusive and does not grant Akira a new ability or classification; consequence setup is preserved.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
