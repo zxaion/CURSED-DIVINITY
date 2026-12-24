@@ -1352,3 +1352,8 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 038's short orientation window is closed and not rescheduled. A later orientation requires a new story need and authorization.
 - Chapter 051 end-state and Chapter 052 handoff now explicitly preserve Akira's unauthorized call, Reina's displacement, Lucien's lost anchor, fallback, unresolved anchor hypothesis, and active corridor distortion.
 - Evidence labels and separation rules are recorded in `13_AI_CONTEXT/SAGA_I_EVIDENCE_SEPARATION_REGISTER_005-051.md`.
+
+
+## Phase 17 production authority
+- Main episode scripts govern story canon; embedded visual execution passes and separate production blueprints are subordinate visual-production supplements. Conflicts are resolved in favor of the main script. See `09_EPISODES/README_PRODUCTION_AUTHORITY.md`.
+- Akira's current daily outfit is governed by the creator-approved global directive in `04_CHARACTERS/akira_daily_outfit.md`; this audit did not introduce a new outfit variant or alter the approved directive.
