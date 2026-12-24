@@ -174,3 +174,7 @@ The bracket advances Shirome to the next round. Akira's run ends here, not with 
 - Reina Ashford retains her martial-arts/ethical-rival function; her comments do not make her a mentor.
 - No Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Visual generation, lettering, visual QC, and publisher approval remain separate production gates.
+
+
+## Phase 20 re-audit — Chapter 078
+**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Shirome narrowly wins a written scenario by meeting a fixed relay deadline; Akira's specific priority error is recorded. No physical contest or rank change. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
