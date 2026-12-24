@@ -1366,3 +1366,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The 45–70 narrative-panel standard is applied: Chapter 052 has 54 panels; Chapter 053 has 56.
 - Evidence register extended through Chapter 053. E-12 remains separate from E-01–E-11 and is not linked to Veil or the Chapter 047 lab specimen.
 - Veil remains absent from Chapters 052–053.
+
+
+## 2026-12-24 — Chapters 054–055 and supplementary-story framework
+- Added `09_EPISODES/chapter_054_one_opening.md` (50 panels): the team uses the single Chapter 053 observation and Seraphine's independent readings to reach a protected relay. No repeat NULL SIGHT; Akira remains an observer.
+- Added `09_EPISODES/chapter_055_the_first_counter.md` (52 panels): leader-authorized, coordinated mechanical intervention interrupts the local relay output. The corridor distortion ends locally and the Cursed Spirit is weakened and contained, not erased. Akira's limited action does not grant combat status or field authority.
+- Recorded E-13 as a distinct relay-casing trace; no source, maker, faction or connection to earlier evidence is established. The deeper pulse remains unresolved.
+- Updated the Saga I outline, character-state ledger, evidence separation register, current state, next tasks and master index.
+- Established `14_SUPPLEMENTARY_STORIES/` and a package template. Side stories, bonus chapters and spin-offs remain separate from `09_EPISODES/`, use independent IDs and explicit canon-status labels, and do not count toward the 700 main chapters. No supplementary project is scheduled until a meaningful narrative gap exists.
+- Artwork, lettering, visual QC and publisher approval remain pending for Chapters 054–055.
