@@ -382,7 +382,6 @@
 
 ## Saga I — Chapter 001–050 production repair
 - [AI Continuation and Production Guide](13_AI_CONTEXT/AI_CONTINUATION_GUIDE.md) — active chapter, visual and continuity rules.
-- [Chapter 001–050 repair instructions](INSTRUKSI_PERBAIKAN_CH001-050.md) — publisher audit source and original issue list.
 - Chapter 010's integrated script is authoritative; superseded blueprint retained in `09_EPISODES/ARCHIVE/`.
 - Chapter 037 — The Common Table: 48 panels; replaces repeated evidence instruction with academy social development.
 - Chapter 040 — The Crimson Fist: 49 panels; redundant correction exchange compressed.
