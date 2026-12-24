@@ -5,6 +5,14 @@ Last updated: 2026-12-23
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
 
+
+## Film adaptation workflow — publisher instruction (2026-12-24)
+- [x] Establish a separate `12_ADAPTATIONS/` repository area for saga-based film adaptation material.
+- [x] Add the film adaptation package template and canon-separation rules.
+- [ ] When each saga is completed, audit its ending, character arcs, subplot payoffs, and continuity before designing its film adaptation package.
+- [ ] Create one adaptation folder per completed saga, beginning with `FILM-S01` after Saga I (Chapters 001–060) is complete.
+- [ ] Keep adaptation-only titles, characters/roles, scene structures, and screenplay material outside the main `09_EPISODES/` chapter sequence and outside the 700-chapter count.
+
 ## Fixed series requirement
 - Episode length: **45–70 narrative panels inclusive**. Select each chapter's exact count based on story and pacing; 50 is not a target or quota. Never pad scenes to reach a number or compress a chapter below what its dramatic structure needs.
 - Existing 50-panel chapters remain valid; do not revise them solely to alter panel count. Count story panels separately from visual-execution entries and prompts.
