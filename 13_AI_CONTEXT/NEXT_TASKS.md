@@ -991,12 +991,21 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Added distinct scene-engine guidance for Chapters 031–047.
 - [ ] Verify the production authority relationship between main episode scripts and visual execution supplements before artwork generation.
 - [ ] Apply visual outfit references per scene rather than assuming one daily outfit is universal across home/school/field contexts.
-- [ ] Develop Chapter 052 only after using the updated Chapter 051 handoff and injury/evidence ledgers.
+- [x] Develop Chapter 052 using the updated Chapter 051 handoff and injury/evidence ledgers.
 
 
 ## Phase 17 closeout — remaining forward gate
 - [x] Targeted corrections 1–8 from the Phase 17 audit are implemented or verified as already present (Chapter 017 transition).
 - [x] Main episode script authority versus visual execution/production blueprint supplements documented in `09_EPISODES/README_PRODUCTION_AUTHORITY.md`.
 - [x] Akira's global daily-outfit directive remains governed by `04_CHARACTERS/akira_daily_outfit.md`; no outfit redesign was made during this audit.
-- [ ] Before Chapter 052, reread its detailed outline and use the updated Chapter 051 handoff, injury ledger, and evidence separation register. Chapter 052 must resolve the field operation's immediate consequences without resetting them.
-- [ ] Chapter 053 must remain the first bounded NULL SIGHT manifestation and must not retroactively validate Akira's Chapter 051 mistake.
+- [x] Before Chapter 052, reread its detailed outline and use the updated Chapter 051 handoff, injury ledger, and evidence separation register. Chapter 052 resolves immediate field consequences without resetting them.
+- [x] Chapter 053 is the first bounded NULL SIGHT manifestation and does not retroactively validate Akira's Chapter 051 mistake.
+
+
+## 2026-12-24 — Chapters 052–053 completed; next development gate
+- [x] Chapter 052 — Broken Formation: 54 narrative panels; active distortion, coordinated recovery, and persistent consequences preserved.
+- [x] Chapter 053 — NULL SIGHT: 56 narrative panels; first bounded perception only, information not force, no repeat use.
+- [x] Synchronize Saga I outline, character-state ledger, evidence separation register, and continuity log through Chapter 053.
+- [ ] Develop Chapters 054–055 as the next two-chapter batch.
+- [ ] Chapter 054: use the single Chapter 053 observation and Seraphine's independent readings to plan a limited approach; no second NULL SIGHT.
+- [ ] Chapter 055: resolve only the local relay/field encounter through coordinated team action; preserve the deeper source mystery and record the new evidence separately.
