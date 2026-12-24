@@ -171,7 +171,7 @@ The 700-main-chapter target is a creator-established project requirement. The sa
 
 The creator has approved ten additional main-series characters from Batch 09. They are integrated into the 700-chapter cast, expanding the numbered roster from 63 to 73 (72 numbered characters plus Veil). The 700-chapter allocation and seven saga boundaries do not change.
 
-Their approved role/debut map is governed by `batch_09_main_cast_integration_001-700.md` and `04_CHARACTERS/master_character_register_batch_09.md`. The integration is additive: all Batch 01–07 identities, established faction cast, historical founders, and creator-reserved Veil remain intact. Batch 08 remains a visual-design approval set for identities already recorded elsewhere, not ten new entries.
+Their approved role/debut map is governed by `batch_09_main_cast_integration_001-700.md` and `04_CHARACTERS/master_character_register_batch_09.md`; the implementation and open work are tracked in `13_AI_CONTEXT/PHASE_19_BATCH09_MAIN_CAST_INTEGRATION_AUDIT.md`. The integration is additive: all Batch 01–07 identities, established faction cast, historical founders, and creator-reserved Veil remain intact. Batch 08 remains a visual-design approval set for identities already recorded elsewhere, not ten new entries.
 
 **Name/asset reconciliation:** The later uploaded `New character/Shirome akio.png` is adopted as the active identity for the Academy Strategist/Intellectual Rival slot previously named Rika Saionji, because the design matches that role's academy-uniform concept. This is an editorial reconciliation based on the newer asset; if the creator intended it as a separate identity, revise the roster before the character's debut. No additional eleventh character is created.
 
