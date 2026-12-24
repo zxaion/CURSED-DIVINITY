@@ -1059,3 +1059,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Complete panel-count check for all Saga I scripts 001–060; all chapters meet the 45–70 requirement (verified range 48–58).
 
 - [x] Reconcile the 001–200 roadmap's Saga I title and Chapter 054–060 summaries with final scripts; remove premature NULL GENESIS conclusion.
+
+
+## 2026-12-24 — Saga II opening batch
+- [x] Chapter 061 — Arcane Academy: 52 panels; conditional provisional intake and Oren Halewick's formal address. Akira has orientation-only access and remains unclassified.
+- [x] Chapter 062 — The New Student: 54 panels; Darius Kade debuts as a competitive student foil. No ranking test or formal rank is assigned early.
+- [x] Synchronize the 001–200 roadmap, character-state ledger, current state, next tasks, continuity log, master index and changelog.
+- [ ] Develop Chapters 063–064: Chapter 063 introduces Tamsin Wren through the residential/roommate setup; Chapter 064 conducts the first ranking test under Maelis Rook's oversight. Preserve Akira's provisional status and injury restrictions.
