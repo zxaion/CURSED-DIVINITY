@@ -1600,3 +1600,11 @@ Last updated: 2026-12-25
 - [x] Preserved Akira's unresolved Chapter 072–073 costs and lack of written medical clearance. No power use or SOLARIUS awakening occurs.
 - [ ] Develop Chapters 085–086 next, reconciling the roadmap's serious injury and emerging energy beats with the active medical restrictions.
 - [ ] Complete the Phase 20 individual chapter re-audit for Chapters 081–090 only after all ten scripts exist.
+
+
+## 2026-12-25 — Full-series visual execution rebuild initiated
+- [x] Added `11_VISUAL_BIBLE/panel_visual_execution_standard.md` as the mandatory 16-field panel specification for camera/POV, composition, identity, pose, expression, location, props, lighting, motion, lettering, self-contained image prompt, negative constraints, continuity, and QC.
+- [x] Updated `09_EPISODES/episode_template.md` to require the full standard on every narrative panel.
+- [~] Began rebuilding the existing scripts from Chapter 001 in numerical order. Chapter 001 Panels 01–10 now have expanded, self-contained visual execution locks. Panels 11–50 remain pending this rebuild.
+- [ ] Complete Chapter 001 Panels 11–50, then continue Chapter 002 onward in numerical order. Do not skip ahead to the latest chapter until the earlier chapters have completed this visual pass.
+- [ ] Preserve existing story beats and canon unless a concrete visual/continuity contradiction is found; document and correct such contradictions explicitly.
