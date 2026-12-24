@@ -124,7 +124,7 @@ Assemble the first supervised field team and establish its mission objectives, i
 ### Panel 13
 **Camera:** Close-up Seraphine.
 **Visual:** Seraphine looks around the group.
-**Dialogue:** Seraphine: “I will distinguish readings, residue, and any acting entity. None should be treated as interchangeable.”
+**Dialogue:** Seraphine: “I'll log each reading separately. No cause goes into the report until it is verified.”
 **SFX:** —
 **Image prompt:** Seraphine measured expression, precise scholarly presence.
 
