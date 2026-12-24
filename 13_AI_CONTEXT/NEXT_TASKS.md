@@ -1262,4 +1262,6 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Chapter 076 — Crimson vs Unwritten: Reina Ashford debuts; her rivalry with Akira begins through a non-contact tactical scenario, not a physical fight.
 - [x] Develop Chapter 077 — The Broken Gauntlet (50 panels): reserved equipment is destroyed in a non-combat storage failure; Daichi identifies an inspection-record discrepancy; Akira remains restricted.
 - [x] Develop Chapter 078 — The Second Round (50 panels): Shirome defeats Akira narrowly in a written tactical scenario; no physical participation or clearance change.
-- [ ] Develop Chapters 079–080, then complete Phase 20 re-audit of Chapters 071–080.
+- [x] Develop Chapter 079 — The Unseen Technique (50 panels): Akira forms a provisional written planning framework; no physical training or technique test.
+- [x] Develop Chapter 080 — The Intruder (50 panels): an unidentified Black Seraphim infiltrator breaches the records annex; Akira reports a verifiable schedule discrepancy and security handles the response.
+- [ ] Complete Phase 20 sequential re-audit of Chapters 071–080; verify panel counts, continuity, cast roles, medical restrictions, evidence boundaries, and QA notes.
