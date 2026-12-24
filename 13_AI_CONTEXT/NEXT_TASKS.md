@@ -1273,3 +1273,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Chapter 082 — Emergency Bell (50 panels): second east-wing access event triggers staged lockdown; one student, Nao Fujita, remains unaccounted for with location/condition unknown.
 - [ ] Develop Chapter 083 — The Sealed Hall. Preserve the lockdown, no unsupported culprit attribution, and Akira's medical restrictions.
 - [ ] Develop Chapter 084 — Protect Them. Akira's protection choice must be credible without physical combat, apparatus handling, or an implied medical clearance. Carry forward Nao's unresolved status and all cast agency.
+
+
+## Immediate next production batch
+1. Develop Chapters 085–086. Chapter 085's serious injury must arise coherently despite Akira's active restrictions; do not turn it into a combat loophole or deliberate self-sacrifice.
+2. Chapter 086 may introduce only the first unexplained emergence of unfamiliar energy; preserve the SOLARIUS awakening target at Chapter 088 and do not grant control or mastery early.
+3. Keep Nao Fujita's location and condition unknown until verified on-page evidence establishes them.
+4. After Chapters 081–090 are all complete, run Phase 20 individual chapter re-audits and verify 45–70 panels, sequence, continuity, and QA blocks.
