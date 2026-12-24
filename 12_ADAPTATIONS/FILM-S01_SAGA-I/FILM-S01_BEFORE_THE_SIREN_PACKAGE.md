@@ -1,7 +1,7 @@
 # FILM-S01 — SEVEN SAGA: BEFORE THE SIREN
 
 **Project ID:** FILM-S01  
-**Status:** DRAFT — revised original-companion concept; not publisher-approved  
+**Status:** DRAFT — targeted audit repairs implemented; not publisher-approved  
 **Saga association:** Saga I — The Broken Moon (Chapters 001–060)  
 **Story type:** Original, canon-connected companion narrative; NOT a retelling or compression of Saga I  
 **Chronology:** Approximately five years before Chapter 001  
@@ -151,9 +151,9 @@ All names below are film-only and are not to be added to the main-series charact
 - **Key choice:** Suspends a section of redevelopment work and supplies the access records needed for an inspection.
 - **Arc:** From defensive gatekeeping to shared responsibility.
 - **Visual identity:** Broad-shouldered, sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, square jaw. Deep slate-blue work jacket with graphite shoulder panels and a muted rust canvas reinforcement panel across the upper back, faded grey coverall trousers, restrained yellow reflective bands only at cuffs and lower legs, black safety boots, and a metal key clip. The blue-grey/rust palette separates him from Nao's moss-green dispatch jacket.
-- **Silhouette anchor:** Broad shoulders, olive jacket, reflective cuff bands.
+- **Silhouette anchor:** Broad shoulders, deep slate-blue jacket with rust back panel, reflective cuff bands.
 - **Palette:** Deep slate blue, graphite, muted rust, safety yellow, black.
-- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Garrick Holt, a 35-year-old port maintenance supervisor. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for professional caution, irritation, concentration, protectiveness, and reluctant agreement. He has a broad-shouldered sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, and a square jaw. His work clothes are an olive maintenance jacket with graphite shoulder panels, faded grey coverall trousers, restrained yellow reflective bands only at cuffs and lower legs, black safety boots, and a simple metal key clip. Include work ID, key clip, maintenance log, and safety helmet as practical props. Keep the reflective markings realistic and limited. No tactical armor, combat gear, magical markings, weapons, or exaggerated muscles. Clean black-and-white manga linework with a restrained color palette reference.
+- **Design-sheet prompt:** Create a detailed Japanese manga character reference sheet for Garrick Holt, a 35-year-old port maintenance supervisor. Show front, side, back, and three-quarter full-body turnarounds, face close-up, and expressions for professional caution, irritation, concentration, protectiveness, and reluctant agreement. He has a broad-shouldered sturdy build, medium tan skin, short wavy black hair with a close tapered neckline, dark eyes, and a square jaw. His work clothes are a deep slate-blue maintenance jacket with graphite shoulder panels and a muted rust canvas reinforcement panel across the upper back, faded grey coverall trousers, restrained yellow reflective bands only at cuffs and lower legs, black safety boots, and a simple metal key clip. Include work ID, key clip, maintenance log, and safety helmet as practical props. Keep the reflective markings realistic and limited. No tactical armor, combat gear, magical markings, weapons, or exaggerated muscles. Clean black-and-white manga linework with a restrained color palette reference.
 
 ### 6) Bastian Crowe — redevelopment director and human opposition
 - **Age:** 48.
@@ -284,10 +284,9 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 - **All Is Lost (by page 205):** the genuine storm warning arrives while the No. 4 Signal repeats; the old route is visibly compromised, the public is hearing two conflicting warnings, and the team's first response plan has failed. A small group of market and port workers is cut off on the lower service approach by the construction barrier as water begins to cover the route edge. The characters must abandon the assumption that one central announcement will restore trust.
 
 ### Act III — Climax & Resolution (Pages 206–260)
-- Chihiro authorizes a transparent correction that clearly separates the unverified recording from the real storm instructions.
 - Haruto makes the first physical decision: he leaves the observation point and leads a controlled retrieval of the stranded workers from the landward maintenance access, with Garrick confirming the worksite boundary and joining him. The scene is tense and physical but avoids reckless improvisation; the route is checked and the pair work within the authorized safe access.
 - Nao coordinates current route information through staffed control points, neighborhood contacts, and direct announcements.
-- Chihiro authorizes a clear correction that separates the unverified recording from the independently verified storm warning.
+- Chihiro authorizes a clear correction that separates the unverified recording from the independently verified storm warning, then publicly accepts responsibility for the earlier delay.
 - Alden hands over the surviving maintenance records and test cassette.
 - Bastian approves a limited construction pause and releases relevant site records.
 - Residents follow the verified route through coordinated human channels rather than a supernatural victory.
