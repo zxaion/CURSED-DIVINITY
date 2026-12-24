@@ -197,5 +197,7 @@ Final vertical panel: the third utility light flashes; a thin angular mark appea
 - [ ] Preserve screen geography, team positions, and clear action causality.
 - [ ] Akira never crosses the observer line, issues an authorized tactical order, fights, touches evidence, activates power, or receives status/medical clearance.
 - [ ] No unapproved identity, anatomy, lore, source, faction, or motive is assigned to the Cursed Spirit or curse anchor.
-- [ ] Explicitly preserve Akira's unauthorized call, Reina's displacement, Lucien's lost anchor, the fallback, and the active corridor distortion into Chapter 052.\n- [ ] Do not imply that Akira's later observation retroactively validates the earlier tactical assumption.\n- [ ] All injuries, equipment, custody, request statuses, and character knowledge states remain continuous.
+- [ ] Explicitly preserve Akira's unauthorized call, Reina's displacement, Lucien's lost anchor, the fallback, and the active corridor distortion into Chapter 052.
+- [ ] Do not imply that Akira's later observation retroactively validates the earlier tactical assumption.
+- [ ] All injuries, equipment, custody, request statuses, and character knowledge states remain continuous.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
