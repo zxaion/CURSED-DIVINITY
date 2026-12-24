@@ -1219,3 +1219,10 @@
 - Added Veil to the Mystery & Payoff Ledger with rare-appearance limits and the final one-punch weakening payoff.
 - Added Phase 15 series-wide audit covering the seven-saga architecture, Chapters 001–051, pacing risks, mystery convergence, and final-conflict integration.
 - Added forward continuity notes to the Saga VII architecture and roadmap. No existing episode was retroactively changed.
+
+
+## 2026-12-24 — Phase 16 character balance and Veil mystery/payoff
+- Added `13_AI_CONTEXT/PHASE_16_CHARACTER_BALANCE_AUDIT.md` with character hierarchy, agency safeguards, ensemble congestion risks, and saga-by-saga cast-load controls.
+- Added `04_CHARACTERS/veil_mystery_payoff_blueprint.md` with three sparse pre-finale slots (Chapters 300, 420, 560) and the final one-punch payoff architecture.
+- Corrected the duplicate mystery ledger ID: Veil is M-28; M-13 remains the Chapter 043 Amaya evidence.
+- Clarified the 63-character count: 62 Batch 01–07 identities plus Veil; Batch 08 is supplementary design approval for existing identities.
