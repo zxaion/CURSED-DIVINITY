@@ -1375,3 +1375,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Updated the Saga I outline, character-state ledger, evidence separation register, current state, next tasks and master index.
 - Established `14_SUPPLEMENTARY_STORIES/` and a package template. Side stories, bonus chapters and spin-offs remain separate from `09_EPISODES/`, use independent IDs and explicit canon-status labels, and do not count toward the 700 main chapters. No supplementary project is scheduled until a meaningful narrative gap exists.
 - Artwork, lettering, visual QC and publisher approval remain pending for Chapters 054–055.
+
+
+## 2026-12-24 — Chapters 056–057
+- Added Chapter 056 — Something Is Wrong (52 panels): limited medical review, separated injury/sensory-overload records, partial comparison of Chapter 034 and Chapter 053 material, explicit consent and access boundaries.
+- Added Chapter 057 — The Hidden Report (54 panels): authorized index-only discovery, unresolved missing archive sleeve, and restricted-file access predating formal incident entry. No sealed content is exposed.
+- Updated character-state, evidence separation, injury continuity, Saga I outline, current state, next tasks, master index and changelog.
+- Next batch is Chapters 058–059, then Chapter 060. Saga I film package FILM-S01 follows only after Chapter 060 and the saga audit.
