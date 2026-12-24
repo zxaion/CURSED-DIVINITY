@@ -229,7 +229,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 ### PANEL 19
 - **Camera:** Medium-wide shot across the lane.
 - **Visual:** Akira moves laterally between two floor markers at a walking pace, then stops on command.
-- **Dialogue / narration:** Instructor: “Move. Stop.”
+- **Dialogue / narration:** Instructor: “Take the step. Hold there.”
 - **SFX:** Two measured steps.
 - **Image prompt:** Akira performing a simple lateral movement and stop drill between floor markers, no combat motion, practical facility.
 - **Visual execution:** Do not turn this into a dodge or reflex test. It is a basic movement baseline.
@@ -357,7 +357,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 ### PANEL 35
 - **Camera:** Two-shot, instructor and Akira.
 - **Visual:** The instructor confirms the route and notes that Akira took longer but avoided an unsupported assumption.
-- **Dialogue / narration:** Instructor: “Correct. Slower than the target time, but you didn't invent information.”
+- **Dialogue / narration:** Instructor: “That is accurate. Your time was slower than the target, but you did not assume a missing step.”
 - **SFX:** Pencil mark.
 - **Image prompt:** Instructor acknowledging Akira's correct cautious decision beside the tabletop board, neutral assessment room.
 - **Visual execution:** Balanced feedback: sound judgment and slow response. No exaggerated praise.
