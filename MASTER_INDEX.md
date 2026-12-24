@@ -37,6 +37,10 @@
 - [Eternal Soul Stone — History & Offering Ledger](07_ARTIFACTS/eternal_soul_stone_history_and_offerings.md)
 - [The First Stone Incident — Nullification & Failed Awakening](08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md)
 
+## Supplementary story projects (separate from the 700-chapter main series)
+- [Supplementary Story Governance & Project Register](14_SUPPLEMENTARY_STORIES/README.md)
+- [Supplementary Story Package Template](14_SUPPLEMENTARY_STORIES/SUPPLEMENTARY_STORY_PACKAGE_TEMPLATE.md)
+
 ## Film adaptations (separate from the 700-chapter main series)
 - [Film Adaptation Workflow & Canon Separation](12_ADAPTATIONS/README.md)
 - [Film Adaptation Package Template](12_ADAPTATIONS/FILM_ADAPTATION_PACKAGE_TEMPLATE.md)
@@ -318,3 +322,10 @@
 - [Chapter 052 — Broken Formation](09_EPISODES/chapter_052_broken_formation.md) — 54 narrative panels. Continues the active corridor distortion; team recovery through command discipline and a fixed physical reference; buried anchor remains unidentified.
 - [Chapter 053 — NULL SIGHT](09_EPISODES/chapter_053_null_sight.md) — 56 narrative panels. First bounded NULL SIGHT manifestation; one trigger-anchor-effect relation, information only, no repeat use or curse cancellation.
 - Continuity and evidence state synchronized through Chapter 053. The Cursed Spirit and corridor distortion remain active; Chapter 054 is the next story development point.
+
+
+## Latest Saga I production scripts
+- [Chapter 052 — Broken Formation](09_EPISODES/chapter_052_broken_formation.md) — 54 panels
+- [Chapter 053 — NULL SIGHT](09_EPISODES/chapter_053_null_sight.md) — 56 panels
+- [Chapter 054 — One Opening](09_EPISODES/chapter_054_one_opening.md) — 50 panels
+- [Chapter 055 — The First Counter](09_EPISODES/chapter_055_the_first_counter.md) — 52 panels
