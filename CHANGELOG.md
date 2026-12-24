@@ -1500,3 +1500,10 @@
 - Added Chapter 078 — The Second Round (50 panels): Shirome defeats Akira narrowly in a written tactical scenario by meeting a fixed relay deadline while accepting a stated contingency risk.
 - Reconciled roadmap entries 077–078 with Akira's ongoing medical restrictions; updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX.
 - Akira remains provisional, unclassified, without written medical clearance; NULL TRACE costs remain unresolved and no repeat activation occurs. Next: Chapters 079–080, then Phase 20 re-audit of Chapters 071–080.
+
+
+## 2026-12-25 — Saga II Chapters 079–080
+- Added Chapter 079 — The Unseen Technique (50 panels): Akira develops a provisional written planning framework; no physical training, combat technique test, or supernatural activation occurs.
+- Added Chapter 080 — The Intruder (50 panels): an unidentified infiltrator breaches the academy records annex using a forged service credential and copied key. Akira reports a verifiable schedule discrepancy; security handles the response. A recovered token is consistent with the Black Seraphim faction marker only.
+- Updated the 001–200 roadmap, CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Chapter 077 equipment damage remains separate from the Chapter 080 intrusion; no Amaya location or Kurogane target is confirmed.
+- All scripts 071–080 are now present. Next: complete Phase 20 sequential re-audit and batch report.
