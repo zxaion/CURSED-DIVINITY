@@ -1042,7 +1042,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 ## 2026-12-24 — Saga I closeout
 - [x] Chapter 060 — Invitation to the Academy: 58 narrative panels; provisional intake invitation accepted with supervision and unresolved assessment.
 - [x] Saga I main-script block 001–060 completed at development-draft stage.
-- [ ] Complete full Saga I audit: chapter/panel integrity, character progression, evidence and knowledge boundaries, unresolved mysteries, subplot closure/carry-forward, pacing and transition to Saga II.
+- [x] Complete full Saga I audit: chapter/panel integrity, character progression, evidence and knowledge boundaries, unresolved mysteries, subplot closure/carry-forward, pacing and transition to Saga II.
 - [ ] Record all unresolved threads as intentional carry-forwards or targeted revision items; do not force resolutions.
 - [ ] After audit, create FILM-S01 adaptation package in its own folder under 12_ADAPTATIONS. Keep film structure and adaptation-only scenes separate from the 700-chapter main canon.
 - [ ] Artwork, lettering, visual QC and publisher approval remain pending for all Saga I scripts; script completion is not publication approval.
@@ -1131,3 +1131,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Structural and continuity repair is complete. Every chapter has sequential panels and remains within 45–70 narrative panels.
 - [x] Required Camera/Image prompt coverage, Amaya violet-eye canon, injury-callout reduction, Amaya parallel-arc cadence, and Chapter 050/052 sequence ownership are verified.
 - [ ] Remaining production gates only: artwork generation, lettering, anatomy/continuity visual QC and publisher approval.
+
+
+## Continuation audit — Chapters 051–060
+- [x] Verify sequential panel numbering and 45–70 count for all ten scripts.
+- [x] Verify the Chapter 051 saga metadata and QA formatting correction.
+- [x] Verify Chapter 051–060 handoffs, NULL SIGHT limits, injury continuity, evidence separation, Amaya's independent thread and Veil restrictions.
+- [ ] Artwork, lettering, visual continuity QC and publisher approval remain pending.
