@@ -491,6 +491,8 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 ## CHAPTER 054 — ONE OPENING
 
+**Production script:** [Chapter 054 — One Opening](../09_EPISODES/chapter_054_one_opening.md) — completed development draft, 50 panels.
+
 **Purpose:** Convert the information from NULL SIGHT into a team tactic without repeating the power.
 
 **Conflict:** The team has one opportunity to reach the physical anchor while the spirit is distracted. The route is narrow and the timing uncertain.
@@ -510,6 +512,8 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 **Cliffhanger:** The anchor is not the source of the curse; it is a relay connected to something deeper.
 
 ## CHAPTER 055 — THE FIRST COUNTER
+
+**Production script:** [Chapter 055 — The First Counter](../09_EPISODES/chapter_055_the_first_counter.md) — completed development draft, 52 panels.
 
 **Purpose:** Give Akira a small, earned tactical contribution and resolve the immediate field encounter through teamwork.
 
