@@ -392,3 +392,5 @@
 - Final outfit sweep removed the last superseded Akira casual-jacket prompt in Chapter 015 and corrected Chapter 001's negative outfit lock.
 
 - Chapter 051 audit correction: Saga I metadata now consistently reads The Broken Moon; malformed escaped line breaks in its QA checklist were repaired.
+
+- FILM-S01 audit repair log: A1–A4 and B1–B6 applied at package/outline level; conditional page-scripting gate, design prompts, storm setup, midpoint proof, Alden admission, physical climax, and dialogue controls recorded. See `12_ADAPTATIONS/FILM-S01_SAGA-I/FILM-S01_AUDIT_REPAIR_LOG.md`.
