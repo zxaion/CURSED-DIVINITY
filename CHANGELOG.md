@@ -1251,3 +1251,9 @@
 - Added E-13 relay-casing trace as a separate unresolved evidence item. No source or link to other evidence is inferred.
 - Updated Saga I outline, character-state ledger, evidence separation register, current state, next tasks, continuity log and master index.
 - Established `14_SUPPLEMENTARY_STORIES/` with governance and a package template. Side stories, bonus chapters and spin-offs are separate from the main-series episode directory and excluded from the 700-chapter count.
+
+
+## 2026-12-24 — Chapters 056–057
+- Added Chapter 056 — Something Is Wrong (52 panels): medical review and anomaly-record comparison with explicit consent and uncertainty boundaries.
+- Added Chapter 057 — The Hidden Report (54 panels): restricted index cross-reference, unresolved missing archive sleeve and access-order discrepancy.
+- Updated Saga I outline, character-state ledger, evidence separation register, injury continuity ledger, current state, next tasks, continuity log and master index.
