@@ -352,3 +352,16 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Elowen Calder / Yuto Takamine:** Maintain Akira's restrictions and academy security boundaries; no clearance, diagnosis, or unsupported culprit attribution.
 - **Black Seraphim:** Chapter 080 provides a faction-level marker association only. Infiltrator identity, rank, cell, command, motive, and target remain unknown.
 - **Veil / Amaya:** No change to creator-reserved appearance controls or Amaya's undisclosed location and independent thread.
+
+
+## Saga II state update — through Chapter 082
+- **Akira Kurogane:** Ch081's identity exposure and Ch082 lockdown do not expand his access or authority. He remains provisional, unclassified, without written medical clearance. His only contributions are a previously filed schedule discrepancy and a roster-based headcount from a permitted classroom. No physical training, combat, apparatus handling, restricted-corridor access, active-demo observation, NULL TRACE repeat, or SOLARIUS.
+- **Shunpei Kanda:** Verified as the person using the false student identity Itsuki Arai. Former temporary facilities contractor with revoked access; detained for unauthorized entry and credential fraud. Claims an intermediary paid him to photograph one catalog index card; this account is not independently corroborated. Final recipient and intermediary remain unknown. No proven Black Seraphim membership.
+- **Yuto Takamine / Elowen Calder:** Maintain institutional security and student safety; neither claims knowledge beyond verified reports.
+- **Shirome Akio:** Separates the false enrollment record, old contractor credential, and copied-key event as distinct access components; no unsupported chain of command inferred.
+- **Daichi Moriyama:** Verifies the old equipment case issue record; Chapter 077 gauntlet storage failure remains unrelated.
+- **Haruto Shimizu:** Corrects rumor that Kanda was a secret enrolled student or that a second infiltrator is confirmed; social analysis remains distinct from factual proof.
+- **Maren Whitlock:** Confirms ordinary route markers and helps maintain observation discipline; no special access or supernatural route knowledge.
+- **Nao Fujita:** Marked present earlier in Chapter 082 but remains the single unaccounted person in the linked class group after the east annex seals. Location and condition unknown; no abduction or injury confirmed.
+- **Black Seraphim:** Token and job instructions support marker association only. Kanda's membership, intermediary identity, cell, command, and target remain unknown.
+- **Amaya / Veil:** No change to Amaya's undisclosed location or Veil's creator-reserved appearance controls.
