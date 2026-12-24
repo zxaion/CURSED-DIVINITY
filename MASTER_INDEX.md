@@ -499,3 +499,8 @@
 - [Chapter 080 — The Intruder](09_EPISODES/chapter_080_the_intruder.md) — 50 panels; unidentified Black Seraphim infiltrator breaches the records annex; Akira reports a schedule discrepancy and security responds.
 - Roadmap reconciliation: Akira's framework remains paper-only under medical restriction; the intrusion is handled by academy security and establishes only a faction-level marker association.
 - Next: Phase 20 re-audit of Chapters 071–080.
+
+
+## Phase 20 — Chapters 071–080
+- [Phase 20 re-audit report: Chapters 071–080](13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md) — all ten chapters PASS WITH CARRY-FORWARD CONTROLS; 498 sequential panels, all within 45–70. Chapter-specific audit notes are appended to each script.
+- Next development point: Chapter 081, Saga II — Arcane Academy.
