@@ -248,7 +248,7 @@ Amaya uses a brief silver seal to block a corridor. It buys them time but visibl
 - **Visual:** Akira notices the reflection and carefully shifts his position to keep it in view.
 - **Dialogue:** Akira (whisper): “The reflection.”
 - **SFX:** —
-- **Image prompt:** Akira quietly tracking a reflection, focused black eyes, injured side guarded, cinematic close-up.
+- **Image prompt:** Akira quietly tracking a reflection, focused black eyes, restrained posture, cinematic close-up.
 - **Visual execution detail:**
   - **Camera / composition:** Tight profile on Akira watching the metal reflection, one eye and the reflected surface sharing the composition.
   - **Blocking / continuity / acting:** He shifts only enough to maintain sightline. Keep his injured side guarded; no enhanced perception or supernatural visual overlay.
@@ -358,9 +358,9 @@ Amaya uses a brief silver seal to block a corridor. It buys them time but visibl
 - **Visual:** He winces from the effort and keeps his injured side guarded.
 - **Dialogue:** Akira: “Go!”
 - **SFX:** —
-- **Image prompt:** Akira grimacing after pushing trolley, one side guarded from injury, no graphic detail, cinematic close-up.
+- **Image prompt:** Akira grimacing after pushing trolley, restrained posture, no graphic detail, cinematic close-up.
 - **Visual execution detail:**
-  - **Camera / composition:** Close-up Akira immediately after the push; he winces and keeps his injured side guarded.
+  - **Camera / composition:** Close-up Akira immediately after the push; he winces and keeps his natural restrained posture.
   - **Blocking / continuity / acting:** Pain is conveyed through brow, jaw, and shortened posture only. No blood, exposed wound, or graphic injury.
   - **Generation priority:** Match the original panel's action and dialogue exactly; do not add story information.
 
