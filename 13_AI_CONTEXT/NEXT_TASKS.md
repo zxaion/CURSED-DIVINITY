@@ -939,3 +939,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Akira remains a supervised observer/evidence recorder only; no combat, power, path, NULL SIGHT, medical clearance, or authority expansion.
 - [ ] Next batch: Chapters 052–053 — continue the corridor distortion and coordinated recovery, then deliver the tightly limited NULL SIGHT milestone only as authorized by the detailed outline and canon gates. Chapter 052 distortion is localized, not realm travel or time manipulation; Chapter 053 reveals one active relation only, with overload and limitations.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+
+
+## 2026-12-24 — Updated forward priorities after Phase 15
+1. Develop Chapters 052–053 as a coordinated batch: resolve the localized corridor distortion and team recovery first; then introduce only the bounded NULL SIGHT relation supported by the canon outline, with clear overload and limits.
+2. Keep Akira's unauthorized call consequential; do not let a new perception ability retroactively make his earlier inference correct.
+3. Continue Amaya's independent thread with verifiable decisions and costs, preserving the Chapter 043 transfer HOLD and all knowledge boundaries.
+4. Track separate mystery evidence from Chapters 045–051 and plan evidence-based convergence or explicit retirement; do not merge clues by convenience.
+5. Keep Veil's direct appearances rare (maximum three brief pre-finale slots plus final conflict), with exact chapter numbers deferred until relevant scripts exist.
+6. Preserve Veil's creator-reserved identity and open strike mechanics; do not add him to Chapters 001–051 or merge him with existing mystery figures.
+7. Maintain separate artwork, lettering, visual-QC and publisher-approval gates.
