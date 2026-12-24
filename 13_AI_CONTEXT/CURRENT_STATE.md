@@ -1364,8 +1364,15 @@ Last updated: 2026-12-23
 
 
 ## 2026-12-24 — FILM-S01 mixed-origin cast and pacing revision
-- Replaced the all-Japanese-style film-only cast names with a deliberate mixed-origin set: Mateo Alvarez, Yui Navarro, Daniel Mercer, Aiko Laurent, Hugo Okabe, Rafael Costa, and Kenji Adler. Character roles, ages, motivations, and visual designs remain unchanged.
+- Replaced the all-Japanese-style film-only cast names with a deliberate mixed-origin set: Haruto Saeki, Nao Shibata, Alden Marlowe, Chihiro Matsuda, Garrick Holt, Bastian Crowe, and Edric Halvern. Character roles, ages, motivations, and visual designs remain unchanged.
 - Updated the film package and all seven design prompts; film-only names remain outside the main-series character index.
 - Aligned the 260-page structure with the publisher-supplied *Peta Pacing Adaptasi Manga ke Anime Movie* (2 pages): Act I pages 1–65; Act II-A pages 66–150; Act II-B pages 151–205; Act III pages 206–260. Working runtime approximately 100 minutes (90–110 range; about 2.6 pages/minute average).
 - Genre-specific pacing keeps the mystery/drama investigation runway broad through approximately page 150 and makes the final resolution concise; midpoint around pages 130–145, All Is Lost by page 205, followed by a short aftermath.
 - Webtoon adaptation remains undecided.
+
+
+## 2026-12-24 — FILM-S01 naming-style correction
+- Publisher clarified that the cast should mix Japanese-style names and fantasy-style names as separate naming systems, not hybridize Japanese and fantasy elements inside individual names.
+- Current cast: Haruto Saeki, Nao Shibata, Alden Marlowe, Chihiro Matsuda, Garrick Holt, Bastian Crowe, and Edric Halvern. Japanese-style: Haruto Saeki, Nao Shibata, Chihiro Matsuda. Fantasy-style: Alden Marlowe, Garrick Holt, Bastian Crowe, Edric Halvern.
+- Replaced previous active FILM-S01 names in the story package, design sheets, project README, and index references. Character functions and visual identities remain unchanged.
+- Name collision check found no exact full-name collision in the main character index and Batch 01–08 registers; Edric Halvern replaces the earlier draft surname after a token collision was identified.
