@@ -595,3 +595,15 @@ Begin with the provisional evaluation record moving into an institutional review
 - [x] Every panel contains camera, visual, dialogue/narration, SFX, image prompt and visual-execution direction.
 - [ ] Generate lineart-first artwork and composition-matched full-color artwork using approved references.
 - [ ] Complete lettering, anatomy, continuity, mobile readability, visual QC and publisher approval as separate production gates.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 034 — The Evaluation  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 60 numbered panels; sequential 01–60; 120 camera/image-prompt fields counted.  
+**Finding:** Physical baseline, focus/decision task, and controlled Eidolon-response observation have distinct purposes. Akira's poor conditioning/limited technique is not attributed solely to injury. The response test does not create a hidden activation or diagnostic conclusion.  
+**Continuity gate:** No diagnosis, recovery date, medical clearance, path assignment, or ability is introduced. The final institutional decision remains reserved for Chapter 035.  
+**Batch 09 integration:** No insertion needed; the evaluation must remain centered on Akira's evidence and limitations.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
