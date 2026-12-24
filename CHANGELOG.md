@@ -1309,3 +1309,10 @@
 - Replaced the prior active cast names with three Japanese-style full names (Haruto Saeki, Nao Shibata, Chihiro Matsuda) and four fantasy-style full names (Alden Marlowe, Garrick Holt, Bastian Crowe, Edric Halvern).
 - Clarified that Japanese and fantasy naming styles must remain separate within each full name; no hybrid combinations.
 - Updated the film story package, design prompts, project README, and AI handoff documents. Character roles and visual identities remain unchanged.
+
+## 2026-12-24 — Main-series 79-character name revision
+- Revised 65 names across character Batches 02–08. Batch 01 and protected identities (Akira Kurogane, Amaya Kurogane, Astaroth, and Veil) remain unchanged.
+- Preserved every role, design, relationship, debut window, faction function, and story outcome; the change is nomenclature only.
+- Applied the new names to the character index, batch registers, faction dossiers, relationship map, 001–200 roadmap, Saga II Chapters 061–062, and current continuity/state documents.
+- Added `04_CHARACTERS/NAME_REVISION_REGISTER.md` as the controlled former-name cross-reference. Former names are not active aliases.
+- No sibling relationship was added. Akira and Amaya remain the explicitly documented sibling pair and retain the Kurogane surname.
