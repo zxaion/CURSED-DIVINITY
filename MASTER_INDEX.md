@@ -452,3 +452,9 @@
 - Chapters 041–050: all PASS, with one Chapter 044 QA label correction (50 → 45 panels; no narrative change).
 - [Phase 20 audit report — Chapters 041–050](13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_041-050.md).
 - Next sequential audit batch: Chapters 051–060.
+
+## Phase 20 — Chapter re-audit 051–060
+- Audit report: `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_051-060.md` — PASS WITH CARRY-FORWARD CONTROLS.
+- Audited scripts: `09_EPISODES/chapter_051_the_wrong_move.md` through `chapter_060_invitation_to_the_academy.md`; each contains an individual Phase 20 audit record.
+- Panel counts: 51, 54, 56, 50, 52, 52, 54, 53, 55, 58; all sequential and within 45–70.
+- Next Phase 20 range: Chapters 061–070. Batch 09 debut controls: Haruto 062, Shirome 065, Daichi 067; Natsuki remains 074.
