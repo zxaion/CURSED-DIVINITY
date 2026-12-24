@@ -1480,3 +1480,14 @@ Last updated: 2026-12-25
 - [x] Verified no premature NULL SIGHT/NULL TRACE activation; references in this range are exclusions or limitations, not new ability use.
 - [x] Verified no Batch 09 cameo is needed in Chapters 001–030.
 - [ ] Continue sequentially with Chapters 031–040.
+
+## Phase 20 — Chapter re-audit progress 001–040 (2026-12-25)
+- [x] Chapters 001–010 individually re-audited; all PASS, 50 sequential panels each; no narrative rewrite required.
+- [x] Chapters 011–020 individually re-audited; all PASS, 50 sequential panels each; Chapter 016 received a punctuation-only production cleanup.
+- [x] Chapters 021–030 individually re-audited; all PASS; panel counts 50 except Chapter 026 (55), all sequential and within 45–70.
+- [x] Chapters 031–040 individually re-audited; all PASS; panel counts 50, 53, 50, 60, 58, 54, 48, 48, 52 and 49 respectively, all sequential and within 45–70.
+- [x] Chapter 038 production QA checklist literal escaped newline corrected; story and dialogue unchanged.
+- [x] Rechecked Akira's injury, Stage 0/unclassified and observer-only restrictions, three separate information processes, passive pendant custody, Soren's access restriction, Kael's independent objective, and Reina Ashford/Reina Kurose distinction.
+- [x] No forced Batch 09 cameos were added to Chapters 001–040.
+- [ ] Continue sequentially with Chapters 041–050; preserve the 45–70 panel rule and revise only when a concrete defect is evidenced.
+- [ ] Full audit through Chapter 700, future Batch 09 debut scripting, artwork, lettering, visual QC and publisher approval remain open.
