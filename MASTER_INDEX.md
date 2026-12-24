@@ -440,3 +440,9 @@
 - Chapters 001–030: individually audited and recorded in each script. All PASS; Chapter 016 had a punctuation-only production correction. Panel counts are within 45–70 and sequential.
 - Chapter 026 contains 55 panels; all other chapters in 001–030 contain 50 panels.
 - Next audit batch: Chapters 031–040.
+
+## Phase 20 — sequential chapter-by-chapter re-audit
+- Chapters 001–040 have individual Phase 20 audit records appended to their authoritative scripts.
+- Chapters 031–040: all PASS; panel counts 48–60; Chapter 038 received a QA-format newline correction only.
+- [Phase 20 audit report — Chapters 031–040](13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_031-040.md).
+- Next sequential audit batch: Chapters 041–050. Artwork, lettering, visual QC and publisher approval remain separate gates.
