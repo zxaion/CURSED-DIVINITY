@@ -661,3 +661,16 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 - [ ] All visible hands pass five-digit/thumb/anatomy review; no malformed limbs or faces.
 - [ ] Lineart and full-color versions match exactly in composition and staging.
 - [ ] Lettering, visual QC, and publisher approval remain separate gates; no artwork approval is implied by this script revision.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 015 — The Man in Black  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. The Envoy's “Lunar Heir” address is the only new title reveal; Akira remains Stage 0 and his injury still constrains physical action.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
