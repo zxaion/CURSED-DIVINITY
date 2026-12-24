@@ -45,8 +45,15 @@ Avoid generic prompts repeated across panels. The prompt must describe that pane
 - Stakes may be social, procedural, emotional, ethical or practical; they do not need to be combat escalation.
 
 ## 6. Current repair baseline
-- The Chapter 001–050 repair package is being aligned to this guide.
+- The Chapter 001–050 structural repair is complete and has been verified against this guide. All 50 scripts are sequential and within the 45–70 panel range.
 - Chapter 037's current focus is academy social life and candidate motivations, not another evidence-report lesson.
 - Chapter 050 ends with the repeated return-point observation only. The discovery of the mark → buried signal → corridor-distortion sequence belongs to Chapter 052.
 - Main chapter scripts remain authoritative over derivative production notes. Character sheets govern visual identity; panel prompts must not override them.
 - Artwork generation, lettering, visual QC and publisher approval are separate gates and must never be described as completed unless actually reviewed and approved.
+
+
+## 7. Verification result — 2026-12-25
+- The Chapter 001–050 repair pass is structurally complete. All 50 scripts have sequential panel numbering, no active duplicate panel sequence, and 45–70 panels inclusive.
+- Required Camera and Image prompt fields were checked in the repaired scripts. Chapter 050 is 48 panels and defers the signal-sequence discovery to Chapter 052.
+- Amaya's eye color is violet throughout the audited chapter range. The approved Akira outfit and Amaya outfit remain governed by their dedicated character/outfit files.
+- Do not reopen repaired content without a specific continuity reason. Artwork, lettering, visual QC and publisher approval remain separate.
