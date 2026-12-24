@@ -54,12 +54,10 @@ The opening uses several anonymous figures and phenomena: the street watcher, la
 
 **Required revision:** Add a reader-facing clue distinction sheet for each appearance: what is visually repeated, what is deliberately different, who observed it, and what connection is merely suspected. Do not resolve or merge identities without evidence.
 
-#### P1.2 — Repair the Chapter 014–019 time/space bridge
-Chapter 014 ends with the siblings trapped at the building exit under a street barrier. Chapters 015–016 continue the confrontation; Chapter 017 moves them to a diner during a temporary lull; Chapter 018 shows the Black Seraphim preparing extraction; Chapter 019 executes the abduction.
+#### P1.2 — Chapter 014–019 transition: verified as already addressed
+A closer check of Chapter 017 confirms that the script already explains the siblings use the ordinary side access passage, do not cross the street-facing barrier, and choose a nearby familiar diner during a temporary lull. It explicitly states that the barrier remains across the direct entrance and that the extraction threat is unresolved. Chapter 019 then opens in the temporary resting place established by the intervening sequence.
 
-The emotional cooldown in Chapter 017 can work, but the physical transition and the reason the diner interval is possible need to be explicit. Otherwise, the barrier and active extraction threat may feel temporarily forgotten.
-
-**Required revision:** Add a clear, minimal transition explaining how they reach the diner, what remains active from the barrier, why the lull is temporary, and how the extraction operation's timing overlaps Chapters 017–019. Do not invent a new barrier mechanic.
+**Disposition:** No rewrite is required for this item. Preserve the existing transition and do not add a new barrier mechanic. The earlier audit recommendation was overly broad; the current scripts already contain the necessary spatial and threat-continuity explanation.
 
 #### P1.3 — Reduce procedural repetition across Chapters 031–047
 The institutional arc is logically staged, but many chapters use similar visual grammar: escorted corridor, supervised room, explanation, observation, restricted record, formal handoff. Chapters 031–035 introduce the Order and assess Akira; Chapters 036–038 teach observation and role discipline; Chapters 039–043 introduce Kael/Reina/Lucien and an Amaya parallel thread; Chapters 044–047 move through archive and laboratory research.
@@ -157,12 +155,12 @@ The Cursed Spirit is not confirmed as the Hollow Wraith. The Chapter 049 partial
 
 1. Repair Chapter 051 end-state, QA wording, and Chapter 052 handoff.
 2. Establish injury chronology and update the state ledger.
-3. Clarify the Chapter 014–019 diner/barrier transition.
-4. Separate the early watcher identities and residue evidence labels.
+3. Preserve the already explicit Chapter 014–019 diner/barrier transition; no rewrite required.
+4. Separate residue evidence labels and keep anonymous watcher identities unmerged.
 5. Clarify the Chapter 023 anomaly boundary relative to Chapter 053 NULL SIGHT.
 6. Harmonize Saga/Block naming and production-source authority.
-7. Revise pacing in the 031–047 cluster without deleting necessary character introductions or evidence.
-8. Resolve the Chapter 038 orientation slot.
+7. Add differentiated scene-engine controls for the 031–047 cluster without deleting necessary character introductions or evidence.
+8. Close the expired Chapter 038 orientation slot so it is no longer carried as an outstanding task.
 
 ## 7. Final recommendation
 
