@@ -518,3 +518,15 @@ The closing beat belongs to Kael. He notices a faint trace pattern on a sealed d
 - [x] Moonveil Pendant remains passive, wrapped, concealed, and in Akira's custody.
 - [x] Chapter 040 handoff explicitly respects the written-medical-clearance restriction.
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate pending gates.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 039 — The Silent Observer  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 52 numbered panels; sequential 01–52; 104 camera/image-prompt fields counted.  
+**Finding:** Kael Veyron enters with an independent objective, guarded demeanor, and limited route observation. Akira stops at the restricted boundary. Kael's deeper history, Covenant, Ash Register, and Soul Rebellion are not prematurely exposed.  
+**Continuity gate:** Akira remains Stage 0 and observer-only; Soren's escort/access restrictions persist; Amaya's location and message recipient remain undisclosed. The sealed-case trace is not prematurely classified.  
+**Batch 09 integration:** Kaito Fujimori must not replace Kael's independent information thread; Kaito retains his later planned debut.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
