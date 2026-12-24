@@ -2,7 +2,8 @@
 ## Detailed Chapter Outline — Chapters 031–060
 
 **Status:** Assistant-authored detailed planning outline under delegated creative authority; individual scripts remain unproduced and publisher approval remains outstanding.  
-**Saga:** I — The Awakening  
+**Saga:** I — The Broken Moon  
+**Block:** The Hidden World (Chapters 031–060)  
 **Chapter range:** 031–060  
 **Language master:** English  
 **Production target:** 40–60 panels per episode  
