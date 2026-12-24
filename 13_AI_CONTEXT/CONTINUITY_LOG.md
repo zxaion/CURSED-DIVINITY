@@ -1455,3 +1455,25 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Ch060 verified as a provisional academy invitation, not full admission, rank, combat readiness, or NULL SIGHT mastery. Amaya's investigation remains active and separate.
 - [x] No Veil appearance or inference is introduced in Chapters 051–060.
 - [ ] Artwork, lettering, visual continuity QC and publisher approval remain separate pending production gates.
+
+
+## 2026-12-25 — Phase 19 Batch 09 main-cast integration
+- Creator-approved Batch 09 has been integrated into the main series, raising the main roster to 73 identities: 72 numbered characters plus Veil. Existing Batch 01–07 identities and all faction/historical records remain intact.
+- The later uploaded Shirome Akio sheet is adopted as the updated design/name for the former Rika Saionji academy-strategist slot. This is one identity; the decision is explicitly creator-editable if the sheet was intended as a distinct character.
+- Planned first appearances: Haruto Shimizu Ch062 (script updated), Shirome Akio Ch065, Daichi Moriyama Ch067, Natsuki Kisaragi Ch074, Aoi Akane Ch104, Shiori Amane Ch107, Kaito Fujimori Ch112, Mio Tachibana Ch125, Reina Kurose Ch229, Renji Takamura Ch321.
+- Role boundaries protect the prior cast: Hiroki remains ranking rival; Maren remains navigation/observation peer; Lucien retains Arcana prodigy role; Reina Ashford remains combat/Aura role; Haruna remains theory professor; Seraphine remains curse researcher; Kael retains his Shadow Guild/Soul Rebellion arc.
+- The 001–200 roadmap and Saga IV/V roadmaps now name Batch 09 debut beats. Saga ranges, 700-chapter target, SOLARIUS Ch088, and TSUKUYOMI Ch180 are unchanged.
+- Ten new main-series PNG sheets and seven FILM-S01 PNG sheets are indexed separately. Visual QC and publisher approval remain pending.
+- Phase 19 remains OPEN for full cross-chapter re-audit, active scripting of upcoming debut chapters, and later saga integration.
+
+
+## 2026-12-25 — Phase 19: Batch 09 integration into the main series
+- Reclassified the ten creator-approved Batch 09 characters as integrated main-series cast, expanding the roster from 63 to 73 (72 numbered identities plus Veil). Preserved all Batch 01–07 characters, faction personnel, historical identities, and the separate Batch 08 design approvals.
+- Reconciled the later uploaded `Shirome akio.png` as the active name/visual update for the former Rika Saionji academy-strategist slot; it is not an eleventh character. This editorial assumption is documented as creator-editable.
+- Assigned saga/debut placements: Haruto Shimizu Ch062 (script revised); Shirome Akio Ch065; Daichi Moriyama Ch067; Natsuki Kisaragi Ch074; Aoi Akane Ch104; Shiori Amane Ch107; Kaito Fujimori Ch112; Mio Tachibana Ch125; Reina Kurose Ch229; Renji Takamura Ch321.
+- Updated the 001–200 roadmap and the Saga IV/V roadmaps to carry these roles and debut beats without changing the seven-saga ranges, 700-chapter target, SOLARIUS Ch088 or TSUKUYOMI Ch180 targets.
+- Created `08_STORY_ARCS/batch_09_main_cast_integration_001-700.md` with character-specific arcs, ability boundaries, protected old-cast functions, and a phased re-audit/rewrite order.
+- Added asset indexes for ten main-series PNG sheets in `New character/` and seven FILM-S01 PNG sheets in `12_ADAPTATIONS/Adaptation sheet char/`. The two asset groups remain separate; Haruto Shimizu and Haruto Saeki are different characters.
+- Updated the film package/README to record the seven uploaded FILM-S01 sheets while keeping visual QC and publisher approval pending.
+- Chapter 062 retains Hiroki Arisawa as the ranking/status rival and now introduces Haruto Shimizu as a distinct social strategist. The chapter remains 54 panels.
+- Full re-audit of Chapters 001–700 and future scripting for the remaining nine debuts are still open; no claim is made that all new characters have already appeared on-page.
