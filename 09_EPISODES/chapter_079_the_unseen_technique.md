@@ -172,3 +172,7 @@ The page shows four separate questions, several unanswered margins, and no techn
 - Elowen permits ordinary written study only; no restriction is relaxed.
 - No NULL TRACE repeat, NULL SIGHT, power activation, Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Visual generation, lettering, visual QC, and publisher approval remain separate production gates.
+
+
+## Phase 20 re-audit — Chapter 079
+**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. The new combat approach is only a provisional written planning framework. It is not a supernatural technique, tested method, or reason to relax medical restrictions. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
