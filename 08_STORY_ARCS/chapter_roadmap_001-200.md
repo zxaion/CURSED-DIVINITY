@@ -121,8 +121,8 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 |---:|---|---|
 | 061 | Arcane Academy | Akira arrives under conditional provisional intake; Yuto Takamine confirms orientation-only access and leaves his classification unassigned pending assessment. |
 | 062 | The New Student | Akira begins student orientation and meets Hiroki Arisawa, a competitive ranking-board rival; no rank or formal test is assigned yet. |
-| 063 | Roommates | Build everyday comedy and relationships. |
-| 064 | The Ranking Test | First academy assessment. |
+| 063 | Roommates | Introduce Maren Whitlock as Akira's assigned roommate; establish cautious peer rapport and her practical navigation/observation strengths. |
+| 064 | The Ranking Test | Elowen Calder oversees a multi-part assessment; Akira completes eligible written/observation sections while physical stations remain not assessed pending medical clearance. Rank review carries into Chapter 065. |
 | 065 | Lowest Rank | Akira receives a poor result. |
 | 066 | The Six Disciplines | Expand the explanation of the six Eidolon paths. |
 | 067 | The Training Ground | Akira begins intensive training. |
