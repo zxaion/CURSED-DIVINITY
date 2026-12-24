@@ -73,3 +73,10 @@ The main narrative is exactly the 700-chapter numbered sequence. Development cha
 
 ### Proposed ending (not locked)
 The realms are stabilized at a permanent cost; Amaya survives with diminished lunar authority; Akira survives but loses NULL GENESIS and some memories. This specific outcome remains PROPOSED, not a pre-approved final ending.
+
+
+## Veil's three pre-finale appearances — placement lock
+- Chapter 300: first brief, unidentified appearance after the Saga IV climax; a physical trace is planted without explanation.
+- Chapter 420: second brief appearance; an independent context repeats the clue without identifying its source.
+- Chapter 560: final brief pre-finale appearance; the clue becomes relevant to an established Astaroth limitation, but no strike mechanism is disclosed.
+- Final appearance: during Saga VII's final conflict, where Veil lands one devastating punch that weakens Astaroth. These are the only planned direct appearances before and during the final conflict. See `04_CHARACTERS/veil_mystery_payoff_blueprint.md`.
