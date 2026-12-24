@@ -458,3 +458,9 @@
 - Audited scripts: `09_EPISODES/chapter_051_the_wrong_move.md` through `chapter_060_invitation_to_the_academy.md`; each contains an individual Phase 20 audit record.
 - Panel counts: 51, 54, 56, 50, 52, 52, 54, 53, 55, 58; all sequential and within 45–70.
 - Next Phase 20 range: Chapters 061–070. Batch 09 debut controls: Haruto 062, Shirome 065, Daichi 067; Natsuki remains 074.
+
+## Saga II — Chapters 061–066
+- Chapters 061–064 have chapter-specific Phase 20 re-audit notes; all pass with carry-forward controls.
+- `09_EPISODES/chapter_065_lowest_rank.md` — 50 panels; Shirome Akio debut; lowest provisional cohort standing based only on completed components.
+- `09_EPISODES/chapter_066_the_six_disciplines.md` — 50 panels; Haruna Kisaragi debut; six-path curriculum and taxonomy boundaries.
+- Next: Chapter 067 — The Training Ground (Daichi Moriyama debut), then Chapter 068 — Unwanted Attention.
