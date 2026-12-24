@@ -949,3 +949,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 5. Keep Veil's direct appearances rare (maximum three brief pre-finale slots plus final conflict), with exact chapter numbers deferred until relevant scripts exist.
 6. Preserve Veil's creator-reserved identity and open strike mechanics; do not add him to Chapters 001–051 or merge him with existing mystery figures.
 7. Maintain separate artwork, lettering, visual-QC and publisher-approval gates.
+
+
+## 2026-12-24 — Phase 16 gate before Chapter 052
+1. Apply `13_AI_CONTEXT/PHASE_16_CHARACTER_BALANCE_AUDIT.md` to the Chapter 052–053 cast: distinct responses from Reina, Lucien and Seraphine; Akira's next contribution must be evidence-based and not another unauthorized command.
+2. Keep Amaya's independent objective and the Chapter 043 transfer HOLD active in the long-range character-state plan.
+3. Use the Veil mystery blueprint only at Chapters 300, 420 and 560 before his final-conflict appearance. Do not seed him in Chapters 052–060.
+4. Keep Veil's identity and punch mechanism, cost, condition and counterplay open until creator authorization.
+5. Verify all mystery IDs are unique; Veil is M-28.
+6. Reduce repetitive archive/provenance/permission scenes by assigning each character a distinct function and consequential choice.
