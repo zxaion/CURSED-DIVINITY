@@ -235,7 +235,7 @@ Keep the terminal interface minimal and legible only where explicitly specified.
 ### PANEL 21
 - **Camera:** Medium Soren.
 - **Visual:** Soren confirms the spelling and keeps the distinction precise.
-- **Dialogue / narration:** Soren: “That is the name recorded in the command attribution.”
+- **Dialogue / narration:** Soren: “The extract names a command authority; it does not confirm that person was physically present.”
 - **SFX:** —
 - **Image prompt:** Soren matter-of-fact, no exposition. Premium anime-stylized Korean manhwa composition, Japanese anime character design, clean intentional lineart, painterly full-color finish, accurate anatomy, no random text, watermark or lettering.
 - **Visual execution:** Maintain registry geography, character identity, Akira's current outfit and injury-aware posture, and Soren's established appearance. Keep all sensitive display content redacted except the exact words explicitly specified for this panel. Leave clean lettering space.
