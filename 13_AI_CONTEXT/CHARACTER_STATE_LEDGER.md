@@ -330,3 +330,13 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Natsuki Kisaragi:** Continues independent physical tournament track; distinct from Reina Ashford's hunter-clan martial-arts role.
 - **Maren Whitlock:** Maintains peer support/navigation and preserves original notes; no shift into Daichi's logistics role.
 - **Veil / Amaya:** No change to creator-reserved appearance limits or Amaya's undisclosed location and independent thread.
+
+
+## Saga II state update — through Chapter 078
+- **Akira Kurogane:** Ch077's reserved training gauntlet was destroyed in a non-combat storage failure before use; it remains quarantined. Ch078 loses to Shirome in a written tactical second-round scenario. His provisional/unclassified status and medical restrictions remain unchanged. Fine-motor impairment, Eidolon strain, and weakened reinforcement from Ch072 remain unresolved. No written clearance, physical participation, apparatus handling, active-demo observation, power activation, or NULL TRACE repeat.
+- **Shirome Akio:** Wins the second written tactical round through deadline prioritization and explicit risk accounting. Her model remains bounded by scenario inputs; no precognition or administrative authority.
+- **Daichi Moriyama:** Identifies a storage-bay inspection mismatch and preserves the original evidence record. Logistics and equipment accountability remain distinct from Maren's navigation/observation.
+- **Haruto Shimizu:** Corrects the rumor that Akira's gauntlet was destroyed in combat; remains a social-information strategist, not a mind-reader.
+- **Elowen Calder:** Maintains Akira's restrictions and quarantines damaged equipment pending review; no clearance or diagnosis.
+- **Hiroki Arisawa / Reina Ashford / Maren Whitlock:** Their status rivalry, martial/ethical rival function, and navigation/observation niche remain distinct and unchanged.
+- **Veil / Amaya:** No change to creator-reserved appearance controls or Amaya's undisclosed location and independent thread.
