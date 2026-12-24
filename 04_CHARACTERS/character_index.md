@@ -155,3 +155,6 @@ Miko's first on-page appearance is Chapter 044. Its exact species and age remain
 ## Central tritagonist — Veil
 
 - **Veil** — official male tritagonist; rare appearances; identity and all further personal details are creator-reserved. His final-conflict payoff is one devastating punch that weakens Astaroth. He is not assigned to Batch 01–07 and is not a duplicate identity for any existing watcher, witness, or envoy. See [Veil — Secret Tritagonist Dossier](veil.md).
+
+
+**Roster counting clarification:** The 63 main-series count consists of the 62 numbered Batch 01–07 characters plus Veil. The 17 Batch 08 entries are supplementary visual-design approvals for already existing faction/historical identities and do not expand the 63-character main-series count.
