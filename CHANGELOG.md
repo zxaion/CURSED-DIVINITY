@@ -1474,3 +1474,8 @@
 - Created `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_061-070.md`; chapter-specific notes are present in Chapters 065–070, with Chapters 061–064 previously updated and verified.
 - Developed Chapters 065–070, integrating Shirome Akio, Haruna Kisaragi and Daichi Moriyama at their approved roles. Lucien defeats Akira in a non-contact Arcana pattern-reading contest without bypassing medical restrictions.
 - Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapters 071–072, then 073–074 for Natsuki Kisaragi's debut.
+
+## 2026-12-25 — Saga II Chapters 071–072
+- Added Chapter 071 — The Cost of Failure (50 panels), preserving the specific consequence of Akira's loss to Lucien.
+- Added Chapter 072 — NULL TRACE (50 panels), introducing the first involuntary Stage II manifestation with a narrow interruption, redundant-anchor counter, and immediate Eidolon/fine-control cost.
+- Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapter 073 consequences and Chapter 074 Natsuki Kisaragi debut; Akira remains physically restricted.
