@@ -79,26 +79,26 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 
 | Chapter | Working title | Planned story beat |
 |---:|---|---|
-| 031 | The Eclipse Order | Akira is introduced to the hunter organization. |
-| 032 | Six Paths | Explain the six Eidolon paths. |
-| 033 | The Awakened | Akira meets Eidolon users. |
-| 034 | The Evaluation | Akira undergoes an ability assessment. |
-| 035 | No Classification | His ability fits none of the known categories. |
-| 036 | The Weakest Candidate | Others consider him unfit to become a hunter. |
-| 037 | The First Training | Begin physical and basic combat training. |
-| 038 | The Pain of Weakness | Akira suffers repeated training failures. |
-| 039 | The Silent Observer | Kael begins watching Akira closely. |
-| 040 | The Crimson Fist | Introduce Reina Ashford. |
-| 041 | A Bad First Impression | Akira and Reina clash. |
-| 042 | The Arcane Prodigy | Introduce Lucien Valcrest. |
-| 043 | The Perfect Failure | Lucien dismisses Akira as talentless. |
-| 044 | A Strange Little Spirit | Miko appears. |
-| 045 | The Hungry Spirit | Comedy develops between Miko and Akira. |
-| 046 | The Forbidden Scholar | Introduce Seraphine Noctis. |
-| 047 | The Cursed Laboratory | Akira witnesses research into cursed entities. |
-| 048 | Field Assignment | The group receives its first field mission. |
-| 049 | The Abandoned District | They investigate a district infected by curses. |
-| 050 | Cursed Spirit | The team fights a Cursed Spirit. |
+| 031 | The Eclipse Order | Provisional intake, preliminary witness statement and a narrow Amaya-information request; Akira's registered path field remains blank. |
+| 032 | Six Paths | Controlled demonstrations of the six recognized paths; Akira notices a misaligned station boundary before the next demonstration opens. |
+| 033 | The Awakened | Akira observes a supervised candidate group, sees a safe shutdown of an unstable station and faces social pressure about his unclassified status. |
+| 034 | The Evaluation | Separate movement, focus and controlled-response assessments; Amaya independently postpones an unexplained procedure without disclosing her location. |
+| 035 | The Decision | Akira receives limited supervised observer status; Soren accepts a sponsor cost and the provenance request enters a metadata-only audit queue. |
+| 036 | The First Measure | Akira observes Candidate A's controlled movement sequence, recognizes a technical principle but cannot execute it; no physical clearance is granted. |
+| 037 | The Common Table | Akira joins a cautious common-room conversation, learns four candidates' different motivations and receives permission for one public introductory session. |
+| 038 | The Stopping Point | A supervised public-service handover exposes Akira's tendency to exceed his observer role; the exercise stops and the orientation window expires. |
+| 039 | The Silent Observer | Kael's independent objective and guarded observation thread continue without making him Akira's subordinate or mentor. |
+| 040 | The Crimson Fist | Reina's controlled Aura demonstration establishes her safety-first standards; Akira revises an initial observation without participating physically. |
+| 041 | A Bad First Impression | A controlled team exercise fails through an unapproved communication change and mutual distrust; a non-identifying Amaya review-copy refusal causes a separate review delay. |
+| 042 | The Arcane Prodigy | Lucien demonstrates genuine Arcana mastery; Akira's precise question exposes a terminology issue without turning Lucien into an incompetent prodigy. |
+| 043 | The Perfect Failure | A shifted surface reference marker undermines an otherwise sound calibration; Amaya's independent duplicate-seal check creates the first explicit transfer-level HOLD. |
+| 044 | A Strange Little Spirit | Miko's supervised ration incident introduces its mischievous personality and incomplete recognition of an old symbol fragment. |
+| 045 | The Hungry Spirit | Miko's food-driven comedy develops alongside a limited archive-fragment clue; it remains ancient but incomplete and cannot identify the missing context. |
+| 046 | The Forbidden Scholar | Seraphine distinguishes curse signature, entity and contaminated environment in one visual diagram, then establishes consent and research boundaries. |
+| 047 | The Cursed Laboratory | The research team reviews an indicator mismatch and a contained sample without treating the mismatch as a breach or assigning an unsupported source. |
+| 048 | Field Assignment | A supervised team briefing assigns distinct roles and boundaries; missing surveillance records remain an unexplained data gap, not proof of sabotage. |
+| 049 | The Abandoned District | The team verifies recent activity and a partial signature match in the abandoned service district, ending at a maintenance access door found ajar from inside. |
+| 050 | Cursed Spirit | The team encounters an incompletely seen Cursed Spirit and withdraws; Akira records one repeated return point only. The mark–signal–distortion sequence is reserved for Chapter 052. |
 | 051 | The Wrong Move | Akira makes a tactical mistake. |
 | 052 | Broken Formation | The team is pushed into a losing position. |
 | 053 | NULL SIGHT | Akira begins perceiving one active supernatural relation through its trigger, anchor, and effect. He can identify a dependency but cannot cancel it. |
