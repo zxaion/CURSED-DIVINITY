@@ -272,7 +272,7 @@ Maintain injury-aware posture, natural five-finger anatomy, correct reflections,
 ### PANEL 25
 - **Camera:** Medium shot, Soren.
 - **Visual:** Soren stops at a second access door.
-- **Dialogue:** Soren: “No. The route folds distance. That's all you need to know today.”
+- **Dialogue:** Soren: “No. The route does not preserve ordinary distance between thresholds. The mechanism is outside today's access.”
 - **SFX:** Access tone.
 - **Image prompt:** Soren at second access door in concealed corridor, calm restrained explanation, anime manhwa.
 - **Visual execution:** This is a limited operational explanation, not a complete mechanism or realm-travel lecture.
