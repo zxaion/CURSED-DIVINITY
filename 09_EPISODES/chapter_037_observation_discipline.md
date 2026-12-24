@@ -1,22 +1,10 @@
-# CHAPTER 037 — OBSERVATION DISCIPLINE
-
-**Project:** SEVEN SAGA  
-**Saga:** I — The Awakening  
-**Block:** II — The Hidden World (Chapters 031–060)  
-**Status:** DRAFT — English-master production script authored under delegated creative development  
-**Narrative panel count:** 53 (within the owner-approved 45–70 range)  
-**Chronology:** Direct continuation from Chapter 036; no unsupported elapsed time is stated.  
-**Primary location:** Eclipse Order candidate facility — supervised common instruction room and adjoining corridor  
-**Characters:** Akira Kurogane; Soren Vale; unnamed instructor; background staff  
-**Story function:** Develop Akira's non-physical fundamentals through evidence discipline. He learns to separate direct observation, reported statements, verified conclusions and unknowns. His measurable improvement is more accurate and structured recording—not physical ability, Eidolon awakening or supernatural perception.
-
 # CHAPTER 037 — THE COMMON TABLE
 
 **Project:** SEVEN SAGA  
 **Saga:** I — The Awakening  
 **Block:** II — The Hidden World (Chapters 031–060)  
 **Status:** DRAFT — revised English-master production script  
-**Narrative panel count:** 47 (within the owner-approved 45–70 range)  
+**Narrative panel count:** 48 (within the owner-approved 45–70 range)  
 **Chronology:** Direct continuation from Chapter 036; no unsupported elapsed time is stated.  
 **Primary location:** Eclipse Order candidate facility — supervised common room and adjoining public corridor  
 **Characters:** Akira Kurogane; Soren Vale; four unnamed candidates; unnamed common-room attendant  
@@ -448,6 +436,14 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - **Image prompt:** Restrained final close-up of Akira looking back toward an ordinary academy common room, thoughtful resolve, premium anime manhwa.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
+### PANEL 48
+- **Camera:** Vertical closing composition, medium-wide from the corridor looking back through the common-room doorway.
+- **Visual:** The public course notice remains on the wall. Akira and Soren continue down the corridor; the four candidates have returned to their separate routines. No one waves or makes a promise. The room feels ordinary rather than transformed by one conversation.
+- **Dialogue:** Soren: “You have a session to attend. Nothing more is guaranteed.” Akira: “I know. I'll start there.”
+- **SFX:** Footsteps fade into the corridor ambience.
+- **Image prompt:** Premium anime manhwa vertical closing shot looking from a quiet academy corridor into a warm common room, Akira Kurogane and Soren Vale walking away in the foreground, four unnamed candidates independently returning to their tasks, generic public lecture card visible, restrained emotional tone, no readable extra text.
+- **Continuity:** Akira remains a provisional escorted observer. No friendship, rank, path, training access, power or Amaya information is gained. Preserve Akira's latest approved outfit and Soren's established design.
+
 ## 5. Chapter-end state and Chapter 038 handoff
 
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. No power, path, rank, field role, physical practice or medical clearance is gained.
@@ -463,7 +459,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ## 6. Production and continuity QA
 
-- [x] Narrative panel count is 47, sequential from 01 to 47 and within the 45–70 inclusive rule.
+- [x] Narrative panel count is 48, sequential from 01 to 48 and within the 45–70 inclusive rule.
 - [x] Chapter has a new character/social focus; it does not repeat the report-versus-conclusion exercise from the superseded draft.
 - [x] Four candidates remain unnamed; no new recurring identities or relationships are established.
 - [x] Akira remains escorted and inside approved common areas.
