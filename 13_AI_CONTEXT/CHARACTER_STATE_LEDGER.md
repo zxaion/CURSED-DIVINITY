@@ -318,3 +318,15 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Lucien Valcrest:** Retains technical superiority and correctly notes that the secondary anchor preserved the overall formula.
 - **Maren Whitlock / Daichi Moriyama / Hiroki Arisawa:** Navigation/observation, logistics/equipment accountability, and status-conscious rivalry remain distinct.
 - **Veil / Amaya:** No change to creator-reserved appearance limits or Amaya's undisclosed location and independent thread.
+
+
+## Saga II state update — through Chapter 076
+- **Akira Kurogane:** Wins two supplemental written tactical rounds (Ch075 vs Hiroki; Ch076 vs Reina) through evidence-based decisions. These are not physical tournament victories and do not alter his provisional cohort band, unclassified state, or medical status. Fine-motor impairment remains unresolved; clerk transcription is disclosed and confirmed. No Eidolon output, NULL TRACE repeat, NULL SIGHT, physical assessment, sparring, apparatus handling, or active-demonstration observation. The older Ch011/024 shoulder injury, Ch053 sensory-overload record, and Ch072 NULL TRACE strain remain separate.
+- **Reina Ashford:** Debuts in Ch076 as an 18-year-old disciplined hunter-clan martial artist and physical/ethical rival. Copper-red braided high ponytail, bronze eyes, forest-green/charcoal training jacket, copper accents, and clan-knot forearm wraps. Her martial-arts competence remains intact; Ch076 tests only her tactical decision-making in a paper scenario. No mentor status or instant friendship is established.
+- **Hiroki Arisawa:** Loses a written tactical scenario to Akira; remains a status-conscious peer rival, not a villain. The result does not resolve their broader rivalry.
+- **Shirome Akio:** Keeps assessment interpretations bounded; does not treat two written results as universal proof of superiority.
+- **Haruto Shimizu:** Corrects rumor that mislabels the written matches as physical victories.
+- **Elowen Calder:** Maintains Akira's restrictions; the supplemental bracket is not a clearance exception.
+- **Natsuki Kisaragi:** Continues independent physical tournament track; distinct from Reina Ashford's hunter-clan martial-arts role.
+- **Maren Whitlock:** Maintains peer support/navigation and preserves original notes; no shift into Daichi's logistics role.
+- **Veil / Amaya:** No change to creator-reserved appearance limits or Amaya's undisclosed location and independent thread.
