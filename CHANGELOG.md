@@ -1376,3 +1376,14 @@
 - [x] Ch060 verified as a provisional academy invitation, not full admission, rank, combat readiness, or NULL SIGHT mastery. Amaya's investigation remains active and separate.
 - [x] No Veil appearance or inference is introduced in Chapters 051–060.
 - [ ] Artwork, lettering, visual continuity QC and publisher approval remain separate pending production gates.
+
+
+## 2026-12-25 — FILM-S01 audit repair pass
+- Corrected the legacy cast names in the synopsis; the obsolete Ryoji beat is consolidated into Chihiro's accountability arc.
+- Changed the Saga I film gate to PARTIAL with Phase 18 carry-forward controls and restricted page scripting to independent sequences.
+- Differentiated Edric's dark umber parka/short textured crop and Garrick's slate-blue/rust workwear; updated design prompts.
+- Added Act III physical rescue set piece "The Lower Walkway" (pages 206–222), Act I and II-A storm foreshadowing, verifiable midpoint receiver evidence, and Alden's disclosed maintenance decision.
+- Added dedicated Haruto and Edric key-choice sequences, differentiated dialogue signatures, and a per-sequence non-rebuttal dialogue rule.
+- Marked the absent publisher pacing reference as unverified; 2.6 pages/minute and 90–110 minutes are planning assumptions only.
+- Renamed Shiosaki Emergency Control Room to Shiomori Emergency Control Room.
+- Added FILM-S01_AUDIT_REPAIR_LOG.md. Artwork, visual QC, full page script, continuity re-review, and publisher approval remain pending.
