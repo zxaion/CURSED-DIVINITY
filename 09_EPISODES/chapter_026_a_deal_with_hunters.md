@@ -150,7 +150,7 @@ Akira's injured side remains guarded in standing, sitting, and walking poses. Th
 ### PANEL 11
 - **Camera:** Medium close-up, Soren.
 - **Visual:** Soren takes the chair opposite Akira but leaves the table's center clear.
-- **Dialogue:** Soren: “We contain cursed threats, investigate incidents, and train people who can safely work against them.”
+- **Dialogue:** Soren: “Most cases begin with a verified report. A deployment is only one possible outcome.”
 - **SFX:** Chair movement.
 - **Image prompt:** Soren seated across a plain interview table, explaining the Order's field role, composed expression.
 - **Visual execution:** His explanation is broad and practical. No detailed hierarchy or faction history.
