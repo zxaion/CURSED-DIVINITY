@@ -1376,3 +1376,11 @@ Last updated: 2026-12-23
 - Current cast: Haruto Saeki, Nao Shibata, Alden Marlowe, Chihiro Matsuda, Garrick Holt, Bastian Crowe, and Edric Halvern. Japanese-style: Haruto Saeki, Nao Shibata, Chihiro Matsuda. Fantasy-style: Alden Marlowe, Garrick Holt, Bastian Crowe, Edric Halvern.
 - Replaced previous active FILM-S01 names in the story package, design sheets, project README, and index references. Character functions and visual identities remain unchanged.
 - Name collision check found no exact full-name collision in the main character index and Batch 01–08 registers; Edric Halvern replaces the earlier draft surname after a token collision was identified.
+
+## 2026-12-25 — Saga II Chapters 063–064
+- [x] Chapter 063 — Roommates: 50-panel English-master script. Maren Whitlock debuts as Akira's assigned roommate; their initial relationship is cautious and practical.
+- [x] Chapter 064 — The Ranking Test: 56-panel English-master script. Elowen Calder debuts as assessment overseer; Akira completes only eligible written judgment and observation sections.
+- [x] Akira's physical stations are recorded **NOT ASSESSED — CLEARANCE REQUIRED**, not as failures. He remains provisional, unclassified, unranked, and without medical clearance.
+- [x] The test packet's north-gate/west-gate label discrepancy is isolated for fair review; no sabotage or culprit is inferred.
+- [ ] Chapter 065 — Lowest Rank: resolve the reviewed assessment record and establish Akira's initial academy standing without converting unassessed stations into failures or granting an unsupported ability.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
