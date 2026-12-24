@@ -527,3 +527,15 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 - [x] Moonveil Pendant remains passive and concealed.
 - [x] No path, power, supernatural perception, faction, rank, diagnosis or new lore mechanic is introduced.
 - [ ] Artwork generation, lettering, visual QC and publisher approval remain separate pending gates.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 036 — The First Measure  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 54 numbered panels; sequential 01–54; 108 camera/image-prompt fields counted.  
+**Finding:** Akira observes a controlled candidate demonstration but does not perform it. He correctly notices one technical principle while remaining unable to execute it. This is a credible learning beat, not a power increase.  
+**Continuity gate:** The observer boundary, Soren's registry restriction, injury, Amaya's off-page status, three separate information processes, and passive pendant custody remain unchanged.  
+**Batch 09 integration:** Daichi Moriyama and other future cast members are not needed in this first observation chapter; retain their later planned entrances.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
