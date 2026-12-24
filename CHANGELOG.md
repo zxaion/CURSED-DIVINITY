@@ -1463,3 +1463,8 @@
 - Created Chapter 065 — Lowest Rank (50 panels), introducing Shirome Akio and clarifying Akira's low provisional cohort standing without treating unassessed stations as failures or assigning a formal Eidolon rank.
 - Created Chapter 066 — The Six Disciplines (50 panels), introducing Professor Haruna Kisaragi and preserving the six-path system boundaries.
 - Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG and MASTER_INDEX. Next development: Chapter 067 with Daichi Moriyama, then Chapter 068.
+
+## 2026-12-25 — Saga II Chapters 067–068
+- Added Chapter 067 — The Training Ground (50 panels), introducing Daichi Moriyama through logistics and survival support.
+- Added Chapter 068 — Unwanted Attention (50 panels), developing academy social pressure and distinct peer functions.
+- Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapters 069–070; Lucien's challenge cannot bypass Akira's medical clearance restriction.
