@@ -7,13 +7,13 @@
 **Continuity source:** Chapter 061; Saga II roadmap; Batch 02 character register; Phase 18 Saga I handoff.
 
 ## Chapter intent
-Introduce Akira to the student body through varied reactions rather than a lecture. Darius Kade becomes the first clear student foil: competitive, status-conscious, and skeptical of an unranked provisional entrant, but not secretly malicious. Akira's response should reveal restraint and self-awareness, not sudden confidence.
+Introduce Akira to the student body through varied reactions rather than a lecture. Hiroki Arisawa becomes the first clear student foil: competitive, status-conscious, and skeptical of an unranked provisional entrant, but not secretly malicious. Akira's response should reveal restraint and self-awareness, not sudden confidence.
 
 ## Canon and continuity locks
 - Akira remains provisional, orientation-access only, and unclassified. The ranking test is Chapter 064; do not assign him a rank here.
-- Darius Kade debuts in Chapter 062. He is an 18-year-old academy student and competitive foil, not the infiltrator and not secretly evil.
-- Tamsin Wren's planned debut is Chapter 063; do not introduce or name her here.
-- Maelis Rook debuts in Chapter 064; Ilyra Fen in Chapter 066; Dr. Nessa Quill in later medical chapters. Do not move their debuts forward.
+- Hiroki Arisawa debuts in Chapter 062. He is an 18-year-old academy student and competitive foil, not the infiltrator and not secretly evil.
+- Maren Whitlock's planned debut is Chapter 063; do not introduce or name her here.
+- Elowen Calder debuts in Chapter 064; Haruna Kisaragi in Chapter 066; Dr. Eveline Ketteridge in later medical chapters. Do not move their debuts forward.
 - Lucien and Reina remain established characters. Their existing status and relationship to Akira are not reset.
 - No roommate assignment; that belongs to Chapter 063.
 - No ranking test, duel, formal sparring, or combat training. Akira remains physically inexperienced.
@@ -90,31 +90,31 @@ He glances at Akira's blank badge. “You're the new provisional entrant.”
 Akira turns. “That's what the card says.”
 
 ### Panel 23
-The student introduces himself as Darius Kade.
+The student introduces himself as Hiroki Arisawa.
 
 ### Panel 24
 Akira gives his name in return.
 
 ### Panel 25
-Darius asks which discipline Akira intends to enter.
+Hiroki asks which discipline Akira intends to enter.
 
 ### Panel 26
 “I don't have one,” Akira says. “My classification is still under review.”
 
 ### Panel 27
-Darius looks at the blank field. “Then you're here without a path and without a rank.”
+Hiroki looks at the blank field. “Then you're here without a path and without a rank.”
 
 ### Panel 28
 “I'm here for assessment,” Akira replies. “The rest isn't decided.”
 
 ### Panel 29
-Darius studies him for a moment. “People usually arrive knowing what they want to prove.”
+Hiroki studies him for a moment. “People usually arrive knowing what they want to prove.”
 
 ### Panel 30
 Akira answers: “I know what I need to learn. That's different.”
 
 ### Panel 31
-Darius gives a short, skeptical laugh. “We'll see what the board says.”
+Hiroki gives a short, skeptical laugh. “We'll see what the board says.”
 
 ### Panel 32
 Akira looks at the ranking display. “The test hasn't happened yet.”
@@ -123,13 +123,13 @@ Akira looks at the ranking display. “The test hasn't happened yet.”
 A nearby student notices the exchange and turns away, not wanting to get involved.
 
 ### Panel 34
-Darius taps the brass tag on his collar. “Some of us have already spent years earning a place here.”
+Hiroki taps the brass tag on his collar. “Some of us have already spent years earning a place here.”
 
 ### Panel 35
 Akira does not dismiss that effort. “Then you have more to lose if you stop improving.”
 
 ### Panel 36
-Darius's expression shifts, caught between irritation and interest.
+Hiroki's expression shifts, caught between irritation and interest.
 
 ### Panel 37
 Before he can answer, a bell sounds from the adjoining hall.
@@ -138,7 +138,7 @@ Before he can answer, a bell sounds from the adjoining hall.
 A staff member announces that the orientation group should move to the student services briefing.
 
 ### Panel 39
-Darius steps away from the board. “Don't mistake a recommendation for a result.”
+Hiroki steps away from the board. “Don't mistake a recommendation for a result.”
 
 ### Panel 40
 Akira replies: “I won't.”
@@ -147,7 +147,7 @@ Akira replies: “I won't.”
 The students begin moving toward the briefing room. Akira lets the crowd pass before joining the line.
 
 ### Panel 42
-He notices that Darius walks with a group who already know one another. Their conversation turns to training schedules and the upcoming ranking test.
+He notices that Hiroki walks with a group who already know one another. Their conversation turns to training schedules and the upcoming ranking test.
 
 ### Panel 43
 At the briefing, the clerk explains that academy rankings are based on scheduled assessments, not informal challenges or reputation alone.
@@ -188,9 +188,9 @@ He pauses at the third heading, then writes: “A blank field is not proof of fa
 ## End-state and QA
 - Akira begins student orientation but remains provisional, unclassified, and without a rank.
 - The formal ranking test remains Chapter 064; no score or rank is assigned in this chapter.
-- Darius Kade is introduced as a competitive foil with a merit/status worldview, not as a villain or infiltrator.
-- Darius and Akira have a brief ideological friction, not a duel or physical confrontation.
-- Tamsin Wren, Maelis Rook, Ilyra Fen, and Dr. Nessa Quill do not debut early.
+- Hiroki Arisawa is introduced as a competitive foil with a merit/status worldview, not as a villain or infiltrator.
+- Hiroki and Akira have a brief ideological friction, not a duel or physical confrontation.
+- Maren Whitlock, Elowen Calder, Haruna Kisaragi, and Dr. Eveline Ketteridge do not debut early.
 - No roommate assignment; Chapter 063 retains that beat.
 - Lucien and Reina remain present but do not become instant mentors.
 - Akira shows restraint and evidence discipline; he does not claim a path or special ability.
