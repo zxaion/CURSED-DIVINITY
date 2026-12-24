@@ -1511,3 +1511,10 @@ Last updated: 2026-12-25
 - Batch 09 remains additive: no retroactive Saga I cameos. Next planned debuts are Haruto Shimizu Ch062, Shirome Akio Ch065, Daichi Moriyama Ch067, and Natsuki Kisaragi Ch074.
 - The ten scripts do not currently include per-panel Camera/Image prompt fields; this is a separate visual-production expansion, not a narrative audit failure. Artwork, lettering, visual QC and publisher approval remain pending.
 - Next: Saga I 001–060 is fully re-audited in Phase 20; proceed to Saga II Chapters 061–070, preserving all carry-forward controls and scripting Shirome (065) and Daichi (067) at their assigned debuts.
+
+## 2026-12-25 — Saga II continuation: Chapters 061–066
+- Added Phase 20 chapter-specific re-audit records to Chapters 061–064. All four pass with carry-forward controls; counts remain Ch061 52, Ch062 54, Ch063 50, Ch064 56, all sequential.
+- Developed Chapter 065 — Lowest Rank (50 panels). Shirome Akio debuts as a student strategist/intellectual rival. Akira receives the lowest current provisional cohort band based only on completed eligible components; physical stations remain NOT ASSESSED — CLEARANCE REQUIRED, not failed. This is not a formal Eidolon rank; his classification remains blank.
+- Developed Chapter 066 — The Six Disciplines (50 panels). Professor Haruna Kisaragi debuts and teaches the six recognized paths (Aura, Arcana, Soul, Curse, Divine, Abyssal), preserving distinctions among path, technique, Personal Authority, Domain Manifestation, hybrids, and Origins.
+- Akira remains physically uncleared, with the older shoulder injury separate from Chapter 053 sensory overload. No training, NULL SIGHT repeat, NULL TRACE, SOLARIUS, or new path assignment.
+- Next: develop Chapter 067 — The Training Ground with Daichi Moriyama's logistics/survival-support debut, then Chapter 068. Maren's navigation role and Akira's medical restriction must remain distinct and intact.
