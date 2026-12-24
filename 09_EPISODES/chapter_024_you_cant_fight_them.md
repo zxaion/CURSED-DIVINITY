@@ -669,3 +669,16 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - [ ] Lineart and full-color versions match exactly in camera, pose, costume, props, field geometry, and corridor geography.
 - [ ] Lettering remains separate, mobile-readable, and preserves all original dialogue, thought text, and SFX.
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate production gates.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 024 — You Can't Fight Them  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50; within the 45–70-panel rule.  
+**Finding:** PASS. The confrontation preserves the established danger gap; Akira does not win through an unearned combat upgrade. The injury is aggravated as an explicit consequence, not silently reset.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
