@@ -34,7 +34,7 @@ The Inner Choir is a six-member strategic council. Its members direct specialize
 - **Belief:** The existing order must be replaced, but the replacement needs enough structure to survive its first generation.
 - **Temperament:** Measured, persuasive, and patient. He rarely threatens when he can make another person believe a choice was their own.
 - **Conflict:** He believes Astaroth's vision requires limits on the use of force. Astaroth values his planning but does not promise to accept his restraint.
-- **Blind spot:** Vael assumes that a sufficiently coherent system can prevent the Nameless Subject from becoming an uncontrollable contradiction.
+- **Blind spot:** Rhaldor assumes that a sufficiently coherent system can prevent the Nameless Subject from becoming an uncontrollable contradiction.
 
 #### Iseult Draven — Warden of Vows
 - **Office:** Overseer of Soul Covenant operations and coercive recruitment.
@@ -122,23 +122,23 @@ The Stone's authoritative requirements remain in `07_ARTIFACTS/eternal_soul_ston
 For the specific awakening ritual of the Nameless Subject, the combined offering **Memory + True Name + Soul Covenant** is mandatory. The components may come from one participant or be distributed among multiple participants. Astaroth can force offerings, but coercion does not guarantee that every component will automatically validate.
 
 The Black Seraphim's offices divide the work:
-- Seris coordinates forced Covenant operations and observes resistance.
-- Elyra safeguards identity and True Name intelligence.
-- Malrec studies Stone responses and the difference between ritual theory and verified behavior.
-- Odran secures assigned sites and teams.
-- Vael coordinates the dependencies.
-- Caelis obtains access, specialists, and intermediaries.
+- Iseult coordinates forced Covenant operations and observes resistance.
+- Meridia safeguards identity and True Name intelligence.
+- Edmund studies Stone responses and the difference between ritual theory and verified behavior.
+- Merek secures assigned sites and teams.
+- Rhaldor coordinates the dependencies.
+- Orithan obtains access, specialists, and intermediaries.
 
 This division is organizational, not a claim that any office can independently complete the ritual. Amaya's role as **The Lunar Anchor** remains governed by her character source and the Stone specification. The Black Seraphim cannot manufacture, duplicate, or command her Lunar Authority.
 
-## 5A. First Stone Incident — operational record\n\nThe first verified Stone operation documented by the current story's principal investigators is recorded in `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md`. It is not established as the first activation in all history. During the incident:\n- Malrec observed one bounded Nullification during an ordinary activation and recorded the limits of what it proved.\n- Seris oversaw a forced Soul Covenant whose participant entered Resistance; the command did not execute as expected.\n- Elyra verified the True Name reference while preserving its identity confidentiality; she did not equate authenticity with consent.\n- Amaya altered the threshold phase, preventing progression to Threshold Opening.\n- Astaroth's awakening attempt failed to reach manifestation.\n\nThis incident changes the Inner Choir's operational knowledge, not its authority: no office can independently command the Stone, guarantee Covenant obedience, or certify the Nameless Subject's response.\n\n## 6. Internal ideological fractures
+## 5A. First Stone Incident — operational record\n\nThe first verified Stone operation documented by the current story's principal investigators is recorded in `08_STORY_ARCS/first_stone_incident_nullification_failed_awakening.md`. It is not established as the first activation in all history. During the incident:\n- Edmund observed one bounded Nullification during an ordinary activation and recorded the limits of what it proved.\n- Iseult oversaw a forced Soul Covenant whose participant entered Resistance; the command did not execute as expected.\n- Meridia verified the True Name reference while preserving its identity confidentiality; she did not equate authenticity with consent.\n- Amaya altered the threshold phase, preventing progression to Threshold Opening.\n- Astaroth's awakening attempt failed to reach manifestation.\n\nThis incident changes the Inner Choir's operational knowledge, not its authority: no office can independently command the Stone, guarantee Covenant obedience, or certify the Nameless Subject's response.\n\n## 6. Internal ideological fractures
 
 The Inner Choir is not a united group of identical believers.
 
-- **Vael vs. Odran:** strategic patience and system design versus operational necessity and mission cost.
-- **Seris vs. Elyra:** coercive Covenant administration versus strict identity-record integrity.
-- **Malrec vs. Astaroth:** evidence-based caution about the Subject versus Astaroth's conviction that the new order can be imposed.
-- **Caelis vs. the campaign's methods:** ideological commitment to change versus growing doubt about forced offerings and the loss of choice.
+- **Rhaldor vs. Merek:** strategic patience and system design versus operational necessity and mission cost.
+- **Iseult vs. Meridia:** coercive Covenant administration versus strict identity-record integrity.
+- **Edmund vs. Astaroth:** evidence-based caution about the Subject versus Astaroth's conviction that the new order can be imposed.
+- **Orithan vs. the campaign's methods:** ideological commitment to change versus growing doubt about forced offerings and the loss of choice.
 - **Astaroth vs. all six:** he needs their specialized knowledge, but he does not share every concern they hold and may conceal information from them.
 
 These fractures do not make the Inner Choir a benevolent resistance. Each member knowingly advances a dangerous campaign, though their reasons and thresholds differ.
