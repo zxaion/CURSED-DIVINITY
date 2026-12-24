@@ -64,35 +64,35 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Visual:** Akira sits at the kitchen table with his notebook open. The apartment is quiet.
 - **Dialogue:** None.
 - **SFX:** Clock tick.
-- **Prompt:** Premium Korean manhwa vertical WEBTOON shot of Akira reviewing a notebook at a modest apartment kitchen table in late afternoon, approved appearance, calm focused mood, no readable writing.
+- **Image prompt:** Premium Korean manhwa vertical WEBTOON shot of Akira reviewing a notebook at a modest apartment kitchen table in late afternoon, approved appearance, calm focused mood, no readable writing.
 
 ### PANEL 02
 - **Camera:** Top-down notebook insert.
 - **Visual:** Three rough sketches: a rooftop outline, a street corner, and the intersection from the lunar event. Notes are illegible.
 - **Dialogue:** Akira (thought): “Three sightings. Different places.”
 - **SFX:** Pencil scratch.
-- **Prompt:** Top-down view of a notebook with three rough location sketches and illegible handwritten notes, no exact addresses, natural pencil texture.
+- **Image prompt:** Top-down view of a notebook with three rough location sketches and illegible handwritten notes, no exact addresses, natural pencil texture.
 
 ### PANEL 03
 - **Camera:** Close-up on notebook.
 - **Visual:** Akira draws a small circle around each location and writes a question mark beside Amaya's name, which is not legible to the audience.
 - **Dialogue:** Akira (thought): “And every time, Amaya was nearby.”
 - **SFX:** Pencil tap.
-- **Prompt:** Close-up of handwritten investigation notes with circles and a question mark, all words intentionally unreadable, no text.
+- **Image prompt:** Close-up of handwritten investigation notes with circles and a question mark, all words intentionally unreadable, no text.
 
 ### PANEL 04
 - **Camera:** Close-up on Akira.
 - **Visual:** He leans back, unconvinced by his own conclusion.
 - **Dialogue:** Akira (thought): “Coincidence is still possible.”
 - **SFX:** Chair creak.
-- **Prompt:** Close-up of Akira weighing an uncertain conclusion, intelligent but cautious expression, natural indoor light, no text.
+- **Image prompt:** Close-up of Akira weighing an uncertain conclusion, intelligent but cautious expression, natural indoor light, no text.
 
 ### PANEL 05
 - **Camera:** Medium shot, doorway.
 - **Visual:** Amaya passes the kitchen carrying folded laundry. She notices the notebook.
 - **Dialogue:** Amaya: “You're still at it?”
 - **SFX:** Fabric rustle.
-- **Prompt:** Medium shot of Amaya passing the kitchen doorway with folded laundry, noticing Akira's open notebook, approved silver-lavender hair and violet eyes, no text.
+- **Image prompt:** Medium shot of Amaya passing the kitchen doorway with folded laundry, noticing Akira's open notebook, approved silver-lavender hair and violet eyes, no text.
 
 ### PANEL 06
 - **Camera:** Medium two-shot.
@@ -100,35 +100,35 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Dialogue:** Akira: “Just organizing what I saw.”
   Amaya: “Try organizing your schoolwork too.”
 - **SFX:** Notebook closes.
-- **Prompt:** Medium two-shot of Akira and Amaya exchanging restrained sibling banter in their apartment, natural expressions, no text.
+- **Image prompt:** Medium two-shot of Akira and Amaya exchanging restrained sibling banter in their apartment, natural expressions, no text.
 
 ### PANEL 07
 - **Camera:** Close-up on Amaya.
 - **Visual:** She studies him for a moment, then continues down the hall.
 - **Dialogue:** None.
 - **SFX:** Footsteps recede.
-- **Prompt:** Close-up of Amaya giving Akira a brief concerned look before walking away, subtle emotion, no text.
+- **Image prompt:** Close-up of Amaya giving Akira a brief concerned look before walking away, subtle emotion, no text.
 
 ### PANEL 08
 - **Camera:** Close-up on Akira's hand.
 - **Visual:** He slides the notebook into a drawer rather than leaving it on the table.
 - **Dialogue:** Akira (thought): “I'll watch first.”
 - **SFX:** Drawer slides.
-- **Prompt:** Close-up of Akira placing a closed notebook into an ordinary desk drawer, natural hand anatomy, no text.
+- **Image prompt:** Close-up of Akira placing a closed notebook into an ordinary desk drawer, natural hand anatomy, no text.
 
 ### PANEL 09
 - **Camera:** Exterior school establishing shot.
 - **Visual:** The next school day. Students leave through the school gate in small groups.
 - **Dialogue:** None.
 - **SFX:** Student chatter.
-- **Prompt:** Vertical Korean manhwa establishing shot of students leaving a modern school at the end of the day, ordinary neighborhood setting, no readable signs or logos.
+- **Image prompt:** Vertical Korean manhwa establishing shot of students leaving a modern school at the end of the day, ordinary neighborhood setting, no readable signs or logos.
 
 ### PANEL 10
 - **Camera:** Medium shot on Akira.
 - **Visual:** Akira exits alone, adjusting his bag strap. Across the street, the familiar distant figure stands near a storefront.
 - **Dialogue:** None.
 - **SFX:** Traffic.
-- **Prompt:** Medium shot of Akira leaving school with a bag while a distant indistinct humanlike figure stands across the street near a storefront, no identifiable face or insignia.
+- **Image prompt:** Medium shot of Akira leaving school with a bag while a distant indistinct humanlike figure stands across the street near a storefront, no identifiable face or insignia.
 
 ## Sequence B — Following through reflections (Panels 11–22)
 
@@ -137,84 +137,84 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Visual:** The figure turns away and begins walking along the shopping street.
 - **Dialogue:** Akira (thought): “There.”
 - **SFX:** None.
-- **Prompt:** Long-lens point-of-view of a distant humanlike figure walking away along a busy but ordinary shopping street, face obscured, no text.
+- **Image prompt:** Long-lens point-of-view of a distant humanlike figure walking away along a busy but ordinary shopping street, face obscured, no text.
 
 ### PANEL 12
 - **Camera:** Close-up on Akira.
 - **Visual:** Akira waits for a group of pedestrians to pass before following.
 - **Dialogue:** Akira (thought): “Don't get too close.”
 - **SFX:** Footsteps and traffic.
-- **Prompt:** Close-up of Akira watching a pedestrian crowd before moving, cautious and observant, no action-hero pose, no text.
+- **Image prompt:** Close-up of Akira watching a pedestrian crowd before moving, cautious and observant, no action-hero pose, no text.
 
 ### PANEL 13
 - **Camera:** Wide tracking shot.
 - **Visual:** Akira follows on the opposite side of the street, separated from the figure by traffic and pedestrians.
 - **Dialogue:** None.
 - **SFX:** City ambience.
-- **Prompt:** Wide vertical street shot showing Akira following a distant indistinct figure from the opposite sidewalk, ordinary urban traffic and pedestrians, no text.
+- **Image prompt:** Wide vertical street shot showing Akira following a distant indistinct figure from the opposite sidewalk, ordinary urban traffic and pedestrians, no text.
 
 ### PANEL 14
 - **Camera:** Close-up on shop window.
 - **Visual:** The watcher appears in the shop glass reflection behind Akira, while the real figure is farther down the street.
 - **Dialogue:** None.
 - **SFX:** Passing car.
-- **Prompt:** Close-up of a realistic storefront glass reflection showing Akira in foreground and the distant watcher reflected behind him, physically plausible reflection, no supernatural mirror effect.
+- **Image prompt:** Close-up of a realistic storefront glass reflection showing Akira in foreground and the distant watcher reflected behind him, physically plausible reflection, no supernatural mirror effect.
 
 ### PANEL 15
 - **Camera:** Medium close-up on Akira.
 - **Visual:** Akira uses the reflection to check the figure without turning his head.
 - **Dialogue:** Akira (thought): “Still there.”
 - **SFX:** None.
-- **Prompt:** Medium close-up of Akira looking toward a shop-window reflection, subtle controlled gaze, no text.
+- **Image prompt:** Medium close-up of Akira looking toward a shop-window reflection, subtle controlled gaze, no text.
 
 ### PANEL 16
 - **Camera:** Long shot, bus stop.
 - **Visual:** The figure crosses behind a bus shelter. Akira shifts position to keep it in view.
 - **Dialogue:** None.
 - **SFX:** Bus brakes.
-- **Prompt:** Long shot of an urban bus shelter with an indistinct figure passing behind it and Akira observing from a distance, ordinary city scene, no text.
+- **Image prompt:** Long shot of an urban bus shelter with an indistinct figure passing behind it and Akira observing from a distance, ordinary city scene, no text.
 
 ### PANEL 17
 - **Camera:** Close-up on bus shelter glass.
 - **Visual:** The figure's reflection appears at the far end of the glass panel, facing toward the street.
 - **Dialogue:** None.
 - **SFX:** Wind against glass.
-- **Prompt:** Close-up of bus shelter glass reflecting a distant humanlike figure at the far end, realistic urban reflections, face unreadable, no text.
+- **Image prompt:** Close-up of bus shelter glass reflecting a distant humanlike figure at the far end, realistic urban reflections, face unreadable, no text.
 
 ### PANEL 18
 - **Camera:** Akira POV.
 - **Visual:** Akira looks around the shelter. The figure is now on a side street beyond the crossing.
 - **Dialogue:** Akira (thought): “That turn wasn't random.”
 - **SFX:** Signal beep.
-- **Prompt:** Akira point-of-view across a pedestrian crossing toward a distant figure entering a side street, ordinary city layout, no text.
+- **Image prompt:** Akira point-of-view across a pedestrian crossing toward a distant figure entering a side street, ordinary city layout, no text.
 
 ### PANEL 19
 - **Camera:** Wide shot, crossing.
 - **Visual:** Akira waits for the pedestrian signal and crosses with other people. The watcher is visible through the moving crowd.
 - **Dialogue:** None.
 - **SFX:** Pedestrian signal.
-- **Prompt:** Wide shot of Akira crossing a city street among ordinary pedestrians, distant watcher visible between moving figures, natural anatomy and perspective, no text.
+- **Image prompt:** Wide shot of Akira crossing a city street among ordinary pedestrians, distant watcher visible between moving figures, natural anatomy and perspective, no text.
 
 ### PANEL 20
 - **Camera:** Medium shot, storefront corner.
 - **Visual:** Akira reaches the corner. The watcher is already visible in the reflection of a parked vehicle farther along the next street.
 - **Dialogue:** Akira (thought): “How did it get ahead?”
 - **SFX:** Car door closes in distance.
-- **Prompt:** Medium shot using a parked car window reflection to show a distant watcher farther along the street than expected, Akira at corner, realistic reflection only, no text.
+- **Image prompt:** Medium shot using a parked car window reflection to show a distant watcher farther along the street than expected, Akira at corner, realistic reflection only, no text.
 
 ### PANEL 21
 - **Camera:** Close-up on Akira's eyes.
 - **Visual:** His confidence falters. He looks back at the route he just crossed.
 - **Dialogue:** None.
 - **SFX:** Ambient sound softens.
-- **Prompt:** Close-up of Akira's black eyes narrowing with uncertainty, city reflections, no supernatural eye effect, no text.
+- **Image prompt:** Close-up of Akira's black eyes narrowing with uncertainty, city reflections, no supernatural eye effect, no text.
 
 ### PANEL 22
 - **Camera:** Long shot down the street.
 - **Visual:** The watcher pauses at the mouth of a narrow alley and seems to face Akira's direction.
 - **Dialogue:** None.
 - **SFX:** Wind.
-- **Prompt:** Long vertical shot of a distant humanlike figure paused at a narrow alley entrance, body angled toward the camera, face obscured, urban dusk, no text.
+- **Image prompt:** Long vertical shot of a distant humanlike figure paused at a narrow alley entrance, body angled toward the camera, face obscured, urban dusk, no text.
 
 ## Sequence C — The route that closes (Panels 23–34)
 
@@ -223,84 +223,84 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Visual:** Akira slows down, checking both the alley and the side streets.
 - **Dialogue:** Akira (thought): “It knows I'm following.”
 - **SFX:** Footsteps slow.
-- **Prompt:** Medium shot of Akira slowing at a street corner, scanning the alley and nearby streets with growing concern, no text.
+- **Image prompt:** Medium shot of Akira slowing at a street corner, scanning the alley and nearby streets with growing concern, no text.
 
 ### PANEL 24
 - **Camera:** Over-the-shoulder.
 - **Visual:** The watcher walks into the alley without looking back.
 - **Dialogue:** None.
 - **SFX:** Footsteps fade.
-- **Prompt:** Over-the-shoulder view of a distant indistinct figure entering a narrow urban alley, Akira partly visible in foreground, no text.
+- **Image prompt:** Over-the-shoulder view of a distant indistinct figure entering a narrow urban alley, Akira partly visible in foreground, no text.
 
 ### PANEL 25
 - **Camera:** Close-up on Akira's hand.
 - **Visual:** He tightens his grip on his bag strap, then lets it go.
 - **Dialogue:** Akira (thought): “Just look. Don't approach.”
 - **SFX:** Fabric creak.
-- **Prompt:** Close-up of Akira's hand briefly gripping and then relaxing a school bag strap, natural hand anatomy, no text.
+- **Image prompt:** Close-up of Akira's hand briefly gripping and then relaxing a school bag strap, natural hand anatomy, no text.
 
 ### PANEL 26
 - **Camera:** Wide shot from alley entrance.
 - **Visual:** Akira steps into the alley. It is narrow but ordinary, with pipes, utility boxes, and a metal gate far ahead.
 - **Dialogue:** None.
 - **SFX:** Distant traffic becomes muffled.
-- **Prompt:** Wide vertical view into a narrow realistic city service alley with pipes, utility boxes, and a closed metal gate at the far end, Akira entering cautiously, no text.
+- **Image prompt:** Wide vertical view into a narrow realistic city service alley with pipes, utility boxes, and a closed metal gate at the far end, Akira entering cautiously, no text.
 
 ### PANEL 27
 - **Camera:** Tracking shot behind Akira.
 - **Visual:** He walks several steps, keeping his eyes on the far end.
 - **Dialogue:** Akira: “Hey.”
 - **SFX:** Footsteps echo.
-- **Prompt:** Rear tracking shot of Akira walking carefully down a narrow service alley, shoulders tense, realistic urban textures, no text.
+- **Image prompt:** Rear tracking shot of Akira walking carefully down a narrow service alley, shoulders tense, realistic urban textures, no text.
 
 ### PANEL 28
 - **Camera:** Long shot, alley end.
 - **Visual:** The watcher is briefly visible near the far wall, partly obscured by a utility cabinet.
 - **Dialogue:** None.
 - **SFX:** A faint shoe scuff.
-- **Prompt:** Long shot down a narrow alley with a distant humanlike figure partly obscured near a utility cabinet by a continuous locked wall, no identifiable features, no text.
+- **Image prompt:** Long shot down a narrow alley with a distant humanlike figure partly obscured near a utility cabinet by a continuous locked wall, no identifiable features, no text.
 
 ### PANEL 29
 - **Camera:** Akira POV.
 - **Visual:** Akira blinks as a vehicle passes at the alley entrance, briefly changing the light.
 - **Dialogue:** None.
 - **SFX:** WHOOSH.
-- **Prompt:** Point-of-view from inside a narrow alley as passing traffic briefly changes the light at its entrance, far wall still visible, no text.
+- **Image prompt:** Point-of-view from inside a narrow alley as passing traffic briefly changes the light at its entrance, far wall still visible, no text.
 
 ### PANEL 30
 - **Camera:** Same long-shot composition.
 - **Visual:** When the light settles, the watcher is gone. The gate and wall remain closed.
 - **Dialogue:** Akira: “What?”
 - **SFX:** Silence.
-- **Prompt:** Matching long shot of the same narrow alley and continuous locked wall, watcher no longer visible, no open door or passage, realistic lighting, no text.
+- **Image prompt:** Matching long shot of the same narrow alley and continuous locked wall, watcher no longer visible, no open door or passage, realistic lighting, no text.
 
 ### PANEL 31
 - **Camera:** Medium shot on Akira.
 - **Visual:** Akira checks the utility cabinet and the sides of the alley with his eyes, not touching or forcing anything.
 - **Dialogue:** Akira (thought): “There isn't anywhere to go.”
 - **SFX:** Distant drip.
-- **Prompt:** Medium shot of Akira scanning an ordinary narrow alley with a locked wall and utility cabinet, puzzled and wary, no text.
+- **Image prompt:** Medium shot of Akira scanning an ordinary narrow alley with a locked wall and utility cabinet, puzzled and wary, no text.
 
 ### PANEL 32
 - **Camera:** Wide shot, rear view.
 - **Visual:** Akira reaches the far end. The wall is continuous masonry with a locked metal service gate. Nothing is open.
 - **Dialogue:** None.
 - **SFX:** Footsteps stop.
-- **Prompt:** Rear wide shot of Akira at the end of a narrow alley facing a continuous masonry wall and closed locked metal service gate, no hidden doorway, no text.
+- **Image prompt:** Rear wide shot of Akira at the end of a narrow alley facing a continuous masonry wall and closed locked metal service gate, no hidden doorway, no text.
 
 ### PANEL 33
 - **Camera:** Close-up on wall and gate.
 - **Visual:** The lock is intact. No movement or disturbance is visible.
 - **Dialogue:** Akira (thought): “It couldn't have passed through here.”
 - **SFX:** Tiny metal rattle from wind.
-- **Prompt:** Close-up of an intact lock on a closed service gate set into a continuous wall, ordinary wear and metal texture, no signs of forced entry, no text.
+- **Image prompt:** Close-up of an intact lock on a closed service gate set into a continuous wall, ordinary wear and metal texture, no signs of forced entry, no text.
 
 ### PANEL 34
 - **Camera:** Close-up on Akira.
 - **Visual:** Akira turns slowly, trying to understand where the watcher went.
 - **Dialogue:** None.
 - **SFX:** Ambient city noise drops away.
-- **Prompt:** Close-up of Akira turning in a narrow alley, confused and alert, controlled expression, no supernatural glow, no text.
+- **Image prompt:** Close-up of Akira turning in a narrow alley, confused and alert, controlled expression, no supernatural glow, no text.
 
 ## Sequence D — The voice behind him (Panels 35–42)
 
@@ -309,56 +309,56 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Visual:** A faint cold sensation passes through the alley. Akira's posture stiffens. Nothing visible changes.
 - **Dialogue:** None.
 - **SFX:** Low, brief hush.
-- **Prompt:** Tall vertical shot of Akira alone in a still narrow alley, subtle atmosphere of sudden cold without frost, mist, breath plume, or visible energy, no text.
+- **Image prompt:** Tall vertical shot of Akira alone in a still narrow alley, subtle atmosphere of sudden cold without frost, mist, breath plume, or visible energy, no text.
 
 ### PANEL 36
 - **Camera:** Close-up on Akira's hand.
 - **Visual:** His fingers flex once as he feels the sudden chill.
 - **Dialogue:** Akira (thought): “Cold?”
 - **SFX:** None.
-- **Prompt:** Close-up of Akira's hand flexing slightly in response to an unexplained chill, natural hand anatomy, no frost or energy, no text.
+- **Image prompt:** Close-up of Akira's hand flexing slightly in response to an unexplained chill, natural hand anatomy, no frost or energy, no text.
 
 ### PANEL 37
 - **Camera:** Over-the-shoulder from behind Akira.
 - **Visual:** The alley behind him is empty. The entrance is visible in the distance.
 - **Dialogue:** None.
 - **SFX:** Silence.
-- **Prompt:** Over-the-shoulder view from behind Akira down an empty narrow alley toward its distant entrance, no person visible, realistic urban setting, no text.
+- **Image prompt:** Over-the-shoulder view from behind Akira down an empty narrow alley toward its distant entrance, no person visible, realistic urban setting, no text.
 
 ### PANEL 38
 - **Camera:** Tight close-up on Akira's ear and profile.
 - **Visual:** Akira hears his name spoken from directly behind him.
 - **Dialogue:** Voice (off-panel, quiet): “Akira.”
 - **SFX:** None.
-- **Prompt:** Tight profile close-up of Akira reacting to a quiet voice from behind, alley background blurred, no visible speaker, no text.
+- **Image prompt:** Tight profile close-up of Akira reacting to a quiet voice from behind, alley background blurred, no visible speaker, no text.
 
 ### PANEL 39
 - **Camera:** Dynamic medium shot.
 - **Visual:** Akira turns sharply. The space behind him is empty.
 - **Dialogue:** Akira: “Who's there?”
 - **SFX:** SHK.
-- **Prompt:** Dynamic medium shot of Akira turning quickly in an empty alley, no other person present, no supernatural effect, no text.
+- **Image prompt:** Dynamic medium shot of Akira turning quickly in an empty alley, no other person present, no supernatural effect, no text.
 
 ### PANEL 40
 - **Camera:** Akira POV, slow visual hold.
 - **Visual:** Empty alley, locked gate, utility pipes, and the distant entrance. Nothing moves.
 - **Dialogue:** None.
 - **SFX:** One distant car passes.
-- **Prompt:** Akira point-of-view of a completely empty narrow alley with locked gate and ordinary pipes, no hidden figure, realistic city atmosphere, no text.
+- **Image prompt:** Akira point-of-view of a completely empty narrow alley with locked gate and ordinary pipes, no hidden figure, realistic city atmosphere, no text.
 
 ### PANEL 41
 - **Camera:** Close-up on Akira.
 - **Visual:** He tries to steady his breathing, unsettled by the fact that the voice used his name.
 - **Dialogue:** Akira (thought): “It knows my name.”
 - **SFX:** Quiet breath.
-- **Prompt:** Close-up of Akira in an empty alley, unsettled but trying to remain composed, natural face and eyes, no text.
+- **Image prompt:** Close-up of Akira in an empty alley, unsettled but trying to remain composed, natural face and eyes, no text.
 
 ### PANEL 42
 - **Camera:** Wide shot, alley entrance.
 - **Visual:** Akira leaves the alley at a brisk walk, looking back once before turning onto the main street.
 - **Dialogue:** None.
 - **SFX:** Footsteps return to city ambience.
-- **Prompt:** Wide shot of Akira exiting a narrow alley into an ordinary city street, glancing back once, no figure visible, no text.
+- **Image prompt:** Wide shot of Akira exiting a narrow alley into an ordinary city street, glancing back once, no figure visible, no text.
 
 ## Sequence E — Amaya's warning (Panels 43–48)
 
@@ -367,7 +367,7 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Visual:** Later that evening, Akira enters. Amaya is in the living room and notices his unsettled expression.
 - **Dialogue:** Amaya: “What's wrong?”
 - **SFX:** Door closes.
-- **Prompt:** Medium interior shot of Akira entering the apartment while Amaya looks up from the living room, evening lighting, approved appearances, no text.
+- **Image prompt:** Medium interior shot of Akira entering the apartment while Amaya looks up from the living room, evening lighting, approved appearances, no text.
 
 ### PANEL 44
 - **Camera:** Two-shot, eye-level.
@@ -375,21 +375,21 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Dialogue:** Akira: “I followed someone today.”
   Amaya: “Why?”
 - **SFX:** Bag touches floor.
-- **Prompt:** Eye-level two-shot of Akira standing with his school bag while Amaya faces him, serious sibling conversation, no text.
+- **Image prompt:** Eye-level two-shot of Akira standing with his school bag while Amaya faces him, serious sibling conversation, no text.
 
 ### PANEL 45
 - **Camera:** Close-up on Akira.
 - **Visual:** He explains without embellishment.
 - **Dialogue:** Akira: “The person from the rooftops. It disappeared at the end of a locked alley.”
 - **SFX:** None.
-- **Prompt:** Close-up of Akira describing an unsettling encounter, controlled voice and focused expression, no text.
+- **Image prompt:** Close-up of Akira describing an unsettling encounter, controlled voice and focused expression, no text.
 
 ### PANEL 46
 - **Camera:** Close-up on Amaya.
 - **Visual:** Her expression hardens with genuine fear.
 - **Dialogue:** Amaya: “You must stop following strangers.”
 - **SFX:** None.
-- **Prompt:** Close-up of Amaya giving a firm warning, genuine fear held beneath a composed expression, no text.
+- **Image prompt:** Close-up of Amaya giving a firm warning, genuine fear held beneath a composed expression, no text.
 
 ### PANEL 47
 - **Camera:** Medium two-shot.
@@ -397,14 +397,14 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Dialogue:** Akira: “You keep telling me to stop. You never tell me why.”
   Amaya: “Because I can't make you understand by putting you in more danger.”
 - **SFX:** Quiet room tone.
-- **Prompt:** Medium two-shot of Akira and Amaya in a tense but caring conversation, no shouting, no text.
+- **Image prompt:** Medium two-shot of Akira and Amaya in a tense but caring conversation, no shouting, no text.
 
 ### PANEL 48
 - **Camera:** Close-up on Akira.
 - **Visual:** He looks away, realizing she is not simply trying to control him.
 - **Dialogue:** Akira (thought): “She's scared.”
 - **SFX:** Clock tick.
-- **Prompt:** Close-up of Akira recognizing the fear behind Amaya's warning, thoughtful expression, no text.
+- **Image prompt:** Close-up of Akira recognizing the fear behind Amaya's warning, thoughtful expression, no text.
 
 ## Sequence F — The eye (Panels 49–50)
 
@@ -413,14 +413,14 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Visual:** Across the street from the apartment, a distant upper-floor window is dark. A barely discernible humanlike shape stands behind the glass, impossible to identify.
 - **Dialogue:** None.
 - **SFX:** Night ambience.
-- **Prompt:** Distant nighttime exterior of an ordinary apartment building, one dark upper-floor window with a barely discernible humanlike shape behind glass, no identifiable face or insignia, no text.
+- **Image prompt:** Distant nighttime exterior of an ordinary apartment building, one dark upper-floor window with a barely discernible humanlike shape behind glass, no identifiable face or insignia, no text.
 
 ### PANEL 50
 - **Camera:** Extreme close-up, single eye.
 - **Visual:** In darkness, the watcher's eye opens just enough to reveal a pupil that briefly contracts into an unnatural red shape. Do not reveal the full face. Cut immediately.
 - **Dialogue:** None.
 - **SFX:** TIK.
-- **Prompt:** Extreme close-up of one mysterious humanlike eye in deep shadow, pupil briefly contracting into an unnatural sharp red shape, non-graphic, no full face reveal, no gore, no text.
+- **Image prompt:** Extreme close-up of one mysterious humanlike eye in deep shadow, pupil briefly contracting into an unnatural sharp red shape, non-graphic, no full face reveal, no gore, no text.
 
 ---
 
