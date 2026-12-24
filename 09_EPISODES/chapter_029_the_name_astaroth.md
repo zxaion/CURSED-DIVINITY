@@ -74,7 +74,7 @@ Keep the terminal interface minimal and legible only where explicitly specified.
 
 ### PANEL 01
 - **Camera:** Tall establishing shot.
-- **Visual:** Continue from Chapter 028 Panel 50. The plain administrative corridor opens into a controlled registry lobby. Akira and Soren approach the staffed counter; the concourse remains visible behind them.
+- **Visual:** A plain administrative corridor opens into a controlled registry lobby. Akira and Soren approach the staffed counter; the concourse remains visible behind them. The staffed counter and glass-walled review booth establish the room's depth.
 - **Dialogue / narration:** Soren: “The registry is through here.”
 - **SFX:** Footsteps.
 - **Image prompt:** Understated secure registry corridor, Akira and Soren entering, maintain established designs. Premium anime-stylized Korean manhwa composition, Japanese anime character design, clean intentional lineart, painterly full-color finish, accurate anatomy, no random text, watermark or lettering.
