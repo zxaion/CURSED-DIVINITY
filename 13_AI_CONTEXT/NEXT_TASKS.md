@@ -1290,3 +1290,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Keep English master lettering separate from generated art; no baked-in text.
 - [ ] Track per-chapter completion and verification. A chapter is complete only when every panel has all required fields and passes sequential continuity review.
 - [ ] Resume normal latest-chapter story development only after the requested earlier-chapter visual rebuild reaches the relevant point or the publisher changes priority.
+
+## Highest-priority production task — sequential visual rebuild (updated 2026-12-25)
+1. Continue Chapter 001 visual locks from Panel 21 onward; Panels 01–20 are now expanded.
+2. Finish all 50 panels in Chapter 001 and run adjacent-panel continuity/QC before marking the chapter visually complete.
+3. Continue Chapter 002 onward in strict numerical order, applying all 16 fields in `11_VISUAL_BIBLE/panel_visual_execution_standard.md` to every narrative panel.
+4. Attach only verified approved character/environment/prop references. Mark missing assets `TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE`.
+5. Preserve story beats, panel sequence and panel counts unless a concrete visual/canon contradiction requires a documented correction. Do not claim artwork has been generated or approved.
