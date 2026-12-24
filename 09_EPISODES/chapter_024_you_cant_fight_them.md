@@ -45,6 +45,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Stay behind me.”
 - **SFX:** THUM… THUM…
 - **Image prompt:** Tall abandoned transit maintenance corridor, indistinct cursed entity approaching beyond broken partition, Soren in dark field coat facing it, Akira behind him, premium anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Vertical wide low-angle view down the maintenance corridor. The broken partition frames the advancing distant entity; Soren occupies the foreground centerline, Akira behind him.
+  - **Blocking:** Soren's feet are set shoulder-width apart, body angled toward the threat. Akira stays a step behind, visibly guarded.
+  - **Continuity/acting:** Match Chapter 023's final positions and Soren's dark coat. The entity advances but remains indistinct. Preserve “Stay behind me.” and the distant THUM… THUM…
 
 ### PANEL 02
 - **Camera:** Close-up, Soren's wrist instrument.
@@ -52,6 +56,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** BIP… BIP…
 - **Image prompt:** Close-up compact field instrument on Soren's wrist, thin amber alert line pulsing, no readable interface text, detailed anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Macro insert on Soren's wrist instrument, with coat cuff and wrist orientation matching Chapter 023 Panels 48–49.
+  - **Device:** The single amber line pulses twice and then holds steady. No numbers, words, map, target icon, or extra interface elements.
+  - **SFX:** Keep the two BIP sounds separate and visually small; no screen flare.
 
 ### PANEL 03
 - **Camera:** Medium close-up, Soren.
@@ -59,6 +67,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “It tracked the signature here.”
 - **SFX:** —
 - **Image prompt:** Soren studying the corridor and planning an exit, composed field hunter, restrained tension, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium close-up from Soren's front-left side, enough corridor visible to establish the nearest side routes.
+  - **Acting:** Soren shifts weight subtly and checks the side exits with his eyes before moving his head. His hands remain relaxed but ready.
+  - **Lettering:** “It tracked the signature here.” is a tactical observation, not an explanation of what the signature is.
 
 ### PANEL 04
 - **Camera:** Close-up, Akira.
@@ -66,6 +78,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “Then get it away from the door.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira watching the approaching threat with controlled urgency, deep-black eyes, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira from slightly below eye level, Soren's shoulder blurred at frame edge.
+  - **Acting:** Akira looks past Soren toward the entity, jaw set. Concern is directed at the corridor and possible danger beyond the door.
+  - **Identity:** Keep deep-black eyes natural, black layered hair, and latest approved outfit.
 
 ### PANEL 05
 - **Camera:** Medium two-shot.
@@ -73,6 +89,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “You stay behind the barrier. Do not cross it.”
 - **SFX:** —
 - **Image prompt:** Soren warning Akira beside a narrow recessed concrete barrier line, abandoned station, premium manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium two-shot showing Soren gesturing toward a narrow recessed position behind the barrier line.
+  - **Blocking:** Soren keeps his torso and gaze toward the corridor while turning his head toward Akira. Akira stands just outside the intended protected area.
+  - **Continuity:** The boundary is not yet active. Preserve the instruction not to cross it.
 
 ### PANEL 06
 - **Camera:** Insert shot, floor.
@@ -80,6 +100,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** VNN—
 - **Image prompt:** Small field marker projecting a restrained translucent geometric barrier from concrete floor, narrow and precise, no flashy aura, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Floor-level insert on Soren's hand placing the compact field marker against the concrete.
+  - **Effect:** A thin geometric boundary traces along the floor and rises to waist height. Show a narrow translucent plane, not a glowing wall or dome.
+  - **Anatomy/prop:** Marker is small, practical, and unbranded. Soren's fingers have correct five-digit anatomy. VNN— begins as the boundary forms.
 
 ### PANEL 07
 - **Camera:** Medium shot, Akira.
@@ -87,6 +111,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “There. Stay.”
 - **SFX:** —
 - **Image prompt:** Akira standing behind a faint waist-high geometric field barrier, Soren gesturing him back, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium shot of Akira from the opposite side of the newly formed boundary, with Soren visible beyond it.
+  - **Blocking:** Akira studies the boundary visually without touching it. Soren gestures him behind the line with a concise hand movement.
+  - **Continuity:** The barrier's height, angle, and floor origin must match Panel 06. No aura or reaction from Akira.
 
 ### PANEL 08
 - **Camera:** Wide shot, corridor side.
@@ -94,6 +122,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Civilian: “Help—!”
 - **SFX:** Metal scrape
 - **Image prompt:** Frightened civilian in ordinary maintenance jacket emerging from behind fallen transit panel, distant indistinct entity approaching, non-graphic suspense, manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Wide lateral corridor shot. Reveal the civilian from behind the fallen maintenance panel in the middle distance.
+  - **Blocking:** The civilian is partially obscured by the panel, one arm braced on the floor, jacket caught beneath the bent edge. The entity remains farther down the corridor.
+  - **Lettering/SFX:** The plea “Help—!” and metal scrape must not be obscured by debris or effects.
 
 ### PANEL 09
 - **Camera:** Close-up, Akira.
@@ -101,6 +133,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “There's someone there.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira reacting to civilian in danger, urgency in eyes, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira's face with a clear eyeline toward the civilian's position.
+  - **Acting:** His attention shifts instantly from the entity to the trapped person; urgency overrides his previous caution.
+  - **Continuity:** No supernatural eye effect, no glowing pupil, and no cutaway to Amaya.
 
 ### PANEL 10
 - **Camera:** Medium shot, Soren.
@@ -108,6 +144,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “I see them. Stay behind the line.”
 - **SFX:** —
 - **Image prompt:** Soren holding one hand back in a stop gesture while facing the threat, accurate hand anatomy, premium manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium shot of Soren in three-quarter profile, one raised hand visible in a clear stop gesture.
+  - **Blocking:** He remains oriented toward the entity while stopping Akira with his palm. The barrier line remains visible in the lower frame.
+  - **Anatomy/acting:** Five clear fingers, no threatening fist. His expression is focused, not cruel.
 
 ### PANEL 11
 - **Camera:** Close-up, civilian's leg and fallen panel.
@@ -115,6 +155,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Civilian: “I can't get loose!”
 - **SFX:** KRRK
 - **Image prompt:** Close-up ordinary jacket caught beneath a bent lightweight maintenance panel, civilian struggling to free it, no injury detail, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tight insert at floor height on the civilian's jacket caught beneath the bent lightweight panel.
+  - **Action:** The civilian pulls once; fabric tightens and the panel shifts only slightly. No limb is trapped or injured.
+  - **SFX:** KRRK comes from the stressed panel/fabric, not a body impact.
 
 ### PANEL 12
 - **Camera:** Close-up, Akira's hand.
@@ -122,6 +166,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** Barrier hum
 - **Image prompt:** Akira's hand gripping near the edge of a faint geometric barrier, subtle tension, precise fingers, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira's hand gripping the top edge of the barrier, with the pale geometric line crossing the frame.
+  - **Action:** His fingers curl near the boundary without pressing through it. He hesitates.
+  - **Continuity:** The barrier remains stable and does not spark, crack, or react to his touch. Preserve the low hum.
 
 ### PANEL 13
 - **Camera:** Medium close-up, Soren profile.
@@ -129,6 +177,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Kurogane. Don't.”
 - **SFX:** —
 - **Image prompt:** Soren warning Akira without turning fully, tense profile, corridor threat in background, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium close-up of Soren in profile, Akira slightly out of focus behind the barrier.
+  - **Acting:** Soren detects Akira's movement through peripheral vision; only his eyes shift at first.
+  - **Lettering:** “Kurogane. Don't.” is quiet but immediate. Do not turn it into a shout or new warning.
 
 ### PANEL 14
 - **Camera:** Close-up, Akira.
@@ -136,6 +188,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “They're not getting out.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira making a difficult decision, restrained urgency and concern, deep-black eyes, premium manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira, three-quarter angle, with the civilian's blurred position reflected in his eyeline.
+  - **Acting:** He looks between Soren and the civilian. His expression settles into a deliberate decision.
+  - **Continuity:** His shoulders remain guarded from the old injury. Do not make him appear physically ready for combat.
 
 ### PANEL 15
 - **Camera:** Wide vertical shot.
@@ -143,6 +199,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Akira!”
 - **SFX:** Barrier flicker
 - **Image prompt:** Akira breaking cover beneath a low geometric barrier to reach a trapped civilian, guarded movement and injured side, dynamic vertical manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tall vertical wide shot from the corridor side, showing the waist-high barrier across the middle of the composition.
+  - **Action:** Akira ducks beneath its upper edge and moves toward the civilian, keeping one arm close to his injured side. Soren reaches toward him but does not grab him.
+  - **Effect/SFX:** Barrier flicker is brief and localized to the boundary where Akira passes beneath; it does not collapse or break.
 
 ### PANEL 16
 - **Camera:** Tracking medium shot.
@@ -150,6 +210,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “Move your arm. I'll lift.”
 - **SFX:** GRNN
 - **Image prompt:** Akira trying to lift a bent maintenance panel with careful strained posture, civilian beside him, accurate hands, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tracking medium shot alongside Akira and the civilian at the fallen panel.
+  - **Action:** Akira plants both feet, bends carefully, and grips the panel's upper edge with both hands. His torso remains guarded and his shoulders are not fully extended.
+  - **Lettering/SFX:** “Move your arm. I'll lift.” and GRNN remain clear. The panel is bent lightweight maintenance material, not massive concrete.
 
 ### PANEL 17
 - **Camera:** Close-up, Akira's shoulder.
@@ -157,6 +221,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** CLANG
 - **Image prompt:** Close-up Akira's hand slipping from metal panel as his injured shoulder strains, no graphic injury, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close insert on Akira's injured shoulder, forearm, and slipping hand at the panel edge.
+  - **Action:** Pain interrupts the lift; his grip slips and the panel drops back into place. Keep the action brief and physically plausible.
+  - **SFX/safety:** CLANG comes from the panel striking the floor. No injury detail, blood, or exaggerated joint movement.
 
 ### PANEL 18
 - **Camera:** Medium shot, civilian.
@@ -164,6 +232,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Civilian: “I'm free!”
 - **SFX:** Fabric rip
 - **Image prompt:** Civilian slipping free of caught jacket and moving away from fallen panel, urgent but non-graphic, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium shot focused on the civilian, with Akira's arm and fallen panel establishing context.
+  - **Action:** The civilian twists out of the caught jacket, leaving the garment beneath the panel, then scrambles clear under their own power.
+  - **Continuity:** The civilian is free by the end of this panel. Fabric rip is the only SFX; no injury or new identifying feature.
 
 ### PANEL 19
 - **Camera:** Low-angle wide shot.
@@ -171,6 +243,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** KTHOOM
 - **Image prompt:** Imposing unfamiliar cursed entity entering abandoned transit corridor, heavy irregular silhouette, dust and shadow, non-gory premium anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Low-angle wide shot with the entity entering the open corridor stretch. Use foreground floor lines to communicate its scale.
+  - **Creature design:** Heavy irregular silhouette, details obscured by dust and shadow. Do not reveal a complete face, chest core, anatomy, or species-specific feature.
+  - **SFX:** KTHOOM is conveyed by environmental weight and slight dust disturbance, not an explosion.
 
 ### PANEL 20
 - **Camera:** Close-up, Akira.
@@ -178,6 +254,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “Go. Now.”
 - **SFX:** —
 - **Image prompt:** Akira standing between civilian and looming shadowed entity, protective stance despite injury, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up-to-medium composition on Akira turning toward the entity, civilian visible behind his shoulder.
+  - **Blocking:** Akira places himself between the civilian and the approaching shape. His stance is protective but unstable due to injury.
+  - **Lettering:** “Go. Now.” is directed to the civilian. No heroic power pose or supernatural aura.
 
 ### PANEL 21
 - **Camera:** Medium shot, Soren.
@@ -185,6 +265,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “You were told to stay back.”
 - **SFX:** —
 - **Image prompt:** Soren stepping to the barrier line, controlled anger, dark coat and subtle insignia, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium shot of Soren at the barrier line, with the entity's shadowed approach in deep background.
+  - **Acting:** Soren's expression tightens with frustration, but he keeps his posture disciplined and does not abandon the threat.
+  - **Continuity:** Keep insignia and coat design consistent with Chapter 023. “You were told to stay back.” remains controlled.
 
 ### PANEL 22
 - **Camera:** Medium action shot.
@@ -192,6 +276,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “Hey!”
 - **SFX:** WHK
 - **Image prompt:** Akira making an ordinary desperate physical strike toward an imposing shadowed entity, grounded action, no supernatural effects, manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium action shot, slightly diagonal, showing Akira's short strike toward the nearest visible limb/surface.
+  - **Action/anatomy:** The strike is an ordinary compact punch/forearm motion, not a trained supernatural technique. Preserve realistic shoulder limitation and wrist alignment.
+  - **SFX:** WHK is a short movement sound. No energy trail, aura, or stylized power streak.
 
 ### PANEL 23
 - **Camera:** Insert shot, contact point.
@@ -199,6 +287,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** TOK
 - **Image prompt:** Close-up of Akira's strike making negligible impact against the entity's dense outer surface, non-graphic, accurate hand anatomy, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tight insert on the contact point, Akira's hand in foreground and the entity's dense shadowed outer surface behind it.
+  - **Action:** The strike lands with negligible displacement. Akira's hand recoils naturally from the hard contact.
+  - **Safety/anatomy:** No exposed wound, broken skin, blood, or graphic hand injury. TOK is a muted impact.
 
 ### PANEL 24
 - **Camera:** Close-up, Akira.
@@ -206,6 +298,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “What—”
 - **SFX:** —
 - **Image prompt:** Close-up Akira's startled realization after ineffective strike, subtle fear and disbelief, premium manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira's face from a slight low angle, entity surface blurred at the edge.
+  - **Acting:** His expression changes from defiance to startled disbelief as he realizes the attack did almost nothing.
+  - **Lettering:** “What—” remains unfinished. Do not add internal narration.
 
 ### PANEL 25
 - **Camera:** Wide action shot, diagonal composition.
@@ -213,6 +309,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** WHAM—CRASH
 - **Image prompt:** Non-graphic action silhouette of Akira being thrown across an abandoned corridor into empty crates, dynamic diagonal composition, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Wide diagonal action composition across the corridor, with empty crate stack clearly established as the impact destination.
+  - **Action:** The entity's abrupt movement knocks Akira across the open stretch. Use a readable silhouette and environmental motion to imply force; Akira strikes the empty crates and falls partly out of frame.
+  - **Safety/continuity:** Non-graphic impact only. No blood, exposed injury, broken bones, or excessive debris. Preserve the entity's position for Panel 26.
 
 ### PANEL 26
 - **Camera:** Close-up, floor level.
@@ -220,6 +320,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “Tch…”
 - **SFX:** Debris rattle
 - **Image prompt:** Akira on concrete among broken empty crate panels, guarded injured posture, no visible gore, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Floor-level close-up of Akira among scattered empty crate panels, face and guarded shoulder visible.
+  - **Pose:** He remains conscious and alert, one arm held close to his side as he tries to push himself up.
+  - **SFX:** Debris rattle is small and settling. No graphic injury or new wound.
 
 ### PANEL 27
 - **Camera:** POV from Akira, low angle.
@@ -227,6 +331,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** THUM… THUM…
 - **Image prompt:** Low-angle point of view of looming cursed entity advancing through dust, loose screws vibrating on concrete, premium anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Akira's low POV from near floor level, looking toward the advancing entity.
+  - **Environment:** Each step produces a small vibration in loose dust and screws on the concrete. Keep the motion physically localized.
+  - **Perception lock:** No HUD, glow, aura, or supernatural vision. THUM… THUM… remains distant and heavy.
 
 ### PANEL 28
 - **Camera:** Tight close-up, Akira's eyes.
@@ -234,6 +342,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira (thought): “It shifts first…”
 - **SFX:** —
 - **Image prompt:** Extreme close-up Akira's deep-black eyes tracking a subtle movement pattern, no glowing pupils or supernatural sight, manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tight close-up on Akira's natural deep-black eyes, with the entity's lower silhouette reflected only as an indistinct dark shape if composition allows.
+  - **Acting:** His gaze follows the subtle weight shift before each lunge. This is ordinary observation under pressure.
+  - **Lettering:** “It shifts first…” is internal thought, clearly distinguished from dialogue. No pupil glow or visual overlay.
 
 ### PANEL 29
 - **Camera:** Medium shot, Akira.
@@ -241,6 +353,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** Scrape
 - **Image prompt:** Akira attempting to roll clear with guarded movement, injured side limiting speed, looming threat, non-graphic manhwa action.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium low-angle shot beside the crate debris, showing Akira attempting to roll away from the next approach.
+  - **Action:** He starts the movement early, but the injured side slows his rotation and prevents a clean recovery.
+  - **Continuity:** He does not evade through enhanced reflex. Scrape comes from clothing and body moving across concrete.
 
 ### PANEL 30
 - **Camera:** Wide shot, corridor.
@@ -248,6 +364,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** FWOOM
 - **Image prompt:** Cursed entity's powerful movement scattering dust beside fallen Akira, dramatic corridor depth, no graphic detail, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Wide corridor shot with Akira low in foreground and the entity's path crossing close beside him.
+  - **Action/environment:** The entity's movement scatters dust and a few loose pieces of debris. Akira avoids direct contact but cannot stand.
+  - **Safety:** FWOOM is an air/displacement sound, not an energy blast. No additional impact or injury.
 
 ### PANEL 31
 - **Camera:** Medium shot, civilian exit.
@@ -255,6 +375,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Civilian: “You have to move!”
 - **SFX:** Footsteps stop
 - **Image prompt:** Civilian at far corridor exit looking back toward Akira, distant entity and dust, cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium-long shot toward the far corridor exit, civilian in foreground/midground looking back.
+  - **Acting:** The civilian is safely clear of the trapped panel and now urges Akira to move. Fear and concern are visible without exaggerated panic.
+  - **Continuity:** Preserve the civilian's plain maintenance clothes; no name or identity clue is introduced.
 
 ### PANEL 32
 - **Camera:** Close-up, Akira's hand.
@@ -262,6 +386,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** Tap
 - **Image prompt:** Close-up hand pressing against concrete as Akira struggles to rise, realistic finger anatomy, restrained physical strain, manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close insert of Akira's palm planted on concrete, forearm trembling, shoulder partly visible.
+  - **Action/anatomy:** He tries to push up; the arm gives way and his weight settles back. Five fingers and thumb must be distinct and correctly placed.
+  - **SFX:** Tap is a small palm contact, not a new strike or impact.
 
 ### PANEL 33
 - **Camera:** Medium shot, Soren.
@@ -269,6 +397,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Enough.”
 - **SFX:** —
 - **Image prompt:** Soren moving decisively between Akira and cursed entity, controlled stance, dark field coat, premium anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium shot of Soren stepping into the gap between Akira and the entity; Akira remains low in the near foreground.
+  - **Blocking:** Soren takes a stable stance with enough room to execute the field technique. He does not touch Akira.
+  - **Acting/lettering:** “Enough.” is firm and quiet. No dramatic shouting or visible aura.
 
 ### PANEL 34
 - **Camera:** Insert shot, Soren's hand.
@@ -276,6 +408,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** TNN
 - **Image prompt:** Close-up Soren's two-finger gesture forming a narrow angular Eidolon field line, precise restrained effect, accurate hand anatomy, manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Macro insert on Soren's hand against a dark corridor background.
+  - **Gesture/effect:** He opens two fingers; a thin angular pale field line forms directly in front of his palm. The line is precise and stable, with clean geometry.
+  - **Anatomy/SFX:** Correct two-finger spacing and natural wrist alignment. TNN is restrained; no particles or sparks.
 
 ### PANEL 35
 - **Camera:** Wide shot, frontal.
@@ -283,6 +419,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Hold the boundary.”
 - **SFX:** VMMMM
 - **Image prompt:** Soren projecting a narrow geometric field plane that redirects dust in a corridor, controlled Eidolon technique, no giant aura, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Wide frontal shot with Soren at one side, the compact plane between him and the entity, and dust stream visible in profile.
+  - **Effect:** The line extends into a small translucent plane. Dust bends around it, showing a controlled boundary rather than an explosion.
+  - **Lettering:** “Hold the boundary.” remains Soren's spoken instruction. No oversized barrier or aura.
 
 ### PANEL 36
 - **Camera:** Medium action shot.
@@ -290,6 +430,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** KRRNN
 - **Image prompt:** Shadowed cursed entity pressing against a precise translucent geometric field plane, controlled tension, premium manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium action shot aligned with the entity's forward pressure against the field plane.
+  - **Action/effect:** The entity presses forward; the plane flexes slightly but remains continuous. Show tension in geometry, not cracks or explosive failure.
+  - **Continuity:** Soren maintains the same stance and hand position. KRRNN is a low structural strain sound.
 
 ### PANEL 37
 - **Camera:** Close-up, Soren.
@@ -297,6 +441,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Not through here.”
 - **SFX:** WHUM
 - **Image prompt:** Close-up Soren making a small wrist adjustment as geometric field redirects force, restrained precise technique, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Soren's wrist, hand, and focused face in a three-quarter composition.
+  - **Action/effect:** A small wrist adjustment tilts the plane by a few degrees. The entity's momentum begins redirecting toward the empty side passage.
+  - **Acting/lettering:** “Not through here.” is calm and tactical. No additional field or second technique appears.
 
 ### PANEL 38
 - **Camera:** Wide vertical shot.
@@ -304,6 +452,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** KTHUD—RUMBLE
 - **Image prompt:** Cursed entity driven backward through broken partition into dark side passage by controlled geometric field, no gore, dramatic manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tall vertical wide shot that shows the entity being pushed backward through the established broken partition into the dark side passage.
+  - **Action:** The field redirects and displaces the entity; it withdraws into shadow. Dust trails settle behind it.
+  - **Creature continuity:** Do not show destruction, death, injury, or a full-body reveal. KTHUD—RUMBLE comes from its retreat and the environment.
 
 ### PANEL 39
 - **Camera:** Close-up, field plane.
@@ -311,6 +463,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** —
 - **SFX:** TIK
 - **Image prompt:** Narrow geometric field collapsing into a single line and vanishing beside Soren's hand, subtle Eidolon effect, manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close insert on Soren's hand and the edge of the field plane.
+  - **Action/effect:** Soren closes his hand; the plane contracts into a single thin line and disappears cleanly.
+  - **SFX:** TIK is a small termination sound. No residual glow, floating particles, or mark remains.
 
 ### PANEL 40
 - **Camera:** Medium shot, corridor.
@@ -318,6 +474,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “It withdrew. That isn't the same as dead.”
 - **SFX:** Dust settling
 - **Image prompt:** Soren watching the dark side passage after driving the entity back, cautious stance, dust settling, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium-wide corridor shot from behind Soren, with the dark side passage visible beyond the broken partition.
+  - **Acting:** Soren checks the passage from a safe distance and does not pursue. The corridor quiets as dust settles.
+  - **Lettering:** “It withdrew. That isn't the same as dead.” preserves uncertainty. No corpse or confirmation of destruction.
 
 ### PANEL 41
 - **Camera:** Close-up, Akira.
@@ -325,6 +485,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “You could've done that before.”
 - **SFX:** —
 - **Image prompt:** Akira seated against scattered crates, frustrated and guarded from impact, looking toward Soren, non-graphic anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira seated against the crates, one arm close to his side, Soren visible in the background.
+  - **Acting:** Akira looks at Soren with frustration and disbelief, breathing carefully. His posture shows the impact's cost.
+  - **Lettering:** “You could've done that before.” is accusatory but exhausted, not a renewed fight stance.
 
 ### PANEL 42
 - **Camera:** Medium two-shot.
@@ -332,6 +496,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “I needed it to commit to the corridor. If I'd used the field earlier, it could have changed direction.”
 - **SFX:** —
 - **Image prompt:** Soren explaining tactical timing to seated Akira, respectful distance, abandoned corridor, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium two-shot at eye level. Soren approaches, then stops clearly outside Akira's reach.
+  - **Blocking/acting:** Soren explains his tactical timing without looming over Akira. Akira listens with guarded skepticism.
+  - **Continuity:** Keep the side passage visible behind Soren. His explanation does not reveal a weakness or full rule set for the entity.
 
 ### PANEL 43
 - **Camera:** Close-up, Akira.
@@ -339,6 +507,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “I couldn't even slow it down.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira looking at his hand with frustrated realization, restrained emotion, accurate anatomy, premium manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira's hand and lower face, then enough of his eyes to register the emotion.
+  - **Action:** He looks at his trembling hand and slowly closes it. The tremor is ordinary fatigue/strain, not an energy response.
+  - **Lettering:** “I couldn't even slow it down.” Keep the line isolated; no added thought.
 
 ### PANEL 44
 - **Camera:** Medium close-up, Soren.
@@ -346,6 +518,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “You got the civilian out. That matters.”
 - **SFX:** —
 - **Image prompt:** Soren speaking plainly to Akira, calm serious expression, soft corridor lighting, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium close-up of Soren, neutral eye-level, soft corridor background.
+  - **Acting:** He gives no easy smile or comforting gesture. His tone is direct and serious.
+  - **Lettering:** “You got the civilian out. That matters.” should read as a factual acknowledgment, not a claim that the fight was won.
 
 ### PANEL 45
 - **Camera:** Tight close-up, Akira.
@@ -353,6 +529,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “Don't call that a success. I was useless.”
 - **SFX:** —
 - **Image prompt:** Tight close-up Akira rejecting reassurance, frustrated but controlled expression, deep-black eyes, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tight close-up on Akira, three-quarter angle with enough negative space for the line.
+  - **Acting:** Anger and embarrassment mix in his expression. He looks up without raising his voice or adopting a threatening posture.
+  - **Identity:** Preserve face and deep-black eyes; no exaggerated tears or graphic distress.
 
 ### PANEL 46
 - **Camera:** Medium shot.
@@ -360,6 +540,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Courage got you moving. It didn't make you capable of winning that fight.”
 - **SFX:** —
 - **Image prompt:** Soren kneeling at a respectful distance beside injured Akira, serious conversation, no physical intimacy, premium manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium two-shot at low seated eye height as Soren kneels beside Akira.
+  - **Blocking:** Soren keeps respectful distance and does not touch Akira without permission. Akira remains seated against the crates.
+  - **Acting/lettering:** Soren's statement is honest and unsentimental. Do not turn the exchange into humiliation or a promise of instant training.
 
 ### PANEL 47
 - **Camera:** Close-up, Akira.
@@ -367,6 +551,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Akira: “So what am I supposed to do?”
 - **SFX:** —
 - **Image prompt:** Close-up Akira asking a difficult question, exhaustion and resolve, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Close-up on Akira, eyeline directed toward the corridor where the civilian escaped.
+  - **Acting:** His breathing is careful; exhaustion remains visible, but his attention is returning to the question of what he should do next.
+  - **Lettering:** “So what am I supposed to do?” is a genuine question, not a request for a power or instant solution.
 
 ### PANEL 48
 - **Camera:** Medium shot, Soren.
@@ -374,6 +562,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Learn. Cooperate. Survive long enough to understand what you're facing.”
 - **SFX:** Kit clasp
 - **Image prompt:** Soren placing a compact medical wrap beside Akira, restrained field-kit details, practical atmosphere, manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Medium shot of Soren opening a compact field kit and placing a medical wrap on the concrete beside Akira.
+  - **Prop continuity:** The wrap is plain, practical, and unbranded. Soren does not apply it to Akira or touch him without permission.
+  - **Lettering:** Preserve the exact line. Do not imply recruitment, a formal bargain, or guaranteed survival.
 
 ### PANEL 49
 - **Camera:** Insert shot, wrist instrument beside Akira.
@@ -381,6 +573,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “That can't be right.”
 - **SFX:** BIP—BEEEE
 - **Image prompt:** Close-up field diagnostic instrument showing contradictory abstract readings, one trace flat at zero and one deep line extending beyond scale, no readable text, restrained technology-fantasy manhwa.
+- **Visual execution detail:**
+  - **Camera/framing:** Tight insert on Soren's wrist instrument positioned beside Akira during the initial treatment check. Keep Akira's sleeve and Soren's wrist orientation consistent.
+  - **Readout:** Show two abstract traces only: the outer energy trace falls flat at zero; a deeper measurement line extends beyond the instrument's normal scale. No words, numbers, units, category names, or diagnostic labels.
+  - **Continuity:** This is a preliminary contradictory reading, not a conclusion. The pendant stays concealed and does not react. Preserve “That can't be right.” and BIP—BEEEE.
 
 ### PANEL 50
 - **Camera:** Extreme close-up, Soren's eyes reflected in the instrument.
@@ -388,6 +584,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Dialogue:** Soren: “Your energy is absent… and impossibly deep.”
 - **SFX:** Warning tone
 - **Image prompt:** Extreme close-up Soren's focused eyes reflected in a diagnostic screen, Akira blurred in background, contradictory energy reading implied by abstract lines, premium anime manhwa cliffhanger.
+- **Visual execution detail:**
+  - **Camera/framing:** Extreme close-up on Soren's eyes reflected in the dark instrument surface; Akira remains soft-focused behind it, exhausted and unaware.
+  - **Acting:** Soren's grey-green eyes remain natural. His expression registers concentrated disbelief, not recognition of a known power.
+  - **Cliffhanger:** Preserve “Your energy is absent… and impossibly deep.” and the warning tone. Do not explain the reading, show a diagnostic classification, or imply an awakening.
 
 ## 5. Chapter-end state
 - Akira breaks cover to free an endangered civilian despite Soren's explicit warning.
@@ -446,256 +646,6 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **No premature explanation:** Do not identify the entity, explain its origin or intelligence, reveal Amaya's location, connect the pendant to the energy signature, define the full Eidolon system, or explain the contradictory instrument reading. The Chapter 025 assessment remains reserved.
 
 ## 7.2 Panel-specific visual execution
-
-#### PANEL 01 — VISUAL EXECUTION
-- **Camera/framing:** Vertical wide low-angle view down the maintenance corridor. The broken partition frames the advancing distant entity; Soren occupies the foreground centerline, Akira behind him.
-- **Blocking:** Soren's feet are set shoulder-width apart, body angled toward the threat. Akira stays a step behind, visibly guarded.
-- **Continuity/acting:** Match Chapter 023's final positions and Soren's dark coat. The entity advances but remains indistinct. Preserve “Stay behind me.” and the distant THUM… THUM…
-
-#### PANEL 02 — VISUAL EXECUTION
-- **Camera/framing:** Macro insert on Soren's wrist instrument, with coat cuff and wrist orientation matching Chapter 023 Panels 48–49.
-- **Device:** The single amber line pulses twice and then holds steady. No numbers, words, map, target icon, or extra interface elements.
-- **SFX:** Keep the two BIP sounds separate and visually small; no screen flare.
-
-#### PANEL 03 — VISUAL EXECUTION
-- **Camera/framing:** Medium close-up from Soren's front-left side, enough corridor visible to establish the nearest side routes.
-- **Acting:** Soren shifts weight subtly and checks the side exits with his eyes before moving his head. His hands remain relaxed but ready.
-- **Lettering:** “It tracked the signature here.” is a tactical observation, not an explanation of what the signature is.
-
-#### PANEL 04 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira from slightly below eye level, Soren's shoulder blurred at frame edge.
-- **Acting:** Akira looks past Soren toward the entity, jaw set. Concern is directed at the corridor and possible danger beyond the door.
-- **Identity:** Keep deep-black eyes natural, black layered hair, and latest approved outfit.
-
-#### PANEL 05 — VISUAL EXECUTION
-- **Camera/framing:** Medium two-shot showing Soren gesturing toward a narrow recessed position behind the barrier line.
-- **Blocking:** Soren keeps his torso and gaze toward the corridor while turning his head toward Akira. Akira stands just outside the intended protected area.
-- **Continuity:** The boundary is not yet active. Preserve the instruction not to cross it.
-
-#### PANEL 06 — VISUAL EXECUTION
-- **Camera/framing:** Floor-level insert on Soren's hand placing the compact field marker against the concrete.
-- **Effect:** A thin geometric boundary traces along the floor and rises to waist height. Show a narrow translucent plane, not a glowing wall or dome.
-- **Anatomy/prop:** Marker is small, practical, and unbranded. Soren's fingers have correct five-digit anatomy. VNN— begins as the boundary forms.
-
-#### PANEL 07 — VISUAL EXECUTION
-- **Camera/framing:** Medium shot of Akira from the opposite side of the newly formed boundary, with Soren visible beyond it.
-- **Blocking:** Akira studies the boundary visually without touching it. Soren gestures him behind the line with a concise hand movement.
-- **Continuity:** The barrier's height, angle, and floor origin must match Panel 06. No aura or reaction from Akira.
-
-#### PANEL 08 — VISUAL EXECUTION
-- **Camera/framing:** Wide lateral corridor shot. Reveal the civilian from behind the fallen maintenance panel in the middle distance.
-- **Blocking:** The civilian is partially obscured by the panel, one arm braced on the floor, jacket caught beneath the bent edge. The entity remains farther down the corridor.
-- **Lettering/SFX:** The plea “Help—!” and metal scrape must not be obscured by debris or effects.
-
-#### PANEL 09 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira's face with a clear eyeline toward the civilian's position.
-- **Acting:** His attention shifts instantly from the entity to the trapped person; urgency overrides his previous caution.
-- **Continuity:** No supernatural eye effect, no glowing pupil, and no cutaway to Amaya.
-
-#### PANEL 10 — VISUAL EXECUTION
-- **Camera/framing:** Medium shot of Soren in three-quarter profile, one raised hand visible in a clear stop gesture.
-- **Blocking:** He remains oriented toward the entity while stopping Akira with his palm. The barrier line remains visible in the lower frame.
-- **Anatomy/acting:** Five clear fingers, no threatening fist. His expression is focused, not cruel.
-
-#### PANEL 11 — VISUAL EXECUTION
-- **Camera/framing:** Tight insert at floor height on the civilian's jacket caught beneath the bent lightweight panel.
-- **Action:** The civilian pulls once; fabric tightens and the panel shifts only slightly. No limb is trapped or injured.
-- **SFX:** KRRK comes from the stressed panel/fabric, not a body impact.
-
-#### PANEL 12 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira's hand gripping the top edge of the barrier, with the pale geometric line crossing the frame.
-- **Action:** His fingers curl near the boundary without pressing through it. He hesitates.
-- **Continuity:** The barrier remains stable and does not spark, crack, or react to his touch. Preserve the low hum.
-
-#### PANEL 13 — VISUAL EXECUTION
-- **Camera/framing:** Medium close-up of Soren in profile, Akira slightly out of focus behind the barrier.
-- **Acting:** Soren detects Akira's movement through peripheral vision; only his eyes shift at first.
-- **Lettering:** “Kurogane. Don't.” is quiet but immediate. Do not turn it into a shout or new warning.
-
-#### PANEL 14 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira, three-quarter angle, with the civilian's blurred position reflected in his eyeline.
-- **Acting:** He looks between Soren and the civilian. His expression settles into a deliberate decision.
-- **Continuity:** His shoulders remain guarded from the old injury. Do not make him appear physically ready for combat.
-
-#### PANEL 15 — VISUAL EXECUTION
-- **Camera/framing:** Tall vertical wide shot from the corridor side, showing the waist-high barrier across the middle of the composition.
-- **Action:** Akira ducks beneath its upper edge and moves toward the civilian, keeping one arm close to his injured side. Soren reaches toward him but does not grab him.
-- **Effect/SFX:** Barrier flicker is brief and localized to the boundary where Akira passes beneath; it does not collapse or break.
-
-#### PANEL 16 — VISUAL EXECUTION
-- **Camera/framing:** Tracking medium shot alongside Akira and the civilian at the fallen panel.
-- **Action:** Akira plants both feet, bends carefully, and grips the panel's upper edge with both hands. His torso remains guarded and his shoulders are not fully extended.
-- **Lettering/SFX:** “Move your arm. I'll lift.” and GRNN remain clear. The panel is bent lightweight maintenance material, not massive concrete.
-
-#### PANEL 17 — VISUAL EXECUTION
-- **Camera/framing:** Close insert on Akira's injured shoulder, forearm, and slipping hand at the panel edge.
-- **Action:** Pain interrupts the lift; his grip slips and the panel drops back into place. Keep the action brief and physically plausible.
-- **SFX/safety:** CLANG comes from the panel striking the floor. No injury detail, blood, or exaggerated joint movement.
-
-#### PANEL 18 — VISUAL EXECUTION
-- **Camera/framing:** Medium shot focused on the civilian, with Akira's arm and fallen panel establishing context.
-- **Action:** The civilian twists out of the caught jacket, leaving the garment beneath the panel, then scrambles clear under their own power.
-- **Continuity:** The civilian is free by the end of this panel. Fabric rip is the only SFX; no injury or new identifying feature.
-
-#### PANEL 19 — VISUAL EXECUTION
-- **Camera/framing:** Low-angle wide shot with the entity entering the open corridor stretch. Use foreground floor lines to communicate its scale.
-- **Creature design:** Heavy irregular silhouette, details obscured by dust and shadow. Do not reveal a complete face, chest core, anatomy, or species-specific feature.
-- **SFX:** KTHOOM is conveyed by environmental weight and slight dust disturbance, not an explosion.
-
-#### PANEL 20 — VISUAL EXECUTION
-- **Camera/framing:** Close-up-to-medium composition on Akira turning toward the entity, civilian visible behind his shoulder.
-- **Blocking:** Akira places himself between the civilian and the approaching shape. His stance is protective but unstable due to injury.
-- **Lettering:** “Go. Now.” is directed to the civilian. No heroic power pose or supernatural aura.
-
-#### PANEL 21 — VISUAL EXECUTION
-- **Camera/framing:** Medium shot of Soren at the barrier line, with the entity's shadowed approach in deep background.
-- **Acting:** Soren's expression tightens with frustration, but he keeps his posture disciplined and does not abandon the threat.
-- **Continuity:** Keep insignia and coat design consistent with Chapter 023. “You were told to stay back.” remains controlled.
-
-#### PANEL 22 — VISUAL EXECUTION
-- **Camera/framing:** Medium action shot, slightly diagonal, showing Akira's short strike toward the nearest visible limb/surface.
-- **Action/anatomy:** The strike is an ordinary compact punch/forearm motion, not a trained supernatural technique. Preserve realistic shoulder limitation and wrist alignment.
-- **SFX:** WHK is a short movement sound. No energy trail, aura, or stylized power streak.
-
-#### PANEL 23 — VISUAL EXECUTION
-- **Camera/framing:** Tight insert on the contact point, Akira's hand in foreground and the entity's dense shadowed outer surface behind it.
-- **Action:** The strike lands with negligible displacement. Akira's hand recoils naturally from the hard contact.
-- **Safety/anatomy:** No exposed wound, broken skin, blood, or graphic hand injury. TOK is a muted impact.
-
-#### PANEL 24 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira's face from a slight low angle, entity surface blurred at the edge.
-- **Acting:** His expression changes from defiance to startled disbelief as he realizes the attack did almost nothing.
-- **Lettering:** “What—” remains unfinished. Do not add internal narration.
-
-#### PANEL 25 — VISUAL EXECUTION
-- **Camera/framing:** Wide diagonal action composition across the corridor, with empty crate stack clearly established as the impact destination.
-- **Action:** The entity's abrupt movement knocks Akira across the open stretch. Use a readable silhouette and environmental motion to imply force; Akira strikes the empty crates and falls partly out of frame.
-- **Safety/continuity:** Non-graphic impact only. No blood, exposed injury, broken bones, or excessive debris. Preserve the entity's position for Panel 26.
-
-#### PANEL 26 — VISUAL EXECUTION
-- **Camera/framing:** Floor-level close-up of Akira among scattered empty crate panels, face and guarded shoulder visible.
-- **Pose:** He remains conscious and alert, one arm held close to his side as he tries to push himself up.
-- **SFX:** Debris rattle is small and settling. No graphic injury or new wound.
-
-#### PANEL 27 — VISUAL EXECUTION
-- **Camera/framing:** Akira's low POV from near floor level, looking toward the advancing entity.
-- **Environment:** Each step produces a small vibration in loose dust and screws on the concrete. Keep the motion physically localized.
-- **Perception lock:** No HUD, glow, aura, or supernatural vision. THUM… THUM… remains distant and heavy.
-
-#### PANEL 28 — VISUAL EXECUTION
-- **Camera/framing:** Tight close-up on Akira's natural deep-black eyes, with the entity's lower silhouette reflected only as an indistinct dark shape if composition allows.
-- **Acting:** His gaze follows the subtle weight shift before each lunge. This is ordinary observation under pressure.
-- **Lettering:** “It shifts first…” is internal thought, clearly distinguished from dialogue. No pupil glow or visual overlay.
-
-#### PANEL 29 — VISUAL EXECUTION
-- **Camera/framing:** Medium low-angle shot beside the crate debris, showing Akira attempting to roll away from the next approach.
-- **Action:** He starts the movement early, but the injured side slows his rotation and prevents a clean recovery.
-- **Continuity:** He does not evade through enhanced reflex. Scrape comes from clothing and body moving across concrete.
-
-#### PANEL 30 — VISUAL EXECUTION
-- **Camera/framing:** Wide corridor shot with Akira low in foreground and the entity's path crossing close beside him.
-- **Action/environment:** The entity's movement scatters dust and a few loose pieces of debris. Akira avoids direct contact but cannot stand.
-- **Safety:** FWOOM is an air/displacement sound, not an energy blast. No additional impact or injury.
-
-#### PANEL 31 — VISUAL EXECUTION
-- **Camera/framing:** Medium-long shot toward the far corridor exit, civilian in foreground/midground looking back.
-- **Acting:** The civilian is safely clear of the trapped panel and now urges Akira to move. Fear and concern are visible without exaggerated panic.
-- **Continuity:** Preserve the civilian's plain maintenance clothes; no name or identity clue is introduced.
-
-#### PANEL 32 — VISUAL EXECUTION
-- **Camera/framing:** Close insert of Akira's palm planted on concrete, forearm trembling, shoulder partly visible.
-- **Action/anatomy:** He tries to push up; the arm gives way and his weight settles back. Five fingers and thumb must be distinct and correctly placed.
-- **SFX:** Tap is a small palm contact, not a new strike or impact.
-
-#### PANEL 33 — VISUAL EXECUTION
-- **Camera/framing:** Medium shot of Soren stepping into the gap between Akira and the entity; Akira remains low in the near foreground.
-- **Blocking:** Soren takes a stable stance with enough room to execute the field technique. He does not touch Akira.
-- **Acting/lettering:** “Enough.” is firm and quiet. No dramatic shouting or visible aura.
-
-#### PANEL 34 — VISUAL EXECUTION
-- **Camera/framing:** Macro insert on Soren's hand against a dark corridor background.
-- **Gesture/effect:** He opens two fingers; a thin angular pale field line forms directly in front of his palm. The line is precise and stable, with clean geometry.
-- **Anatomy/SFX:** Correct two-finger spacing and natural wrist alignment. TNN is restrained; no particles or sparks.
-
-#### PANEL 35 — VISUAL EXECUTION
-- **Camera/framing:** Wide frontal shot with Soren at one side, the compact plane between him and the entity, and dust stream visible in profile.
-- **Effect:** The line extends into a small translucent plane. Dust bends around it, showing a controlled boundary rather than an explosion.
-- **Lettering:** “Hold the boundary.” remains Soren's spoken instruction. No oversized barrier or aura.
-
-#### PANEL 36 — VISUAL EXECUTION
-- **Camera/framing:** Medium action shot aligned with the entity's forward pressure against the field plane.
-- **Action/effect:** The entity presses forward; the plane flexes slightly but remains continuous. Show tension in geometry, not cracks or explosive failure.
-- **Continuity:** Soren maintains the same stance and hand position. KRRNN is a low structural strain sound.
-
-#### PANEL 37 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Soren's wrist, hand, and focused face in a three-quarter composition.
-- **Action/effect:** A small wrist adjustment tilts the plane by a few degrees. The entity's momentum begins redirecting toward the empty side passage.
-- **Acting/lettering:** “Not through here.” is calm and tactical. No additional field or second technique appears.
-
-#### PANEL 38 — VISUAL EXECUTION
-- **Camera/framing:** Tall vertical wide shot that shows the entity being pushed backward through the established broken partition into the dark side passage.
-- **Action:** The field redirects and displaces the entity; it withdraws into shadow. Dust trails settle behind it.
-- **Creature continuity:** Do not show destruction, death, injury, or a full-body reveal. KTHUD—RUMBLE comes from its retreat and the environment.
-
-#### PANEL 39 — VISUAL EXECUTION
-- **Camera/framing:** Close insert on Soren's hand and the edge of the field plane.
-- **Action/effect:** Soren closes his hand; the plane contracts into a single thin line and disappears cleanly.
-- **SFX:** TIK is a small termination sound. No residual glow, floating particles, or mark remains.
-
-#### PANEL 40 — VISUAL EXECUTION
-- **Camera/framing:** Medium-wide corridor shot from behind Soren, with the dark side passage visible beyond the broken partition.
-- **Acting:** Soren checks the passage from a safe distance and does not pursue. The corridor quiets as dust settles.
-- **Lettering:** “It withdrew. That isn't the same as dead.” preserves uncertainty. No corpse or confirmation of destruction.
-
-#### PANEL 41 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira seated against the crates, one arm close to his side, Soren visible in the background.
-- **Acting:** Akira looks at Soren with frustration and disbelief, breathing carefully. His posture shows the impact's cost.
-- **Lettering:** “You could've done that before.” is accusatory but exhausted, not a renewed fight stance.
-
-#### PANEL 42 — VISUAL EXECUTION
-- **Camera/framing:** Medium two-shot at eye level. Soren approaches, then stops clearly outside Akira's reach.
-- **Blocking/acting:** Soren explains his tactical timing without looming over Akira. Akira listens with guarded skepticism.
-- **Continuity:** Keep the side passage visible behind Soren. His explanation does not reveal a weakness or full rule set for the entity.
-
-#### PANEL 43 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira's hand and lower face, then enough of his eyes to register the emotion.
-- **Action:** He looks at his trembling hand and slowly closes it. The tremor is ordinary fatigue/strain, not an energy response.
-- **Lettering:** “I couldn't even slow it down.” Keep the line isolated; no added thought.
-
-#### PANEL 44 — VISUAL EXECUTION
-- **Camera/framing:** Medium close-up of Soren, neutral eye-level, soft corridor background.
-- **Acting:** He gives no easy smile or comforting gesture. His tone is direct and serious.
-- **Lettering:** “You got the civilian out. That matters.” should read as a factual acknowledgment, not a claim that the fight was won.
-
-#### PANEL 45 — VISUAL EXECUTION
-- **Camera/framing:** Tight close-up on Akira, three-quarter angle with enough negative space for the line.
-- **Acting:** Anger and embarrassment mix in his expression. He looks up without raising his voice or adopting a threatening posture.
-- **Identity:** Preserve face and deep-black eyes; no exaggerated tears or graphic distress.
-
-#### PANEL 46 — VISUAL EXECUTION
-- **Camera/framing:** Medium two-shot at low seated eye height as Soren kneels beside Akira.
-- **Blocking:** Soren keeps respectful distance and does not touch Akira without permission. Akira remains seated against the crates.
-- **Acting/lettering:** Soren's statement is honest and unsentimental. Do not turn the exchange into humiliation or a promise of instant training.
-
-#### PANEL 47 — VISUAL EXECUTION
-- **Camera/framing:** Close-up on Akira, eyeline directed toward the corridor where the civilian escaped.
-- **Acting:** His breathing is careful; exhaustion remains visible, but his attention is returning to the question of what he should do next.
-- **Lettering:** “So what am I supposed to do?” is a genuine question, not a request for a power or instant solution.
-
-#### PANEL 48 — VISUAL EXECUTION
-- **Camera/framing:** Medium shot of Soren opening a compact field kit and placing a medical wrap on the concrete beside Akira.
-- **Prop continuity:** The wrap is plain, practical, and unbranded. Soren does not apply it to Akira or touch him without permission.
-- **Lettering:** Preserve the exact line. Do not imply recruitment, a formal bargain, or guaranteed survival.
-
-#### PANEL 49 — VISUAL EXECUTION
-- **Camera/framing:** Tight insert on Soren's wrist instrument positioned beside Akira during the initial treatment check. Keep Akira's sleeve and Soren's wrist orientation consistent.
-- **Readout:** Show two abstract traces only: the outer energy trace falls flat at zero; a deeper measurement line extends beyond the instrument's normal scale. No words, numbers, units, category names, or diagnostic labels.
-- **Continuity:** This is a preliminary contradictory reading, not a conclusion. The pendant stays concealed and does not react. Preserve “That can't be right.” and BIP—BEEEE.
-
-#### PANEL 50 — VISUAL EXECUTION
-- **Camera/framing:** Extreme close-up on Soren's eyes reflected in the dark instrument surface; Akira remains soft-focused behind it, exhausted and unaware.
-- **Acting:** Soren's grey-green eyes remain natural. His expression registers concentrated disbelief, not recognition of a known power.
-- **Cliffhanger:** Preserve “Your energy is absent… and impossibly deep.” and the warning tone. Do not explain the reading, show a diagnostic classification, or imply an awakening.
 
 ## 7.3 Panel acceptance checklist
 
