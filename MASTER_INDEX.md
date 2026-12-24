@@ -464,3 +464,8 @@
 - `09_EPISODES/chapter_065_lowest_rank.md` — 50 panels; Shirome Akio debut; lowest provisional cohort standing based only on completed components.
 - `09_EPISODES/chapter_066_the_six_disciplines.md` — 50 panels; Haruna Kisaragi debut; six-path curriculum and taxonomy boundaries.
 - Next: Chapter 067 — The Training Ground (Daichi Moriyama debut), then Chapter 068 — Unwanted Attention.
+
+## Saga II — Chapters 067–068
+- `09_EPISODES/chapter_067_the_training_ground.md` — 50 panels; Daichi Moriyama debuts through logistics/survival support.
+- `09_EPISODES/chapter_068_unwanted_attention.md` — 50 panels; academy social pressure, rumor boundaries and evidence-based group exercise.
+- Next: Chapter 069 — The Duel Invitation; Chapter 070 — A Prodigy's Pride. Akira's physical restriction remains active.
