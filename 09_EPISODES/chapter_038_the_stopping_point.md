@@ -14,7 +14,7 @@ Akira is invited to observe a supervised, low-risk public-service handover exerc
 
 Akira's mistake is not a lack of intelligence: he treats two small irregularities as if he must personally resolve both before the handover can continue. He delays escalation and exceeds the observer role. The staff member stops the exercise, explains the boundary, and records the delay. Akira initially becomes defensive, then accepts that his responsibility is to report and ask—not to improvise authority.
 
-His recovery is measured by what he does after correction: he stops, states what he knows and does not know, asks for the authorized staff member, and does not conceal his earlier mistake. The practical consequence is that the short supervised orientation window is lost and must be rescheduled. No one is endangered; no secret clue is discovered.
+His recovery is measured by what he does after correction: he stops, states what he knows and does not know, asks for the authorized staff member, and does not conceal his earlier mistake. The practical consequence is that the short supervised orientation window expires. No replacement slot is booked in this chapter; it is a completed opportunity, not a standing appointment or an obligation to stage a later rescheduling scene. No one is endangered; no secret clue is discovered.
 
 ## 2. Canon and continuity locks
 
@@ -323,7 +323,7 @@ His recovery is measured by what he does after correction: he stops, states what
 ### PANEL 35
 - **Camera:** Medium shot on supervisor.
 - **Visual:** The supervisor approaches with the clipboard and explains the outcome.
-- **Dialogue / narration:** Supervisor: “Your observation window is over. The next orientation slot will need to be rescheduled.”
+- **Dialogue / narration:** Supervisor: “Your observation window is over. The orientation window has ended. Any future session would need a new request and approval.”
 - **SFX:** Clipboard close.
 - **Image prompt:** Supervisor calmly informing Akira that the short orientation window has ended.
 - **Visual execution:** Practical consequence, not punitive humiliation.
@@ -436,7 +436,7 @@ His recovery is measured by what he does after correction: he stops, states what
 
 - Akira remains a provisional supervised observer only. No change to membership, field eligibility, training eligibility, or access scope.
 - The non-physical exercise demonstrates a specific judgment failure: Akira delayed reporting because he wanted to resolve a discrepancy himself and avoid interrupting staff.
-- Practical consequence: the supervised orientation window expires and must be rescheduled. No one is harmed, and no actual case is affected.
+- Practical consequence: the supervised orientation window expires and is not rescheduled. The missed opportunity is closed; a future orientation, if needed, must be separately motivated and newly authorized rather than treated as an overdue appointment. No one is harmed, and no actual case is affected.
 - Akira's recovery is behavioral: he accepts correction, states the limits of what he observed, records his own decision error, and does not conceal it.
 - The chapter does not establish that Akira will always make the correct choice; it establishes one bounded lesson and a cost.
 - Akira remains Stage 0, unclassified, with no registered path, reliable supernatural ability, or supernatural perception.
@@ -461,5 +461,5 @@ His recovery is measured by what he does after correction: he stops, states what
 - [x] Amaya remains off-page; all three information processes remain distinct and unchanged.
 - [x] Moonveil Pendant remains passive, wrapped, concealed, and in Akira's custody.
 - [x] Akira's latest approved outfit and Soren's established design are preserved.
-- [x] No power, path, supernatural perception, faction, named character, or new lore mechanic is introduced.
+- [x] No power, path, supernatural perception, faction, named character, or new lore mechanic is introduced.\n- [x] The expired orientation window is closed; no unfulfilled rescheduling obligation carries into later chapters.
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate pending gates.
