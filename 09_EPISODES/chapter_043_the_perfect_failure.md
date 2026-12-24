@@ -435,3 +435,15 @@ Miko's planned introduction should provide a tonal shift into spirit comedy and 
 - [x] Amaya's location, destination, packet contents, staff identities and message recipient remain concealed.
 - [x] Three Akira-side request processes and passive pendant custody remain unchanged.
 - [ ] Character-sheet artwork, panel artwork, lettering, visual QC and publisher approval pending.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 52 panels, sequential 01–52; 52 camera fields and 52 image-prompt fields.  
+**Finding:** The calibration failure has a specific mundane cause (a shifted/worn external reference marker), and the controlled shutdown prevents the event from becoming an arbitrary danger escalation. Lucien accepts evidence without losing competence. Akira reports one visible discrepancy only.  
+**Amaya agency/payoff:** This chapter delivers the first explicit transfer-level HOLD based on a duplicated seal reference. Amaya makes the decision independently; the HOLD changes the transfer instruction and costs her supervised access to the folio. Her location, destination, packet contents, staff identities, captors, route and message recipient remain concealed. This is distinct from Akira's three requests.  
+**Continuity:** No direct contact, pendant communication, escape, or rescue lead is created.  
+**Batch 09:** No insertion is needed; the technical and Amaya parallel beats are already at capacity.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
