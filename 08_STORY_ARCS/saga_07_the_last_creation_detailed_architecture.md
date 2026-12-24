@@ -58,3 +58,8 @@ At Chapter 700:
 - the siblings remain connected with lasting consequences;
 - the realms continue in an imperfect but viable state;
 - the future remains open rather than fixed by a single authority.
+
+
+## 7. Veil — rare tritagonist intervention in the final conflict
+
+Veil is the official male tritagonist, with identity and further personal details reserved by the creator. He may have up to three brief pre-finale appearances across the long series, plus one final-conflict appearance; exact chapter numbers remain OPEN. In the final conflict, Veil lands one devastating punch that weakens Astaroth. This creates an opening but does not complete the resolution. Akira, Amaya, and the supporting cast must still execute the bounded final operation and make the decisive choices. The strike's mechanism, source, costs, limits, and counterplay remain OPEN; it must be foreshadowed and must not invalidate Astaroth's Closed-Gate Edict or Cinder feedback. Full authority: 04_CHARACTERS/veil.md.
