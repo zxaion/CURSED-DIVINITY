@@ -1185,3 +1185,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Injury, Stage 0/unclassified status, NULL SIGHT/NULL TRACE limits, evidence knowledge and scene handoffs reviewed through Chapter 030.
 - [ ] Next batch: Chapters 031–040; check the restricted-record/academy transition, injury status, Amaya evidence/consent boundaries, and all existing mystery-payoff controls.
 - [ ] Continue in order through Chapter 700; rewrite only where a concrete defect is found, and document PASS chapters without forced cameos.
+
+## Phase 20 — next sequential audit batch
+- [x] Chapters 001–040 individually audited and recorded in their authoritative scripts.
+- [x] Chapter 038's literal escaped newline in the QA checklist corrected; no narrative content changed.
+- [ ] Next: audit Chapters 041–050, with particular attention to Amaya's independent evidence thread, consent/transfer boundaries, injury continuity, evidence separation, and the Chapter 050–052 signal discovery boundary.
+- [ ] Continue in sequential ten-chapter batches through Chapter 700. Do not force Batch 09 cameos into earlier chapters; retain every established character and function.
+- [ ] At the Saga II range, script Shirome Akio (Ch065), Daichi Moriyama (Ch067), and Natsuki Kisaragi (Ch074) before moving past their debut windows.
