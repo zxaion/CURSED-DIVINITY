@@ -1402,3 +1402,5 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Standardized Saga I title as The Broken Moon in high-level architecture; The Hidden World remains the 031–060 block subtitle.
 - Created FILM-S01 — The Broken Moon adaptation package in its own folder under 12_ADAPTATIONS. Initial status DRAFT; no screenplay or publisher approval implied.
 - Next main-series chapter is Chapter 061, opening Saga II — Arcane Academy.
+
+- Completed a fresh panel-heading count for all Saga I scripts 001–060; every chapter is within the 45–70 narrative-panel range (range 48–58). Repeated visual-execution headings were deduplicated by panel number.
