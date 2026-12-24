@@ -47,11 +47,11 @@ The discrepancy is specific: a contract marked as completed contains a transport
 **Escalation:** The Convening Table debates whether to authorize a narrow field inquiry or keep the matter within archival review.
 
 **Key beats:**
-- Dain supports a restricted investigation with a fixed evidence scope.
+- Masato supports a restricted investigation with a fixed evidence scope.
 - Maelin argues that the First Ledger Rule has no meaning if the Guild protects its reputation before the people harmed by its breach.
 - Neris refuses unrestricted access to the five repositories, citing the two-custodian rule and the danger of exposing unrelated identities.
-- Corven attempts to negotiate a compromise that preserves external confidence but cannot command independent cells to participate.
-- Sera offers route intelligence only if field teams receive enough context to avoid repeating the original extraction failure.
+- Emmerich attempts to negotiate a compromise that preserves external confidence but cannot command independent cells to participate.
+- Noriko offers route intelligence only if field teams receive enough context to avoid repeating the original extraction failure.
 - Open Hand cells volunteer discreetly, while some Ledger brokers refuse to act without a validated contract.
 - Black Ledger intermediaries circulate competing interpretations: that Kael stole the key, that the Archive fabricated the evidence, or that the inquiry is a political purge. None is established as fact.
 
@@ -62,10 +62,10 @@ The discrepancy is specific: a contract marked as completed contains a transport
 **Operational objective:** Verify the last reliable route evidence associated with Yuzuki Shinohara and Roland Grimsby, the two Open Hand operatives who stayed behind during Glass Reliquary.
 
 **Key beats:**
-- Sera reconstructs Tessa's known decoy-route habits from surviving route notes, while warning that a familiar pattern can be copied by an adversary.
+- Noriko reconstructs Yuzuki's known decoy-route habits from surviving route notes, while warning that a familiar pattern can be copied by an adversary.
 - Maelin interviews former contacts using consent-based identity protection; she does not demand that witnesses reveal names irrelevant to the inquiry.
-- A relay produces a brief phrase associated with Iven's old cell protocol. The phrase is incomplete and could be authentic, imitated, or deliberately planted.
-- The field team finds evidence that someone revisited one of the old route junctions after Glass Reliquary, but the evidence does not establish whether that person was Tessa, Iven, a pursuer, or another operative.
+- A relay produces a brief phrase associated with Roland's old cell protocol. The phrase is incomplete and could be authentic, imitated, or deliberately planted.
+- The field team finds evidence that someone revisited one of the old route junctions after Glass Reliquary, but the evidence does not establish whether that person was Yuzuki, Roland, a pursuer, or another operative.
 - The team withdraws when the route proves monitored. The Guild does not convert uncertainty into a claim that the missing pair are dead or captured.
 
 **Movement turn:** The inquiry learns that the missing operatives' last route intersects with a broker chain used by Armand Solberg. This narrows the investigation but does not reveal the pair's current location.
@@ -75,13 +75,13 @@ The discrepancy is specific: a contract marked as completed contains a transport
 **Investigation focus:** Armand Solberg's role becomes the first provable breach in the chain.
 
 **Key beats:**
-- Maelin establishes that Veyr knowingly sold access and identity leads to an Astaroth-aligned intermediary.
-- Dain distinguishes Veyr's documented actions from unproven allegations against every broker who handled adjacent contracts.
+- Maelin establishes that Armand knowingly sold access and identity leads to an Astaroth-aligned intermediary.
+- Masato distinguishes Armand's documented actions from unproven allegations against every broker who handled adjacent contracts.
 - Neris compares two independent Archive fragments and confirms that the same intermediary appears under different contract identifiers. She cannot identify every alias or client behind them.
-- Corven opens a discreet external channel to test whether the intermediary used the same cover identity with other factions. He does not promise cooperation or disclose protected names.
-- Veyr's motive is revealed as leverage over rival brokers and the accumulation of private favors. He rationalized the sale as information brokerage, refusing to accept that the leads could expose real people to coercion.
-- The inquiry confirms that Veyr's channel helped route Kael's final assignment and contributed to the attempt to obtain the Ash Register's identity key.
-- Veyr's whereabouts remain unknown. The evidence establishes his conduct, not his current custody or the full extent of his network.
+- Emmerich opens a discreet external channel to test whether the intermediary used the same cover identity with other factions. He does not promise cooperation or disclose protected names.
+- Armand's motive is revealed as leverage over rival brokers and the accumulation of private favors. He rationalized the sale as information brokerage, refusing to accept that the leads could expose real people to coercion.
+- The inquiry confirms that Armand's channel helped route Kael's final assignment and contributed to the attempt to obtain the Ash Register's identity key.
+- Armand's whereabouts remain unknown. The evidence establishes his conduct, not his current custody or the full extent of his network.
 
 **Movement turn:** The Guild can now identify a responsible broker channel, but the evidence also shows that the channel was useful to Astaroth because the Guild's own compartmentalization concealed the final client.
 
@@ -152,9 +152,9 @@ Remain active absences in the narrative. Their prior choices affect the investig
 | Question | Arc answer | Remains open |
 |---|---|---|
 | Was Kael's original report credible? | Yes; the inquiry verifies the compromised broker channel. | The full scope of the channel. |
-| Did Veyr knowingly betray protected identities? | Yes; he sold access and identity leads to an Astaroth-aligned intermediary. | His full list of contacts and present whereabouts. |
+| Did Armand knowingly betray protected identities? | Yes; he sold access and identity leads to an Astaroth-aligned intermediary. | His full list of contacts and present whereabouts. |
 | Is the entire Shadow Guild serving Astaroth? | No. The infiltration is partial and contested. | The complete list of compromised members. |
-| Are Tessa and Iven alive? | Not established. | Their location, condition, and eventual fate. |
+| Are Yuzuki and Roland alive? | Not established. | Their location, condition, and eventual fate. |
 | Does the Ash Register identify every Astaroth operative? | No. It is fragmented evidence, not a complete roster. | The complete chain and missing fragments. |
 | Does Kael's Sovereignty erase his Covenant? | No. The conditional trace and non-volitional clauses may remain. | A separate severance mechanism. |
 | Has Astaroth's network been defeated? | No. One attempt/channel is disrupted. | Its wider structure and future strategy. |
@@ -167,8 +167,8 @@ Remain active absences in the narrative. Their prior choices affect the investig
 4. Keep the Ash Register fragmented: identity key, event evidence, and location references remain separated.
 5. A prepared relay can exploit only the conditional trace rules already established for Kael; it cannot track him everywhere or read his thoughts.
 6. Soul Rebellion costs and stage limits persist. No instant progression or effortless Covenant severance.
-7. Do not reveal the fate of Tessa or Iven in this arc.
-8. Veyr's confirmed role does not establish that Neris, every Black Ledger member, or the entire Convening Table knowingly served Astaroth.
+7. Do not reveal the fate of Yuzuki or Roland in this arc.
+8. Armand's confirmed role does not establish that Neris, every Black Ledger member, or the entire Convening Table knowingly served Astaroth.
 9. Keep the distinction between verified evidence, witness interpretation, and political claims visible to the audience.
 10. Use the established premium anime-stylized WEBTOON art direction. Build tension through panel rhythm, route diagrams, split records, restrained character acting, and vertical reveals rather than exposition dumps.
 
