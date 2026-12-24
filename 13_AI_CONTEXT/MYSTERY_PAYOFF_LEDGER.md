@@ -87,7 +87,7 @@ Before scripting a reveal, verify:
 | M-27 | Chapter 051 — corridor distortion onset | A localized spatial-looking distortion begins at the retreat corridor's third utility light as the curse-anchor signal rises. | Not realm crossing, time manipulation, portal creation, or proof of the anchor's exact location. Chapter 052 controls the continuation. |
 
 
-## M-13 — Veil, the hidden tritagonist
+## M-28 — Veil, the hidden tritagonist
 
 - **Status:** CANON role and final-payoff outcome; identity/mechanics OPEN and creator-reserved.
 - **Locked facts:** male; official tritagonist; appears rarely; during the final conflict lands one devastating punch that weakens Astaroth.
@@ -95,4 +95,8 @@ Before scripting a reveal, verify:
 - **Appearance ceiling:** up to three brief pre-finale appearances plus the final-conflict appearance; exact chapters remain OPEN.
 - **Payoff requirement:** the strike weakens Astaroth's immediate capacity but does not automatically defeat him or replace Akira/Amaya's final choices. The Closed-Gate Edict, Cinder feedback and locality limits remain valid.
 - **Unresolved:** strike mechanism, source, cost, conditions, counterplay, lasting consequence, exact appearance chapters, and whether an identity reveal occurs.
-- **Authority:** 04_CHARACTERS/veil.md.
+- **Authority:** 04_CHARACTERS/veil.md and 04_CHARACTERS/veil_mystery_payoff_blueprint.md.
+
+
+## Mystery-ledger integrity correction — 2026-12-24
+The previous Veil entry was incorrectly assigned M-13, which already belongs to the Chapter 043 Amaya transfer-HOLD evidence. Veil is now M-28. M-13 remains unchanged. All future evidence IDs must be unique and sequentially checked before insertion.
