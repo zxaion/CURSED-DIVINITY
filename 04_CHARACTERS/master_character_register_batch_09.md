@@ -1,9 +1,9 @@
-# SUPPLEMENTARY CHARACTER REGISTER — BATCH 09
+# MAIN-SERIES CHARACTER REGISTER — BATCH 09
 
-**Status:** CREATOR-APPROVED CHARACTER CONCEPTS AND WRITTEN VISUAL DESIGNS  
-**Scope:** 10 new character identities: six women and four men.  
+**Status:** CREATOR-APPROVED CHARACTER CONCEPTS AND WRITTEN VISUAL DESIGNS; INTEGRATED INTO THE MAIN SERIES BY PHASE 19  
+**Scope:** 10 new main-series character identities; numbered 64–73 after the existing 63-character roster.  
 **Approval boundary:** All ten concepts and roles are approved by the creator. Aoi Kanzaki is superseded by the approved name **Aoi Akane**; do not use Aoi Kanzaki as an active name.  
-**Roster boundary:** These are supplementary approved characters. They are not yet assigned numbered positions in the 63-character main-series roster. Saga placement, debut chapters, relationship outcomes, and exact faction affiliations remain unassigned unless stated below.  
+**Roster status:** These ten are now integrated into the 700-chapter main-series roster. Their approved debut windows, roles, and continuity controls are assigned in [Batch 09 Main Cast Integration Architecture](../08_STORY_ARCS/batch_09_main_cast_integration_001-700.md). Exact faction affiliations remain unassigned unless explicitly stated; do not infer membership from a character's role.  
 **Art direction:** Japanese anime character-design sheets, fully colored from the first generation. One character per image; no separate lineart-only stage. This sheet direction does not change the established visual style for finished WEBTOON panels.
 
 ## Global character-sheet requirements
@@ -31,13 +31,13 @@ Each prompt produces one standalone full-color character sheet showing front, ba
 
 ---
 
-## 03. Rika Saionji — Female Foil / Intellectual Rival
+## 03. Shirome Akio — Academy Strategist / Intellectual Rival
 **Age:** 21  
-**Role:** Female foil to Akira; intellectual rival; academy strategist.  
+**Role:** Academy strategist and intellectual rival to Akira; peer competitor whose planning is strong but limited by incomplete information.  
 **Story function:** Contrasts Akira through disciplined analysis, explicit planning, and a strong preference for predictable outcomes. Her calculations are limited by incomplete information and are not precognition.  
-**Visual design:** Adult woman with a poised, slender build; fair cool-toned skin; neat platinum-blonde bob cut just below the chin; sharp crimson eyes; precise, confident posture. Structured black academy uniform with burgundy trim, high collar, fitted jacket, restrained brass fasteners, dark skirt-trouser design or tailored uniform lower garment, opaque dark stockings, and polished practical shoes. Carries a slim dark planner and a small academy identification pin. Palette: platinum, black, burgundy, muted brass, crimson.
+**Visual design:** The uploaded `New character/Shirome akio.png` is the active design reference: a poised young academy student with a short silver-white bob, crimson-red eyes, a black structured uniform with deep burgundy/red accents, a prominent red neck bow, dark fitted lower uniform, and a small academy identification detail. Keep the exact outfit construction, hair shape, eye color, bow, and insignia placement from the uploaded sheet. The character has a refined, precise silhouette that reads as disciplined and analytical. Palette: silver-white, black, deep burgundy, crimson, muted silver. The earlier Rika Saionji profile is the superseded text concept for this same academy-strategist slot, not an additional character.
 
-**Character-sheet prompt:** Create a premium FULL-COLOR Japanese anime character-design sheet for Rika Saionji, a 21-year-old academy strategist and intellectual foil to the protagonist. Show front, back, side, and three-quarter full-body turnarounds of the same adult woman, face close-up, and six expressions: composed confidence, analytical focus, competitive irritation, skeptical appraisal, restrained surprise, and reluctant respect. Preserve her slender poised build, fair cool-toned skin, precise platinum-blonde bob ending just below the chin, and sharp crimson eyes. Dress her in a structured black academy uniform with restrained burgundy trim, high collar, fitted jacket, subtle brass fasteners, a tailored practical lower uniform garment, opaque dark stockings, and polished practical shoes. Add a slim dark planner and one small academy identification pin. Her posture should communicate discipline, intellectual confidence, and controlled rivalry, not arrogance caricature. Include haircut, collar, fasteners, planner, pin, textile details, and labeled palette. Premium Japanese anime full-color hand-painted finish, crisp contours, elegant controlled shading, professional character model sheet. One character only. Negative: lineart-only, monochrome, rough sketch, photorealism, 3D, chibi, revealing uniform, exaggerated proportions, oversized weapons, armor, wings, halo, horns, extra characters, inconsistent uniform, garbled text, watermark.
+**Character-sheet prompt:** Use the uploaded `New character/Shirome akio.png` as the authoritative full-color character model sheet for Shirome Akio. Do not generate an alternate design. Preserve the short silver-white bob, crimson-red eyes, black academy uniform, burgundy/red neck bow and trims, exact proportions, and accessory placement. Generate no second character or costume variant. One character only. Any later expression or turnaround sheet must match this uploaded reference exactly.
 
 ---
 
@@ -110,6 +110,21 @@ Each prompt produces one standalone full-color character sheet showing front, ba
 **Character-sheet prompt:** Create a premium FULL-COLOR Japanese anime character-design sheet for Kaito Fujimori, a 24-year-old mystery character, antihero, and information specialist. Show front, back, side, and three-quarter full-body turnarounds of the same adult man, face close-up, and six expressions: unreadable neutrality, careful observation, dry amusement, guarded suspicion, tactical concentration, and reluctant concern. Preserve his lean quiet silhouette, light neutral skin, medium-short layered dark blue-black hair with a longer fringe angled slightly over the right brow, and amber eyes. Dress him in a clean narrow charcoal coat with muted blue-grey lining, dark inner shirt, fitted dark trousers, quiet-soled boots, and discreet internal pockets. Add a slim information folio and one small unmarked metal token. His equipment should suggest discreet information work and infiltration, not military command or supernatural omniscience. Include hair silhouette, coat lining, inner pockets, folio, token, fabric and metal callouts, and labeled palette. Premium Japanese anime full-color hand-painted rendering, crisp contours, understated dramatic lighting, professional model sheet. One character only. Negative: lineart-only, grayscale, sketch, photorealism, 3D, chibi, exaggerated muscles, tactical military armor, firearms, oversized weapons, wings, halo, horns, extra characters, glowing eyes, inconsistent coat, garbled text, watermark.
 
 ---
+
+## Main-series placement and role integration
+
+| Active roster no. | Character | First planned chapter | Primary story function |
+|---:|---|---:|---|
+| 64 | Aoi Akane | 104 | Independent witness/evidence investigator; protects testimony and distinguishes observation from inference. |
+| 65 | Shiori Amane | 107 | Dimensional route cartographer; verifies route geometry and anomalies but cannot open gates alone. |
+| 66 | Shirome Akio | 065 | Academy strategist and intellectual rival; not precognitive and not a supernatural power-user by default. |
+| 67 | Reina Kurose | 229 | Independent contract antagonist; exploits voluntary agreements and loopholes, not mind control. |
+| 68 | Natsuki Kisaragi | 074 | Close-range fighter and Counterstep practitioner; trained method, not superhuman guarantee. |
+| 69 | Mio Tachibana | 125 | Wildcard antihero; temporarily alters visual perception through Borrowed Perspective, not memory or will. |
+| 70 | Haruto Shimizu | 062 | Academy social strategist; reads observable group dynamics, not thoughts. |
+| 71 | Renji Takamura | 321 | Independent order-first ideological antagonist; no assumed faction or Astaroth allegiance. |
+| 72 | Daichi Moriyama | 067 | Field logistician and survival-support specialist; separate from Maren's navigation role. |
+| 73 | Kaito Fujimori | 112 | Information specialist/infiltration operative; limited, partial access, not omniscient. |
 
 ## Canon, naming, and continuity safeguards
 1. All ten identities, assigned roles, and written visual concepts in this register are creator-approved.
