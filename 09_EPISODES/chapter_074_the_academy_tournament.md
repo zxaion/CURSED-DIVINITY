@@ -174,3 +174,7 @@ The tournament continues without Akira. Across the academy, Natsuki prepares for
 - Existing cast roles remain distinct: Shirome handles structured analysis, Haruto reads social dynamics, Hiroki tracks status, Daichi manages equipment accountability, Maren supports navigation/observation, and Elowen maintains safety restrictions.
 - No Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## Phase 20 re-audit — Chapter 074
+**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Natsuki debuts in her approved window; Counterstep is learned and fallible. Akira remains excluded from physical tournament and active demonstrations. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
