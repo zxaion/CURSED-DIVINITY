@@ -21,7 +21,7 @@ Turn Akira's incomplete pattern recognition into a concrete team consequence wit
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody. Do not show a response or use it as a locator.
 - Amaya remains missing and off-page in these chapters. Her Chapter 043 transfer HOLD remains unknown to Akira and unrelated to the field event.
 - The three Akira-side request processes remain separate and unchanged: Chapter 028 search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow verified-information request pending review.
-- Soren's restricted-registry access suspension remains active; his field escort scope does not expand. Chapter 038 orientation slot still requires rescheduling.
+- Soren's restricted-registry access suspension remains active; his field escort scope does not expand. Chapter 038 orientation window has expired and is closed; no rescheduling obligation remains.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected. Miko remains at the supervised base/visitor area and is not a combat asset.
 - Chapter 049's partial signature match is not an exact match. Missing surveillance records and recent activity do not prove sabotage, culprit, faction, or source.
 - The Cursed Spirit's repeated return pattern is local to this encounter. Do not generalize it to all cursed entities. Do not identify it as the Hollow Wraith unless later canon explicitly confirms the identity. Keep its appearance incomplete; no full anatomy, chest core, weakness, origin, or lore reveal.
