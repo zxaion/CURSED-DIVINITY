@@ -105,11 +105,6 @@ Use explicit status labels: PLANNED, IN DEVELOPMENT, DRAFT, CONTINUITY REVIEW, P
 
 “Canon-compatible draft” does not mean publisher-approved canon. Publisher approval remains a separate gate.
 
-## 9. Current workspace
-
-- FILM-S01 — SEVEN SAGA: BEFORE THE SIREN: original companion story associated with Saga I. It is not a retelling of The Broken Moon.
-- The previous FILM-S01 concept, SEVEN SAGA: THE BROKEN MOON / The Lost Sister, has been superseded and must not be used as the active story plan.
-
 ## FILM-S01 workspace
 - [FILM-S01 — SEVEN SAGA: BEFORE THE SIREN](FILM-S01_SAGA-I/FILM-S01_BEFORE_THE_SIREN_PACKAGE.md) — original companion story associated with Saga I; DRAFT; target 260 manga pages, maximum 700.
 - [FILM-S01 design sheets](FILM-S01_SAGA-I/DESIGN_SHEETS/FILM-S01_CHARACTER_AND_ENVIRONMENT_SHEETS.md) — new cast and environment prompts.
