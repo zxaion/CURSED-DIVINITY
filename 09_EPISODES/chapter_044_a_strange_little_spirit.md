@@ -368,10 +368,22 @@ Chapter 045 continues the archive thread: Miko leads Akira to a damaged public i
 
 ## Production QA checklist
 
-- [x] 50 sequential narrative panels, numbered 01–50.
+- [x] 45 sequential narrative panels, numbered 01–45.
 - [x] Miko's official visual anchors and personality are consistent; species and exact age remain unknown.
 - [x] Miko is a known supervised spirit visitor, not a captured specimen.
 - [x] Akira remains a supervised observer; no restricted access, physical training or power activation.
 - [x] The symbol remains partial and incompletely understood; no unsupported lore is revealed.
 - [x] Amaya's Chapter 043 transfer hold is not explained or connected to Miko's knowledge.
 - [ ] Character-sheet artwork, panel artwork, lettering, visual QC and publisher approval pending.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS WITH MINOR QA-LABEL CORRECTION.  
+**Structural verification:** 45 panels, sequential 01–45; 45 camera fields and 45 image-prompt fields.  
+**Finding:** Miko is introduced as a supervised, known spirit visitor with incomplete knowledge, not as an archive specimen or an all-purpose exposition source. The food-motivated comedy gives tonal contrast while the partial symbol remains uninterpreted.  
+**Continuity:** Akira remains supervised observer-only with no restricted access or power use. Amaya's Chapter 043 HOLD remains unknown to Akira and unrelated to Miko, the symbol, or the archive. The three request processes and pendant custody remain unchanged.  
+**Revision:** Corrected the QA checklist's stale “50 panels, 01–50” entry to “45 panels, 01–45” to match the authoritative script and actual panel sequence. No narrative panel changed.  
+**Batch 09:** No insertion is justified in Miko's focused introduction.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
