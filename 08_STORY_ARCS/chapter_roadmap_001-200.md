@@ -119,8 +119,8 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 
 | Chapter | Working title | Planned story beat |
 |---:|---|---|
-| 061 | Arcane Academy | Akira enters the academy. |
-| 062 | The New Student | He meets students from different backgrounds. |
+| 061 | Arcane Academy | Akira arrives under conditional provisional intake; Oren Halewick confirms orientation-only access and leaves his classification unassigned pending assessment. |
+| 062 | The New Student | Akira begins student orientation and meets Darius Kade, a competitive ranking-board rival; no rank or formal test is assigned yet. |
 | 063 | Roommates | Build everyday comedy and relationships. |
 | 064 | The Ranking Test | First academy assessment. |
 | 065 | Lowest Rank | Akira receives a poor result. |
