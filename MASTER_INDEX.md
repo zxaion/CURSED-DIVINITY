@@ -47,6 +47,7 @@
 
 ## Characters
 - [Character Index](04_CHARACTERS/character_index.md)
+- [Main-Series Character Name Revision Register — 79 Character-Sheet Identities](04_CHARACTERS/NAME_REVISION_REGISTER.md)
 - [Master Character Register — Batch 01 (14 Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_01.md)
 - [Master Character Register — Batch 02 (8 Arcane Academy Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_02.md)
 - [Master Character Register — Batch 03 (8 Lost Kingdom & Lunar Legacy Entries + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_03.md)
@@ -215,6 +216,7 @@
 
 
 - [Master Character Register — Batch 07 (8 Last Creation Characters + AI Sheet Prompts)](04_CHARACTERS/master_character_register_batch_07.md)
+- [Master Character Register — Batch 08 (17 Supplementary Faction and Historical Identities)](04_CHARACTERS/master_character_register_batch_08.md)
 
 - [Chapter 025 — The Unclassified Boy (new 50-panel English-master production script)](09_EPISODES/chapter_025_the_unclassified_boy.md)
 - [Chapter 026 — A Deal with Hunters (new 50-panel English-master production script)](09_EPISODES/chapter_026_a_deal_with_hunters.md)
@@ -357,4 +359,4 @@
 
 ## Saga II — Arcane Academy opening
 - [Chapter 061 — Arcane Academy](09_EPISODES/chapter_061_arcane_academy.md) — 52 narrative panels. Akira enters under conditional provisional sponsorship; orientation-only access and unclassified status remain.
-- [Chapter 062 — The New Student](09_EPISODES/chapter_062_the_new_student.md) — 54 narrative panels. Darius Kade debuts as a competitive foil; no ranking test or rank is assigned.
+- [Chapter 062 — The New Student](09_EPISODES/chapter_062_the_new_student.md) — 54 narrative panels. Hiroki Arisawa debuts as a competitive foil; no ranking test or rank is assigned.
