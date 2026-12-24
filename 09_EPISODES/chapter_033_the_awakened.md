@@ -462,7 +462,7 @@ Keep Akira's posture guarded because of his persistent discomfort. His bag remai
 - **Visual:** Akira glances back toward the candidates.
 - **Dialogue / narration:** Akira: “I was busy calculating how much the floor would cost if I broke it.”
 - **SFX:** —
-- **Image prompt:** Akira giving dry understated response, training floor behind, guarded posture.
+- **Image prompt:** Akira giving dry understated response, training floor behind, restrained posture.
 - **Visual execution:** Humor deflects tension without erasing his concern.
 
 ### PANEL 49
