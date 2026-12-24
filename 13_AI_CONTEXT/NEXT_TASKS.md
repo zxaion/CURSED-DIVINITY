@@ -1211,3 +1211,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop/revise Chapters 065–067 as required by the audit: Shirome in 065, six-discipline teaching in 066, Daichi's logistics/support debut in 067. Do not move beyond their debut windows before scripting them.
 - [ ] Keep Natsuki Kisaragi's debut at Chapter 074 and Counterstep as a learned method; do not grant Akira physical training before explicit written clearance.
 - [ ] Continue separate visual-production work (camera breakdown/image prompts, artwork, lettering, visual QC, publisher approval); script audit completion does not imply production approval.
+
+## Saga II continuation — Chapters 061–066 (2026-12-25)
+- [x] Re-audit Chapters 061–064 and append chapter-specific Phase 20 notes. All four pass; panel counts: 52, 54, 50, 56.
+- [x] Develop Chapter 065 — Lowest Rank (50 sequential panels); Shirome Akio debuts as strategist/intellectual rival. Akira receives only a provisional cohort standing based on completed components; unassessed physical stations are not failures and no formal Eidolon rank/path is assigned.
+- [x] Develop Chapter 066 — The Six Disciplines (50 sequential panels); Haruna Kisaragi teaches the six recognized paths and their boundaries without revealing or naming Akira's anomalous soul-expression.
+- [ ] Develop Chapter 067 — The Training Ground (45–70 panels) with Daichi Moriyama's logistics/survival-support debut. Keep his role distinct from Maren's navigation/observation and do not place Akira in physical training without written medical clearance.
+- [ ] Develop Chapter 068 — Unwanted Attention (45–70 panels), escalating academy social pressure without turning every student into a villain or making Haruto omniscient.
+- [ ] Complete the Phase 20 report for Chapters 061–070 after Chapters 067–070 are scripted and audited. Preserve Natsuki Kisaragi's Chapter 074 debut.
