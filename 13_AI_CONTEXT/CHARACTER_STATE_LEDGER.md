@@ -306,3 +306,15 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Haruto Shimizu:** Records Akira's dictated observation without adding interpretation.
 - **Maren/Hiroki/Daichi:** Their established functions remain unchanged.
 - **Veil / Amaya:** Veil remains absent under creator controls. Amaya's independent thread remains separate and undisclosed.
+
+
+## Saga II state update — through Chapter 074
+- **Akira Kurogane:** Chapter 072's first Stage II NULL TRACE manifestation remains a single involuntary event. Chapter 073 confirms no safe repeat attempt; the cause, repeatability, and recovery interval remain unknown. Fine-motor impairment, Eidolon strain, and weakened ordinary reinforcement remain unresolved. Akira is provisional, unclassified, under administrative review, without written medical clearance, and excluded from physical assessment, sparring, apparatus handling, and active-demonstration observation. Ch011/024 shoulder injury and Ch053 sensory-overload record remain separate.
+- **Natsuki Kisaragi:** Debuts in Ch074 as a 24-year-old independent close-range specialist. Counterstep is learned timing, footwork, commitment-reading, and positioning; it can fail against feints, unfamiliar timing, poor footing, or an opponent who refuses the expected exchange. She is not assigned a faction or family relation to Haruna.
+- **Elowen Calder:** Maintains interim safety restrictions pending formal review; no permanent exclusion or diagnosis is declared.
+- **Haruna Kisaragi:** Keeps NULL TRACE as an unexplained event, not a teachable technique or path classification.
+- **Shirome Akio:** Records supported timing facts and leaves causal interpretation open.
+- **Haruto Shimizu:** Tracks rumor/information flow without mind-reading or certainty about rumor origins.
+- **Lucien Valcrest:** Retains technical superiority and correctly notes that the secondary anchor preserved the overall formula.
+- **Maren Whitlock / Daichi Moriyama / Hiroki Arisawa:** Navigation/observation, logistics/equipment accountability, and status-conscious rivalry remain distinct.
+- **Veil / Amaya:** No change to creator-reserved appearance limits or Amaya's undisclosed location and independent thread.
