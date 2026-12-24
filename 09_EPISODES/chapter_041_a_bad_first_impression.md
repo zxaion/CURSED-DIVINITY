@@ -470,7 +470,7 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. He does not enter the floor or perform physical activity; no medical clearance or supernatural ability is gained.
 - Soren's escort scope and restricted-registry access suspension remain unchanged.
 - Chapter 038's orientation slot remains to be rescheduled.
-- Amaya remains missing/off-page; no new evidence or location information is introduced.
+- Amaya remains missing. The non-identifying review-copy scene shows her refusing to sign without the original; the review is deferred. No location, captor identity, route or document destination is disclosed.
 - The three request processes and Moonveil Pendant custody remain unchanged.
 - Kael's independent thread and the unidentified sealed-case trace remain unresolved.
 
