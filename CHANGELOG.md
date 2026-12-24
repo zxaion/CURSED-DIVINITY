@@ -1437,3 +1437,10 @@
 - Rechecked injury progression, Stage 0 status, NULL SIGHT/NULL TRACE restrictions, evidence boundaries, and chapter handoffs.
 - No Batch 09 cameos were added to the Saga I opening.
 - Next: Chapters 031–040.
+
+## 2026-12-25 — Phase 20: sequential re-audit Chapters 031–040
+- Added individual Phase 20 audit records to Chapters 031–040 and created 13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_031-040.md.
+- Verified panel counts: Ch031 50; Ch032 53; Ch033 50; Ch034 60; Ch035 58; Ch036 54; Ch037 48; Ch038 48; Ch039 52; Ch040 49. All are sequential and within the 45–70 rule.
+- Confirmed six-path teaching, candidate safety, observer-only status, injury/medical restrictions, Soren's access limits, three separate Amaya/record requests, pendant custody, and Kael/Reina thread separation.
+- Chapter 038: corrected one literal escaped newline in the QA checklist; no narrative content changed.
+- No Batch 09 cameos were forced into Chapters 031–040. Next audit batch: Chapters 041–050.
