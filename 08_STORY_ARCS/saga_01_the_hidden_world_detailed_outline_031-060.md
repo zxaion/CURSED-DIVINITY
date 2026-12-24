@@ -579,6 +579,8 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 ## CHAPTER 058 — THE BLACK SERAPHIM
 
+**Production script:** [Chapter 058 — The Black Seraphim](../09_EPISODES/chapter_058_the_black_seraphim.md) — completed development draft, 53 panels.
+
 **Purpose:** Establish the antagonist faction's operational reach through a concrete, limited action.
 
 **Conflict:** The Eclipse Order investigates the irregular file access and discovers that a courier route was compromised. The evidence points toward an operative using a Black Seraphim marker, but the identity is uncertain.
@@ -598,6 +600,8 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 **Cliffhanger:** The operative receives a new assignment involving the ancient record fragment.
 
 ## CHAPTER 059 — THE UNWRITTEN SYMBOL
+
+**Production script:** [Chapter 059 — The Unwritten Symbol](../09_EPISODES/chapter_059_the_unwritten_symbol.md) — completed development draft, 55 panels.
 
 **Purpose:** Introduce an ancient symbol as a research mystery and connect it to Akira's anomaly without explaining either.
 
