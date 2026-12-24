@@ -1287,3 +1287,12 @@
 - Added Chapter 061 — Arcane Academy (52 narrative panels): conditional provisional intake; Oren Halewick's first formal address; orientation-only access.
 - Added Chapter 062 — The New Student (54 narrative panels): Darius Kade introduced as a competitive foil; formal ranking remains Chapter 064.
 - Updated roadmap, character state, current state, next tasks, continuity log and master index.
+
+
+## 2026-12-24 — FILM-S01 redefined as an original companion story
+- Replaced the former “The Broken Moon / The Lost Sister” Saga I plot-retelling concept with FILM-S01 — SEVEN SAGA: BEFORE THE SIREN.
+- Established the project-wide rule that every saga-linked film is a new canon-connected story, not a retelling or compressed adaptation of main-series chapters.
+- Added requirements for a new central conflict, new cast, new locations, distinct character designs, and explicit continuity placement.
+- Set manga-style films to a flexible page budget with an absolute ceiling of 700 pages; FILM-S01 targets 260 pages. The webtoon format remains undecided.
+- Added seven new film-only character profiles and design prompts plus Shiomori City environment prompts. The film cast remains outside the main-series character index.
+- Marked the earlier FILM-S01 package as superseded. No main-series episode scripts or character canon were changed.
