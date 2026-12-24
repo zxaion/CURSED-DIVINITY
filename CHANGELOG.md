@@ -1535,3 +1535,9 @@
 - Updated the episode template so no camera, POV, pose, expression, location, props, lighting, dialogue, SFX, prompt, negative constraint, or continuity detail may remain implicit.
 - Began the sequential rebuild at Chapter 001. Panels 01–10 received expanded, self-contained execution locks. Corrected an earlier prompt ambiguity that incorrectly implied Akira wore his black jacket while asleep; Panels 03–06 now explicitly use plain white sleepwear.
 - Rebuild is in progress; no claim is made that the remaining Chapter 001 panels or later chapters have been completed.
+
+## 2026-12-25 — Chapter 001 visual execution rebuild, Panels 11–20
+- Added full 16-field visual execution locks for narrative Panels 11–20, preserving the existing dialogue and SFX while specifying camera, blocking, identity/outfit, pose, expression, props, lighting, prompts, negative constraints, continuity and QC.
+- Locked the sleepwear-to-daily-outfit transition: Akira remains in a plain white sleep T-shirt through P14 and wears his canonical daily outfit from P15 onward.
+- Locked the kitchen fixture and breakfast table geography across P15–P20. No story beat or narrative panel count was changed.
+- Chapter 001 visual-lock coverage: 20/50 panels.
