@@ -471,3 +471,15 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - [x] Latest Akira outfit and Soren design are preserved.
 - [x] No new faction, rank, path, power, diagnosis, supernatural mechanic or lore is introduced.
 - [ ] Artwork generation, lettering, visual QC and publisher approval remain separate pending gates.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 037 — Observation Discipline  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 48 numbered panels; sequential 01–48; 96 camera/image-prompt fields counted.  
+**Finding:** The common-room chapter provides a social and emotional counterpoint to the preceding evaluation and observation material. Four candidates remain unnamed, and their motivations are differentiated without creating an unplanned supporting-cast dump.  
+**Continuity gate:** Akira remains escorted and non-participatory in physical training; injury and observer status persist. The chapter does not resolve the Amaya search or expose restricted records.  
+**Batch 09 integration:** Do not assign the unnamed peers to Batch 09 identities; planned character debuts remain intact.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
