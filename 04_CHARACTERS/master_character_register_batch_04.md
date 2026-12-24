@@ -27,7 +27,7 @@
 ### 31 — Saki Tachikawa
 - **Debut:** Chapter 209, “Watchers at the Margin”; full negotiation role in Chapter 210.
 - **Role:** Boundary guide and outer-settlement path assessor.
-- **Story function:** Liora is the first local person to explain why the party cannot demand passage merely because it has survived the crossing. She assesses route evidence, traveler conduct, and the settlement's capacity before recommending a safe approach.
+- **Story function:** Saki is the first local person to explain why the party cannot demand passage merely because it has survived the crossing. She assesses route evidence, traveler conduct, and the settlement's capacity before recommending a safe approach.
 - **Personality/voice:** Direct, dry, observant, and practical. Uses short sentences and concrete conditions. Her humor is understated and usually aimed at overconfident travelers.
 - **Motivation:** Keep the boundary settlement from becoming a transit corridor exploited by outsiders. She wants the community to retain the right to refuse passage.
 - **Flaw/arc:** Her caution can become gatekeeping; she initially treats unfamiliar people as risks before treating them as individuals. She learns to distinguish responsible refusal from reflexive exclusion.
@@ -43,7 +43,7 @@
 - **Personality/voice:** Patient, measured, quietly stubborn. Speaks in work metaphors and asks what someone is willing to repair before asking what they want.
 - **Motivation:** Preserve the settlement's boundary network and pass its maintenance knowledge to younger custodians.
 - **Flaw/arc:** Believes that keeping the system functioning is more important than explaining its risks. He must learn that withholding a danger assessment can deprive residents of informed choice.
-- **Relationships:** Coordinates with Liora and other custodians; disagrees with residents who favor closing every outer route. Respects Reina's willingness to do practical work.
+- **Relationships:** Coordinates with Saki and other custodians; disagrees with residents who favor closing every outer route. Respects Reina's willingness to do practical work.
 - **Visual lock:** Male adult, apparent age 56; broad, heavyset but strong build; deep umber skin; square face, broad nose, deep smile lines, close-cropped salt-and-pepper hair, thick grey eyebrows, and dark hazel eyes. Wears a layered slate-blue work coat with a high cross-fastened collar, faded rust-red undershirt, reinforced charcoal trousers, thick-soled boots, and a wide canvas tool sash. Carries a short-handled marker hammer with a pale ceramic grip. No armor, beard, or ceremonial crown.
 - **Palette/anchor:** Slate blue, rust red, charcoal, ceramic ivory. Anchor: pale ceramic hammer grip and broad canvas tool sash.
 - **Character-sheet prompt:** Create a premium Japanese anime character-design reference sheet for Bertram Haldane, a 56-year-old boundary-marker custodian in SEVEN SAGA. He has deep umber skin, a broad strong build, square face, broad nose, deep smile lines, close-cropped salt-and-pepper hair, thick grey eyebrows, and dark hazel eyes. Dress him in a layered slate-blue work coat with a high cross-fastened collar, faded rust-red undershirt, reinforced charcoal trousers, thick-soled boots, and a wide canvas tool sash. His signature tool is a short-handled marker hammer with a pale ceramic grip. Show front, side, back, three-quarter full-body views, face close-up, and expressions: patient, concerned, disapproving, tired humor, determined. Include hammer and sash detail callouts. He should look like a skilled community craftsperson, not a warrior or king. Accurate hands and five fingers per hand. Japanese anime lineart first, then matching full color; neutral background, no text or watermark, no photorealism or 3D.
@@ -144,7 +144,7 @@
 - **Vionne Arkwell:** Black Seraphim field coordinator with a limited archive-retrieval mandate; not Inner Choir.
 - **Chisato Morimoto:** independent route-anchor custodian whose conditions shape the return plan.
 
-These roles are non-interchangeable. Liora assesses passage; Bram maintains markers; Maera controls a separate route component. Ysolde is a living witness, while Nemea verifies archive provenance and Caedran sells copied impressions. Olyss is an operational opponent; Krythos is an individual supernatural threat.
+These roles are non-interchangeable. Saki assesses passage; Bertram maintains markers; Chisato controls a separate route component. Natsumi is a living witness, while Sayaka verifies archive provenance and Tristan sells copied impressions. Vionne is an operational opponent; Krythos is an individual supernatural threat.
 
 ## 5. Generation and visual QC standard
 
