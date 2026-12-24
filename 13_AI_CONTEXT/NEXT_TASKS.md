@@ -1094,3 +1094,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Current Japanese-style names: Haruto Saeki, Nao Shibata, Chihiro Matsuda.
 - [x] Current fantasy-style names: Alden Marlowe, Garrick Holt, Bastian Crowe, Edric Halvern.
 - [ ] Recheck final design-sheet lettering and character name labels before artwork approval.
+
+## Completed batch — Chapters 063–064 (2026-12-25)
+- [x] Chapter 063 — Roommates: 50 sequential narrative panels; Maren Whitlock debuts as Akira's assigned roommate and establishes a practical, cautious peer dynamic.
+- [x] Chapter 064 — The Ranking Test: 56 sequential narrative panels; Elowen Calder debuts as assessment overseer. Akira completes written judgment and observation components only.
+- [x] Physical stations remain **NOT ASSESSED — CLEARANCE REQUIRED**; no medical clearance, diagnosis, or injury aggravation is implied.
+- [x] Ranking packet label discrepancy (north gate / west gate) isolated for fair scoring review; no culprit or sabotage inferred.
+- [ ] Next scripting batch: Chapters 065–066. Chapter 065 resolves Akira's reviewed initial standing (the planned low rank) while keeping unassessed stations distinct from failed stations; Chapter 066 introduces Professor Haruna Kisaragi and the six-discipline curriculum without forcing Akira into a false classification.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
