@@ -1518,3 +1518,10 @@ Last updated: 2026-12-25
 - Developed Chapter 066 — The Six Disciplines (50 panels). Professor Haruna Kisaragi debuts and teaches the six recognized paths (Aura, Arcana, Soul, Curse, Divine, Abyssal), preserving distinctions among path, technique, Personal Authority, Domain Manifestation, hybrids, and Origins.
 - Akira remains physically uncleared, with the older shoulder injury separate from Chapter 053 sensory overload. No training, NULL SIGHT repeat, NULL TRACE, SOLARIUS, or new path assignment.
 - Next: develop Chapter 067 — The Training Ground with Daichi Moriyama's logistics/survival-support debut, then Chapter 068. Maren's navigation role and Akira's medical restriction must remain distinct and intact.
+
+## 2026-12-25 — Saga II Chapters 067–068
+- Added Chapter 067 — The Training Ground (50 sequential panels): Daichi Moriyama debuts through logistics, supply readiness, equipment accountability and contingency planning. An unresolved repair-kit return causes one optional station to be removed; safety and water supply are preserved. Daichi does not replace Maren's navigation/observation role.
+- Added Chapter 068 — Unwanted Attention (50 sequential panels): academy social pressure grows around Akira's low provisional cohort standing and blank classification. Haruto distinguishes rumor flow from verified facts; Shirome challenges an inaccurate group roster and leads an evidence exercise; Hiroki remains a practical ranking rival.
+- Akira remains medically uncleared and restricted to observer/written roles. No physical training, sparring, diagnosis, or power progression.
+- Chapters 067–068 have not yet received the completed Phase 20 061–070 audit report; audit the full ten-chapter range after Chapters 069–070 are scripted.
+- Next development: Chapter 069 — The Duel Invitation and Chapter 070 — A Prodigy's Pride. Preserve Akira's physical restriction and Lucien's distinct Arcana-prodigy role; do not stage an actual duel involving Akira before written clearance.
