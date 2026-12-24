@@ -1037,3 +1037,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] After Chapter 060, perform Saga I continuity, character, mystery and subplot closure audit; resolve or explicitly carry forward each thread.
 - [ ] Create separate Saga I film adaptation package FILM-S01 in 12_ADAPTATIONS only after the audit. Do not merge adaptation-only material into the 700-chapter canon.
 - [ ] Keep artwork, lettering, visual QC and publisher approval as separate pending gates for Chapters 058–059.
+
+
+## 2026-12-24 — Saga I closeout
+- [x] Chapter 060 — Invitation to the Academy: 58 narrative panels; provisional intake invitation accepted with supervision and unresolved assessment.
+- [x] Saga I main-script block 001–060 completed at development-draft stage.
+- [ ] Complete full Saga I audit: chapter/panel integrity, character progression, evidence and knowledge boundaries, unresolved mysteries, subplot closure/carry-forward, pacing and transition to Saga II.
+- [ ] Record all unresolved threads as intentional carry-forwards or targeted revision items; do not force resolutions.
+- [ ] After audit, create FILM-S01 adaptation package in its own folder under 12_ADAPTATIONS. Keep film structure and adaptation-only scenes separate from the 700-chapter main canon.
+- [ ] Artwork, lettering, visual QC and publisher approval remain pending for all Saga I scripts; script completion is not publication approval.
