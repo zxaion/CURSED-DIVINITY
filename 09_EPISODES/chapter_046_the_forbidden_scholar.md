@@ -359,7 +359,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 Continue from the unresolved district report into a controlled laboratory observation session. The contained residue sample reacts to a monitoring-field change. Akira remains behind the visitor boundary and notices a discrepancy between independent warning indicators, reporting it rather than intervening. Seraphine and the staff verify and isolate the affected station under established safeguards. The event must not reveal the district source or establish a link to the Chapter 045 fragment.
 
 ## QA checklist
-- [ ] 48 narrative panels, sequential 01–48.
+- [ ] 45 narrative panels, sequential 01–45.
 - [ ] Seraphine matches her canonical visual anchors.
 - [ ] Akira remains observer-only, Stage 0, unclassified, no power/path/clearance.
 - [ ] No sample or restricted-record access by Akira or Miko.
