@@ -1284,3 +1284,12 @@ Last updated: 2026-12-23
 - [x] Saga I title and block naming harmonized; differentiated scene-engine guidance added for Chapters 031–047.
 - [x] Episode/visual-execution/production-blueprint authority defined in `09_EPISODES/README_PRODUCTION_AUTHORITY.md`.
 - [ ] Chapter 052–053 remain not started; use the revised Chapter 051 handoff and continuity ledgers before scripting.
+
+
+## 2026-12-24 — Saga I Chapters 052–053 development
+- [x] Chapter 052 — Broken Formation: 54-panel English-master production script created. The corridor distortion continues directly from Chapter 051; coordinated recovery preserves team roles, command authority, and all operational consequences.
+- [x] Chapter 053 — NULL SIGHT: 56-panel English-master production script created. First bounded manifestation identifies one trigger-anchor-effect relation as information only; no cancellation, combat capability, or repeatable use.
+- [x] Saga I detailed outline updated to the 45–70 narrative-panel standard and synchronized with the new scripts.
+- [x] Character-state ledger and evidence separation register extended through Chapter 053.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+- **Next story batch:** Chapters 054–055. Chapter 054 must not reuse NULL SIGHT; Chapter 055 resolves only the local field encounter through coordinated, bounded action. Keep the relay's deeper source unknown.
