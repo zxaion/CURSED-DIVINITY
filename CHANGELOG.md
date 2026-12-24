@@ -1361,3 +1361,5 @@
 - [x] Chapter 050 contains only the repeated return-point observation; Chapter 052 owns the mark → buried signal → corridor-distortion sequence.
 - [x] Roadmap rows 031–050 now match the current authoritative scripts and the 45–70 panel rule.
 - [ ] Artwork generation, lettering, anatomy/continuity visual QC and publisher approval remain separate production gates.
+
+- Final outfit sweep removed the last superseded Akira casual-jacket prompt in Chapter 015 and corrected Chapter 001's negative outfit lock; no obsolete costume references remain in active Chapter 001–050 Image prompt fields.
