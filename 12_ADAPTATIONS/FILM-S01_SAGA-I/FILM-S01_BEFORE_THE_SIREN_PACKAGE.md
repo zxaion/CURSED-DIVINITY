@@ -377,6 +377,8 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 
 ## 14. Review gates
 
+**Uploaded character-sheet assets:** Seven PNGs are now present in `12_ADAPTATIONS/Adaptation sheet char/`. They are production references only; do not treat upload as final visual approval. See that folder's README for the exact asset list. Main-series Batch 09 sheets under the root `New character/` folder are separate and do not belong to this film.
+
 - [ ] **PARTIAL — Phase 18 PASS WITH CARRY-FORWARD CONTROLS.** The historical Chapter 010, 050–051, and Akira-outfit blockers identified in the 24 Dec audit have since received targeted revisions/owner-approved outfit control; the post-repair Saga I re-audit and visual-production gates are still required before treating the saga handoff as fully closed. Page production may begin only on sequences that do not depend on unresolved Saga I carry-forward controls.
 - [x] Film concept changed from saga retelling to original companion narrative.
 - [x] New city, locations, conflict, and principal cast established.
@@ -384,7 +386,8 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 - [ ] Three-act page curve is a provisional planning allocation; publisher pacing reference and bibliographic details are not yet verified. The 2.6 pages/minute ratio is an assumption only.
 - [x] Target page budget set at 260; maximum 700.
 - [x] Manga panel arrangement made flexible; webtoon format left undecided.
-- [ ] Character design sheets generated and reviewed.
+- [x] Initial seven FILM-S01 character sheet PNGs uploaded to `12_ADAPTATIONS/Adaptation sheet char/`.
+- [ ] Character design sheets checked against the revised identity locks; visual QC and publisher approval remain pending.
 - [ ] Environment design sheets completed.
 - [ ] Full manga page script completed.
 - [ ] Continuity review completed against all relevant main-series canon.
