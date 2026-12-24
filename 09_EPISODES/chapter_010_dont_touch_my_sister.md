@@ -576,3 +576,15 @@ The chapter ends privately with Amaya's hand trembling and a faint crescent-shap
 - [ ] Publisher approval.
 
 **Release gate:** DRAFT — not approved for artwork production or publication. Artwork has not been generated or QC-approved.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 010 — Don't Touch My Sister  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Akira's protective choice and Amaya's bounded Lunar Echo expression are maintained; no full awakening, named technique, or faction identification is introduced.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
