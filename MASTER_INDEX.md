@@ -469,3 +469,9 @@
 - `09_EPISODES/chapter_067_the_training_ground.md` — 50 panels; Daichi Moriyama debuts through logistics/survival support.
 - `09_EPISODES/chapter_068_unwanted_attention.md` — 50 panels; academy social pressure, rumor boundaries and evidence-based group exercise.
 - Next: Chapter 069 — The Duel Invitation; Chapter 070 — A Prodigy's Pride. Akira's physical restriction remains active.
+
+## Phase 20 — Saga II Chapters 061–070
+- Audit report: `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_061-070.md` — PASS WITH CARRY-FORWARD CONTROLS.
+- Chapters 061–070 are all sequential and within 45–70 panels; counts: 52, 54, 50, 56, 50, 50, 50, 50, 50, 50.
+- Batch 09 debuts integrated: Haruto Shimizu 062, Shirome Akio 065, Daichi Moriyama 067. Natsuki Kisaragi remains planned for 074.
+- Next Phase 20 range: Chapters 071–080, beginning with 071–072.
