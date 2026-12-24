@@ -160,7 +160,7 @@ Amaya uses a brief silver seal to block a corridor. It buys them time but visibl
 - **Visual:** Akira starts to ask a question, then sees her expression and nods.
 - **Dialogue:** Akira: “Okay.”
 - **SFX:** —
-- **Image prompt:** Close-up Akira accepting instructions, guarded posture from injury, deep-black eyes, restrained expression.
+- **Image prompt:** Close-up Akira accepting instructions, restrained posture, deep-black eyes, restrained expression.
 - **Visual execution detail:**
   - **Camera / composition:** Close-up Akira, slight low angle; capture the moment he stops himself from asking more and nods.
   - **Blocking / continuity / acting:** His deep-black eyes remain natural, no glow or special pupil. Guarded side posture is subtle; expression shifts from confusion to compliance.
