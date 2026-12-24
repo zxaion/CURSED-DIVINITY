@@ -1434,3 +1434,30 @@ Last updated: 2026-12-23
 - [x] Ch060 verified as a provisional academy invitation, not full admission, rank, combat readiness, or NULL SIGHT mastery. Amaya's investigation remains active and separate.
 - [x] No Veil appearance or inference is introduced in Chapters 051–060.
 - [ ] Artwork, lettering, visual continuity QC and publisher approval remain separate pending production gates.
+
+
+## 2026-12-25 — Phase 19 Batch 09 main-cast integration
+- [x] Integrated ten creator-approved Batch 09 identities into the numbered main-series roster: 72 numbered identities plus Veil = 73 total.
+- [x] Preserved all existing Batch 01–07 characters, faction personnel and historical identities; Batch 08 remains a visual-design approval set for existing identities.
+- [x] Reconciled the uploaded Shirome Akio sheet with the former Rika Saionji academy-strategist slot; no eleventh character added. This editorial decision is creator-editable.
+- [x] Assigned planned debut placements: Haruto Shimizu Ch062; Shirome Akio Ch065; Daichi Moriyama Ch067; Natsuki Kisaragi Ch074; Aoi Akane Ch104; Shiori Amane Ch107; Kaito Fujimori Ch112; Mio Tachibana Ch125; Reina Kurose Ch229; Renji Takamura Ch321.
+- [x] Revised Chapter 062 to include Haruto Shimizu while preserving Hiroki Arisawa as the ranking/status rival; panel count remains 54.
+- [x] Updated Saga II/III, Saga IV and Saga V roadmap placements; created the cross-saga Batch 09 integration architecture.
+- [x] Indexed ten main-series character PNGs separately from seven FILM-S01 character PNGs.
+- [ ] Re-audit Chapters 001–060 from the beginning for any necessary setup/payoff adjustments; do not force new cameos into Saga I or remove old characters.
+- [ ] Script Chapters 065–067 with Shirome and Daichi, and revise Chapter 074 to introduce Natsuki before scripting beyond that point.
+- [ ] Build Aoi/Shiori/Kaito/Mio into the relevant Saga III scripts; build Reina Kurose into Ch229 and Renji Takamura into Ch321 when those ranges enter active scripting.
+- [ ] Complete a full 001–700 cast-function and relationship audit before marking Phase 19 fully closed.
+- [ ] Uploaded sheets remain subject to visual QC and publisher approval; no final art approval implied.
+
+
+## Phase 19 — Batch 09 main-cast integration (2026-12-25)
+- [x] Roster expanded from 63 to 73 identities (72 numbered characters plus Veil), retaining every prior character.
+- [x] Active identity Shirome Akio reconciled with the uploaded image for the former Rika Saionji strategist slot; same character slot, not an additional eleventh character; creator-editable.
+- [x] Planned debut map recorded: Haruto 062 (script integrated), Shirome 065, Daichi 067, Natsuki 074, Aoi 104, Shiori 107, Kaito 112, Mio 125, Reina Kurose 229, Renji 321.
+- [x] 001–200, Saga IV and Saga V roadmaps updated; 700-chapter and saga ranges unchanged.
+- [x] Separate indexes created for ten main-series PNGs and seven FILM-S01 PNGs.
+- [ ] Full script re-audit from Chapter 001; do not insert unnecessary Saga I cameos.
+- [ ] Script the remaining Batch 09 debuts in order before advancing beyond their planned windows.
+- [ ] Full 001–700 cast-function, relationship, faction and ability-boundary audit remains open.
+- [ ] Visual QC and publisher approval for both uploaded image groups remain pending.
