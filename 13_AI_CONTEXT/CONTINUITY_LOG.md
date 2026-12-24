@@ -1578,3 +1578,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains provisional, unclassified, physically restricted, and without written medical clearance. Fine-motor impairment, Eidolon strain, and weakened reinforcement from Ch072 remain unresolved. No NULL TRACE repeat, NULL SIGHT, apparatus handling, active demonstration, or power activation.
 - Daichi's equipment-accountability function, Shirome's bounded strategic function, Haruto's social-information role, Maren's navigation/observation niche, Hiroki's status rivalry, and Reina Ashford's martial/ethical rival function remain distinct.
 - Next: develop Chapters 079–080, then complete Phase 20 re-audit of Chapters 071–080.
+
+
+## 2026-12-25 — Saga II Chapters 079–080
+- Chapter 079 — The Unseen Technique: 50 sequential panels. Akira develops a provisional written planning framework separating observable action, objective deadline, fallback cost, and choice/consequence. It is not a combat technique, supernatural ability, or tested method.
+- Chapter 080 — The Intruder: 50 sequential panels. An unidentified infiltrator breaches the academy records annex with a forged service credential and copied key. Akira reports a verifiable schedule discrepancy from a permitted public area; security handles the response. A recovered token is consistent with the Black Seraphim faction marker only. The operative, cell, command, catalog-card contents, and target remain unknown.
+- The Chapter 077 gauntlet storage failure remains separate from the Chapter 080 intrusion. No evidence establishes sabotage or a shared perpetrator. No Kurogane-family record or Amaya location is confirmed.
+- Akira's restrictions and unresolved Chapter 072 costs remain active. No NULL TRACE repeat, NULL SIGHT, power activation, physical participation, apparatus handling, or active-demo observation.
+- All scripts 071–080 are now present. Next: Phase 20 individual re-audit of all ten scripts and a batch report.
