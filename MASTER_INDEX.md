@@ -347,7 +347,9 @@
 
 ## Saga I closeout and adaptation
 - [Phase 18 — Saga I Final Audit](13_AI_CONTEXT/PHASE_18_SAGA_I_FINAL_AUDIT.md) — PASS WITH CARRY-FORWARD CONTROLS; Saga I Chapters 001–060 complete at script-development stage.
-- [FILM-S01 — The Broken Moon](12_ADAPTATIONS/FILM-S01_SAGA-I/FILM-S01_THE_BROKEN_MOON_PACKAGE.md) — initial animated feature adaptation package, DRAFT, separate from main canon.
+- [FILM-S01 — SEVEN SAGA: BEFORE THE SIREN](12_ADAPTATIONS/FILM-S01_SAGA-I/FILM-S01_BEFORE_THE_SIREN_PACKAGE.md) — original companion story associated with Saga I; DRAFT; 260-page manga target, 700-page ceiling.
+- [FILM-S01 Character and Environment Design Sheets](12_ADAPTATIONS/FILM-S01_SAGA-I/DESIGN_SHEETS/FILM-S01_CHARACTER_AND_ENVIRONMENT_SHEETS.md) — seven film-only character designs and new Shiomori City environment prompts.
+- Previous FILM-S01 retelling concept is superseded; see its file for the historical pointer.
 - [Chapter 060 — Invitation to the Academy](09_EPISODES/chapter_060_invitation_to_the_academy.md) — 58 panels; closes Saga I with provisional academy assessment pending.
 
 - [Updated Chapters 054–060 roadmap alignment](08_STORY_ARCS/chapter_roadmap_001-200.md) — stale beats corrected to match the completed scripts; no premature NULL GENESIS explanation.
