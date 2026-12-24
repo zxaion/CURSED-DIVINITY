@@ -1257,3 +1257,9 @@
 - Added Chapter 056 — Something Is Wrong (52 panels): medical review and anomaly-record comparison with explicit consent and uncertainty boundaries.
 - Added Chapter 057 — The Hidden Report (54 panels): restricted index cross-reference, unresolved missing archive sleeve and access-order discrepancy.
 - Updated Saga I outline, character-state ledger, evidence separation register, injury continuity ledger, current state, next tasks, continuity log and master index.
+
+
+## 2026-12-24 — Chapters 058–059
+- Added Chapter 058 — The Black Seraphim (53 panels): traceable courier testimony and faction marker association without identifying the operative.
+- Added Chapter 059 — The Unwritten Symbol (55 panels): competing, unconfirmed readings of an ancient fragment; source image preserved.
+- Updated Saga I outline, character state, evidence separation, current state, next tasks, continuity log and master index.
