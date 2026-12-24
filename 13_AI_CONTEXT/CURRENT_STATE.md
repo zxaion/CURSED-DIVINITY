@@ -1566,3 +1566,11 @@ Last updated: 2026-12-25
 - Akira remains provisional, unclassified, without written medical clearance, and excluded from physical assessment, training, sparring, combat, apparatus handling, and active-demonstration observation. Fine-motor impairment, Eidolon strain, and weakened reinforcement from Ch072 remain unresolved; no exact recovery interval or diagnosis is asserted.
 - The Chapter 077 equipment damage does not authorize a replacement fitting or training. No NULL TRACE repeat, NULL SIGHT, power activation, Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Phase 20 re-audit of Chapters 071–080 remains pending until Chapters 079–080 are scripted.
+
+
+## Saga II continuation — through Chapter 080 (2026-12-25)
+- **Chapter 079 — The Unseen Technique:** Akira develops a provisional written planning framework separating observable action, objective deadline, fallback cost, and choice/consequence. It remains an untested analytical aid, not a physical or supernatural technique.
+- **Chapter 080 — The Intruder:** An unidentified infiltrator breaches the academy records annex using a forged service credential and copied key. Akira reports a verifiable schedule discrepancy from a permitted public area; academy security handles the response. A recovered token is consistent with the Black Seraphim faction marker but does not identify the operative, cell, or command. One catalog index card is photographed; its contents and significance remain unresolved.
+- The Chapter 077 gauntlet damage remains a separate storage failure; no evidence connects it to the intrusion. No Amaya location or Kurogane-family target is confirmed.
+- Akira remains provisional, unclassified, without written medical clearance, and excluded from physical assessment, training, sparring, combat, apparatus handling, and active-demonstration observation. Fine-motor impairment, Eidolon strain, and weakened reinforcement from Ch072 remain unresolved.
+- Chapters 071–080 are now scripted. Phase 20 sequential re-audit is the next required task; do not claim completion until every chapter has been checked and annotated.
