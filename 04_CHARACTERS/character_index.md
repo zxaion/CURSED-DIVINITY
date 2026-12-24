@@ -2,9 +2,9 @@
 
 **Authority:** This is the deduplicated directory of named characters for the 700-chapter main series. The seven batch registers are authoritative for individual character details, debut windows, visual locks, and prompts. Faction dossiers are authoritative for faction offices and membership.
 
-**Current naming authority:** All 79 approved character-sheet identities use the current names shown here and in their authoritative batch/faction source. See [Main-Series Character Name Revision Register](NAME_REVISION_REGISTER.md) for the controlled former-name cross-reference. Former names are not active aliases.
+**Current naming authority:** The 62 established Batch 01–07 identities retain their current names in their authoritative sources. Batch 09 adds ten integrated main-series identities, bringing the numbered cast to 72 plus Veil. See [Main-Series Character Name Revision Register](NAME_REVISION_REGISTER.md) for controlled former-name cross-references. Former names are not active aliases.
 
-## Main-series roster — 63 characters (62 batch-registered identities + Veil, the tritagonist)
+## Main-series roster — 73 characters (72 batch-registered identities + Veil, the tritagonist)
 
 ### Batch 01 — Foundation cast (14)
 1. Akira Kurogane
@@ -124,7 +124,7 @@ Source: [Shadow Guild — Canon Faction Profile](../06_FACTIONS/shadow_guild.md)
 
 ## Supplementary character-sheet batch — Batch 08 (17 approved written designs)
 
-These 17 identities already existed in the faction and historical sources above. The creator has now approved their written visual designs and dedicated character-sheet prompts in [Master Character Register — Batch 08](master_character_register_batch_08.md). This supplementary batch does not renumber or expand the 62-character main-series roster.
+These 17 identities already existed in the faction and historical sources above. The creator has now approved their written visual designs and dedicated character-sheet prompts in [Master Character Register — Batch 08](master_character_register_batch_08.md). This supplementary batch does not renumber or expand the 62-character main-series roster. These identities remain separately counted in the faction/historical categories below.
 
 - Black Seraphim Inner Choir (6): Rhaldor Cairn, Iseult Draven, Merek Durn, Meridia Vask, Edmund Kalt, Orithan Wex.
 - Shadow Guild additional personnel (8): Noriko Ueda, Masato Sugiyama, Megumi Kondo, Ayaka Narita, Emmerich Vaust, Armand Solberg, Yuzuki Shinohara, Roland Grimsby.
@@ -132,32 +132,32 @@ These 17 identities already existed in the faction and historical sources above.
 
 **Production status:** Written visual designs and prompts are creator-approved. Finished character-sheet artwork, visual QC, and publisher approval are not marked complete by this approval.
 
-## Supplementary new cast — Batch 09 (10 creator-approved characters)
+## Batch 09 — Integrated new main-series cast (10)
 
-The creator approved all ten new character concepts, assigned roles, and written visual designs in [Master Character Register — Batch 09](master_character_register_batch_09.md). This is a supplementary cast approval; it does not yet change the 63-character numbered main-series roster or establish saga placement/debut chapters.
+The creator-approved Batch 09 concepts and uploaded visual sheets are now integrated into the 700-chapter main narrative. They expand the numbered main-series roster from 63 to **73** (72 numbered characters plus Veil). Their saga placements and debut windows are defined in [Batch 09 Main Cast Integration Architecture](../08_STORY_ARCS/batch_09_main_cast_integration_001-700.md).
 
-### Women (6)
-- **Aoi Akane** — Heroine; independent investigator; evidence and testimony analyst. (The former proposal name Aoi Kanzaki is superseded.)
-- **Shiori Amane** — Love-interest candidate; dimensional cartographer; independent route researcher.
-- **Rika Saionji** — Female foil to the protagonist; intellectual rival; academy strategist.
-- **Reina Kurose** — Independent villain; contract manipulator; social and psychological antagonist. Distinct from Reina Ashford.
-- **Natsuki Kisaragi** — Action heroine; independent fighter; close-range tactical specialist. Distinct from Haruna Kisaragi.
-- **Mio Tachibana** — Wildcard; antihero; perception specialist and unreliable ally.
+### Numbered roster additions
+64. **Aoi Akane** — independent investigator; evidence and testimony analyst. Her observation improves questions and evidence quality but does not identify culprits automatically.
+65. **Shiori Amane** — dimensional cartographer; independent route researcher; possible relationship path, with no romance outcome locked.
+66. **Shirome Akio** — academy strategist and intellectual rival. The uploaded sheet `New character/Shirome akio.png` is treated as the active visual/name update for the former Rika Saionji design slot; the strategic rival function is retained, while the older working name is superseded. This reconciliation is based on the later uploaded sheet and remains editable by the creator.
+67. **Reina Kurose** — independent contract manipulator and social/psychological antagonist; distinct from Reina Ashford and not assigned to a faction.
+68. **Natsuki Kisaragi** — independent close-range fighter; Counterstep is a learned technique, not a supernatural guarantee; distinct from Haruna Kisaragi.
+69. **Mio Tachibana** — wildcard antihero and perception specialist; Borrowed Perspective affects visual perception, not memory or free will.
+70. **Haruto Shimizu** — academy peer and social strategist; reads observable group behavior, not thoughts. Distinct from Hiroki's ranking rivalry.
+71. **Renji Takamura** — independent order-first ideological antagonist; no faction or allegiance to Astaroth is presumed.
+72. **Daichi Moriyama** — logistical problem-solver, survival specialist, and measured comic relief; distinct from Maren's navigation/observation function.
+73. **Kaito Fujimori** — information specialist and infiltration operative; his access and knowledge are limited, partial, and transactional, not omniscient.
 
-### Men (4)
-- **Haruto Shimizu** — Male foil and peer rival; social strategist; academy student.
-- **Renji Takamura** — Independent villain; ideological rival; order-first antagonist.
-- **Daichi Moriyama** — Supporting hero; logistical problem-solver; survival specialist; measured comic relief.
-- **Kaito Fujimori** — Mystery character; antihero; information specialist and infiltration operative.
+**Visual asset mapping:** The ten uploaded main-story sheets are under [New character](../New%20character/). They remain separate from the seven FILM-S01 adaptation sheets. The visual sheet is authoritative for visual identity; this index/register is authoritative for role and continuity boundaries.
 
-**Production status:** Character identities, roles, and written visual designs are creator-approved. Character-sheet artwork, visual QC, publisher approval, story placement, and debut windows remain separate/pending.
+**Promotion decision:** These ten are now main-series characters, not a separate supplementary cast. No Batch 01–07 character is removed, merged, downgraded, or replaced. The 17 Batch 08 approvals remain existing faction/historical identities and are not double-counted.
 
 ## Naming and canon rules
 
-1. The 62 numbered entries are the main-series character roster. Do not create a second entry for a public alias, field designation, title, disguise, or production label when the source identifies the same person.
+1. The 72 numbered entries across Batch 01–07 and Batch 09 are the main-series character roster; Veil is the separately numbered tritagonist within the 73-character total. Do not create a second entry for a public alias, field designation, title, disguise, or production label when the source identifies the same person.
 2. Mystery labels remain valid reader-facing labels where the reveal is intentionally withheld. They are not separate characters from the official internal identities listed in Batch 01.
 3. Similar names do not imply shared identity, family, or affiliation. In particular: Haruna Kisaragi ≠ Ritsuko Amano; Yuto Takamine ≠ Yoshinori Aoyama; Claudine Bellamy ≠ Megumi Kondo; Catriona Everleigh ≠ Ayaka Narita.
-4. The seven batch registers govern character details. Faction dossiers govern additional faction personnel. This index is a directory, not a replacement for those sources.
+4. Batch 01–07 and Batch 09 registers govern character details. Faction dossiers govern additional faction personnel. This index is a directory, not a replacement for those sources.
 5. Movie-only, adaptation-only, promotional, and unapproved development names are excluded from this main-series register unless explicitly promoted by the creator.
 6. Approval of a character identity does not imply that generated artwork, visual QC, or publisher approval is complete.
 
@@ -169,6 +169,8 @@ The creator approved all ten new character concepts, assigned roles, and written
 - [Batch 05](master_character_register_batch_05.md)
 - [Batch 06](master_character_register_batch_06.md)
 - [Batch 07](master_character_register_batch_07.md)
+- [Batch 09](master_character_register_batch_09.md)
+- [Batch 09 integration architecture](../08_STORY_ARCS/batch_09_main_cast_integration_001-700.md)
 - [Supporting-cast file status](supporting_cast.md)
 
 Miko's first on-page appearance is Chapter 044. Its exact species and age remain unknown; its official spirit design and partial-knowledge limits are preserved.
@@ -179,4 +181,4 @@ Miko's first on-page appearance is Chapter 044. Its exact species and age remain
 - **Veil** — official male tritagonist; rare appearances; identity and all further personal details are creator-reserved. His final-conflict payoff is one devastating punch that weakens Astaroth. He is not assigned to Batch 01–07 and is not a duplicate identity for any existing watcher, witness, or envoy. See [Veil — Secret Tritagonist Dossier](veil.md).
 
 
-**Roster counting clarification:** The 63 main-series count consists of the 62 numbered Batch 01–07 characters plus Veil. The 17 Batch 08 entries are supplementary visual-design approvals for already existing faction/historical identities and do not expand the 63-character main-series count.
+**Roster counting clarification:** The 73 main-series count consists of the 62 numbered Batch 01–07 characters, ten integrated Batch 09 characters, and Veil. The 17 Batch 08 entries are supplementary visual-design approvals for already existing faction/historical identities and do not expand the 73-character main-series count.
