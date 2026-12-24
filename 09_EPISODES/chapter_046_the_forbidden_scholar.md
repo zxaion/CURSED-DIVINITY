@@ -4,7 +4,7 @@
 **Saga:** I — The Hidden World  
 **Production language:** English master  
 **Status:** DRAFT — script development complete; publisher review pending  
-**Narrative panels:** 48 (Panels 01–48, sequential)  
+**Narrative panels:** 45 (Panels 01–45, sequential)  
 **Primary location:** Eclipse Order curse-research observation suite  
 **POV:** Akira Kurogane
 
@@ -93,283 +93,261 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 09
 **Camera:** Medium-wide, diagram display.
 **Visual:** Seraphine displays three separate abstract diagrams: a trace pattern, a bounded entity silhouette, and a site map with scattered contamination marks.
-**Dialogue:** Seraphine: “Three terms. Three different claims.”
+**Dialogue:** Seraphine: “A signature is a trace pattern. An entity is an acting subject. Contamination describes a place affected by residue. Related evidence, different claims.”
 **SFX:** CLICK.
-**Image prompt:** Three clear non-text-heavy research diagrams, consistent interface.
+**Image prompt:** One integrated three-column research diagram: left, trace pattern; center, bounded entity silhouette; right, contaminated site map. Keep labels minimal and all three categories visually separate.
 
 ### Panel 10
-**Camera:** Insert, first diagram.
-**Visual:** A thin pattern appears on a neutral field, with no creature or location attached.
-**Dialogue:** Seraphine: “A curse signature is a pattern in the evidence. It is not the thing itself.”
-**SFX:** —
-**Image prompt:** Abstract trace diagram, precise scientific presentation.
-
-### Panel 11
-**Camera:** Insert, second diagram.
-**Visual:** A simple bounded silhouette is shown separately from the trace pattern.
-**Dialogue:** Seraphine: “A cursed entity is an acting subject. It may leave a signature, but the two are not interchangeable.”
-**SFX:** —
-**Image prompt:** Neutral schematic silhouette, not a monster portrait.
-
-### Panel 12
-**Camera:** Insert, third diagram.
-**Visual:** A site map shows several contaminated zones without a central figure.
-**Dialogue:** Seraphine: “A contaminated environment is a place affected by residue or conditions. It does not tell us who caused them.”
-**SFX:** —
-**Image prompt:** Abstract site map with separated marked zones.
-
-### Panel 13
 **Camera:** Close-up Akira.
 **Visual:** Akira looks from one diagram to the next, following the distinction.
 **Dialogue:** Akira: “So a matching signature doesn't prove the same entity.”
 **SFX:** —
 **Image prompt:** Akira analytical close-up, three diagrams reflected faintly.
 
-### Panel 14
+### Panel 11
 **Camera:** Medium Seraphine.
 **Visual:** A small approving nod, quickly restrained.
 **Dialogue:** Seraphine: “Correct. Similarity is a comparison, not an identity.”
 **SFX:** —
 **Image prompt:** Seraphine precise, understated expression.
 
-### Panel 15
+### Panel 12
 **Camera:** Over-shoulder Akira to chamber.
 **Visual:** Akira notices the sample label has a collection category but no confirmed source field.
 **Dialogue:** Akira: “Then why is the source field blank?”
 **SFX:** —
 **Image prompt:** Unreadable record except a clearly empty source field, Akira foreground.
 
-### Panel 16
+### Panel 13
 **Camera:** Insert record.
 **Visual:** Seraphine points to the blank field without touching the glass.
 **Dialogue:** Seraphine: “Because the collection team could not verify it. A blank field is not an invitation to invent an answer.”
 **SFX:** TAP.
 **Image prompt:** Close-up blank source field and gloved pointing hand.
 
-### Panel 17
+### Panel 14
 **Camera:** Medium Soren.
 **Visual:** Soren watches Akira's reaction, maintaining the escort position.
 **Dialogue:** Soren: “That rule applies outside this room too.”
 **SFX:** —
 **Image prompt:** Soren steady, arms relaxed, visitor line visible.
 
-### Panel 18
+### Panel 15
 **Camera:** Close-up Miko at the edge of frame.
 **Visual:** Miko floats near the visitor-side rail, paper charms rotating slowly as it squints at one term on the public-facing diagram.
 **Dialogue:** Miko: “I know that old word.”
 **SFX:** FLIT.
 **Image prompt:** Miko canonical persimmon/cream/indigo spirit, paper-charm ring, curious eyes.
 
-### Panel 19
+### Panel 16
 **Camera:** Medium Miko and Seraphine.
 **Visual:** Seraphine turns the display slightly so Miko can see only the public diagram.
 **Dialogue:** Seraphine: “Which part?” Miko: “The first sound. Maybe the second. The rest is fog.”
 **SFX:** —
 **Image prompt:** Miko uncertain, Seraphine attentive, no restricted document exposure.
 
-### Panel 20
+### Panel 17
 **Camera:** Close-up Miko.
 **Visual:** Miko's confident pose deflates; one charm hangs crooked.
 **Dialogue:** Miko: “I am not going to guess the missing bit.”
 **SFX:** TINK.
 **Image prompt:** Small comedic but sincere Miko expression, single crooked paper charm.
 
-### Panel 21
+### Panel 18
 **Camera:** Reaction Akira.
 **Visual:** Akira gives Miko a brief approving glance.
 **Dialogue:** Akira: “A rare moment of restraint.”
 **SFX:** —
 **Image prompt:** Akira dry half-expression, Miko in soft background.
 
-### Panel 22
+### Panel 19
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine closes the diagram view and returns to the sample record.
 **Dialogue:** Seraphine: “Restraint is useful when the evidence is incomplete.”
 **SFX:** CLICK.
 **Image prompt:** Seraphine shifting from teaching to practical review.
 
-### Panel 23
+### Panel 20
 **Camera:** Close-up Akira.
 **Visual:** Akira's expression turns serious.
 **Dialogue:** Akira: “What if the contamination is on a person? How do you decide whether they can be treated safely?”
 **SFX:** —
 **Image prompt:** Serious Akira close-up, no injury emphasis.
 
-### Panel 24
+### Panel 21
 **Camera:** Medium Seraphine, eye-level.
 **Visual:** Seraphine does not answer immediately; her gaze moves to the sealed chamber.
 **Dialogue:** Seraphine: “First, we stop calling the person a sample.”
 **SFX:** —
 **Image prompt:** Seraphine morally firm, pale-gold eyes in focus.
 
-### Panel 25
+### Panel 22
 **Camera:** Two-shot, glass dividing frame.
 **Visual:** Akira listens; Seraphine stands on the staff side, the barrier remains visually dominant.
 **Dialogue:** Seraphine: “A person is not evidence inventory. Their safety, consent, and account matter.”
 **SFX:** —
 **Image prompt:** Two-shot with strong boundary composition and quiet emotional weight.
 
-### Panel 26
+### Panel 23
 **Camera:** Insert, three-step safety board.
 **Visual:** A staff-facing board shows broad stages only: isolate exposure, assess independently, obtain informed consent where possible.
 **Dialogue:** Seraphine: “Contain the risk. Assess what is actually present. Explain the uncertainty before asking for consent.”
 **SFX:** —
 **Image prompt:** High-level ethics checklist, no operational curse procedure.
 
-### Panel 27
+### Panel 24
 **Camera:** Close-up Akira.
 **Visual:** Akira looks at the phrase “where possible” on the public-facing board.
 **Dialogue:** Akira: “And if they cannot consent?”
 **SFX:** —
 **Image prompt:** Akira thoughtful, board softly blurred.
 
-### Panel 28
+### Panel 25
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine folds her arms, not defensive but deliberate.
 **Dialogue:** Seraphine: “Then the justification must be narrower, documented, reviewable, and limited to immediate protection. Incapacity is not permission for anything.”
 **SFX:** —
 **Image prompt:** Seraphine firm ethical stance, restrained pose.
 
-### Panel 29
+### Panel 26
 **Camera:** Insert, sealed sample.
 **Visual:** The chamber remains stable; a small status indicator is steady.
 **Dialogue:** —
 **SFX:** HUM.
 **Image prompt:** Stable chamber indicator, no anomalous effects.
 
-### Panel 30
+### Panel 27
 **Camera:** Medium Akira.
 **Visual:** Akira gestures toward the three diagrams without crossing the line.
 **Dialogue:** Akira: “What happens when researchers disagree about which category fits?”
 **SFX:** —
 **Image prompt:** Akira hand gesture from visitor side, accurate fingers.
 
-### Panel 31
+### Panel 28
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine writes two competing interpretations in separate columns.
 **Dialogue:** Seraphine: “We preserve both hypotheses, state what would distinguish them, and avoid acting as if either is confirmed.”
 **SFX:** SCRITCH.
 **Image prompt:** Two-column research notes, ink-stained fingertips.
 
-### Panel 32
+### Panel 29
 **Camera:** Close-up Soren.
 **Visual:** Soren checks the room boundary marker and then the time display.
 **Dialogue:** Soren: “He has the scope of this visit. No file access, no follow-up examination today.”
 **SFX:** BEEP.
 **Image prompt:** Soren beside visitor access marker.
 
-### Panel 33
+### Panel 30
 **Camera:** Medium Akira.
 **Visual:** Akira accepts the limit without argument.
 **Dialogue:** Akira: “I wasn't asking to touch anything.”
 **SFX:** —
 **Image prompt:** Akira calm, hands visible and away from equipment.
 
-### Panel 34
+### Panel 31
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine opens a separate diagnostic summary on her staff monitor, keeping its details turned away from the visitor side.
 **Dialogue:** Seraphine: “Your earlier assessment contains an irregular reading. That is a reason to ask a question, not a reason to expose you to a test.”
 **SFX:** CLICK.
 **Image prompt:** Staff monitor angled away, no readable private data.
 
-### Panel 35
+### Panel 32
 **Camera:** Close-up Akira.
 **Visual:** Akira's eyes narrow slightly.
 **Dialogue:** Akira: “You want to run another test?”
 **SFX:** —
 **Image prompt:** Akira guarded but composed.
 
-### Panel 36
+### Panel 33
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine raises one hand, clarifying before any request is made.
 **Dialogue:** Seraphine: “I would like to request a non-invasive follow-up observation. No sample collection, no exposure, no attempt to provoke a response.”
 **SFX:** —
 **Image prompt:** Seraphine explaining with open hand, clear boundary.
 
-### Panel 37
+### Panel 34
 **Camera:** Insert, written consent sheet.
 **Visual:** A plain form lists purpose, duration, risks, stopping conditions, and the right to decline. No signature is shown.
 **Dialogue:** Seraphine: “You would receive the explanation first. You may decline or stop.”
 **SFX:** PAPER.
 **Image prompt:** Consent form with legible headings only, no personal data.
 
-### Panel 38
+### Panel 35
 **Camera:** Close-up Akira.
 **Visual:** Akira reads the headings from the visitor side, not taking the form.
 **Dialogue:** Akira: “And the result doesn't automatically change my classification?”
 **SFX:** —
 **Image prompt:** Akira reading from a distance, thoughtful.
 
-### Panel 39
+### Panel 36
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine answers without hesitation.
 **Dialogue:** Seraphine: “Correct. No result would grant a path, a clearance, or a field role.”
 **SFX:** —
 **Image prompt:** Seraphine direct, precise expression.
 
-### Panel 40
+### Panel 37
 **Camera:** Two-shot.
 **Visual:** Akira considers the offer while Soren remains beside him.
 **Dialogue:** Akira: “I agree to hear the full procedure later. I am not consenting to a test today.”
 **SFX:** —
 **Image prompt:** Respectful two-shot, consent boundary explicit.
 
-### Panel 41
+### Panel 38
 **Camera:** Close-up Seraphine.
 **Visual:** Seraphine nods and marks the request as pending, not approved.
 **Dialogue:** Seraphine: “That distinction is understood.”
 **SFX:** TAP.
 **Image prompt:** Seraphine marking a pending request, not an authorization stamp.
 
-### Panel 42
+### Panel 39
 **Camera:** Close-up Miko.
 **Visual:** Miko leans toward Akira and whispers with exaggerated seriousness.
 **Dialogue:** Miko: “She is scarier than the locked shelves.”
 **SFX:** —
 **Image prompt:** Miko whispering, comic expression, no boundary crossing.
 
-### Panel 43
+### Panel 40
 **Camera:** Reaction Akira.
 **Visual:** Akira looks at Seraphine, then back at Miko.
 **Dialogue:** Akira: “The shelves don't ask follow-up questions.”
 **SFX:** —
 **Image prompt:** Dry humor, restrained reactions.
 
-### Panel 44
+### Panel 41
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine hears them but does not look up from the pending request.
 **Dialogue:** Seraphine: “Curiosity is not a substitute for informed consent.”
 **SFX:** —
 **Image prompt:** Seraphine calm, firm, papers in foreground.
 
-### Panel 45
+### Panel 42
 **Camera:** Insert, incoming report alert.
 **Visual:** A staff monitor receives a field report. Only a district grid and several separated reading marks are visible; source field remains unconfirmed.
 **Dialogue:** Technician: “New field report. Multiple curse readings, no confirmed source.”
 **SFX:** BEEP-BEEP.
 **Image prompt:** Anonymous district grid with separated markers, no named location.
 
-### Panel 46
+### Panel 43
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine stops writing and reads the report.
 **Dialogue:** Seraphine: “Do not merge those readings into one entity until the evidence supports it.”
 **SFX:** —
 **Image prompt:** Seraphine alert but controlled, pale-gold eyes.
 
-### Panel 47
+### Panel 44
 **Camera:** Close-up Soren and Akira.
 **Visual:** Soren closes the visitor session on his tablet; Akira watches the report from a distance without approaching.
 **Dialogue:** Akira: “Could it be the same category as the archive fragment?” Seraphine (off): “Possible. Unverified.”
 **SFX:** CLICK.
 **Image prompt:** Akira and Soren behind line, distant screen out of readable detail.
 
-### Panel 48
+### Panel 45
 **Camera:** Final wide, restrained push-in.
 **Visual:** Seraphine stands before the unresolved district grid while the sealed sample remains unchanged behind glass. The visual keeps the specimen and field report separate.
 **Dialogue:** Seraphine: “Then we investigate the evidence—not the story we want it to tell.”
 **SFX:** LOW HUM.
 **Image prompt:** Seraphine framed between sealed sample and unresolved district grid, no causal link implied.
-
 ## Chapter-end state
 - Seraphine is introduced as a pragmatic, ethics-conscious curse researcher.
 - Curse signature, cursed entity, and contaminated environment are distinct categories.
