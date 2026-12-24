@@ -70,7 +70,7 @@ Keep Akira's bag closed and beside him unless a panel explicitly stages it. Main
 
 ### PANEL 01
 - **Camera:** Medium close-up, eye level.
-- **Visual:** Continue from Chapter 029's final composition. Akira remains seated at the review table, eyes on the restricted record still visible on the wall display. His closed bag is beside his chair.
+- **Visual:** Akira remains seated at the review table, eyes on the restricted record still visible on the wall display. His closed bag rests beside his chair; Soren stands near the booth entrance.
 - **Dialogue / narration:** Akira: “A name isn't a trail.”
 - **SFX:** Quiet ventilation.
 - **Image prompt:** Akira in secure registry review booth, restrained frustration, latest approved black hoodie outfit, closed bag beside chair, exact character design, painterly anime manhwa, clean lineart, no text or watermark.
