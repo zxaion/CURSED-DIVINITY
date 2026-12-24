@@ -1439,3 +1439,6 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - **Amaya cadence:** Chapter 026 includes her refusal to certify an incomplete mark sequence; Chapter 034 shows her postponing an unexplained procedure; Chapter 041 shows her requesting the original before signing a review copy; Chapter 043 creates the first explicit transfer-level HOLD. Her location, captors and route remain undisclosed.
 - **Akira / academy:** Chapter 032 includes a mundane misaligned safety boundary that Akira notices before a station opens; Chapter 033's controlled station shutdown remains distinct. Chapter 037 is a social/common-room chapter, not a repeat of the observation lesson.
 - **Chapter 050 → 052:** Chapter 050 retains only the repeated return-point observation. The mark, buried signal and corridor-distortion sequence is discovered in Chapter 052, not Chapter 050.
+
+
+- **Final Ch001–050 structural verification:** All 50 scripts have sequential panel numbering, one active panel block per number, and 45–70 narrative panels. Required Camera/Image prompt coverage and Amaya's violet-eye wording were verified. Chapter 050 retains only the return-point observation; Chapter 052 owns the signal sequence discovery. Visual production and publisher approval remain pending.
