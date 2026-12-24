@@ -1,7 +1,7 @@
 # MAIN-SERIES CHARACTER REGISTER — BATCH 09
 
 **Status:** CREATOR-APPROVED CHARACTER CONCEPTS AND WRITTEN VISUAL DESIGNS; INTEGRATED INTO THE MAIN SERIES BY PHASE 19  
-**Scope:** 10 new main-series character identities; numbered 64–73 after the existing 63-character roster.  
+**Scope:** 10 new main-series character identities; numbered 64–73, expanding the former 63-identity roster to 73.  
 **Approval boundary:** All ten concepts and roles are approved by the creator. Aoi Kanzaki is superseded by the approved name **Aoi Akane**; do not use Aoi Kanzaki as an active name.  
 **Roster status:** These ten are now integrated into the 700-chapter main-series roster. Their approved debut windows, roles, and continuity controls are assigned in [Batch 09 Main Cast Integration Architecture](../08_STORY_ARCS/batch_09_main_cast_integration_001-700.md). Exact faction affiliations remain unassigned unless explicitly stated; do not infer membership from a character's role.  
 **Art direction:** Japanese anime character-design sheets, fully colored from the first generation. One character per image; no separate lineart-only stage. This sheet direction does not change the established visual style for finished WEBTOON panels.
@@ -132,7 +132,7 @@ Each prompt produces one standalone full-color character sheet showing front, ba
 3. Reina Kurose is a distinct character from the existing official character Reina Ashford. Do not merge them or infer a relationship.
 4. Natsuki Kisaragi is distinct from the existing character Haruna Kisaragi. Shared surname does not establish family relation.
 5. Shiori Amane is a love-interest candidate only; no romance outcome, exclusivity, or endgame is established.
-6. Aoi Akane's investigation is not a truth-detection ability. Shiori Amane cannot independently open gates. Rika Saionji's calculations are not precognition. Reina Kurose's contracts are not absolute mind control. Natsuki Kisaragi's Counterstep is a trained technique. Mio Tachibana does not rewrite memory or control minds. Haruto Shimizu does not read thoughts. Kaito Fujimori is not omniscient.
-7. No new faction membership, family tie, debut chapter, saga placement, or character fate is established by this approval.
+6. Aoi Akane's investigation is not a truth-detection ability. Shiori Amane cannot independently open gates. Shirome Akio's strategic projections are not precognition. Reina Kurose's contracts are not absolute mind control. Natsuki Kisaragi's Counterstep is a trained technique. Mio Tachibana does not rewrite memory or control minds. Haruto Shimizu does not read thoughts. Kaito Fujimori is not omniscient.
+7. Faction membership, family ties, relationship outcomes, and character fates remain unassigned unless a source explicitly states them. Planned debut chapters and saga placements are recorded in the Batch 09 Main Cast Integration Architecture under delegated creative authority.
 8. The ten character-sheet prompts are full-color from the first generation. Artwork generation, visual QC, and publisher approval remain separate production gates.
-9. These supplementary approvals do not alter the established 63-character main-series count until their formal story placement and roster integration are decided.
+9. These ten identities are integrated into the main-series roster as numbers 64–73, expanding it to 73 characters including Veil. All previous main-series characters are retained.
