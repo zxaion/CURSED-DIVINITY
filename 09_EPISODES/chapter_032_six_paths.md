@@ -356,7 +356,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 ### PANEL 35
 - **Camera:** Medium instructor.
 - **Visual:** Instructor nods; the demonstrator releases the binding.
-- **Dialogue / narration:** Instructor: “Correct. The effect depends on the technique. Control and consent matter when people are involved.”
+- **Dialogue / narration:** Instructor: “The effect depends on the technique. Control and consent matter when people are involved.”
 - **SFX:** Bands dissolve with a soft tick.
 - **Image prompt:** Instructor explaining as harmless binding marks release from inert post.
 - **Visual execution:** Keep the ethical statement grounded; do not introduce a new organization rule.
