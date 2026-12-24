@@ -359,7 +359,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 Continue from the unresolved district report into a controlled laboratory observation session. The contained residue sample reacts to a monitoring-field change. Akira remains behind the visitor boundary and notices a discrepancy between independent warning indicators, reporting it rather than intervening. Seraphine and the staff verify and isolate the affected station under established safeguards. The event must not reveal the district source or establish a link to the Chapter 045 fragment.
 
 ## QA checklist
-- [ ] 45 narrative panels, sequential 01–45.
+- [x] 45 narrative panels, sequential 01–45.
 - [ ] Seraphine matches her canonical visual anchors.
 - [ ] Akira remains observer-only, Stage 0, unclassified, no power/path/clearance.
 - [ ] No sample or restricted-record access by Akira or Miko.
@@ -367,3 +367,14 @@ Continue from the unresolved district report into a controlled laboratory observ
 - [ ] No false identification or causal link from partial evidence.
 - [ ] Injury, outfit, Soren, Amaya, three requests, pendant, and Kael continuity preserved.
 - [ ] English lettering remains separate from artwork.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 45 panels, sequential 01–45; 45 camera fields and 45 image-prompt fields.  
+**Finding:** Seraphine's introduction is driven by an ethical access decision. Curse signature, cursed entity, and contaminated environment are kept as separate categories. Consent is requested, not presumed; Akira does not undergo a test or access restricted samples/records.  
+**Continuity:** The field report has unexplained readings but no confirmed source or connection to Miko's archive fragment. Akira remains observer-only, Stage 0, unclassified, injured, and without clearance.  
+**Batch 09:** No insertion is warranted; Aoi and Kaito retain later evidence/information roles and must not be used as premature substitutes for Seraphine.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
