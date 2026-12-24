@@ -1266,3 +1266,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Develop Chapter 080 — The Intruder (50 panels): an unidentified Black Seraphim infiltrator breaches the records annex; Akira reports a verifiable schedule discrepancy and security handles the response.
 - [x] Complete Phase 20 sequential re-audit of Chapters 071–080; all ten chapters PASS WITH CARRY-FORWARD CONTROLS. Verify panel counts, continuity, cast roles, medical restrictions, evidence boundaries, and QA notes; report: `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md`.
 - [ ] Continue Saga II from Chapter 081. Preserve Akira's medical restrictions and keep the Chapter 080 Black Seraphim investigation evidence-led.
+
+
+## Saga II continuation — Chapters 081–082 completed (2026-12-25)
+- [x] Chapter 081 — The False Student (50 panels): false student identity Itsuki Arai exposed as Shunpei Kanda, former temporary facilities contractor; Kanda detained; intermediary and final recipient remain unknown.
+- [x] Chapter 082 — Emergency Bell (50 panels): second east-wing access event triggers staged lockdown; one student, Nao Fujita, remains unaccounted for with location/condition unknown.
+- [ ] Develop Chapter 083 — The Sealed Hall. Preserve the lockdown, no unsupported culprit attribution, and Akira's medical restrictions.
+- [ ] Develop Chapter 084 — Protect Them. Akira's protection choice must be credible without physical combat, apparatus handling, or an implied medical clearance. Carry forward Nao's unresolved status and all cast agency.
