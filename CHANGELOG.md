@@ -1232,3 +1232,14 @@
 - Recorded a PASS WITH REQUIRED TARGETED REVISIONS verdict; no wholesale rewrite was recommended.
 - Logged required fixes for Chapter 051's consequence summary, Akira's injury chronology, the Chapter 014–019 diner/barrier transition, watcher and residue evidence boundaries, Chapter 023 vs Chapter 053 NULL SIGHT separation, procedural pacing in Chapters 031–047, Saga/Block naming, and the Chapter 038 orientation slot.
 - No episode script was rewritten; targeted revision work is the gate before Chapter 052.
+
+
+## 2026-12-24 — Phase 17 targeted revisions implemented
+- Revised Chapter 051's end-state, QA and Chapter 052 handoff to carry forward the complete operational and relationship consequences of Akira's unauthorized call.
+- Clarified Chapter 023's externally generated perception-test boundary; it is not NULL SIGHT or a repeatable Akira ability.
+- Closed the expired Chapter 038 orientation window and removed stale rescheduling language.
+- Added `13_AI_CONTEXT/AKIRA_INJURY_CONTINUITY_LEDGER_010-051.md` and `13_AI_CONTEXT/SAGA_I_EVIDENCE_SEPARATION_REGISTER_005-051.md`.
+- Harmonized Saga I title/block metadata and added differentiated scene-engine guidance for Chapters 031–047.
+- Verified Chapter 017 already explains the side-access route, continuing street barrier, temporary diner lull and unresolved extraction threat; no rewrite was needed.
+- Added `09_EPISODES/README_PRODUCTION_AUTHORITY.md` defining main-script authority over subordinate visual execution passes and production blueprints.
+- No artwork, lettering, visual QC or publisher approval status was changed.
