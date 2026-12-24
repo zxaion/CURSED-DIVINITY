@@ -518,3 +518,15 @@ Continue immediately after Candidate D's challenge. Akira does not invent or per
 - [ ] Moonveil Pendant remains wrapped, passive, concealed and in Akira's custody.
 - [ ] Chapter 034 handoff leads into formal evaluation without pre-empting its tests.
 - [ ] Lineart-first and composition-matched full-color artwork remain separate gates; lettering, visual QC and publisher approval are not implied by script completion.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 033 — The Awakened  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 50 numbered panels; sequential 01–50; 100 camera/image-prompt fields counted.  
+**Finding:** Candidate-group introduction remains small and socially legible. The unstable trainee technique is stopped by established safety protocol before harm; awakened status is not conflated with field readiness. Akira's humor does not escalate into a fight.  
+**Continuity gate:** Akira remains Stage 0, unclassified, injured, observer-only, and without supernatural perception or a usable ability. Amaya remains off-page with all information requests pending.  
+**Batch 09 integration:** No premature Batch 09 appearance; preserve the unnamed candidate group as background peers rather than retroactively assigning identities.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
