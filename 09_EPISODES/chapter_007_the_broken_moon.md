@@ -782,3 +782,15 @@ This pass supplements the existing script without replacing its dialogue, SFX, o
 - [ ] All hands, phone grips, bag handling, pendant handling, reflections, and perspectives pass anatomy/geometry QC.
 - [ ] Lineart and full-color versions match exactly in composition.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate production gates.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 007 — The Broken Moon  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Lunar distortion is framed as cross-realm continuity rather than a physically broken Moon; the phrase 'Veil Accord' is a lore term, not a Veil character appearance. Veil himself does not appear.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
