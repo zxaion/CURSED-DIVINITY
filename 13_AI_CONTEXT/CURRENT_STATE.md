@@ -1274,3 +1274,13 @@ Last updated: 2026-12-23
 - [x] Added `13_AI_CONTEXT/PHASE_17_CHAPTER_001-051_REAUDIT.md` with chapter-range triage, character/power-system findings, evidence-separation controls, and revision order.
 - [ ] Apply targeted revisions before developing Chapter 052. No episode script was rewritten during Phase 17.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+
+
+## Phase 17 targeted revision implementation — 2026-12-24
+- [x] Chapter 051 end-state and handoff revised to preserve Akira's unauthorized call, Reina's displacement, Lucien's lost anchor, fallback, unresolved causality, and active corridor distortion.
+- [x] Chapter 023 now explicitly defines the perception test as ordinary visual comparison of an externally produced effect; Chapter 053 remains the first NULL SIGHT manifestation.
+- [x] Chapter 038 orientation window closed; stale rescheduling references removed from active continuity.
+- [x] Akira injury ledger created; evidence separation register created.
+- [x] Saga I title and block naming harmonized; differentiated scene-engine guidance added for Chapters 031–047.
+- [x] Episode/visual-execution/production-blueprint authority defined in `09_EPISODES/README_PRODUCTION_AUTHORITY.md`.
+- [ ] Chapter 052–053 remain not started; use the revised Chapter 051 handoff and continuity ledgers before scripting.
