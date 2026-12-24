@@ -480,3 +480,9 @@
 - `09_EPISODES/chapter_071_the_cost_of_failure.md` — 50 panels; Akira processes the loss to Lucien and identifies his reasoning error.
 - `09_EPISODES/chapter_072_null_trace.md` — 50 panels; first involuntary Stage II NULL TRACE manifestation, one narrow link interrupted while a redundant anchor holds.
 - Next: Chapter 073 — The Unstable Trace; Chapter 074 — The Academy Tournament (Natsuki Kisaragi debut). Akira remains medically uncleared and physically restricted.
+
+
+## Saga II — Chapters 073–074
+- [Chapter 073 — The Unstable Trace](09_EPISODES/chapter_073_the_unstable_trace.md) — 48 panels; consequence-focused aftermath of the first NULL TRACE event; no repeat activation.
+- [Chapter 074 — The Academy Tournament](09_EPISODES/chapter_074_the_academy_tournament.md) — 50 panels; Natsuki Kisaragi debut; fallible Counterstep; Akira remains physically restricted and does not observe active demonstrations.
+- Next: Chapters 075–076. Phase 20 re-audit of 071–080 remains pending until all scripts in the range are complete.
