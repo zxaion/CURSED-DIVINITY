@@ -1406,3 +1406,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Completed a fresh panel-heading count for all Saga I scripts 001–060; every chapter is within the 45–70 narrative-panel range (range 48–58). Repeated visual-execution headings were deduplicated by panel number.
 
 - Reconciled the 001–200 roadmap with Chapters 054–060: corrected relay outcome, medical/anomaly review, restricted-record discovery, Black Seraphim marker, unconfirmed symbol readings, and provisional academy intake. Removed the premature NULL GENESIS conclusion.
+
+
+## 2026-12-24 — Saga II Chapters 061–062
+- Added Chapter 061 — Arcane Academy (52 panels): Akira arrives under conditional provisional sponsorship; Oren Halewick establishes academy independence and orientation-only access.
+- Added Chapter 062 — The New Student (54 panels): Darius Kade debuts as a competitive foil; no rank or ranking-test result is assigned early.
+- Updated 001–200 roadmap and continuity records. Next: Chapters 063–064, with Tamsin Wren's planned debut and Maelis Rook overseeing the ranking test.
