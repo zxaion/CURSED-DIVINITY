@@ -268,7 +268,7 @@ Keep Akira's posture guarded because of his persistent discomfort. His bag remai
 ### PANEL 24
 - **Camera:** Medium instructor and Candidate B.
 - **Visual:** Instructor checks the station and gives a short correction.
-- **Dialogue / narration:** Instructor: “Good response. Reset the plates and report the alignment issue.”
+- **Dialogue / narration:** Instructor: “Good response. Mark that station out of rotation until the plates are checked.”
 - **SFX:** Equipment settles.
 - **Image prompt:** Instructor calmly reviewing Arcana station with candidate B after safe stop, orderly floor.
 - **Visual execution:** The event is a routine safety intervention, not a failure crisis.
