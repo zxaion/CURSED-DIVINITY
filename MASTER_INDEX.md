@@ -366,3 +366,27 @@
 ## Saga II — Arcane Academy (continued)
 - [Chapter 063 — Roommates](09_EPISODES/chapter_063_roommates.md) — 50 narrative panels. Maren Whitlock debuts as Akira's assigned roommate; cautious peer dynamic and field-support strengths established.
 - [Chapter 064 — The Ranking Test](09_EPISODES/chapter_064_the_ranking_test.md) — 56 narrative panels. Elowen Calder debuts as assessment overseer; Akira completes only eligible written/observation components; physical stations remain not assessed pending clearance.
+
+
+## 2026-12-25 — Saga I Chapters 001–050 repair pass
+- Integrated the duplicated panel-production blocks in Chapter 009 and Chapters 011–024 into one authoritative panel sequence per chapter; Chapters 012–013 had their residual second visual-execution pass removed after its details were folded into the matching panels.
+- Chapter 010 now has one authoritative 50-panel script with expanded panel-specific visual descriptions; its former standalone blueprint is retained under `09_EPISODES/ARCHIVE/` as a superseded source.
+- Completed Camera and Image prompt fields for Chapters 004–009 and 050; Chapter 001's obsolete blue sleeve patch reference was removed, and its current owner-approved Akira outfit is applied.
+- Corrected Amaya eye-color wording to violet across affected Chapter 001–050 scripts.
+- Replaced Chapter 037's repeated evidence lesson with a 48-panel common-room character chapter. Chapter 032 now includes a mundane, consequential safety-boundary discrepancy noticed by Akira; Chapter 033's existing station shutdown remains a separate practical consequence.
+- Added non-identifying Amaya agency beats in Chapters 026, 034 and 041; Chapter 043 remains the first explicit transfer-level HOLD. No Amaya location, captor identity or route is disclosed.
+- Compressed repetitive beats in Chapters 040, 044 and 046; Chapter 044 and 046 now use 45 panels each. Chapter 050 now has 48 panels and defers the mark → buried signal → corridor-distortion sequence to Chapter 052.
+- Replaced continuity instructions leaking into the visuals of Chapters 029–030 with direct panel descriptions. Repetitive evaluation/terminology dialogue was varied in Chapters 034–035 and 042; Seraphine's repeated role statement was shortened in Chapter 048.
+- Project-wide main-chapter panel rule remains 45–70 inclusive. All visual generation, lettering, visual QC and publisher approval remain separate production gates.
+
+
+## Saga I — Chapter 001–050 production repair
+- [AI Continuation and Production Guide](13_AI_CONTEXT/AI_CONTINUATION_GUIDE.md) — active chapter, visual and continuity rules.
+- [Chapter 001–050 repair instructions](INSTRUKSI_PERBAIKAN_CH001-050.md) — publisher audit source and original issue list.
+- Chapter 010's integrated script is authoritative; superseded blueprint retained in `09_EPISODES/ARCHIVE/`.
+- Chapter 037 — The Common Table: 48 panels; replaces repeated evidence instruction with academy social development.
+- Chapter 040 — The Crimson Fist: 49 panels; redundant correction exchange compressed.
+- Chapter 041 — A Bad First Impression: 58 panels; adds a non-identifying Amaya review-copy decision.
+- Chapter 044 — A Strange Little Spirit: 45 panels; ration-negotiation repetition compressed.
+- Chapter 046 — The Forbidden Scholar: 45 panels; terminology consolidated into one visual diagram.
+- Chapter 050 — Cursed Spirit: 48 panels; all panels include Camera and Image prompt; signal-sequence discovery reserved for Chapter 052.
