@@ -204,3 +204,6 @@ Final vertical panel: the floor mark flashes; the buried signal surges; the corr
 - [ ] Akira's injury remains unresolved; no recovery or clearance is implied.
 - [ ] No Veil appearance or connection.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate gates.
+
+## Phase 20 re-audit — Chapter 052
+**Verdict: PASS WITH CONTROLS.** The 54 narrative panels are sequential (01–54) and within the 45–70 rule. The chapter preserves the Chapter 051 consequences and gives the authorized leader, Reina, Lucien, Seraphine, and Soren distinct recovery functions. The corridor distortion remains localized spatial interference, not teleportation or a realm transition. The buried connection remains a working hypothesis and E-12 stays separate from the lab specimen, E-13, Amaya's transfer HOLD, and Kael's trace. Akira remains observer-only; no NULL SIGHT appears before Chapter 053. No Batch 09 cameo is appropriate; Veil remains absent. No story rewrite was warranted.
