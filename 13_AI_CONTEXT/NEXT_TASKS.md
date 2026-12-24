@@ -958,3 +958,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 4. Keep Veil's identity and punch mechanism, cost, condition and counterplay open until creator authorization.
 5. Verify all mystery IDs are unique; Veil is M-28.
 6. Reduce repetitive archive/provenance/permission scenes by assigning each character a distinct function and consequential choice.
+
+## 2026-12-24 — Phase 17 gate before Chapter 052
+1. Apply the Phase 17 re-audit in `13_AI_CONTEXT/PHASE_17_CHAPTER_001-051_REAUDIT.md`; do not wholesale rewrite Chapters 001–051.
+2. Repair Chapter 051's end-state and QA notes so the unauthorized call, Reina's displacement, Lucien's lost barrier anchor, fallback, and renewed corridor distortion are all preserved.
+3. Establish Akira's injury chronology from Chapter 011 through Chapter 051 without inventing a diagnosis or silently removing the restriction.
+4. Clarify the Chapter 014–019 transition from the barrier confrontation to the temporary diner lull and the extraction timing.
+5. Distinguish anonymous watcher/stranger evidence and the separate residue events; keep all unproven links open.
+6. Clarify that Chapter 023's perceptual test is not NULL SIGHT; Chapter 053 remains its first bounded manifestation.
+7. Harmonize Saga/Block naming and identify authoritative story vs visual-execution files.
+8. Decide whether the Chapter 038 orientation slot is rescheduled for a meaningful purpose or explicitly retired.
+9. Reduce procedural repetition across Chapters 031–047 through targeted scene differentiation while preserving distinct character functions and Amaya's independent thread.
+10. Only after these gates, develop Chapters 052–053. Chapter 052 must carry forward the actual consequences of Akira's error; Chapter 053 must not retroactively validate it.
