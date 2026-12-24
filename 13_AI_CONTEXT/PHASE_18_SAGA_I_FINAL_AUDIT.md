@@ -156,7 +156,7 @@ No additional Saga I script rewrite is required by this audit. These are forward
 
 A metadata inconsistency remained across high-level planning files: Saga I was titled The Awakening in saga_overview.md, seven_sagas.md, and the master architecture, while the current episode scripts and Saga I production outline identify it as The Broken Moon.
 
-**Resolution:** Standardize the saga title as **Saga I — The Broken Moon (Chapters 001–060)**. Retain **The Hidden World** only as the Chapters 031–060 block subtitle. This is a metadata correction and does not change story events.
+**Resolution:** Standardize the saga title as **Saga I — The Broken Moon (Chapters 001–060)**. Retain **The Hidden World** only as the Chapters 031–060 block subtitle. The 001–200 roadmap was also reconciled: its Chapters 054–060 beats now match the completed scripts, and its prior claim that Akira understood NULL GENESIS was removed. This is a metadata/outline correction and does not change story events.
 
 ## 8. Saga II handoff contract
 
@@ -187,6 +187,7 @@ Saga II — Arcane Academy begins at Chapter 061. Its first arc must:
 - [x] Character agency and knowledge boundaries reviewed.
 - [x] Evidence and mystery carry-forwards recorded.
 - [x] Saga II handoff contract established.
+- [x] Reconciled the 001–200 roadmap's stale Saga I label and inaccurate Chapter 054–060 beat summaries.
 - [x] FILM-S01 adaptation gate cleared for development.
 - [ ] Artwork and visual continuity QC.
 - [ ] Lettering and mobile readability QC.
