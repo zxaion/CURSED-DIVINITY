@@ -541,3 +541,15 @@ Continue from the observation-window reveal at Chapter 032 Panel 50. Akira is pl
 - [ ] Temporary evaluation band is ordinary equipment; its blank result is not explained.
 - [ ] Chapter 033 handoff preserves candidate-group introduction and Akira's limitations.
 - [ ] Lineart-first and composition-matched full-color artwork remain separate gates; lettering, visual QC and publisher approval are not implied by script completion.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 032 — Six Paths  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 53 numbered panels; sequential 01–53; 106 camera/image-prompt fields counted.  
+**Finding:** All six recognized Eidolon paths receive distinct, controlled demonstrations. The station safety pause is a practical correction, not sabotage or a hidden power clue. Akira remains unassigned and does not activate a path.  
+**Continuity gate:** Six-path taxonomy remains distinct from the Seven Origins, NULL GENESIS, and the Eternal Soul Stone; Akira's injury and provisional observer boundary persist.  
+**Batch 09 integration:** No new character is needed to teach or explain the system; preserve the focused instructor-led sequence.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
