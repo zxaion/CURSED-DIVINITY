@@ -32,7 +32,7 @@ All fourteen Batch 01 identities are official main-series characters. Lucien Val
 19. Hiroki Arisawa
 20. Maren Whitlock
 21. Kengo Nishimura
-22. Nagi Kirishima
+22. Pell Ardin
 
 ### Batch 03 — Lost Kingdom & Lunar Legacy (8)
 23. Zorielle
