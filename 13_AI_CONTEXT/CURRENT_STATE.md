@@ -1367,5 +1367,5 @@ Last updated: 2026-12-23
 - Replaced the all-Japanese-style film-only cast names with a deliberate mixed-origin set: Mateo Alvarez, Yui Navarro, Daniel Mercer, Aiko Laurent, Hugo Okabe, Rafael Costa, and Kenji Adler. Character roles, ages, motivations, and visual designs remain unchanged.
 - Updated the film package and all seven design prompts; film-only names remain outside the main-series character index.
 - Aligned the 260-page structure with the publisher-supplied *Peta Pacing Adaptasi Manga ke Anime Movie* (2 pages): Act I pages 1–65; Act II-A pages 66–140; Act II-B pages 141–205; Act III pages 206–260. Working runtime approximately 100 minutes (90–110 range; about 2.6 pages/minute average).
-- Genre-specific pacing keeps the mystery/drama investigation runway broad through approximately page 150 and makes the final resolution concise; midpoint around pages 130–140, All Is Lost by page 205, followed by a short aftermath.
+- Genre-specific pacing keeps the mystery/drama investigation runway broad through approximately page 150 and makes the final resolution concise; midpoint around pages 130–145, All Is Lost by page 205, followed by a short aftermath.
 - Webtoon adaptation remains undecided.
