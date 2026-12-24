@@ -6,7 +6,7 @@
 **Block:** The Hidden World (Chapters 031–060)  
 **Chapter range:** 031–060  
 **Language master:** English  
-**Production target:** 40–60 panels per episode  
+**Production target:** 45–70 narrative panels per episode  
 **Visual direction:** Premium anime-stylized Korean WEBTOON, following the approved Visual Bible and character references.
 
 ## 1. Block purpose
@@ -28,7 +28,7 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 - Do not assign exact calendar dates, travel durations, injuries, recovery times, or artifact custody without a scripted event establishing them.
 - The Black Seraphim's presence should be shown through evidence, operatives, and consequences; do not reveal Astaroth's complete plan.
 - The first field mission is a supervised investigation with a defined containment objective, not a full-scale war.
-- Every chapter is planned for 40–60 panels. A final script may vary only with a clear pacing rationale.
+- Every chapter must contain 45–70 narrative panels inclusive. Choose the count for dramatic pacing; do not pad or compress to meet a fixed number.
 
 ## 3. Detailed chapter outlines
 
@@ -449,43 +449,45 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 ## CHAPTER 052 — BROKEN FORMATION
 
-**Purpose:** Push the team into a losing position and force coordinated recovery rather than an individual power-up.
+**Purpose:** Continue the active corridor distortion and recover from the formation break through command discipline and coordinated movement, not a power-up.
 
-**Conflict:** The team is split by the corridor's curse effect. Reina is separated from the others, Lucien's barrier is failing, and Akira is trapped near the edge of the active zone.
+**Conflict:** The corridor's localized curse effect bends perspective and divides sightlines. The team must keep its footing and maintain a defensible route while the Cursed Spirit remains active. Reina holds the near threshold, Lucien has only one stable barrier edge, and Akira remains at the observer boundary.
 
-**Character development:** Akira stops trying to solve the entire encounter alone. He follows the team's signals and communicates only what he can verify.
+**Character development:** Akira reports only verifiable observations and does not issue another tactical instruction. Reina maintains discipline without erasing the loss of confidence caused by his previous call. Lucien works within the real limit of his damaged barrier. Seraphine distinguishes a fixed signal location from an unproven mechanism.
 
 **Key scenes:**
-- The corridor's geometry appears to repeat, but the effect is a localized curse distortion, not realm travel.
-- Reina holds a narrow passage while avoiding unnecessary engagement.
-- Lucien tries to stabilize the barrier but cannot maintain it and defend at once.
-- Seraphine identifies that the anchor is connected to a physical object hidden beneath the street.
-- Akira observes the spirit's repeated return and compares it with the timing of the corridor's distortion.
-- He reports one consistent detail: the distortion begins after a particular mark flashes, not before.
-- The team leader uses that information to coordinate a temporary retreat position.
-- The spirit closes the remaining route, leaving the team with one immediate defensive option.
+- Open on the exact corridor distortion from Chapter 051; no reset or scene jump.
+- The leader orders the team to hold and forbids following apparent corridor depth.
+- The distortion divides sightlines but does not teleport anyone or create a portal.
+- Reina tests the passage and holds a defensive threshold without pursuing an uncertain silhouette.
+- Lucien confirms one barrier anchor remains lost and cannot maintain a full plane.
+- The team uses a fixed emergency wall strip as a physical reference to recover a safe formation.
+- Seraphine narrows the strongest signal to a fixed region beneath a street-side conduit; a buried physical connection is only a working hypothesis.
+- Akira records the order of mark flash, signal rise and corridor shift without claiming causality.
+- The leader coordinates the controlled reset; the Cursed Spirit and distortion remain active.
 
-**Cliffhanger:** Akira sees the mark flash again and, for the first time, perceives a faint relationship between the mark, the spirit's movement, and the distortion.
+**Cliffhanger:** The floor mark flashes, the buried signal surges, and the corridor bends in a repeatable order. The relationship is not yet proven.
 
 ## CHAPTER 053 — NULL SIGHT
 
-**Purpose:** Introduce Stage I of NULL GENESIS as a limited perception event, not a combat ability.
+**Purpose:** Introduce Stage I's first bounded perception as information about one active relation, not a combat ability.
 
-**Conflict:** The team is pinned near the curse anchor. Akira's brief perception reveals a relation between trigger, anchor, and effect, but he cannot stop it or fully understand the structure.
+**Conflict:** The team is still pinned by the active local curse effect. Akira briefly perceives a relation between the trigger mark, a buried anchor, and the resulting Cursed Spirit return path/corridor distortion. He cannot disable it, identify its origin, or repeat the perception.
 
-**Character development:** Akira learns that his anomaly may provide information, but it does not make him safe or powerful. He must communicate the observation and let the team act.
+**Character development:** Akira learns that an unusual perception does not make him a field fighter or grant control. He communicates the observation with uncertainty and lets the authorized team decide what to do.
 
 **Key scenes:**
-- Akira's perception narrows under stress; the scene uses restrained negative space and pale structural lines consistent with the NULL GENESIS visual motif.
-- He perceives one active relation: a trigger mark activates the buried anchor, which sustains the spirit's return path and corridor distortion.
-- The perception lasts only briefly and does not reveal the spirit's origin, full technique, or hidden motives.
-- Akira struggles to describe what he sees in ordinary language.
-- Seraphine asks for the observable sequence, not a speculative explanation.
-- Akira identifies the trigger, the anchor's likely location, and the resulting effect.
-- The team adjusts its plan around that information; Akira does not cancel the curse.
-- The perception ends with sensory overload and a severe headache.
+- Continue directly from Chapter 052's repeated sequence.
+- The floor mark flashes, the instrument signal rises, and the corridor shifts.
+- Akira's ordinary view narrows into a brief, restrained visual of three connected structural points: trigger, buried anchor, and effect.
+- The relation lasts only an instant; no other layer, identity, origin, thoughts or full entity design is revealed.
+- Akira experiences sensory overload and a severe headache; the pre-existing shoulder injury remains separate.
+- Seraphine independently verifies only the sequence and approximate location supported by her reader.
+- Akira describes the mark, likely buried connection, and observable effects, clearly labelling the anchor's identity as unknown.
+- The leader retains authority and treats the event as one observation, not a tool.
+- Akira cannot reproduce the perception when asked; the Cursed Spirit and distortion remain active.
 
-**Cliffhanger:** The team leader asks Akira whether he can see the relation again. Akira cannot.
+**Cliffhanger:** The team has a provisional lead beneath the conduit, but Akira cannot see the relation again and the curse remains active.
 
 ## CHAPTER 054 — ONE OPENING
 
@@ -636,7 +638,7 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 - **039–043:** Meets Kael, Reina, and Lucien; learns that trust and teamwork require communication.
 - **044–047:** Encounters Miko and Seraphine; learns to separate partial knowledge from verified evidence.
 - **048–052:** Joins a supervised field mission as observer; makes a consequential mistake and accepts responsibility.
-- **053–055:** Experiences NULL SIGHT once, identifies a relation, and helps the team act; he cannot cancel the curse or repeat the perception at will.
+- **052:** Remains observer-only while the team recovers from the corridor distortion; reports a verified event sequence without issuing orders. **053–055:** Experiences NULL SIGHT once, identifies one trigger-anchor-effect relation, and helps the team plan; he cannot cancel the curse or repeat the perception at will.
 - **056–060:** Becomes the subject of cautious research and chooses formal training without abandoning his rescue objective.
 
 **End-state:** Akira is still physically inexperienced and has no standard Eidolon path. He has made one limited NULL SIGHT observation, gained conditional allies, and earned access to the next stage of training.
