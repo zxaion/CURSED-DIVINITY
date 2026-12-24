@@ -1345,3 +1345,10 @@ Last updated: 2026-12-23
 - Full Saga I panel-count verification completed: Chapters 001–060 all fall within 45–70 narrative panels (verified range 48–58).
 
 - Reconciled chapter_roadmap_001-200.md with the final Chapter 054–060 scripts; removed the unsupported statement that Akira already understands the NULL GENESIS relationship.
+
+
+## 2026-12-24 — Saga II Chapters 061–062 completed
+- Chapter 061 — Arcane Academy: 52 narrative panels. Akira arrives under conditional provisional sponsorship; Oren Halewick confirms orientation-only access and leaves classification pending.
+- Chapter 062 — The New Student: 54 narrative panels. Akira meets Darius Kade, a competitive foil; no ranking test or rank assignment occurs before Chapter 064.
+- Akira remains provisional and unclassified. No combat training, NULL SIGHT repeat, SOLARIUS awakening, or medical clearance.
+- Next main-series batch: Chapters 063–064. Chapter 063 introduces Tamsin Wren through the planned residential/roommate beat; Chapter 064 introduces Maelis Rook in the ranking-test oversight role.
