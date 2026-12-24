@@ -430,3 +430,15 @@ Chapter 041 — A Bad First Impression should turn this first friction into a co
 - [x] Pendant remains wrapped, passive and in Akira's custody.
 - [x] Kael's thread remains independent.
 - [ ] Character-sheet artwork, panel artwork, lettering, visual QC and publisher approval pending.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 040 — The Crimson Fist  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 49 numbered panels; sequential 01–49; 98 camera/image-prompt fields counted.  
+**Finding:** Reina Ashford is introduced through demonstrated discipline and safety values, not merely as a rival label. Akira remains behind the observation boundary and does not spar, exert himself, or receive medical clearance. Kael's sealed-case investigation remains independent of Reina's thread.  
+**Continuity gate:** Injury, observer status, Soren's escort/access limits, three separate information processes, and passive pendant custody remain consistent. Chapter 041's handoff explicitly keeps Akira out of physical participation unless written clearance is established in-story.  
+**Batch 09 integration:** Reina Kurose remains distinct from Reina Ashford; no name collision or role substitution is introduced.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
