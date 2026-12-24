@@ -970,3 +970,17 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 8. Decide whether the Chapter 038 orientation slot is rescheduled for a meaningful purpose or explicitly retired.
 9. Reduce procedural repetition across Chapters 031–047 through targeted scene differentiation while preserving distinct character functions and Amaya's independent thread.
 10. Only after these gates, develop Chapters 052–053. Chapter 052 must carry forward the actual consequences of Akira's error; Chapter 053 must not retroactively validate it.
+
+
+## Phase 17 execution status — targeted corrections
+- [x] Chapter 051 end-state and Chapter 052 handoff expanded with the complete consequence chain.
+- [x] Akira injury chronology documented without diagnosis or invented recovery date.
+- [x] Chapter 014–019 transition rechecked; Chapter 017 already contains the required side-access, barrier, diner and temporary-lull explanation. No rewrite required.
+- [x] Evidence objects labelled and separated in the Saga I evidence register.
+- [x] Chapter 023 perception test explicitly separated from NULL SIGHT.
+- [x] Saga I canonical title and 031–060 block subtitle harmonized in the detailed outline.
+- [x] Chapter 038 orientation window closed; no stale rescheduling obligation remains.
+- [x] Added distinct scene-engine guidance for Chapters 031–047.
+- [ ] Verify the production authority relationship between main episode scripts and visual execution supplements before artwork generation.
+- [ ] Apply visual outfit references per scene rather than assuming one daily outfit is universal across home/school/field contexts.
+- [ ] Develop Chapter 052 only after using the updated Chapter 051 handoff and injury/evidence ledgers.
