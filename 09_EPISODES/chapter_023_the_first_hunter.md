@@ -662,3 +662,16 @@ Premium anime-stylized Korean manhwa rendering; clean intentional linework, pain
 - [ ] Lineart and full-color versions match exactly in camera, pose, costume, insignia, props, and corridor geography.
 - [ ] Lettering is separate, mobile-readable, and preserves every original line and SFX.
 - [ ] Artwork generation, lettering, visual QC, and publisher approval remain separate production gates.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 023 — The First Hunter  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50; within the 45–70-panel rule.  
+**Finding:** PASS. The hunter encounter tests ordinary observation and physical restraint; it does not trigger NULL SIGHT or grant enhanced perception. Existing injury remains guarded.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
