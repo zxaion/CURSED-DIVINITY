@@ -312,3 +312,9 @@
 - [Chapter 050 — Cursed Spirit](09_EPISODES/chapter_050_cursed_spirit.md) — incomplete first appearance of the field threat; controlled team containment; 50 narrative panels.
 - [Chapter 051 — The Wrong Move](09_EPISODES/chapter_051_the_wrong_move.md) — Akira's unverified tactical inference causes a formation break and controlled retreat; fixed curse-anchor indication and localized corridor distortion; 51 narrative panels.
 - Akira remains observer-only and Stage 0/unclassified. The Cursed Spirit's identity and full anatomy remain concealed. Artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+## Chapters 052–053 — Saga I
+- [Chapter 052 — Broken Formation](09_EPISODES/chapter_052_broken_formation.md) — 54 narrative panels. Continues the active corridor distortion; team recovery through command discipline and a fixed physical reference; buried anchor remains unidentified.
+- [Chapter 053 — NULL SIGHT](09_EPISODES/chapter_053_null_sight.md) — 56 narrative panels. First bounded NULL SIGHT manifestation; one trigger-anchor-effect relation, information only, no repeat use or curse cancellation.
+- Continuity and evidence state synchronized through Chapter 053. The Cursed Spirit and corridor distortion remain active; Chapter 054 is the next story development point.
