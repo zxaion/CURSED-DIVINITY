@@ -1009,3 +1009,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop Chapters 054–055 as the next two-chapter batch.
 - [ ] Chapter 054: use the single Chapter 053 observation and Seraphine's independent readings to plan a limited approach; no second NULL SIGHT.
 - [ ] Chapter 055: resolve only the local relay/field encounter through coordinated team action; preserve the deeper source mystery and record the new evidence separately.
+
+
+## 2026-12-24 — Chapters 054–055 closeout and next batch
+- [x] Chapter 054 — One Opening: 50 panels; limited team approach locates a protected relay without repeating NULL SIGHT.
+- [x] Chapter 055 — The First Counter: 52 panels; local relay output interrupted through coordinated action; entity weakened and contained, not erased.
+- [x] Update character state and evidence separation through E-13; preserve the deeper source mystery and all unrelated evidence boundaries.
+- [x] Establish separate supplementary story governance and template in `14_SUPPLEMENTARY_STORIES/`. Assistant selects timing and type when a meaningful narrative gap exists; no fixed quota; supplementary material never counts toward the 700 main chapters.
+- [ ] Develop Chapters 056–057 as the next main-series batch. Chapter 056 must handle the post-event medical check and bounded anomaly review without promising NULL SIGHT repeatability; Chapter 057 must differentiate records-office institutional action from the field investigation and preserve access/knowledge boundaries.
+- [ ] Keep art, lettering, visual QC and publisher approval as separate pending gates for Chapters 054–055.
