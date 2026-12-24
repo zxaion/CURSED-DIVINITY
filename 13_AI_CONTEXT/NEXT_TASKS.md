@@ -1066,3 +1066,16 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Chapter 062 — The New Student: 54 panels; Darius Kade debuts as a competitive student foil. No ranking test or formal rank is assigned early.
 - [x] Synchronize the 001–200 roadmap, character-state ledger, current state, next tasks, continuity log, master index and changelog.
 - [ ] Develop Chapters 063–064: Chapter 063 introduces Tamsin Wren through the residential/roommate setup; Chapter 064 conducts the first ranking test under Maelis Rook's oversight. Preserve Akira's provisional status and injury restrictions.
+
+
+## 2026-12-24 — FILM-S01 revised original-companion direction
+- [x] Replace the old Saga I plot-retelling interpretation with an original companion-story standard for all saga-linked films.
+- [x] Revise FILM-S01 as SEVEN SAGA: BEFORE THE SIREN, a new story with a new cast and Shiomori City setting; no retelling of Akira and Amaya's plot.
+- [x] Establish manga page target at 260 and hard maximum at 700 pages; page-by-page panel layouts remain flexible.
+- [x] Keep webtoon adaptation decisions open.
+- [x] Add new film-only character and environment design prompts; keep those identities outside the main-series character index.
+- [ ] Complete FILM-S01 character sheet generation and visual distinctiveness review.
+- [ ] Complete environment sheets for Shiomori City and key locations.
+- [ ] Develop the full manga page script and verify the final page count is at or below 700.
+- [ ] Run a continuity review to confirm the local No. 4 Signal incident remains separate from all Saga I mysteries and evidence groups.
+- [ ] Submit FILM-S01 for publisher review only after script and visual reviews.
