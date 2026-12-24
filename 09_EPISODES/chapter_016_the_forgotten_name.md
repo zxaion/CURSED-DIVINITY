@@ -62,7 +62,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Low barrier resonance
 - **Image prompt:** Tight close-up of the same composed black-clad Envoy from Chapter 015, calm unreadable expression, dim apartment lobby, painterly anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Tight continuation close-up on the Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Tight continuation close-up on the Envoy. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** The Envoy's face remains composed after saying “Lunar Heir.” The lobby is quiet around him. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -77,7 +77,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya Kurogane close-up, silver-lavender hair, violet eyes, star earrings, exhausted but defiant expression, premium anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya's eyes remain fixed on him. Her fatigue is visible beneath the recognition. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -92,7 +92,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira and Amaya in tense lobby standoff, Akira confused and alert, Amaya visibly drained, vertical manhwa composition.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium two-shot.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium two-shot. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** Akira looks between Amaya and the Envoy, trying to understand the title. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -107,7 +107,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Calm black-clad Envoy speaking formally, restrained face, dark lobby background, cinematic painterly manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium close-up Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy does not answer Akira immediately. His attention remains on Amaya. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -122,7 +122,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira Kurogane close-up, deep black eyes, layered black hair, controlled anger, premium anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira's expression hardens. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -137,7 +137,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Over-shoulder Amaya facing the Envoy in dark formal clothing, measured standoff, apartment lobby, vertical composition.
 - **Visual execution detail:**
-  - **Framing and camera:** Over-the-shoulder from behind Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Over-the-shoulder from behind Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** The Envoy inclines his head slightly, as if acknowledging a point without conceding it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -152,7 +152,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Close-up black-clad Envoy speaking one ancient name with quiet certainty, no supernatural effects, restrained cinematic manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Envoy. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** His gaze settles on Amaya. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -167,7 +167,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** THM
 - **Image prompt:** Extreme close-up Amaya's violet eyes showing unmistakable recognition and alarm, detailed anime manhwa eye rendering.
 - **Visual execution detail:**
-  - **Framing and camera:** Extreme close-up Amaya's eyes.. Use a tightly controlled crop; keep the focal feature readable and avoid accidental extra facial or background detail.
+  - **Framing and camera:** Extreme close-up Amaya's eyes. Use a tightly controlled crop; keep the focal feature readable and avoid accidental extra facial or background detail.
   - **Composition and blocking:** Her pupils tighten. Recognition arrives before she can hide it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -182,7 +182,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira close-up observing Amaya's reaction, analytical expression, deep black eyes, painterly manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira notices her reaction immediately. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -197,7 +197,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya looking aside, jaw set, fatigue and recognition held in check, silver-lavender hair, manhwa close-up.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya turns her face slightly away from the Envoy. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -212,7 +212,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Envoy explaining calmly in apartment lobby, plain black formal clothing, neutral posture, cinematic anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium shot Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** He remains still, neither apologizing nor escalating. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -227,7 +227,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Tight sibling two-shot, Akira seeking an answer, Amaya avoiding his gaze, subdued lobby lighting.
 - **Visual execution detail:**
-  - **Framing and camera:** Tight two-shot of Akira and Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Tight two-shot of Akira and Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira looks at his sister. She does not meet his eyes. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -242,7 +242,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya meeting Akira's eyes with a guarded, protective expression, exhausted posture, painterly manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya finally looks at Akira, but her expression closes before she can speak. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -257,7 +257,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Shoe tap
 - **Image prompt:** Black-clad Envoy shifting position slightly in lobby, calm measured movement, no threat gesture, cinematic manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium shot Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy takes a small step to one side, keeping both siblings in view. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -272,7 +272,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira close-up, questioning anger, deep black eyes, restrained posture, anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira's eyes narrow at the implication. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -287,7 +287,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Envoy speaking with restrained certainty, dark suit, softly shadowed lobby, painterly manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium close-up Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy gives no direct answer. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -302,7 +302,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Fabric creak
 - **Image prompt:** Close-up natural hand gripping bag strap, slight fatigue tremor, accurate fingers, muted cinematic lighting.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya's hand.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya's hand. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Her fingers press against the strap of her bag. She steadies a small tremor. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -317,7 +317,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Soft leather movement
 - **Image prompt:** Close-up black-sleeved hand removing a small dark metal-and-leather record from inner coat pocket, accurate hand anatomy, no visible readable text.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium shot Envoy's hands.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium shot Envoy's hands. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy opens a narrow inner pocket and removes a small, dark carried record. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -332,7 +332,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Stylized close-up of a small ancient-looking dark record plate, pale moon above unfamiliar old stone landscape, restrained etched illustration, no text, anime manhwa prop design.
 - **Visual execution detail:**
-  - **Framing and camera:** Insert shot of the carried record.. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
+  - **Framing and camera:** Insert shot of the carried record. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
   - **Composition and blocking:** A small plate bears a pale moon above an unfamiliar ancient landscape: distant stepped stone structures and a still plain. No labels or readable writing. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -347,7 +347,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Point-of-view of small physical record held by black-clad man, pale moon and ancient landscape etched on surface, dim lobby background.
 - **Visual execution detail:**
-  - **Framing and camera:** Akira's point of view.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Akira's point of view. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** The record is visible only briefly between the Envoy's fingers. It is clearly a physical object. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -362,7 +362,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya refusing to look at a small carried record, firm violet eyes, silver-lavender hair, premium anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya looks at the record, then deliberately looks away. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -377,7 +377,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Click
 - **Image prompt:** Envoy closing a small dark record and returning it to his inner coat pocket, controlled hand movement, no insignia.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium close-up Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** He closes the record and returns it to his coat. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -392,7 +392,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya speaking with firm self-possession, exhausted but resolute, violet eyes, silver-lavender hair, cinematic manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya's shoulders square despite her exhaustion. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -407,7 +407,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Composed black-clad Envoy listening and replying evenly, restrained apartment lobby scene.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium shot Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy listens without interrupting. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -422,7 +422,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Soft shoe scrape
 - **Image prompt:** Akira shifting protectively beside Amaya, guarded injury, serious expression, accurate body mechanics, anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira steps a fraction closer to Amaya, careful with his injured side. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -437,7 +437,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Envoy delivering a cold institutional belief in a calm voice, black formal clothing, cinematic manhwa portrait.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium close-up Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy's expression remains courteous. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -452,7 +452,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya confronting Envoy with controlled anger, violet eyes, fatigue visible, painterly anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya looks directly at him. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -467,7 +467,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Envoy's unreadable close-up, slight pause, calm formal expression, restrained lighting.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Envoy. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** A small pause. He does not deny the coercion. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -482,7 +482,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira quietly questioning Amaya, intimate sibling two-shot amid threatening lobby, cinematic anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium two-shot siblings.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium two-shot siblings. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** Akira turns toward Amaya, lowering his voice. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -497,7 +497,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya struggling to answer Akira, eyes lowered, exhausted expression, subtle emotional acting, manhwa close-up.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya opens her mouth, then stops. Her eyes drop. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -512,7 +512,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira close-up with hurt beneath controlled anger, deep black eyes, restrained expression, painterly manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Tight close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Tight close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira waits. His anger is mixed with hurt. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -527,7 +527,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya answering with quiet honesty, violet eyes, visible fatigue, intimate cinematic close-up.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** She meets his gaze again but does not offer an explanation. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -542,7 +542,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Envoy observing siblings in silence, black formal clothes, distant lobby framing, restrained ominous mood.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium shot Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium shot Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy watches the exchange, allowing the silence to stretch. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -557,7 +557,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** VMMMM—
 - **Image prompt:** Subtle translucent barrier outside apartment entrance developing a long ripple from an unseen external pressure, night street, cinematic manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Insert shot outside the glass entrance.. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
+  - **Framing and camera:** Insert shot outside the glass entrance. Treat the object/environment as the sole focal subject; keep its scale and orientation consistent with the preceding panel.
   - **Composition and blocking:** The street barrier ripples. A thin distortion travels across its surface from beyond the visible street. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -572,7 +572,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Low tremor
 - **Image prompt:** Akira turning sharply toward glass entrance, alert deep black eyes, injured posture, dim lobby.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira turns toward the entrance as the vibration reaches the lobby floor. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -587,7 +587,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya sensing the barrier's instability, exhausted face, violet eyes focused toward entrance, painterly anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya feels the change and looks toward the barrier. Her expression shifts from anger to concern. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -602,7 +602,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** KRRR…
 - **Image prompt:** Empty night street behind translucent barrier, two irregular ripples crossing its surface, no visible source, vertical cinematic manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Wide exterior view through glass.. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
+  - **Framing and camera:** Wide exterior view through glass. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
   - **Composition and blocking:** A second ripple crosses the barrier at a different angle. The street beyond remains empty to the eye. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -617,7 +617,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Close-up of Envoy's relaxed hand beside black coat, slight pause, accurate anatomy, subtle tension.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up on the Envoy's hand.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up on the Envoy's hand. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** He pauses with one hand near his coat, not reaching for a weapon. His fingers remain still. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Track the small carried record and hands precisely; it belongs to the Envoy and is never confused with the Moonveil Pendant.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -632,7 +632,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Composed black-clad Envoy looking toward destabilizing barrier, restrained concern, no supernatural effects.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium close-up Envoy.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium close-up Envoy. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** For the first time, his attention shifts fully toward the barrier. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -647,7 +647,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** TZZK—
 - **Image prompt:** Apartment lobby facing glass entrance, barrier outside briefly forming a thin irregular gap and bending streetlight, no portal or figure, cinematic manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Wide shot of lobby.. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
+  - **Framing and camera:** Wide shot of lobby. Keep the full spatial relationship legible; preserve the glass entrance, lobby depth, and established screen direction.
   - **Composition and blocking:** The barrier briefly develops a hairline gap. Cold streetlight bends through it, then the distortion closes unevenly. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. The barrier remains outside the glass; show only surface distortion and never a doorway, portal, visible attacker, or physical street damage.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -662,7 +662,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Exhausted Amaya bracing one hand against lobby wall, careful natural anatomy, silver-lavender hair, painterly manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya steadies herself against the wall, conserving what little strength remains. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -677,7 +677,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya giving a small exhausted head shake, violet eyes, restrained expression, cinematic anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium close-up Amaya.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium close-up Amaya. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** She shakes her head once. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -692,7 +692,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Barrier hum fluctuates
 - **Image prompt:** Three-character lobby composition, Envoy facing Akira and Amaya, unstable barrier visible behind glass, painterly manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium shot Envoy and siblings.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium shot Envoy and siblings. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** The Envoy turns back toward them. He keeps his voice even. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -707,7 +707,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira defiant close-up, restrained posture, deep black eyes, dim emergency-lit lobby.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira holds his ground despite his injury. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -722,7 +722,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Calm Envoy close-up, formal neutral expression, black clothing, cinematic anime manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Envoy. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** The Envoy studies Akira for a moment, then answers without embellishment. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -737,7 +737,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya positioning protectively before Akira despite exhaustion, black-clad Envoy facing them, accurate anatomy, manhwa.
 - **Visual execution detail:**
-  - **Framing and camera:** Medium shot.. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
+  - **Framing and camera:** Medium shot. Frame from the waist or chest as appropriate; retain enough negative space to read each character's position and fatigue.
   - **Composition and blocking:** Amaya moves a fraction in front of Akira, though she is too exhausted to raise another defense. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex. Amaya's Chapter 014–015 exhaustion persists; keep her posture economical and do not depict a fresh sustained silver defense.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -752,7 +752,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** Low barrier resonance
 - **Image prompt:** Extreme restrained close-up of Envoy speaking a formal title, calm face, deep lobby shadows, no insignia.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Envoy.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Envoy. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** The Envoy lowers his chin slightly. His words carry formal weight. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -767,7 +767,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Akira confused and wary, close-up deep black eyes, cinematic manhwa lighting.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Akira. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira registers the title but has no context for it. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -782,7 +782,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **SFX:** —
 - **Image prompt:** Amaya's violet eyes widening in recognition, exhausted silver-lavender-haired face, restrained ominous emotion, manhwa close-up.
 - **Visual execution detail:**
-  - **Framing and camera:** Close-up Amaya.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
+  - **Framing and camera:** Close-up Amaya. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Amaya's face changes at the title. She recognizes its significance but does not speak. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
   - **Performance and expression:** Facial acting must be restrained and readable: use eye focus, slight brow tension, jaw set, and small posture changes rather than exaggerated expressions. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
@@ -852,3 +852,16 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - Deliver lineart and color as composition-matched pairs. Any color correction must preserve lineart pose, camera, crop, and prop placement.
 - Keep lettering separate from artwork. Check mobile vertical-scroll readability, dialogue order, SFX placement, and safe margins.
 - Artwork generation, lettering, visual QC, and publisher approval are separate gates. A completed script does not imply any artwork has been generated or approved.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 016 — The Forgotten Name  
+**Audit verdict:** PASS WITH MINOR PRODUCTION FIX  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS WITH MINOR PRODUCTION FIX. Confrontation continues directly from Chapter 015; injury and knowledge boundaries hold. Corrected repeated double punctuation in panel camera/framing labels only; no story or dialogue changed.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
