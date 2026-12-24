@@ -1281,3 +1281,9 @@
 - Completed a full panel-count verification for Saga I Chapters 001–060; all scripts meet the 45–70 narrative-panel requirement (range 48–58).
 
 - Reconciled chapter_roadmap_001-200.md with completed Chapters 054–060 and standardized Saga I as The Broken Moon; removed unsupported early NULL GENESIS conclusion.
+
+
+## 2026-12-24 — Saga II Chapters 061–062
+- Added Chapter 061 — Arcane Academy (52 narrative panels): conditional provisional intake; Oren Halewick's first formal address; orientation-only access.
+- Added Chapter 062 — The New Student (54 narrative panels): Darius Kade introduced as a competitive foil; formal ranking remains Chapter 064.
+- Updated roadmap, character state, current state, next tasks, continuity log and master index.
