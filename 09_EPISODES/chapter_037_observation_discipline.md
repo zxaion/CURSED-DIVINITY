@@ -10,516 +10,468 @@
 **Characters:** Akira Kurogane; Soren Vale; unnamed instructor; background staff  
 **Story function:** Develop Akira's non-physical fundamentals through evidence discipline. He learns to separate direct observation, reported statements, verified conclusions and unknowns. His measurable improvement is more accurate and structured recording—not physical ability, Eidolon awakening or supernatural perception.
 
+# CHAPTER 037 — THE COMMON TABLE
+
+**Project:** SEVEN SAGA  
+**Saga:** I — The Awakening  
+**Block:** II — The Hidden World (Chapters 031–060)  
+**Status:** DRAFT — revised English-master production script  
+**Narrative panel count:** 47 (within the owner-approved 45–70 range)  
+**Chronology:** Direct continuation from Chapter 036; no unsupported elapsed time is stated.  
+**Primary location:** Eclipse Order candidate facility — supervised common room and adjoining public corridor  
+**Characters:** Akira Kurogane; Soren Vale; four unnamed candidates; unnamed common-room attendant  
+**Story function:** Shift from Akira's technical comparison in Chapter 036 to the social reality of academy life. Give the candidate group distinct motivations, let Akira make a cautious first attempt to participate, and establish that his immediate reason for staying is still Amaya—not status, rank or admiration.
+
 ## 1. Chapter intent
 
-Chapter 037 follows Akira's decision at the end of Chapter 036 to learn what he can prove. He attends a supervised introductory instruction session in a designated common room, escorted by Soren. The exercise uses harmless tabletop props and deliberately limited observer statements. It is not a restricted-records exercise, a field simulation or a supernatural test.
+Chapter 037 takes place after the observation session in Chapter 036. Soren escorts Akira through the permitted common-room area while candidates finish their own schedules. The scene is not a training exercise, evidence test, physical drill or restricted-record session.
 
-The first exercise demonstrates a simple mechanical change. Akira correctly records two visible facts but initially risks connecting them without evidence. When the mechanism is revealed, he corrects his notes and distinguishes the confirmed cause from the separate marker position.
+Akira initially stays apart. Candidate C offers him a place at the common table; Candidate D questions whether he belongs there. Rather than escalating the exchange, Akira answers honestly that he does not know whether he belongs, only that the academy may be the best place to learn what he needs to find Amaya.
 
-The second exercise provides three incomplete observer accounts. Akira recognizes that the accounts do not necessarily contradict one another because each observer saw a different portion of the event. He learns to preserve source boundaries rather than combine partial statements into one invented complete account.
+A short conversation lets the four unnamed candidates reveal different reasons for staying at the academy: practical protection, technical craft, curiosity about spirits, and a desire not to depend on others. These are distinct personal motivations, not a new hierarchy or a contest. Candidate D's skepticism remains, but becomes more specific and less performative.
 
-The final timed exercise gives him a measurable result. He records all three changes accurately but omits one temporal relationship. The instructor identifies the specific omission. Akira corrects the sequence only after comparing it with a verified reference. His record keeps the original observations and marks the correction; he does not silently rewrite the evidence.
+Akira participates in one ordinary communal moment without becoming instantly popular or making new close friends. He is offered a place at the table, hears about an introductory public course, and asks to attend as an observer. Approval is limited to that public lesson with Soren present; it does not grant training access, a path, a rank, restricted records or a field role.
 
-The emotional beat is quiet humility: Akira recognizes that he previously treated a gap in information as if it were an answer. He does not become instantly expert. The instructor's feedback is mixed and precise—accurate facts, incomplete order. This is progress with a clear remaining limitation.
+The ending leaves Akira with a modest choice: remain isolated, or accept that learning the hidden world also means understanding the people who live in it. He accepts one seat at the table, but does not mistake that small welcome for progress in the search for Amaya.
 
 ## 2. Canon and continuity locks
 
 ### Akira
 - Preserve established identity: messy layered deep-black hair, deep-black eyes, established face and lean-athletic proportions.
 - Latest owner-approved outfit: predominantly solid-black zip-front hooded jacket; one narrow light stripe on the upper back only; plain white crew-neck T-shirt; loose black cargo joggers with side cargo pockets and narrow blue hanging straps; black-white-blue high-top sneakers. No broad white jacket panels, blue sleeve patch, low-top shoes, extra jewelry, logos or armor.
-- Akira remains provisional supervised observer only and is accompanied by Soren throughout the visit. He stays in the designated common instruction room and adjoining approved corridor.
-- No physical exercise, drills, demonstrations, stretching, partner contact, lifting or training-lane access. This chapter is entirely seated/standing observation and note-taking.
-- The persistent injury originates in Chapter 011; Chapter 024 aggravated the same shoulder/adjacent-side discomfort. No new injury, diagnosis, treatment, recovery date or unsupported symptom.
+- Akira remains provisional supervised observer only, accompanied by Soren. He stays in the public common-room area and designated corridor.
+- No physical exercise, drills, demonstrations, stretching, partner contact, lifting, training-lane access or medical test. No written medical clearance is granted.
+- The persistent injury originates in Chapter 011 and was aggravated in Chapter 024. Do not diagnose it, assign an unsupported side, invent treatment or imply recovery. Mention the injury only where necessary; do not repeat guarded-side phrasing in every panel.
 - Akira remains Stage 0 — Dormant Irregularity, unclassified, with no registered Eidolon path and no reliable supernatural combat ability. No NULL SIGHT, NULL TRACE, NULL DOMAIN, GENESIS NULL, aura, transformation, enhanced reflex, supernatural perception or conscious anomaly activation.
-- His progress is ordinary reasoning and record discipline. Do not frame it as supernatural perception, photographic memory or unexplained genius.
-- Akira must make a genuine, limited mistake: he initially risks inferring a connection between two separate observations, then corrects it when evidence is revealed. In the final task, he accurately records three changes but misses one temporal relation.
-- Keep his emotional register restrained: concentration, a brief embarrassment and practical acceptance. Avoid repeating sarcasm as the only voice.
+- No evidence exercise, report protocol lesson or correction of an observation is repeated here. The chapter is a character and social interaction beat.
+- His motivation remains finding Amaya. A brief moment of ease with candidates must not erase his urgency or turn the group into instant friends.
 
-### Soren Vale
-- Preserve short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat and small eclipse-ring insignia crossed by one narrow silver line near the inner lapel.
-- Soren is Akira's assigned escort for the session. His independent restricted-registry access remains suspended pending review.
-- He does not coach the answers, access restricted records or make promises about Akira's future.
-
-### Instructor and exercise
-- The instructor remains unnamed and professional. No new rank, biography, faction title or recurring identity is established.
-- The exercise uses only harmless public training props: shallow tray, paper marker, sealed sample sleeve, small mechanical indicator, simple lever, opaque screen, cards and mechanical timer.
-- All demonstration changes are visible or later verified by the instructor's reference sheet. No unexplained movement, magic, Eidolon effect or hidden actor.
-- Observer A, B and C are anonymous exercise sources, not named characters or official witness records.
-- The measurable improvement is structural: Akira separates observed facts, reported statements, verified conclusions and unknowns; he records three changes correctly, then identifies and corrects a missing temporal relation after verification.
-- Do not suggest this classroom exercise grants access to restricted registry or field investigations.
+### Soren Vale and candidate group
+- Preserve Soren's established ash-brown hair, muted grey-green eyes, composed face, dark practical long coat and small eclipse-ring insignia crossed by one narrow silver line near the inner lapel.
+- Soren is Akira's assigned escort. His independent restricted-registry access remains suspended; no new authority is gained.
+- Keep the four candidates unnamed and visually distinct only through their established training clothes, posture and behavior. Do not add biographies, family names, ranks, factions or signature abilities.
+- Candidate A is practical and straightforward; Candidate B is thoughtful and technical; Candidate C is curious and socially open; Candidate D is skeptical and self-reliant. Candidate D is not a villain or infiltrator.
+- No candidate becomes Akira's mentor, romantic interest, close friend or permanent rival in this chapter.
 
 ### World, requests and props
-- Maintain designated common instruction room connected to an approved corridor. Akira does not wander unescorted.
+- The common room is a supervised public area with a counter, shared tables, seats, a water station, a public noticeboard and a visible corridor back to the candidate floor. Akira does not enter staff-only areas.
 - Akira's closed bag remains in his custody. Moonveil Pendant stays wrapped, passive and concealed inside; it is not shown, tested or mentioned.
-- Amaya remains missing and off-page. No captivity cutaway, location, condition, message recipient or new clue.
-- Three processes remain distinct and unchanged: Chapter 028 Amaya search pending; Chapter 030 metadata-only provenance comparison approved for queue but not yet performed; Chapter 031 narrow verified-information request pending review.
-- Soren's independent restricted-registry access suspension remains active.
-- No new faction, rank, path, named character, diagnosis, power, supernatural mechanic or Amaya evidence is introduced.
+- Amaya remains missing. This chapter has no captivity cutaway, location, condition, message recipient, new clue or rescue result.
+- Three information processes remain distinct and unchanged: Chapter 028 Amaya search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow verified-information request pending review.
+- Do not introduce a new named character, faction, rank, path, supernatural rule, diagnosis or artifact mechanic.
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime-style character design and painterly full-color environments. Prepare clean, intentional lineart first, then a composition-matched full-color pass. Lettering remains separate.
+Use premium anime-stylized Korean manhwa composition with Japanese anime character identity and painterly full-color environments. The common room should feel lived-in but orderly: shared tables, mismatched chairs, a water station, a public schedule board and ordinary academy notices. Keep the design consistent across panels.
 
-The instruction room should be practical and quiet, not a dramatic laboratory. Establish the tabletop station, instructor position, Akira's seat and Soren's standing position. Use close inserts for the indicator, paper marker, cards, timer and notebook. Maintain consistent object positions between panels so the reader can follow what changed.
+Establish the room's geography early: entrance and corridor at the rear-left, shared table in the center, counter and water station to the right, public noticeboard along the far wall. Akira begins near the entrance with Soren. The candidates occupy one side of the central table. Preserve screen direction when Akira joins them.
 
-The notebook must remain legible as a visual structure but not contain generated readable text. Use simple columns, boxes, arrows and sequence marks. The key distinction should be visible: a fact is not a cause; separate observers can give incomplete but compatible accounts; a verified sequence can correct an omission without erasing the original observation.
+The chapter relies on facial acting, small gestures, personal objects and conversational timing—not power demonstrations or training spectacle. Keep the four candidates distinct through posture and expression rather than exaggerated costume differences. No readable personal data or restricted notice text. Public course text may be represented by a simple generic heading only.
 
-Akira's posture remains ordinary and comfortable. Do not dramatize his injury. No exercise or body-performance montage. Soren remains a quiet escort, not a heroic mentor. Avoid supernatural glow, aura, magical symbols, UI holograms, dramatic countdown overlays or mysterious figures.
-
-No generated dialogue text, watermarks or logos. Keep anatomy and hands accurate, notebook grip natural, five fingers per hand, stable prop continuity and mobile-readable vertical composition.
+Akira's injury is not a visual motif. Do not repeat the same guarded posture in every panel. No physical activity or sudden recovery. Soren remains an escort, not a motivational mentor. Lettering is added separately; no generated speech text, watermark or logos.
 
 ## 4. Panel-by-panel production script
 
 ### PANEL 01
-- **Camera:** Wide establishing shot.
-- **Visual:** In the supervised common instruction room, Soren escorts Akira to a table facing a small demonstration station. Akira's closed bag stays beside his chair.
-- **Dialogue / narration:** Soren: “This session is observation and records only.”
-- **SFX:** Room tone; chair scrape.
-- **Image prompt:** Underground instruction room, supervised common area, Akira and Soren at a table, compact demonstration station in view.
-- **Visual execution:** Establish gallery-to-room geography; Akira remains accompanied.
+- **Camera:** Wide establishing shot, eye-level.
+- **Visual:** The supervised common room is active after the candidate session. Shared tables, a water station and a public noticeboard define the space. Soren enters with Akira; the candidate floor is visible through the corridor behind them.
+- **Dialogue:** —
+- **SFX:** Room tone; cups and chairs.
+- **Image prompt:** Wide premium anime manhwa view of a calm academy common room, shared tables, public noticeboard, water station, Soren and Akira entering, no readable text.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 02
-- **Camera:** Medium shot on instructor.
-- **Visual:** The unnamed instructor places a shallow tray, three sealed sample sleeves, a marker card and a small mechanical indicator on the station.
-- **Dialogue / narration:** Instructor: “Nothing here is restricted. This is a practice record.”
-- **SFX:** Tray clink.
-- **Image prompt:** Professional instructor arranging harmless training props on a clean table.
-- **Visual execution:** No readable institutional text.
+- **Camera:** Medium tracking shot from the entrance.
+- **Visual:** Soren stops at the public-area marker. Akira remains on the permitted side and keeps his closed bag with him.
+- **Dialogue:** Soren: “This room is within your visitor access. The corridor beyond it isn't.”
+- **SFX:** Footsteps stop.
+- **Image prompt:** Soren quietly indicating a public-area boundary to Akira in a clean academy common room, exact established outfits.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 03
 - **Camera:** Close-up on Akira.
-- **Visual:** Akira looks over the items without touching them. His expression is attentive but guarded.
-- **Dialogue / narration:** Akira: “What am I meant to find?”
+- **Visual:** Akira surveys the tables. Most seats are occupied by candidates in small groups; he does not approach them yet.
+- **Dialogue:** Akira: “You make hospitality sound like a perimeter.”
 - **SFX:** —
-- **Image prompt:** Akira studying a simple demonstration station, thoughtful close-up.
-- **Visual execution:** No supernatural visual effect.
+- **Image prompt:** Close-up of Akira Kurogane looking across a busy but calm common room, dry expression, premium anime manhwa.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 04
-- **Camera:** Medium on instructor.
-- **Visual:** The instructor points to a neutral instruction card, keeping the task scope narrow.
-- **Dialogue / narration:** Instructor: “Record what changes. Don't decide why it changed.”
-- **SFX:** Card tap.
-- **Image prompt:** Instructor explaining a simple observation exercise.
-- **Visual execution:** Card text must remain unreadable.
+- **Camera:** Medium shot on Soren.
+- **Visual:** Soren checks the visitor schedule on a plain staff card, then puts it away.
+- **Dialogue:** Soren: “It is a visitor area. I am still responsible for where you go.”
+- **SFX:** Card slides into pocket.
+- **Image prompt:** Soren Vale with a plain staff card in a common room, understated practical acting, no readable data.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 05
-- **Camera:** Over-shoulder on station.
-- **Visual:** The indicator shows a plain neutral position. The tray and sleeves are arranged in a clear initial layout.
-- **Dialogue / narration:** Instructor: “You have one minute to observe the starting state.”
-- **SFX:** Soft room ambience.
-- **Image prompt:** Over-shoulder view of a small tabletop station with indicator, tray and sealed sleeves.
-- **Visual execution:** Make spatial relationships legible.
+- **Camera:** Wide shot across the central table.
+- **Visual:** Candidate A is retaping a practice glove. Candidate B checks a small component case. Candidate C reads a public course leaflet. Candidate D eats quietly with one ear on the room.
+- **Dialogue:** —
+- **SFX:** Paper rustle; cup set down.
+- **Image prompt:** Four unnamed academy candidates at a shared table, differentiated by simple posture and activity, ordinary after-session atmosphere.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 06
-- **Camera:** Close-up on Akira's notebook.
-- **Visual:** Akira writes a short heading and draws the station outline, marking the position of the sleeves.
-- **Dialogue / narration:** —
-- **SFX:** Pencil scratch.
-- **Image prompt:** Notebook with simple geometric sketch, no legible words.
-- **Visual execution:** Notebook remains an ordinary personal item.
+- **Camera:** Medium on Candidate C.
+- **Visual:** Candidate C notices Akira standing apart near the entrance and shifts a spare chair out from the table.
+- **Dialogue:** Candidate C: “There's a seat here, if you're waiting.”
+- **SFX:** Chair scrape.
+- **Image prompt:** Open, curious unnamed candidate offering a chair at a shared table, warm but low-key common-room beat.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 07
-- **Camera:** Medium shot.
-- **Visual:** Soren stays a step behind Akira, not coaching or directing the task.
-- **Dialogue / narration:** Soren: “Use your own method.”
+- **Camera:** Medium close-up on Akira.
+- **Visual:** Akira glances at Soren before answering. He does not assume the invitation changes his visitor status.
+- **Dialogue:** Akira: “Am I allowed to sit?”
 - **SFX:** —
-- **Image prompt:** Soren observing quietly behind seated Akira.
-- **Visual execution:** Keep Soren's composed appearance.
+- **Image prompt:** Akira asking Soren for permission before joining candidates at a shared table, restrained expression.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 08
-- **Camera:** Insert on indicator.
-- **Visual:** The instructor moves a small lever behind an opaque screen. The indicator shifts one position; no light or energy effect occurs.
-- **Dialogue / narration:** Instructor: “Change one.”
-- **SFX:** CLICK.
-- **Image prompt:** Close detail of a simple mechanical indicator changing position on a training station.
-- **Visual execution:** Purely mechanical demonstration.
+- **Camera:** Medium on Soren.
+- **Visual:** Soren checks the public visitor marker and gives a brief nod.
+- **Dialogue:** Soren: “At that table. I stay in the room.”
+- **SFX:** Soft movement.
+- **Image prompt:** Soren confirming limited public-area access, common-room map and clear sightlines.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 09
-- **Camera:** Close-up on Akira's eyes.
-- **Visual:** Akira notices the indicator position, then checks the tray and sleeves.
-- **Dialogue / narration:** —
-- **SFX:** —
-- **Image prompt:** Akira's deep-black eyes tracking a tabletop indicator and surrounding objects.
-- **Visual execution:** Ordinary visual attention only.
+- **Camera:** Two-shot, Akira and Candidate C.
+- **Visual:** Candidate C moves the spare chair into the open space without making a ceremony of it.
+- **Dialogue:** Candidate C: “It isn't a test. The chair is just a chair.”
+- **SFX:** Chair legs tap floor.
+- **Image prompt:** Candidate C casually making space for Akira at a shared table, natural body language.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 10
-- **Camera:** Insert on tray.
-- **Visual:** A small paper marker lies at a slight angle beside the tray. No other object appears moved.
-- **Dialogue / narration:** —
-- **SFX:** Paper rustle.
-- **Image prompt:** Close view of a paper marker angled beside a shallow tray.
-- **Visual execution:** Do not suggest tampering.
+- **Camera:** Close-up on Candidate D.
+- **Visual:** Candidate D looks up from the cup, skeptical rather than openly hostile.
+- **Dialogue:** Candidate D: “He's the provisional observer from the floor?”
+- **SFX:** Cup touches saucer.
+- **Image prompt:** Unnamed skeptical candidate looking toward Akira across a shared table, restrained expression.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 11
-- **Camera:** Medium close-up on Akira.
-- **Visual:** Akira writes the indicator position and marker angle separately, leaving space for later notes.
-- **Dialogue / narration:** —
-- **SFX:** Pencil scratch.
-- **Image prompt:** Akira recording separate observations in a notebook.
-- **Visual execution:** No legible writing.
+- **Camera:** Medium two-shot across table.
+- **Visual:** Akira remains standing beside the chair. Candidate A finishes retaping the glove and looks over.
+- **Dialogue:** Akira: “That description keeps getting longer.”
+- **SFX:** Tape tears.
+- **Image prompt:** Akira replying with dry humor while the candidate group looks on, conversational common-room scene.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 12
-- **Camera:** Medium shot on instructor.
-- **Visual:** The instructor waits without prompting Akira toward an explanation.
-- **Dialogue / narration:** Instructor: “What do you know so far?”
-- **SFX:** —
-- **Image prompt:** Instructor asking a question across a training table.
-- **Visual execution:** Neutral, non-adversarial.
+- **Camera:** Medium on Candidate D.
+- **Visual:** Candidate D sets the cup down and gestures toward the empty visitor marker beside Akira.
+- **Dialogue:** Candidate D: “It doesn't explain why you're here.”
+- **SFX:** Cup tap.
+- **Image prompt:** Candidate D asking a direct question, other candidates listening without crowding Akira.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 13
 - **Camera:** Close-up on Akira.
-- **Visual:** Akira answers while looking at the station rather than the instructor.
-- **Dialogue / narration:** Akira: “The indicator moved. The marker is angled.”
-- **SFX:** —
-- **Image prompt:** Akira calmly stating two visible facts.
-- **Visual execution:** Dialogue is concise.
+- **Visual:** Akira looks back at Candidate D. The humor leaves his face, but his voice stays even.
+- **Dialogue:** Akira: “I'm trying to find my sister.”
+- **SFX:** Room ambience lowers.
+- **Image prompt:** Akira answering honestly in a quiet close-up, emotion restrained, no melodrama.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 14
-- **Camera:** Medium on instructor.
-- **Visual:** The instructor nods once.
-- **Dialogue / narration:** Instructor: “Good. What caused it?”
+- **Camera:** Medium on Candidate C.
+- **Visual:** Candidate C's expression changes from casual interest to sympathy, but does not ask for details.
+- **Dialogue:** Candidate C: “Then I hope you get an answer.”
 - **SFX:** —
-- **Image prompt:** Instructor asking a follow-up, neutral expression.
-- **Visual execution:** Do not reveal cause yet.
+- **Image prompt:** Candidate C responding with simple empathy, no intrusive curiosity.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 15
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira pauses before answering. His pen hovers above the page.
-- **Dialogue / narration:** Akira: “I don't know.”
-- **SFX:** —
-- **Image prompt:** Akira deliberately withholding an unsupported conclusion.
-- **Visual execution:** Show thoughtful restraint, not confusion.
+- **Camera:** Insert on Candidate A's hands.
+- **Visual:** Candidate A finishes securing the glove tape and places the glove beside a used roll of tape.
+- **Dialogue:** Candidate A: “I stay because I want to be useful when someone needs help.”
+- **SFX:** Tape roll set down.
+- **Image prompt:** Hands finishing a simple equipment repair, practical motivation shown through action, no combat.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 16
-- **Camera:** Wide shot of station.
-- **Visual:** The instructor removes the opaque screen, revealing the small lever connected to the indicator. The marker remains separate.
-- **Dialogue / narration:** Instructor: “Now you can see the mechanism.”
-- **SFX:** Screen slide.
-- **Image prompt:** Tabletop demonstration station with visible simple lever linkage.
-- **Visual execution:** Keep mechanics ordinary and understandable.
+- **Camera:** Medium on Candidate A.
+- **Visual:** Candidate A gives a small shrug, not presenting the answer as a boast.
+- **Dialogue:** Candidate A: “Being able to keep someone safe is enough of a reason.”
+- **SFX:** —
+- **Image prompt:** Candidate A speaking plainly at academy table, grounded and unshowy.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 17
-- **Camera:** Insert on lever.
-- **Visual:** The instructor moves the lever again. The indicator shifts in the same direction.
-- **Dialogue / narration:** Instructor: “The lever changes the indicator.”
-- **SFX:** CLICK.
-- **Image prompt:** Close-up of simple lever and mechanical indicator responding.
-- **Visual execution:** No supernatural effect.
+- **Camera:** Insert on Candidate B's component case.
+- **Visual:** Candidate B aligns two small pieces and checks their fit, then closes the case.
+- **Dialogue:** Candidate B: “I like making things that work the same way twice.”
+- **SFX:** Case click.
+- **Image prompt:** Close-up of a candidate aligning harmless small training components in a case, technical but non-magical.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 18
-- **Camera:** Medium close-up on Akira.
-- **Visual:** Akira compares the lever movement with his earlier notes and adds a connecting arrow.
-- **Dialogue / narration:** Akira: “That part is confirmed.”
-- **SFX:** Pencil scratch.
-- **Image prompt:** Akira comparing notebook observations with visible lever mechanism.
-- **Visual execution:** Do not make the conclusion broader than evidence.
+- **Camera:** Medium on Candidate B.
+- **Visual:** Candidate B looks up briefly, thoughtful and reserved.
+- **Dialogue:** Candidate B: “A reliable tool helps more people than a perfect demonstration.”
+- **SFX:** —
+- **Image prompt:** Candidate B explaining a practical interest in a common room, calm technical personality.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 19
-- **Camera:** Insert on marker.
-- **Visual:** The instructor lifts the paper marker using a separate tool and places it flat. The lever remains untouched.
-- **Dialogue / narration:** Instructor: “The marker was separate.”
-- **SFX:** Paper tap.
-- **Image prompt:** Instructor repositioning a paper marker with a simple tool, lever in background.
-- **Visual execution:** Make separation of mechanisms clear.
+- **Camera:** Close-up on Candidate C and leaflet.
+- **Visual:** The public leaflet shows a simple illustration of a small spirit silhouette beside a book icon; no text is readable.
+- **Dialogue:** Candidate C: “I want to understand spirits before people decide what they are.”
+- **SFX:** Paper rustle.
+- **Image prompt:** Candidate C holding a generic public introductory course leaflet with simple spirit illustration, no legible text.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 20
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira looks at the marker, then crosses out a small tentative arrow in his notes.
-- **Dialogue / narration:** Akira: “I almost connected two things that weren't connected.”
-- **SFX:** Pencil rub.
-- **Image prompt:** Akira correcting his notebook, restrained expression.
-- **Visual execution:** Cross-out is a normal revision, not failure.
+- **Camera:** Medium on Candidate C.
+- **Visual:** Candidate C folds the leaflet once and puts it beside the cup.
+- **Dialogue:** Candidate C: “Most people only look when something goes wrong.”
+- **SFX:** —
+- **Image prompt:** Candidate C thoughtful expression beside folded leaflet, everyday academy environment.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 21
-- **Camera:** Medium two-shot.
-- **Visual:** Soren watches Akira's correction, saying nothing at first.
-- **Dialogue / narration:** —
-- **SFX:** Room tone.
-- **Image prompt:** Soren and Akira at the table, instructor in background.
-- **Visual execution:** No sentimental mentor framing.
+- **Camera:** Medium on Candidate D.
+- **Visual:** Candidate D looks down at the cup before speaking, revealing a more personal seriousness beneath the skeptical tone.
+- **Dialogue:** Candidate D: “I don't want to be the person everyone has to carry.”
+- **SFX:** Cup rotates softly.
+- **Image prompt:** Candidate D speaking quietly, defensive edge softened, no dramatic backstory.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 22
-- **Camera:** Medium on instructor.
-- **Visual:** The instructor places a second card beside the station.
-- **Dialogue / narration:** Instructor: “Next part. You will receive three statements from three observers.”
-- **SFX:** Card tap.
-- **Image prompt:** Instructor placing three separate note cards on a tabletop.
-- **Visual execution:** Cards have no readable text.
+- **Camera:** Close-up on Akira.
+- **Visual:** Akira listens without turning the answers into a competition. His gaze moves from one candidate to the next.
+- **Dialogue:** Akira: “So nobody joined for the same reason.”
+- **SFX:** —
+- **Image prompt:** Akira listening thoughtfully to four candidates, layered character expressions, cinematic manhwa.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 23
-- **Camera:** Overhead shot.
-- **Visual:** Three cards are arranged in a row, each with a different simple symbol to distinguish source A, B and C.
-- **Dialogue / narration:** —
-- **SFX:** —
-- **Image prompt:** Overhead view of three anonymous source cards with distinct abstract symbols.
-- **Visual execution:** Do not imply official classified records.
+- **Camera:** Wide table composition.
+- **Visual:** The group settles into a brief silence. The common room continues around them; no one treats the conversation as a formal introduction.
+- **Dialogue:** —
+- **SFX:** Distant conversation.
+- **Image prompt:** Shared table with four candidates and Akira, ordinary social atmosphere, natural spacing.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 24
-- **Camera:** Close-up on card A.
-- **Visual:** The first card shows a simple sketch of the indicator in its changed position.
-- **Dialogue / narration:** Instructor (off): “Observer A saw the indicator move.”
-- **SFX:** —
-- **Image prompt:** Simple icon-like sketch of a mechanical indicator on a blank card.
-- **Visual execution:** No legible text.
+- **Camera:** Medium on Candidate A.
+- **Visual:** Candidate A notices Akira has not taken the seat and nudges the chair outward with one foot.
+- **Dialogue:** Candidate A: “You can sit before the chair gets offended.”
+- **SFX:** Chair scrape.
+- **Image prompt:** Candidate A casually inviting Akira to sit, light humor at the shared table.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 25
-- **Camera:** Close-up on card B.
-- **Visual:** The second card depicts the marker at an angle beside the tray.
-- **Dialogue / narration:** Instructor (off): “Observer B saw the marker angled.”
-- **SFX:** —
-- **Image prompt:** Simple sketch of an angled paper marker beside a tray.
-- **Visual execution:** Keep it a separate observation.
+- **Camera:** Close-up on Akira.
+- **Visual:** Akira allows a small, reluctant smile and takes the seat without moving the chair noisily.
+- **Dialogue:** Akira: “I'll risk it.”
+- **SFX:** Chair settles.
+- **Image prompt:** Akira sitting at the common table, understated expression, exact approved outfit.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 26
-- **Camera:** Close-up on card C.
-- **Visual:** The third card shows the opaque screen covering the lever during the first change.
-- **Dialogue / narration:** Instructor (off): “Observer C did not see the lever.”
-- **SFX:** —
-- **Image prompt:** Simple sketch of an opaque screen obscuring a small lever.
-- **Visual execution:** No additional information.
+- **Camera:** Insert on the tabletop.
+- **Visual:** A spare cup is placed at Akira's side. The others keep their own belongings in their own spaces.
+- **Dialogue:** Candidate C: “Water. The tea tastes like the kettle.”
+- **SFX:** Cup set down.
+- **Image prompt:** Simple cup of water placed beside Akira at a shared table, hands anatomically natural.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 27
 - **Camera:** Medium close-up on Akira.
-- **Visual:** Akira arranges his notes into three source columns.
-- **Dialogue / narration:** Akira: “They saw different parts.”
-- **SFX:** Pencil scratch.
-- **Image prompt:** Akira organizing observations by source in notebook.
-- **Visual execution:** Make column separation visible without readable writing.
+- **Visual:** Akira looks into the cup, then toward Candidate C.
+- **Dialogue:** Akira: “That's a very specific warning.”
+- **SFX:** —
+- **Image prompt:** Akira reacting to a small joke at the academy table, natural conversational framing.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 28
-- **Camera:** Medium on instructor.
-- **Visual:** The instructor asks whether the statements contradict each other.
-- **Dialogue / narration:** Instructor: “Do these accounts conflict?”
-- **SFX:** —
-- **Image prompt:** Instructor questioning Akira at the observation table.
-- **Visual execution:** Keep calm classroom atmosphere.
+- **Camera:** Medium on Candidate C.
+- **Visual:** Candidate C gestures toward the water station with the leaflet.
+- **Dialogue:** Candidate C: “The kettle has a reputation.”
+- **SFX:** Light chair creak.
+- **Image prompt:** Candidate C delivering a dry joke, common room background.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 29
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira studies the cards again.
-- **Dialogue / narration:** Akira: “Not necessarily. None of them claims to have seen everything.”
-- **SFX:** —
-- **Image prompt:** Akira comparing three simple source cards, analytical expression.
-- **Visual execution:** Reasoning based only on supplied statements.
+- **Camera:** Reaction shot on Candidate B.
+- **Visual:** Candidate B almost smiles but returns to the component case.
+- **Dialogue:** Candidate B: “It's earned.”
+- **SFX:** Case latch clicks.
+- **Image prompt:** Candidate B's restrained amusement at the shared table, subtle facial acting.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 30
-- **Camera:** Insert on notebook.
-- **Visual:** Akira draws three separate boxes and a shared timeline line beneath them.
-- **Dialogue / narration:** —
-- **SFX:** Pencil scratch.
-- **Image prompt:** Notebook showing three separate source boxes connected to a simple timeline.
-- **Visual execution:** No readable text.
+- **Camera:** Medium on Candidate D.
+- **Visual:** Candidate D finally looks directly at Akira rather than at his visitor marker.
+- **Dialogue:** Candidate D: “You said you're here for your sister. What do you expect this place to do?”
+- **SFX:** —
+- **Image prompt:** Candidate D asking Akira a serious question across the shared table, no hostility.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 31
-- **Camera:** Medium shot.
-- **Visual:** The instructor turns over a final card. It states that the lever was moved while hidden, but the wording remains unreadable to the viewer.
-- **Dialogue / narration:** Instructor: “This is the verified sequence.”
-- **SFX:** Card flip.
-- **Image prompt:** Instructor revealing a final training card at a tabletop exercise.
-- **Visual execution:** Card writing must be illegible.
+- **Camera:** Close-up on Akira.
+- **Visual:** Akira does not pretend the academy can promise an outcome.
+- **Dialogue:** Akira: “I expect it to teach me what I don't know. I haven't earned anything beyond that.”
+- **SFX:** —
+- **Image prompt:** Akira giving a plain honest answer, deep-black eyes, subdued common-room lighting.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 32
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira compares the sequence to the three observer accounts and marks each as compatible, not complete.
-- **Dialogue / narration:** Akira: “They can all be accurate and still be incomplete.”
-- **SFX:** —
-- **Image prompt:** Akira making a careful comparison in his notebook.
-- **Visual execution:** Avoid presenting this as extraordinary genius.
+- **Camera:** Medium on Soren.
+- **Visual:** Soren listens from the permitted nearby seat, not interrupting or answering for Akira.
+- **Dialogue:** —
+- **SFX:** Room tone.
+- **Image prompt:** Soren quietly observing the conversation, composed, not acting as mentor.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 33
-- **Camera:** Medium on Soren.
-- **Visual:** Soren finally speaks, voice even.
-- **Dialogue / narration:** Soren: “That's the distinction you missed before.”
-- **SFX:** —
-- **Image prompt:** Soren speaking quietly beside the training table.
-- **Visual execution:** No new lore.
+- **Camera:** Medium on Candidate D.
+- **Visual:** Candidate D considers the answer and gives a small, reluctant nod.
+- **Dialogue:** Candidate D: “At least that's an answer.”
+- **SFX:** Cup touches table.
+- **Image prompt:** Candidate D acknowledging Akira's honesty without becoming friendly.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 34
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira looks up, acknowledging the point.
-- **Dialogue / narration:** Akira: “I treated a gap like an answer.”
-- **SFX:** —
-- **Image prompt:** Akira recognizing his earlier reasoning error.
-- **Visual execution:** Emotional beat: humility, not self-loathing.
+- **Camera:** Insert on the public noticeboard.
+- **Visual:** A simple public course card reads only “INTRODUCTORY EIDOLON STUDIES” with six small neutral icons. No roster or restricted information is present.
+- **Dialogue:** —
+- **SFX:** Paper pinned.
+- **Image prompt:** Public academy noticeboard with a generic introductory Eidolon studies course card and six simple discipline icons, no extra readable details.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 35
-- **Camera:** Wide shot of room.
-- **Visual:** The instructor clears the demonstration station and sets a second, slightly different arrangement.
-- **Dialogue / narration:** Instructor: “One final record. This time, you have less time.”
-- **SFX:** Tray slide.
-- **Image prompt:** Instructor resetting a simple tabletop observation task.
-- **Visual execution:** Do not turn this into a physical test.
+- **Camera:** Medium shot on Candidate B.
+- **Visual:** Candidate B notices Akira looking at the course card through the open doorway.
+- **Dialogue:** Candidate B: “That class is mostly terms and history. No practical work.”
+- **SFX:** —
+- **Image prompt:** Candidate B pointing out an introductory public lecture card, common room and corridor in depth.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 36
-- **Camera:** Insert on station.
-- **Visual:** A small indicator, two paper markers and a sealed sleeve are visible. Their positions are clearly distinct.
-- **Dialogue / narration:** —
-- **SFX:** Soft click.
-- **Image prompt:** Second tabletop station layout with three harmless objects.
-- **Visual execution:** Maintain visual clarity.
+- **Camera:** Close-up on Akira.
+- **Visual:** Akira looks back at Soren, considering whether it falls within his permitted access.
+- **Dialogue:** Akira: “Could I attend as an observer?”
+- **SFX:** —
+- **Image prompt:** Akira asking Soren about a public introductory lecture, restrained curiosity.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 37
-- **Camera:** Close-up on Akira's notebook.
-- **Visual:** Akira writes a brief source-and-time grid before the demonstration begins.
-- **Dialogue / narration:** —
-- **SFX:** Pencil scratch.
-- **Image prompt:** Notebook with an empty structured observation grid, no readable writing.
-- **Visual execution:** This is the measurable method improvement.
+- **Camera:** Medium on Soren.
+- **Visual:** Soren checks the posted notice, then gives a limited answer.
+- **Dialogue:** Soren: “One public session, with me present. It changes none of your restrictions.”
+- **SFX:** —
+- **Image prompt:** Soren confirming one limited public lecture visit, professional tone, public noticeboard behind.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 38
-- **Camera:** Medium shot on instructor.
-- **Visual:** The instructor starts a plain mechanical timer and begins the sequence.
-- **Dialogue / narration:** Instructor: “Begin.”
-- **SFX:** TICK.
-- **Image prompt:** Instructor starting a small mechanical timer beside the demonstration station.
-- **Visual execution:** No dramatic countdown graphics.
+- **Camera:** Close-up on Akira.
+- **Visual:** Akira nods, accepting the limitation without trying to bargain for more.
+- **Dialogue:** Akira: “One class is better than guessing at the vocabulary.”
+- **SFX:** —
+- **Image prompt:** Akira acknowledging a limited introductory lesson, slight resolve.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 39
-- **Camera:** Series-style medium shot.
-- **Visual:** The instructor shifts one marker, opens the sealed sleeve and moves the indicator in three distinct steps, pausing briefly between each.
-- **Dialogue / narration:** —
-- **SFX:** TAP. ZIP. CLICK.
-- **Image prompt:** Instructor performing three separate small tabletop changes in a controlled sequence.
-- **Visual execution:** Keep actions clearly separated and trackable.
+- **Camera:** Wide shot of the room.
+- **Visual:** The candidates return to their own small tasks. The conversation is over naturally, without a promise to meet again.
+- **Dialogue:** —
+- **SFX:** Room ambience rises.
+- **Image prompt:** Four unnamed candidates returning to their activities at a shared table, no dramatic friendship pose.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 40
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira records each change in its own row, glancing between the station and the timer without rushing to infer causes.
-- **Dialogue / narration:** —
-- **SFX:** Pencil scratch.
-- **Image prompt:** Akira writing concise observations while watching a simple tabletop sequence.
-- **Visual execution:** No enhanced speed or perception.
+- **Camera:** Medium on Candidate C.
+- **Visual:** Candidate C folds the leaflet and slides it back into a shared public stack.
+- **Dialogue:** Candidate C: “The card stays there. You won't need an invitation.”
+- **SFX:** Paper slide.
+- **Image prompt:** Candidate C returning public leaflet to common stack, casual and welcoming.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 41
-- **Camera:** Insert on timer.
-- **Visual:** The timer stops. Akira's page contains three separate entries and one blank cause column.
-- **Dialogue / narration:** Instructor (off): “Time.”
-- **SFX:** DING.
-- **Image prompt:** Small mechanical timer stopping beside a notebook with structured rows.
-- **Visual execution:** No readable text.
+- **Camera:** Medium on Candidate A.
+- **Visual:** Candidate A picks up the retaped glove and checks the seam once before putting it away.
+- **Dialogue:** —
+- **SFX:** Tape rustle.
+- **Image prompt:** Candidate A checking repaired practice glove, no physical drill.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 42
-- **Camera:** Medium on instructor.
-- **Visual:** The instructor compares Akira's entries against the verified sequence sheet.
-- **Dialogue / narration:** Instructor: “Three changes recorded. One detail is missing.”
-- **SFX:** Paper shuffle.
-- **Image prompt:** Instructor checking a trainee's observation notes against a reference sheet.
-- **Visual execution:** No visible legible text.
+- **Camera:** Medium on Candidate B.
+- **Visual:** Candidate B closes the component case and stands to return it to the public storage shelf.
+- **Dialogue:** —
+- **SFX:** Case latch.
+- **Image prompt:** Candidate B carrying a small harmless component case, common room continuity.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 43
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira checks his own notes and sees he omitted the order in which the sleeve was opened relative to the indicator shift.
-- **Dialogue / narration:** Akira: “I recorded both. I missed which came first.”
-- **SFX:** —
-- **Image prompt:** Akira identifying a sequencing omission in his notebook.
-- **Visual execution:** Show precise, modest error.
+- **Camera:** Medium on Candidate D.
+- **Visual:** Candidate D rises with the cup and pauses beside the table.
+- **Dialogue:** Candidate D: “Don't mistake a seat for a place in the field.”
+- **SFX:** Chair movement.
+- **Image prompt:** Candidate D leaving the table with a final boundary-setting line, firm but not cruel.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 44
-- **Camera:** Medium on instructor.
-- **Visual:** The instructor points to the blank sequence field.
-- **Dialogue / narration:** Instructor: “Your facts are accurate. Your order isn't complete.”
-- **SFX:** Finger tap.
-- **Image prompt:** Instructor giving specific feedback over an observation worksheet.
-- **Visual execution:** Do not frame as a failure.
+- **Camera:** Close-up on Akira.
+- **Visual:** Akira watches Candidate D leave, then gives a small nod. He understands the warning without taking it as a personal challenge.
+- **Dialogue:** Akira: “I won't.”
+- **SFX:** —
+- **Image prompt:** Akira responding quietly from the table, not defensive or triumphant.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 45
-- **Camera:** Close-up on Akira's notebook.
-- **Visual:** Akira adds a simple numbered sequence after checking the reference sheet. His earlier entries remain intact.
-- **Dialogue / narration:** —
-- **SFX:** Pencil scratch.
-- **Image prompt:** Notebook with three observation rows and a corrected sequence notation, text illegible.
-- **Visual execution:** Corrections remain traceable; don't erase original observations.
+- **Camera:** Medium two-shot, Akira and Soren.
+- **Visual:** Soren gestures toward the corridor. The public lecture card remains visible in the background.
+- **Dialogue:** Soren: “We can register you for that one session.” Akira: “I'll be there.”
+- **SFX:** Footsteps begin.
+- **Image prompt:** Soren and Akira preparing to leave the common room, public course card in background.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 46
-- **Camera:** Medium two-shot.
-- **Visual:** Akira looks toward Soren, then back to the instructor.
-- **Dialogue / narration:** Akira: “How often do I get to verify the sequence?”
-- **SFX:** —
-- **Image prompt:** Akira asking a practical question in the instruction room.
-- **Visual execution:** No emotional overstatement.
+- **Camera:** Wide corridor shot.
+- **Visual:** Akira and Soren leave through the public corridor. The common room remains visible behind them, active and ordinary.
+- **Dialogue:** —
+- **SFX:** Footsteps recede.
+- **Image prompt:** Vertical wide shot of Akira and Soren leaving a warm common room into a quiet supervised corridor, consistent character design.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 47
-- **Camera:** Medium on instructor.
-- **Visual:** The instructor answers directly.
-- **Dialogue / narration:** Instructor: “When a second source or a controlled replay is available. If neither exists, mark it unknown.”
-- **SFX:** —
-- **Image prompt:** Instructor explaining verification limits, calm professional tone.
-- **Visual execution:** No access to restricted archives.
-
-### PANEL 48
-- **Camera:** Close-up on Akira.
-- **Visual:** Akira writes one final small note and closes the notebook.
-- **Dialogue / narration:** Akira: “Unknown is still a result.”
-- **SFX:** Notebook close.
-- **Image prompt:** Akira closing his notebook after a careful observation exercise.
-- **Visual execution:** Ordinary learning moment.
-
-### PANEL 49
-- **Camera:** Medium on Soren.
-- **Visual:** Soren gestures toward the exit, remaining beside Akira.
-- **Dialogue / narration:** Soren: “That's enough for today.”
-- **SFX:** Footsteps begin.
-- **Image prompt:** Soren accompanying Akira from the supervised instruction room.
-- **Visual execution:** Escort relationship maintained.
-
-### PANEL 50
-- **Camera:** Tracking shot in corridor.
-- **Visual:** Akira walks beside Soren, holding his notebook; his closed bag remains carried carefully.
-- **Dialogue / narration:** Akira: “I got more right by claiming less.”
-- **SFX:** Footsteps.
-- **Image prompt:** Akira and Soren walking through an underground common corridor.
-- **Visual execution:** No abrupt shoulder movement.
-
-### PANEL 51
-- **Camera:** Close-up on Soren.
-- **Visual:** Soren gives a brief side glance.
-- **Dialogue / narration:** Soren: “You got more right because you checked.”
-- **SFX:** —
-- **Image prompt:** Soren replying in a restrained practical manner.
-- **Visual execution:** Avoid motivational speech.
-
-### PANEL 52
-- **Camera:** Close-up on Akira's notebook.
-- **Visual:** The last visible page has separate sections for observed, reported, verified and unknown, represented by simple lines and symbols.
-- **Dialogue / narration:** —
-- **SFX:** Paper rustle.
-- **Image prompt:** Notebook page with four distinct blank-labelled sections, no readable words.
-- **Visual execution:** No magic symbols or classified content.
-
-### PANEL 53
-- **Camera:** Vertical medium-wide closing shot.
-- **Visual:** Akira and Soren continue along the designated corridor. The instruction room door closes behind them. Akira keeps the notebook with him; the bag remains shut.
-- **Dialogue / narration:** Akira (thought): “A missing answer isn't permission to invent one.”
-- **SFX:** Door latch; footsteps fade.
-- **Image prompt:** Akira and Soren walking down a quiet underground corridor, restrained reflective mood, premium anime manhwa.
-- **Visual execution:** No cliffhanger figure, Amaya insert, pendant reveal or power effect.
+- **Camera:** Final close-up on Akira.
+- **Visual:** Akira glances once toward the open doorway. He has not found Amaya, but he is no longer treating every person here as an obstacle.
+- **Dialogue:** Akira (thought): “I still have to find her. I don't have to do it by standing alone.”
+- **SFX:** Quiet room tone.
+- **Image prompt:** Restrained final close-up of Akira looking back toward an ordinary academy common room, thoughtful resolve, premium anime manhwa.
+- **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ## 5. Chapter-end state and Chapter 038 handoff
 
-- Akira remains provisional supervised observer only. No physical practice, field access or unsupervised movement occurs.
-- Akira demonstrates a measurable non-physical improvement: he separates direct observations from explanations, preserves distinct source accounts and records three changes accurately.
-- His remaining limitation is concrete: he initially omits one temporal relation and must verify it before correcting the sequence.
-- His notes preserve the original observations and mark the correction rather than silently rewriting the record.
-- Akira remains Stage 0, unclassified, with no registered path, power or supernatural perception.
-- Persistent injury remains unresolved; no diagnosis, treatment or recovery timeline is added.
-- Soren's restricted-registry access suspension remains unchanged.
-- Amaya remains missing and off-page. All three existing information processes remain separate and retain their previous statuses.
+- Akira remains provisional supervised observer only, Stage 0 and unclassified. No power, path, rank, field role, physical practice or medical clearance is gained.
+- Akira attends one ordinary communal conversation. Candidate A, B, C and D reveal different motivations, but remain unnamed background-level candidates; no friendship, mentorship or rivalry is established.
+- Candidate D's skepticism remains, now expressed as a clear boundary about field participation rather than an escalating personal conflict.
+- Akira is approved for one public introductory Eidolon studies session with Soren present. This grants no restricted-record access, training-lane access or status change.
+- Akira's motivation remains finding Amaya. The social beat does not resolve or lessen the urgency of that search.
+- Amaya remains missing and off-page. The three information processes remain separate and unchanged.
 - Moonveil Pendant remains wrapped, passive, concealed inside Akira's closed bag and in his custody.
-- Chapter 038 should test judgment and recovery limits through a non-physical decision with practical consequences, or another safe supervised task. Do not repeat this exact tabletop observation exercise. If any physical element is proposed, it remains prohibited until written medical clearance.
+- Soren's independent restricted-registry access suspension remains active.
+- Persistent injury remains unresolved. There is no diagnosis, treatment, recovery date or clearance.
+- Chapter 038 follows with a separate supervised public-service handover exercise. It must not repeat this common-room conversation or introduce another tabletop evidence exercise. Akira's mistake and its practical consequence remain specific to Chapter 038.
 
 ## 6. Production and continuity QA
 
-- [x] Narrative panel count is 53, within the 45–70 inclusive rule.
-- [x] Panel numbering is sequential from 01 to 53.
-- [x] Chapter continues from Chapter 036's observation-and-evidence handoff.
-- [x] Akira remains supervised and inside approved common areas.
+- [x] Narrative panel count is 47, sequential from 01 to 47 and within the 45–70 inclusive rule.
+- [x] Chapter has a new character/social focus; it does not repeat the report-versus-conclusion exercise from the superseded draft.
+- [x] Four candidates remain unnamed; no new recurring identities or relationships are established.
+- [x] Akira remains escorted and inside approved common areas.
 - [x] No physical training, exercise, demonstration, sparring or medical assumption.
-- [x] Akira makes a limited reasoning error and corrects it based on visible evidence.
-- [x] The final exercise has a measurable result and a specific remaining limitation.
-- [x] Direct observation, reported statement, verified conclusion and unknown remain distinct.
-- [x] Latest Akira outfit and Soren design are preserved.
-- [x] Soren's restricted-registry access suspension is not reversed.
-- [x] Amaya remains off-page; three information processes remain separate and unchanged.
+- [x] The public introductory course does not grant records access, rank, path or field access.
+- [x] Akira's injury remains unresolved and is not repeatedly foregrounded.
+- [x] Amaya remains off-page; all three information processes remain separate and unchanged.
 - [x] Moonveil Pendant remains passive and concealed.
-- [x] No path, power, supernatural perception, faction, rank, diagnosis or new lore mechanic is introduced.
+- [x] Latest Akira outfit and Soren design are preserved.
+- [x] No new faction, rank, path, power, diagnosis, supernatural mechanic or lore is introduced.
 - [ ] Artwork generation, lettering, visual QC and publisher approval remain separate pending gates.
