@@ -12,7 +12,7 @@ The Guild's central question is not simply who betrayed it. It is whether the in
 
 The arc follows three parallel objectives:
 
-1. **Maelin Rusk:** establish responsibility and enforce the First Ledger Rule without exposing protected identities.
+1. **Ayaka Narita:** establish responsibility and enforce the First Ledger Rule without exposing protected identities.
 2. **Kael Veyron:** retain control over the identity key, protect endangered contacts, and decide what evidence can safely be disclosed while resisting his Forced Soul Covenant.
 3. **Astaroth's retrieval network:** reconstruct enough of the compromised chain to locate protected people and exploit the Guild's divided response.
 
@@ -28,16 +28,16 @@ The answer is not a clean institutional victory. The Guild can establish part of
 
 ### Movement I — The Claim That Will Not Close
 
-**Inciting development:** Maelin Rusk reopens the Claims record connected to Operation Glass Reliquary after a new discrepancy appears between a surviving contract reference and the Archive's event evidence.
+**Inciting development:** Ayaka Narita reopens the Claims record connected to Operation Glass Reliquary after a new discrepancy appears between a surviving contract reference and the Archive's event evidence.
 
 The discrepancy is specific: a contract marked as completed contains a transport verification that does not match the route custodian's surviving record. It is enough to justify renewed scrutiny, but not enough to prove who altered the chain.
 
 **Key beats:**
 - Maelin requests a limited review under the Claims function, recording the purpose and keeping protected identities sealed.
-- Dain Orrel insists that the review must not become an uncontrolled release of the Ash Register.
-- Corven Hale warns that other factions may interpret a public admission as proof that Guild routes can no longer be trusted.
-- Neris Quill confirms that the surviving Archive fragments are incomplete and that no single repository can authenticate the entire chain.
-- Sera Venn identifies an obsolete route reference that should have been retired after the original Lantern Quarter network was abandoned.
+- Masato Sugiyama insists that the review must not become an uncontrolled release of the Ash Register.
+- Emmerich Vaust warns that other factions may interpret a public admission as proof that Guild routes can no longer be trusted.
+- Megumi Kondo confirms that the surviving Archive fragments are incomplete and that no single repository can authenticate the entire chain.
+- Noriko Ueda identifies an obsolete route reference that should have been retired after the original Lantern Quarter network was abandoned.
 - A copy of the false compromised-operative notice about Kael is shown to have circulated through a broker channel, but its original author is not established.
 
 **Movement turn:** Maelin determines that the inquiry cannot proceed through the central Archive alone. It needs independent route evidence and testimony from people who were protected by the original contract.
@@ -59,7 +59,7 @@ The discrepancy is specific: a contract marked as completed contains a transport
 
 ### Movement III — The Missing Pair
 
-**Operational objective:** Verify the last reliable route evidence associated with Tessa Ruun and Iven Marr, the two Open Hand operatives who stayed behind during Glass Reliquary.
+**Operational objective:** Verify the last reliable route evidence associated with Yuzuki Shinohara and Roland Grimsby, the two Open Hand operatives who stayed behind during Glass Reliquary.
 
 **Key beats:**
 - Sera reconstructs Tessa's known decoy-route habits from surviving route notes, while warning that a familiar pattern can be copied by an adversary.
@@ -68,11 +68,11 @@ The discrepancy is specific: a contract marked as completed contains a transport
 - The field team finds evidence that someone revisited one of the old route junctions after Glass Reliquary, but the evidence does not establish whether that person was Tessa, Iven, a pursuer, or another operative.
 - The team withdraws when the route proves monitored. The Guild does not convert uncertainty into a claim that the missing pair are dead or captured.
 
-**Movement turn:** The inquiry learns that the missing operatives' last route intersects with a broker chain used by Veyr Salk. This narrows the investigation but does not reveal the pair's current location.
+**Movement turn:** The inquiry learns that the missing operatives' last route intersects with a broker chain used by Armand Solberg. This narrows the investigation but does not reveal the pair's current location.
 
 ### Movement IV — The Broker's Chain
 
-**Investigation focus:** Veyr Salk's role becomes the first provable breach in the chain.
+**Investigation focus:** Armand Solberg's role becomes the first provable breach in the chain.
 
 **Key beats:**
 - Maelin establishes that Veyr knowingly sold access and identity leads to an Astaroth-aligned intermediary.
@@ -104,40 +104,40 @@ The discrepancy is specific: a contract marked as completed contains a transport
 
 The arc ends with a bounded institutional result:
 
-- The Claims inquiry formally recognizes Veyr Salk's broker channel as a deliberate breach of the First Ledger Rule.
+- The Claims inquiry formally recognizes Armand Solberg's broker channel as a deliberate breach of the First Ledger Rule.
 - The Guild records that Kael's original breach report was credible and that the false compromised-operative notice was not a lawful Claims verdict.
 - The Convening Table authorizes further investigation into the channel's associates but does not declare every adjacent broker guilty.
 - The Ash Register remains fragmented. The identity key is not surrendered, and the protected identities are not made public.
 - The Guild does not regain full trust. Some clients suspend contracts; some field cells continue working with Open Hand; Ledger brokers demand tighter verification; Black Ledger influence remains contested.
-- Tessa Ruun and Iven Marr remain missing, not confirmed dead. Their route evidence offers leads, not a confirmed fate.
-- Veyr Salk's location and the complete list of compromised intermediaries remain unresolved.
+- Yuzuki Shinohara and Roland Grimsby remain missing, not confirmed dead. Their route evidence offers leads, not a confirmed fate.
+- Armand Solberg's location and the complete list of compromised intermediaries remain unresolved.
 - Kael's relationship with the Guild becomes conditionally workable, not reconciled. He may cooperate with individuals without rejoining the institution.
 - Astaroth's network loses one useful channel but retains the strategic ability to exploit divided institutions and incomplete records.
 
 ## 5. Character progression within the arc
 
-### Maelin Rusk
+### Ayaka Narita
 Moves from a contested Claims reopening to a documented finding. She learns that enforcing the charter requires protecting evidence from both political suppression and reckless disclosure. She does not become the Guild's unquestioned moral authority.
 
-### Dain Orrel
+### Masato Sugiyama
 Begins by treating containment as the safest institutional option. He accepts a bounded field inquiry when evidence shows that indefinite delay is itself damaging the Guild's reliability. He does not abandon the Ledger's concern for network survival.
 
-### Neris Quill
+### Megumi Kondo
 Uses independent fragment comparison to help authenticate the broker chain, while maintaining strict repository controls. Her cooperation does not absolve the Black Ledger or prove that she knows the full extent of its compromised channels.
 
-### Corven Hale
+### Emmerich Vaust
 Attempts to contain the external consequences without turning diplomacy into a cover-up. He learns that silence can create a vacuum filled by false narratives, but remains cautious about public disclosure.
 
-### Sera Venn
+### Noriko Ueda
 Turns route memory into actionable evidence while refusing to treat copied route patterns as proof of identity. Her priority remains the safety of people using the Guild's corridors.
 
 ### Kael Veyron
 Moves from isolated protection of the identity key toward controlled cooperation. His agency is preserved: the Guild can request evidence, but cannot claim ownership of his decision. His Soul Rebellion progression remains governed by his separate character arc.
 
-### Veyr Salk
+### Armand Solberg
 Becomes a provable compromised broker, not a mastermind. His rationalization exposes the moral danger of treating identity leads as harmless commodities.
 
-### Tessa Ruun and Iven Marr
+### Yuzuki Shinohara and Roland Grimsby
 Remain active absences in the narrative. Their prior choices affect the investigation, but neither receives an unearned rescue, death, betrayal, or return reveal.
 
 ## 6. Integration with Akira and Amaya
