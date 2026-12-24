@@ -178,3 +178,12 @@
 - **Miko:** Briefly raises the practical food-hall question; no new ancient knowledge is established.
 - **Kael Veyron:** Independently reads the public summary of the Black Seraphim courier incident and reacts to the east archive district reference. The Ash Register remains concealed.
 - **Institutional state:** Akira's record reads **INVITED — ASSESSMENT PENDING**. Classification field remains blank. Academy intake does not grant restricted Kurogane file access.
+
+
+## Chapter 061–062 state update — 2026-12-24
+- **Akira Kurogane:** Arrives at Arcane Academy under conditional provisional sponsorship. Status remains **PROVISIONAL — ASSESSMENT PENDING** with orientation-only access; no discipline or rank is assigned. In Chapter 062 he meets Darius Kade and responds to the ranking culture without claiming a path or special ability. He remains physically inexperienced; injury and Chapter 053 sensory-overload records remain separate and unresolved.
+- **Oren Halewick:** Makes his first formal address as headmaster and signs Akira's conditional sponsorship. Establishes that academy referrals do not replace academy assessment and that access is granted by separate reviews.
+- **Darius Kade:** Debuts as an 18-year-old academy student and competitive foil. He is status-conscious and skeptical of Akira's unranked provisional entry, but is not identified as an infiltrator or antagonist.
+- **Lucien Valcrest / Reina Ashford:** Continue their academy-era roles as established characters; neither becomes Akira's automatic mentor.
+- **Amaya Kurogane:** No new location or captivity information. Her investigation remains separate from Akira's academy status.
+- **Institutional state:** Akira's permitted areas are limited to orientation/general access. Restricted research, records, practical training and ranking test remain unavailable or pending.
