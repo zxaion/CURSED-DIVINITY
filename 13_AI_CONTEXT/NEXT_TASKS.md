@@ -1057,3 +1057,5 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Artwork, visual continuity, lettering, and publisher approval remain separate pending gates for Saga I and FILM-S01.
 
 - [x] Complete panel-count check for all Saga I scripts 001–060; all chapters meet the 45–70 requirement (verified range 48–58).
+
+- [x] Reconcile the 001–200 roadmap's Saga I title and Chapter 054–060 summaries with final scripts; remove premature NULL GENESIS conclusion.
