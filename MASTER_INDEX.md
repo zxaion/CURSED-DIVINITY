@@ -504,3 +504,9 @@
 ## Phase 20 — Chapters 071–080
 - [Phase 20 re-audit report: Chapters 071–080](13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md) — all ten chapters PASS WITH CARRY-FORWARD CONTROLS; 498 sequential panels, all within 45–70. Chapter-specific audit notes are appended to each script.
 - Next development point: Chapter 081, Saga II — Arcane Academy.
+
+
+## Saga II — Chapters 081–082
+- [Chapter 081 — The False Student](09_EPISODES/chapter_081_the_false_student.md) — 50 panels; false student Itsuki Arai exposed as Shunpei Kanda; intermediary and final recipient unknown.
+- [Chapter 082 — Emergency Bell](09_EPISODES/chapter_082_emergency_bell.md) — 50 panels; east-wing access event triggers staged lockdown; Nao Fujita remains unaccounted for, with location and condition unknown.
+- Next: Chapters 083–084. Preserve Akira's medical restrictions and the unresolved lockdown status.
