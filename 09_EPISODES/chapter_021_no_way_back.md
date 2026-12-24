@@ -57,6 +57,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** [SILENCE]
 - **Image prompt:** Akira alone in damaged apartment, seated at couch edge, overturned furniture and damaged doorway, subdued daylight, vertical painterly anime manhwa, restrained grief.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme-wide vertical establishing frame, camera placed at the apartment's living-room entrance and looking toward the couch. Akira sits small within the damaged room; preserve the crooked entry door and overturned furniture as recognizable Chapter 020 geography.
+  - **Pose/acting:** He sits at the couch edge, shoulders low, feet planted carefully, torso guarded. His gaze is lowered toward the phone or floor, not toward camera.
+  - **Costume/lighting:** Latest approved black zip hoodie, white crew-neck shirt, black cargo joggers with blue hanging straps, and black-white-blue high-tops. Subdued neutral dawn/daylight, without a hard time-of-day claim.
 
 ### PANEL 02
 - **Camera:** Close-up, phone in Akira's hand.
@@ -64,6 +68,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Close-up smartphone in young man's hand displaying one short threatening message, restrained realistic phone interface, no other readable text, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Tight insert of the phone in Akira's hand, screen angled to the viewer. Crop out sender metadata and unrelated app controls.
+  - **UI/lettering:** Display only the exact Chapter 020 message: “If you want your sister alive, stop looking.” Use a simple generic message layout, legible at mobile scale.
+  - **Anatomy/continuity:** Five-finger grip with thumb naturally beside the phone edge. The message is unchanged; no sender identity is visible.
 
 ### PANEL 03
 - **Camera:** Extreme close-up on Akira's eyes.
@@ -71,6 +79,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira (thought): “You know she's alive.”
 - **SFX:** —
 - **Image prompt:** Extreme close-up deep-black eyes of Akira Kurogane, focused expression, subtle fatigue, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme close-up of Akira's eyes and upper nose bridge, slight three-quarter angle. Keep both irises deep black and natural.
+  - **Acting:** The earlier shock has settled into concentrated alertness; eyelids steady, brow minimally lowered. Thought text “You know she's alive.” remains internal, not spoken.
+  - **Identity lock:** Match approved face and hairline. No glowing iris, special pupil, or supernatural visual overlay.
 
 ### PANEL 04
 - **Camera:** Medium profile shot.
@@ -78,6 +90,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “No. That's not proof.”
 - **SFX:** Phone tap
 - **Image prompt:** Akira seated in damaged apartment, setting down and retrieving phone, guarded injured posture, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium profile shot from the table side, showing Akira, phone, and enough couch to preserve apartment geography.
+  - **Action:** He places the phone down, then reaches back for it almost immediately. The action should read as hesitation and reconsideration, not a repeated device malfunction.
+  - **Acting/lettering:** “No. That's not proof.” is a quiet self-correction. Keep his torso guarded and movement small.
 
 ### PANEL 05
 - **Camera:** Insert shot, phone settings.
@@ -85,6 +101,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Soft taps
 - **Image prompt:** Close-up phone message details with sender information unavailable, generic interface, no legible personal data, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close insert of the phone settings/details screen, viewed over Akira's shoulder.
+  - **UI lock:** Sender information is unavailable or obscured. All interface labels are generic and not legible; do not show a number, account, IP, app brand, or extra text.
+  - **Props:** Keep the phone case, orientation, and hand consistent with Panels 02–04.
 
 ### PANEL 06
 - **Camera:** Over-the-shoulder shot.
@@ -92,6 +112,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira (thought): “Start with what I can verify.”
 - **SFX:** Pencil scratch
 - **Image prompt:** Over shoulder view of Akira recording a message in a small notebook, careful handwriting not readable, natural desk light, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder view down toward the notebook as Akira records the message wording and visible time.
+  - **Writing/props:** Handwriting should be present but not readable as a new date or calendar timestamp. The notebook is an ordinary small notebook, distinct from the earlier rough insignia sketch page.
+  - **Acting:** Thought “Start with what I can verify.” is calm and methodical. Keep the pencil grip anatomically correct.
 
 ### PANEL 07
 - **Camera:** Close-up, notebook and phone side by side.
@@ -99,6 +123,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Notebook and smartphone side by side on damaged apartment table, methodical investigation, grounded manhwa close-up.
+- **Visual execution detail:**
+  - **Camera/composition:** Top-down close insert of phone and notebook side by side on the apartment table.
+  - **Evidence:** Show a mundane comparison of message details and ordinary network information. No dramatic screen glow, floating data, code, or graphic overlays.
+  - **Continuity:** Preserve the table surface and damage context; keep the pendant outside this frame unless naturally visible only as an unchanged wrapped object in the far background.
 
 ### PANEL 08
 - **Camera:** Medium shot.
@@ -106,6 +134,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “Right. Still injured.”
 - **SFX:** Short breath
 - **Image prompt:** Akira pausing with discomfort and guarded side, black layered hair, ordinary dark outfit, non-graphic injury portrayal, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium side shot of Akira leaning back on the couch, torso and face visible.
+  - **Pose/acting:** He winces and stops, one hand briefly protecting the injured side. Do not show a wound, blood, bandage change, or detailed pain depiction. “Right. Still injured.” should be dry and understated.
+  - **Costume:** Latest approved outfit; hoodie fabric compresses naturally at shoulder and waist. Cargo straps and sneaker design remain consistent.
 
 ### PANEL 09
 - **Camera:** Close-up on his hand.
@@ -113,6 +145,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Tap
 - **Image prompt:** Close-up hand using phone for basic network lookup, generic non-readable interface, accurate five-finger anatomy, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of Akira's hand using the phone, with enough screen visible to establish a basic public-network lookup page.
+  - **UI/anatomy:** Generic search interface with no legible personal data. Five fingers and thumb correctly placed; avoid an implausible one-handed contortion.
+  - **Continuity:** No direct sender identity appears. The lookup remains ordinary and limited.
 
 ### PANEL 10
 - **Camera:** Wide shot, public terminal area.
@@ -120,6 +156,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Keyboard clatter, distant conversation
 - **Image prompt:** Modest public internet café with ordinary desktop terminals and a few quiet patrons, Akira seated at one computer, modern urban anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide vertical interior of a modest internet café or public computer-access area. Akira sits at one terminal; two or three patrons may occupy the background with natural spacing.
+  - **Environment:** Ordinary desks, monitors, chairs, overhead lights, and muted signage with no readable business name. Avoid cyberpunk neon, high-tech security stations, or futuristic equipment.
+  - **Akira:** Latest approved outfit, seated carefully with injured side protected. The scene must feel like a plausible public terminal.
 
 ### PANEL 11
 - **Camera:** Over-the-shoulder, monitor.
@@ -127,6 +167,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “A relay. Of course.”
 - **SFX:** Keyboard taps
 - **Image prompt:** Over shoulder of Akira at public computer, generic network trace page with simple node diagram and no readable technical text, grounded anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder from behind Akira toward the monitor; show his upper back so the single narrow light stripe on the upper back of the black hoodie is correctly placed and subtle.
+  - **UI:** A generic simple route/node diagram ends at a shared public network or disposable relay. No IP address, exact endpoint, device identifier, code, or actionable instructions.
+  - **Acting:** “A relay. Of course.” is a quiet conclusion, not a triumphant discovery.
 
 ### PANEL 12
 - **Camera:** Close-up, monitor corner and Akira's face reflection.
@@ -134,6 +178,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira (thought): “Nothing I can follow.”
 - **SFX:** —
 - **Image prompt:** Computer screen showing an inconclusive generic network route ending at shared public access, Akira reflection, no legible text, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close shot combining the monitor corner and Akira's faint screen reflection. Keep his real face and reflected face optically aligned.
+  - **UI/continuity:** Route visibly terminates without a named person or specific address. Do not imply that the relay itself is a confirmed sender location.
+  - **Acting:** Thought “Nothing I can follow.” appears internal. No supernatural reflection distortion.
 
 ### PANEL 13
 - **Camera:** Medium shot, side angle.
@@ -141,6 +189,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Pencil scratch
 - **Image prompt:** Akira writing a short note in notebook at public terminal, focused profile, muted urban lighting, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium side angle of Akira writing at the public terminal. Monitor remains secondary; notebook and pencil are clear.
+  - **Writing:** The short note “PUBLIC RELAY” may be readable as specified. Do not add extra technical findings or conclusions.
+  - **Costume/pose:** Hoodie, upper-back stripe where visible, jogger pockets/blue straps, and high-top sneakers remain on-model. Akira sits with restrained posture.
 
 ### PANEL 14
 - **Camera:** Wide shot, street outside the building.
@@ -148,6 +200,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Traffic wash
 - **Image prompt:** Akira standing on ordinary city sidewalk near apartment entrance, observing surroundings, overcast daylight, careful posture, vertical manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide street view outside the apartment building, camera across the sidewalk at a slight diagonal. Show the familiar entrance and ordinary pavement.
+  - **Pose/acting:** Akira studies the entrance from a careful distance, weight uneven due to injury. He is not searching with supernatural senses.
+  - **Environment:** Grounded daylight, ordinary pedestrians/traffic at a distance. No suspicious watcher, marked vehicle, or new clue.
 
 ### PANEL 15
 - **Camera:** Low angle, pavement.
@@ -155,6 +211,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Passing vehicle
 - **Image prompt:** Close-up urban pavement with cracks, repaired patches and ordinary street details, grounded cinematic manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Low pavement insert with cracks and repaired patches leading toward the building entrance in soft focus.
+  - **Environment/continuity:** Wear and repair marks are ordinary city maintenance. Do not add footprints, drag marks, scorch marks, residue, blood, or identifiable tracks.
+  - **Mood:** Neutral observational framing; the absence of evidence is the point.
 
 ### PANEL 16
 - **Camera:** Medium shot.
@@ -162,6 +222,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “Did you see anyone leaving with someone?”
 - **SFX:** Door chime
 - **Image prompt:** Akira politely questioning a small shop worker near storefront, ordinary city street, restrained anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium two-shot at storefront edge. Akira faces a shop worker at a respectful conversational distance.
+  - **Blocking/acting:** Akira asks a direct question without crowding the worker. Worker is an ordinary adult behind or beside the shop entrance, attentive but not alarmed.
+  - **Costume/props:** Latest Akira outfit. The door chime belongs to the storefront; no visible brand or readable signage.
 
 ### PANEL 17
 - **Camera:** Two-shot, eye level.
@@ -169,6 +233,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Worker: “There was noise. I didn't see who caused it.”
 - **SFX:** —
 - **Image prompt:** Shop worker answering Akira with uncertain expression, natural storefront lighting, grounded manhwa dialogue staging.
+- **Visual execution detail:**
+  - **Camera/composition:** Eye-level close two-shot, worker foreground and Akira partial profile.
+  - **Acting:** Worker pauses to think, then gives a small head shake. Expression is uncertain, not frightened or evasive.
+  - **Lettering:** “There was noise. I didn't see who caused it.” is spoken naturally. Do not show a flashback or visual memory effect.
 
 ### PANEL 18
 - **Camera:** Close-up Akira.
@@ -176,6 +244,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “Thank you.”
 - **SFX:** Pencil scratch
 - **Image prompt:** Close-up Akira noting a witness statement, controlled expression, black eyes, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up on Akira with the notebook at the lower edge of frame.
+  - **Acting:** He accepts the limited answer without pressure; brief courteous nod. “Thank you.” is spoken softly.
+  - **Continuity:** Pencil note-taking remains ordinary. No visible frustration or accusation yet.
 
 ### PANEL 19
 - **Camera:** Medium shot, bus stop or corner kiosk.
@@ -183,6 +255,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “You were here that night, weren't you?”
 - **SFX:** City ambience
 - **Image prompt:** Akira speaking with adult passerby near city corner, ordinary urban background, respectful investigative posture, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium shot at a bus stop or corner kiosk, preserving ordinary street depth behind the witness.
+  - **Blocking:** Akira addresses an adult passerby who is already present at the location. Keep a natural distance and an unobstructed walking path.
+  - **Acting:** His question is careful, not confrontational. Do not imply he has tracked or followed the witness.
 
 ### PANEL 20
 - **Camera:** Close-up on witness.
@@ -190,6 +266,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Witness: “I remember the lights. Then… I don't know. It gets mixed up.”
 - **SFX:** —
 - **Image prompt:** Close-up civilian witness struggling to recall an event, puzzled but not distressed, ordinary daylight, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of the witness at eye level, neutral daylight and ordinary background blur.
+  - **Acting:** Brow lightly furrowed, eyes searching memory, mouth pausing mid-thought. They are puzzled, not distressed, possessed, or visibly manipulated.
+  - **Lettering:** Preserve exact line: “I remember the lights. Then… I don't know. It gets mixed up.” No visualized lights or memory fog.
 
 ### PANEL 21
 - **Camera:** Close-up Akira, three-quarter view.
@@ -197,6 +277,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “You don't remember anyone?”
 - **SFX:** —
 - **Image prompt:** Akira asking a careful follow-up, attentive expression, no supernatural eye effect, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Three-quarter close-up of Akira, witness shoulder softly framing one edge.
+  - **Acting:** Akira studies the witness attentively without leaning in or staring aggressively. His eyes remain ordinary deep black.
+  - **Lettering:** “You don't remember anyone?” is a neutral follow-up. No supernatural detection cue.
 
 ### PANEL 22
 - **Camera:** Medium shot.
@@ -204,6 +288,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Witness: “Sorry. I know I was there. I just can't put it together.”
 - **SFX:** —
 - **Image prompt:** Civilian witness apologizing with uncertain expression, ordinary street setting, grounded manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium close-up of the witness, shoulders and hands visible.
+  - **Acting:** A small apologetic gesture and uncertain expression. The witness should not appear to conceal information.
+  - **Continuity:** “Sorry. I know I was there. I just can't put it together.” remains exact. No additional testimony.
 
 ### PANEL 23
 - **Camera:** Insert shot, Akira's notebook.
@@ -211,6 +299,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Pencil scratch
 - **Image prompt:** Notebook close-up with a short handwritten investigative note and question mark, no other readable text, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Insert of notebook page and pencil tip, shallow depth of field.
+  - **Writing:** “LIGHTS — MEMORY UNCLEAR” and a small question mark are legible. Do not write “memory erased,” “magic,” “attack,” or any cause.
+  - **Props:** Keep notebook orientation and paper style consistent with Panel 06; this page is a field note, not the insignia sketch.
 
 ### PANEL 24
 - **Camera:** Wide vertical shot.
@@ -218,6 +310,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira (thought): “A gap isn't an answer.”
 - **SFX:** Passing traffic
 - **Image prompt:** Akira walking away from civilian witness on city sidewalk, thoughtful guarded posture, subdued urban anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide vertical sidewalk view, Akira moving away from the witness. The witness remains in the background and does not follow.
+  - **Pose/acting:** Akira looks back once, then turns forward. Keep stride careful and compact due to injury.
+  - **Lettering/mood:** Thought “A gap isn't an answer.” is internal. Passing traffic remains ordinary background ambience.
 
 ### PANEL 25
 - **Camera:** Medium close-up, phone vibration.
@@ -225,6 +321,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** BZZT
 - **Image prompt:** Smartphone vibrating in Akira's hand with new message notification, no sender identity, clean generic interface, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium close-up on Akira's phone as it vibrates in his hand or pocket area; crop to show the notification without sender details.
+  - **Action:** The vibration is a normal phone alert, not a supernatural signal. Keep Akira's hand and phone orientation consistent.
+  - **SFX:** BZZT only. Do not add a call, second alert, or sender identity.
 
 ### PANEL 26
 - **Camera:** Insert close-up, phone screen.
@@ -232,6 +332,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Close-up smartphone displaying exact short threatening message, generic interface, no contact name or number, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Tight phone-screen insert, straight enough for mobile readability.
+  - **UI/lettering:** Render only the exact message: “You can't afford to keep asking questions. You have nothing left to lose except what remains.” No contact name, phone number, profile image, read receipt, or added punctuation.
+  - **Continuity:** Sender remains unknown; do not visually connect this message to the Chapter 020 sender.
 
 ### PANEL 27
 - **Camera:** Close-up Akira.
@@ -239,6 +343,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “Who told you that?”
 - **SFX:** —
 - **Image prompt:** Close-up Akira with controlled anger, tense jaw, deep-black eyes, subdued painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up on Akira, slight low three-quarter angle but not heroic.
+  - **Acting:** Jaw tightens and gaze sharpens; anger is contained at this stage. “Who told you that?” is spoken under control.
+  - **Identity:** Latest face/hair reference, deep-black eyes, no aura or eye color change.
 
 ### PANEL 28
 - **Camera:** Medium shot, street.
@@ -246,6 +354,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “You. Did you send that?”
 - **SFX:** Footstep scrape
 - **Image prompt:** Akira turning toward an innocent passerby on city sidewalk, tense but nonviolent confrontation, grounded anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium street shot with Akira turning toward a nearby ordinary passerby. Keep both characters visible and separated by clear sidewalk space.
+  - **Blocking:** Akira's turn is abrupt but he does not step into the person's path. The passerby is unrelated and has merely glanced in his direction.
+  - **Acting/continuity:** “You. Did you send that?” should register as a mistaken accusation, not a threat of physical violence. No raised fist or weapon.
 
 ### PANEL 29
 - **Camera:** Two-shot, eye level.
@@ -253,6 +365,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Passerby: “What? I don't know you.”
 - **SFX:** —
 - **Image prompt:** Confused ordinary passerby responding to Akira, cautious body language, public street, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Eye-level two-shot, passerby slightly foregrounded and Akira at a respectful distance.
+  - **Acting:** Passerby looks confused and takes one cautious step back. Their hands remain visible and nonthreatening.
+  - **Lettering:** “What? I don't know you.” Keep the response ordinary and direct; do not imply guilt.
 
 ### PANEL 30
 - **Camera:** Extreme close-up, Akira's hand.
@@ -260,6 +376,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Phone case creak
 - **Image prompt:** Close-up Akira gripping phone tightly, accurate five fingers and thumb, restrained anger, no physical contact, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme close-up of Akira's hand gripping his own phone, wrist and sleeve visible.
+  - **Anatomy/action:** Five fingers and one thumb, natural tension at knuckles, no contact with the passerby. The phone case may flex only minimally; avoid damage.
+  - **SFX:** Phone case creak. The physical tension belongs to Akira's grip, not a supernatural force.
 
 ### PANEL 31
 - **Camera:** Close-up Akira's eyes.
@@ -267,6 +387,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira (thought): “They're not the one.”
 - **SFX:** [SILENCE]
 - **Image prompt:** Close-up Akira's expression shifting from anger to self-awareness, deep black eyes, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up on Akira's eyes and upper face, with the passerby blurred in the far background.
+  - **Acting:** His expression shifts as he recognizes genuine confusion and the absence of evidence. Let the eyes soften slightly; no exaggerated remorse.
+  - **Thought:** “They're not the one.” is internal. Keep the moment silent and grounded.
 
 ### PANEL 32
 - **Camera:** Medium shot.
@@ -274,6 +398,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “Sorry. I was wrong.”
 - **SFX:** —
 - **Image prompt:** Akira apologizing and stepping back from an innocent passerby, restrained remorse, modern city, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium shot showing Akira lowering the phone and taking one clear step back.
+  - **Blocking/acting:** He opens space between himself and the passerby. Shoulders lower; apology is sincere and concise.
+  - **Lettering:** “Sorry. I was wrong.” Preserve exact wording. No touching or attempted restraint.
 
 ### PANEL 33
 - **Camera:** Two-shot.
@@ -281,6 +409,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Passerby: “Just leave me alone.”
 - **SFX:** Footsteps receding
 - **Image prompt:** Ordinary passerby walking away while Akira remains still, tense public street atmosphere, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Two-shot that allows the passerby to leave frame while Akira remains still.
+  - **Acting:** Passerby gives a wary nod and walks away, glancing back only if natural. Akira does not follow or call after them.
+  - **Lettering/SFX:** “Just leave me alone.” and receding footsteps. No crowd reaction or escalation.
 
 ### PANEL 34
 - **Camera:** Medium profile shot.
@@ -288,6 +420,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira (thought): “Don't make someone else pay for this.”
 - **SFX:** Traffic wash
 - **Image prompt:** Akira standing alone amid distant pedestrians, reflective profile, subdued anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium profile shot of Akira against a softly defocused public sidewalk and distant pedestrians.
+  - **Acting:** He watches the passerby disappear, then lowers his gaze. Anger turns inward through restrained facial tension.
+  - **Thought/continuity:** “Don't make someone else pay for this.” is internal. Do not introduce a guilt flashback or new character image.
 
 ### PANEL 35
 - **Camera:** Wide shot, return journey.
@@ -295,6 +431,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Shoes on pavement
 - **Image prompt:** Akira walking through ordinary city street, careful injured posture, muted afternoon light, vertical painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide vertical return-journey shot with Akira walking through an ordinary city street.
+  - **Pose/costume:** Latest outfit fully consistent. Show the black-white-blue high-top sneakers and loose cargo joggers with blue hanging straps when framing permits. He walks slowly and occasionally guards his injured side.
+  - **Environment:** Muted afternoon-like daylight is acceptable as an impression only; do not add clocks, dates, or precise elapsed time.
 
 ### PANEL 36
 - **Camera:** Insert close-up, key.
@@ -302,6 +442,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Key ring click
 - **Image prompt:** Plain spare apartment key in Akira's palm, ordinary metal, no markings or magical effects, accurate hand anatomy, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of the plain spare apartment key resting in Akira's open palm.
+  - **Prop/anatomy:** Key is ordinary, unmarked, and consistent with the one Amaya gave him in Chapter 017. No crescent, engraving, code, glow, or symbolic transformation.
+  - **Acting:** His grip is gentle; key ring click is small. Five-finger anatomy must be correct.
 
 ### PANEL 37
 - **Camera:** Medium shot, apartment doorway.
@@ -309,6 +453,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Key turn, door creak
 - **Image prompt:** Akira unlocking damaged apartment door with plain spare key, careful guarded posture, modern manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium view from the apartment interior toward the damaged entry door. Akira uses the key and eases the door open.
+  - **Action/continuity:** Preserve the damaged door's crooked position and existing hardware; the key operates the ordinary lock, not the damage itself. He enters carefully.
+  - **Costume:** Upper-back stripe visible only if the camera sees the back; do not invent front jacket markings.
 
 ### PANEL 38
 - **Camera:** Wide shot, living room.
@@ -316,6 +464,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Objects placed softly
 - **Image prompt:** Akira placing phone, notebook and folded cloth on table in damaged apartment, subdued light, cinematic anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide living-room view with the table in the foreground and Akira placing his belongings down.
+  - **Props:** Phone, notebook, and folded pendant cloth placed in a clear stable arrangement. The pendant remains wrapped inside the cloth; do not expose or activate it here.
+  - **Continuity:** Preserve the Chapter 020 room damage and furniture geography. No emergency bag or Amaya belongings reappear.
 
 ### PANEL 39
 - **Camera:** Close-up, notebook.
@@ -323,6 +475,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Paper rustle
 - **Image prompt:** Close-up notebook page with rough incomplete hand-drawn insignia sketch, pencil lines, no readable labels, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of the notebook opening to the earlier rough insignia sketch. Frame the page at a readable oblique angle.
+  - **Evidence design:** The sketch is uneven, incomplete pencil work based on the Envoy's insignia. Do not refine it into a polished logo or add readable labels.
+  - **Continuity:** This is the earlier sketch, not the new field-note page. Maintain notebook binding and paper style.
 
 ### PANEL 40
 - **Camera:** Medium shot, floor-level storage area.
@@ -330,6 +486,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “You showed this to us…”
 - **SFX:** Paper or device case rustle
 - **Image prompt:** Akira retrieving a saved incident record from a small storage spot in damaged apartment, ordinary paper or compact record medium, grounded manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium low-angle view near the apartment's established storage area. Akira retrieves the surviving incident record from its existing place.
+  - **Prop continuity:** The record must be the same ordinary physical or digital record established by the source script. Do not invent a new case file, official seal, author, storage device, or chain of custody.
+  - **Acting/lettering:** “You showed this to us…” is spoken quietly as recognition, not revelation.
 
 ### PANEL 41
 - **Camera:** Over-the-shoulder shot.
@@ -337,6 +497,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Over shoulder Akira comparing rough insignia sketch with surviving incident record side by side, careful evidence layout, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Over-the-shoulder tabletop composition with the rough sketch and incident record aligned side by side.
+  - **Evidence staging:** Keep the two sources visibly distinct: hand-drawn notebook page and surviving incident record. The mark is only partly visible on each.
+  - **Continuity:** The pendant remains wrapped and outside the comparison area; no projection or reaction.
 
 ### PANEL 42
 - **Camera:** Extreme close-up, two fragments.
@@ -344,6 +508,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Macro close-up of two incomplete symbol fragments aligning across notebook sketch and surviving record, no complete readable emblem, painterly manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme macro split composition of the two incomplete mark fragments. Use the same scale and orientation for the curved line and broken cross-stroke so the visual match is apparent.
+  - **Evidence lock:** Only two partial strokes align. Do not complete the emblem, reveal a name, faction, crest, map, or additional geometry.
+  - **Rendering:** Pencil grain and record texture differ naturally; this is a manual visual comparison, not a digital overlay or magical alignment.
 
 ### PANEL 43
 - **Camera:** Close-up Akira.
@@ -351,6 +519,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “Same mark.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira recognizing matching incomplete mark in two ordinary records, focused deep-black eyes, no supernatural effects, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of Akira's face, three-quarter view, with the evidence softly visible in the lower foreground.
+  - **Acting:** His eyes move from sketch to record; recognition is measured. “Same mark.” is a quiet observation.
+  - **Continuity:** No flash, aura, pendant response, or sudden certainty about what the mark means.
 
 ### PANEL 44
 - **Camera:** Insert shot, notebook margin.
@@ -358,6 +530,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Pencil scratch
 - **Image prompt:** Notebook margin with small connecting line and brief handwritten note, evidence comparison, no other legible text, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Insert on the notebook margin beside the two comparison sources. Pencil tip draws a small connecting line and note.
+  - **Writing:** “MATCH — INCOMPLETE” may be readable exactly as written. No other explanatory labels or conclusions.
+  - **Anatomy/props:** Correct pencil grip; do not let the connecting line visually complete the symbol itself.
 
 ### PANEL 45
 - **Camera:** Close-up, Moonveil Pendant on folded cloth.
@@ -365,6 +541,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Dark inactive Moonveil Pendant resting on folded cloth beside notebook and incident record, no glow, no projection, painterly manhwa macro.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of the Moonveil Pendant resting on its folded cloth beside the papers, with the sketch and record softly visible nearby.
+  - **Artifact lock:** Dark inert surface, unchanged incomplete phase-imprint, no glow, projection, vibration, or special reflection. Pendant is not touching or merging with the two mark sources.
+  - **Continuity:** Akira retains custody. Cloth is ordinary fabric and the pendant's physical size/shape remain consistent with prior chapters.
 
 ### PANEL 46
 - **Camera:** Medium shot, Akira seated at table.
@@ -372,6 +552,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “This is the lead. Not you.”
 - **SFX:** —
 - **Image prompt:** Akira seated at table studying sketch and record, passive pendant nearby, focused restrained expression, anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium shot of Akira seated at the table, evidence in front of him and pendant nearby in the same frame.
+  - **Pose/acting:** He studies the sketch and record, then shifts his gaze toward the pendant without reaching for it. His torso remains guarded.
+  - **Dialogue:** “This is the lead. Not you.” The line is directed at the passive pendant as a dry reminder to himself, not evidence that it has spoken.
 
 ### PANEL 47
 - **Camera:** Wide shot, apartment.
@@ -379,6 +563,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Fabric rustle
 - **Image prompt:** Akira carefully packing a small practical bag in damaged apartment, ordinary supplies, guarded injury, vertical manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Wide apartment shot from a slightly elevated angle, showing Akira packing a small practical bag on the couch or floor.
+  - **Contents:** Basic clothes, phone charger, notebook, water, and ordinary essentials only. Do not add weapons, specialized gear, money stash, extra artifacts, or Amaya's missing emergency bag.
+  - **Action/costume:** Akira packs slowly and carefully due to injury; current outfit remains unchanged.
 
 ### PANEL 48
 - **Camera:** Close-up, hands and bag.
@@ -386,6 +574,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** —
 - **SFX:** Soft clasp
 - **Image prompt:** Close-up Akira carefully placing folded cloth and dark passive pendant into small bag, accurate hands, no magical effect, manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Close-up of hands and open bag. The folded pendant cloth and pendant are placed securely inside.
+  - **Props/anatomy:** The pendant remains wrapped and passive. Notebook and papers remain accessible and are not accidentally packed beneath the pendant. Correct five-finger grip and believable cloth folds.
+  - **Continuity:** This is a clear transfer from table to Akira's bag, not a custody change. Akira remains the holder.
 
 ### PANEL 49
 - **Camera:** Medium close-up, doorway.
@@ -393,6 +585,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira: “I'm finding you, Amaya.”
 - **SFX:** —
 - **Image prompt:** Akira at apartment doorway with small packed bag, black layered hair, deep-black eyes, determined but exhausted expression, painterly anime manhwa.
+- **Visual execution detail:**
+  - **Camera/composition:** Medium close-up at the damaged apartment doorway, camera slightly below eye level but neutral. Akira stands with the small bag over one shoulder.
+  - **Pose/acting:** His stance is guarded and physically tired, but the decision is settled. Deliver “I'm finding you, Amaya.” with restrained conviction, not a heroic declaration.
+  - **Costume:** Show latest owner-approved outfit accurately. Bag strap must sit naturally over the hoodie without obscuring the approved silhouette beyond what the strap physically covers.
 
 ### PANEL 50
 - **Camera:** Extreme close-up, notebook and incident record.
@@ -400,6 +596,10 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **Dialogue:** Akira (thought): “Now I know where to start.”
 - **SFX:** [SILENCE]
 - **Image prompt:** Final macro composition of incomplete matching insignia fragments on a rough notebook sketch and surviving incident record, Akira's finger nearby, no pendant projection, cinematic vertical anime manhwa cliffhanger.
+- **Visual execution detail:**
+  - **Camera/composition:** Extreme close-up final evidence composition. The rough sketch and surviving incident record sit side by side; Akira's finger rests beside, not on, the matching incomplete fragments.
+  - **Evidence lock:** The curved line and broken cross-stroke remain partial. Do not add a complete insignia, label, location, organization, or additional clue.
+  - **Cliffhanger/finish:** End on ordinary evidence comparison and Akira's thought “Now I know where to start.” Keep the pendant out of the final focal plane; no supernatural response, glow, or Amaya cutaway.
 
 ## 5. Chapter-end state
 
@@ -456,256 +656,6 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 - **No premature lore:** do not introduce the Eclipse Order, supernatural guide, new faction, confirmed memory manipulation, sender identity, Amaya's whereabouts, or the purpose of the incomplete mark.
 
 ## 7.2 Panel-specific visual execution
-
-#### PANEL 01 — VISUAL EXECUTION
-- **Camera/composition:** Extreme-wide vertical establishing frame, camera placed at the apartment's living-room entrance and looking toward the couch. Akira sits small within the damaged room; preserve the crooked entry door and overturned furniture as recognizable Chapter 020 geography.
-- **Pose/acting:** He sits at the couch edge, shoulders low, feet planted carefully, torso guarded. His gaze is lowered toward the phone or floor, not toward camera.
-- **Costume/lighting:** Latest approved black zip hoodie, white crew-neck shirt, black cargo joggers with blue hanging straps, and black-white-blue high-tops. Subdued neutral dawn/daylight, without a hard time-of-day claim.
-
-#### PANEL 02 — VISUAL EXECUTION
-- **Camera/composition:** Tight insert of the phone in Akira's hand, screen angled to the viewer. Crop out sender metadata and unrelated app controls.
-- **UI/lettering:** Display only the exact Chapter 020 message: “If you want your sister alive, stop looking.” Use a simple generic message layout, legible at mobile scale.
-- **Anatomy/continuity:** Five-finger grip with thumb naturally beside the phone edge. The message is unchanged; no sender identity is visible.
-
-#### PANEL 03 — VISUAL EXECUTION
-- **Camera/composition:** Extreme close-up of Akira's eyes and upper nose bridge, slight three-quarter angle. Keep both irises deep black and natural.
-- **Acting:** The earlier shock has settled into concentrated alertness; eyelids steady, brow minimally lowered. Thought text “You know she's alive.” remains internal, not spoken.
-- **Identity lock:** Match approved face and hairline. No glowing iris, special pupil, or supernatural visual overlay.
-
-#### PANEL 04 — VISUAL EXECUTION
-- **Camera/composition:** Medium profile shot from the table side, showing Akira, phone, and enough couch to preserve apartment geography.
-- **Action:** He places the phone down, then reaches back for it almost immediately. The action should read as hesitation and reconsideration, not a repeated device malfunction.
-- **Acting/lettering:** “No. That's not proof.” is a quiet self-correction. Keep his torso guarded and movement small.
-
-#### PANEL 05 — VISUAL EXECUTION
-- **Camera/composition:** Close insert of the phone settings/details screen, viewed over Akira's shoulder.
-- **UI lock:** Sender information is unavailable or obscured. All interface labels are generic and not legible; do not show a number, account, IP, app brand, or extra text.
-- **Props:** Keep the phone case, orientation, and hand consistent with Panels 02–04.
-
-#### PANEL 06 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder view down toward the notebook as Akira records the message wording and visible time.
-- **Writing/props:** Handwriting should be present but not readable as a new date or calendar timestamp. The notebook is an ordinary small notebook, distinct from the earlier rough insignia sketch page.
-- **Acting:** Thought “Start with what I can verify.” is calm and methodical. Keep the pencil grip anatomically correct.
-
-#### PANEL 07 — VISUAL EXECUTION
-- **Camera/composition:** Top-down close insert of phone and notebook side by side on the apartment table.
-- **Evidence:** Show a mundane comparison of message details and ordinary network information. No dramatic screen glow, floating data, code, or graphic overlays.
-- **Continuity:** Preserve the table surface and damage context; keep the pendant outside this frame unless naturally visible only as an unchanged wrapped object in the far background.
-
-#### PANEL 08 — VISUAL EXECUTION
-- **Camera/composition:** Medium side shot of Akira leaning back on the couch, torso and face visible.
-- **Pose/acting:** He winces and stops, one hand briefly protecting the injured side. Do not show a wound, blood, bandage change, or detailed pain depiction. “Right. Still injured.” should be dry and understated.
-- **Costume:** Latest approved outfit; hoodie fabric compresses naturally at shoulder and waist. Cargo straps and sneaker design remain consistent.
-
-#### PANEL 09 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of Akira's hand using the phone, with enough screen visible to establish a basic public-network lookup page.
-- **UI/anatomy:** Generic search interface with no legible personal data. Five fingers and thumb correctly placed; avoid an implausible one-handed contortion.
-- **Continuity:** No direct sender identity appears. The lookup remains ordinary and limited.
-
-#### PANEL 10 — VISUAL EXECUTION
-- **Camera/composition:** Wide vertical interior of a modest internet café or public computer-access area. Akira sits at one terminal; two or three patrons may occupy the background with natural spacing.
-- **Environment:** Ordinary desks, monitors, chairs, overhead lights, and muted signage with no readable business name. Avoid cyberpunk neon, high-tech security stations, or futuristic equipment.
-- **Akira:** Latest approved outfit, seated carefully with injured side protected. The scene must feel like a plausible public terminal.
-
-#### PANEL 11 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder from behind Akira toward the monitor; show his upper back so the single narrow light stripe on the upper back of the black hoodie is correctly placed and subtle.
-- **UI:** A generic simple route/node diagram ends at a shared public network or disposable relay. No IP address, exact endpoint, device identifier, code, or actionable instructions.
-- **Acting:** “A relay. Of course.” is a quiet conclusion, not a triumphant discovery.
-
-#### PANEL 12 — VISUAL EXECUTION
-- **Camera/composition:** Close shot combining the monitor corner and Akira's faint screen reflection. Keep his real face and reflected face optically aligned.
-- **UI/continuity:** Route visibly terminates without a named person or specific address. Do not imply that the relay itself is a confirmed sender location.
-- **Acting:** Thought “Nothing I can follow.” appears internal. No supernatural reflection distortion.
-
-#### PANEL 13 — VISUAL EXECUTION
-- **Camera/composition:** Medium side angle of Akira writing at the public terminal. Monitor remains secondary; notebook and pencil are clear.
-- **Writing:** The short note “PUBLIC RELAY” may be readable as specified. Do not add extra technical findings or conclusions.
-- **Costume/pose:** Hoodie, upper-back stripe where visible, jogger pockets/blue straps, and high-top sneakers remain on-model. Akira sits with restrained posture.
-
-#### PANEL 14 — VISUAL EXECUTION
-- **Camera/composition:** Wide street view outside the apartment building, camera across the sidewalk at a slight diagonal. Show the familiar entrance and ordinary pavement.
-- **Pose/acting:** Akira studies the entrance from a careful distance, weight uneven due to injury. He is not searching with supernatural senses.
-- **Environment:** Grounded daylight, ordinary pedestrians/traffic at a distance. No suspicious watcher, marked vehicle, or new clue.
-
-#### PANEL 15 — VISUAL EXECUTION
-- **Camera/composition:** Low pavement insert with cracks and repaired patches leading toward the building entrance in soft focus.
-- **Environment/continuity:** Wear and repair marks are ordinary city maintenance. Do not add footprints, drag marks, scorch marks, residue, blood, or identifiable tracks.
-- **Mood:** Neutral observational framing; the absence of evidence is the point.
-
-#### PANEL 16 — VISUAL EXECUTION
-- **Camera/composition:** Medium two-shot at storefront edge. Akira faces a shop worker at a respectful conversational distance.
-- **Blocking/acting:** Akira asks a direct question without crowding the worker. Worker is an ordinary adult behind or beside the shop entrance, attentive but not alarmed.
-- **Costume/props:** Latest Akira outfit. The door chime belongs to the storefront; no visible brand or readable signage.
-
-#### PANEL 17 — VISUAL EXECUTION
-- **Camera/composition:** Eye-level close two-shot, worker foreground and Akira partial profile.
-- **Acting:** Worker pauses to think, then gives a small head shake. Expression is uncertain, not frightened or evasive.
-- **Lettering:** “There was noise. I didn't see who caused it.” is spoken naturally. Do not show a flashback or visual memory effect.
-
-#### PANEL 18 — VISUAL EXECUTION
-- **Camera/composition:** Close-up on Akira with the notebook at the lower edge of frame.
-- **Acting:** He accepts the limited answer without pressure; brief courteous nod. “Thank you.” is spoken softly.
-- **Continuity:** Pencil note-taking remains ordinary. No visible frustration or accusation yet.
-
-#### PANEL 19 — VISUAL EXECUTION
-- **Camera/composition:** Medium shot at a bus stop or corner kiosk, preserving ordinary street depth behind the witness.
-- **Blocking:** Akira addresses an adult passerby who is already present at the location. Keep a natural distance and an unobstructed walking path.
-- **Acting:** His question is careful, not confrontational. Do not imply he has tracked or followed the witness.
-
-#### PANEL 20 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of the witness at eye level, neutral daylight and ordinary background blur.
-- **Acting:** Brow lightly furrowed, eyes searching memory, mouth pausing mid-thought. They are puzzled, not distressed, possessed, or visibly manipulated.
-- **Lettering:** Preserve exact line: “I remember the lights. Then… I don't know. It gets mixed up.” No visualized lights or memory fog.
-
-#### PANEL 21 — VISUAL EXECUTION
-- **Camera/composition:** Three-quarter close-up of Akira, witness shoulder softly framing one edge.
-- **Acting:** Akira studies the witness attentively without leaning in or staring aggressively. His eyes remain ordinary deep black.
-- **Lettering:** “You don't remember anyone?” is a neutral follow-up. No supernatural detection cue.
-
-#### PANEL 22 — VISUAL EXECUTION
-- **Camera/composition:** Medium close-up of the witness, shoulders and hands visible.
-- **Acting:** A small apologetic gesture and uncertain expression. The witness should not appear to conceal information.
-- **Continuity:** “Sorry. I know I was there. I just can't put it together.” remains exact. No additional testimony.
-
-#### PANEL 23 — VISUAL EXECUTION
-- **Camera/composition:** Insert of notebook page and pencil tip, shallow depth of field.
-- **Writing:** “LIGHTS — MEMORY UNCLEAR” and a small question mark are legible. Do not write “memory erased,” “magic,” “attack,” or any cause.
-- **Props:** Keep notebook orientation and paper style consistent with Panel 06; this page is a field note, not the insignia sketch.
-
-#### PANEL 24 — VISUAL EXECUTION
-- **Camera/composition:** Wide vertical sidewalk view, Akira moving away from the witness. The witness remains in the background and does not follow.
-- **Pose/acting:** Akira looks back once, then turns forward. Keep stride careful and compact due to injury.
-- **Lettering/mood:** Thought “A gap isn't an answer.” is internal. Passing traffic remains ordinary background ambience.
-
-#### PANEL 25 — VISUAL EXECUTION
-- **Camera/composition:** Medium close-up on Akira's phone as it vibrates in his hand or pocket area; crop to show the notification without sender details.
-- **Action:** The vibration is a normal phone alert, not a supernatural signal. Keep Akira's hand and phone orientation consistent.
-- **SFX:** BZZT only. Do not add a call, second alert, or sender identity.
-
-#### PANEL 26 — VISUAL EXECUTION
-- **Camera/composition:** Tight phone-screen insert, straight enough for mobile readability.
-- **UI/lettering:** Render only the exact message: “You can't afford to keep asking questions. You have nothing left to lose except what remains.” No contact name, phone number, profile image, read receipt, or added punctuation.
-- **Continuity:** Sender remains unknown; do not visually connect this message to the Chapter 020 sender.
-
-#### PANEL 27 — VISUAL EXECUTION
-- **Camera/composition:** Close-up on Akira, slight low three-quarter angle but not heroic.
-- **Acting:** Jaw tightens and gaze sharpens; anger is contained at this stage. “Who told you that?” is spoken under control.
-- **Identity:** Latest face/hair reference, deep-black eyes, no aura or eye color change.
-
-#### PANEL 28 — VISUAL EXECUTION
-- **Camera/composition:** Medium street shot with Akira turning toward a nearby ordinary passerby. Keep both characters visible and separated by clear sidewalk space.
-- **Blocking:** Akira's turn is abrupt but he does not step into the person's path. The passerby is unrelated and has merely glanced in his direction.
-- **Acting/continuity:** “You. Did you send that?” should register as a mistaken accusation, not a threat of physical violence. No raised fist or weapon.
-
-#### PANEL 29 — VISUAL EXECUTION
-- **Camera/composition:** Eye-level two-shot, passerby slightly foregrounded and Akira at a respectful distance.
-- **Acting:** Passerby looks confused and takes one cautious step back. Their hands remain visible and nonthreatening.
-- **Lettering:** “What? I don't know you.” Keep the response ordinary and direct; do not imply guilt.
-
-#### PANEL 30 — VISUAL EXECUTION
-- **Camera/composition:** Extreme close-up of Akira's hand gripping his own phone, wrist and sleeve visible.
-- **Anatomy/action:** Five fingers and one thumb, natural tension at knuckles, no contact with the passerby. The phone case may flex only minimally; avoid damage.
-- **SFX:** Phone case creak. The physical tension belongs to Akira's grip, not a supernatural force.
-
-#### PANEL 31 — VISUAL EXECUTION
-- **Camera/composition:** Close-up on Akira's eyes and upper face, with the passerby blurred in the far background.
-- **Acting:** His expression shifts as he recognizes genuine confusion and the absence of evidence. Let the eyes soften slightly; no exaggerated remorse.
-- **Thought:** “They're not the one.” is internal. Keep the moment silent and grounded.
-
-#### PANEL 32 — VISUAL EXECUTION
-- **Camera/composition:** Medium shot showing Akira lowering the phone and taking one clear step back.
-- **Blocking/acting:** He opens space between himself and the passerby. Shoulders lower; apology is sincere and concise.
-- **Lettering:** “Sorry. I was wrong.” Preserve exact wording. No touching or attempted restraint.
-
-#### PANEL 33 — VISUAL EXECUTION
-- **Camera/composition:** Two-shot that allows the passerby to leave frame while Akira remains still.
-- **Acting:** Passerby gives a wary nod and walks away, glancing back only if natural. Akira does not follow or call after them.
-- **Lettering/SFX:** “Just leave me alone.” and receding footsteps. No crowd reaction or escalation.
-
-#### PANEL 34 — VISUAL EXECUTION
-- **Camera/composition:** Medium profile shot of Akira against a softly defocused public sidewalk and distant pedestrians.
-- **Acting:** He watches the passerby disappear, then lowers his gaze. Anger turns inward through restrained facial tension.
-- **Thought/continuity:** “Don't make someone else pay for this.” is internal. Do not introduce a guilt flashback or new character image.
-
-#### PANEL 35 — VISUAL EXECUTION
-- **Camera/composition:** Wide vertical return-journey shot with Akira walking through an ordinary city street.
-- **Pose/costume:** Latest outfit fully consistent. Show the black-white-blue high-top sneakers and loose cargo joggers with blue hanging straps when framing permits. He walks slowly and occasionally guards his injured side.
-- **Environment:** Muted afternoon-like daylight is acceptable as an impression only; do not add clocks, dates, or precise elapsed time.
-
-#### PANEL 36 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of the plain spare apartment key resting in Akira's open palm.
-- **Prop/anatomy:** Key is ordinary, unmarked, and consistent with the one Amaya gave him in Chapter 017. No crescent, engraving, code, glow, or symbolic transformation.
-- **Acting:** His grip is gentle; key ring click is small. Five-finger anatomy must be correct.
-
-#### PANEL 37 — VISUAL EXECUTION
-- **Camera/composition:** Medium view from the apartment interior toward the damaged entry door. Akira uses the key and eases the door open.
-- **Action/continuity:** Preserve the damaged door's crooked position and existing hardware; the key operates the ordinary lock, not the damage itself. He enters carefully.
-- **Costume:** Upper-back stripe visible only if the camera sees the back; do not invent front jacket markings.
-
-#### PANEL 38 — VISUAL EXECUTION
-- **Camera/composition:** Wide living-room view with the table in the foreground and Akira placing his belongings down.
-- **Props:** Phone, notebook, and folded pendant cloth placed in a clear stable arrangement. The pendant remains wrapped inside the cloth; do not expose or activate it here.
-- **Continuity:** Preserve the Chapter 020 room damage and furniture geography. No emergency bag or Amaya belongings reappear.
-
-#### PANEL 39 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of the notebook opening to the earlier rough insignia sketch. Frame the page at a readable oblique angle.
-- **Evidence design:** The sketch is uneven, incomplete pencil work based on the Envoy's insignia. Do not refine it into a polished logo or add readable labels.
-- **Continuity:** This is the earlier sketch, not the new field-note page. Maintain notebook binding and paper style.
-
-#### PANEL 40 — VISUAL EXECUTION
-- **Camera/composition:** Medium low-angle view near the apartment's established storage area. Akira retrieves the surviving incident record from its existing place.
-- **Prop continuity:** The record must be the same ordinary physical or digital record established by the source script. Do not invent a new case file, official seal, author, storage device, or chain of custody.
-- **Acting/lettering:** “You showed this to us…” is spoken quietly as recognition, not revelation.
-
-#### PANEL 41 — VISUAL EXECUTION
-- **Camera/composition:** Over-the-shoulder tabletop composition with the rough sketch and incident record aligned side by side.
-- **Evidence staging:** Keep the two sources visibly distinct: hand-drawn notebook page and surviving incident record. The mark is only partly visible on each.
-- **Continuity:** The pendant remains wrapped and outside the comparison area; no projection or reaction.
-
-#### PANEL 42 — VISUAL EXECUTION
-- **Camera/composition:** Extreme macro split composition of the two incomplete mark fragments. Use the same scale and orientation for the curved line and broken cross-stroke so the visual match is apparent.
-- **Evidence lock:** Only two partial strokes align. Do not complete the emblem, reveal a name, faction, crest, map, or additional geometry.
-- **Rendering:** Pencil grain and record texture differ naturally; this is a manual visual comparison, not a digital overlay or magical alignment.
-
-#### PANEL 43 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of Akira's face, three-quarter view, with the evidence softly visible in the lower foreground.
-- **Acting:** His eyes move from sketch to record; recognition is measured. “Same mark.” is a quiet observation.
-- **Continuity:** No flash, aura, pendant response, or sudden certainty about what the mark means.
-
-#### PANEL 44 — VISUAL EXECUTION
-- **Camera/composition:** Insert on the notebook margin beside the two comparison sources. Pencil tip draws a small connecting line and note.
-- **Writing:** “MATCH — INCOMPLETE” may be readable exactly as written. No other explanatory labels or conclusions.
-- **Anatomy/props:** Correct pencil grip; do not let the connecting line visually complete the symbol itself.
-
-#### PANEL 45 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of the Moonveil Pendant resting on its folded cloth beside the papers, with the sketch and record softly visible nearby.
-- **Artifact lock:** Dark inert surface, unchanged incomplete phase-imprint, no glow, projection, vibration, or special reflection. Pendant is not touching or merging with the two mark sources.
-- **Continuity:** Akira retains custody. Cloth is ordinary fabric and the pendant's physical size/shape remain consistent with prior chapters.
-
-#### PANEL 46 — VISUAL EXECUTION
-- **Camera/composition:** Medium shot of Akira seated at the table, evidence in front of him and pendant nearby in the same frame.
-- **Pose/acting:** He studies the sketch and record, then shifts his gaze toward the pendant without reaching for it. His torso remains guarded.
-- **Dialogue:** “This is the lead. Not you.” The line is directed at the passive pendant as a dry reminder to himself, not evidence that it has spoken.
-
-#### PANEL 47 — VISUAL EXECUTION
-- **Camera/composition:** Wide apartment shot from a slightly elevated angle, showing Akira packing a small practical bag on the couch or floor.
-- **Contents:** Basic clothes, phone charger, notebook, water, and ordinary essentials only. Do not add weapons, specialized gear, money stash, extra artifacts, or Amaya's missing emergency bag.
-- **Action/costume:** Akira packs slowly and carefully due to injury; current outfit remains unchanged.
-
-#### PANEL 48 — VISUAL EXECUTION
-- **Camera/composition:** Close-up of hands and open bag. The folded pendant cloth and pendant are placed securely inside.
-- **Props/anatomy:** The pendant remains wrapped and passive. Notebook and papers remain accessible and are not accidentally packed beneath the pendant. Correct five-finger grip and believable cloth folds.
-- **Continuity:** This is a clear transfer from table to Akira's bag, not a custody change. Akira remains the holder.
-
-#### PANEL 49 — VISUAL EXECUTION
-- **Camera/composition:** Medium close-up at the damaged apartment doorway, camera slightly below eye level but neutral. Akira stands with the small bag over one shoulder.
-- **Pose/acting:** His stance is guarded and physically tired, but the decision is settled. Deliver “I'm finding you, Amaya.” with restrained conviction, not a heroic declaration.
-- **Costume:** Show latest owner-approved outfit accurately. Bag strap must sit naturally over the hoodie without obscuring the approved silhouette beyond what the strap physically covers.
-
-#### PANEL 50 — VISUAL EXECUTION
-- **Camera/composition:** Extreme close-up final evidence composition. The rough sketch and surviving incident record sit side by side; Akira's finger rests beside, not on, the matching incomplete fragments.
-- **Evidence lock:** The curved line and broken cross-stroke remain partial. Do not add a complete insignia, label, location, organization, or additional clue.
-- **Cliffhanger/finish:** End on ordinary evidence comparison and Akira's thought “Now I know where to start.” Keep the pendant out of the final focal plane; no supernatural response, glow, or Amaya cutaway.
 
 ## 7.3 Panel acceptance checklist
 
