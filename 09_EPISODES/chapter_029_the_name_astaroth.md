@@ -214,7 +214,7 @@ Keep the terminal interface minimal and legible only where explicitly specified.
 - **Dialogue / narration:** Akira: “Then show me who ordered it.”
 - **SFX:** Table creak.
 - **Image prompt:** Akira hand on table, natural anatomy, contained anger. Premium anime-stylized Korean manhwa composition, Japanese anime character design, clean intentional lineart, painterly full-color finish, accurate anatomy, no random text, watermark or lettering.
-- **Visual execution:** Maintain registry geography, character identity, Akira's current outfit and injury-aware posture, and Soren's established appearance. Keep all sensitive display content redacted except the exact words explicitly specified for this panel. Leave clean lettering space.
+- **Visual execution:** Maintain registry geography, character identity, Akira's current outfit and natural restrained posture, and Soren's established appearance. Keep all sensitive display content redacted except the exact words explicitly specified for this panel. Leave clean lettering space.
 
 ### PANEL 19
 - **Camera:** Insert terminal.
