@@ -425,3 +425,14 @@ Run a low-risk Arcana calibration review under Lucien's technical supervision. A
 - [x] Akira's medical and institutional restrictions, injury, outfit and Stage 0 status remain intact.
 - [x] Soren's access suspension, three request processes, pendant custody and Kael thread remain unchanged.
 - [ ] Character-sheet artwork, panel artwork, lettering, visual QC and publisher approval pending.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 52 panels, sequential 01–52; 52 camera fields and 52 image-prompt fields.  
+**Finding:** Lucien's Arcana skill is demonstrated as genuine and technically controlled. His defensiveness follows a precise question rather than a failed demonstration. Akira identifies a visible limitation but does not handle, activate, or claim mastery of Arcana.  
+**Continuity:** Akira remains Stage 0, unclassified, supervised observer-only, injured, and without medical clearance. The pendant remains passive and concealed; the three requests remain separate. The Amaya HOLD is not yet disclosed to Akira.  
+**Batch 09:** No new strategist or rival is needed in this demonstration; preserve Shirome's planned later debut.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
