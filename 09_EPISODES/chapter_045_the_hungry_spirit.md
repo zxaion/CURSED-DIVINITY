@@ -406,3 +406,14 @@ Chapter 046 — The Forbidden Scholar introduces Seraphine Noctis in a controlle
 - [x] The symbol remains partial and incompletely understood; no unsupported lore is revealed.
 - [x] Amaya's Chapter 043 transfer hold is not explained or connected to Miko's knowledge.
 - [ ] Character-sheet artwork, panel artwork, lettering, visual QC and publisher approval pending.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 49 panels, sequential 01–49; 49 camera fields and 49 image-prompt fields.  
+**Finding:** Miko's outdated map creates a concrete but low-stakes obstacle. Akira responds by checking the visible index and respecting the restricted boundary. The partial contamination category remains a category, not proof of a case, culprit, victim, location, or mechanism.  
+**Continuity:** The Chapter 043 Amaya HOLD remains separate and unknown to Akira. No link is made between the fragment, lab sample, district report, or Miko. Akira's injury, observer status, Soren restrictions, pendant custody, and three request processes remain unchanged.  
+**Batch 09:** No insertion is needed; preserve Miko's distinct archive-comedy function.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
