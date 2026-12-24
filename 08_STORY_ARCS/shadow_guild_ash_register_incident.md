@@ -33,14 +33,14 @@ The answer is not a clean institutional victory. The Guild can establish part of
 The discrepancy is specific: a contract marked as completed contains a transport verification that does not match the route custodian's surviving record. It is enough to justify renewed scrutiny, but not enough to prove who altered the chain.
 
 **Key beats:**
-- Maelin requests a limited review under the Claims function, recording the purpose and keeping protected identities sealed.
+- Ayaka requests a limited review under the Claims function, recording the purpose and keeping protected identities sealed.
 - Masato Sugiyama insists that the review must not become an uncontrolled release of the Ash Register.
 - Emmerich Vaust warns that other factions may interpret a public admission as proof that Guild routes can no longer be trusted.
 - Megumi Kondo confirms that the surviving Archive fragments are incomplete and that no single repository can authenticate the entire chain.
 - Noriko Ueda identifies an obsolete route reference that should have been retired after the original Lantern Quarter network was abandoned.
 - A copy of the false compromised-operative notice about Kael is shown to have circulated through a broker channel, but its original author is not established.
 
-**Movement turn:** Maelin determines that the inquiry cannot proceed through the central Archive alone. It needs independent route evidence and testimony from people who were protected by the original contract.
+**Movement turn:** Ayaka determines that the inquiry cannot proceed through the central Archive alone. It needs independent route evidence and testimony from people who were protected by the original contract.
 
 ### Movement II — The Network Divides
 
@@ -48,8 +48,8 @@ The discrepancy is specific: a contract marked as completed contains a transport
 
 **Key beats:**
 - Masato supports a restricted investigation with a fixed evidence scope.
-- Maelin argues that the First Ledger Rule has no meaning if the Guild protects its reputation before the people harmed by its breach.
-- Neris refuses unrestricted access to the five repositories, citing the two-custodian rule and the danger of exposing unrelated identities.
+- Ayaka argues that the First Ledger Rule has no meaning if the Guild protects its reputation before the people harmed by its breach.
+- Megumi refuses unrestricted access to the five repositories, citing the two-custodian rule and the danger of exposing unrelated identities.
 - Emmerich attempts to negotiate a compromise that preserves external confidence but cannot command independent cells to participate.
 - Noriko offers route intelligence only if field teams receive enough context to avoid repeating the original extraction failure.
 - Open Hand cells volunteer discreetly, while some Ledger brokers refuse to act without a validated contract.
@@ -63,7 +63,7 @@ The discrepancy is specific: a contract marked as completed contains a transport
 
 **Key beats:**
 - Noriko reconstructs Yuzuki's known decoy-route habits from surviving route notes, while warning that a familiar pattern can be copied by an adversary.
-- Maelin interviews former contacts using consent-based identity protection; she does not demand that witnesses reveal names irrelevant to the inquiry.
+- Ayaka interviews former contacts using consent-based identity protection; she does not demand that witnesses reveal names irrelevant to the inquiry.
 - A relay produces a brief phrase associated with Roland's old cell protocol. The phrase is incomplete and could be authentic, imitated, or deliberately planted.
 - The field team finds evidence that someone revisited one of the old route junctions after Glass Reliquary, but the evidence does not establish whether that person was Yuzuki, Roland, a pursuer, or another operative.
 - The team withdraws when the route proves monitored. The Guild does not convert uncertainty into a claim that the missing pair are dead or captured.
@@ -75,9 +75,9 @@ The discrepancy is specific: a contract marked as completed contains a transport
 **Investigation focus:** Armand Solberg's role becomes the first provable breach in the chain.
 
 **Key beats:**
-- Maelin establishes that Armand knowingly sold access and identity leads to an Astaroth-aligned intermediary.
+- Ayaka establishes that Armand knowingly sold access and identity leads to an Astaroth-aligned intermediary.
 - Masato distinguishes Armand's documented actions from unproven allegations against every broker who handled adjacent contracts.
-- Neris compares two independent Archive fragments and confirms that the same intermediary appears under different contract identifiers. She cannot identify every alias or client behind them.
+- Megumi compares two independent Archive fragments and confirms that the same intermediary appears under different contract identifiers. She cannot identify every alias or client behind them.
 - Emmerich opens a discreet external channel to test whether the intermediary used the same cover identity with other factions. He does not promise cooperation or disclose protected names.
 - Armand's motive is revealed as leverage over rival brokers and the accumulation of private favors. He rationalized the sale as information brokerage, refusing to accept that the leads could expose real people to coercion.
 - The inquiry confirms that Armand's channel helped route Kael's final assignment and contributed to the attempt to obtain the Ash Register's identity key.
@@ -94,7 +94,7 @@ The discrepancy is specific: a contract marked as completed contains a transport
 - The relay's existence demonstrates that the enemy has studied the Guild's old routes. It does not prove that every route keeper or Archive custodian is compromised.
 - Kael refuses to let the Guild or Akira make the identity-key decision for him. He chooses what evidence can be shared without surrendering the protected names.
 - The direct-transfer clause of Kael's Forced Soul Covenant remains a real constraint. His Rebellion can interrupt or resist direct control according to its established stages, but Sovereignty does not erase the conditional trace or automatically destroy the Covenant.
-- Maelin's field team prevents the relay from obtaining a verified identity-key transfer. The success is narrow: it interrupts this attempt, not the entire Astaroth network.
+- Ayaka's field team prevents the relay from obtaining a verified identity-key transfer. The success is narrow: it interrupts this attempt, not the entire Astaroth network.
 - The team preserves the event evidence and withdraws rather than pursuing the enemy into an environment for which it has no reliable intelligence.
 - No one claims that the relay has been permanently neutralized. Astaroth's network retains other channels.
 
@@ -142,7 +142,7 @@ Remain active absences in the narrative. Their prior choices affect the investig
 
 ## 6. Integration with Akira and Amaya
 
-- Akira may assist Kael in a specific encounter, but he must not take over Maelin's inquiry or solve the Guild's institutional conflict through NULL GENESIS.
+- Akira may assist Kael in a specific encounter, but he must not take over Ayaka's inquiry or solve the Guild's institutional conflict through NULL GENESIS.
 - Amaya may help interpret the limits of the soul-signature trace or the relevant threshold conditions only where her established Lunar Authority permits. She does not automatically cleanse the Covenant, expose every relay, or validate the Ash Register.
 - Kael's independent objective remains primary in decisions about the identity key.
 - The Guild's investigation must remain understandable even in scenes where Akira and Amaya are absent.
@@ -168,7 +168,7 @@ Remain active absences in the narrative. Their prior choices affect the investig
 5. A prepared relay can exploit only the conditional trace rules already established for Kael; it cannot track him everywhere or read his thoughts.
 6. Soul Rebellion costs and stage limits persist. No instant progression or effortless Covenant severance.
 7. Do not reveal the fate of Yuzuki or Roland in this arc.
-8. Armand's confirmed role does not establish that Neris, every Black Ledger member, or the entire Convening Table knowingly served Astaroth.
+8. Armand's confirmed role does not establish that Megumi, every Black Ledger member, or the entire Convening Table knowingly served Astaroth.
 9. Keep the distinction between verified evidence, witness interpretation, and political claims visible to the audience.
 10. Use the established premium anime-stylized WEBTOON art direction. Build tension through panel rhythm, route diagrams, split records, restrained character acting, and vertical reveals rather than exposition dumps.
 
@@ -177,7 +177,7 @@ Remain active absences in the narrative. Their prior choices affect the investig
 The arc is successful when:
 - the audience understands why the Ash Register matters without seeing it as an all-knowing document;
 - the Guild's internal conflict follows competing principles rather than simple good-versus-evil labels;
-- Maelin achieves a credible but limited Claims result;
+- Ayaka achieves a credible but limited Claims result;
 - Kael retains agency over the identity key;
 - Astaroth's network remains dangerous without becoming omnipotent;
 - the two missing operatives remain unresolved;
