@@ -43,7 +43,7 @@ Use the approved premium anime-stylized WEBTOON visual direction: expressive cha
 
 **AKIRA ANCHOR:** Match approved reference: layered messy deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build. In home scenes use the revised canonical daily outfit: black zip-front hooded jacket, white T-shirt, black cargo joggers with blue straps, and black-white-blue high-top sneakers. Outside, use the approved revised canonical daily outfit from earlier chapters.
 
-**AMAYA ANCHOR:** Match approved reference: long silver-lavender layered hair, lavender-purple eyes, elegant facial identity, dark-violet star-shaped dangling earrings. Home styling: understated soft cardigan over a fitted high-neck top and comfortable dark skirt or trousers, consistent with Elegant Casual Design 01. Keep the star earrings visible where framing allows.
+**AMAYA ANCHOR:** Match approved reference: long silver-lavender layered hair, violet eyes, elegant facial identity, dark-violet star-shaped dangling earrings. Home styling: understated soft cardigan over a fitted high-neck top and comfortable dark skirt or trousers, consistent with Elegant Casual Design 01. Keep the star earrings visible where framing allows.
 
 **GENERAL NEGATIVE:** no photorealistic/live-action shift, no 3D game render, no chibi, no exaggerated distortion, no malformed hands, no extra or missing fingers, no duplicate people, no inconsistent faces, no supernatural glow, no readable text in generated art, no watermark, no logo, no speech balloons.
 
@@ -114,7 +114,7 @@ Use the approved premium anime-stylized WEBTOON visual direction: expressive cha
 - **Visual action:** Amaya notices the arrangement without looking impressed.
 - **Text:** Amaya: “That doesn't create more food.”
 - **SFX:** None.
-- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya's lavender eyes and knowing expression, subtle humor, no supernatural glow, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya's violet eyes and knowing expression, subtle humor, no supernatural glow, no text.
 
 ### PANEL 10
 - **Shot / camera:** Medium shot, slight overhead.
@@ -266,7 +266,7 @@ Use the approved premium anime-stylized WEBTOON visual direction: expressive cha
 - **Visual action:** She meets Akira's eyes briefly.
 - **Text:** Amaya: “You don't have to turn every bit of help into a debt.”
 - **SFX:** Quiet room tone.
-- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya speaking gently but firmly, lavender eyes steady, silver-lavender hair and star earrings consistent, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Amaya speaking gently but firmly, violet eyes steady, silver-lavender hair and star earrings consistent, no text.
 
 ### PANEL 31
 - **Shot / camera:** Close-up on Akira.
@@ -451,7 +451,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 **PANEL 04 — Amaya arrives**
 - **Composition:** Medium shot with Akira in near foreground and Amaya entering behind him carrying exactly two plates.
 - **Blocking:** Amaya approaches from the dining area, not from an unexplained second doorway. Plates held level with both hands.
-- **Identity:** Silver-lavender hair, lavender-purple eyes, star earrings; hair volume and facial proportions match the approved reference. Home outfit is a restrained variation of Elegant Casual Design 01.
+- **Identity:** Silver-lavender hair, violet eyes, star earrings; hair volume and facial proportions match the approved reference. Home outfit is a restrained variation of Elegant Casual Design 01.
 - **Performance:** Calm and practical; her line is matter-of-fact.
 - **Camera:** Eye-level three-quarter angle, 45 mm.
 
