@@ -1491,3 +1491,14 @@ Last updated: 2026-12-25
 - [x] No forced Batch 09 cameos were added to Chapters 001–040.
 - [ ] Continue sequentially with Chapters 041–050; preserve the 45–70 panel rule and revise only when a concrete defect is evidenced.
 - [ ] Full audit through Chapter 700, future Batch 09 debut scripting, artwork, lettering, visual QC and publisher approval remain open.
+
+## Phase 20 — Chapter re-audit progress 001–050 (2026-12-25)
+- [x] Chapters 041–050 individually re-audited and recorded in their authoritative scripts.
+- [x] Panel counts verified: Ch041 58; Ch042 52; Ch043 52; Ch044 45; Ch045 49; Ch046 45; Ch047 50; Ch048 52; Ch049 54; Ch050 48. All headings sequential, no duplicates/gaps, and one camera plus one image-prompt field per panel.
+- [x] Chapter 044 stale QA checklist corrected from 50 panels to 45; no narrative panel changed.
+- [x] Verified Amaya's non-identifying Chapter 041 review delay and separate Chapter 043 transfer HOLD, including its concrete procedural consequence and cost; no location or route disclosed.
+- [x] Verified Chapter 045 archive fragment, Chapter 047 lab sample, and Chapter 049 district readings remain unlinked; Chapter 052 retains the mark/signal/distortion discovery.
+- [x] Akira remains injured, Stage 0, unclassified, supervised observer-only, and without medical clearance; field assignment does not grant combat authority.
+- [x] No forced Batch 09 cameos in Chapters 041–050.
+- [ ] Continue with Chapters 051–060, then re-audit Saga II in order.
+- [ ] Full 001–700 re-audit and remaining Batch 09 debut scripts remain open.
