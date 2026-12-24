@@ -1,4 +1,4 @@
-# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–057)
+# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–059)
 
 **Purpose:** Prevent distinct physical traces, records, anomalies, and investigative threads from being conflated by similar appearance or terminology.  
 **Rule:** Similarity is not proof of common source. A link requires an on-page comparison, custody chain, or independently supported causal observation.
@@ -63,3 +63,13 @@ Without these elements, keep the evidence groups separate.
 - **Older sealed-case cross-reference:** The clerk sees only an authorized index fragment and the Kurogane surname. Do not infer lineage, parent identities, or the sealed case's contents.
 - **Missing archive sleeve:** One associated document is absent from its expected location and no completed withdrawal appears in the visible register. Record as unresolved custody discrepancy, not theft; no culprit or contents are known.
 - These records do not establish a link to E-13, E-10 laboratory specimen, E-11 district readings, Amaya's transfer HOLD, Kael's sealed-case trace, or Veil. Keep each evidence group separate pending provenance and corroboration.
+
+
+## Chapter 058–059 evidence update
+- **Black Seraphim token / courier route (Chapter 058):** The courier's first-hand statement and signed handover record support an association between a recovered token and a refused false-authorized dispatch attempt. The token's insignia is consistent with a Black Seraphim faction marker in the Order's reference archive. This does not identify the carrier, rank, cell, or command structure, and does not prove the faction abducted Amaya. Token and route slip are separately logged exhibits associated by the courier handover record.
+- The east archive district is a route lead for the attempted records transfer, not a confirmed faction base or Amaya location.
+- **E-13 separation:** Seraphine compares the token image with the relay-casing trace and records that they are not the same visible pattern. No link is established.
+- **Ancient record fragment (Chapter 059):** Its custody record identifies it as recovered with relay-investigation record materials, but exact original context is incomplete. Keep it separate from E-13 casing trace, the Black Seraphim token, and Akira's Chapter 053 memory sketch.
+- Four competing readings—notation, seal, name fragment, archival classification—remain unconfirmed. Miko's structural resemblance and absence of a direct match to the six current Eidolon path marks do not establish a seventh path, translation, origin, or meaning.
+- The preserved original image and the dotted working overlay are distinct records. Reconstruction must never replace or silently fill the original fragment.
+- The unnamed intermediary's observation report is not evidence available to the Order's research team and does not establish authorship, ownership, or faction control of the fragment.
