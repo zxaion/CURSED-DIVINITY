@@ -256,3 +256,11 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 | Kaito Fujimori | 73 | 112 | Limited information/infiltration specialist; not omniscient and no Shadow Guild membership assumed. |
 
 **Existing cast protection:** No prior character is removed, merged, or downgraded. Akira, Amaya, Lucien, Reina Ashford, Kael, Miko, Seraphine, Soren, all Batch 02 staff/students, and Veil retain their approved functions.
+
+## Phase 20 — Chapters 041–050 state confirmation (2026-12-25)
+- **Akira Kurogane:** Remains Stage 0, unclassified, supervised observer-only, injured and without written medical clearance. Chapter 048 field assignment is limited to observation, route notes and evidence logging; no combat authority or physical participation.
+- **Amaya Kurogane:** Chapter 041 includes a non-identifying review-copy delay; Chapter 043 is the first explicit transfer-level HOLD due to a duplicated seal reference. The HOLD changes the transfer instruction and costs her supervised access to the folio. Location, destination, packet contents, staff identities, captors, route and message recipient remain unknown. This is not connected to Akira's three requests.
+- **Miko:** Remains a supervised, known spirit visitor and non-combat presence; knowledge of the partial archive mark is incomplete.
+- **Seraphine Noctis:** Research role remains ethics-led; curse signature, cursed entity and contaminated environment remain separate categories. No non-invasive test has yet occurred.
+- **Reina Ashford / Lucien Valcrest / Soren Vale:** Their frontline, Arcana-analysis and escort/access roles remain distinct and unchanged.
+- **Cursed Spirit encounter:** Chapter 050 only records a repeated return to a floor patch. No source, motive, signal timing or faction is confirmed; Chapter 052 owns the later signal/distortion discovery.
