@@ -1444,3 +1444,10 @@
 - Confirmed six-path teaching, candidate safety, observer-only status, injury/medical restrictions, Soren's access limits, three separate Amaya/record requests, pendant custody, and Kael/Reina thread separation.
 - Chapter 038: corrected one literal escaped newline in the QA checklist; no narrative content changed.
 - No Batch 09 cameos were forced into Chapters 031–040. Next audit batch: Chapters 041–050.
+
+## 2026-12-25 — Phase 20: sequential re-audit Chapters 041–050
+- Added individual Phase 20 audit records to Chapters 041–050 and created 13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_041-050.md.
+- Verified all panel sequences and per-panel camera/image-prompt fields; counts range from 45 to 58.
+- Corrected Chapter 044's stale QA checklist count from 50 to 45; no narrative panel changed.
+- Verified Amaya's Chapter 043 transfer HOLD, Akira's observer-only field role, evidence separation, and Chapter 052's ownership of the later signal/distortion discovery.
+- No Batch 09 cameo was forced into Chapters 041–050. Next audit batch: Chapters 051–060.
