@@ -4,7 +4,7 @@
 **Saga / Block:** Saga I — The Hidden World  
 **Script status:** English-master production draft  
 **Narrative panel count:** 48  
-**Continuity position:** Immediately follows Chapter 037 — Observation Discipline  
+**Continuity position:** Immediately follows Chapter 037 — The Common Table  
 **Primary function:** Test Akira's judgment under competing demands and his ability to recognize when he must stop, withdraw from a task, and ask an authorized person for help.  
 **Panel-count rule:** 45–70 narrative panels inclusive. This chapter uses 48 because the controlled task, error, consequence, and recovery can be resolved without padding.
 
@@ -414,7 +414,7 @@ His recovery is measured by what he does after correction: he stops, states what
 - **Dialogue / narration:** —
 - **SFX:** Notebook close.
 - **Image prompt:** Akira closing notebook after recording a procedural mistake and its consequence, no readable text.
-- **Visual execution:** Do not repeat Chapter 037's four-column exercise layout.
+- **Visual execution:** Chapter 037 is now a common-room character chapter; this handover exercise remains a distinct task and visual setting.
 
 ### PANEL 47
 - **Camera:** Wide shot from behind.
@@ -450,7 +450,7 @@ His recovery is measured by what he does after correction: he stops, states what
 
 - [x] Narrative panel count is 48, within the 45–70 inclusive rule.
 - [x] Panel numbering is sequential from 01 to 48.
-- [x] Chapter continues from Chapter 037 without repeating the tabletop observation exercise.
+- [x] Chapter continues from Chapter 037’s common-room social beat; the handover task is a distinct supervised public-service scenario.
 - [x] The task is non-physical, supervised, low-risk, and located in a designated common area.
 - [x] Akira's mistake has a clear cause, visible correction, and practical consequence.
 - [x] Akira chooses to stop, report, accept correction, and acknowledge his own error.
