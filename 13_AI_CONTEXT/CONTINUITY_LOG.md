@@ -1311,3 +1311,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 051: Akira treats the repeated return as a stable cycle and calls for Reina to shift without team-leader authorization. Reina is displaced while blocking; Lucien loses one barrier anchor; the team retreats. Akira admits the assumption and records it accurately.
 - Seraphine observes a signal consistent with a fixed curse anchor, but the exact location, mechanism, and causal relation remain unknown. The retreat corridor begins a localized distortion at the chapter end.
 - All Akira restrictions, injury continuity, passive pendant custody, three separate request statuses, Amaya's off-page state and independent transfer HOLD, Soren's access suspension, Kael's unresolved thread, and Miko's base-only status remain unchanged.
+
+
+## 2026-12-24 — Veil canon lock and Phase 15 audit
+- Veil is now an official male tritagonist. The creator reserves his identity and all further personal details.
+- Veil is to appear in only a few selected chapters. Planning ceiling: up to three brief pre-finale appearances plus the final-conflict appearance; this is a ceiling, not a requirement.
+- During the final conflict, Veil lands one devastating punch that weakens Astaroth. The strike does not automatically defeat Astaroth or replace the protagonists' final operation.
+- The strike's mechanism, source, costs, limitations, and counterplay remain OPEN. Foreshadow only through sparse, verifiable evidence; no unexplained climax power-up.
+- Veil is not the early watcher, Mirelle Sable, the Veiled Witness, the Envoy, or another established mystery figure unless later creator-approved evidence proves otherwise.
+- Do not retroactively add Veil to Chapters 001–051. The existing file Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png is not treated as an approved male character sheet until its contents are checked.
+- Phase 15 reviewed the 700-chapter structure and current scripts through Chapter 051. Immediate forward gates: Chapter 052 consequence/recovery, Chapter 053 bounded NULL SIGHT, and Amaya's continuing independent arc.
