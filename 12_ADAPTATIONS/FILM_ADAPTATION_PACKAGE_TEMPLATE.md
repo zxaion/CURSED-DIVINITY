@@ -1,106 +1,171 @@
-# FILM ADAPTATION PACKAGE — TEMPLATE
+# ORIGINAL COMPANION FILM PACKAGE — TEMPLATE
 
 **Project ID:** FILM-S0X  
 **Status:** PLANNED  
-**Source:** SEVEN SAGA — Saga [number/title], Chapters [first–last]  
-**Canon authority:** Main-series episode scripts and approved canon documents  
-**Adaptation folder:** `12_ADAPTATIONS/FILM-S0X_[SAGA]/`
+**Saga association:** Saga [number/title]  
+**Story relationship:** Original companion narrative; not a retelling of the saga  
+**Chronology:** [Before / during / after / parallel; state exact placement]  
+**Format:** [Manga-style feature / animated feature / other]  
+**Page budget:** [Target pages; absolute maximum 700 if manga-style]  
+**Canon authority:** Main-series episode scripts and approved canon documents
 
-## 1. Film identity
-- Working title:
+## 1. Project identity
+- Official/working title:
 - Subtitle:
-- Format:
-- Estimated runtime:
-- Runtime rationale:
-- Intended audience/tone:
-
-## 2. Core story
 - Logline:
-- Short synopsis:
-- Central dramatic question:
-- Emotional throughline:
-- Film's beginning state:
-- Film's ending state:
+- Story genre and tone:
+- Intended emotional promise:
+- Why this story needs to exist separately from the main saga:
 
-## 3. Character roster
-For each character:
-- Name:
-- Film role:
+## 2. Original-story declaration
+- Main-series events this film will not retell:
+- Main characters who will not be used as leads:
+- What is entirely new:
+- What established world elements connect the film to the main series:
+- How the film adds value without resolving the main series' central plot:
+
+## 3. Chronology and continuity anchor
+- Exact placement:
+- Relevant main-series state at that point:
+- Known characters who are absent and why:
+- Knowledge, injury, custody, and travel constraints:
+- Creator-reserved mysteries protected:
+- New incident evidence kept separate from unrelated canon evidence:
+
+## 4. Core narrative
+- Central dramatic question:
+- Short synopsis:
+- Beginning state:
+- Inciting incident:
+- Midpoint turn:
+- Crisis:
+- Climax:
+- Resolution:
+- Ending state:
+- Emotional throughline:
+- Theme and counter-theme:
+
+## 5. New character register
+For every new character:
+- Official display name (Japanese surname-first order where applicable):
+- Name collision check:
+- Age / age range:
+- Role and story function:
 - Objective:
 - Internal conflict:
-- Relationship movement:
-- Key decision:
-- Source chapters:
+- Voice and behavior:
+- Key choice:
+- Consequence and character change:
+- Relationships:
+- Silhouette and face identity:
+- Hair / eyes / build:
+- Clothing and palette:
+- Signature practical prop:
+- Full character-sheet prompt:
+- Main-series resemblance risks and how the design avoids them:
 
-## 4. Adaptation strategy
-- Essential story beats to retain:
-- Material to compress:
-- Characters or functions to combine (only if continuity-safe):
-- Subplots selected:
-- Subplots deferred or omitted from this film:
-- Event order changes:
-- Adaptation-only connective scenes:
-- Material explicitly not to change:
+## 6. New world and locations
+- Country/region:
+- New city:
+- Districts:
+- Key streets, buildings, stations, facilities, and natural landmarks:
+- Local culture and everyday life:
+- How the locations affect the plot:
+- Environment-design sheet prompts:
+- Similarity check against established locations:
 
-## 5. Film structure
-### Act I — Setup
+## 7. Conflict architecture
+- Primary opposing force:
+- Secondary opposition:
+- Stakes for the new cast:
+- Rules and limits of any supernatural/local phenomenon:
+- What remains unknown:
+- What the protagonists can solve through their own decisions:
+- What must remain outside their control:
+
+## 8. Feature structure and page budget
+### Part / Act I
+- Page range:
 - Opening image:
-- Establishing sequence:
+- Setup:
 - Inciting incident:
 - First turning point:
 
-### Act II — Confrontation
+### Part / Act II
+- Page range:
 - Rising complications:
-- Character/subplot progression:
+- Character choices:
 - Midpoint:
-- Pressure escalation:
-- Crisis / lowest point:
 
-### Act III — Resolution
-- Final plan / decisive choice:
+### Part / Act III
+- Page range:
+- Pressure escalation:
+- Crisis:
+- Lowest point:
+
+### Part / Act IV or final movement
+- Page range:
+- Final plan:
 - Climax:
-- Immediate consequence:
+- Consequences:
 - Emotional resolution:
 - Final image:
-- Connection to the next saga:
 
-## 6. Sequence and scene outline
-Create a numbered sequence list. For each sequence include:
-- Sequence purpose:
+**Page-budget check:** [Target total] / 700 maximum  
+**Panel layout rule:** Flexible per page; no main-series 45–70 panel-chapter requirement.  
+**Webtoon conversion:** Not assumed or specified unless separately requested.
+
+## 9. Sequence outline
+For each sequence:
+- Number and title:
+- Page range:
 - Location:
 - Characters:
-- Conflict/action:
-- Emotional change:
-- Canon/source reference:
-- Transition to next sequence:
+- Objective and conflict:
+- Visual centerpiece:
+- Character change:
+- Canon connection:
+- Transition:
 
-## 7. Key cinematic moments
-- Major action set pieces:
-- Character-defining scenes:
-- Quiet/emotional scenes:
-- Visual motifs:
-- Sound/music direction (descriptive only):
+## 10. Canon-connection ledger
 
-## 8. Canon compatibility ledger
-| Element | Main-series source | Film treatment | Classification | Continuity risk / control |
+| Element | Existing canon source | Film use | Status | Guardrail |
 |---|---|---|---|---|
-| Example | Chapter / scene | Treatment | Retained / compressed / reordered / adaptation-only | Explanation |
+| Established world rule | File/chapter | Limited use | Existing canon | Do not expand beyond support |
+| New character/place/event | Film package | Original addition | Proposed canon-compatible | Requires review |
+| Unresolved mystery | Relevant source | No disclosure / bounded echo | Protected | No premature reveal |
 
-## 9. Continuity and production
-- Character design references:
-- Outfit/prop references:
-- Locations/environments:
-- Power and effect rules:
-- Knowledge-state checks:
-- Timeline/custody checks:
-- Unresolved creator decisions:
+## 11. Naming and design audit
+- Main-series character index checked:
+- Faction and historical names checked:
+- Previous film-only rosters checked:
+- Full-name duplicates:
+- Surname/given-name collisions:
+- Phonetic near-matches:
+- Visual silhouette comparison:
+- Palette and costume overlap:
+- Environment/location overlap:
+- Final verdict:
+
+## 12. Production package
+- Character design sheets:
+- Environment design sheets:
+- Props and graphic assets:
+- Page rhythm and panel language:
+- Lettering and SFX approach:
+- Continuity references:
+- Unresolved design decisions:
 - Production risks:
 
-## 10. Review gates
-- [ ] Source saga completion verified.
-- [ ] Character and subplot payoff audit completed.
-- [ ] Main-canon facts checked against source scripts.
-- [ ] Adaptation-only changes labelled.
-- [ ] No silent canon contradictions.
-- [ ] Runtime and pacing reviewed.
+## 13. Review gates
+- [ ] Original companion story; not a saga retelling.
+- [ ] Chronology and continuity placement verified.
+- [ ] New cast has distinct functions and character arcs.
+- [ ] Names checked against all official and prior film-only names.
+- [ ] Character designs have distinct faces, silhouettes, palettes, and props.
+- [ ] New city and locations are differentiated from main-series settings.
+- [ ] Main-series mysteries and character payoffs remain protected.
+- [ ] Manga page budget is at or below 700 pages.
+- [ ] Full script and pacing reviewed.
+- [ ] Continuity review completed.
 - [ ] Publisher review completed.
