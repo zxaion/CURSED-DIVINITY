@@ -486,3 +486,10 @@
 - [Chapter 073 — The Unstable Trace](09_EPISODES/chapter_073_the_unstable_trace.md) — 48 panels; consequence-focused aftermath of the first NULL TRACE event; no repeat activation.
 - [Chapter 074 — The Academy Tournament](09_EPISODES/chapter_074_the_academy_tournament.md) — 50 panels; Natsuki Kisaragi debut; fallible Counterstep; Akira remains physically restricted and does not observe active demonstrations.
 - Next: Chapters 075–076. Phase 20 re-audit of 071–080 remains pending until all scripts in the range are complete.
+
+
+## Saga II — Chapters 075–076
+- [Chapter 075 — First Round](09_EPISODES/chapter_075_first_round.md) — 50 panels; Akira wins a supplemental written tactical round against Hiroki; no physical participation or clearance change.
+- [Chapter 076 — Crimson vs Unwritten](09_EPISODES/chapter_076_crimson_vs_unwritten.md) — 50 panels; Reina Ashford debuts; rivalry with Akira is established through a non-contact tactical scenario, preserving her physical martial-arts role.
+- Roadmap reconciliation: “Akira fights Reina” is adapted to a written scenario while his medical restriction remains active. Do not stage a physical duel until explicit written clearance exists.
+- Next: Chapters 077–078. Phase 20 audit of 071–080 remains pending.
