@@ -1199,3 +1199,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Next: audit Chapters 051–060, focusing on the unauthorized tactical call, formation/anchor consequences, signal/distortion reveal boundary, and Saga I final payoff.
 - [ ] After the Saga I final audit, proceed to Chapters 061–070. Script Shirome Akio at Ch065 and Daichi Moriyama at Ch067 before passing those debut windows; retain the Natsuki Kisaragi debut at Ch074.
 - [ ] Continue sequentially through Chapter 700. Do not force cameos or remove existing cast.
+
+## Phase 20 — Chapters 051–060 re-audit completed (2026-12-25)
+- [x] Individually re-audit Chapters 051–060 for narrative purpose, continuity, character agency, mystery/evidence boundaries, power limits, Batch 09 placement, and panel structure.
+- [x] Verify sequential panel counts: 51, 54, 56, 50, 52, 52, 54, 53, 55, 58 respectively; all are within 45–70.
+- [x] Append a chapter-specific Phase 20 audit note to each of the ten authoritative episode scripts.
+- [x] Create `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_051-060.md`.
+- [x] Preserve the Chapter 051 error/consequences, single Chapter 053 NULL SIGHT event, bounded Chapter 055 local resolution, separate injury records, evidence isolation, Amaya's independent agency, and Veil restrictions.
+- [x] Confirm no Batch 09 cameo belongs in Saga I; retain the approved debut map.
+- [ ] Continue Phase 20 with Chapters 061–070. Re-audit the provisional academy intake, Haruto Shimizu's already-scripted Chapter 062 debut, Shirome Akio's Chapter 065 debut, and Daichi Moriyama's Chapter 067 debut. Preserve Hiroki's ranking rivalry and Maren's navigation role.
+- [ ] Develop/revise Chapters 065–067 as required by the audit: Shirome in 065, six-discipline teaching in 066, Daichi's logistics/support debut in 067. Do not move beyond their debut windows before scripting them.
+- [ ] Keep Natsuki Kisaragi's debut at Chapter 074 and Counterstep as a learned method; do not grant Akira physical training before explicit written clearance.
+- [ ] Continue separate visual-production work (camera breakdown/image prompts, artwork, lettering, visual QC, publisher approval); script audit completion does not imply production approval.
