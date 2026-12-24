@@ -165,3 +165,14 @@ Development chapters are not automatically required viewing to understand the 70
 ## 8. Authority and revision
 
 The 700-main-chapter target is a creator-established project requirement. The saga allocation and structural contracts above are assistant-authored working canon under delegated creative authority. The owner retains publisher authority and may explicitly revise the target. Any revision must update this file, saga overview, roadmap, Project Context, Current State, Next Tasks, Master Index, Changelog, and Continuity Log together.
+
+
+## 9. Batch 09 — main-cast integration decision
+
+The creator has approved ten additional main-series characters from Batch 09. They are integrated into the 700-chapter cast, expanding the numbered roster from 63 to 73 (72 numbered characters plus Veil). The 700-chapter allocation and seven saga boundaries do not change.
+
+Their approved role/debut map is governed by `batch_09_main_cast_integration_001-700.md` and `04_CHARACTERS/master_character_register_batch_09.md`. The integration is additive: all Batch 01–07 identities, established faction cast, historical founders, and creator-reserved Veil remain intact. Batch 08 remains a visual-design approval set for identities already recorded elsewhere, not ten new entries.
+
+**Name/asset reconciliation:** The later uploaded `New character/Shirome akio.png` is adopted as the active identity for the Academy Strategist/Intellectual Rival slot previously named Rika Saionji, because the design matches that role's academy-uniform concept. This is an editorial reconciliation based on the newer asset; if the creator intended it as a separate identity, revise the roster before the character's debut. No additional eleventh character is created.
+
+**Integration rule:** Do not insert all ten into Saga I merely to show them early. Chapters 001–060 retain the sibling-centred setup and completed causal chain; the first new main-series debut is Haruto Shimizu in Chapter 062. Later debuts are placed where their skills create a distinct decision, cost, or plot consequence. The opening saga will still be re-audited from Chapter 001 for foreshadowing, pacing, and setup/payoff compatibility, but existing characters and their earned scenes are protected.
