@@ -484,7 +484,7 @@ Keep effects visually distinct without relying on color alone. No readable text,
 ### PANEL 51
 - **Camera:** Two-shot, instructor and Akira.
 - **Visual:** The instructor nods once, neither praising nor dismissing him.
-- **Dialogue / narration:** Instructor: “Correct. Technique, conditioning and judgment are separate things.”
+- **Dialogue / narration:** Instructor: “Exactly. Technique, conditioning and judgment are separate things.”
 - **SFX:** — 
 - **Image prompt:** Calm instructor answering Akira beside the demonstration floor, restrained professional interaction, anime manhwa.
 - **Visual execution:** Keep the explanation concise. Do not introduce ranks, advanced training doctrine or new system terminology.
