@@ -264,3 +264,14 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Seraphine Noctis:** Research role remains ethics-led; curse signature, cursed entity and contaminated environment remain separate categories. No non-invasive test has yet occurred.
 - **Reina Ashford / Lucien Valcrest / Soren Vale:** Their frontline, Arcana-analysis and escort/access roles remain distinct and unchanged.
 - **Cursed Spirit encounter:** Chapter 050 only records a repeated return to a floor patch. No source, motive, signal timing or faction is confirmed; Chapter 052 owns the later signal/distortion discovery.
+
+## Phase 20 checkpoint — end of Saga I (Chapters 051–060)
+- **Akira Kurogane:** Remains physically inexperienced and without a conventional path classification. NULL SIGHT occurs once in Ch053 as bounded information only; no repeatability/mastery. The older Ch011/024 shoulder injury remains separate from Ch053 sensory overload; no diagnosis, silent recovery, or written training clearance is established by Ch060. Academy status at Saga I close: invited to provisional supervised intake, assessment pending.
+- **Amaya Kurogane:** Her independent transfer-HOLD/evidence thread remains active and separate from Akira's anomaly and the Black Seraphim courier route. Location, captors, route, and message recipient remain unknown.
+- **Reina Ashford:** Ch051 displacement remains a real consequence of Akira's unauthorized call; later return to position does not erase the operational cost.
+- **Lucien Valcrest:** Ch051 barrier anchor remains lost. Later limited stabilization in Ch055 is not restoration of that anchor.
+- **Seraphine Noctis:** Supports bounded curse research and evidence separation; does not establish the deeper source or identity behind E-13.
+- **Kael Veyron:** Retains independent Ash Register/sealed-case objective; no disclosure or merger with Akira's case.
+- **Miko:** Offers incomplete structural familiarity in Ch059, not a translation or authoritative origin.
+- **Batch 09:** No new member is inserted into Saga I. Haruto Shimizu is introduced in Ch062; Shirome Akio and Daichi Moriyama remain planned for Ch065 and Ch067; Natsuki Kisaragi remains planned for Ch074.
+- **Veil:** Creator-reserved identity; absent from Ch051–060 and no new identity/origin/affiliation/motive/ability details are established.
