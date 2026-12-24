@@ -1608,3 +1608,9 @@ Last updated: 2026-12-25
 - [~] Began rebuilding the existing scripts from Chapter 001 in numerical order. Chapter 001 Panels 01–10 now have expanded, self-contained visual execution locks. Panels 11–50 remain pending this rebuild.
 - [ ] Complete Chapter 001 Panels 11–50, then continue Chapter 002 onward in numerical order. Do not skip ahead to the latest chapter until the earlier chapters have completed this visual pass.
 - [ ] Preserve existing story beats and canon unless a concrete visual/continuity contradiction is found; document and correct such contradictions explicitly.
+
+## 2026-12-25 — Visual execution rebuild: Chapter 001 Panels 11–20
+- Expanded Chapter 001 Panels 11–20 into full 16-field visual execution locks, including exact dialogue/SFX, camera axis, character/outfit continuity, hand anatomy, prop positions, lighting, negative constraints, handoffs and observable QC gates.
+- Chapter 001 now has detailed execution locks for Panels 01–20 of 50. Panels 21–50 remain pending; later chapters remain queued for sequential rebuild.
+- Preserved the original 50 narrative panels and their story beats. Akira remains in plain white sleepwear through Panel 14 and first appears in his canonical daily outfit in Panel 15.
+- Commit: `0df188fd3863914dfb78a7afef636e1f19d0aac3`.
