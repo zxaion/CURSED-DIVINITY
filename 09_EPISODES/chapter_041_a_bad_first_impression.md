@@ -496,3 +496,15 @@ Chapter 041 adds a non-identifying review-copy decision: Amaya refuses to sign b
 - [x] Three request processes remain separate and unchanged.
 - [x] Pendant remains wrapped, passive and in Akira's custody.
 - [ ] Character-sheet artwork, panel artwork, lettering, visual QC and publisher approval pending.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 58 panels, sequential 01–58; 58 camera fields and 58 image-prompt fields.  
+**Finding:** The original team-exercise conflict is retained without placing Akira in physical activity. The failed first attempt has a legible communication cause and the repeat succeeds after specific corrections. Reina's safety-first approach develops through action rather than exposition.  
+**Amaya parallel-thread gate:** The four-panel administrative beat is non-identifying and does not disclose location, captors, route, document destination, or message recipient. The later Chapter 043 transfer HOLD remains a separate, stronger consequence.  
+**Continuity:** Akira remains injured, unclassified, Stage 0, behind the gallery boundary, and without medical clearance. Soren's escort/access limits, three separate requests, and passive pendant custody remain intact.  
+**Batch 09:** No insertion is needed; this is a focused Akira/Reina relationship chapter.  
+**Production status:** Character art, panel art, lettering, visual QC and publisher approval remain pending.
