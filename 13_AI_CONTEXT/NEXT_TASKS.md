@@ -393,7 +393,7 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 ## 2026-12-23 — 700-chapter character roster execution
 - [x] Establish seven character batches aligned with the main saga ranges; exclude movie/adaptation-only characters.
 - [x] Complete Batch 01 with 14 characters and an individual AI character-sheet prompt for each.
-- [x] Lock the internal identities Cassian Veyr (the Envoy), Eryndor Kest (the Red-Eyed Stranger), Mirelle Sable (the Rooftop Watcher), Alaric Voss (the Unidentified Visitor), and Nhalvek (one Cursed Entity).
+- [x] Lock the internal identities Cassian Armand (the Envoy), Eryndor Kest (the Red-Eyed Stranger), Mirelle Sable (the Rooftop Watcher), Alaric Voss (the Unidentified Visitor), and Nhalvek (one Cursed Entity).
 - [ ] Batch 02 — Chapters 061–100: academy leadership, mentors, rivals, student teams, institutional opposition.
 - [ ] Batch 03 — Chapters 101–200: Lost Kingdom expedition, regional cultures, rulers, lunar legacy characters.
 - [ ] Batch 04 — Chapters 201–300: Abyssal cultures, distinct cursed entities, survivors, descent antagonists.
@@ -420,14 +420,14 @@ Audit report: `13_AI_CONTEXT/PHASE_11_SAGA_I_CONTINUITY_AUDIT_BATCH_4.md`.
 Batch 04 is complete as written design documentation. See `04_CHARACTERS/master_character_register_batch_04.md`.
 
 ### Added identities
-31. Liora Venn — boundary guide.
-32. Bram Orrel — boundary-marker custodian.
-33. Ysolde Marr — living witness and record-mender.
-34. Caedran Voss — independent memory-echo broker.
-35. Ithrek — one individual cursed entity.
-36. Nemea Rusk — Cinder Station archive conservator.
-37. Olyss Vey — Black Seraphim retrieval-unit coordinator; not Inner Choir.
-38. Maera Seln — independent route-anchor custodian.
+31. Saki Tachikawa — boundary guide.
+32. Bertram Haldane — boundary-marker custodian.
+33. Natsumi Naruse — living witness and record-mender.
+34. Tristan Wycliffe — independent memory-echo broker.
+35. Krythos — one individual cursed entity.
+36. Sayaka Hoshino — Cinder Station archive conservator.
+37. Vionne Arkwell — Black Seraphim retrieval-unit coordinator; not Inner Choir.
+38. Chisato Morimoto — independent route-anchor custodian.
 
 ### Next character batch
 - Build Batch 05 for Saga V — The Divine War (Chapters 301–420).
@@ -441,14 +441,14 @@ Batch 04 is complete as written design documentation. See `04_CHARACTERS/master_
 Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_character_register_batch_05.md`.
 
 ### Added identities
-39. Elian Marrow — Human Realm civilian-protection delegate.
-40. Saela Vey — Spirit Realm remembrance-route custodian.
-41. Drevak Sol — Cursed Realm community advocate.
-42. Aurelian Dast — Divine Realm gate registrar.
-43. Nima Korr — delegate for independent Abyssal settlements.
-44. Oryn Tal — Lost Dimension route-history researcher.
-45. Ivara Sen — local Accord route-seal registrar.
-46. Minae Park — Human Realm civilian witness.
+39. Naoki Fujisawa — Human Realm civilian-protection delegate.
+40. Cressida Brackenmere — Spirit Realm remembrance-route custodian.
+41. Renji Kuramoto — Cursed Realm community advocate.
+42. Magnus Valtier — Divine Realm gate registrar.
+43. Emi Wakabayashi — delegate for independent Abyssal settlements.
+44. Corbett Waverly — Lost Dimension route-history researcher.
+45. Violetta Marceau — local Accord route-seal registrar.
+46. Maho Nagasawa — Human Realm civilian witness.
 
 ### Next character batch
 - [x] Build Batch 06 for Saga VI — The Eternal Moon (Chapters 421–560); eight written entries (47–54) are complete.
@@ -1062,10 +1062,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 
 
 ## 2026-12-24 — Saga II opening batch
-- [x] Chapter 061 — Arcane Academy: 52 panels; conditional provisional intake and Oren Halewick's formal address. Akira has orientation-only access and remains unclassified.
-- [x] Chapter 062 — The New Student: 54 panels; Darius Kade debuts as a competitive student foil. No ranking test or formal rank is assigned early.
+- [x] Chapter 061 — Arcane Academy: 52 panels; conditional provisional intake and Yuto Takamine's formal address. Akira has orientation-only access and remains unclassified.
+- [x] Chapter 062 — The New Student: 54 panels; Hiroki Arisawa debuts as a competitive student foil. No ranking test or formal rank is assigned early.
 - [x] Synchronize the 001–200 roadmap, character-state ledger, current state, next tasks, continuity log, master index and changelog.
-- [ ] Develop Chapters 063–064: Chapter 063 introduces Tamsin Wren through the residential/roommate setup; Chapter 064 conducts the first ranking test under Maelis Rook's oversight. Preserve Akira's provisional status and injury restrictions.
+- [ ] Develop Chapters 063–064: Chapter 063 introduces Maren Whitlock through the residential/roommate setup; Chapter 064 conducts the first ranking test under Elowen Calder's oversight. Preserve Akira's provisional status and injury restrictions.
 
 
 ## 2026-12-24 — FILM-S01 revised original-companion direction
