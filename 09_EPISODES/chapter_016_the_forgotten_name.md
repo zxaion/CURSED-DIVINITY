@@ -270,7 +270,7 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Visual:** Akira's eyes narrow at the implication.
 - **Dialogue:** Akira: “By whom?”
 - **SFX:** —
-- **Image prompt:** Akira close-up, questioning anger, deep black eyes, injured side guarded, anime manhwa.
+- **Image prompt:** Akira close-up, questioning anger, deep black eyes, restrained posture, anime manhwa.
 - **Visual execution detail:**
   - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira's eyes narrow at the implication. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography.
@@ -705,14 +705,14 @@ As an outside force approaches, the street barrier begins to destabilize. The En
 - **Visual:** Akira holds his ground despite his injury.
 - **Dialogue:** Akira: “You still haven't answered who sent you.”
 - **SFX:** —
-- **Image prompt:** Akira defiant close-up, injured side guarded, deep black eyes, dim emergency-lit lobby.
+- **Image prompt:** Akira defiant close-up, restrained posture, deep black eyes, dim emergency-lit lobby.
 - **Visual execution detail:**
   - **Framing and camera:** Close-up Akira.. Use a deliberate close or medium crop with one clear emotional focal point and uncluttered silhouette separation.
   - **Composition and blocking:** Akira holds his ground despite his injury. Keep Akira and Amaya on their established side of the lobby confrontation and the Envoy opposite them; do not reverse screen direction. Preserve the existing lobby entrance and barrier geography. Akira's Chapter 011 injury remains guarded and limits his movement; no athletic recovery or enhanced reflex.
   - **Performance and expression:** Use minimal acting and natural weight distribution; avoid adding gestures or reactions not stated in the story panel. Maintain character-specific identity: Akira's layered black hair and deep-black eyes; Amaya's silver-lavender hair, violet eyes, and star earrings; the Envoy's unchanged immaculate dark formal clothing and human-facing appearance.
   - **Environment and lighting:** Maintain the same enclosed apartment lobby, fixed glass entrance, and night-time continuity. Use subdued practical lobby light and the existing streetlight through glass; any barrier effect stays subtle and localized. Do not introduce new architecture, props, weather, or time jump.
   - **Props and anatomy:** Keep hands and feet anatomically correct with five fingers per hand, natural joints, stable contact points, and no duplicated or fused digits. The Moonveil Pendant stays passive and in Amaya's custody.
-  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira defiant close-up, injured side guarded, deep black eyes, dim emergency-lit lobby.
+  - **Lettering and generation focus:** Keep a clear lettering-safe region away from eyes, hands, the carried record, and the barrier detail; preserve the exact dialogue wording. Preserve SFX exactly as written (—). Image-generation focus: Akira defiant close-up, natural restrained posture, deep black eyes, dim emergency-lit lobby.
   - **Panel-specific exclusions:** no new power, aura, transformation, additional character, unexplained symbol, faction mark, weapon, readable text, watermark, or graphic injury.
 
 ### PANEL 45
