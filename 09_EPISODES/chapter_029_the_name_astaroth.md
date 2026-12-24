@@ -504,3 +504,16 @@ Keep the terminal interface minimal and legible only where explicitly specified.
 - [x] Akira's outfit, injury and Stage 0 limits remain explicit.
 - [x] Amaya remains missing and off-page; pendant remains wrapped, passive and in Akira's custody.
 - [x] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 029 — The Name Astaroth  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50; within the 45–70-panel rule.  
+**Finding:** PASS. Astaroth is named through a controlled record extract; redactions preserve uncertainty and do not disclose full cosmology or antagonist capabilities.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
