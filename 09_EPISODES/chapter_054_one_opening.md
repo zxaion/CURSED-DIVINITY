@@ -180,3 +180,6 @@ Close on the relay housing beneath its protective layer. A second, fainter pulse
 - Reina executes the plan and uses the agreed retreat signal.
 - The relay is not the curse's source. The deeper pulse is recorded as a new unresolved feature, not proof of a wider network.
 - No connection is made to other evidence groups or Veil.
+
+## Phase 20 re-audit — Chapter 054
+**Verdict: PASS WITH CONTROLS.** The 50 narrative panels are sequential (01–50) and within the 45–70 rule. The operation uses Akira's single remembered observation only as a qualified report; Seraphine independently supports the location/timing but not the full mechanism. The leader authorizes the movement, Reina uses the agreed retreat signal, and Lucien's lost anchor is not restored. The relay remains protected, the curse and distortion remain active, and the deeper pulse is not promoted into proof of a wider network. No NULL SIGHT repeat, Batch 09 cameo, or Veil appearance is introduced. No story rewrite was warranted.
