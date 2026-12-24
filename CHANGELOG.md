@@ -1521,3 +1521,10 @@
 - Added Chapter 082 — Emergency Bell (50 panels): second east-wing access event triggers staged lockdown; Nao Fujita is unaccounted for, with location and condition unknown.
 - Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Preserved Akira's medical restrictions, Black Seraphim evidence limits, and separation between the Chapter 077 gauntlet incident and Chapter 080 archive breach.
 - Next: Chapters 083–084.
+
+
+## 2026-12-25 — Saga II Chapters 083–084
+- Added Chapter 083, **The Sealed Hall**, as a complete 45-panel English production script. Students remain sealed in E-3 during the east-wing lockdown; Nao Fujita's location and condition remain unknown.
+- Added Chapter 084, **Protect Them**, as a complete 45-panel English production script. Akira protects classmates through evidence-based communication and a corrected evacuation-map notice while remaining within medical and access restrictions.
+- Recorded a localized ceiling-support fault as an unresolved safety condition. No collapse, sabotage, abduction, or culprit is asserted.
+- Updated the current-state handoff, next tasks, continuity log, character-state ledger, and Master Index.
