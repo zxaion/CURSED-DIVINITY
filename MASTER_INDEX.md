@@ -315,7 +315,7 @@
 - [Chapter 049 — The Abandoned District](09_EPISODES/chapter_049_the_abandoned_district.md) — environmental evidence, route-clustered readings, partial signature match, and ajar maintenance door; 54 narrative panels.
 
 ## Chapters 050–051 — Saga I
-- [Chapter 050 — Cursed Spirit](09_EPISODES/chapter_050_cursed_spirit.md) — incomplete first appearance of the field threat; controlled team containment; 50 narrative panels.
+- [Chapter 050 — Cursed Spirit](09_EPISODES/chapter_050_cursed_spirit.md) — incomplete first appearance of the field threat; controlled team containment; 48 narrative panels.
 - [Chapter 051 — The Wrong Move](09_EPISODES/chapter_051_the_wrong_move.md) — Akira's unverified tactical inference causes a formation break and controlled retreat; fixed curse-anchor indication and localized corridor distortion; 51 narrative panels.
 - Akira remains observer-only and Stage 0/unclassified. The Cursed Spirit's identity and full anatomy remain concealed. Artwork, lettering, visual QC, and publisher approval remain pending.
 
@@ -390,3 +390,5 @@
 - Chapter 046 — The Forbidden Scholar: 45 panels; terminology consolidated into one visual diagram.
 - Chapter 050 — Cursed Spirit: 48 panels; all panels include Camera and Image prompt; signal-sequence discovery reserved for Chapter 052.
 - Final outfit sweep removed the last superseded Akira casual-jacket prompt in Chapter 015 and corrected Chapter 001's negative outfit lock.
+
+- Chapter 051 audit correction: Saga I metadata now consistently reads The Broken Moon; malformed escaped line breaks in its QA checklist were repaired.
