@@ -174,3 +174,7 @@ Akira looks at the name, then at the blank space where the next decision will be
 - Reina Ashford is named as the next written tactical opponent; her established martial-arts rival function is retained, but the next match must remain non-contact unless a future written clearance is explicitly established.
 - No Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## Phase 20 re-audit — Chapter 075
+**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Akira wins a supplemental written tactical round using printed evidence and confirmed transcription; no physical participation, apparatus contact, or clearance change. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
