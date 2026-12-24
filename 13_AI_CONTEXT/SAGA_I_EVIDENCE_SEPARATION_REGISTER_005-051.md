@@ -1,4 +1,4 @@
-# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–055)
+# SAGA I — EVIDENCE SEPARATION REGISTER (CHAPTERS 005–057)
 
 **Purpose:** Prevent distinct physical traces, records, anomalies, and investigative threads from being conflated by similar appearance or terminology.  
 **Rule:** Similarity is not proof of common source. A link requires an on-page comparison, custody chain, or independently supported causal observation.
@@ -55,3 +55,11 @@ Without these elements, keep the evidence groups separate.
 - **E-13 relay-casing trace (first observed Chapter 055):** A thin branching pattern beneath the relay casing sealant, recorded by Seraphine after local output collapses. It differs from the local curse signature. Its composition, maker, meaning, destination and relationship to any other evidence remain unknown. Custody is assigned to the team under documented procedure; do not infer a faction or individual from the pattern.
 - E-13 must remain separate from E-01–E-12, including the Chapter 047 lab specimen, Chapter 049 district readings, Amaya's transfer HOLD, Kael's sealed-case trace, and Veil.
 - The faint deeper pulse seen in Chapter 054 is an unresolved observation, not proof of a network or source identity.
+
+
+## Chapter 056–057 evidence and access update
+- **Anomaly report (Chapter 056):** The Chapter 053 single-event field record and Chapter 034 evaluation material share a partial irregular feature under different conditions. This is not a confirmed match, mechanism, seventh Eidolon path, or proof of repeatability. Preserve the original record; restricted working copy and outside-research second-copy request are separately logged.
+- **Institutional record discrepancy (Chapter 057):** The restricted file's access record predates formal entry of the Kurogane residence incident in the Order's system. Preserve both original records and timestamps. No cause, user identity, preliminary intake process, or unauthorized access is established.
+- **Older sealed-case cross-reference:** The clerk sees only an authorized index fragment and the Kurogane surname. Do not infer lineage, parent identities, or the sealed case's contents.
+- **Missing archive sleeve:** One associated document is absent from its expected location and no completed withdrawal appears in the visible register. Record as unresolved custody discrepancy, not theft; no culprit or contents are known.
+- These records do not establish a link to E-13, E-10 laboratory specimen, E-11 district readings, Amaya's transfer HOLD, Kael's sealed-case trace, or Veil. Keep each evidence group separate pending provenance and corroboration.
