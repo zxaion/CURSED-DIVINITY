@@ -591,3 +591,15 @@ Move out of the committee room and into the supervised common area. Chapter 036 
 - [x] Every panel contains camera, visual, dialogue/narration, SFX, image prompt and visual-execution direction.
 - [ ] Generate lineart-first artwork and composition-matched full-color artwork using approved references.
 - [ ] Complete lettering, anatomy, continuity, mobile readability, visual QC and publisher approval as separate production gates.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 035 — The Decision  
+**Audit verdict:** PASS — no story rewrite required.  
+**Structural verification:** 58 numbered panels; sequential 01–58; 116 camera/image-prompt fields counted.  
+**Finding:** The review panel issues concrete observer-only terms and an escort requirement. Soren's advocacy remains limited and has a procedural cost. The three Amaya/record requests are not merged; only the Chapter 030 provenance request advances to a metadata-only queue.  
+**Continuity gate:** Akira is not a field candidate or combat trainee; physical training remains conditional on written medical clearance. Injury, passive pendant custody, and restricted access remain active.  
+**Batch 09 integration:** No new strategist or rival should be inserted into the institutional decision; preserve the chapter's accountability focus.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
