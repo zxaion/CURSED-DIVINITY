@@ -764,7 +764,7 @@
 
 
 ## 2026-12-23 — Batch 02 Arcane Academy character register
-- Added eight main-story character identities for Saga II (Chapters 061–100): Yuto Takamine, Elowen Calder, Haruna Kisaragi, Eveline Ketteridge, Hiroki Arisawa, Maren Whitlock, Kengo Nishimura, and Nagi Kirishima.
+- Added eight main-story character identities for Saga II (Chapters 061–100): Yuto Takamine, Elowen Calder, Haruna Kisaragi, Eveline Ketteridge, Hiroki Arisawa, Maren Whitlock, Kengo Nishimura, and Pell Ardin.
 - Recorded distinct narrative functions, visual identity locks, individual AI character-sheet prompts, relationship notes, and continuity safeguards in `04_CHARACTERS/master_character_register_batch_02.md`.
 - Preserved the established roles and designs of Batch 01 characters, including Lucien, Reina, Kael, Miko, and Seraphine.
 - Preserved the roadmap's NULL TRACE (072–073), tournament/rivalry sequence, Black Seraphim infiltration (080–081), emergency and injury sequence, and SOLARIUS first awakening at Chapter 088.
