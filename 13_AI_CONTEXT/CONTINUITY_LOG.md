@@ -1525,3 +1525,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - E-12, E-13, the lab specimen, district readings, Black Seraphim token, courier route slip, archival fragment, Kael trace, and Amaya transfer HOLD remain separate. Veil remains absent.
 - Batch 09 is not retroactively inserted into Saga I. Proceed to Saga II Chapters 061–070 with Haruto (062), Shirome (065), and Daichi (067) at their approved placements.
 - Camera/Image prompt fields are absent from these ten scripts; treat that as a separate visual-production task, not a narrative continuity failure. Artwork, lettering, visual QC and publisher approval remain pending.
+
+## 2026-12-25 — Saga II Chapters 061–066 continuation
+- Appended Phase 20 audit notes to Chapters 061–064; all four pass with carry-forward controls. Verified sequential counts: 52, 54, 50, 56.
+- Added Chapter 065 — Lowest Rank (50 panels): Shirome Akio debuts as a student strategist and intellectual rival. Akira receives the lowest current provisional cohort band based only on completed written/observation components; physical stations remain NOT ASSESSED — CLEARANCE REQUIRED. The cohort position is not a formal Eidolon rank, and Akira remains unclassified.
+- Added Chapter 066 — The Six Disciplines (50 panels): Professor Haruna Kisaragi debuts and teaches Aura, Arcana, Soul, Curse, Divine and Abyssal. The lesson distinguishes paths from techniques, Personal Authority, Domain Manifestation, hybrid disciplines and Origins; no anomalous classification is assigned to Akira.
+- Akira's older shoulder injury and Chapter 053 sensory overload remain separate; no physical training, medical clearance, NULL SIGHT repeat, NULL TRACE, or SOLARIUS.
+- Next: Chapter 067 introduces Daichi Moriyama through logistics and survival support; Chapter 068 advances academy social pressure. Daichi must not replace Maren's navigation role.
