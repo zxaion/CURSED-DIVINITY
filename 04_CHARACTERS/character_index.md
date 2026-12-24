@@ -132,6 +132,26 @@ These 17 identities already existed in the faction and historical sources above.
 
 **Production status:** Written visual designs and prompts are creator-approved. Finished character-sheet artwork, visual QC, and publisher approval are not marked complete by this approval.
 
+## Supplementary new cast — Batch 09 (10 creator-approved characters)
+
+The creator approved all ten new character concepts, assigned roles, and written visual designs in [Master Character Register — Batch 09](master_character_register_batch_09.md). This is a supplementary cast approval; it does not yet change the 63-character numbered main-series roster or establish saga placement/debut chapters.
+
+### Women (6)
+- **Aoi Akane** — Heroine; independent investigator; evidence and testimony analyst. (The former proposal name Aoi Kanzaki is superseded.)
+- **Shiori Amane** — Love-interest candidate; dimensional cartographer; independent route researcher.
+- **Rika Saionji** — Female foil to the protagonist; intellectual rival; academy strategist.
+- **Reina Kurose** — Independent villain; contract manipulator; social and psychological antagonist. Distinct from Reina Ashford.
+- **Natsuki Kisaragi** — Action heroine; independent fighter; close-range tactical specialist. Distinct from Haruna Kisaragi.
+- **Mio Tachibana** — Wildcard; antihero; perception specialist and unreliable ally.
+
+### Men (4)
+- **Haruto Shimizu** — Male foil and peer rival; social strategist; academy student.
+- **Renji Takamura** — Independent villain; ideological rival; order-first antagonist.
+- **Daichi Moriyama** — Supporting hero; logistical problem-solver; survival specialist; measured comic relief.
+- **Kaito Fujimori** — Mystery character; antihero; information specialist and infiltration operative.
+
+**Production status:** Character identities, roles, and written visual designs are creator-approved. Character-sheet artwork, visual QC, publisher approval, story placement, and debut windows remain separate/pending.
+
 ## Naming and canon rules
 
 1. The 62 numbered entries are the main-series character roster. Do not create a second entry for a public alias, field designation, title, disguise, or production label when the source identifies the same person.
