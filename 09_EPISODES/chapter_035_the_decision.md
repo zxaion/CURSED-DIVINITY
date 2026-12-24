@@ -318,7 +318,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 29
 - **Camera:** Close-up on Soren.
 - **Visual:** Soren absorbs the consequence without withdrawing his offer.
-- **Dialogue / narration:** Soren: “I understand.”
+- **Dialogue / narration:** Soren: “The condition is clear.”
 - **SFX:** —
 - **Image prompt:** Close-up Soren Vale, calm acceptance with a faint tightening around the eyes, established face and hair.
 - **Visual execution:** A small emotional beat; no melodramatic anger.
