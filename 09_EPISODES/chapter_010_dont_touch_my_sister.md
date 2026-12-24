@@ -39,7 +39,7 @@ The chapter ends privately with Amaya's hand trembling and a faint crescent-shap
 
 **Akira:** preserve approved face, deep-black layered hair, deep-black eyes, and Standard Casual outfit. Show fear and physical instability without making him passive.
 
-**Amaya:** preserve silver-lavender hair, lavender eyes, and signature star-shaped earrings. Her protective composure should crack only in small moments.
+**Amaya:** preserve silver-lavender hair, violet eyes, and signature star-shaped earrings. Her protective composure should crack only in small moments.
 
 **Entity:** same restrained humanlike presentation and deep crimson eyes as Chapter 009. Do not add insignia or a definitive creature form.
 
