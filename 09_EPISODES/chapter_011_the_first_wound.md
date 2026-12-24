@@ -647,3 +647,16 @@ This execution layer expands camera, staging, acting, geography, prop continuity
 - [ ] Artwork, lettering, anatomy, continuity, mobile readability, and publisher approval are reviewed as separate gates.
 
 **Release status:** Script and visual execution draft complete; artwork, lettering, visual QC, and publisher approval remain pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 011 — The First Wound  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Separates the minor soreness/bruising from Chapter 010 from the distinct parking-structure injury introduced here. Amaya's care remains ordinary first aid; no healing ability is implied.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
