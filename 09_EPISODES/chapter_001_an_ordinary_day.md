@@ -635,3 +635,15 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 - [ ] Owner visual QC and publisher approval remain separate from script completion.
 
 **Final script status: DETAILED PRODUCTION DRAFT — NOT YET VISUALLY APPROVED.**
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 001 — An Ordinary Day  
+**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Opening domestic baseline and Akira–Amaya sibling dynamic remain focused; current Akira outfit lock is explicit; no Batch 09 cameo is needed.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
+**Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
