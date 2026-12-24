@@ -1260,5 +1260,6 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 ## Immediate next batch — Saga II Chapters 077–078
 - [x] Chapter 075 — First Round: Akira wins a supplemental written tactical scenario against Hiroki; no physical participation or clearance change.
 - [x] Chapter 076 — Crimson vs Unwritten: Reina Ashford debuts; her rivalry with Akira begins through a non-contact tactical scenario, not a physical fight.
-- [ ] Develop Chapters 077–078. Preserve Akira's unresolved NULL TRACE costs and medical restrictions. Any equipment damage must be grounded in a plausible non-combat event or apply to another character; do not use it to imply Akira has resumed combat.
+- [x] Develop Chapter 077 — The Broken Gauntlet (50 panels): reserved equipment is destroyed in a non-combat storage failure; Daichi identifies an inspection-record discrepancy; Akira remains restricted.
+- [x] Develop Chapter 078 — The Second Round (50 panels): Shirome defeats Akira narrowly in a written tactical scenario; no physical participation or clearance change.
 - [ ] Develop Chapters 079–080, then complete Phase 20 re-audit of Chapters 071–080.
