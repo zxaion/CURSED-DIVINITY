@@ -39,3 +39,9 @@ After any chapter containing treatment, impact, exertion, rest, or medical revie
 5. whether a formal clearance is explicitly granted.
 
 If the script does not establish a fact, keep it OPEN. Do not fill gaps with assumptions.
+
+
+## Chapter 056 medical review update — 2026-12-24
+- Medical staff conduct a basic, non-invasive review of Akira's reported lingering sensitivity after the Chapter 053 sensory overload. The script does not diagnose a condition, establish a precise recovery interval, or confirm permanent effects.
+- The Chapter 011/024 shoulder injury is assessed as a separate record. Akira reports no obvious aggravation during Chapters 054–055; no new impact is reported. The medical review does not grant full clearance or establish a diagnosis.
+- Chapter 056 does not authorize physical training or unrestricted exertion. Keep both matters separate in subsequent scenes and update only when a depicted assessment, treatment, symptom change, or explicit clearance supports it.
