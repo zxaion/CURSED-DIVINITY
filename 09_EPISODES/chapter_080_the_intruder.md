@@ -174,3 +174,7 @@ The report sheet receives one line: **ACADEMY CATALOG — ACCESS CONFIRMED, CONT
 - No NULL TRACE repeat, NULL SIGHT, power activation, Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Haruto, Shirome, Daichi, Maren, Reina, Elowen, and Yuto retain their distinct functions; no existing cast member is displaced.
 - Visual generation, lettering, visual QC, and publisher approval remain separate production gates.
+
+
+## Phase 20 re-audit — Chapter 080
+**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Unidentified infiltrator breaches the annex; Akira reports a verifiable schedule mismatch from a permitted area. Security handles the response; faction marker supports only Black Seraphim association. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
