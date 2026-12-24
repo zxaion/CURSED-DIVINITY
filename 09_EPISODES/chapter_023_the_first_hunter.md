@@ -16,7 +16,7 @@
 Introduce the Eclipse Order through a capable but not immediately trustworthy representative. Akira learns that the hidden world contains groups whose interests do not necessarily align with Astaroth's operation or with Akira's search for Amaya. The hunter's test reveals an unusual perceptual response in Akira, but does not grant him a usable ability.
 
 ## 2. Continuity locks
-- Akira remains Stage 0. No conscious power activation, supernatural combat technique, transformation, NULL SIGHT, NULL TRACE, or NULL GENESIS use.
+- Akira remains Stage 0. No conscious power activation, supernatural combat technique, transformation, NULL SIGHT, NULL TRACE, or NULL GENESIS use. This chapter's observation is an ordinary visual comparison of a concealed external Eidolon effect, not an Akira ability.
 - Akira's existing injury persists; movement is guarded and sudden strain is uncomfortable.
 - Amaya remains missing. Her location, condition, and parallel actions are not shown.
 - Moonveil Pendant remains passive and in Akira's possession; it provides no signal, direction, projection, or clue.
@@ -385,7 +385,7 @@ Premium anime-stylized Korean manhwa rendering; clean intentional linework, pain
 - Soren disarms Akira without injuring him and identifies the partial symbol clue through ordinary observation.
 - Soren warns that the sealed site is dangerous and that Akira's presence may attract hostile entities.
 - Soren has heard a report about Amaya but does not confirm that he knows her or that the Eclipse Order can locate her.
-- Soren performs a small concealed Eidolon perception test. Akira notices a subtle misalignment that surprises him; no power is granted or activated.
+- Soren performs a small concealed Eidolon perception test. Akira notices a subtle misalignment that surprises him; no power is granted or activated. The test demonstrates only that Akira noticed one externally produced optical discrepancy by comparing an edge with its shadow. It does not establish a repeatable perceptual faculty, an active relation, or a precursor form of NULL SIGHT.
 - Soren's wrist instrument reports that a cursed entity has detected the same energy signature Akira carries. The source and nature of that signature remain unexplained.
 - Akira remains Stage 0 and injured. Amaya remains missing. Moonveil Pendant remains passive and in Akira's possession.
 
