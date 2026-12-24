@@ -181,12 +181,21 @@ The leader signals the team to hold at the corridor's defensible point. Dialogue
 Final vertical panel: the third utility light flashes; a thin angular mark appears beneath the floor's surface and the corridor's far wall shifts out of alignment. Akira's eyes widen, but he does not move. Cliffhanger: the retreat corridor begins to distort as the curse anchor activates again. SFX: KLIK.
 
 ## End-state and next-chapter handoff
-The team reaches a defensible corridor but the curse-anchor effect activates again. Akira correctly reports only that the distortion begins at the third utility light; he does not solve or control it. Chapter 052 continues with a localized corridor distortion, team separation pressure, and the need for coordinated recovery. Akira remains observer-only and must follow command signals rather than attempt another solo solution.
+
+- **Akira's error:** Akira treated three similar returns as proof of a stable cycle and issued an unauthorized formation instruction without confirming the pattern or obtaining command approval. The instruction is his responsibility; the team must not reframe it as an authorized order.
+- **Reina's consequence:** Reina reacted to the call, shifted from her assigned mark, blocked the altered approach, and was displaced. She is not gravely injured, but she has lost position and confidence in Akira's unverified tactical interpretation. Her later return to the front mark is a controlled reset, not an erasure of the consequence.
+- **Lucien's consequence:** The unexpected formation gap forced Lucien to split his attention. One barrier anchor slipped and the plane lost a corner. The precise causal contribution of the spirit versus the formation change remains unresolved; Lucien explicitly needs the timing checked.
+- **Team consequence:** The authorized leader ordered a fallback. The unstable barrier was deliberately collapsed and the team regrouped at a defensible corridor. The operation is not complete and the team has not neutralized the entity or identified the anchor.
+- **Evidence correction:** Seraphine identifies a signal peak preceding the entity's return and a fixed-location correlation. This supports a working fixed-anchor hypothesis only. Exact position, mechanism, and direction of causality remain unknown.
+- **Current cliffhanger:** The curse-anchor effect reactivates and begins a localized architectural distortion in the retreat corridor. Akira reports only the visible sequence and stays behind the observer boundary.
+- **Relationship state:** Akira admits the unauthorized call without excuse. Reina requires him to report observations rather than interpret them as orders. Soren reinforces that incomplete patterns are not rules. Lucien's lost anchor and the need to verify its failure timing remain active operational concerns.
+
+**Chapter 052 entry conditions:** Open on the already-distorting retreat corridor. Preserve the team's fallback position, Reina's displaced-then-reset front-line status, Lucien's lost anchor, the leader's command authority, Seraphine's unresolved signal readings, and Akira's observer-only restriction. The next chapter must show coordinated recovery and practical consequences before any reset or new milestone. Akira's corrected observation in Panels 42–49 does not validate his earlier assumption or authorize him to direct the team.
 
 ## Visual and continuity QA
 - [ ] Exactly 51 narrative panels; numbering is sequential and no production note is counted as a panel.
 - [ ] Preserve screen geography, team positions, and clear action causality.
 - [ ] Akira never crosses the observer line, issues an authorized tactical order, fights, touches evidence, activates power, or receives status/medical clearance.
 - [ ] No unapproved identity, anatomy, lore, source, faction, or motive is assigned to the Cursed Spirit or curse anchor.
-- [ ] All injuries, equipment, custody, request statuses, and character knowledge states remain continuous.
+- [ ] Explicitly preserve Akira's unauthorized call, Reina's displacement, Lucien's lost anchor, the fallback, and the active corridor distortion into Chapter 052.\n- [ ] Do not imply that Akira's later observation retroactively validates the earlier tactical assumption.\n- [ ] All injuries, equipment, custody, request statuses, and character knowledge states remain continuous.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
