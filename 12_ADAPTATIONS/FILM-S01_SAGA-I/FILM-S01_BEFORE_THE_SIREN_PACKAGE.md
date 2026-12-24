@@ -251,7 +251,7 @@ They do not identify who or what caused the anomalous signal. Edric Halvern reco
 | Structural unit | Manga pages | Approx. share | Runtime guide (planning assumption) | Narrative function |
 |---|---:|---:|---:|---|
 | Act I — Setup & Inciting Incident | 1–65 | 25% | 20–25 min | Establish Shiomori, the cast, the decommissioned tower, and the first impossible broadcast that forces investigation. |
-| Act II-A — Exploration & Rising Action | 66–150 | 33% | 25–30 min | Compare records and testimony, introduce institutional resistance, and reach the midpoint revelation around pages 130–140: the obsolete route is still being transmitted and is materially unsafe. |
+| Act II-A — Exploration & Rising Action | 66–150 | 33% | 25–30 min | Compare records and testimony, introduce institutional resistance, and reach the midpoint revelation around pages 138–145: the obsolete route is still being transmitted and is materially unsafe. |
 | Act II-B — Pressure & All Is Lost | 151–205 | 21% | 20–25 min | Public trust fractures, the real storm deadline closes in, the construction barrier exposes the route danger, and the group's first communication plan fails. |
 | Act III — Climax & Resolution | 206–260 | 21% | 20–25 min | Coordinate a verified public response, isolate the old tower, show consequences, and allow a short reflective aftermath. |
 
@@ -272,7 +272,7 @@ Because the story is a supernatural mystery / civic drama, preserve the broader 
 - Chihiro requires verification before a public statement; Garrick refuses unsafe tower access until an authorized inspection is arranged. A second municipal bulletin during the records/inspection window upgrades the coastal outlook and gives the team a credible storm deadline without yet triggering evacuation.
 - Bastian presses to protect the redevelopment schedule.
 - Edric arrives as a limited regional liaison and distinguishes observation from explanation.
-- **Midpoint (around pages 130–140):** Nao's time-stamped recording from a battery-powered, freestanding municipal receiver at the Aritani Hill approach captures the obsolete route identifier and instruction at 20:17. Haruto independently confirms that this receiver is not wired into the tower's disconnected horn circuit; Alden matches the wording and cadence to the archived test cassette; Chihiro's current route map shows that the named lower walkway is closed behind a construction barrier. The synchronized recording, physical separation, archived match, and current map establish that the obsolete instruction is still reaching a public receiver and no longer matches the safe route. The source of the transmission remains unknown.
+- **Midpoint (around pages 138–145):** Nao's time-stamped recording from a battery-powered, freestanding municipal receiver at the Aritani Hill approach captures the obsolete route identifier and instruction at 20:17. Haruto independently confirms that this receiver is not wired into the tower's disconnected horn circuit; Alden matches the wording and cadence to the archived test cassette; Chihiro's current route map shows that the named lower walkway is closed behind a construction barrier. The synchronized recording, physical separation, archived match, and current map establish that the obsolete instruction is still reaching a public receiver and no longer matches the safe route. The source of the transmission remains unknown.
 
 ### Act II-B — Pressure & All Is Lost (Pages 151–205)
 - Repeated broadcasts erode public confidence in the city's warning systems.
