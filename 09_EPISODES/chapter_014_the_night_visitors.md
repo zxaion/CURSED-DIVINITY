@@ -671,3 +671,16 @@ Amaya uses a brief silver seal to block a corridor. It buys them time but visibl
 - [ ] All visible hands pass five-digit/thumb/anatomy review; no malformed limbs or faces.
 - [ ] Lineart and full-color panels match composition, camera, pose, props, and expression exactly.
 - [ ] Lettering, visual QC, and publisher approval are separate gates. This script revision does not imply artwork completion or approval.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 014 — The Night Visitors  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. The unresolved injury constrains movement during the visitor confrontation; pendant custody and supernatural boundaries remain stable.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
