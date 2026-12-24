@@ -446,3 +446,9 @@
 - Chapters 031–040: all PASS; panel counts 48–60; Chapter 038 received a QA-format newline correction only.
 - [Phase 20 audit report — Chapters 031–040](13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_031-040.md).
 - Next sequential audit batch: Chapters 041–050. Artwork, lettering, visual QC and publisher approval remain separate gates.
+
+## Phase 20 — sequential chapter-by-chapter re-audit
+- Chapters 001–050 have individual Phase 20 audit records appended to their authoritative scripts.
+- Chapters 041–050: all PASS, with one Chapter 044 QA label correction (50 → 45 panels; no narrative change).
+- [Phase 20 audit report — Chapters 041–050](13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_041-050.md).
+- Next sequential audit batch: Chapters 051–060.
