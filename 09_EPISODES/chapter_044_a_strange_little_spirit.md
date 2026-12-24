@@ -4,7 +4,7 @@
 **Saga:** I — The Hidden World  
 **Production language:** English master  
 **Status:** DRAFT — script development complete; publisher review pending  
-**Narrative panels:** 50 (Panels 01–50, sequential)  
+**Narrative panels:** 45 (Panels 01–45, sequential)  
 **Primary location:** Eclipse Order supervised storage annex and public archive reading annex  
 **POV:** Akira Kurogane, with limited Miko perspective/reaction beats
 
@@ -149,243 +149,207 @@ Introduce Miko as an ancient but incomplete source of knowledge and a natural co
 **Image prompt:** Clerk holding inventory slate, clear practical concern.
 
 ### Panel 17
-**Camera:** Close-up Miko  
-**Visual:** Miko's confidence drops for a beat; eyes flick toward the remaining ration crate.  
-**Dialogue:** Miko: “Replace is such an unfriendly word.”  
-**SFX:** —  
-**Image prompt:** Miko caught, hungry expression.
-
-### Panel 18
-**Camera:** Medium Akira  
-**Visual:** Akira folds his arms carefully, avoiding strain on his injured side.  
-**Dialogue:** Akira: “You could start by saying how much you took.”  
-**SFX:** —  
-**Image prompt:** Akira guarded shoulder, relaxed arms, no physical strain.
-
-### Panel 19
-**Camera:** Close-up Miko  
-**Visual:** Miko lifts one tiny finger as if presenting a scholarly argument.  
-**Dialogue:** Miko: “A quantity is a temporary opinion.”  
-**SFX:** —  
-**Image prompt:** Miko mock-serious lecture pose.
-
-### Panel 20
 **Camera:** Reaction Soren  
 **Visual:** Soren's expression remains flat.  
 **Dialogue:** Soren: “It is one packet.”  
 **SFX:** —  
 **Image prompt:** Soren understated reaction.
 
-### Panel 21
+### Panel 18
 **Camera:** Wide group  
 **Visual:** The clerk confirms the missing packet and records the loss against the supervised visitor allowance, not Akira's personal account.  
 **Dialogue:** Clerk: “One packet. Replacement required.”  
 **SFX:** SCRITCH  
 **Image prompt:** Group in storage lane, clerk making record.
 
-### Panel 22
+### Panel 19
 **Camera:** Medium Akira  
 **Visual:** Akira turns toward the clerk.  
 **Dialogue:** Akira: “Don't charge the candidate group for something it didn't take. Put the replacement against the visitor account.”  
 **SFX:** —  
 **Image prompt:** Akira negotiating calmly, no overconfidence.
 
-### Panel 23
+### Panel 20
 **Camera:** Close-up clerk  
 **Visual:** The clerk checks the visitor account line.  
 **Dialogue:** Clerk: “That account is already overdue.”  
 **SFX:** BEEP  
 **Image prompt:** Inventory slate with generic visitor account line.
 
-### Panel 24
-**Camera:** Close-up Miko  
-**Visual:** Miko's paper charms stop moving.  
-**Dialogue:** Miko: “That sounds like a clerical misunderstanding.”  
-**SFX:** —  
-**Image prompt:** Miko fake innocence.
-
-### Panel 25
+### Panel 21
 **Camera:** Two-shot Akira/Miko  
 **Visual:** Akira looks directly at Miko.  
 **Dialogue:** Akira: “Then you can correct it with a replacement.” Miko: “You negotiate like a tax collector.”  
 **SFX:** —  
 **Image prompt:** Akira and Miko comic exchange.
 
-### Panel 26
+### Panel 22
 **Camera:** Insert ration crate  
 **Visual:** The clerk opens a replacement crate and records one packet issued to the visitor account.  
 **Dialogue:** Clerk: “One replacement packet. No more.”  
 **SFX:** THK  
 **Image prompt:** Clerk recording ration replacement.
 
-### Panel 27
+### Panel 23
 **Camera:** Medium Miko  
 **Visual:** Miko floats closer to the replacement packet but stops when the clerk raises a finger.  
 **Dialogue:** Clerk: “After the account is settled.” Miko: “Cruel civilization.”  
 **SFX:** —  
 **Image prompt:** Miko hovering, restrained by clerk's raised finger.
 
-### Panel 28
+### Panel 24
 **Camera:** Close-up Akira  
 **Visual:** Akira notices the paper charms carry tiny ink marks, unlike the printed supply labels.  
 **Dialogue:** Akira: “Those charms are not decoration, are they?”  
 **SFX:** —  
 **Image prompt:** Akira observing Miko's paper charms.
 
-### Panel 29
+### Panel 25
 **Camera:** Medium Miko  
 **Visual:** Miko's posture changes, theatrical pride returning.  
 **Dialogue:** Miko: “They are reminders. Some are older than this building.”  
 **SFX:** —  
 **Image prompt:** Miko's floating paper charms, old ink strokes.
 
-### Panel 30
+### Panel 26
 **Camera:** Insert old charm  
 **Visual:** One charm bears a faded angular mark, incomplete and worn.  
 **Dialogue:** —  
 **SFX:** —  
 **Image prompt:** Close-up aged paper charm with partial angular symbol, no readable text.
 
-### Panel 31
+### Panel 27
 **Camera:** Close-up Akira  
 **Visual:** Akira compares the mark with a small diagram visible on an open, unrelated training handout nearby.  
 **Dialogue:** Akira: “That shape appears in the training reference.”  
 **SFX:** —  
 **Image prompt:** Akira comparing paper charm to generic training diagram.
 
-### Panel 32
+### Panel 28
 **Camera:** Over-shoulder Miko  
 **Visual:** Miko leans toward the handout but does not touch it.  
 **Dialogue:** Miko: “That is not the whole mark.”  
 **SFX:** —  
 **Image prompt:** Miko examining unrelated training handout.
 
-### Panel 33
+### Panel 29
 **Camera:** Medium clerk  
 **Visual:** The clerk closes the handout and checks its public training label.  
 **Dialogue:** Clerk: “That is a basic reference sheet. Not an archive record.”  
 **SFX:** FLIP  
 **Image prompt:** Training handout being closed by clerk.
 
-### Panel 34
+### Panel 30
 **Camera:** Close-up Miko  
 **Visual:** Miko's eyes narrow with a flash of recognition, then uncertainty.  
 **Dialogue:** Miko: “I have seen its cousin. Or its grandparent. The family is complicated.”  
 **SFX:** —  
 **Image prompt:** Miko's expression shifting from theatrical to thoughtful.
 
-### Panel 35
+### Panel 31
 **Camera:** Reaction Akira  
 **Visual:** Akira raises an eyebrow.  
 **Dialogue:** Akira: “You recognize it or you don't.”  
 **SFX:** —  
 **Image prompt:** Akira skeptical close-up.
 
-### Panel 36
+### Panel 32
 **Camera:** Medium Miko  
 **Visual:** Miko turns away, charms rotating unevenly.  
 **Dialogue:** Miko: “I recognize a fragment. I do not know what the missing lines say.”  
 **SFX:** WHIRR  
 **Image prompt:** Miko admitting incomplete knowledge.
 
-### Panel 37
+### Panel 33
 **Camera:** Two-shot  
 **Visual:** Soren confirms the handout is unrelated to restricted records.  
 **Dialogue:** Soren: “No archive access follows from that observation.” Akira: “I wasn't asking for any.”  
 **SFX:** —  
 **Image prompt:** Soren and Akira at storage boundary.
 
-### Panel 38
+### Panel 34
 **Camera:** Close-up clerk  
 **Visual:** The clerk retrieves the replacement packet and places it on the counter behind the visitor mark.  
 **Dialogue:** Clerk: “Settle the ration first. Then you can talk.”  
 **SFX:** THK  
 **Image prompt:** Replacement ration packet on counter.
 
-### Panel 39
+### Panel 35
 **Camera:** Medium Miko  
 **Visual:** Miko's gaze locks onto the packet.  
 **Dialogue:** Miko: “I can identify the fragment for one snack.”  
 **SFX:** —  
 **Image prompt:** Miko bargaining, hungry eyes.
 
-### Panel 40
+### Panel 36
 **Camera:** Close-up Akira  
 **Visual:** Akira considers the offer.  
 **Dialogue:** Akira: “Identify what you can. Mark what you can't.”  
 **SFX:** —  
 **Image prompt:** Akira matter-of-fact expression.
 
-### Panel 41
+### Panel 37
 **Camera:** Close-up Miko  
 **Visual:** Miko taps one floating charm with a tiny hand.  
 **Dialogue:** Miko: “And a snack.” Akira: “A small one.”  
 **SFX:** TIK  
 **Image prompt:** Miko and paper charm, bargaining.
 
-### Panel 42
+### Panel 38
 **Camera:** Wide storage lane  
 **Visual:** The clerk accepts the arrangement as a supervised visitor consultation, not a private exchange.  
 **Dialogue:** Clerk: “One snack after the record is checked. I will witness it.”  
 **SFX:** —  
 **Image prompt:** Clerk, Akira, Soren and Miko within public supervised lane.
 
-### Panel 43
+### Panel 39
 **Camera:** Insert handout  
 **Visual:** The unrelated training handout is placed flat on the counter; its diagram shows only a partial angular motif.  
 **Dialogue:** —  
 **SFX:** PAP  
 **Image prompt:** Generic training reference handout with incomplete angular symbol.
 
-### Panel 44
+### Panel 40
 **Camera:** Close-up Miko  
 **Visual:** Miko hovers close, suddenly quiet, eyes tracking one line of the diagram.  
 **Dialogue:** Miko: “That stroke is facing the wrong way.”  
 **SFX:** —  
 **Image prompt:** Miko unusually focused on angular mark.
 
-### Panel 45
+### Panel 41
 **Camera:** Overhead handout  
 **Visual:** Miko points without touching; the visible diagram's edge is cut off by the page crop.  
 **Dialogue:** Miko: “The missing part would change the reading.”  
 **SFX:** —  
 **Image prompt:** Miko indicating cropped incomplete symbol.
 
-### Panel 46
+### Panel 42
 **Camera:** Close-up Akira  
 **Visual:** Akira does not fill in the missing part.  
 **Dialogue:** Akira: “Then we record it as incomplete.”  
 **SFX:** —  
 **Image prompt:** Akira noting the visible fragment only.
 
-### Panel 47
-**Camera:** Medium Miko  
-**Visual:** Miko's expression turns playful again.  
-**Dialogue:** Miko: “You are an inconvenient student.” Akira: “I'm not your student.”  
-**SFX:** —  
-**Image prompt:** Miko smug, Akira deadpan.
-
-### Panel 48
+### Panel 43
 **Camera:** Insert ration  
 **Visual:** The clerk sets a small sealed snack portion beside the replacement packet, clearly separate from the ration stock.  
 **Dialogue:** Clerk: “Consultation first.”  
 **SFX:** PAP  
 **Image prompt:** Small snack portion and ration packet separately placed.
 
-### Panel 49
+### Panel 44
 **Camera:** Close-up Miko  
 **Visual:** Miko stares at the snack with exaggerated reverence.  
 **Dialogue:** Miko: “At last, a patron of the arts.”  
 **SFX:** CHIME  
 **Image prompt:** Miko delighted, paper charms bobbing.
 
-### Panel 50
+### Panel 45
 **Camera:** Final close-up  
 **Visual:** Miko turns back to the handout and sees a second, smaller mark near the cropped edge. Its expression abruptly stills.  
 **Dialogue:** Miko: “Wait. That second mark…”  
 **SFX:** —  
 **Image prompt:** Miko suddenly serious, second tiny angular mark on handout.
-
 ## Chapter-end state
 
 - Miko is an official main-series character. First on-page appearance is Chapter 044; reconcile the older Saga II/III planned debut window. Miko's exact species and age remain unknown.
