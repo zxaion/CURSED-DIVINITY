@@ -360,3 +360,9 @@
 ## Saga II — Arcane Academy opening
 - [Chapter 061 — Arcane Academy](09_EPISODES/chapter_061_arcane_academy.md) — 52 narrative panels. Akira enters under conditional provisional sponsorship; orientation-only access and unclassified status remain.
 - [Chapter 062 — The New Student](09_EPISODES/chapter_062_the_new_student.md) — 54 narrative panels. Hiroki Arisawa debuts as a competitive foil; no ranking test or rank is assigned.
+
+
+
+## Saga II — Arcane Academy (continued)
+- [Chapter 063 — Roommates](09_EPISODES/chapter_063_roommates.md) — 50 narrative panels. Maren Whitlock debuts as Akira's assigned roommate; cautious peer dynamic and field-support strengths established.
+- [Chapter 064 — The Ranking Test](09_EPISODES/chapter_064_the_ranking_test.md) — 56 narrative panels. Elowen Calder debuts as assessment overseer; Akira completes only eligible written/observation components; physical stations remain not assessed pending clearance.
