@@ -60,7 +60,8 @@ For every new film-only character:
 - Compare the proposed full name, surname, given name, spelling, romanization, and sound against the current main-series character index, faction dossiers, historical names, and all previous film-only casts.
 - Do not reuse an existing character's full name, surname, given name, alias, or distinctive name construction.
 - Avoid near-homophones, shared distinctive syllable patterns, and names that could be mistaken for an existing identity. A spelling change alone is not enough.
-- Use grounded Japanese-style names for this project's cast unless the location or cultural background makes another naming system necessary.
+- Use a deliberate mix of grounded naming traditions when appropriate to the city, family background, and character history. A cast must not default to one national naming pattern merely because the visual language is manga.
+- Check every full name, given name, surname, spelling, romanization, and pronunciation against all registered main-series and prior film-only identities. Avoid exact reuse and recognizably similar sound or syllable patterns.
 - Avoid excessive fantasy naming, invented apostrophes, ornamental pseudo-European surnames, and repetitive “ancient” naming patterns.
 - Keep film-only names in the film package and film-only cast register. Do not add them to the 700-chapter character index unless the publisher explicitly promotes them into main canon.
 
