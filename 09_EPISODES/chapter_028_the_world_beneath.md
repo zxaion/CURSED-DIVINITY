@@ -495,3 +495,16 @@ Maintain Akira's injury-aware posture and exact outfit. Maintain Soren's face, c
 - [x] The hidden district is shown as a functioning society without overclaiming its full structure.
 - [x] No named new faction, wanted notice, Astaroth identification, creature reveal, fight or training sequence is introduced.
 - [x] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 028 — The World Beneath  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50; within the 45–70-panel rule.  
+**Finding:** PASS. The world-beneath reveal is paced through the concourse and Akira's limited viewpoint; no immediate mastery or unrestricted access is implied.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
