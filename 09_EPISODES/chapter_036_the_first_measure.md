@@ -248,7 +248,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 - **Visual:** He shifts his posture carefully, then stops before the movement becomes uncomfortable.
 - **Dialogue / narration:** —
 - **SFX:** —
-- **Image prompt:** Akira making a small guarded posture adjustment, subtle discomfort without visible injury or bandage.
+- **Image prompt:** Akira making a small restrained posture adjustment, subtle discomfort without visible injury or bandage.
 - **Visual execution:** Neutral side framing; do not specify left or right.
 
 ### PANEL 24
@@ -456,7 +456,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 - **Visual:** Akira picks up his closed bag carefully, avoiding an abrupt shoulder movement.
 - **Dialogue / narration:** —
 - **SFX:** Strap shift.
-- **Image prompt:** Akira carefully lifting a closed black bag from beside the gallery wall, canonical outfit, guarded posture.
+- **Image prompt:** Akira carefully lifting a closed black bag from beside the gallery wall, canonical outfit, restrained posture.
 - **Visual execution:** Subtle controlled movement; no visible pendant.
 
 ### PANEL 50
