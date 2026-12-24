@@ -152,14 +152,14 @@
 
 ## 5. Continuity and production safeguards
 
-- Do not reveal the First Creator's present location or final motive through Elaris, Tovan, Seryn, or a single archive record.
+- Do not reveal the First Creator's present location or final motive through Selwynne, Makoto, Eirwen, or a single archive record.
 - Do not treat the memory echo in Chapter 570 as the living Creator or a complete witness.
 - Do not turn Genesis into an eighth Origin, a character, a throne, or Akira's transformation.
-- Do not introduce an Origin custodian as an omnipotent avatar. Halen and Maelin have local station mandates and technical knowledge only.
+- Do not introduce an Origin custodian as an omnipotent avatar. Shigeru and Catriona have local station mandates and technical knowledge only.
 - Do not imply that Solarius renewal restores everything or that Aetherion route expertise bypasses the three required route conditions.
-- Do not portray the Cursed Realm as uniformly hostile or Varek as its universal representative.
-- Do not let Isolde's record fragment open a route without Origin Anchor, Destination Signature, and Threshold Window.
-- Do not grant Rennic instant trust, immunity, absolution, or secret Inner Choir status. Verify his relay information independently.
+- Do not portray the Cursed Realm as uniformly hostile or Kazuya as its universal representative.
+- Do not let Marielle's record fragment open a route without Origin Anchor, Destination Signature, and Threshold Window.
+- Do not grant Tetsuya instant trust, immunity, absolution, or secret Inner Choir status. Verify his relay information independently.
 - Do not allow Akira to use GENESIS NULL more than the defined final operation without new canon and a new cost model.
 - Do not let GENESIS NULL rewrite history, resurrect the dead, recreate a lost soul, erase the Nameless Subject, or override a person's will.
 - Do not merge the Seven Origins into one power or one ruling body. Keep each principle distinct and limited.
