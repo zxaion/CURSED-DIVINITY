@@ -535,6 +535,8 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 ## CHAPTER 056 — SOMETHING IS WRONG
 
+**Production script:** [Chapter 056 — Something Is Wrong](../09_EPISODES/chapter_056_something_is_wrong.md) — completed development draft, 52 panels.
+
 **Purpose:** Let Seraphine identify a real anomaly without explaining it prematurely.
 
 **Conflict:** Post-mission tests show that Akira's response during Chapter 053 does not match any of the six Eidolon paths. Seraphine wants further observation; the Order's security office wants the record sealed.
@@ -554,6 +556,8 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 **Cliffhanger:** A second copy of the report is requested by an office outside the research department.
 
 ## CHAPTER 057 — THE HIDDEN REPORT
+
+**Production script:** [Chapter 057 — The Hidden Report](../09_EPISODES/chapter_057_the_hidden_report.md) — completed development draft, 54 panels.
 
 **Purpose:** Connect the Kurogane family to a broader institutional mystery while keeping evidence provenance clear.
 
