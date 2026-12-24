@@ -7,13 +7,15 @@
 
 ## Current cast names
 
-- Mateo Alvarez — protagonist
-- Yui Navarro — emergency-dispatch co-protagonist
-- Daniel Mercer — retired harbor-siren technician
-- Aiko Laurent — municipal disaster-prevention supervisor
-- Hugo Okabe — port maintenance supervisor
-- Rafael Costa — harbor redevelopment director
-- Kenji Adler — regional Eclipse Order liaison
+Naming direction: three Japanese-style names and four fantasy-style names. These are separate naming styles; do not create hybrid Japanese-given-name/fantasy-surname combinations.
+
+- Haruto Saeki — protagonist
+- Nao Shibata — emergency-dispatch co-protagonist
+- Alden Marlowe — retired harbor-siren technician
+- Chihiro Matsuda — municipal disaster-prevention supervisor
+- Garrick Holt — port maintenance supervisor
+- Bastian Crowe — harbor redevelopment director
+- Edric Halvern — regional Eclipse Order liaison
 
 All seven remain film-only draft identities; no main-series character-index entries are created.
 
