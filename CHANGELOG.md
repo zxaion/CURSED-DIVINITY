@@ -1311,7 +1311,7 @@
 - Updated the film story package, design prompts, project README, and AI handoff documents. Character roles and visual identities remain unchanged.
 
 ## 2026-12-24 — Main-series 79-character name revision
-- Revised 65 names across character Batches 02–08. Batch 01 and protected identities (Akira Kurogane, Amaya Kurogane, Astaroth, and Veil) remain unchanged.
+- Revised 64 names across character Batches 02–08; retained Pell Ardin because of the possible unnamed Chapter 059 researcher/archival cameo. Batch 01 and protected identities (Akira Kurogane, Amaya Kurogane, Astaroth, and Veil) remain unchanged.
 - Preserved every role, design, relationship, debut window, faction function, and story outcome; the change is nomenclature only.
 - Applied the new names to the character index, batch registers, faction dossiers, relationship map, 001–200 roadmap, Saga II Chapters 061–062, and current continuity/state documents.
 - Added `04_CHARACTERS/NAME_REVISION_REGISTER.md` as the controlled former-name cross-reference. Former names are not active aliases.
