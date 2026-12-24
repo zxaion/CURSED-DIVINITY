@@ -1412,3 +1412,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Added Chapter 061 — Arcane Academy (52 panels): Akira arrives under conditional provisional sponsorship; Yuto Takamine establishes academy independence and orientation-only access.
 - Added Chapter 062 — The New Student (54 panels): Hiroki Arisawa debuts as a competitive foil; no rank or ranking-test result is assigned early.
 - Updated 001–200 roadmap and continuity records. Next: Chapters 063–064, with Maren Whitlock's planned debut and Elowen Calder overseeing the ranking test.
+
+## 2026-12-25 — Chapters 063–064 continuity checkpoint
+- Chapter 063 assigns Akira and Maren Whitlock to the same provisional residence room. Their relationship begins with practical courtesy and cautious cooperation; no instant friendship or romance. Maren's support role is established through maps, compass use, route awareness, and accurate record-keeping.
+- The residence window latch defect is logged by staff for maintenance. Neither student attempts a repair. A maintenance slip room-number error is corrected after Akira points out the mismatch.
+- Akira's academy status remains **PROVISIONAL — ASSESSMENT PENDING**, unclassified, unranked, and limited to general/orientation access. Residence placement does not expand academic or research permissions.
+- Chapter 064 introduces Instructor Elowen Calder as ranking-test overseer. The assessment includes written judgment, observation, and controlled physical stations.
+- Due to the unresolved shoulder injury and absence of written medical clearance, Akira completes only eligible written/observation sections. Physical stations are marked **NOT ASSESSED — CLEARANCE REQUIRED**, not failed. No exertion, training, diagnosis, or clearance occurs.
+- Akira identifies a printed route-card mismatch: one symbol is labeled north gate in the packet and west gate in the master key. He reports only the discrepancy; the clerk and Elowen isolate it for fair scoring review. No sabotage, culprit, or malicious intent is inferred.
+- Hiroki completes controlled fundamentals competently; his rank is not revealed. Elowen's assessment method is safety-led and evidence-based. Maren provides schedule orientation only and does not supply answers.
+- No NULL SIGHT repeat, NULL TRACE, SOLARIUS, duel, or new power. Lucien and Reina retain independent roles. Amaya's location/custody and transfer-HOLD thread remain unchanged. Veil remains absent.
+- Chapter 065 must resolve the assessment review and initial standing while preserving the distinction between low scored performance and stations not assessed.
