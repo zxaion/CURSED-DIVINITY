@@ -1528,3 +1528,10 @@
 - Added Chapter 084, **Protect Them**, as a complete 45-panel English production script. Akira protects classmates through evidence-based communication and a corrected evacuation-map notice while remaining within medical and access restrictions.
 - Recorded a localized ceiling-support fault as an unresolved safety condition. No collapse, sabotage, abduction, or culprit is asserted.
 - Updated the current-state handoff, next tasks, continuity log, character-state ledger, and Master Index.
+
+
+## 2026-12-25 — Full-series visual execution rebuild
+- Added `11_VISUAL_BIBLE/panel_visual_execution_standard.md` with mandatory 16-field per-panel visual specifications and QC requirements.
+- Updated the episode template so no camera, POV, pose, expression, location, props, lighting, dialogue, SFX, prompt, negative constraint, or continuity detail may remain implicit.
+- Began the sequential rebuild at Chapter 001. Panels 01–10 received expanded, self-contained execution locks. Corrected an earlier prompt ambiguity that incorrectly implied Akira wore his black jacket while asleep; Panels 03–06 now explicitly use plain white sleepwear.
+- Rebuild is in progress; no claim is made that the remaining Chapter 001 panels or later chapters have been completed.
