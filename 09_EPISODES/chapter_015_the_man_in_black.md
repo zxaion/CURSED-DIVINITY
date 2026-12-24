@@ -66,7 +66,7 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 - **Visual:** Akira shifts slightly in front of Amaya, protecting his injured side while keeping his eyes on the entrance.
 - **Dialogue:** Akira: “You could at least pretend to be subtle.”
 - **SFX:** —
-- **Image prompt:** Close-up Akira Kurogane, layered black hair, deep black eyes, guarded injured posture, restrained defiance, painterly anime manhwa.
+- **Image prompt:** Close-up Akira Kurogane, layered black hair, deep black eyes, restrained posture, restrained defiance, painterly anime manhwa.
 - **Visual execution detail:**
   - **Camera / composition:** Tight close-up on Akira, slight low angle; keep Amaya softly out of focus behind his shoulder.
   - **Blocking / continuity / acting:** His defiance is dry and controlled, not fearless. Preserve layered black hair, deep-black eyes, approved face, and injury-aware shoulder posture; no power effect.
@@ -440,7 +440,7 @@ The operative remains calm throughout. Amaya's brief silver defense can delay hi
 - **Visual:** Akira begins moving toward the service corridor, slow and careful because of his injury.
 - **Dialogue:** —
 - **SFX:** Soft shoe scrape
-- **Image prompt:** Akira taking a cautious step toward partly hidden service corridor, injured side guarded, realistic body mechanics, manhwa.
+- **Image prompt:** Akira taking a cautious step toward partly hidden service corridor, restrained posture, realistic body mechanics, manhwa.
 - **Visual execution detail:**
   - **Camera / composition:** Medium side shot of Akira beginning a careful step toward the service corridor; the column and door remain visible.
   - **Blocking / continuity / acting:** His movement is slow and injury-limited, with realistic weight transfer and a guarded side. No sprint, leap, combat stance, or supernatural speed.
