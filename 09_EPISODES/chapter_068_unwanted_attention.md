@@ -180,3 +180,6 @@ Akira leaves with the corrected case notes. Behind him, the notice board still s
 - Akira remains medically uncleared and does not perform physical training. Unassessed stations remain not assessed, not failed.
 - No NULL SIGHT repeat, NULL TRACE, SOLARIUS, new ability, Amaya location reveal, or Veil appearance.
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
+
+## Phase 20 re-audit — Chapter 068
+**Verdict: PASS WITH CONTROLS.** The 50 narrative panels are sequential (01–50) and within the 45–70 rule. Social pressure grows from Akira's visible provisional standing without making the academy uniformly hostile or conspiratorial. Haruto distinguishes rumor flow from verified fact without mind-reading; Shirome addresses a roster omission through task criteria; Hiroki remains a practical ranking rival. Akira corrects misinformation without denying his low standing. His physical restriction and unassessed stations remain intact. No story rewrite was warranted.
