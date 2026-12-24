@@ -1554,3 +1554,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The Stage II cost is immediate: substantial Eidolon strain, fine-motor impairment/loss of precision, and temporary weakening of Akira's own reinforcement. No exact duration, diagnosis, or repeatability is claimed.
 - Akira remains seated/observer-only, provisional, unclassified, and without written medical clearance. The Ch011/024 shoulder injury and Ch053 sensory-overload record remain separate. No combat, physical training, sparring, or equipment contact.
 - Elowen suspends further active-demonstration observation pending review. Chapter 073 must handle consequences and inability to repeat safely; Chapter 074 introduces Natsuki Kisaragi without involving Akira physically.
+
+
+## 2026-12-25 — Saga II Chapters 073–074
+- Chapter 073 — The Unstable Trace: 48 sequential panels. The chapter addresses fine-motor impairment, Eidolon strain, rumor distortion, and interim safety restrictions. Akira does not attempt to reproduce NULL TRACE; the cause, repeatability, and recovery interval remain unknown.
+- Chapter 074 — The Academy Tournament: 50 sequential panels. Natsuki Kisaragi debuts as an independent entrant and close-range specialist. Counterstep succeeds only after a cautious read and fails against a feint/boundary misread; it is explicitly a learned method, not a supernatural guarantee.
+- Akira remains in administrative review and does not attend or observe active demonstrations, enter the tournament, spar, handle apparatus, or receive medical clearance. Tournament results are not treated as a universal ranking.
+- Natsuki's role remains distinct from Reina Ashford's established Aura/combat function; no family relation to Haruna Kisaragi is assumed. Existing academy cast roles are preserved.
+- Next: Chapters 075–076. Phase 20 audit of 071–080 remains pending until Chapters 075–080 are scripted.
