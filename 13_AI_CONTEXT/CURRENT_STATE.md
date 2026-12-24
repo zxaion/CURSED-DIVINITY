@@ -1249,3 +1249,12 @@ Last updated: 2026-12-23
 - [x] Preserved Akira's observer-only authorization, Stage 0/unclassified state, injury restriction, pendant custody, three separate request processes, Soren's access suspension, Amaya's off-page status, and all supporting-character boundaries.
 - [x] Kept the Cursed Spirit's identity and full design unrevealed; the repeated return is local evidence only. The fixed curse anchor is suspected by Seraphine but its exact location and mechanism remain unknown.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
+
+
+## 2026-12-24 — Veil canon and Phase 15 series-wide audit
+- [x] Veil is established as the official male tritagonist; identity and further personal details remain creator-reserved.
+- [x] Veil's rare-appearance ceiling and final-conflict payoff (one devastating punch that weakens Astaroth) are documented in 04_CHARACTERS/veil.md.
+- [x] Phase 15 series-wide audit completed: seven-saga structure, Chapters 001–051, mystery/payoff discipline, and Veil integration reviewed.
+- [ ] Exact Veil appearance chapters remain open until the relevant saga scripts are developed.
+- [ ] Veil's strike mechanism, costs, limits, and counterplay remain creator-reserved/open.
+- [ ] Chapter 052–053 recovery and NULL SIGHT gates remain next immediate story priorities.
