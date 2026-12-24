@@ -1562,3 +1562,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains in administrative review and does not attend or observe active demonstrations, enter the tournament, spar, handle apparatus, or receive medical clearance. Tournament results are not treated as a universal ranking.
 - Natsuki's role remains distinct from Reina Ashford's established Aura/combat function; no family relation to Haruna Kisaragi is assumed. Existing academy cast roles are preserved.
 - Next: Chapters 075–076. Phase 20 audit of 071–080 remains pending until Chapters 075–080 are scripted.
+
+
+## 2026-12-25 — Saga II Chapters 075–076
+- Chapter 075 — First Round: 50 sequential panels. Akira defeats Hiroki in the first round of a supplemental written tactical bracket by questioning report timestamps and choosing a verified route. The exercise uses printed materials and confirmed clerk transcription only; it is not a physical tournament bout or live demonstration.
+- Chapter 076 — Crimson vs Unwritten: 50 sequential panels. Reina Ashford debuts as an 18-year-old hunter-clan martial artist, disciplined and competitive. Her match with Akira is a written tactical scenario because he remains medically uncleared. Akira wins narrowly by fulfilling both parts of the objective; Reina's physical skill is not tested or diminished.
+- Continuity reconciliation: roadmap wording “Akira fights Reina” is retained as a rivalry/match beat but adapted to non-contact format. No physical duel, sparring, apparatus handling, active demonstration, or combat participation occurs.
+- Akira's NULL TRACE consequences, fine-motor impairment, provisional status, unclassified state, and review restrictions remain unchanged. No power activation or medical clearance.
+- Next: Chapters 077–078; Phase 20 audit for 071–080 remains pending until 077–080 are complete.
