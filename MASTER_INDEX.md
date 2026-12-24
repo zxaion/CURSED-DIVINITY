@@ -517,3 +517,7 @@
 - [Chapter 082 — Emergency Bell](09_EPISODES/chapter_082_emergency_bell.md)
 - [Chapter 083 — The Sealed Hall](09_EPISODES/chapter_083_the_sealed_hall.md)
 - [Chapter 084 — Protect Them](09_EPISODES/chapter_084_protect_them.md)
+
+
+## Visual production standards
+- [Panel Visual Execution Standard](11_VISUAL_BIBLE/panel_visual_execution_standard.md)
