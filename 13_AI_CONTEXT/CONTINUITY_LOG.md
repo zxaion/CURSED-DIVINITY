@@ -1608,3 +1608,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 083, **The Sealed Hall**: E-3 students remain behind an isolated internal door during east-wing lockdown. A localized ceiling-support fault is reported near the service partition. Nao Fujita remains the single unaccounted student; no location or condition is confirmed. Staff retain control of access and inspection.
 - Chapter 084, **Protect Them**: Akira notices that the public evacuation summary places staff-only access beside the student route in a confusing way. He reports the labeling ambiguity from the permitted general classroom; Haruto relays it, the board is corrected, and Elowen/Yuto retain route authorization. Akira does not enter the restricted wing or use an ability.
 - Akira's fine-motor impairment, Eidolon strain, weakened reinforcement, and lack of written clearance remain unresolved. The structural fault is not attributed to the Kanda incident, the Black Seraphim, or deliberate sabotage.
+
+
+## 2026-12-25 — Visual execution rebuild begins at Chapter 001
+- Established a mandatory 16-field per-panel visual execution standard, linked to the episode template.
+- Chapter 001 Panels 01–10 received expanded visual locks. Specific corrections include Akira's sleepwear continuity (plain white sleep T-shirt before dressing; no black jacket sleeve in Panels 03–06) and explicit left/right hand continuity for Amaya's curtain action.
+- Chapter 001 Panels 11–50 remain pending. Subsequent scripts are to be rebuilt in numerical order, preserving narrative canon and character identities.
