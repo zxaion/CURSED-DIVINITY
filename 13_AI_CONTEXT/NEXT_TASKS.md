@@ -1192,3 +1192,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Next: audit Chapters 041–050, with particular attention to Amaya's independent evidence thread, consent/transfer boundaries, injury continuity, evidence separation, and the Chapter 050–052 signal discovery boundary.
 - [ ] Continue in sequential ten-chapter batches through Chapter 700. Do not force Batch 09 cameos into earlier chapters; retain every established character and function.
 - [ ] At the Saga II range, script Shirome Akio (Ch065), Daichi Moriyama (Ch067), and Natsuki Kisaragi (Ch074) before moving past their debut windows.
+
+## Phase 20 — next sequential audit batch
+- [x] Chapters 001–050 individually audited and recorded.
+- [x] Chapter 044 QA panel-count label corrected to 45; narrative unchanged.
+- [ ] Next: audit Chapters 051–060, focusing on the unauthorized tactical call, formation/anchor consequences, signal/distortion reveal boundary, and Saga I final payoff.
+- [ ] After the Saga I final audit, proceed to Chapters 061–070. Script Shirome Akio at Ch065 and Daichi Moriyama at Ch067 before passing those debut windows; retain the Natsuki Kisaragi debut at Ch074.
+- [ ] Continue sequentially through Chapter 700. Do not force cameos or remove existing cast.
