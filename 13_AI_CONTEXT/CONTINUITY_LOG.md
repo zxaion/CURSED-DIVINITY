@@ -1602,3 +1602,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains in permitted areas and contributes only through a pre-existing public schedule report and roster-based headcount. No restricted-corridor access, apparatus handling, physical participation, combat, or ability use. No medical clearance or SOLARIUS awakening.
 - Original catalog card remains in the archive; only a photograph was taken. No Kurogane-family target, Amaya location, NULL TRACE repeat, or Veil appearance is established.
 - Next: Chapters 083–084; maintain lockdown continuity and Akira's restrictions.
+
+
+## 2026-12-25 — Chapters 083–084
+- Chapter 083, **The Sealed Hall**: E-3 students remain behind an isolated internal door during east-wing lockdown. A localized ceiling-support fault is reported near the service partition. Nao Fujita remains the single unaccounted student; no location or condition is confirmed. Staff retain control of access and inspection.
+- Chapter 084, **Protect Them**: Akira notices that the public evacuation summary places staff-only access beside the student route in a confusing way. He reports the labeling ambiguity from the permitted general classroom; Haruto relays it, the board is corrected, and Elowen/Yuto retain route authorization. Akira does not enter the restricted wing or use an ability.
+- Akira's fine-motor impairment, Eidolon strain, weakened reinforcement, and lack of written clearance remain unresolved. The structural fault is not attributed to the Kanda incident, the Black Seraphim, or deliberate sabotage.
