@@ -135,8 +135,8 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 074 | The Academy Tournament | The tournament opens with Natsuki Kisaragi introduced as an independent close-range specialist. Her Counterstep is a learned timing-and-footwork method, not a supernatural guarantee; she does not replace Reina Ashford's established combat role or grant Akira clearance to spar. |
 | 075 | First Round | Akira wins the first round of a supplemental written tactical bracket against Hiroki, using timestamp/source scrutiny and a permitted route choice. This is separate from the physical tournament and does not change medical clearance. |
 | 076 | Crimson vs Unwritten | Reina Ashford debuts as Akira's physical/ethical rival. Their match is a non-contact written tactical scenario because Akira remains medically uncleared; Akira wins narrowly on the scenario's full objective, not in physical combat. |
-| 077 | The Broken Gauntlet | Akira's equipment is destroyed. |
-| 078 | The Second Round | The next opponent presents a greater challenge. |
+| 077 | The Broken Gauntlet | Akira's reserved training gauntlet is destroyed in a non-combat storage failure; the equipment-accountability issue is investigated while his medical restrictions remain active. |
+| 078 | The Second Round | Akira faces a more difficult written tactical scenario and loses narrowly to Shirome; no physical tournament participation or clearance change. |
 | 079 | The Unseen Technique | Akira develops a new combat approach. |
 | 080 | The Intruder | A Black Seraphim infiltrator enters the academy. |
 | 081 | The False Student | The infiltrator's identity is exposed. |
