@@ -1493,3 +1493,10 @@
 - Added Chapter 076 — Crimson vs Unwritten (50 panels): Reina Ashford debuts as a disciplined hunter-clan martial artist and physical/ethical rival. Her contest with Akira is non-contact and written; her physical skill is not tested or diminished.
 - Updated the 001–200 chapter roadmap to reconcile the original “Akira fights Reina” beat with his active medical restrictions. The rivalry advances without a physical duel or clearance loophole.
 - Updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX. Next: Chapters 077–078; Phase 20 audit of 071–080 remains pending.
+
+
+## 2026-12-25 — Saga II Chapters 077–078
+- Added Chapter 077 — The Broken Gauntlet (50 panels): Akira's reserved training gauntlet is destroyed during a supervised storage failure; Daichi identifies a transposed inspection record and failed rack bracket. No deliberate sabotage or combat is established.
+- Added Chapter 078 — The Second Round (50 panels): Shirome defeats Akira narrowly in a written tactical scenario by meeting a fixed relay deadline while accepting a stated contingency risk.
+- Reconciled roadmap entries 077–078 with Akira's ongoing medical restrictions; updated CURRENT_STATE, NEXT_TASKS, CONTINUITY_LOG, CHARACTER_STATE_LEDGER and MASTER_INDEX.
+- Akira remains provisional, unclassified, without written medical clearance; NULL TRACE costs remain unresolved and no repeat activation occurs. Next: Chapters 079–080, then Phase 20 re-audit of Chapters 071–080.
