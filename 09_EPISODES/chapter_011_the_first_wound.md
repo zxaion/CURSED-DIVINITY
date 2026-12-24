@@ -41,7 +41,7 @@ Amaya reaches him after the presence withdraws. Her anger gives way to fear, and
 
 **Akira:** approved face, layered black hair, deep-black eyes, revised canonical daily outfit. His posture should show soreness and later guarded movement. Avoid a sudden heroic power pose.
 
-**Amaya:** preserve silver-lavender hair, lavender eyes, star-shaped earrings, and established outfit. Her composure is controlled until Akira is found injured.
+**Amaya:** preserve silver-lavender hair, violet eyes, star-shaped earrings, and established outfit. Her composure is controlled until Akira is found injured.
 
 **Second presence:** use a partially obscured human silhouette with no unique insignia, identifiable costume, or definitive supernatural anatomy. Keep the design deliberately non-specific.
 
