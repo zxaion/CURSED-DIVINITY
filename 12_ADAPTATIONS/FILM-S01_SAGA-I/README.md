@@ -29,6 +29,12 @@ Phase 18 remains **PASS WITH CARRY-FORWARD CONTROLS**, not an unconditional Saga
 
 - [FILM-S01 audit repair log](FILM-S01_AUDIT_REPAIR_LOG.md) — item-by-item implementation status for the 24 Dec audit, including open production gates.
 
+## Character sheet assets
+
+- [Seven FILM-S01 character sheet PNGs](../Adaptation%20sheet%20char/README.md) — Haruto Saeki, Nao Shibata, Alden Marlowe, Chihiro Matsuda, Garrick Holt, Bastian Crowe, and Edric Halvern.
+- These seven images are film-only. Main-series Batch 09 sheets are separate under the root `New character/` folder.
+- Uploaded artwork is present, but identity consistency review, visual QC, and publisher approval are still pending.
+
 ## Active files
 - FILM-S01_BEFORE_THE_SIREN_PACKAGE.md — authoritative current story package.
 - DESIGN_SHEETS/FILM-S01_CHARACTER_AND_ENVIRONMENT_SHEETS.md — seven new mixed-origin cast designs and new location/environment prompts.
