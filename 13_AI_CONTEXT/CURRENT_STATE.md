@@ -1352,3 +1352,12 @@ Last updated: 2026-12-23
 - Chapter 062 — The New Student: 54 narrative panels. Akira meets Darius Kade, a competitive foil; no ranking test or rank assignment occurs before Chapter 064.
 - Akira remains provisional and unclassified. No combat training, NULL SIGHT repeat, SOLARIUS awakening, or medical clearance.
 - Next main-series batch: Chapters 063–064. Chapter 063 introduces Tamsin Wren through the planned residential/roommate beat; Chapter 064 introduces Maelis Rook in the ranking-test oversight role.
+
+
+## 2026-12-24 — FILM-S01 concept revision
+- Publisher clarified that saga-linked films must be original companion stories that deepen and expand the main narrative, not retell or compress the associated saga.
+- Retired the earlier FILM-S01 concept that retold Saga I's Kurogane/Amaya plot.
+- Replaced it with FILM-S01 — SEVEN SAGA: BEFORE THE SIREN, a standalone local incident set approximately five years before Chapter 001 in the new fictional port city of Shiomori.
+- New cast: Mizutani Sota, Kijima Yui, Enomoto Gaku, Tachibana Misato, Kawase Shinya, Ogawa Ryoji, and Ishida Kazuya. They remain film-only draft identities and are not added to the main-series character index.
+- Target manga length: 260 pages; hard maximum 700. Panel layouts are flexible per page. The webtoon format remains undecided.
+- Created a separate film character/environment design prompt file. No image sheets or publisher approval are implied by prompt completion.
