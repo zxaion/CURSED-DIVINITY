@@ -77,7 +77,7 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 - **Visual:** Akira appears in the doorway, one hand braced against the frame. He is unsteady and guards his injured side.
 - **Dialogue:** —
 - **SFX:** Soft uneven breath
-- **Image prompt:** Akira Kurogane standing unsteadily in damaged apartment doorway, black layered hair, dark everyday outfit, guarded injured side, subdued manhwa.
+- **Image prompt:** Akira Kurogane standing unsteadily in damaged apartment doorway, black layered hair, dark everyday outfit, restrained posture, subdued manhwa.
 - **Visual execution detail:**
   - **Composition/camera:** Medium-long shot from the living room facing the entry. Frame Akira in the doorway with the damaged room extending behind him; use a slight low camera height to convey fatigue without heroic emphasis.
   - **Pose/expression:** One hand braces against the existing frame; shoulders uneven, weight carefully distributed away from his injured side. His face is drained and unfocused rather than visibly enraged.
@@ -209,7 +209,7 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 - **Visual:** Akira kneels carefully and picks up the cloth. His movement is stiff from the injury.
 - **Dialogue:** Akira: “You left this…”
 - **SFX:** Fabric rustle
-- **Image prompt:** Akira carefully kneeling to pick up folded pendant cloth, guarded injured side, accurate hand anatomy, emotional anime manhwa.
+- **Image prompt:** Akira carefully kneeling to pick up folded pendant cloth, restrained posture, accurate hand anatomy, emotional anime manhwa.
 - **Visual execution detail:**
   - **Composition/camera:** Medium close-up at low three-quarter angle, enough space to show Akira lowering himself and reaching for the cloth.
   - **Pose/anatomy:** He kneels with guarded, asymmetric weight distribution; one hand retrieves the cloth while the other supports him naturally. Correct five-finger anatomy and believable wrist/shoulder alignment.
