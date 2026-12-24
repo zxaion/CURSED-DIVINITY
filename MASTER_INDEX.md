@@ -434,3 +434,9 @@
 ## Phase 20 — Chapter-by-chapter audit progress
 - Chapters 001–010: individually audited and recorded in each script; all PASS, 50 sequential panels each, no narrative rewrite justified.
 - Next in order: Chapters 011–020. See `13_AI_CONTEXT/CURRENT_STATE.md`, `NEXT_TASKS.md` and `CONTINUITY_LOG.md` for audit progress.
+
+
+## Phase 20 — Chapter-by-chapter audit progress
+- Chapters 001–030: individually audited and recorded in each script. All PASS; Chapter 016 had a punctuation-only production correction. Panel counts are within 45–70 and sequential.
+- Chapter 026 contains 55 panels; all other chapters in 001–030 contain 50 panels.
+- Next audit batch: Chapters 031–040.
