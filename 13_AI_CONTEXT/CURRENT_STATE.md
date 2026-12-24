@@ -1258,3 +1258,11 @@ Last updated: 2026-12-23
 - [ ] Exact Veil appearance chapters remain open until the relevant saga scripts are developed.
 - [ ] Veil's strike mechanism, costs, limits, and counterplay remain creator-reserved/open.
 - [ ] Chapter 052–053 recovery and NULL SIGHT gates remain next immediate story priorities.
+
+
+## 2026-12-24 — Phase 16 character balance and Veil mystery audit
+- [x] Character hierarchy and agency audited across the 62 numbered main-series characters, faction personnel, and Veil.
+- [x] Veil appearance architecture planned at Chapters 300, 420, and 560, with one final-conflict appearance; no reader-facing identity reveal in the pre-finale slots.
+- [x] Veil mystery/payoff blueprint created; mechanism, costs and limits remain creator-reserved/open.
+- [x] Mystery ledger ID collision corrected: Veil is M-28; M-13 remains the Chapter 043 Amaya evidence.
+- [ ] Before Chapter 052, apply the Phase 16 scene-level agency controls and keep Veil out of Saga I.
