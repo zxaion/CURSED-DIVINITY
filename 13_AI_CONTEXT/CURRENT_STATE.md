@@ -1582,3 +1582,12 @@ Last updated: 2026-12-25
 - Confirmed the single involuntary NULL TRACE event in Ch072, unresolved costs and medical restrictions, Natsuki's Ch074 debut, non-contact tactical rounds, non-combat gauntlet damage, paper-only planning framework, and bounded Black Seraphim faction evidence in Ch080.
 - No wholesale narrative rewrite was warranted. Camera breakdown and image-prompt fields are absent across this batch and remain a separate visual-production task.
 - Full report: `13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_071-080.md`.
+
+
+## Saga II continuation — through Chapter 082 (2026-12-25)
+- **Chapter 081 — The False Student:** The person using the false student identity Itsuki Arai is verified as Shunpei Kanda, a former temporary facilities contractor whose access was revoked. Kanda is detained. He admits an intermediary paid him to photograph one catalog index card; the intermediary, payment source, final recipient, and card significance remain unknown. The token and job instructions support only a Black Seraphim marker association; Kanda's membership or command relationship is unproven.
+- **Chapter 082 — Emergency Bell:** A copied-key audit confirms an earlier internal-door access event; a second access-control event in the east lecture wing triggers staged lockdown. Cause and relationship to Kanda remain unknown. Nao Fujita is the single unaccounted student in the linked class group; location and condition are unknown.
+- Akira contributes only through the schedule discrepancy already reported in Ch080 and a roster-based headcount in Ch082. He remains in permitted general-class areas, does not approach restricted corridors, handle equipment, force doors, fight, or use an ability.
+- Akira remains provisional, unclassified, without written medical clearance. Physical training, sparring, combat, apparatus handling, and active-demonstration observation remain prohibited. Chapter 072 NULL TRACE costs remain unresolved; no repeat activation or SOLARIUS awakening.
+- The original catalog card remains in the archive; only a photograph was taken. No Amaya location or Kurogane-family target is confirmed. Veil does not appear.
+- Next: Chapters 083–084. Preserve the staged lockdown and Nao's unresolved whereabouts; any protection beat must not bypass Akira's medical restrictions.
