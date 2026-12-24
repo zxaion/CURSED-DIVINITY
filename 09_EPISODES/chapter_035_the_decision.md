@@ -166,7 +166,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 10
 - **Camera:** Medium on the chair.
 - **Visual:** The chair acknowledges the statement with a small nod.
-- **Dialogue / narration:** Chair: “That is understood. It does not remove the safety requirements.”
+- **Dialogue / narration:** Chair: “The restriction remains in place. It does not remove the safety requirements.”
 - **SFX:** —
 - **Image prompt:** Review chair listening and responding evenly across the table, modest institutional room.
 - **Visual execution:** No cold villain framing.
@@ -358,7 +358,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 34
 - **Camera:** Close-up on the chair.
 - **Visual:** The chair studies Akira for a beat, then looks to the documents.
-- **Dialogue / narration:** Chair: “That is understood.”
+- **Dialogue / narration:** Chair: “The distinction is clear.”
 - **SFX:** Paper movement.
 - **Image prompt:** Review chair considering Akira's response, measured expression, neutral light.
 - **Visual execution:** Do not imply the chair is secretly impressed or recognizes a power.
@@ -534,7 +534,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 56
 - **Camera:** Medium close-up on Soren.
 - **Visual:** Soren retrieves the credential. He studies the amber indicator for a beat, then pockets it.
-- **Dialogue / narration:** Soren: “Understood.”
+- **Dialogue / narration:** Soren: “I accept the restriction.”
 - **SFX:** Credential slides into pocket.
 - **Image prompt:** Soren Vale calmly pocketing his access credential after a restriction, slight tension in expression, established outfit.
 - **Visual execution:** Show consequence without implying regret or hidden agenda.
