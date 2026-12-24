@@ -623,6 +623,8 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 ## CHAPTER 060 — INVITATION TO THE ACADEMY
 
+**Production script:** [Chapter 060 — Invitation to the Academy](../09_EPISODES/chapter_060_invitation_to_the_academy.md) — completed development draft, 58 panels.
+
 **Purpose:** Close Saga I's opening journey with a credible next step and transition to Saga II.
 
 **Conflict:** The Eclipse Order offers Akira a place in a supervised academy intake program. The offer comes with restrictions, observation, and no guarantee of access to Amaya's full case file.
