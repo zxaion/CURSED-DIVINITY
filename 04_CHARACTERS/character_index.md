@@ -23,99 +23,99 @@
 All fourteen Batch 01 identities are official main-series characters. Lucien Valcrest, Reina Ashford, Miko, and Seraphine Noctis are established roster members and must not be removed or downgraded to proposals. Lucien Valcrest's first on-page appearance is Chapter 042; his longer academy arc continues into Saga II. Reina Ashford debuts in Chapter 040. Miko and Seraphine Noctis retain their later planned debut windows.
 
 ### Batch 02 — Arcane Academy (8)
-15. Oren Halewick
-16. Maelis Rook
-17. Ilyra Fen
-18. Nessa Quill
-19. Darius Kade
-20. Tamsin Wren
-21. Corvin Drae
-22. Pell Ardin
+15. Yuto Takamine
+16. Elowen Calder
+17. Haruna Kisaragi
+18. Eveline Ketteridge
+19. Hiroki Arisawa
+20. Maren Whitlock
+21. Kengo Nishimura
+22. Nagi Kirishima
 
 ### Batch 03 — Lost Kingdom & Lunar Legacy (8)
-23. Nyxara
-24. Belial
-25. Vesper
-26. Edrin Solmere
-27. Rhea Thorn
-28. Hadrik Vale
-29. Orveth
-30. King Avarren
+23. Zorielle
+24. Varkesh
+25. Avelune
+26. Daichi Shindou
+27. Lysandra Fenwick
+28. Shoma Nakajima
+29. Targul
+30. King Theron Caulfield
 
 ### Batch 04 — Abyssal Descent (8)
-31. Liora Venn
-32. Bram Orrel
-33. Ysolde Marr
-34. Caedran Voss
-35. Ithrek
-36. Nemea Rusk
-37. Olyss Vey
-38. Maera Seln
+31. Saki Tachikawa
+32. Bertram Haldane
+33. Natsumi Naruse
+34. Tristan Wycliffe
+35. Krythos
+36. Sayaka Hoshino
+37. Vionne Arkwell
+38. Chisato Morimoto
 
 ### Batch 05 — The Divine War (8)
-39. Elian Marrow
-40. Saela Vey
-41. Drevak Sol
-42. Aurelian Dast
-43. Nima Korr
-44. Oryn Tal
-45. Ivara Sen
-46. Minae Park
+39. Naoki Fujisawa
+40. Cressida Brackenmere
+41. Renji Kuramoto
+42. Magnus Valtier
+43. Emi Wakabayashi
+44. Corbett Waverly
+45. Violetta Marceau
+46. Maho Nagasawa
 
 ### Batch 06 — The Eternal Moon (8)
-47. Ilyan Merrow
-48. Thessa Orwyn
-49. Othric Vael
-50. Caldra Nivane
-51. Veyra Solenne
-52. Rovan Kestrel
-53. Neris Aven
-54. Dema Rill
+47. Satoru Hayase
+48. Aurelia Westcott
+49. Dominic Varnell
+50. Koharu Shiraishi
+51. Odette Devereux
+52. Tadashi Minamoto
+53. Claudine Bellamy
+54. Atsuko Kagawa
 
 ### Batch 07 — The Last Creation (8)
-55. Elaris Vennor
-56. Tovan Rell
-57. Seryn Olt
-58. Varek Thorne
-59. Isolde Marrin
-60. Halen Voss
-61. Maelin Orra
-62. Rennic Vale
+55. Selwynne Greymere
+56. Makoto Sakakibara
+57. Eirwen Blackthorne
+58. Kazuya Onodera
+59. Marielle Vauclair
+60. Shigeru Tsukishima
+61. Catriona Everleigh
+62. Tetsuya Komatsu
 
 ## Additional named faction characters — 14
 
 These characters are official in their faction dossiers but are not part of the 62-character batch roster above.
 
 ### Black Seraphim — Inner Choir (6)
-- Vael Teryn — First Voice
-- Seris Vhal — Warden of Vows
-- Odran Kair — Ash Marshal
-- Elyra Sorn — Keeper of Names
-- Malrec Thane — Stone Theorist
-- Caelis Ruun — Veil Envoy
+- Rhaldor Cairn — First Voice
+- Iseult Draven — Warden of Vows
+- Merek Durn — Ash Marshal
+- Meridia Vask — Keeper of Names
+- Edmund Kalt — Stone Theorist
+- Orithan Wex — Veil Envoy
 
 Source: [Black Seraphim — Canon Faction Dossier](../06_FACTIONS/black_seraphim.md).
 
 ### Shadow Guild — additional named cast (8)
-- Sera Venn — Routes Seat
-- Dain Orrel — Contracts Seat
-- Neris Quill — Archives Seat
-- Maelin Rusk — Claims Seat
-- Corven Hale — External Relations Seat and Convener
-- Veyr Salk — compromised broker
-- Tessa Ruun — missing Open Hand route-breaker
-- Iven Marr — missing Open Hand witness-keeper
+- Noriko Ueda — Routes Seat
+- Masato Sugiyama — Contracts Seat
+- Megumi Kondo — Archives Seat
+- Ayaka Narita — Claims Seat
+- Emmerich Vaust — External Relations Seat and Convener
+- Armand Solberg — compromised broker
+- Yuzuki Shinohara — missing Open Hand route-breaker
+- Roland Grimsby — missing Open Hand witness-keeper
 
 Source: [Shadow Guild — Canon Character Dossier](../06_FACTIONS/shadow_guild_character_dossier.md).
 
-**No duplicate identities:** Corvin Drae and Olyss Vey are already included in the 62-character main roster and are not counted again as additional faction characters. Neris Aven and Neris Quill are different people. Maelin Orra and Maelin Rusk are different people.
+**No duplicate identities:** Kengo Nishimura and Vionne Arkwell are already included in the 62-character main roster and are not counted again as additional faction characters. Claudine Bellamy and Megumi Kondo are different people. Catriona Everleigh and Ayaka Narita are different people.
 
 ## Historical founders — 3 named historical identities
 
 These are canon historical names in the Shadow Guild's founding account. They are not additional present-day roster members and do not currently have full individual character dossiers:
-- Ilyra Venn — field medic
-- Tarin Edev — route-keeper
-- Orren Vale — archive clerk
+- Ritsuko Amano — field medic
+- Cedric Hallowmere — route-keeper
+- Yoshinori Aoyama — archive clerk
 
 Source: [Shadow Guild — Canon Faction Profile](../06_FACTIONS/shadow_guild.md).
 
@@ -124,9 +124,9 @@ Source: [Shadow Guild — Canon Faction Profile](../06_FACTIONS/shadow_guild.md)
 
 These 17 identities already existed in the faction and historical sources above. The creator has now approved their written visual designs and dedicated character-sheet prompts in [Master Character Register — Batch 08](master_character_register_batch_08.md). This supplementary batch does not renumber or expand the 62-character main-series roster.
 
-- Black Seraphim Inner Choir (6): Vael Teryn, Seris Vhal, Odran Kair, Elyra Sorn, Malrec Thane, Caelis Ruun.
-- Shadow Guild additional personnel (8): Sera Venn, Dain Orrel, Neris Quill, Maelin Rusk, Corven Hale, Veyr Salk, Tessa Ruun, Iven Marr.
-- Historical founders (3): Ilyra Venn, Tarin Edev, Orren Vale.
+- Black Seraphim Inner Choir (6): Rhaldor Cairn, Iseult Draven, Merek Durn, Meridia Vask, Edmund Kalt, Orithan Wex.
+- Shadow Guild additional personnel (8): Noriko Ueda, Masato Sugiyama, Megumi Kondo, Ayaka Narita, Emmerich Vaust, Armand Solberg, Yuzuki Shinohara, Roland Grimsby.
+- Historical founders (3): Ritsuko Amano, Cedric Hallowmere, Yoshinori Aoyama.
 
 **Production status:** Written visual designs and prompts are creator-approved. Finished character-sheet artwork, visual QC, and publisher approval are not marked complete by this approval.
 
@@ -134,7 +134,7 @@ These 17 identities already existed in the faction and historical sources above.
 
 1. The 62 numbered entries are the main-series character roster. Do not create a second entry for a public alias, field designation, title, disguise, or production label when the source identifies the same person.
 2. Mystery labels remain valid reader-facing labels where the reveal is intentionally withheld. They are not separate characters from the official internal identities listed in Batch 01.
-3. Similar names do not imply shared identity, family, or affiliation. In particular: Ilyra Fen ≠ Ilyra Venn; Oren Halewick ≠ Orren Vale; Neris Aven ≠ Neris Quill; Maelin Orra ≠ Maelin Rusk.
+3. Similar names do not imply shared identity, family, or affiliation. In particular: Haruna Kisaragi ≠ Ritsuko Amano; Yuto Takamine ≠ Yoshinori Aoyama; Claudine Bellamy ≠ Megumi Kondo; Catriona Everleigh ≠ Ayaka Narita.
 4. The seven batch registers govern character details. Faction dossiers govern additional faction personnel. This index is a directory, not a replacement for those sources.
 5. Movie-only, adaptation-only, promotional, and unapproved development names are excluded from this main-series register unless explicitly promoted by the creator.
 6. Approval of a character identity does not imply that generated artwork, visual QC, or publisher approval is complete.
