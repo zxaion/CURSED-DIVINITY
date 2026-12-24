@@ -1504,3 +1504,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Corrected a literal escaped newline in Chapter 038's QA checklist; no story/dialogue changes.
 - No Batch 09 cameo was added to Chapters 031–040. Next audit batch: Chapters 041–050.
 - See 13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_031-040.md.
+
+## 2026-12-25 — Phase 20: Chapters 041–050 re-audit
+- Individually audited Chapters 041–050; chapter-specific verdicts appended to all ten authoritative scripts.
+- Verified panel counts: Ch041 58; Ch042 52; Ch043 52; Ch044 45; Ch045 49; Ch046 45; Ch047 50; Ch048 52; Ch049 54; Ch050 48. Every panel sequence is continuous with no duplicates or gaps, and each panel has camera and image-prompt fields.
+- Corrected Chapter 044's stale QA label from 50 panels to 45; no story content changed.
+- Confirmed Chapter 043's Amaya transfer HOLD is a concrete independent decision with a procedural cost; her location, destination, captors, route and message recipient remain unknown.
+- Confirmed Chapter 045 archive fragment, Chapter 047 lab sample and Chapter 049 district readings remain unlinked.
+- Confirmed Akira remains observer-only, injured, Stage 0, unclassified and without medical clearance through the Chapter 048 field assignment and Chapter 050 encounter.
+- Chapter 052 retains the later mark → buried signal → corridor-distortion discovery; Chapter 050 only establishes a repeated return to a floor patch.
+- No Batch 09 cameo added to Chapters 041–050. Next: Chapters 051–060.
+- See 13_AI_CONTEXT/PHASE_20_CHAPTER_REAUDIT_041-050.md.
