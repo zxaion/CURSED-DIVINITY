@@ -1542,3 +1542,11 @@ Last updated: 2026-12-25
 - Akira remains provisional, unclassified, observer-only, and without written medical clearance. His older shoulder injury and Chapter 053 sensory-overload record remain separate. No physical training, sparring, combat, or equipment contact.
 - Chapter 072 ends with Elowen suspending further active-demonstration observation pending review. Chapter 073 must address the cost and demonstrate that Akira cannot safely repeat NULL TRACE; do not grant control or another successful activation.
 - Panel validation: both chapters have 50 sequential panels (01–50). Full Phase 20 audit remains scheduled for Chapters 071–080 after the range is developed.
+
+
+## 2026-12-25 — Saga II Chapters 073–074
+- Added Chapter 073 — The Unstable Trace (48 sequential narrative panels): the first NULL TRACE event remains involuntary, costly, and unexplained. Akira does not attempt a second activation; Elowen's restrictions remain in force.
+- Added Chapter 074 — The Academy Tournament (50 sequential narrative panels): Natsuki Kisaragi debuts as an independent close-range specialist. Counterstep is shown as trained timing/footwork with fallible reads, not supernatural speed or guaranteed evasion.
+- Akira does not enter or observe active tournament demonstrations; he remains under administrative review without written medical clearance. No second NULL TRACE activation, recovery estimate, or new classification.
+- Existing cast roles remain distinct. Natsuki does not replace Reina Ashford; no family tie to Haruna Kisaragi is assumed. Veil and Amaya mystery controls remain unchanged.
+- Next development: Chapters 075–076, then 077–078 and 079–080. Complete Phase 20 re-audit of Chapters 071–080 after all ten scripts are available.
