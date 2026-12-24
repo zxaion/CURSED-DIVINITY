@@ -498,3 +498,16 @@ Chapter 031 should follow the immediate consequences of Akira's choice without p
 - [ ] No new faction, named staff member, destination, power or mission is introduced.
 - [ ] Chapter 031 handoff preserves Block II transition and all unresolved states.
 - [ ] Lineart-first and composition-matched full-color artwork remain separate production gates; lettering, visual QC and publisher approval are not implied by script completion.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 030 — The First Step  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50; within the 45–70-panel rule.  
+**Finding:** PASS. The first step follows the restricted-record reveal without converting a name into full understanding; Akira's stage and injury limits remain in force.  
+**Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
