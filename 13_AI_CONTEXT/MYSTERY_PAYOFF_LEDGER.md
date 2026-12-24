@@ -24,7 +24,7 @@
 | M-07 | Eternal Soul Stone | Amaya's captivity investigation; First Stone Incident Chapters 154–158 | Later evidence/disclosures Chapters 189–191 | First verified current-story operation, not necessarily first in all history |
 | M-08 | Threefold Offering | Stone registers and First Stone Incident evidence | Chapters 189–191 later Akira-side disclosure | Memory + True Name + Soul Covenant; distribution across participants allowed |
 | M-09 | Bound Witness | Role and Resistance in First Stone Incident | Identity and later fate OPEN | Do not reveal True Name or conflate with Kael |
-| M-10 | Ash Register | Kael's Chapter 039 debut; pre-story Glass Reliquary; partial route evidence | Recurring inquiry; major payoff chapter range OPEN | Tessa Ruun and Iven Marr remain missing, not confirmed dead |
+| M-10 | Ash Register | Kael's Chapter 039 debut; pre-story Glass Reliquary; partial route evidence | Recurring inquiry; major payoff chapter range OPEN | Yuzuki Shinohara and Roland Grimsby remain missing, not confirmed dead |
 | M-11 | Astaroth's past / curse | Fallen Seraph and Cinder Authority clues; source dossier defines Closed-Gate Edict | Staged disclosures; exact scene placement OPEN | Curse does not compel evil or make him immortal |
 | M-12 | Nameless Subject | Cosmology and Stone architecture establish extra-Origin status | Full nature, awareness, willingness, response OPEN | Not an eighth Origin; not guaranteed to obey Astaroth |
 
