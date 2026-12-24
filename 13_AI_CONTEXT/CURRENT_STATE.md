@@ -1293,3 +1293,13 @@ Last updated: 2026-12-23
 - [x] Character-state ledger and evidence separation register extended through Chapter 053.
 - [ ] Artwork, lettering, visual QC, and publisher approval remain separate pending gates.
 - **Next story batch:** Chapters 054–055. Chapter 054 must not reuse NULL SIGHT; Chapter 055 resolves only the local field encounter through coordinated, bounded action. Keep the relay's deeper source unknown.
+
+
+## 2026-12-24 — Chapters 054–055 completed
+- Chapter 054 — One Opening: 50 narrative panels. The team uses the single Chapter 053 observation plus Seraphine's independent readings to locate a protected local relay. NULL SIGHT is not repeated; the spirit and distortion remain active at chapter end.
+- Chapter 055 — The First Counter: 52 narrative panels. A coordinated, leader-authorized mechanical intervention interrupts the relay's local output. The corridor distortion ends locally; the Cursed Spirit is weakened and contained, not erased. E-13 casing trace is recorded separately.
+- Akira remains an escorted noncombatant; his one mechanical action is explicitly authorized and bounded. His shoulder injury and Chapter 053 sensory overload remain separate unresolved matters.
+- Lucien's lost barrier anchor remains lost. Reina's front-line/containment agency and Seraphine's limited evidence role remain distinct.
+- Next main-series batch: Chapters 056–057, following the detailed outline.
+- Supplementary story framework established separately under `14_SUPPLEMENTARY_STORIES/`; no side story, bonus chapter or spin-off is scheduled yet. Main series remains 700 chapters; supplementary works are excluded.
+- Artwork, lettering, visual QC and publisher approval remain pending for Chapters 054–055.
