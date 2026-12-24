@@ -1,82 +1,116 @@
 # SEVEN SAGA — FILM ADAPTATION WORKFLOW
 
-**Repository scope:** Adaptation-only material. This directory is separate from the 700-chapter main narrative.
-**Status:** Workflow policy approved by the publisher's instruction on 2026-12-24.
+**Repository scope:** Original, canon-connected companion-film material. This directory is separate from the 700-chapter main narrative.
+**Status:** Workflow policy revised by the publisher's clarification on 2026-12-24.
 
-## 1. Separation from main canon
+## 1. What “film adaptation” means in this project
 
-- The main narrative remains exactly 700 numbered chapters, 001–700.
-- Film adaptation projects use their own identifiers and files under `12_ADAPTATIONS/`.
-- Film titles, screenplays, scene breakdowns, and adaptation-only sequences do not count toward the 700 chapters.
-- Never place film adaptation scripts inside `09_EPISODES/` or mix film-only scenes into numbered main-series chapters.
-- Main-series episode scripts remain the authority for original story events, character knowledge, chronology, custody, and consequences.
-- Adaptation documents may propose compression, reordered presentation, visual transitions, or adaptation-only connective scenes, but must label each departure and explain its purpose.
-- An adaptation must not silently alter established canon. Any desired canon change must be proposed separately and handled through the normal canon-governance process.
+A saga-linked film is an original companion narrative that deepens and expands the main series. It is not a film version of the saga's chapter sequence.
 
-## 2. Saga completion gate
+Every film must have:
+- A new central conflict and a complete beginning, middle, climax, and resolution.
+- A new principal cast, including protagonist(s), supporting characters, and opposing forces.
+- New locations, districts, cities, institutions or local groups when appropriate.
+- A distinct visual identity, character silhouettes, costume language, props, and environment design.
+- A clear continuity relationship to the main series through established world rules, consequences, institutions, themes, or carefully bounded references.
+- Its own narrative value. Readers must gain a meaningful story, not a summary of chapters they have already read.
+
+A film may echo or strengthen a main-series element when that echo adds new context. It must not replay the main story's foundational events, character introductions, major reveals, or emotional beats as its own plot.
+
+## 2. Continuity and canon relationship
+
+- Main-series scripts and approved canon documents remain the authority for established facts.
+- The companion story may add new canon-compatible events, characters, places, and local incidents, but it may not silently revise established facts.
+- The default chronology and connection to the main series must be stated explicitly in each package.
+- A film can occur before, during, or after a saga only when the selected placement does not contradict character knowledge, availability, travel, custody, injuries, or known outcomes.
+- Prefer a parallel or earlier/later local story that does not require the main protagonists to solve the film's conflict.
+- Existing main characters may be mentioned only when continuity requires it. Cameos are not a requirement; default to a fully new cast.
+- Do not use the film to reveal creator-reserved mysteries early. Veil's identity and reserved details remain off-limits.
+- New phenomena must be bounded to their own evidence and incident. Do not turn one local event into a universal rule or connect it to unrelated evidence without canon support.
+- The film must stand on its own while remaining compatible with the larger series.
+
+## 3. Saga completion gate and IDs
 
 When a saga reaches its final planned chapter:
+1. Complete the saga's main-series scripts.
+2. Audit continuity, character arcs, subplot outcomes, unresolved mysteries, and the next-saga handoff.
+3. Only after that audit, develop the saga-linked original companion film.
+4. Keep the film and its production materials outside the main episode directory.
 
-1. Finish and verify the saga's main-series chapter scripts.
-2. Audit the saga's entry/exit state, character arcs, subplot payoffs, unresolved mysteries, and continuity handoff.
-3. Mark the saga's main narrative endpoint as complete only after the audit.
-4. Design the film adaptation package for that completed saga before treating the next saga as the sole active creative workstream.
-5. Keep the adaptation package separate from the next saga's main-series chapter scripts.
+Use stable project IDs:
+- FILM-S01 — companion film associated with Saga I.
+- FILM-S02 — companion film associated with Saga II.
+- Continue through FILM-S07.
 
-The adaptation package can be developed while future saga planning exists, but it must not be mistaken for a main-series chapter batch.
+The ID identifies the saga association, not a requirement to retell that saga's plot.
 
-## 3. Required film package
+## 4. Manga-style page and panel standard
 
-Each completed saga receives a dedicated adaptation package containing:
+When a film is developed as a manga-style feature:
+- Absolute maximum: 700 pages.
+- Choose the actual page count from the needs of the story. Do not target 700 pages automatically.
+- Panel count and panel arrangement are flexible page by page. Use silent pages, splash pages, dense dialogue pages, or action layouts when dramatically justified.
+- The 45–70 panel rule applies only to numbered main-series webtoon chapters. It does not apply to film pages.
+- Webtoon adaptation, vertical-scroll segmentation, and its panel limits are not defined by this workflow. They require a separate production decision later.
+- A page budget and act/sequence allocation must be stated before full page scripting.
 
-- Film project ID and working status.
-- Official/working film title and optional subtitle.
-- Source saga and exact source chapter range.
-- Format recommendation and estimated runtime, with rationale.
-- Logline, synopsis, central dramatic question, and emotional throughline.
-- Adaptation approach: what to retain, compress, combine, omit, or newly stage.
-- Main and supporting characters, with each character's function in the film.
-- Antagonistic forces and conflict design.
-- Three-act or equivalent film structure with sequence/scene progression.
-- Opening, inciting incident, midpoint, crisis, climax, resolution, and final image.
-- Key set pieces and emotional scenes.
-- Character-arc treatment and subplot selection.
-- Canon compatibility ledger: unchanged canon, compressed material, reordered events, adaptation-only additions, and prohibited contradictions.
-- Continuity handoff and sequel/next-saga connection.
-- Production notes for visual identity, locations, powers, props, and unresolved design needs.
+## 5. New-character naming and visual-distinctiveness standard
 
-## 4. Adaptation design principles
+For every new film-only character:
+- Compare the proposed full name, surname, given name, spelling, romanization, and sound against the current main-series character index, faction dossiers, historical names, and all previous film-only casts.
+- Do not reuse an existing character's full name, surname, given name, alias, or distinctive name construction.
+- Avoid near-homophones, shared distinctive syllable patterns, and names that could be mistaken for an existing identity. A spelling change alone is not enough.
+- Use grounded Japanese-style names for this project's cast unless the location or cultural background makes another naming system necessary.
+- Avoid excessive fantasy naming, invented apostrophes, ornamental pseudo-European surnames, and repetitive “ancient” naming patterns.
+- Keep film-only names in the film package and film-only cast register. Do not add them to the 700-chapter character index unless the publisher explicitly promotes them into main canon.
 
-- A film is a coherent cinematic story, not a mechanical panel-to-shot conversion.
-- Preserve the saga's core emotional promise, decisive choices, causal logic, and earned payoffs.
-- Select subplots based on their contribution to the film's central conflict and character movement. Do not attempt to fit every subplot into one runtime.
-- Give omitted or deferred subplot material a clear status; do not imply that it never happened in main canon.
-- Do not invent a new character as a shortcut when an established character can fulfil the dramatic function.
-- Do not expose mysteries earlier than the main canon allows unless explicitly marked as a non-canon marketing concept; default is to preserve reveal timing.
-- The film must remain understandable to viewers while respecting the larger series continuity.
-- Runtime is a design estimate, not a fixed promise, until a full screenplay and pacing pass exist.
+Each design must be separately identifiable by:
+- Age range, build, posture, facial structure, hairstyle, and hair silhouette.
+- A distinct clothing outline and occupation-appropriate wardrobe.
+- A controlled individual palette and material language.
+- One or two memorable, practical visual anchors rather than generic magical effects.
+- A different face and silhouette from every established or previously approved film-only character.
 
-## 5. Naming and identifiers
+Character names and visual designs are both subject to a collision review. A unique name does not excuse a visually derivative design, and a distinctive design does not excuse a confusing name.
 
-Use stable identifiers such as:
-- `FILM-S01` — Saga I adaptation.
-- `FILM-S02` — Saga II adaptation.
-- Continue sequentially through `FILM-S07`.
+## 6. Required film package
 
-Suggested file structure:
-- `12_ADAPTATIONS/README.md`
-- `12_ADAPTATIONS/FILM_ADAPTATION_PACKAGE_TEMPLATE.md`
-- `12_ADAPTATIONS/FILM-S01_SAGA-I/` — created when Saga I is complete and its film package begins.
-- One folder per saga adaptation; do not create a screenplay prematurely.
+Each package must include:
+- Project ID, saga association, title, subtitle, format, proposed page count, and hard 700-page ceiling if manga-style.
+- Clear statement that this is an original companion story, not a retelling.
+- Chronology placement and continuity anchor.
+- Logline, synopsis, central dramatic question, themes, and emotional arc.
+- New cast register with individual objectives, conflicts, choices, consequences, and design-sheet prompts.
+- New city/region, districts, key locations, and environment-design prompts.
+- Main conflict, opposing forces, escalation, climax, and resolution.
+- Sequence-by-sequence outline and page-budget allocation.
+- Canon-connection ledger: established facts used, new proposed facts, open questions, and prohibited links.
+- Naming and visual-distinctiveness audit.
+- Production and publisher review gates.
 
-## 6. Approval and status labels
+## 7. Quality controls
 
-Use explicit status labels: `PLANNED`, `IN DEVELOPMENT`, `DRAFT`, `CONTINUITY REVIEW`, `PUBLISHER REVIEW`, `APPROVED`, or `ON HOLD`.
+Reject or revise a concept when:
+- It simply retells the associated saga with new dialogue or compressed scenes.
+- It uses the same main conflict, emotional engine, or major reveal as the main story.
+- New characters exist only to explain lore or serve as disposable replacements for established characters.
+- The new city is only a renamed version of an existing location.
+- New lore overreaches beyond what the story can establish.
+- The ending solves the main series' central mysteries or steals a protagonist's future payoff.
+- The manga page count exceeds 700 or is inflated with repetitive scenes.
 
-No adaptation is considered final merely because its outline exists. Publisher approval remains a separate gate.
+## 8. Approval and status labels
 
+Use explicit status labels: PLANNED, IN DEVELOPMENT, DRAFT, CONTINUITY REVIEW, PUBLISHER REVIEW, APPROVED, or ON HOLD.
+
+“Canon-compatible draft” does not mean publisher-approved canon. Publisher approval remains a separate gate.
+
+## 9. Current workspace
+
+- FILM-S01 — SEVEN SAGA: BEFORE THE SIREN: original companion story associated with Saga I. It is not a retelling of The Broken Moon.
+- The previous FILM-S01 concept, SEVEN SAGA: THE BROKEN MOON / The Lost Sister, has been superseded and must not be used as the active story plan.
 
 ## FILM-S01 workspace
-- [FILM-S01 — The Broken Moon](FILM-S01_SAGA-I/FILM-S01_THE_BROKEN_MOON_PACKAGE.md) — initial animated feature package, DRAFT; estimated runtime 125–135 minutes.
-- Source saga: Saga I — The Broken Moon, Chapters 001–060.
-- Phase 18 Saga I audit completed before this package was created. The film remains separate from main canon and requires screenplay, pacing, production, and publisher review.
+- [FILM-S01 — SEVEN SAGA: BEFORE THE SIREN](FILM-S01_SAGA-I/FILM-S01_BEFORE_THE_SIREN_PACKAGE.md) — original companion story associated with Saga I; DRAFT; target 260 manga pages, maximum 700.
+- [FILM-S01 design sheets](FILM-S01_SAGA-I/DESIGN_SHEETS/FILM-S01_CHARACTER_AND_ENVIRONMENT_SHEETS.md) — new cast and environment prompts.
+- The former “The Broken Moon / The Lost Sister” retelling concept is superseded and retained only as a historical pointer.
