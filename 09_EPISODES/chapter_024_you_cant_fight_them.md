@@ -198,10 +198,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Visual:** Akira ducks beneath the waist-high edge of the barrier and moves toward the civilian, keeping one arm close to his injured side.
 - **Dialogue:** Soren: “Akira!”
 - **SFX:** Barrier flicker
-- **Image prompt:** Akira breaking cover beneath a low geometric barrier to reach a trapped civilian, guarded movement and injured side, dynamic vertical manhwa.
+- **Image prompt:** Akira breaking cover beneath a low geometric barrier to reach a trapped civilian, guarded movement and restrained posture, dynamic vertical manhwa.
 - **Visual execution detail:**
   - **Camera/framing:** Tall vertical wide shot from the corridor side, showing the waist-high barrier across the middle of the composition.
-  - **Action:** Akira ducks beneath its upper edge and moves toward the civilian, keeping one arm close to his injured side. Soren reaches toward him but does not grab him.
+  - **Action:** Akira ducks beneath its upper edge and moves toward the civilian, keeping one arm close to his natural restrained posture. Soren reaches toward him but does not grab him.
   - **Effect/SFX:** Barrier flicker is brief and localized to the boundary where Akira passes beneath; it does not collapse or break.
 
 ### PANEL 16
@@ -352,10 +352,10 @@ Premium anime-stylized Korean manhwa rendering, hand-painted high-range color, e
 - **Visual:** Akira tries to roll aside before the next movement, but his injured side slows him.
 - **Dialogue:** —
 - **SFX:** Scrape
-- **Image prompt:** Akira attempting to roll clear with guarded movement, injured side limiting speed, looming threat, non-graphic manhwa action.
+- **Image prompt:** Akira attempting to roll clear with guarded movement, restrained posture limiting speed, looming threat, non-graphic manhwa action.
 - **Visual execution detail:**
   - **Camera/framing:** Medium low-angle shot beside the crate debris, showing Akira attempting to roll away from the next approach.
-  - **Action:** He starts the movement early, but the injured side slows his rotation and prevents a clean recovery.
+  - **Action:** He starts the movement early, but the natural restrained posture slows his rotation and prevents a clean recovery.
   - **Continuity:** He does not evade through enhanced reflex. Scrape comes from clothing and body moving across concrete.
 
 ### PANEL 30
