@@ -400,7 +400,7 @@ Turn the ethics established in Chapter 046 into an operational test. A contained
 The supervised investigation is assembled around the district report. Akira may be assigned observation, route notes, and evidence logging only if his authorization is explicitly confirmed. Reina handles defensive/frontline duties, Lucien controlled Arcana analysis, and Seraphine research oversight. No verified Black Seraphim connection is present. Miko is not a combat asset. Kael may be observed briefly at the briefing edge without joining the team. Keep the missing surveillance records as an unresolved gap, not proof of deliberate faction involvement.
 
 ## QA checklist
-- [ ] 50 narrative panels, sequential 01–50.
+- [x] 50 narrative panels, sequential 01–50.
 - [ ] Seraphine's visual identity and scholarly manner remain consistent.
 - [ ] Akira remains behind the visitor boundary and does not access equipment or restricted records.
 - [ ] The indicator mismatch is not misrepresented as a specimen breach.
@@ -409,3 +409,14 @@ The supervised investigation is assembled around the district report. Akira may 
 - [ ] Chapter 045 fragment, district report, and lab sample remain unlinked.
 - [ ] Three requests, Amaya parallel thread, pendant custody, injury, Soren restrictions, and Kael mystery remain unchanged.
 - [ ] English lettering remains separate from artwork.
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Audit verdict:** PASS — no narrative rewrite required.  
+**Structural verification:** 50 panels, sequential 01–50; 50 camera fields and 50 image-prompt fields.  
+**Finding:** The monitoring discrepancy is isolated and logged separately from the contained specimen; it is not mislabelled as a breach. Akira's contribution remains ordinary visual comparison from the visitor gallery. The district report is advanced only to supervised investigation, not to a confirmed source or culprit.  
+**Continuity:** The archive fragment, lab sample and district report remain unlinked. No sentient subject is treated as a specimen. The proposed non-invasive follow-up remains pending; no test occurs.  
+**Batch 09:** No insertion is justified; retain Seraphine's research oversight and the existing team functions.  
+**Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
