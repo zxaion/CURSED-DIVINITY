@@ -1534,3 +1534,11 @@ Last updated: 2026-12-25
 - Akira's low provisional cohort band is not a formal Eidolon rank. Physical stations remain NOT ASSESSED — CLEARANCE REQUIRED. Lucien's challenge was converted into a supervised non-contact pattern-reading contest; Lucien wins, Akira scores 5/9, and no physical duel or power activation occurs.
 - Akira remains medically uncleared; older shoulder injury and Chapter 053 sensory overload remain separate. No physical training, sparring, NULL SIGHT repeat, NULL TRACE, or SOLARIUS through Ch070.
 - Next: Chapters 071–072. Preserve the emotional cost of the loss without repetitive humiliation or instant mastery; NULL TRACE must follow the approved stage/cost/limit framework and cannot be treated as an easy repeat of NULL SIGHT.
+
+## 2026-12-25 — Saga II Chapters 071–072 developed
+- Added Chapter 071 — The Cost of Failure (50 sequential panels). Akira accepts the 5/9 loss to Lucien, isolates his exact analytical error (following the boundary's direction without verifying its reference point), and distinguishes reading a relation from controlling a formula. No power use occurs.
+- Added Chapter 072 — NULL TRACE (50 sequential panels). First Stage II manifestation: after identifying one visible trigger-to-effect link, Akira involuntarily interrupts that single maintained connection for a moment. A separate redundant anchor remains active, so the harmless projection is not erased. The source and formula remain intact.
+- NULL TRACE cost appears immediately: substantial Eidolon strain, loss of fine motor precision, and temporary weakening of Akira's own reinforcement. No exact recovery duration or diagnosis is assigned; no repeat attempt is permitted.
+- Akira remains provisional, unclassified, observer-only, and without written medical clearance. His older shoulder injury and Chapter 053 sensory-overload record remain separate. No physical training, sparring, combat, or equipment contact.
+- Chapter 072 ends with Elowen suspending further active-demonstration observation pending review. Chapter 073 must address the cost and demonstrate that Akira cannot safely repeat NULL TRACE; do not grant control or another successful activation.
+- Panel validation: both chapters have 50 sequential panels (01–50). Full Phase 20 audit remains scheduled for Chapters 071–080 after the range is developed.
