@@ -14,7 +14,7 @@ Status: core role and bloodline established; owner-selected visual reference app
 The image supplied by the project owner on 2026-12-19 is Amaya Kurogane's primary visual identity reference. Preserve these identifying traits consistently in future character sheets, panels, and generated illustrations:
 
 - **Hair:** long, voluminous, flowing silver-lavender hair with layered, softly curved strands and loose face-framing bangs. The hair has cool violet-grey shadowing and pale silver highlights.
-- **Eyes:** luminous lavender-purple eyes with clear iris detail and expressive highlights.
+- **Eyes:** violet eyes with clear iris detail and expressive highlights.
 - **Face:** elegant, mature-young feminine facial structure; soft features and a warm, confident smile in the supplied reference. Her expression can change naturally with the scene; the smile is not a permanent expression.
 - **Accessories:** matching dark-violet, star-shaped dangling earrings with small metallic/gold details.
 - **Reference outfit:** a fitted, high-collar black outfit with deep-purple accents and restrained gold/metallic trim, including a small geometric chest ornament. Treat this as an approved visual look from the reference, not proof that it is her only or everyday outfit.
@@ -83,4 +83,4 @@ Amaya's Lunar Authority is an inherited Divine expression from her genuine Tsuku
 
 **Status: CANON — owner-designated daily outfit reference.** The authoritative clothing specification is 04_CHARACTERS/amaya_daily_outfit.md.
 
-Amaya's default everyday outfit is a cool lavender-purple knitted button-front cardigan with ribbed cuffs and hem, a plain black turtleneck top, a black pleated skirt, dark black tights, and understated black shoes. Preserve her established long wavy silver-lavender hair, violet-purple eyes, and dark-violet star-shaped dangling earrings. Keep the formal, coat, and hoodie looks shown in the sheet as separate costume variations; do not blend them into the default look. This clothing decision does not replace existing biographical or story canon.
+Amaya's default everyday outfit is a cool lavender-purple knitted button-front cardigan with ribbed cuffs and hem, a plain black turtleneck top, a black pleated skirt, dark black tights, and understated black shoes. Preserve her established long wavy silver-lavender hair, violet eyes, and dark-violet star-shaped dangling earrings. Keep the formal, coat, and hoodie looks shown in the sheet as separate costume variations; do not blend them into the default look. This clothing decision does not replace existing biographical or story canon.
