@@ -1027,3 +1027,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Develop Chapters 058–059. Chapter 058 must establish Black Seraphim operational reach through traceable evidence without identifying an operative from an insignia alone. Chapter 059 must keep the ancient symbol's interpretations competing and unconfirmed.
 - [ ] Develop Chapter 060 and close Saga I; then complete the Saga I continuity/subplot audit and separate film adaptation package FILM-S01 before treating Saga II as the sole active creative work.
 - [ ] Keep artwork, lettering, visual QC and publisher approval as separate pending gates for Chapters 056–057.
+
+
+## 2026-12-24 — Chapters 058–059 closeout and final Saga I gate
+- [x] Chapter 058 — The Black Seraphim: 53 panels; faction marker and courier route established with custody and attribution limits.
+- [x] Chapter 059 — The Unwritten Symbol: 55 panels; competing symbol interpretations preserved as unconfirmed; original scan protected from reconstruction overwrite.
+- [x] Synchronize character state and evidence separation through Chapter 059.
+- [ ] Develop Chapter 060 — Invitation to the Academy (45–70 panels). Preserve Akira's conditional, supervised entry; do not promise Amaya's location or a NULL SIGHT explanation. Keep Kael's Ash Register concealed.
+- [ ] After Chapter 060, perform Saga I continuity, character, mystery and subplot closure audit; resolve or explicitly carry forward each thread.
+- [ ] Create separate Saga I film adaptation package FILM-S01 in 12_ADAPTATIONS only after the audit. Do not merge adaptation-only material into the 700-chapter canon.
+- [ ] Keep artwork, lettering, visual QC and publisher approval as separate pending gates for Chapters 058–059.
