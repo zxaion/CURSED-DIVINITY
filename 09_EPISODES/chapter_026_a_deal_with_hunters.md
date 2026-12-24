@@ -3,7 +3,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
 **Status:** DRAFT — English master, newly authored from the approved Chapter 026 outline  
-**Target:** 50 vertical WEBTOON panels  
+**Target:** 55 vertical WEBTOON panels  
 **Chronology:** Immediate continuation of Chapter 025's secure assessment; no calendar date or elapsed interval is assigned.  
 **Primary locations:** Eclipse Order secure assessment suite; adjacent interview room; restricted administrative observation area  
 **Characters:** Akira Kurogane; Soren Vale; unnamed assessment lead; two unnamed technical staff; one unnamed senior Eclipse official  
@@ -37,7 +37,7 @@ The final scene introduces an internal concern: a senior official wants Akira ke
 - Akira is guarded, observant, dry-humored, and emotionally focused on finding Amaya. His decision is a strategic compromise, not a personality reversal.
 
 ### Amaya and Moonveil Pendant
-- Amaya remains missing. Do not show her location, condition, captors, thoughts, or parallel actions.
+- Amaya remains missing and her location, condition, captor identities and route remain undisclosed. A brief non-identifying parallel scene shows her independently examining an incomplete record and refusing to certify it; the sheet is withdrawn, ending her access to that specific material.
 - Moonveil Pendant remains wrapped, passive, and concealed inside Akira's bag in the property compartment. It is not surrendered, opened, scanned, displayed, or used.
 - Akira refers to keeping a personal clue, but does not explain or display the pendant. The Order does not obtain custody or access.
 
@@ -297,7 +297,7 @@ Akira's injured side remains guarded in standing, sitting, and walking poses. Th
 - **Dialogue:** Akira: “Can you find her?”
 - **SFX:** —
 - **Image prompt:** Close-up Akira asking whether the Order can find Amaya, quiet urgency, premium anime manhwa.
-- **Visual execution:** No cutaway to Amaya. Preserve the emotional restraint.
+- **Visual execution:** A non-identifying Amaya cutaway appears only in Panels 49–53; it reveals no location, captor, condition or new information to Akira. Preserve the emotional restraint.
 
 ### PANEL 30
 - **Camera:** Medium close-up, Soren.
@@ -452,6 +452,46 @@ Akira's injured side remains guarded in standing, sitting, and walking poses. Th
 - **Visual execution:** Continue the same facility architecture. Do not show the Chapter 027 hidden entrance or underground concourse.
 
 ### PANEL 49
+- **Camera:** Overhead close-up on a single unmarked record sheet against a featureless pale surface.
+- **Visual:** Three incomplete curved marks are arranged in a sequence. Amaya's violet eyes and silver-lavender hair enter only as a soft edge of frame; no room, window, architecture, insignia or other person is visible.
+- **Dialogue:** Voice (off): “Can you verify this order?”
+- **SFX:** Paper edge shifts.
+- **Continuity:** A non-identifying parallel captivity beat. The sheet's origin, purpose and location remain unknown. No lunar power is used.
+- **Image prompt:** Restrained anime manhwa close-up of an unmarked sheet with three incomplete curved phase-like marks on a featureless pale surface, a small edge of a young woman's silver-lavender hair and violet eye in frame, no readable text, no room or location clues.
+
+### PANEL 50
+- **Camera:** Tight close-up on Amaya's eyes and the lower edge of the page.
+- **Visual:** Amaya studies the sequence, then draws a small bracket beside the middle mark without completing or altering the symbol.
+- **Dialogue:** Amaya: “The order is incomplete. I cannot verify what the marks refer to.”
+- **SFX:** Pencil touch.
+- **Continuity:** Her conclusion is a cautious reading of an incomplete record, not a supernatural perception or a confirmed explanation.
+- **Image prompt:** Tight anime manhwa close-up of Amaya Kurogane with silver-lavender hair and violet eyes examining a partially cropped diagram, restrained focus, pencil marking only a margin, featureless background.
+
+### PANEL 51
+- **Camera:** Medium detail shot of the paper and an anonymous hand entering frame.
+- **Visual:** An unidentified hand begins to withdraw the sheet. Amaya keeps her own hands still and does not reach after it.
+- **Dialogue:** Voice (off): “Then no confirmation?”
+- **SFX:** Paper slide.
+- **Continuity:** No face, uniform, jewelry, insignia, voice identity or physical restraint is shown.
+- **Image prompt:** Minimalist anime manhwa detail of an anonymous gloved hand lifting a plain record sheet from a featureless surface while a young woman's hands remain still, no identifiable setting or text.
+
+### PANEL 52
+- **Camera:** Insert close-up on the record's lower margin as it is turned away.
+- **Visual:** A short neutral notation is added: “VERIFICATION WITHHELD — REFERENCE REQUIRED.” The rest of the page remains blank or unreadable.
+- **Dialogue:** Amaya: “I won't certify a reading I cannot inspect.”
+- **SFX:** Pencil scratch.
+- **Continuity:** This is an administrative consequence of her refusal, not proof that the record concerns a specific person, location or plan.
+- **Image prompt:** Anime manhwa insert of a plain paper margin with a small neutral verification-withheld notation, anonymous pencil and indistinct hand, all other text unreadable, featureless pale background.
+
+### PANEL 53
+- **Camera:** Close-up on Amaya after the sheet has left frame.
+- **Visual:** Amaya remains composed, looking at the empty space where the page had been. The review has ended; she has lost access to the incomplete record but has not supplied false confirmation.
+- **Dialogue:** Amaya (thought): “A withheld answer is still mine to choose.”
+- **SFX:** Silence.
+- **Continuity:** Keep Amaya's location, captor identity, surroundings, current condition and route entirely undisclosed. Her decision and its immediate cost are the only new facts.
+- **Image prompt:** Quiet non-identifying anime manhwa close-up of Amaya Kurogane with violet eyes and silver-lavender hair, composed expression after a document is removed, empty featureless background, no magic or location clues.
+
+### PANEL 54
 - **Camera:** Medium close-up, unnamed senior official behind observation glass.
 - **Visual:** In a separate administrative observation area, an unnamed senior official reviews Akira's restricted file on a plain monitor. The screen shows only his silhouette photograph and the classification heading; no extra personal data is legible.
 - **Dialogue:** Senior Official: “Keep the boy close.”
@@ -459,7 +499,7 @@ Akira's injured side remains guarded in standing, sitting, and walking poses. Th
 - **Image prompt:** Anonymous senior Eclipse official in a quiet administrative observation area reviewing a restricted file, Akira's blurred silhouette and classification heading on monitor, restrained cinematic manhwa.
 - **Visual execution:** Do not give the official a distinctive face, name, rank insignia, or faction branch. This is the first glimpse of internal institutional caution, not a villain reveal.
 
-### PANEL 50
+### PANEL 55
 - **Camera:** Extreme close-up, monitor reflection over the official's eye.
 - **Visual:** The official closes the file but leaves the restricted warning visible for one beat.
 - **Dialogue:** Senior Official: “Do not let the Divine Watchers learn he has appeared.”
@@ -468,6 +508,8 @@ Akira's injured side remains guarded in standing, sitting, and walking poses. Th
 - **Visual execution:** Preserve the exact spoken line. Do not display the Divine Watchers' insignia, location, members, or explanation. End on secrecy and institutional tension only.
 
 ## 5. Chapter-end state
+
+- Amaya independently refuses to verify an incomplete record in a non-identifying scene. The sheet is withdrawn; she loses access to that material without disclosing her knowledge or location.
 
 - Akira has accepted a provisional, limited cooperation arrangement with the Eclipse Order.
 - The Order offers temporary protection, a documented request for an Amaya search, supervised access to selected incident records, and a future supervised training pathway subject to recovery and assessment.
