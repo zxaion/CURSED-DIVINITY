@@ -23,7 +23,7 @@ The 700 main chapters form one continuous canon sequence. They are not seven ind
 
 | Saga | Main chapter range | Count | Primary narrative function |
 |---|---:|---:|---|
-| I — The Awakening | 001–060 | 60 | Break Akira's ordinary life; establish Amaya's abduction, first hidden-world contact, and the rescue commitment. |
+| I — The Broken Moon | 001–060 | 60 | Break Akira's ordinary life; establish Amaya's abduction, first hidden-world contact, and the rescue commitment. |
 | II — Arcane Academy | 061–100 | 40 | Establish academy life, training, rivalries, institutional pressures, and SOLARIUS's first awakening. |
 | III — The Lost Kingdom | 101–200 | 100 | Explore ancient cultures and suppressed history, then follow the lunar legacy thread and TSUKUYOMI's first awakening. |
 | IV — Abyssal Descent | 201–300 | 100 | Force survival, identity, moral choices, and persistent costs; deepen the Astaroth/cursed-entity conflict. |
@@ -44,7 +44,7 @@ These ranges are the reconciled working master allocation, not a chapter-by-chap
 
 ## 4. Saga contracts
 
-### I — The Awakening (001–060)
+### I — The Broken Moon (001–060)
 **Dramatic question:** What can Akira do when the person he wants to protect is taken into a world he cannot yet understand?
 **Emotional movement:** ordinary sibling intimacy → rupture → fear and anger → a deliberate, costly commitment.
 **Requirements:** establish Akira and Amaya as people before the abduction; make Amaya's parallel thread active; reveal the hidden world through consequences; keep Akira inexperienced and vulnerable; end with a concrete path forward rather than a sudden mastery reveal.
