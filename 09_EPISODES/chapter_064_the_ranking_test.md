@@ -202,3 +202,6 @@ Elowen closes the assessment ledger. “The scores will be reviewed before any r
 - Reina and Lucien remain independent; neither becomes Akira's automatic mentor.
 - No NULL SIGHT, NULL TRACE, SOLARIUS, duel, or new ability.
 - Amaya's status and independent thread remain unchanged. No Veil appearance or inference.
+
+## Phase 20 re-audit — Chapter 064
+**Verdict: PASS WITH CONTROLS.** The 56 narrative panels are sequential (01–56) and within the 45–70 rule. Elowen Calder's assessment role is safety-led and distinct from Shirome Akio's planned student-strategist role. Akira completes only eligible written/observation components; physical stations remain NOT ASSESSED — CLEARANCE REQUIRED, not failed. The north-gate/west-gate packet mismatch is reported without assigning sabotage or a culprit. Hiroki demonstrates competence without an early rank reveal; Maren provides logistics/navigation only. Chapter 065 must resolve the scoring review while preserving the unassessed distinction. No power use, clearance, Veil appearance, or Amaya-location reveal. No story rewrite was warranted.
