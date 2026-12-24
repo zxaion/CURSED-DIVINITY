@@ -1102,3 +1102,26 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Ranking packet label discrepancy (north gate / west gate) isolated for fair scoring review; no culprit or sabotage inferred.
 - [ ] Next scripting batch: Chapters 065–066. Chapter 065 resolves Akira's reviewed initial standing (the planned low rank) while keeping unassessed stations distinct from failed stations; Chapter 066 introduces Professor Haruna Kisaragi and the six-discipline curriculum without forcing Akira into a false classification.
 - [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
+
+
+## 2026-12-25 — Saga I Chapters 001–050 repair pass
+- Integrated the duplicated panel-production blocks in Chapter 009 and Chapters 011–024 into one authoritative panel sequence per chapter; Chapters 012–013 had their residual second visual-execution pass removed after its details were folded into the matching panels.
+- Chapter 010 now has one authoritative 50-panel script with expanded panel-specific visual descriptions; its former standalone blueprint is retained under `09_EPISODES/ARCHIVE/` as a superseded source.
+- Completed Camera and Image prompt fields for Chapters 004–009 and 050; Chapter 001's obsolete blue sleeve patch reference was removed, and its current owner-approved Akira outfit is applied.
+- Corrected Amaya eye-color wording to violet across affected Chapter 001–050 scripts.
+- Replaced Chapter 037's repeated evidence lesson with a 48-panel common-room character chapter. Chapter 032 now includes a mundane, consequential safety-boundary discrepancy noticed by Akira; Chapter 033's existing station shutdown remains a separate practical consequence.
+- Added non-identifying Amaya agency beats in Chapters 026, 034 and 041; Chapter 043 remains the first explicit transfer-level HOLD. No Amaya location, captor identity or route is disclosed.
+- Compressed repetitive beats in Chapters 040, 044 and 046; Chapter 044 and 046 now use 45 panels each. Chapter 050 now has 48 panels and defers the mark → buried signal → corridor-distortion sequence to Chapter 052.
+- Replaced continuity instructions leaking into the visuals of Chapters 029–030 with direct panel descriptions. Repetitive evaluation/terminology dialogue was varied in Chapters 034–035 and 042; Seraphine's repeated role statement was shortened in Chapter 048.
+- Project-wide main-chapter panel rule remains 45–70 inclusive. All visual generation, lettering, visual QC and publisher approval remain separate production gates.
+
+
+## Saga I repair — completed changes and final verification
+- [x] Apply publisher repair instructions to Chapters 001–050 where specified.
+- [x] Standardize the main-chapter panel rule to 45–70 narrative panels inclusive in the roadmap and continuation guide.
+- [x] Preserve the 700-chapter structure and keep film/side-story material separate.
+- [ ] Finish the final structural audit for every Chapter 001–050 file: one panel block per number, sequential numbering, no leftover duplicate visual pass, required Camera/Image prompt fields where specified.
+- [ ] Verify no non-violet Amaya eye-color terms remain in Chapters 001–050.
+- [ ] Verify no repeated return-point discovery or signal-sequence inference remains in Chapter 050; confirm Chapter 052 owns the sequence discovery.
+- [ ] Verify chapter-state references, roadmap panel counts and index entries after the final audit.
+- [ ] Artwork, lettering, visual QC and publisher approval remain separate pending gates.
