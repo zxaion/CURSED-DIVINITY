@@ -1,0 +1,198 @@
+# CHAPTER 062 — THE NEW STUDENT
+
+**Saga:** II — Arcane Academy  
+**Block:** The First Sun  
+**Script status:** English-master production script — development draft  
+**Narrative panel count:** 54  
+**Continuity source:** Chapter 061; Saga II roadmap; Batch 02 character register; Phase 18 Saga I handoff.
+
+## Chapter intent
+Introduce Akira to the student body through varied reactions rather than a lecture. Darius Kade becomes the first clear student foil: competitive, status-conscious, and skeptical of an unranked provisional entrant, but not secretly malicious. Akira's response should reveal restraint and self-awareness, not sudden confidence.
+
+## Canon and continuity locks
+- Akira remains provisional, orientation-access only, and unclassified. The ranking test is Chapter 064; do not assign him a rank here.
+- Darius Kade debuts in Chapter 062. He is an 18-year-old academy student and competitive foil, not the infiltrator and not secretly evil.
+- Tamsin Wren's planned debut is Chapter 063; do not introduce or name her here.
+- Maelis Rook debuts in Chapter 064; Ilyra Fen in Chapter 066; Dr. Nessa Quill in later medical chapters. Do not move their debuts forward.
+- Lucien and Reina remain established characters. Their existing status and relationship to Akira are not reset.
+- No roommate assignment; that belongs to Chapter 063.
+- No ranking test, duel, formal sparring, or combat training. Akira remains physically inexperienced.
+- No NULL SIGHT repeat or SOLARIUS awakening.
+- No new medical diagnosis or clearance.
+- Veil is absent.
+
+## Panel-by-panel production script
+
+### Panel 01
+Morning light crosses the provisional residence corridor. Akira stands beside the door with his campus guide and a small bag.
+
+### Panel 02
+A notice on the wall lists the day's orientation stations: campus services, library rules, student conduct, and department introductions.
+
+### Panel 03
+Akira checks the guide. His training access is still marked supervised only.
+
+### Panel 04
+He folds the page and heads toward the central courtyard.
+
+### Panel 05
+The courtyard is busier than the previous day. Students move between classes in uniforms and training clothes that reflect different disciplines.
+
+### Panel 06
+A pair of students debate whether the morning's theory lecture will include a practical demonstration.
+
+### Panel 07
+Another student carries a compact equipment case and carefully avoids a group crossing the path.
+
+### Panel 08
+Akira watches the movement around him, noting how students make room for one another without being told.
+
+### Panel 09
+He checks the campus map and follows the route toward the student services hall.
+
+### Panel 10
+A temporary orientation desk has been set up near the entrance. Several students wait to collect their schedule cards.
+
+### Panel 11
+The clerk checks Akira's provisional badge.
+
+### Panel 12
+“Your schedule is limited to general orientation until the assessment review,” the clerk says.
+
+### Panel 13
+Akira accepts the card. It lists no discipline classes or ranking session.
+
+### Panel 14
+A student behind him reads the badge and raises an eyebrow.
+
+### Panel 15
+“Provisional intake?” the student asks. “Did the Order send you?”
+
+### Panel 16
+Akira answers: “They recommended an assessment. The Academy decides the rest.”
+
+### Panel 17
+The student shrugs. “At least you know the rules.”
+
+### Panel 18
+In the adjoining hall, students gather around a large board displaying academy notices, event schedules, and the current ranking framework.
+
+### Panel 19
+Akira reads the board from a respectful distance. The ranking test date is listed for the next stage of orientation.
+
+### Panel 20
+A broad-shouldered student in a forest-green training jacket steps beside the board. A brass ranking tag sits on his right collar.
+
+### Panel 21
+He glances at Akira's blank badge. “You're the new provisional entrant.”
+
+### Panel 22
+Akira turns. “That's what the card says.”
+
+### Panel 23
+The student introduces himself as Darius Kade.
+
+### Panel 24
+Akira gives his name in return.
+
+### Panel 25
+Darius asks which discipline Akira intends to enter.
+
+### Panel 26
+“I don't have one,” Akira says. “My classification is still under review.”
+
+### Panel 27
+Darius looks at the blank field. “Then you're here without a path and without a rank.”
+
+### Panel 28
+“I'm here for assessment,” Akira replies. “The rest isn't decided.”
+
+### Panel 29
+Darius studies him for a moment. “People usually arrive knowing what they want to prove.”
+
+### Panel 30
+Akira answers: “I know what I need to learn. That's different.”
+
+### Panel 31
+Darius gives a short, skeptical laugh. “We'll see what the board says.”
+
+### Panel 32
+Akira looks at the ranking display. “The test hasn't happened yet.”
+
+### Panel 33
+A nearby student notices the exchange and turns away, not wanting to get involved.
+
+### Panel 34
+Darius taps the brass tag on his collar. “Some of us have already spent years earning a place here.”
+
+### Panel 35
+Akira does not dismiss that effort. “Then you have more to lose if you stop improving.”
+
+### Panel 36
+Darius's expression shifts, caught between irritation and interest.
+
+### Panel 37
+Before he can answer, a bell sounds from the adjoining hall.
+
+### Panel 38
+A staff member announces that the orientation group should move to the student services briefing.
+
+### Panel 39
+Darius steps away from the board. “Don't mistake a recommendation for a result.”
+
+### Panel 40
+Akira replies: “I won't.”
+
+### Panel 41
+The students begin moving toward the briefing room. Akira lets the crowd pass before joining the line.
+
+### Panel 42
+He notices that Darius walks with a group who already know one another. Their conversation turns to training schedules and the upcoming ranking test.
+
+### Panel 43
+At the briefing, the clerk explains that academy rankings are based on scheduled assessments, not informal challenges or reputation alone.
+
+### Panel 44
+Akira listens and writes down the date. He does not ask for an exception or a shortcut.
+
+### Panel 45
+The briefing also explains that provisional entrants may observe selected general sessions but cannot enter restricted practical classes without approval.
+
+### Panel 46
+A student asks whether that rule can be waived for a referral from the Eclipse Order.
+
+### Panel 47
+The clerk answers: “A referral can request review. It cannot replace the review.”
+
+### Panel 48
+Akira looks down at his badge again. The blank discipline field is still visible.
+
+### Panel 49
+After the briefing, he sees Lucien speaking with students near a calibration display. Lucien's attention is on the equipment, not the newcomer.
+
+### Panel 50
+Reina passes the hall with a group from the training wing. She notices Akira waiting for the corridor to clear and gives him a small nod.
+
+### Panel 51
+Akira returns to the courtyard and opens his notebook. He writes three headings: **WHAT I KNOW / WHAT I NEED TO LEARN / WHAT I MUST NOT ASSUME**.
+
+### Panel 52
+Under the first heading, he writes: “I have no rank yet.”
+
+### Panel 53
+Under the second: “Find out how the assessment works.”
+
+### Panel 54
+He pauses at the third heading, then writes: “A blank field is not proof of failure.” **END CHAPTER 062.**
+
+## End-state and QA
+- Akira begins student orientation but remains provisional, unclassified, and without a rank.
+- The formal ranking test remains Chapter 064; no score or rank is assigned in this chapter.
+- Darius Kade is introduced as a competitive foil with a merit/status worldview, not as a villain or infiltrator.
+- Darius and Akira have a brief ideological friction, not a duel or physical confrontation.
+- Tamsin Wren, Maelis Rook, Ilyra Fen, and Dr. Nessa Quill do not debut early.
+- No roommate assignment; Chapter 063 retains that beat.
+- Lucien and Reina remain present but do not become instant mentors.
+- Akira shows restraint and evidence discipline; he does not claim a path or special ability.
+- No training, NULL SIGHT repeat, SOLARIUS, injury clearance, or medical diagnosis.
+- No Veil appearance or inference.
