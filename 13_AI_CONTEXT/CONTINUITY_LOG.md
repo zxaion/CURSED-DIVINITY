@@ -1357,3 +1357,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 ## Phase 17 production authority
 - Main episode scripts govern story canon; embedded visual execution passes and separate production blueprints are subordinate visual-production supplements. Conflicts are resolved in favor of the main script. See `09_EPISODES/README_PRODUCTION_AUTHORITY.md`.
 - Akira's current daily outfit is governed by the creator-approved global directive in `04_CHARACTERS/akira_daily_outfit.md`; this audit did not introduce a new outfit variant or alter the approved directive.
+
+
+## 2026-12-24 — Chapters 052–053 developed
+- Created 09_EPISODES/chapter_052_broken_formation.md (54 narrative panels). It continues the active corridor distortion, preserves Akira's observer-only role, Reina's consequence, Lucien's lost barrier anchor, and the leader's authority. The team uses a fixed physical wall reference to recover a defensible formation. Seraphine narrows the signal to a fixed region beneath a street-side conduit without identifying the object or mechanism.
+- Created 09_EPISODES/chapter_053_null_sight.md (56 narrative panels). NULL SIGHT first manifests as one brief perception of a trigger mark → likely buried anchor → Cursed Spirit return path/corridor distortion. It provides information only; Akira cannot cancel the curse or repeat the perception. Sensory overload and severe headache follow.
+- The Cursed Spirit and corridor distortion remain active after Chapter 053. Chapter 054 must turn the single observation and independent readings into a leader-authorized, bounded team plan without reusing NULL SIGHT.
+- The 45–70 narrative-panel standard is applied: Chapter 052 has 54 panels; Chapter 053 has 56.
+- Evidence register extended through Chapter 053. E-12 remains separate from E-01–E-11 and is not linked to Veil or the Chapter 047 lab specimen.
+- Veil remains absent from Chapters 052–053.
