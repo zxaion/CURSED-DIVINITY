@@ -12,7 +12,7 @@
 
 Test Lucien's perfectionism through a low-risk calibration whose core formula is sound but whose physical reference marker has shifted. Akira notices one visible discrepancy, but does not mistake that observation for complete understanding. Lucien initially privileges his internal readings, then accepts the distinction between formula accuracy and setup integrity.
 
-In parallel, Amaya independently prevents an inaccurate transfer confirmation by identifying a duplicated seal reference. Her refusal creates a verifiable administrative hold and costs her temporary review access; it does not reveal her location, the packet's destination or contents, a captor identity, or the recipient of her earlier encrypted message. This is the first verifiable, non-location-specific consequence of an independent Amaya decision after her abduction.
+In parallel, Amaya independently prevents an inaccurate transfer confirmation by identifying a duplicated seal reference. Her refusal creates a verifiable administrative hold and costs her temporary review access; it does not reveal her location, the packet's destination or contents, a captor identity, or the recipient of her earlier encrypted message. This is the first explicit transfer-level HOLD produced by Amaya's independent verification decision. Chapter 041's earlier review delay remains a smaller precondition, not a transfer outcome.
 
 ## Canon and continuity locks
 
