@@ -123,7 +123,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 - **Visual:** Amaya pulls Akira away from the entry line. Akira braces his injured side.
 - **Dialogue:** Amaya: “Back route. Now.”
 - **SFX:** Footsteps outside
-- **Image prompt:** Amaya pulling Akira away from damaged doorway, Akira guarding injured side, urgent sibling movement, accurate anatomy, painterly manhwa.
+- **Image prompt:** Amaya pulling Akira away from damaged doorway, Akira restrained posture, urgent sibling movement, accurate anatomy, painterly manhwa.
 - **Visual execution detail:**
   Medium two-shot with clear escape direction toward the back route. Amaya pulls Akira away from the entry line; Akira protects his injured side and does not move with full speed. Their limbs and hand contact must be anatomically clear.
 
@@ -195,7 +195,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 - **Visual:** Akira winces as the push strains his injured side. He stays upright but loses momentum.
 - **Dialogue:** —
 - **SFX:** Sharp breath
-- **Image prompt:** Akira wincing after exertion, one hand guarding injured side, layered black hair, realistic restrained body mechanics, anime manhwa.
+- **Image prompt:** Akira wincing after exertion, one hand restrained posture, layered black hair, realistic restrained body mechanics, anime manhwa.
 - **Visual execution detail:**
   Close-up of Akira's face and guarded side as exertion causes a wince. His knees and torso show reduced momentum; he remains upright. Do not add blood, a new wound, or any recovery/power cue.
 
@@ -312,7 +312,7 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 - **Visual:** Akira sees the gap and moves toward Amaya, but his injury slows him.
 - **Dialogue:** Akira: “I'm coming through.”
 - **SFX:** Uneven footsteps
-- **Image prompt:** Akira moving toward narrow opening in barrier, guarded injured side, determined expression, no supernatural effects, manhwa.
+- **Image prompt:** Akira moving toward narrow opening in barrier, restrained posture, determined expression, no supernatural effects, manhwa.
 - **Visual execution detail:**
   Medium shot of Akira moving toward the gap. His determination is clear, but his old injury slows him and shortens his stride. He does not gain speed or strength from the seal.
 
