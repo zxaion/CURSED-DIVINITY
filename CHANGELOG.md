@@ -1301,5 +1301,5 @@
 ## 2026-12-24 — FILM-S01 mixed-origin names and publisher pacing map
 - Revised the seven film-only names to a mixed-origin set: Mateo Alvarez, Yui Navarro, Daniel Mercer, Aiko Laurent, Hugo Okabe, Rafael Costa, and Kenji Adler; roles and visual identities were retained.
 - Updated the character/environment design prompt file, FILM-S01 README, adaptation naming policy, Master Index, and AI handoff documents.
-- Applied the supplied two-page *Peta Pacing Adaptasi Manga ke Anime Movie* reference to the 260-page manga plan: Act I 1–65; Act II-A 66–140; Act II-B 141–205; Act III 206–260; approximately 100 minutes (90–110 range, about 2.6 pages/minute average).
-- Adjusted midpoint to pages 130–140, All Is Lost by page 205, and preserved a concise 5–10-minute denouement. The webtoon format remains undecided.
+- Applied the supplied two-page *Peta Pacing Adaptasi Manga ke Anime Movie* reference to the 260-page manga plan: Act I 1–65; Act II-A 66–150; Act II-B 151–205; Act III 206–260; approximately 100 minutes (90–110 range, about 2.6 pages/minute average).
+- Adjusted midpoint to pages 130–145, All Is Lost by page 205, and preserved a concise 5–10-minute denouement. The webtoon format remains undecided.
