@@ -40,9 +40,9 @@ These five people are the current office-holders at the time of the Ash Register
 - **Role:** Conducts formal hearings into contract breaches, protected-identity violations, and disputes between cells.
 - **Temperament:** Direct, principled, and skeptical of convenient institutional explanations.
 - **Strength:** Witness interviewing, evidence comparison, and distinguishing a deliberate breach from a coerced or misled action.
-- **Limit:** Claims hearings can establish responsibility only from available evidence; Maelin cannot compel testimony from every affiliate or expose protected identities without cause.
+- **Limit:** Claims hearings can establish responsibility only from available evidence; Ayaka cannot compel testimony from every affiliate or expose protected identities without cause.
 - **Position on the Ash Register:** She accepted Kael's report as sufficient to open an inquiry and opposed treating him as a thief without a hearing. She considers the inquiry's containment decision incomplete, not a final exoneration of the Guild.
-- **Conflict:** She is willing to challenge Masato and Neris, but will not release the Register's identity key merely to prove the Guild is taking action.
+- **Conflict:** She is willing to challenge Masato and Megumi, but will not release the Register's identity key merely to prove the Guild is taking action.
 
 ### 1.5 Emmerich Vaust — External Relations Seat and current Convener
 - **Affiliation:** The Ledger.
@@ -53,7 +53,7 @@ These five people are the current office-holders at the time of the Ash Register
 - **Position on the Ash Register:** Supports quiet containment while the compromised channel is identified. He fears that an uncontrolled disclosure would trigger reprisals against protected contacts.
 - **Conflict:** He is blamed by Open Hand members for allowing the inquiry to stall, although the Table's decision was collective and contested.
 
-**Governance note:** The current working majority on the Ash Register containment agenda is Masato, Emmerich, and Neris. Neris remains Black Ledger-aligned, but she has supported the Ledger's procedural-containment position on this issue; this is a tactical alignment, not a transfer of affiliation or a permanent voting pact. Maelin is aligned with Open Hand, while Noriko often votes independently. The Table's majority is issue-dependent; no permanent bloc allocation is created by this roster.
+**Governance note:** The current working majority on the Ash Register containment agenda is Masato, Emmerich, and Megumi. Megumi remains Black Ledger-aligned, but she has supported the Ledger's procedural-containment position on this issue; this is a tactical alignment, not a transfer of affiliation or a permanent voting pact. Ayaka is aligned with Open Hand, while Noriko often votes independently. The Table's majority is issue-dependent; no permanent bloc allocation is created by this roster.
 
 ## 2. The three bloc voices
 
@@ -63,10 +63,10 @@ The bloc voices coordinate their respective networks but do not command every me
 Masato is both Contracts seat-holder and the Ledger's most visible policy voice. He believes the Guild survives by keeping promises measurable and avoiding spectacular retaliation. He is not indifferent to victims, but he believes a failed Guild can no longer protect anyone. His central flaw is treating institutional continuity as a prerequisite for justice even when delay causes further harm.
 
 ### 2.2 Ayaka Narita — The Open Hand
-Maelin is both Claims seat-holder and the Open Hand's principal organizer among senior members. She argues that the First Ledger Rule is the Guild's moral foundation, not merely a reputation policy. She supports independent cells that protect vulnerable clients, but refuses to turn the Open Hand into a private army. Her central flaw is that she can underestimate the cost of confronting a compromised network before its reach is mapped.
+Ayaka is both Claims seat-holder and the Open Hand's principal organizer among senior members. She argues that the First Ledger Rule is the Guild's moral foundation, not merely a reputation policy. She supports independent cells that protect vulnerable clients, but refuses to turn the Open Hand into a private army. Her central flaw is that she can underestimate the cost of confronting a compromised network before its reach is mapped.
 
 ### 2.3 Megumi Kondo — The Black Ledger
-Neris is the Black Ledger's most influential institutional representative, though not its sole leader. She believes information has value because it changes outcomes; she regards secrecy as a form of power and sees public moral declarations as dangerous liabilities. She has not been established as the person who ordered the Astaroth-linked sales. Her central conflict is whether preserving the Archive is still defensible when selected custodial channels have been corrupted.
+Megumi is the Black Ledger's most influential institutional representative, though not its sole leader. She believes information has value because it changes outcomes; she regards secrecy as a form of power and sees public moral declarations as dangerous liabilities. She has not been established as the person who ordered the Astaroth-linked sales. Her central conflict is whether preserving the Archive is still defensible when selected custodial channels have been corrupted.
 
 ## 3. Armand Solberg — compromised broker
 
@@ -99,14 +99,14 @@ Both assisted Kael during the extraction in Operation Glass Reliquary and stayed
 
 ## 5. Relationship and conflict map
 
-- **Masato ↔ Maelin:** Institutional stability versus the First Ledger Rule's immediate moral obligations. They can cooperate on evidence while disagreeing on disclosure and timing.
+- **Masato ↔ Ayaka:** Institutional stability versus the First Ledger Rule's immediate moral obligations. They can cooperate on evidence while disagreeing on disclosure and timing.
 - **Masato ↔ Emmerich:** Shared preference for controlled diplomacy, but Emmerich is more sensitive to external political consequences.
-- **Neris ↔ Masato:** Transactional cooperation. Masato wants verifiable records; Neris controls access to fragments he needs.
-- **Neris ↔ Maelin:** Persistent distrust over Archive access and the limits of confidentiality.
+- **Megumi ↔ Masato:** Transactional cooperation. Masato wants verifiable records; Megumi controls access to fragments he needs.
+- **Megumi ↔ Ayaka:** Persistent distrust over Archive access and the limits of confidentiality.
 - **Noriko ↔ Yuzuki/Roland:** Noriko maintains the route network used by Open Hand cells and refuses to classify the pair as lost without evidence.
-- **Armand ↔ Neris:** Armand exploited archive-adjacent channels; Neris's exact knowledge of his conduct remains incomplete and contested.
+- **Armand ↔ Megumi:** Armand exploited archive-adjacent channels; Megumi's exact knowledge of his conduct remains incomplete and contested.
 - **Armand ↔ Kael:** Armand's broker chain tried to obtain the identity key and helped place Kael in the path of Astaroth's retrieval network.
-- **Maelin ↔ Kael:** Maelin recognizes that Kael reported the breach and resigned voluntarily; she does not promise that the Guild can clear his name quickly.
+- **Ayaka ↔ Kael:** Ayaka recognizes that Kael reported the breach and resigned voluntarily; she does not promise that the Guild can clear his name quickly.
 - **Emmerich ↔ Kael:** Emmerich regards Kael as a source and a risk to the Guild's containment strategy, not as an officially declared enemy.
 
 ## 6. Canon boundaries
@@ -114,7 +114,7 @@ Both assisted Kael during the extraction in Operation Glass Reliquary and stayed
 1. These are the current named office-holders and principal bloc voices at the time of the Ash Register inquiry; future elections may change them.
 2. The Guild remains decentralized. None of these characters can command every cell or affiliate.
 3. No character here is assigned a new Eidolon path, Divine Origin, or universal supernatural technique. Their listed specialties are learned operational skills unless another authoritative profile later establishes otherwise.
-4. Neris is Black Ledger-aligned, but her knowledge or participation in each compromised contract must be established by evidence in-story.
+4. Megumi is Black Ledger-aligned, but her knowledge or participation in each compromised contract must be established by evidence in-story.
 5. Armand's current whereabouts and the complete list of compromised brokers remain unresolved.
 6. Yuzuki Shinohara and Roland Grimsby remain missing, not confirmed dead. No rescue, death, betrayal, or return is pre-decided.
 7. The Ash Register remains fragmented; no individual in this dossier holds the complete record.
