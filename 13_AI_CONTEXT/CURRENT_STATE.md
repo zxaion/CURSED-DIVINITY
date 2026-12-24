@@ -1470,3 +1470,13 @@ Last updated: 2026-12-25
 - [x] Confirmed no Batch 09 cameo is needed in Chapters 001–010; the original Akira–Amaya opening remains focused.
 - [x] Clarified that the “Veil Accord” mention in Chapter 007 is a lore term, not a Veil appearance.
 - [ ] Continue individual audit and evidence-based revision with Chapters 011–020, then proceed in order through Chapter 700.
+
+
+## Phase 20 — Chapter re-audit progress 001–030 (2026-12-25)
+- [x] Chapters 001–010: all PASS; 50 sequential panels each; no story rewrite required.
+- [x] Chapters 011–020: all PASS; 50 sequential panels each. Chapter 016 received a mechanical punctuation cleanup in panel camera/framing labels; story/dialogue unchanged.
+- [x] Chapters 021–030: all PASS; panel counts are 50 except Chapter 026 at 55; all sequential and within the 45–70 rule.
+- [x] Verified injury continuity from Chapter 011 through Chapter 030, including the distinct initial soreness in Chapter 010 and parking-structure injury in Chapter 011, subsequent restrictions and Chapter 024 aggravation.
+- [x] Verified no premature NULL SIGHT/NULL TRACE activation; references in this range are exclusions or limitations, not new ability use.
+- [x] Verified no Batch 09 cameo is needed in Chapters 001–030.
+- [ ] Continue sequentially with Chapters 031–040.
