@@ -2,6 +2,8 @@
 
 **Authority:** This is the deduplicated directory of named characters for the 700-chapter main series. The seven batch registers are authoritative for individual character details, debut windows, visual locks, and prompts. Faction dossiers are authoritative for faction offices and membership.
 
+**Current naming authority:** All 79 approved character-sheet identities use the current names shown here and in their authoritative batch/faction source. See [Main-Series Character Name Revision Register](NAME_REVISION_REGISTER.md) for the controlled former-name cross-reference. Former names are not active aliases.
+
 ## Main-series roster — 63 characters (62 batch-registered identities + Veil, the tritagonist)
 
 ### Batch 01 — Foundation cast (14)
