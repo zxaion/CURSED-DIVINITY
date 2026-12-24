@@ -125,3 +125,13 @@
 - Chapter 051: Akira's unauthorized formation call displaces Reina and contributes to Lucien losing one barrier anchor; the leader orders fallback. The exact cause of the anchor loss remains unresolved. The corridor distortion is active at the chapter end. These are live Chapter 052 entry conditions.
 - The Chapter 038 orientation window expired and is closed. It is not a standing appointment or an outstanding rescheduling task.
 - Evidence objects remain separate under `13_AI_CONTEXT/SAGA_I_EVIDENCE_SEPARATION_REGISTER_005-051.md`.
+
+
+## Chapter 052–053 state update — 2026-12-24
+- **Akira Kurogane:** In Chapter 052 remains behind the observer line under Soren's escort, recording the sequence of floor-mark flash, signal rise, and corridor shift. In Chapter 053 experiences the first bounded NULL SIGHT manifestation: one brief relation of trigger mark → likely buried anchor → Cursed Spirit return path/corridor distortion. He cannot repeat it when asked. Sensory overload and severe headache follow; no diagnosis, recovery interval, field clearance, Eidolon path, or combat ability is established. The Chapter 011/024 shoulder injury remains separate and unresolved.
+- **Reina Ashford:** Holds the near threshold during the distortion, refuses to pursue an uncertain opening, and returns to the defensible formation. Her Chapter 051 displacement and reduced confidence in Akira's tactical interpretation remain consequential.
+- **Lucien Valcrest:** The first barrier anchor remains lost. He maintains only a limited remaining edge and later releases it in a controlled manner; no restoration or full barrier capacity is implied.
+- **Seraphine Noctis:** Narrows the strongest field signal to a fixed region beneath a street-side conduit. Her instrument supports timing and approximate location, not the buried object's identity, origin, or mechanism. She verifies only the portions of Akira's NULL SIGHT report supported by independent readings.
+- **Soren Vale:** Maintains direct escort and keeps Akira within the observer boundary; no scope expansion.
+- **Unnamed team leader:** Retains all command and tactical authority. Akira's report is treated as one observation, not an instruction or repeatable field tool.
+- **Field threat / evidence:** The Cursed Spirit and localized corridor distortion remain active at the end of Chapter 053. E-12 now includes the single NULL SIGHT observation in this local encounter; it remains separate from E-01–E-11 and does not identify the spirit or anchor.
