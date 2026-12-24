@@ -1226,3 +1226,9 @@
 - Added `04_CHARACTERS/veil_mystery_payoff_blueprint.md` with three sparse pre-finale slots (Chapters 300, 420, 560) and the final one-punch payoff architecture.
 - Corrected the duplicate mystery ledger ID: Veil is M-28; M-13 remains the Chapter 043 Amaya evidence.
 - Clarified the 63-character count: 62 Batch 01–07 identities plus Veil; Batch 08 is supplementary design approval for existing identities.
+
+## 2026-12-24 — Phase 17 comprehensive re-audit of Chapters 001–051
+- Added `13_AI_CONTEXT/PHASE_17_CHAPTER_001-051_REAUDIT.md` after re-reading all 51 episode scripts and cross-checking the Saga I outlines and continuity/mystery controls.
+- Recorded a PASS WITH REQUIRED TARGETED REVISIONS verdict; no wholesale rewrite was recommended.
+- Logged required fixes for Chapter 051's consequence summary, Akira's injury chronology, the Chapter 014–019 diner/barrier transition, watcher and residue evidence boundaries, Chapter 023 vs Chapter 053 NULL SIGHT separation, procedural pacing in Chapters 031–047, Saga/Block naming, and the Chapter 038 orientation slot.
+- No episode script was rewritten; targeted revision work is the gate before Chapter 052.
