@@ -1778,3 +1778,10 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–027 now contain 1,355/1,355 narrative panels with written 16-field visual locks (Chapter 026 contains 55 panels).
 - **Not complete:** Per-panel reference attachment in generation sessions, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
 - **Next pair:** Chapters 028–029.
+
+
+## Visual production status — 2026-12-25
+- Chapter 001 — An Ordinary Day: all 50 narrative panels have generated visual coverage and have been approved by the publisher in chat, including final approval of Panels 48–50.
+- Status: generated artwork and owner visual QC approved in conversation. Complete source-image archive has not yet been committed to the repository; lettering/layout remains separate.
+- Active visual production chapter: Chapter 002 — The Lazy Genius, starting Panels 01–04.
+- Current page rule from publisher: 3–5 panels per generated page, 9:16 canvas, full color with clear anime lineart, no dialogue balloons or dialogue text, embed SFX when needed, and visibly number each panel in sequence.
