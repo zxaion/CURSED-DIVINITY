@@ -1742,3 +1742,15 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–021 now contain 1,050/1,050 narrative panels with written 16-field visual locks.
 - **Not complete:** Per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
 - **Next pair:** Chapters 022–023.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 022–023 complete
+- [x] Chapter 022 — The Unknown Symbol: retained 50 narrative panels and added 50 matching sequential 16-field visual locks.
+- [x] Chapter 023 — The First Hunter: retained 50 narrative panels and added 50 matching sequential 16-field visual locks.
+- [x] Verified 50 source panels and 50 locks per chapter, sequential IDs 01–50, exactly 16 numbered fields per lock, and exact dialogue/SFX alignment for all 100 panels; zero mismatches.
+- [x] Chapter 022 preserves the incomplete insignia lead, ordinary public-record/map research, passive pendant custody, unidentified creature and figures, unexplained overheard phrases, sealed door, and unidentified final grabber.
+- [x] Chapter 023 preserves Akira's injury/Stage 0, the controlled non-portal perception test, limited Soren/Eclipse Order introduction, unresolved Amaya search, and the distant cursed-entity alert.
+- [x] No character identities, creature species, faction motives, powers, or missing asset filenames were invented. Unverified references remain text-lock only.
+- **Total:** Chapters 001–023 now contain 1,150/1,150 narrative panels with written 16-field visual locks.
+- **Not complete:** Per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
+- **Next pair:** Chapters 024–025.
