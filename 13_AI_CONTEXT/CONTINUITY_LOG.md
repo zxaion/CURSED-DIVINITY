@@ -1698,3 +1698,20 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira is pinned by jacket fabric, not throat. Escape comes from ordinary alarm activation, loosened grip, sprinklers, and incidental reflections/pedestrian movement. This is not a repeatable tactic or confirmed weakness; entity does not pursue.
 - Sprinkler evacuation remains orderly, without stampede, injury, or lasting harm. Akira remains Stage 0; no power, transformation, pendant activation, or confirmed residue connection.
 - “You are not the one they came for” and “The moon-blood is still there” remain entity claims, not objective exposition. Final voice is off-panel and not visually located at the apartment.
+
+
+## Visual production continuity locks — Chapters 010–011
+### Chapter 010 — Don't Touch My Sister
+- Apartment interior geography is distinct from the shared building frontage/lobby. Panels 02–10 use the Kurogane residence living-room/kitchen/entry as one domestic setting; do not move the grocery counter into a public lobby.
+- The Red-Eyed Stranger remains unnamed and unidentified. The approved sheet is a visual reference only; no species, faction, rank, or motive is revealed.
+- Akira's lightweight metal sign stand is an improvised temporary barrier, not a weapon technique. It is displaced in Panel 25 and stays on the pavement; Akira uses an empty forearm guard afterward.
+- Amaya's silver expression is one involuntary pulse in Panel 33. It does not strike, injure, bind, identify, or defeat the entity. Panel 38 is not a second pulse; Panel 39 does not repeat the Panel 34 recoil.
+- Entity's withdrawal is a single beat. Panels 44–46 are back inside the residence; no second visible departure or entity presence inside the home.
+- The pulse glow fades. The final faint crescent afterimage is temporary; no permanent Lunar Scar, deliberate Stage I technique, full awakening, healing, or pendant activation.
+### Chapter 011 — The First Wound
+- Akira's shoulder soreness/bruising carried from Chapter 010 is separate from the new parking-structure injury. The hand cut occurs during the Panel 38 handrail scramble; at Panel 41 he uses his uninjured hand against his side.
+- Amaya's compress and care are ordinary first aid only. No supernatural healing or Lunar Echo recurrence.
+- Parking structure geography is one continuous open-sided concrete structure with vehicle lane, pedestrian edge, parked car, pillars, handrail, pedestrian ramp, and brighter public exit. The attacker remains unidentifiable and unlinked to the Chapter 009 stranger.
+- The blood-contact event at Panels 48–49 is silent and localized. The dark trace disappears at the contact point without glow, outward energy, symbol, vapor, or explanation. Akira remains Stage 0.
+- A dark trace is present by Chapter 011 Panel 48 at the apartment entrance streetlight base, but its origin is not established. It is not confirmed to be the Chapter 005 trace (which had already disappeared) or a residue from the Chapter 010 entity. Keep the question open; do not retrofit a connection without later canon support.
+- All 100 visual locks preserve exact dialogue/SFX and non-graphic presentation. Artwork and publisher approval remain separate gates.
