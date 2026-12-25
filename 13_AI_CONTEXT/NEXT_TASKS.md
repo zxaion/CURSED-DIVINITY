@@ -1363,3 +1363,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Chapter 013's angle-dependent incomplete pendant pattern and all no-activation/no-reveal restrictions.
 - [ ] Complete final per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher sign-off as separate gates.
 - [ ] Next: Chapters 014 and 015, complete both before reporting.
+
+
+## Visual rebuild progress — pair 014–015 (2026-12-25)
+- [x] Chapter 014 — The Night Visitors: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Chapter 015 — The Man in Black: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Verified sequential panel and lock IDs 01–50, all 16 required fields per lock, and exact dialogue/SFX alignment across both chapters.
+- [x] Preserved Akira's injury and Stage 0 restrictions, Amaya's cumulative seal fatigue, unidentified intruders, barrier uncertainty, Envoy anonymity and the unexplained “Lunar Heir” title.
+- [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher sign-off as separate gates.
+- [ ] Next: Chapters 016 and 017, complete both before reporting.
