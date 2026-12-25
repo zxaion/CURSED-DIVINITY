@@ -1557,3 +1557,11 @@
 - Updated both chapter-level Amaya outfit authorities to the latest owner-approved canonical lavender-cardigan look. Clarified Akira's entrance footwear removal in Chapter 002 Panel 38.
 - Chapters 001–003 now total 150 specification-locked panels. Actual artwork generation, lettering proofread, asset mapping, visual QC and publisher approval remain pending.
 - Next batch: Chapters 004–005.
+
+## 2026-12-25 — Chapter 004–005 visual execution rebuild completed
+- Added 50 detailed 16-field visual execution locks to Chapter 004 — The Unusual Visitor, covering apartment evidence, anonymous visitor staging, the chain-secured doorway, unmarked card and Amaya's guarded return.
+- Added 50 detailed 16-field visual execution locks to Chapter 005 — A Strange Incident, covering crossing geography, subtle distortion, non-graphic commuter rescue, inconclusive phone recording and the charcoal trace continuity.
+- Verified both chapters retain 50 sequential narrative panels and have 50 sequential visual locks each; every lock contains all 16 mandatory fields.
+- Cross-checked full dialogue against the source, including multi-speaker exchanges; aligned Chapter 004 Amaya outfit references to the current approved canonical daily outfit.
+- Chapters 001–005 now total 250 panel specifications. No artwork is claimed generated or publisher-approved.
+- Next batch: Chapters 006–007.
