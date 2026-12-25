@@ -1304,3 +1304,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 3. [ ] Begin Chapter 002, Panel 01 and proceed in strict numerical order through all panels and chapters. Do not jump ahead to Chapter 085+ while this rebuild remains the active priority.
 4. [ ] Preserve original story beats and panel counts unless a concrete canon/visual contradiction requires a documented correction. Attach only verified reference files; missing references must be marked `TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE`.
 5. [ ] Apply all 16 fields from `11_VISUAL_BIBLE/panel_visual_execution_standard.md` to every panel. A detailed prompt is not proof that artwork exists or has been approved.
+
+## Highest-priority task — sequential visual rebuild in pairs (updated 2026-12-25)
+1. [x] Chapter 001 — Panels 01–50; 50/50 locks.
+2. [x] Chapter 002 — Panels 01–50; 50/50 locks.
+3. [x] Chapter 003 — Panels 01–50; 50/50 locks.
+4. [ ] Continue with Chapters 004 and 005 as the next two-chapter batch; complete every panel in both before reporting.
+5. [ ] Continue in numerical pairs (006–007, 008–009, etc.) through the active 700-chapter main-series order.
+6. [ ] For each chapter, verify 45–70 narrative panels, sequential IDs, 16 fields per lock, exact dialogue/SFX, approved character references, costume continuity and adjacent-panel handoffs.
+7. [ ] Keep artwork status separate: detailed prompts are not generated or publisher-approved art. Complete asset mapping, lineart/color generation, artwork QC and publisher sign-off as separate gates.
