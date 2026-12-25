@@ -848,3 +848,960 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 **Finding:** PASS. School/social baseline develops Akira's established temperament without prematurely importing the later academy cast; outfit lock retained.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
+
+## VISUAL EXECUTION REBUILD — PANEL LOCKS 01–50
+
+**Authority:** These locks expand the existing Section 5A visual breakdown into the mandatory 16-field standard in 11_VISUAL_BIBLE/panel_visual_execution_standard.md. Preserve all 50 narrative beats and exact dialogue. Attach only verified character sheets; all generic classmates/teacher and unverified locations remain text-locked. The anonymous observer must not be assigned an identity.
+
+### VISUAL LOCK — PANEL 01 — ESTABLISH THE SCHOOL
+
+1. **Panel ID / story beat / purpose:** CH002-P01. Routine arrival; establish the ordinary school baseline.
+2. **Scroll function / format:** Tall establishing 2:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Exterior school entrance and street, morning; dry weather.
+4. **POV / camera:** Objective elevated three-quarter view across street, 28–35 mm feel, verticals straight.
+5. **Composition / blocking:** Gate lower third, school middle, sky upper third; Akira small at lower-left walking toward entrance, passersby secondary.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Akira walks with head slightly lowered, shoulders relaxed, natural measured stride.
+8. **Expression / performance:** Neutral, routine, slightly tired; gaze at entrance.
+9. **Environment / props:** Ordinary school gate, modest facade, pavement, a few generic students; no readable crest or sign.
+10. **Lighting / palette:** Soft clear morning daylight, neutral concrete, muted school colors, warm edge light.
+11. **Motion / effects:** Pedestrian movement only; no effects.
+12. **Dialogue / narration / SFX:** NONE; only ordinary street/school ambience. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Exterior school entrance and street, morning; dry weather. Objective elevated three-quarter view across street, 28–35 mm feel, verticals straight. Gate lower third, school middle, sky upper third; Akira small at lower-left walking toward entrance, passersby secondary. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Akira walks with head slightly lowered, shoulders relaxed, natural measured stride. Neutral, routine, slightly tired; gaze at entrance. Ordinary school gate, modest facade, pavement, a few generic students; no readable crest or sign. Soft clear morning daylight, neutral concrete, muted school colors, warm edge light. Pedestrian movement only; no effects. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No fantasy academy, identifiable real school, uniform redesign, watcher, powers, readable text or logos. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P02 moves indoors to corridor; retain morning, outfit and travel direction.
+16. **QC acceptance criteria:** Contemporary ordinary school; correct Akira scale and outfit; no legible signage.
+
+### VISUAL LOCK — PANEL 02 — CORRIDOR WALK
+
+1. **Panel ID / story beat / purpose:** CH002-P02. Akira internally wishes for an uneventful school day.
+2. **Scroll function / format:** Medium vertical tracking 3:4. One frozen image, paced for vertical reading.
+3. **Location / time:** School corridor, morning, continuous after P01.
+4. **POV / camera:** Objective eye-level side-front tracking shot parallel to Akira, 40 mm feel.
+5. **Composition / blocking:** Akira right-center; corridor lines recede; students soft in background; upper-left reserved for thought lettering.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Walks steadily; one hand inside jacket pocket, other arm swings naturally; chin slightly lowered.
+8. **Expression / performance:** Half-lidded eyes, relaxed brows and closed mouth; fatigue, not sadness.
+9. **Environment / props:** Classroom doors, ordinary ceiling lights, generic students; no distinct signs.
+10. **Lighting / palette:** Soft window daylight and neutral interior fill.
+11. **Motion / effects:** Subtle walking only.
+12. **Dialogue / narration / SFX:** Akira (thought): “A perfectly ordinary day. That would be nice.” Add lettering upper-left, not in art. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. School corridor, morning, continuous after P01. Objective eye-level side-front tracking shot parallel to Akira, 40 mm feel. Akira right-center; corridor lines recede; students soft in background; upper-left reserved for thought lettering. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Walks steadily; one hand inside jacket pocket, other arm swings naturally; chin slightly lowered. Half-lidded eyes, relaxed brows and closed mouth; fatigue, not sadness. Classroom doors, ordinary ceiling lights, generic students; no distinct signs. Soft window daylight and neutral interior fill. Subtle walking only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No eye glow, dramatic fatigue, outfit drift, readable signs or extra accessories. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P03 opens classroom from back-left; preserve morning and Akira's direction.
+16. **QC acceptance criteria:** One hand pocket only; hair/outfit stable; lettering omitted from image.
+
+### VISUAL LOCK — PANEL 03 — CLASSROOM GEOGRAPHY
+
+1. **Panel ID / story beat / purpose:** CH002-P03. Establish the display board and fixed classroom layout before the accident.
+2. **Scroll function / format:** Wide classroom 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Ordinary school classroom, morning.
+4. **POV / camera:** Objective wide from back-left corner toward front-right door, 28–35 mm.
+5. **Composition / blocking:** Desks foreground/midground; display table beside door at room-right; windows left; students settling in background.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Akira enters/sits toward side of room; unnamed students take seats naturally without facing camera.
+8. **Expression / performance:** Background students neutral; no alarm yet.
+9. **Environment / props:** Rectangular display board with paper/card face, two side supports and one rear brace; table edge and front-right door fixed.
+10. **Lighting / palette:** Daylight from left windows, neutral soft shadows.
+11. **Motion / effects:** Ordinary student movement.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Ordinary school classroom, morning. Objective wide from back-left corner toward front-right door, 28–35 mm. Desks foreground/midground; display table beside door at room-right; windows left; students settling in background. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Akira enters/sits toward side of room; unnamed students take seats naturally without facing camera. Background students neutral; no alarm yet. Rectangular display board with paper/card face, two side supports and one rear brace; table edge and front-right door fixed. Daylight from left windows, neutral soft shadows. Ordinary student movement. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No mirrored room, fantasy decor, second stand, legible writing, supernatural details. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P04 tightens to same rear brace; preserve board and door orientation.
+16. **QC acceptance criteria:** Door at screen-right, windows left, brace subtly tilted and legible.
+
+### VISUAL LOCK — PANEL 04 — UNSEATED BRACE
+
+1. **Panel ID / story beat / purpose:** CH002-P04. Reveal the physical defect that later explains the fall.
+2. **Scroll function / format:** Tight low-angle insert 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same display table, classroom, morning.
+4. **POV / camera:** Objective near table/floor-height rear three-quarter close view, 50 mm without macro distortion.
+5. **Composition / blocking:** Rear brace and receiving slot centered; board/table edge remain visible for orientation.
+6. **Character identity / appearance / references:** No featured character; environment/prop panel only. No character reference attached.
+7. **Pose / action:** NONE.
+8. **Expression / performance:** NONE.
+9. **Environment / props:** Brace sits just outside slot with a small gap; board has not begun falling.
+10. **Lighting / palette:** Neutral daylight, soft shadow beneath brace; no spotlight.
+11. **Motion / effects:** Static detail.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same display table, classroom, morning. Objective near table/floor-height rear three-quarter close view, 50 mm without macro distortion. Rear brace and receiving slot centered; board/table edge remain visible for orientation. No featured character; environment/prop panel only. No character reference attached. NONE. NONE. Brace sits just outside slot with a small gap; board has not begun falling. Neutral daylight, soft shadow beneath brace; no spotlight. Static detail. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No glow, debris, board already falling, hand touching brace or changed stand geometry. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P05 returns to Akira and classmate; stand remains slightly tilted in background.
+16. **QC acceptance criteria:** Gap visible but subtle; same board/table; no dramatic lighting.
+
+### VISUAL LOCK — PANEL 05 — REQUEST
+
+1. **Panel ID / story beat / purpose:** CH002-P05. An unnamed classmate asks Akira to help with after-class setup.
+2. **Scroll function / format:** Medium waist-up two-shot 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom near corridor aisle, morning.
+4. **POV / camera:** Objective eye-level straight two-shot, 40 mm; same room axis.
+5. **Composition / blocking:** Akira left with shoulders toward corridor; classmate right holding papers at chest; conversational space between.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter.
+7. **Pose / action:** Classmate supports paper stack with both hands; Akira turns head toward papers but keeps torso angled toward exit.
+8. **Expression / performance:** Classmate hopeful; Akira politely neutral, already inclined to decline.
+9. **Environment / props:** Generic event sheets with unreadable print, classroom desks.
+10. **Lighting / palette:** Soft morning daylight.
+11. **Motion / effects:** Small head turn and paper presentation.
+12. **Dialogue / narration / SFX:** Classmate: “Akira, can you help us set up after class?” One balloon from classmate. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom near corridor aisle, morning. Objective eye-level straight two-shot, 40 mm; same room axis. Akira left with shoulders toward corridor; classmate right holding papers at chest; conversational space between. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter. Classmate supports paper stack with both hands; Akira turns head toward papers but keeps torso angled toward exit. Classmate hopeful; Akira politely neutral, already inclined to decline. Generic event sheets with unreadable print, classroom desks. Soft morning daylight. Small head turn and paper presentation. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No unique accessory on classmate, no readable paper, merged fingers, additional named student. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P06 isolates Akira; retain his eyeline to papers at frame-right.
+16. **QC acceptance criteria:** Akira left/classmate right; both hands support stack; classmate stays generic.
+
+### VISUAL LOCK — PANEL 06 — FIRST REFUSAL
+
+1. **Panel ID / story beat / purpose:** CH002-P06. Akira declines without hostility.
+2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom near corridor-facing aisle, morning.
+4. **POV / camera:** Objective slight three-quarter portrait from classmate's side, 50 mm.
+5. **Composition / blocking:** Akira upper chest to hairline; paper edge soft foreground; negative space upper-right.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Head angles toward papers; eyes glance briefly at them then toward exit; shoulders remain angled away.
+8. **Expression / performance:** Neutral mouth with slight dry set; no smirk.
+9. **Environment / props:** Soft classroom blur; no new prop.
+10. **Lighting / palette:** Soft corridor daylight, clear hair strands and irises.
+11. **Motion / effects:** Tiny eye/head movement.
+12. **Dialogue / narration / SFX:** Akira: “I have plans.” One balloon; no generated lettering. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom near corridor-facing aisle, morning. Objective slight three-quarter portrait from classmate's side, 50 mm. Akira upper chest to hairline; paper edge soft foreground; negative space upper-right. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Head angles toward papers; eyes glance briefly at them then toward exit; shoulders remain angled away. Neutral mouth with slight dry set; no smirk. Soft classroom blur; no new prop. Soft corridor daylight, clear hair strands and irises. Tiny eye/head movement. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No aggressive face, broad grin, eye glow, altered hair or outfit. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P07 reverses over Akira's shoulder; classmate and papers remain at frame-right.
+16. **QC acceptance criteria:** Akira eyeline exits toward corridor; refusal understated; identity stable.
+
+### VISUAL LOCK — PANEL 07 — CLASSMATE'S REPLY
+
+1. **Panel ID / story beat / purpose:** CH002-P07. The classmate lightly challenges Akira's habitual refusal.
+2. **Scroll function / format:** Over-shoulder medium 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom conversation point, morning.
+4. **POV / camera:** Objective eye-level over Akira's shoulder, matching P05 axis.
+5. **Composition / blocking:** Akira's black jacket shoulder soft foreground-left; classmate mid-right with papers tilting slightly.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter.
+7. **Pose / action:** Classmate loosens grip on papers; Akira's shoulder stays still in foreground.
+8. **Expression / performance:** Classmate mildly skeptical but friendly, not angry.
+9. **Environment / props:** Same paper stack and desk background.
+10. **Lighting / palette:** Neutral morning daylight.
+11. **Motion / effects:** Small paper-angle shift.
+12. **Dialogue / narration / SFX:** Classmate: “You always have plans.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom conversation point, morning. Objective eye-level over Akira's shoulder, matching P05 axis. Akira's black jacket shoulder soft foreground-left; classmate mid-right with papers tilting slightly. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter. Classmate loosens grip on papers; Akira's shoulder stays still in foreground. Classmate mildly skeptical but friendly, not angry. Same paper stack and desk background. Neutral morning daylight. Small paper-angle shift. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No accusatory finger, hostile face or new student design. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P08 returns to Akira turning away; classmate remains behind.
+16. **QC acceptance criteria:** Axis matches P05; papers remain; expression light rather than angry.
+
+### VISUAL LOCK — PANEL 08 — SARCASTIC EXIT
+
+1. **Panel ID / story beat / purpose:** CH002-P08. Akira ends the exchange with dry humor and starts to leave.
+2. **Scroll function / format:** Narrow vertical close-up 3:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Classroom aisle near corridor, morning.
+4. **POV / camera:** Objective three-quarter side close-up, 50 mm.
+5. **Composition / blocking:** Akira chest-to-head; turning shoulder visible; negative space above.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Raises one shoulder slightly and turns torso toward corridor; gives restrained side glance back.
+8. **Expression / performance:** One brow subtly raised, mouth barely curves; dry humor only.
+9. **Environment / props:** Soft classroom background.
+10. **Lighting / palette:** Soft corridor daylight.
+11. **Motion / effects:** Small shoulder turn only.
+12. **Dialogue / narration / SFX:** Akira: “Consistency is important.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Classroom aisle near corridor, morning. Objective three-quarter side close-up, 50 mm. Akira chest-to-head; turning shoulder visible; negative space above. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Raises one shoulder slightly and turns torso toward corridor; gives restrained side glance back. One brow subtly raised, mouth barely curves; dry humor only. Soft classroom background. Soft corridor daylight. Small shoulder turn only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No slapstick shrug, broad grin, chibi distortion or text in art. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P09 widens to classroom; Akira stays near aisle/exit.
+16. **QC acceptance criteria:** Shoulder lift restrained; outfit and hair stable.
+
+### VISUAL LOCK — PANEL 09 — THE DOOR AND THE BOARD
+
+1. **Panel ID / story beat / purpose:** CH002-P09. Show the actions and geography immediately before the board tips.
+2. **Scroll function / format:** Wide elevated classroom 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom, morning, seconds before P10.
+4. **POV / camera:** Objective slightly elevated 35 mm from opposite room side; maintain door/display relationship.
+5. **Composition / blocking:** Display table beside front-right door; one student reaches for marker at near side while another holds door open; neither touches board.
+6. **Character identity / appearance / references:** Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** One student reaches marker; another holds door at edge; everyone remains clear of stand.
+8. **Expression / performance:** Ordinary focus; no one anticipates accident.
+9. **Environment / props:** Tilted board, unsecured rear brace, marker, open door toward corridor.
+10. **Lighting / palette:** Same left-window morning light.
+11. **Motion / effects:** Door begins normal closing arc; no fast motion.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, morning, seconds before P10. Objective slightly elevated 35 mm from opposite room side; maintain door/display relationship. Display table beside front-right door; one student reaches for marker at near side while another holds door open; neither touches board. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. One student reaches marker; another holds door at edge; everyone remains clear of stand. Ordinary focus; no one anticipates accident. Tilted board, unsecured rear brace, marker, open door toward corridor. Same left-window morning light. Door begins normal closing arc; no fast motion. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No one touches brace; no dangerous position; no sabotage cue, magic or duplicated door. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P10 catches board tipping after door closes; preserve door motion and stand placement.
+16. **QC acceptance criteria:** Door is visibly open; brace unseated; board still upright; students outside fall zone.
+
+### VISUAL LOCK — PANEL 10 — BOARD FALLS
+
+1. **Panel ID / story beat / purpose:** CH002-P10. Freeze the instant the unstable board tips after the door closes.
+2. **Scroll function / format:** Tall action panel 2:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom, morning, immediately after P09.
+4. **POV / camera:** Objective low three-quarter angle toward display, 35 mm; door visible behind.
+5. **Composition / blocking:** Board centered and tipping away from students; papers move outward; door in background establishes cause.
+6. **Character identity / appearance / references:** Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Board rotates as rear brace slips; papers lift; students remain outside fall path.
+8. **Expression / performance:** Surprise begins, not panic.
+9. **Environment / props:** Same board, brace, table, door and loose papers; no new damage.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Directional blur limited to loose paper and modest board motion.
+12. **Dialogue / narration / SFX:** NONE; no dialogue/SFX specified for this beat. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, morning, immediately after P09. Objective low three-quarter angle toward display, 35 mm; door visible behind. Board centered and tipping away from students; papers move outward; door in background establishes cause. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Board rotates as rear brace slips; papers lift; students remain outside fall path. Surprise begins, not panic. Same board, brace, table, door and loose papers; no new damage. Neutral daylight. Directional blur limited to loose paper and modest board motion. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No student struck, no one beneath board, no attack, explosion or supernatural distortion. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P11 shows board down and students reacting; maintain paper scatter direction.
+16. **QC acceptance criteria:** Board mid-fall; no injuries or debris spectacle; causal relationship clear.
+
+### VISUAL LOCK — PANEL 11 — IMMEDIATE REACTION
+
+1. **Panel ID / story beat / purpose:** CH002-P11. Show the board down and the first accusation begins without violence.
+2. **Scroll function / format:** Wide eye-level 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom, seconds after P10.
+4. **POV / camera:** Objective eye-level view from front-left corner, 35 mm.
+5. **Composition / blocking:** Fallen board foreground, students loose semicircle behind; accuser right, accused near marker side; Akira not central.
+6. **Character identity / appearance / references:** Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Student 1 points from frame-right; accused holds marker still; others keep distance.
+8. **Expression / performance:** Surprise/confusion; accuser emphatic, accused startled; no panic.
+9. **Environment / props:** Board on floor, rear brace visible, papers scattered consistently, marker in accused's hand.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Small gestures only.
+12. **Dialogue / narration / SFX:** Student 1: “You knocked it over!” One balloon from right. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, seconds after P10. Objective eye-level view from front-left corner, 35 mm. Fallen board foreground, students loose semicircle behind; accuser right, accused near marker side; Akira not central. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Student 1 points from frame-right; accused holds marker still; others keep distance. Surprise/confusion; accuser emphatic, accused startled; no panic. Board on floor, rear brace visible, papers scattered consistently, marker in accused's hand. Neutral daylight. Small gestures only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No physical aggression, no one beneath board, no injury, no villain-coded face. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P12 isolates accused denial; accused remains near marker side and holds marker.
+16. **QC acceptance criteria:** Accuser right, brace visible, paper scatter consistent, no contact.
+
+### VISUAL LOCK — PANEL 12 — THE ACCUSED STUDENT
+
+1. **Panel ID / story beat / purpose:** CH002-P12. Give the accused a generic, readable denial reaction.
+2. **Scroll function / format:** Medium close-up 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom beside fallen display, morning.
+4. **POV / camera:** Objective eye-level 55 mm portrait.
+5. **Composition / blocking:** Accused shoulders/face fill frame; marker hand partly visible low; accuser off-camera.
+6. **Character identity / appearance / references:** Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Student holds marker close to torso; shoulders slightly raised; head turned toward accuser.
+8. **Expression / performance:** Brows raised/inward, mouth open mid-denial; defensive not aggressive.
+9. **Environment / props:** Blurred fallen board and classroom detail.
+10. **Lighting / palette:** Neutral daylight; no melodramatic shadow.
+11. **Motion / effects:** Small speaking movement.
+12. **Dialogue / narration / SFX:** Accused student: “I didn't touch it.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom beside fallen display, morning. Objective eye-level 55 mm portrait. Accused shoulders/face fill frame; marker hand partly visible low; accuser off-camera. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Student holds marker close to torso; shoulders slightly raised; head turned toward accuser. Brows raised/inward, mouth open mid-denial; defensive not aggressive. Blurred fallen board and classroom detail. Neutral daylight; no melodramatic shadow. Small speaking movement. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No distinctive recurring-character costume, extra fingers, heroic/villain exaggeration or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P13 frames accuser behind pointing hand; marker stays with accused.
+16. **QC acceptance criteria:** Marker visible; face generic; denial earnest.
+
+### VISUAL LOCK — PANEL 13 — ACCUSATION
+
+1. **Panel ID / story beat / purpose:** CH002-P13. Show the accuser's premature conclusion and pointing gesture.
+2. **Scroll function / format:** Over-shoulder 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom, immediate continuation.
+4. **POV / camera:** Objective over-shoulder behind Student 1, eye-level 45 mm.
+5. **Composition / blocking:** Accuser shoulder/pointing hand foreground; accused clearly visible beyond.
+6. **Character identity / appearance / references:** Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Accuser extends index finger; remaining fingers curl naturally, thumb correctly placed, wrist aligned.
+8. **Expression / performance:** Frustrated and too quick to conclude, not cruel.
+9. **Environment / props:** Fallen board and papers soft background; marker stays in accused's hand.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Small pointing gesture.
+12. **Dialogue / narration / SFX:** Student 1: “You were standing right next to it.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, immediate continuation. Objective over-shoulder behind Student 1, eye-level 45 mm. Accuser shoulder/pointing hand foreground; accused clearly visible beyond. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Accuser extends index finger; remaining fingers curl naturally, thumb correctly placed, wrist aligned. Frustrated and too quick to conclude, not cruel. Fallen board and papers soft background; marker stays in accused's hand. Neutral daylight. Small pointing gesture. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No clenched fist, threat, malformed hand or new recurring design. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P14 cuts to Akira at doorway, turning back toward incident.
+16. **QC acceptance criteria:** Point direction accurate; hand anatomy correct; student positions match P11–12.
+
+### VISUAL LOCK — PANEL 14 — AKIRA PAUSES
+
+1. **Panel ID / story beat / purpose:** CH002-P14. Akira hesitates at the doorway after initially deciding to leave.
+2. **Scroll function / format:** Medium side view 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Classroom doorway, morning, seconds after incident.
+4. **POV / camera:** Objective eye-level side camera, 40 mm; doorway natural frame.
+5. **Composition / blocking:** Akira near-left third; classroom commotion behind; corridor recedes to right.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Front foot points into corridor; head turns back; torso remains toward exit.
+8. **Expression / performance:** Eyes sharpen slightly, mouth relaxed; undecided, not heroic.
+9. **Environment / props:** Doorframe, blurred students and fallen board background.
+10. **Lighting / palette:** Soft daylight, even exposure.
+11. **Motion / effects:** Small head turn.
+12. **Dialogue / narration / SFX:** Akira (thought): “Not my problem.” One thought balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Classroom doorway, morning, seconds after incident. Objective eye-level side camera, 40 mm; doorway natural frame. Akira near-left third; classroom commotion behind; corridor recedes to right. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Front foot points into corridor; head turns back; torso remains toward exit. Eyes sharpen slightly, mouth relaxed; undecided, not heroic. Doorframe, blurred students and fallen board background. Soft daylight, even exposure. Small head turn. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No glowing gaze, hero turn, supernatural overlay or panic. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P15 tightens to eyes as he scans evidence; gaze returns into classroom.
+16. **QC acceptance criteria:** Still at door; foot toward corridor; expression restrained.
+
+### VISUAL LOCK — PANEL 15 — OBSERVATION
+
+1. **Panel ID / story beat / purpose:** CH002-P15. Show ordinary visual attention as Akira scans the physical evidence.
+2. **Scroll function / format:** Extreme eye close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same doorway perspective, morning.
+4. **POV / camera:** Objective close on both eyes/nose bridge, 85 mm portrait feel.
+5. **Composition / blocking:** Eyes and brows dominate; hair strands do not obscure both eyes; background tonal blur.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Head almost still; pupils shift across room.
+8. **Expression / performance:** Focused, calm; brow tightens subtly; no supernatural intensity.
+9. **Environment / props:** Only soft reflected classroom shapes; no UI/arrows.
+10. **Lighting / palette:** Neutral daylight, natural eye highlights.
+11. **Motion / effects:** Tiny pupil shift only.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same doorway perspective, morning. Objective close on both eyes/nose bridge, 85 mm portrait feel. Eyes and brows dominate; hair strands do not obscure both eyes; background tonal blur. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Head almost still; pupils shift across room. Focused, calm; brow tightens subtly; no supernatural intensity. Only soft reflected classroom shapes; no UI/arrows. Neutral daylight, natural eye highlights. Tiny pupil shift only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No aura, scanning graphics, glowing iris, special sight marks, literal arrows or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P16 cuts to marker evidence; gaze leads toward marker side.
+16. **QC acceptance criteria:** Both eyes readable; detailed irises; ordinary concentration.
+
+### VISUAL LOCK — PANEL 16 — MARKER EVIDENCE
+
+1. **Panel ID / story beat / purpose:** CH002-P16. Establish marker location without proving the accused touched the stand.
+2. **Scroll function / format:** Top-down insert 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Floor/table area beside fallen display, morning.
+4. **POV / camera:** Objective top-down, 50 mm; straight geometry.
+5. **Composition / blocking:** Accused hand and marker beside table edge; fallen board at measurable distance; visible gap.
+6. **Character identity / appearance / references:** Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** One hand holds marker between thumb/index/middle fingers; wrist aligned; no contact with board.
+8. **Expression / performance:** No face visible.
+9. **Environment / props:** Marker, table edge, floor and board base match earlier orientation.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Static evidence frame.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Floor/table area beside fallen display, morning. Objective top-down, 50 mm; straight geometry. Accused hand and marker beside table edge; fallen board at measurable distance; visible gap. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. One hand holds marker between thumb/index/middle fingers; wrist aligned; no contact with board. No face visible. Marker, table edge, floor and board base match earlier orientation. Neutral daylight. Static evidence frame. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No marker touching stand, no accusing hand, no extra digits or legible labels. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P17 isolates rear brace; marker remains with accused through P21 unless shown lowered.
+16. **QC acceptance criteria:** Gap clear; grip plausible; proximity is not proof.
+
+### VISUAL LOCK — PANEL 17 — REAR SUPPORT EVIDENCE
+
+1. **Panel ID / story beat / purpose:** CH002-P17. Make the unsecured brace the decisive observable clue.
+2. **Scroll function / format:** Low close-up 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Behind fallen display stand, same classroom, morning.
+4. **POV / camera:** Objective low 50 mm close insert, rear three-quarter angle.
+5. **Composition / blocking:** Brace and receiving slot centered; board edge/table leg anchor orientation.
+6. **Character identity / appearance / references:** No featured character; environment/prop panel only. No character reference attached.
+7. **Pose / action:** NONE.
+8. **Expression / performance:** NONE.
+9. **Environment / props:** Brace offset beside slot; faint dust outline indicates its former position, not a symbol.
+10. **Lighting / palette:** Neutral daylight, natural floor shadow.
+11. **Motion / effects:** Static detail.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Behind fallen display stand, same classroom, morning. Objective low 50 mm close insert, rear three-quarter angle. Brace and receiving slot centered; board edge/table leg anchor orientation. No featured character; environment/prop panel only. No character reference attached. NONE. NONE. Brace offset beside slot; faint dust outline indicates its former position, not a symbol. Neutral daylight, natural floor shadow. Static detail. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No glowing mark, sigil, unnatural scratch, new damage or macro distortion. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P18 returns to Akira crouching safely; brace remains untouched.
+16. **QC acceptance criteria:** Brace mismatch legible; dust outline subtle; stand orientation consistent.
+
+### VISUAL LOCK — PANEL 18 — AKIRA EXAMINES
+
+1. **Panel ID / story beat / purpose:** CH002-P18. Akira checks the stand from a safe position without touching it.
+2. **Scroll function / format:** Medium low three-quarter 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom beside fallen display, morning.
+4. **POV / camera:** Objective slightly below eye level, 40 mm.
+5. **Composition / blocking:** Akira crouches safe side; students behind; brace visible without hiding face.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** One knee bent, opposite foot planted, torso inclines; hands stay away from board/brace; visible hand relaxed.
+8. **Expression / performance:** Focused, not theatrical; eyes track the gap, lips closed.
+9. **Environment / props:** Fallen stand, brace and papers; same table orientation.
+10. **Lighting / palette:** Soft neutral daylight.
+11. **Motion / effects:** Small controlled crouch.
+12. **Dialogue / narration / SFX:** Akira: “Did anyone check the support?” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom beside fallen display, morning. Objective slightly below eye level, 40 mm. Akira crouches safe side; students behind; brace visible without hiding face. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. One knee bent, opposite foot planted, torso inclines; hands stay away from board/brace; visible hand relaxed. Focused, not theatrical; eyes track the gap, lips closed. Fallen stand, brace and papers; same table orientation. Soft neutral daylight. Small controlled crouch. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No hands beneath board, no contact with unstable stand, no superhero pose or tools. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P19 cuts to accuser; Akira remains crouched and does not touch brace.
+16. **QC acceptance criteria:** Safe distance evident; natural hand; identity/outfit stable.
+
+### VISUAL LOCK — PANEL 19 — PUSHBACK
+
+1. **Panel ID / story beat / purpose:** CH002-P19. The accuser questions Akira's observation with frustration and uncertainty.
+2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom near fallen display, morning.
+4. **POV / camera:** Objective eye-level 55 mm portrait on accuser.
+5. **Composition / blocking:** Accuser face fills frame; board/classmates blurred behind; gaze toward Akira.
+6. **Character identity / appearance / references:** Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Head angles toward Akira, shoulders slightly forward; hands out of crop.
+8. **Expression / performance:** Brows tense, jaw slightly set; irritated but not cruel.
+9. **Environment / props:** Blurred board/table retain location context.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Small speaking movement.
+12. **Dialogue / narration / SFX:** Student 1: “What does that have to do with anything?” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom near fallen display, morning. Objective eye-level 55 mm portrait on accuser. Accuser face fills frame; board/classmates blurred behind; gaze toward Akira. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Head angles toward Akira, shoulders slightly forward; hands out of crop. Brows tense, jaw slightly set; irritated but not cruel. Blurred board/table retain location context. Neutral daylight. Small speaking movement. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No snarling, clenched fist, violence or villain shadow. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P20 returns to Akira explaining brace/door connection.
+16. **QC acceptance criteria:** Expression ordinary argumentative; scene lighting stable.
+
+### VISUAL LOCK — PANEL 20 — EXPLANATION
+
+1. **Panel ID / story beat / purpose:** CH002-P20. Akira links the unsecured brace and door movement as a plausible explanation.
+2. **Scroll function / format:** Side evidence insert 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom, fallen display and door line, morning.
+4. **POV / camera:** Objective side-angle 40 mm; place brace, gesture and door in one line.
+5. **Composition / blocking:** Brace lower foreground, Akira's pointing hand midground, door background; distinct layers.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Akira points with right index finger from safe distance; other fingers relaxed; hand does not cover brace.
+8. **Expression / performance:** Calm and explanatory; eyes shift between brace and door; no triumph.
+9. **Environment / props:** Same stand/brace, classroom door/table; accused marker hand soft background.
+10. **Lighting / palette:** Neutral daylight, no clue spotlight.
+11. **Motion / effects:** One restrained pointing gesture.
+12. **Dialogue / narration / SFX:** Akira: “The support wasn't locked in. The door moved, the board shifted.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, fallen display and door line, morning. Objective side-angle 40 mm; place brace, gesture and door in one line. Brace lower foreground, Akira's pointing hand midground, door background; distinct layers. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Akira points with right index finger from safe distance; other fingers relaxed; hand does not cover brace. Calm and explanatory; eyes shift between brace and door; no triumph. Same stand/brace, classroom door/table; accused marker hand soft background. Neutral daylight, no clue spotlight. One restrained pointing gesture. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No contact with brace, literal arrows, magic, impossible door force or extra fingers. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P21 pairs Akira with accused as he states principle; brace/door explanation remains.
+16. **QC acceptance criteria:** Point safe and anatomical; evidence line clear; expression calm.
+
+### VISUAL LOCK — PANEL 21 — PRINCIPLE
+
+1. **Panel ID / story beat / purpose:** CH002-P21. Akira rejects the assumption that proximity proves responsibility.
+2. **Scroll function / format:** Medium two-shot 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom near fallen display, morning.
+4. **POV / camera:** Objective eye-level camera on same axis, 40 mm.
+5. **Composition / blocking:** Akira slightly forward left; accused right behind display edge; teacher may be soft observer.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Akira shifts gaze briefly toward teacher; accused shoulders begin lowering, marker still in hand.
+8. **Expression / performance:** Akira matter-of-fact; accused slightly reassured; no victory grin.
+9. **Environment / props:** Fallen board and papers; no one touches marker/stand.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Minimal head turn.
+12. **Dialogue / narration / SFX:** Akira: “Being nearby isn't proof.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom near fallen display, morning. Objective eye-level camera on same axis, 40 mm. Akira slightly forward left; accused right behind display edge; teacher may be soft observer. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Akira shifts gaze briefly toward teacher; accused shoulders begin lowering, marker still in hand. Akira matter-of-fact; accused slightly reassured; no victory grin. Fallen board and papers; no one touches marker/stand. Neutral daylight. Minimal head turn. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No applause, cheering, humiliation or readable background writing. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P22 isolates door closer/hinge; door remains at front-right.
+16. **QC acceptance criteria:** Akira calm; accused eases slightly; marker state retained.
+
+### VISUAL LOCK — PANEL 22 — DOOR MECHANISM
+
+1. **Panel ID / story beat / purpose:** CH002-P22. Show ordinary door closer movement that could shift air and move the unstable stand.
+2. **Scroll function / format:** Tight mechanism insert 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom door/frame, morning.
+4. **POV / camera:** Objective side-angle close-up, 50 mm; hinge/closer geometry clear.
+5. **Composition / blocking:** Door closer and hinge centered; narrow strip of doorframe and panel anchors orientation.
+6. **Character identity / appearance / references:** No featured character; environment/prop panel only. No character reference attached.
+7. **Pose / action:** NONE.
+8. **Expression / performance:** NONE.
+9. **Environment / props:** Ordinary door closer and hinge; no exposed or damaged mechanism.
+10. **Lighting / palette:** Neutral daylight, subtle metal highlights.
+11. **Motion / effects:** Door moves toward closed under normal closer pull.
+12. **Dialogue / narration / SFX:** SFX: “THUNK.” Small mechanical lettering near door edge, added later. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom door/frame, morning. Objective side-angle close-up, 50 mm; hinge/closer geometry clear. Door closer and hinge centered; narrow strip of doorframe and panel anchors orientation. No featured character; environment/prop panel only. No character reference attached. NONE. NONE. Ordinary door closer and hinge; no exposed or damaged mechanism. Neutral daylight, subtle metal highlights. Door moves toward closed under normal closer pull. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No explosion, broken hinge, sparks, supernatural distortion or text in image. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P23 returns to teacher-supervised safe reset; brace reseated before door test.
+16. **QC acceptance criteria:** Hinge geometry ordinary; door motion consistent; no excessive force.
+
+### VISUAL LOCK — PANEL 23 — SAFE RESET
+
+1. **Panel ID / story beat / purpose:** CH002-P23. The display is stabilized and brace reseated with teacher supervision before testing.
+2. **Scroll function / format:** Medium-wide side view 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom display area, morning, after P22.
+4. **POV / camera:** Objective side camera, 35 mm, eye-level.
+5. **Composition / blocking:** Akira and one student lift from safe side positions; teacher stands clear; no fingers beneath board edge.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. One unnamed teacher/supervising staff member, generic adult professional clothing, text-lock only; no implied recurring identity.
+7. **Pose / action:** Akira gives concise instruction with open hand at chest; helper stabilizes side support; teacher monitors. Brace is seated before test.
+8. **Expression / performance:** Akira focused, helper attentive, teacher calm and authoritative.
+9. **Environment / props:** Same board/table/rear brace/door and paper debris; no equipment added.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Controlled lift and stabilization.
+12. **Dialogue / narration / SFX:** Akira: “Let's secure it first. Then test the door.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom display area, morning, after P22. Objective side camera, 35 mm, eye-level. Akira and one student lift from safe side positions; teacher stands clear; no fingers beneath board edge. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. One unnamed teacher/supervising staff member, generic adult professional clothing, text-lock only; no implied recurring identity. Akira gives concise instruction with open hand at chest; helper stabilizes side support; teacher monitors. Brace is seated before test. Akira focused, helper attentive, teacher calm and authoritative. Same board/table/rear brace/door and paper debris; no equipment added. Neutral daylight. Controlled lift and stabilization. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No fingers under load, reckless lift, unsupervised handling, falling board or extra props. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P24 shows people outside fall zone as door closes and stand stays stable.
+16. **QC acceptance criteria:** Brace seated first; teacher present; hands safe; board upright.
+
+### VISUAL LOCK — PANEL 24 — VERIFICATION
+
+1. **Panel ID / story beat / purpose:** CH002-P24. Confirm the repaired board remains stable when the door closes.
+2. **Scroll function / format:** Tall three-quarter 2:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom display area, morning, immediately after P23.
+4. **POV / camera:** Objective slightly high three-quarter camera, 35 mm; safe spacing visible.
+5. **Composition / blocking:** Secured display foreground; door closing background; all students outside fall zone; teacher visible.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. One unnamed teacher/supervising staff member, generic adult professional clothing, text-lock only; no implied recurring identity.
+7. **Pose / action:** Door completes normal close; students stand still at safe distance; Akira observes without touching stand.
+8. **Expression / performance:** Attentive and calm; no premature celebration.
+9. **Environment / props:** Same board with brace visibly seated, same table, paper debris consistent.
+10. **Lighting / palette:** Neutral daylight, steady exposure.
+11. **Motion / effects:** Door closes normally; board stays upright.
+12. **Dialogue / narration / SFX:** Teacher: “All right. That's enough.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom display area, morning, immediately after P23. Objective slightly high three-quarter camera, 35 mm; safe spacing visible. Secured display foreground; door closing background; all students outside fall zone; teacher visible. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. One unnamed teacher/supervising staff member, generic adult professional clothing, text-lock only; no implied recurring identity. Door completes normal close; students stand still at safe distance; Akira observes without touching stand. Attentive and calm; no premature celebration. Same board with brace visibly seated, same table, paper debris consistent. Neutral daylight, steady exposure. Door closes normally; board stays upright. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No second test, wobble, fall, student in danger, magical effects or new damage. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P25 focuses on accused thanking Akira; marker may be lowered, board stays upright.
+16. **QC acceptance criteria:** Brace visibly seated; board stable; door closed; safe positions clear.
+
+### VISUAL LOCK — PANEL 25 — RESOLUTION
+
+1. **Panel ID / story beat / purpose:** CH002-P25. The accused is relieved; Akira deflects praise with dry humor.
+2. **Scroll function / format:** Medium close two-shot 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom after verification, morning.
+4. **POV / camera:** Objective eye-level medium close-up, accused foreground-left, Akira beside them; accuser soft behind.
+5. **Composition / blocking:** Accused student nearest, Akira beside; accuser in soft background; repaired board distant and upright.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned.
+7. **Pose / action:** Accused lowers shoulders and marker hand; Akira stands casually with arms relaxed.
+8. **Expression / performance:** Accused grateful; Akira tiny mouth-corner lift; accuser looks away, embarrassed.
+9. **Environment / props:** Marker, upright stand and seated brace remain consistent.
+10. **Lighting / palette:** Neutral daylight, calm.
+11. **Motion / effects:** Small shoulder relaxation.
+12. **Dialogue / narration / SFX:** Accused student: “Thanks.” Akira: “Thank the brace. It did most of the work.” Order as written. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom after verification, morning. Objective eye-level medium close-up, accused foreground-left, Akira beside them; accuser soft behind. Accused student nearest, Akira beside; accuser in soft background; repaired board distant and upright. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Accused lowers shoulders and marker hand; Akira stands casually with arms relaxed. Accused grateful; Akira tiny mouth-corner lift; accuser looks away, embarrassed. Marker, upright stand and seated brace remain consistent. Neutral daylight, calm. Small shoulder relaxation. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No applause, crowd hero moment, extreme blush or punishment scene. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P26 moves into corridor; Akira and invitation classmate leave together.
+16. **QC acceptance criteria:** Board upright; accused generic; accuser mildly embarrassed; Akira understated.
+
+### VISUAL LOCK — PANEL 26 — CORRIDOR FOLLOW-UP
+
+1. **Panel ID / story beat / purpose:** CH002-P26. The invitation classmate catches up and renews the conversation.
+2. **Scroll function / format:** Wide hallway perspective 3:4. One frozen image, paced for vertical reading.
+3. **Location / time:** School corridor outside classroom, late morning.
+4. **POV / camera:** Objective eye-level tracking, 35 mm; lines lead to foreground-right.
+5. **Composition / blocking:** Akira walks foreground-right; same classmate catches up behind-left with same paper stack; both travel left-to-right.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter.
+7. **Pose / action:** Akira maintains pace; classmate takes a natural catch-up step, papers held securely.
+8. **Expression / performance:** Classmate teasing lightly; Akira neutral and forward-looking.
+9. **Environment / props:** Same corridor doors and paper stack from P05.
+10. **Lighting / palette:** Late-morning neutral daylight, slightly brighter than earlier.
+11. **Motion / effects:** Natural walking only.
+12. **Dialogue / narration / SFX:** Classmate: “You know, you could've helped with the setup.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. School corridor outside classroom, late morning. Objective eye-level tracking, 35 mm; lines lead to foreground-right. Akira walks foreground-right; same classmate catches up behind-left with same paper stack; both travel left-to-right. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter. Akira maintains pace; classmate takes a natural catch-up step, papers held securely. Classmate teasing lightly; Akira neutral and forward-looking. Same corridor doors and paper stack from P05. Late-morning neutral daylight, slightly brighter than earlier. Natural walking only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No hero crowd, no new named student, no duplicated stack. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P27 continues side by side left-to-right.
+16. **QC acceptance criteria:** Same classmate/stack; travel direction and Akira outfit consistent.
+
+### VISUAL LOCK — PANEL 27 — WALKING CONVERSATION
+
+1. **Panel ID / story beat / purpose:** CH002-P27. Akira explains he intervened to prevent an unfair accusation.
+2. **Scroll function / format:** Medium side two-shot 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same school corridor, late morning.
+4. **POV / camera:** Objective eye-level side tracking, 40 mm; left-to-right direction.
+5. **Composition / blocking:** Akira left, classmate right, waist-up; classroom doors softly recede behind.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter.
+7. **Pose / action:** Both keep pace; Akira turns head slightly toward classmate, classmate holds papers at mid-torso.
+8. **Expression / performance:** Akira sincere but understated; classmate amused and perceptive.
+9. **Environment / props:** Same paper stack and corridor; no extra props.
+10. **Lighting / palette:** Neutral late-morning light.
+11. **Motion / effects:** Walking rhythm only.
+12. **Dialogue / narration / SFX:** Akira: “I just stopped someone from being blamed for something they didn't do.” Classmate: “Exactly. You care.” Order Akira then classmate. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same school corridor, late morning. Objective eye-level side tracking, 40 mm; left-to-right direction. Akira left, classmate right, waist-up; classroom doors softly recede behind. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter. Both keep pace; Akira turns head slightly toward classmate, classmate holds papers at mid-torso. Akira sincere but understated; classmate amused and perceptive. Same paper stack and corridor; no extra props. Neutral late-morning light. Walking rhythm only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No romantic framing, broad smiles, confrontation or new character details. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P28 isolates Akira deflecting; classmate remains off-camera-right.
+16. **QC acceptance criteria:** Direction same; papers consistent; Akira not self-congratulatory.
+
+### VISUAL LOCK — PANEL 28 — DEFLECTION
+
+1. **Panel ID / story beat / purpose:** CH002-P28. Akira reframes compassion as concern for accurate information.
+2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same corridor, continuous late morning.
+4. **POV / camera:** Objective three-quarter portrait on Akira, 50 mm, facing down corridor.
+5. **Composition / blocking:** Akira face and near shoulder; corridor blurred in travel direction; upper-left lettering space.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Eyes drift away briefly, one brow lifts minimally; head stays aligned with walk.
+8. **Expression / performance:** Defensive humor, neutral mouth, no hostility.
+9. **Environment / props:** Canonical jacket collar/hood seam; blue trouser accent may peek low in frame.
+10. **Lighting / palette:** Soft hallway daylight.
+11. **Motion / effects:** Tiny eye/head shift.
+12. **Dialogue / narration / SFX:** Akira: “I care about accurate information.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same corridor, continuous late morning. Objective three-quarter portrait on Akira, 50 mm, facing down corridor. Akira face and near shoulder; corridor blurred in travel direction; upper-left lettering space. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Eyes drift away briefly, one brow lifts minimally; head stays aligned with walk. Defensive humor, neutral mouth, no hostility. Canonical jacket collar/hood seam; blue trouser accent may peek low in frame. Soft hallway daylight. Tiny eye/head shift. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No grin, glowing eyes, hairstyle/outfit change or readable background text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P29 classmate offers same paper stack; keep classmate ahead/right.
+16. **QC acceptance criteria:** Akira face stable; gaze briefly averted; expression subtle.
+
+### VISUAL LOCK — PANEL 29 — SECOND INVITATION
+
+1. **Panel ID / story beat / purpose:** CH002-P29. The classmate offers the schedule again, giving Akira room to reconsider.
+2. **Scroll function / format:** Medium frontal shot 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same corridor, late morning.
+4. **POV / camera:** Objective frontal eye-level medium view, 40 mm; Akira shoulder/back edge foreground.
+5. **Composition / blocking:** Classmate center-right offers papers with both hands; Akira shoulder/back at near-left.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter.
+7. **Pose / action:** Classmate extends aligned paper stack; Akira begins turning toward it.
+8. **Expression / performance:** Hopeful but not pleading; Akira neutral and considering.
+9. **Environment / props:** Same stack and paper color as P05.
+10. **Lighting / palette:** Neutral corridor daylight.
+11. **Motion / effects:** Small arm extension.
+12. **Dialogue / narration / SFX:** Classmate: “So, after class?” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same corridor, late morning. Objective frontal eye-level medium view, 40 mm; Akira shoulder/back edge foreground. Classmate center-right offers papers with both hands; Akira shoulder/back at near-left. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter. Classmate extends aligned paper stack; Akira begins turning toward it. Hopeful but not pleading; Akira neutral and considering. Same stack and paper color as P05. Neutral corridor daylight. Small arm extension. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No desperation, floating papers, new named identity, or readable schedule. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P30 isolates handoff; Akira takes one page only.
+16. **QC acceptance criteria:** Same classmate and papers; hands remain separate.
+
+### VISUAL LOCK — PANEL 30 — TAKES ONE SHEET
+
+1. **Panel ID / story beat / purpose:** CH002-P30. Akira accepts one schedule sheet without yet committing.
+2. **Scroll function / format:** Hand insert 1:1. One frozen image, paced for vertical reading.
+3. **Location / time:** Same corridor, late morning.
+4. **POV / camera:** Objective chest-height close insert, 60 mm natural detail perspective.
+5. **Composition / blocking:** Akira's right hand enters left; classmate holds stack from right; one sheet clearly separates.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter.
+7. **Pose / action:** Akira pinches only one page with right thumb/index; classmate supports remaining stack with both hands.
+8. **Expression / performance:** Faces not visible; transaction neutral.
+9. **Environment / props:** One sheet, remaining stack, abstract unreadable print.
+10. **Lighting / palette:** Neutral corridor daylight.
+11. **Motion / effects:** Single sheet slides free only.
+12. **Dialogue / narration / SFX:** Akira: “I'll look at the schedule.” One balloon off-left. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same corridor, late morning. Objective chest-height close insert, 60 mm natural detail perspective. Akira's right hand enters left; classmate holds stack from right; one sheet clearly separates. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter. Akira pinches only one page with right thumb/index; classmate supports remaining stack with both hands. Faces not visible; transaction neutral. One sheet, remaining stack, abstract unreadable print. Neutral corridor daylight. Single sheet slides free only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No extra hands, multiple pages, legible timetable or fused fingers. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P31 shows classmate reaction; one page now belongs to Akira.
+16. **QC acceptance criteria:** Exactly one sheet transferred; classmate retains remaining stack; Akira right hand used.
+
+### VISUAL LOCK — PANEL 31 — SURPRISE
+
+1. **Panel ID / story beat / purpose:** CH002-P31. The classmate realizes Akira has not refused outright.
+2. **Scroll function / format:** Medium close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same corridor, late morning.
+4. **POV / camera:** Objective eye-level 55 mm portrait on classmate.
+5. **Composition / blocking:** Classmate face/shoulders; remaining stack low frame; corridor blur behind.
+6. **Character identity / appearance / references:** Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter.
+7. **Pose / action:** Head lifts slightly, shoulders loosen; hands hold reduced stack.
+8. **Expression / performance:** Small surprised smile, eyebrows lifted, not exaggerated.
+9. **Environment / props:** Same stack with one page missing.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** Tiny reaction only.
+12. **Dialogue / narration / SFX:** Classmate: “That's not a no.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same corridor, late morning. Objective eye-level 55 mm portrait on classmate. Classmate face/shoulders; remaining stack low frame; corridor blur behind. Same unnamed invitation classmate where repeated: generic student, text-lock only, no official character sheet or unique accessory; consistent only within this chapter. Head lifts slightly, shoulders loosen; hands hold reduced stack. Small surprised smile, eyebrows lifted, not exaggerated. Same stack with one page missing. Neutral daylight. Tiny reaction only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No broad grin, unique accessory, costume change or extra page. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P32 reverses to Akira setting a boundary.
+16. **QC acceptance criteria:** One sheet remains absent; mild pleasant surprise.
+
+### VISUAL LOCK — PANEL 32 — BOUNDARY
+
+1. **Panel ID / story beat / purpose:** CH002-P32. Akira permits a possibility while setting expectations.
+2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same corridor, late morning.
+4. **POV / camera:** Objective slight low-angle close-up on Akira, 50 mm.
+5. **Composition / blocking:** Akira face/chest; jacket collar and restrained blue accent may appear low; upper-right lettering space.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Small shrug; relaxed jaw; eyes steady toward classmate off-right; hands out of frame.
+8. **Expression / performance:** Dry neutral expression, no broad grin.
+9. **Environment / props:** Canonical jacket and hallway blur.
+10. **Lighting / palette:** Neutral daylight.
+11. **Motion / effects:** One slight shoulder lift.
+12. **Dialogue / narration / SFX:** Akira: “Don't get used to it.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same corridor, late morning. Objective slight low-angle close-up on Akira, 50 mm. Akira face/chest; jacket collar and restrained blue accent may appear low; upper-right lettering space. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Small shrug; relaxed jaw; eyes steady toward classmate off-right; hands out of frame. Dry neutral expression, no broad grin. Canonical jacket and hallway blur. Neutral daylight. One slight shoulder lift. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No smugness, hero pose, eye glow or outfit drift. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P33 jumps later in same classroom under warmer afternoon light; sheet with Akira.
+16. **QC acceptance criteria:** Akira identity/outfit stable; shrug restrained.
+
+### VISUAL LOCK — PANEL 33 — LATER CLASSROOM
+
+1. **Panel ID / story beat / purpose:** CH002-P33. Akira reviews the single schedule sheet alone later in the afternoon.
+2. **Scroll function / format:** Wide classroom 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom, late afternoon time jump.
+4. **POV / camera:** Objective wide eye-level from back/side corner, 35 mm; display remains beside same door.
+5. **Composition / blocking:** Akira alone by window with sheet; repaired display upright near door in distant background.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Seated at desk, torso slightly forward, one hand holds paper and other rests near desk edge.
+8. **Expression / performance:** Thoughtful and mildly reluctant, not excited.
+9. **Environment / props:** Single accepted schedule sheet; board repaired and brace seated.
+10. **Lighting / palette:** Warm lower-angle late-afternoon window light, distinct from morning.
+11. **Motion / effects:** Still contemplation.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, late afternoon time jump. Objective wide eye-level from back/side corner, 35 mm; display remains beside same door. Akira alone by window with sheet; repaired display upright near door in distant background. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Seated at desk, torso slightly forward, one hand holds paper and other rests near desk edge. Thoughtful and mildly reluctant, not excited. Single accepted schedule sheet; board repaired and brace seated. Warm lower-angle late-afternoon window light, distinct from morning. Still contemplation. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No board damage, missing brace, extra student, readable sheet or night light. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P34 cuts overhead to same page; preserve warm sun direction.
+16. **QC acceptance criteria:** Akira alone, board upright, sheet single, afternoon clearly established.
+
+### VISUAL LOCK — PANEL 34 — SCHEDULE INSERT
+
+1. **Panel ID / story beat / purpose:** CH002-P34. Akira considers the time commitment shown on the schedule.
+2. **Scroll function / format:** Top-down close-up 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same desk/classroom, late afternoon.
+4. **POV / camera:** Objective overhead directly above paper, 50 mm, straight desk edges.
+5. **Composition / blocking:** Single schedule sheet centered; Akira's right index finger beside one time block; desk margin visible.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Right index finger rests lightly beside block, thumb partly visible at frame edge.
+8. **Expression / performance:** Face not visible; quiet deliberation.
+9. **Environment / props:** Schedule print abstract/unreadable; no exact timetable in artwork.
+10. **Lighting / palette:** Warm window light diagonally across paper/hand.
+11. **Motion / effects:** Static insert.
+12. **Dialogue / narration / SFX:** Akira (thought): “One hour. Maybe.” Thought lettering added later. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same desk/classroom, late afternoon. Objective overhead directly above paper, 50 mm, straight desk edges. Single schedule sheet centered; Akira's right index finger beside one time block; desk margin visible. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Right index finger rests lightly beside block, thumb partly visible at frame edge. Face not visible; quiet deliberation. Schedule print abstract/unreadable; no exact timetable in artwork. Warm window light diagonally across paper/hand. Static insert. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No legible schedule, invented time, multiple pages or distorted hand. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P35 folds this exact sheet once and places it in bag.
+16. **QC acceptance criteria:** One sheet, right index finger, warm light, no readable print.
+
+### VISUAL LOCK — PANEL 35 — LEAVES
+
+1. **Panel ID / story beat / purpose:** CH002-P35. Akira packs the single schedule sheet before leaving school.
+2. **Scroll function / format:** Rear three-quarter medium 3:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same classroom, late afternoon.
+4. **POV / camera:** Objective rear three-quarter 40 mm; Akira and desk visible.
+5. **Composition / blocking:** Akira behind desk; open bag on desk/at side with main compartment visible; repaired board in far background.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Folds sheet once and slides it into bag's main compartment; one hand holds bag opening, other guides paper.
+8. **Expression / performance:** Unhurried, private; face turned away.
+9. **Environment / props:** Same schedule sheet and plain shoulder bag; no added object.
+10. **Lighting / palette:** Warm late-afternoon window light.
+11. **Motion / effects:** One clear packing action.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, late afternoon. Objective rear three-quarter 40 mm; Akira and desk visible. Akira behind desk; open bag on desk/at side with main compartment visible; repaired board in far background. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Folds sheet once and slides it into bag's main compartment; one hand holds bag opening, other guides paper. Unhurried, private; face turned away. Same schedule sheet and plain shoulder bag; no added object. Warm late-afternoon window light. One clear packing action. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No extra paper, heroic exit, board damage, bag logo or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P36 moves outside to same residence in early evening; folded sheet remains in bag.
+16. **QC acceptance criteria:** Sheet folded once; bag open during action; repaired board remains in background.
+
+### VISUAL LOCK — PANEL 36 — APARTMENT EXTERIOR
+
+1. **Panel ID / story beat / purpose:** CH002-P36. Re-establish the Kurogane residence as Akira returns home.
+2. **Scroll function / format:** Tall exterior 2:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same modest apartment facade as Chapter 001, early evening.
+4. **POV / camera:** Objective across-street three-quarter view, 35 mm, natural verticals.
+5. **Composition / blocking:** Facade fills frame, ordinary windows and modest entrance; a few passersby for scale.
+6. **Character identity / appearance / references:** No featured character; environment/prop panel only. No character reference attached.
+7. **Pose / action:** NONE featured.
+8. **Expression / performance:** NONE.
+9. **Environment / props:** Same simple facade design language, no exact address or new architecture.
+10. **Lighting / palette:** Warm windows against cool early-evening sky.
+11. **Motion / effects:** Distant traffic/pedestrians only.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same modest apartment facade as Chapter 001, early evening. Objective across-street three-quarter view, 35 mm, natural verticals. Facade fills frame, ordinary windows and modest entrance; a few passersby for scale. No featured character; environment/prop panel only. No character reference attached. NONE featured. NONE. Same simple facade design language, no exact address or new architecture. Warm windows against cool early-evening sky. Distant traffic/pedestrians only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No new balcony, landmark, luxury facade, glowing window or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P37 enters from living area toward entrance; warm interior lighting.
+16. **QC acceptance criteria:** Same residence appearance; early evening, no new building features.
+
+### VISUAL LOCK — PANEL 37 — ENTRY
+
+1. **Panel ID / story beat / purpose:** CH002-P37. Akira arrives with school bag; Amaya is sorting ordinary household items.
+2. **Scroll function / format:** Medium interior 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Kurogane apartment entrance/living area, early evening.
+4. **POV / camera:** Objective from living area toward entrance, eye-level 35 mm.
+5. **Composition / blocking:** Akira enters left; Amaya midground in living area; school bag is set against wall away from walkway.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Akira places bag beside wall; Amaya sorts a few household items at a low surface.
+8. **Expression / performance:** Amaya's gaze lifts in greeting; Akira tired but casual.
+9. **Environment / props:** Bag, entrance, short corridor, small group of household items; no pendant visible.
+10. **Lighting / palette:** Warm practical interior light mixed with cool evening fill.
+11. **Motion / effects:** One arrival step and bag placement.
+12. **Dialogue / narration / SFX:** Amaya: “You're home late.” Akira: “The school attempted to make me useful.” Order Amaya then Akira. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Kurogane apartment entrance/living area, early evening. Objective from living area toward entrance, eye-level 35 mm. Akira enters left; Amaya midground in living area; school bag is set against wall away from walkway. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Akira places bag beside wall; Amaya sorts a few household items at a low surface. Amaya's gaze lifts in greeting; Akira tired but casual. Bag, entrance, short corridor, small group of household items; no pendant visible. Warm practical interior light mixed with cool evening fill. One arrival step and bag placement. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No bag in walkway, clutter, pendant, new layout or family member. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P38 remains at entrance; bag stays beside wall while Akira removes shoes.
+16. **QC acceptance criteria:** Both identities/outfits correct; bag placed safely; apartment compact.
+
+### VISUAL LOCK — PANEL 38 — SHOES
+
+1. **Panel ID / story beat / purpose:** CH002-P38. Akira removes and neatly places his high-top sneakers; Amaya watches.
+2. **Scroll function / format:** Medium two-shot 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same apartment entrance, early evening.
+4. **POV / camera:** Objective entrance-side camera slightly above waist, 40 mm; include lower footwear zone.
+5. **Composition / blocking:** Akira foreground-left; Amaya at comfortable distance right; bag remains against wall.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Akira bends and places his pair neatly beside entrance; show one sneaker already placed and the other just set down; neutral socks if visible.
+8. **Expression / performance:** Akira deadpan; Amaya mildly amused.
+9. **Environment / props:** Pair of canonical black-white-blue high-tops, bag beside wall, plain entrance floor.
+10. **Lighting / palette:** Warm interior practical light; cool evening fill.
+11. **Motion / effects:** Small shoe placement only.
+12. **Dialogue / narration / SFX:** Amaya: “And did it succeed?” Akira: “The evidence is inconclusive.” Order Amaya then Akira. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same apartment entrance, early evening. Objective entrance-side camera slightly above waist, 40 mm; include lower footwear zone. Akira foreground-left; Amaya at comfortable distance right; bag remains against wall. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Akira bends and places his pair neatly beside entrance; show one sneaker already placed and the other just set down; neutral socks if visible. Akira deadpan; Amaya mildly amused. Pair of canonical black-white-blue high-tops, bag beside wall, plain entrance floor. Warm interior practical light; cool evening fill. Small shoe placement only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No low-tops, different shoes, barefoot detail, bag relocation or extra pair. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P39 shows same folded sheet in Akira's hand; shoes remain neatly placed.
+16. **QC acceptance criteria:** Correct high-top pair, no footwear redesign; Amaya's look stable.
+
+### VISUAL LOCK — PANEL 39 — FOLDED SCHEDULE
+
+1. **Panel ID / story beat / purpose:** CH002-P39. Amaya notices the folded schedule sheet Akira holds.
+2. **Scroll function / format:** Close portrait 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same living area near entrance, early evening.
+4. **POV / camera:** Objective eye-level three-quarter portrait, 55 mm; Amaya faces Akira off-left.
+5. **Composition / blocking:** Amaya face/upper shoulders in focus; folded sheet low foreground in Akira's hand.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Akira holds single folded sheet low; Amaya's pupils move to it before head turns.
+8. **Expression / performance:** Curious, brows slightly raised; not suspicious.
+9. **Environment / props:** Same folded sheet from P35; no readable writing.
+10. **Lighting / palette:** Warm practical key and cool window fill along hair edge.
+11. **Motion / effects:** Small eye movement only.
+12. **Dialogue / narration / SFX:** Amaya: “You took something home.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same living area near entrance, early evening. Objective eye-level three-quarter portrait, 55 mm; Amaya faces Akira off-left. Amaya face/upper shoulders in focus; folded sheet low foreground in Akira's hand. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Akira holds single folded sheet low; Amaya's pupils move to it before head turns. Curious, brows slightly raised; not suspicious. Same folded sheet from P35; no readable writing. Warm practical key and cool window fill along hair edge. Small eye movement only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No second page, readable schedule, alarmed expression or outfit change. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P40 widens to table and both siblings; sheet remains in Akira's hand.
+16. **QC acceptance criteria:** One folded page; eye movement first; Amaya's identity stable.
+
+### VISUAL LOCK — PANEL 40 — TABLE
+
+1. **Panel ID / story beat / purpose:** CH002-P40. Akira sets the folded schedule on the table and explains what happened.
+2. **Scroll function / format:** Medium side two-shot 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Apartment living/dining table, early evening.
+4. **POV / camera:** Objective side view eye-level, 40 mm; stable axis Akira left, Amaya right.
+5. **Composition / blocking:** Akira left lowers paper to table; Amaya faces him right; table edge horizontal anchor.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Akira places paper with right hand; Amaya listens, hands relaxed.
+8. **Expression / performance:** Akira matter-of-fact, not seeking praise; Amaya attentive and relaxed.
+9. **Environment / props:** Same single folded sheet, table, modest apartment; no extra documents.
+10. **Lighting / palette:** Warm practical interior and fading evening window fill.
+11. **Motion / effects:** One paper placement only.
+12. **Dialogue / narration / SFX:** Akira: “Someone was being blamed for a mistake. I checked.” Amaya: “You could've walked away.” Order Akira then Amaya. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Apartment living/dining table, early evening. Objective side view eye-level, 40 mm; stable axis Akira left, Amaya right. Akira left lowers paper to table; Amaya faces him right; table edge horizontal anchor. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Akira places paper with right hand; Amaya listens, hands relaxed. Akira matter-of-fact, not seeking praise; Amaya attentive and relaxed. Same single folded sheet, table, modest apartment; no extra documents. Warm practical interior and fading evening window fill. One paper placement only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No celebratory posture, extra evidence, legible paper or axis reversal. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P41 isolates Akira's restrained embarrassment; paper stays on table.
+16. **QC acceptance criteria:** Akira left/Amaya right; paper placed once; gestures restrained.
+
+### VISUAL LOCK — PANEL 41 — BRIEF EMBARRASSMENT
+
+1. **Panel ID / story beat / purpose:** CH002-P41. Akira is embarrassed by the implication that helping mattered to him.
+2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same table, early evening.
+4. **POV / camera:** Objective eye-level 50 mm three-quarter close-up on Akira.
+5. **Composition / blocking:** Face/shoulders centered; kitchen blur; clean negative space beside cheek.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories.
+7. **Pose / action:** Head turns slightly toward kitchen, chin level, shoulders relaxed.
+8. **Expression / performance:** Tiny mouth-corner movement; eyes avoid direct contact; controlled vulnerability.
+9. **Environment / props:** Black jacket collar and white T-shirt visible; paper may blur low in frame.
+10. **Lighting / palette:** Warm practical key, cool evening fill.
+11. **Motion / effects:** Slight eye/head shift.
+12. **Dialogue / narration / SFX:** Akira: “I did. For about ten seconds.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same table, early evening. Objective eye-level 50 mm three-quarter close-up on Akira. Face/shoulders centered; kitchen blur; clean negative space beside cheek. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Head turns slightly toward kitchen, chin level, shoulders relaxed. Tiny mouth-corner movement; eyes avoid direct contact; controlled vulnerability. Black jacket collar and white T-shirt visible; paper may blur low in frame. Warm practical key, cool evening fill. Slight eye/head shift. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No tears, shame exaggeration, angry scowl, outfit drift or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P42 reverses to Amaya's softened response.
+16. **QC acceptance criteria:** Face matches; understated embarrassment; eyes remain readable.
+
+### VISUAL LOCK — PANEL 42 — AMAYA UNDERSTANDS
+
+1. **Panel ID / story beat / purpose:** CH002-P42. Amaya names a familiar pattern in Akira's behavior.
+2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same table, early evening.
+4. **POV / camera:** Objective gentle three-quarter portrait, 55 mm eye-level.
+5. **Composition / blocking:** Face/shoulders; one star earring visible; eyeline toward Akira off-left.
+6. **Character identity / appearance / references:** Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Head slightly inclined; shoulders relaxed; hands outside crop.
+8. **Expression / performance:** Eyes soften, brows neutral, mouth gently knowing, no broad smile.
+9. **Environment / props:** Lavender cardigan, black high-neck, silver-lavender hair, violet eyes, star earring.
+10. **Lighting / palette:** Warm key with cool far-hair fill; not supernatural.
+11. **Motion / effects:** NONE.
+12. **Dialogue / narration / SFX:** Amaya: “You always notice when someone is being cornered. You just pretend it isn't your problem.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same table, early evening. Objective gentle three-quarter portrait, 55 mm eye-level. Face/shoulders; one star earring visible; eyeline toward Akira off-left. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Head slightly inclined; shoulders relaxed; hands outside crop. Eyes soften, brows neutral, mouth gently knowing, no broad smile. Lavender cardigan, black high-neck, silver-lavender hair, violet eyes, star earring. Warm key with cool far-hair fill; not supernatural. NONE. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No patronizing, glowing eyes, missing earring, tears or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P43 returns to table two-shot; Akira brings up pendant and both look toward drawer area.
+16. **QC acceptance criteria:** Appearance stable; measured warmth; correct off-left eyeline.
+
+### VISUAL LOCK — PANEL 43 — PENDANT REFERENCE
+
+1. **Panel ID / story beat / purpose:** CH002-P43. Akira brings up the old pendant; it remains hidden in Amaya's custody.
+2. **Scroll function / format:** Medium two-shot 16:10. One frozen image, paced for vertical reading.
+3. **Location / time:** Same living/dining room, early evening.
+4. **POV / camera:** Objective table-height stable profile two-shot, 40 mm; Akira left, Amaya right.
+5. **Composition / blocking:** Both side profiles across table; Akira glances toward familiar drawer area; Amaya follows; drawer closed at background edge.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Akira turns eyes/head slightly toward drawer; Amaya follows his gaze; hands stay near table.
+8. **Expression / performance:** Akira quietly curious; Amaya's attention grows guarded for a beat.
+9. **Environment / props:** Closed drawer and folded schedule; pendant stays wrapped inside and invisible.
+10. **Lighting / palette:** Warm interior with cool evening ambient fill.
+11. **Motion / effects:** Small shared eyeline shift only.
+12. **Dialogue / narration / SFX:** Akira: “That thing from yesterday. The pendant.” One balloon. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same living/dining room, early evening. Objective table-height stable profile two-shot, 40 mm; Akira left, Amaya right. Both side profiles across table; Akira glances toward familiar drawer area; Amaya follows; drawer closed at background edge. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Akira turns eyes/head slightly toward drawer; Amaya follows his gaze; hands stay near table. Akira quietly curious; Amaya's attention grows guarded for a beat. Closed drawer and folded schedule; pendant stays wrapped inside and invisible. Warm interior with cool evening ambient fill. Small shared eyeline shift only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No pendant visible, drawer opening, glint, symbol or power effect. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P44 close-up Amaya with hand resting on closed drawer front; keep pendant concealed.
+16. **QC acceptance criteria:** Drawer remains closed; no one approaches/opens it; Amaya retains custody.
+
+### VISUAL LOCK — PANEL 44 — AMAYA'S ANSWER
+
+1. **Panel ID / story beat / purpose:** CH002-P44. Amaya gives only the established limited description of the pendant.
+2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
+3. **Location / time:** Same living/dining area beside closed drawer, evening.
+4. **POV / camera:** Objective slight three-quarter 55 mm portrait at eye-level.
+5. **Composition / blocking:** Amaya's face upper third; one relaxed hand rests on drawer front below; drawer fully shut.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Hand rests lightly with relaxed fingers; no pulling/opening motion; head toward Akira.
+8. **Expression / performance:** Guarded but not frightened; steady eyes and calm mouth.
+9. **Environment / props:** Closed drawer, lavender sleeve, silver-lavender hair and violet eyes.
+10. **Lighting / palette:** Warm practical key, cool soft fill; no highlight from unseen object.
+11. **Motion / effects:** NONE.
+12. **Dialogue / narration / SFX:** Akira: “Where did it come from?” Amaya: “It's an old family object.” Order Akira then Amaya. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same living/dining area beside closed drawer, evening. Objective slight three-quarter 55 mm portrait at eye-level. Amaya's face upper third; one relaxed hand rests on drawer front below; drawer fully shut. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Hand rests lightly with relaxed fingers; no pulling/opening motion; head toward Akira. Guarded but not frightened; steady eyes and calm mouth. Closed drawer, lavender sleeve, silver-lavender hair and violet eyes. Warm practical key, cool soft fill; no highlight from unseen object. NONE. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No drawer opening, pendant appearance, symbol, exposition beyond line, or fear exaggeration. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P45 returns to both; Akira questions incomplete answer; Amaya redirects to dinner.
+16. **QC acceptance criteria:** Drawer stays shut; dialogue exact; no reveal.
+
+### VISUAL LOCK — PANEL 45 — REDIRECT
+
+1. **Panel ID / story beat / purpose:** CH002-P45. The question ends without revelation as Amaya redirects to dinner.
+2. **Scroll function / format:** Medium close two-shot 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same apartment table/drawer area, evening.
+4. **POV / camera:** Objective medium close two-shot, Akira near foreground-left, Amaya opposite plane-right, 40–50 mm.
+5. **Composition / blocking:** Akira nearer foreground, Amaya behind/opposite; closed drawer background; balloon space clear.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Akira angles head toward Amaya; she shifts gaze toward kitchen after answer; neither stands or opens drawer.
+8. **Expression / performance:** Akira brows tighten slightly; Amaya composed and gently redirecting.
+9. **Environment / props:** Folded schedule remains on table, drawer shut, pendant hidden.
+10. **Lighting / palette:** Warm practical light and cool evening shadows.
+11. **Motion / effects:** Small gaze shift only.
+12. **Dialogue / narration / SFX:** Akira: “That's all?” Amaya: “That's all I'm telling you tonight. Have you eaten?” Order Akira then Amaya. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same apartment table/drawer area, evening. Objective medium close two-shot, Akira near foreground-left, Amaya opposite plane-right, 40–50 mm. Akira nearer foreground, Amaya behind/opposite; closed drawer background; balloon space clear. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Akira angles head toward Amaya; she shifts gaze toward kitchen after answer; neither stands or opens drawer. Akira brows tighten slightly; Amaya composed and gently redirecting. Folded schedule remains on table, drawer shut, pendant hidden. Warm practical light and cool evening shadows. Small gaze shift only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No argument, forced smile, glint, extra lore or new props. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P46 cuts outside to same residence at nightfall; conversation unresolved.
+16. **QC acceptance criteria:** Drawer shut; schedule remains; Amaya redirects and Akira does not press.
+
+### VISUAL LOCK — PANEL 46 — EXTERIOR DISTANCE
+
+1. **Panel ID / story beat / purpose:** CH002-P46. Establish the residence at nightfall before showing the observer.
+2. **Scroll function / format:** Wide exterior 16:9-feeling. One frozen image, paced for vertical reading.
+3. **Location / time:** Same apartment building, nightfall.
+4. **POV / camera:** Objective distant eye-level across-street view, natural 50 mm compression.
+5. **Composition / blocking:** Facade centered; one warm apartment window among darker windows; street foreground creates depth; no observer silhouette yet.
+6. **Character identity / appearance / references:** No featured character; environment/prop panel only. No character reference attached.
+7. **Pose / action:** NONE.
+8. **Expression / performance:** NONE.
+9. **Environment / props:** Same facade/window geometry as P36; ordinary street lamps.
+10. **Lighting / palette:** Cool evening ambient and one warm window; no noir exaggeration.
+11. **Motion / effects:** Faint distant traffic only.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same apartment building, nightfall. Objective distant eye-level across-street view, natural 50 mm compression. Facade centered; one warm apartment window among darker windows; street foreground creates depth; no observer silhouette yet. No featured character; environment/prop panel only. No character reference attached. NONE. NONE. Same facade/window geometry as P36; ordinary street lamps. Cool evening ambient and one warm window; no noir exaggeration. Faint distant traffic only. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No new architecture, obvious watcher, moonlit glow, readable sign or highlighted clue. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P47 looks toward the same window; preserve warm rectangle and facade.
+16. **QC acceptance criteria:** Same modest residence; one warm window; observer not visible yet.
+
+### VISUAL LOCK — PANEL 47 — SILHOUETTES
+
+1. **Panel ID / story beat / purpose:** CH002-P47. Show siblings as indistinct silhouettes without exposing their private conversation.
+2. **Scroll function / format:** Exterior through-window frame 3:2. One frozen image, paced for vertical reading.
+3. **Location / time:** View from outside same apartment, nightfall.
+4. **POV / camera:** Objective distant static long-lens perspective through window.
+5. **Composition / blocking:** Window frame borders two soft interior silhouettes; faces/lips unreadable; no object distinguishable.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes.
+7. **Pose / action:** Two figures stand/sit naturally in ordinary conversation; exact gestures kept indistinct.
+8. **Expression / performance:** No readable expression; calm domestic silhouettes.
+9. **Environment / props:** Window glass and curtain edge only if already in frame; warm room light; no drawer/pendant detail.
+10. **Lighting / palette:** Warm interior rectangle against cool exterior, ordinary faint glass reflection.
+11. **Motion / effects:** No movement emphasized.
+12. **Dialogue / narration / SFX:** NONE; dialogue cannot be read/heard by viewer or observer. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. View from outside same apartment, nightfall. Objective distant static long-lens perspective through window. Window frame borders two soft interior silhouettes; faces/lips unreadable; no object distinguishable. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Two figures stand/sit naturally in ordinary conversation; exact gestures kept indistinct. No readable expression; calm domestic silhouettes. Window glass and curtain edge only if already in frame; warm room light; no drawer/pendant detail. Warm interior rectangle against cool exterior, ordinary faint glass reflection. No movement emphasized. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No lip-reading, visible pendant, identifiable reflection, special surveillance ability, or Veil-like silhouette. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P48 cuts to anonymous observer with printed photo; do not imply they heard the conversation.
+16. **QC acceptance criteria:** Figures unidentifiable; no facial features or private object visible.
+
+### VISUAL LOCK — PANEL 48 — PHOTOGRAPH
+
+1. **Panel ID / story beat / purpose:** CH002-P48. Introduce an anonymous observer's photo of Akira and Amaya without revealing provenance.
+2. **Scroll function / format:** Over-shoulder close-up 4:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Unidentified observer location, night, background nondescript.
+4. **POV / camera:** Objective over-shoulder from behind anonymous figure, 55 mm; face entirely outside crop.
+5. **Composition / blocking:** Printed photo centered, one hand holds edge; environment dark but not horror-coded.
+6. **Character identity / appearance / references:** Anonymous observer only as cropped hand/shoulder or distant silhouette. Do not attach any identity sheet, including Veil; no gender, faction, or defining design established.
+7. **Pose / action:** Only anonymous hand/shoulder crop; no gender, face, costume detail or precise location.
+8. **Expression / performance:** No expression readable.
+9. **Environment / props:** Photo contains Akira and Amaya together in neutral unspecified context; no date, landmark or additional person.
+10. **Lighting / palette:** Small neutral pool of light on paper, soft dark surroundings.
+11. **Motion / effects:** Static photo hold.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Unidentified observer location, night, background nondescript. Objective over-shoulder from behind anonymous figure, 55 mm; face entirely outside crop. Printed photo centered, one hand holds edge; environment dark but not horror-coded. Anonymous observer only as cropped hand/shoulder or distant silhouette. Do not attach any identity sheet, including Veil; no gender, faction, or defining design established. Only anonymous hand/shoulder crop; no gender, face, costume detail or precise location. No expression readable. Photo contains Akira and Amaya together in neutral unspecified context; no date, landmark or additional person. Small neutral pool of light on paper, soft dark surroundings. Static photo hold. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No identity clues, badge, weapon, logo, recognizable location, readable date or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P49 top-down close-up; red pen marks Amaya only in same photograph.
+16. **QC acceptance criteria:** One hand holds photo; both siblings visible; provenance unknown.
+
+### VISUAL LOCK — PANEL 49 — RED CIRCLE
+
+1. **Panel ID / story beat / purpose:** CH002-P49. Mark Amaya alone in the photograph with an ordinary red pen.
+2. **Scroll function / format:** Extreme top-down 1:1. One frozen image, paced for vertical reading.
+3. **Location / time:** Same unidentified observer location, night.
+4. **POV / camera:** Objective top-down close view, 70 mm feel without distortion.
+5. **Composition / blocking:** Photo fills frame; pen tip contacts simple matte red circle around Amaya only; Akira remains beside her outside circle.
+6. **Character identity / appearance / references:** Anonymous observer only as cropped hand/shoulder or distant silhouette. Do not attach any identity sheet, including Veil; no gender, faction, or defining design established.
+7. **Pose / action:** Anonymous hand grips pen with thumb/index/middle in natural alignment.
+8. **Expression / performance:** No face visible.
+9. **Environment / props:** Same photo as P48, ordinary red pen; no other marks.
+10. **Lighting / palette:** Neutral light on paper; red ink matte, not luminous.
+11. **Motion / effects:** Single pen-contact instant.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same unidentified observer location, night. Objective top-down close view, 70 mm feel without distortion. Photo fills frame; pen tip contacts simple matte red circle around Amaya only; Akira remains beside her outside circle. Anonymous observer only as cropped hand/shoulder or distant silhouette. Do not attach any identity sheet, including Veil; no gender, faction, or defining design established. Anonymous hand grips pen with thumb/index/middle in natural alignment. No face visible. Same photo as P48, ordinary red pen; no other marks. Neutral light on paper; red ink matte, not luminous. Single pen-contact instant. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No sigil, rune, glow, added writing, altered image, malformed grip or reflection revealing face. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** P50 holds on same marked photo; circle remains around Amaya alone.
+16. **QC acceptance criteria:** Matte red circle encloses Amaya only; Akira unmarked; image continuity exact.
+
+### VISUAL LOCK — PANEL 50 — TARGETED PHOTOGRAPH
+
+1. **Panel ID / story beat / purpose:** CH002-P50. End on the selectively marked photograph; identity and motive remain unknown.
+2. **Scroll function / format:** Tall final close-up 2:3. One frozen image, paced for vertical reading.
+3. **Location / time:** Same anonymous observer location, night.
+4. **POV / camera:** Objective close-up slightly above paper, 65 mm controlled shallow focus.
+5. **Composition / blocking:** Amaya's circled image sharp; Akira visible beside her but secondary; anonymous hand grips only paper edge.
+6. **Character identity / appearance / references:** Anonymous observer only as cropped hand/shoulder or distant silhouette. Do not attach any identity sheet, including Veil; no gender, faction, or defining design established.
+7. **Pose / action:** One hand at paper margin; rest of observer outside frame.
+8. **Expression / performance:** No expression visible.
+9. **Environment / props:** Same printed photo and red circle; no new annotation/device.
+10. **Lighting / palette:** Restrained directional light across paper, dark soft background, no horror contrast.
+11. **Motion / effects:** Static final hold.
+12. **Dialogue / narration / SFX:** NONE. Add lettering in post-production in the stated order; do not render text in art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same anonymous observer location, night. Objective close-up slightly above paper, 65 mm controlled shallow focus. Amaya's circled image sharp; Akira visible beside her but secondary; anonymous hand grips only paper edge. Anonymous observer only as cropped hand/shoulder or distant silhouette. Do not attach any identity sheet, including Veil; no gender, faction, or defining design established. One hand at paper margin; rest of observer outside frame. No expression visible. Same printed photo and red circle; no new annotation/device. Restrained directional light across paper, dark soft background, no horror contrast. Static final hold. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
+14. **Negative prompt / prohibitions:** No observer identity, emblem, weapon, explanatory text, animated circle, aura or supernatural clue. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
+15. **Continuity handoff:** Final image. Only established fact: unidentified observer has selectively marked Amaya; photo provenance and motive remain unknown.
+16. **QC acceptance criteria:** Amaya circled alone, Akira still visible/unmarked, no identifying clue.
+
+
+**Chapter 002 visual rebuild status:** 50/50 narrative panels now have matching 16-field execution locks. Reference mapping, lettering proofread, adjacent-panel artwork review, lineart/color generation and publisher approval remain separate gates. No artwork is claimed generated or approved.
