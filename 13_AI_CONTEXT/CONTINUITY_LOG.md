@@ -1754,3 +1754,21 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - “Lunar Heir” is the final title reveal. Its meaning remains unexplained; do not introduce “Tsukuyomi” or additional lore here.
 - Moonveil Pendant stays concealed, passive and in Amaya's custody. Akira remains injured and Stage 0.
 - Both scripts retain 50 sequential panels with matching 16-field locks; dialogue/SFX were cross-checked. Artwork and publisher approval remain pending.
+
+
+## Visual production continuity locks — Chapters 016–017
+### Chapter 016 — The Forgotten Name
+- Continue directly from Chapter 015's “Lunar Heir” line. The Envoy alone speaks “Tsukuyomi” as a bloodline designation; Amaya recognizes it but does not explain it.
+- The Envoy's carried record is a physical plate/booklet with a pale moon over an unfamiliar ancient landscape, visible only on its surface. It is not the Moonveil Pendant, a projection, or a flashback.
+- Amaya rejects imposed labels and asserts her own identity. The Envoy's claim about inherited obligations remains his institutional belief, not objective moral truth.
+- The street barrier ripples and contracts into a thinner uneven arc under unseen pressure. A brief hairline gap closes unevenly; no breach, portal, visible source, shattering, or disappearance is established.
+- The Envoy identifies the order as coming from “the Fallen Seraph”; “Astaroth” is the final reveal. Do not add hierarchy or explain the name.
+- Akira remains injured and Stage 0; Amaya remains exhausted; pendant remains passive and in Amaya's custody.
+### Chapter 017 — The Last Dinner
+- Siblings use the ordinary side passage after checking the immediate route; they do not cross the street-facing barrier. The barrier remains unresolved and the diner is only a temporary practical pause.
+- Diner booth by the window remains the fixed geography for Panels 06–42. Track menu, bills/coins, two meals, one shared side dish, phone, notebook, cup and leftovers without duplication or unexplained movement.
+- The siblings split the final piece of food equally. The spare apartment key is plain and mundane: introduced Panel 45, remains on the surface through Panel 47, enters Akira's pocket Panel 48.
+- Temporary resting room has no established ownership or implied occupant. The pendant remains concealed/passive in Amaya's custody.
+- Panel 50's only readable screen text is exactly: “If they come tonight, keep him out of this.” Recipient, affiliation, delivery status and reply remain unknown.
+- Akira's Chapter 011 injury and Amaya's exhaustion persist; no new ability, healing, silver defense or permanent safety is established.
+- Both chapters retain 50 sequential narrative panels and 50 matching 16-field visual locks; exact dialogue/SFX were checked. Artwork and publisher approval remain pending.
