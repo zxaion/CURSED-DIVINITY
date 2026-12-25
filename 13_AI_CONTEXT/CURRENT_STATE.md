@@ -1614,3 +1614,11 @@ Last updated: 2026-12-25
 - Chapter 001 now has detailed execution locks for Panels 01–20 of 50. Panels 21–50 remain pending; later chapters remain queued for sequential rebuild.
 - Preserved the original 50 narrative panels and their story beats. Akira remains in plain white sleepwear through Panel 14 and first appears in his canonical daily outfit in Panel 15.
 - Commit: `0df188fd3863914dfb78a7afef636e1f19d0aac3`.
+
+## 2026-12-25 — Chapter 001 visual execution rebuild COMPLETE (script specification)
+- [x] Expanded Panels 21–50 with full 16-field visual execution locks. Chapter 001 now has 50/50 narrative panels with matching visual locks in numerical order.
+- [x] Corrected the chapter-level Akira outfit authority: plain white sleep T-shirt in bedroom Panels 03–14; canonical daily outfit from Panel 15 onward. This resolves the former top-level wording that incorrectly implied the daily outfit applied while asleep.
+- [x] Locked breakfast table geography, entrance/keys, street watcher occlusion, classroom deduction, evening dinner dialogue, corridor transition, and final pendant handling.
+- [x] Preserved all 50 narrative panels and existing story beats. No artwork is claimed generated or publisher-approved.
+- **Remaining production gates:** verify/attach actual reference assets; final lettering proofread; adjacent-panel continuity review; lineart generation and approval; color pass; publisher visual approval. Chapter 001 is specification-complete, not artwork-complete.
+- Chapter file: `09_EPISODES/chapter_001_an_ordinary_day.md`.
