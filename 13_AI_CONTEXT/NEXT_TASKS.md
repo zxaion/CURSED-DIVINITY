@@ -1340,7 +1340,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Kept the Chapter 008 watcher unidentified and the red pupil anomaly restricted to Panel 50.
 - [x] Used the Red-Eyed Stranger approved sheet as a visual consistency reference in Chapter 009 without revealing story identity or lore; kept gradual visual reveal intact.
 - [x] Preserved Akira Stage 0, the ordinary alarm/sprinkler escape, and unresolved entity claims.
-- [ ] Next: Chapters 010 and 011, complete both chapters before reporting.
+- [x] Next: Chapters 010 and 011, complete both chapters before reporting.
 - [ ] Keep reference attachment, artwork generation, lettering proofread, adjacent-panel review, visual QC, and publisher approval as separate production gates.
 
 
