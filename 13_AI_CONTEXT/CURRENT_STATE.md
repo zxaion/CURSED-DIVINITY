@@ -1665,7 +1665,7 @@ Last updated: 2026-12-25
 - [x] Exact dialogue/SFX, including final off-panel line “The moon-blood is still there,” were checked against source panels.
 - **Total:** Chapters 001–009 now contain 450/450 narrative panels with 16-field written visual locks.
 - **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
-- **Next pair:** Chapters 010–011.
+- **Next pair at that checkpoint:** Chapters 010–011 (completed below).
 
 
 ## 2026-12-25 — Sequential visual execution rebuild: Chapters 010–011 complete
