@@ -1435,3 +1435,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Chapter 001 — An Ordinary Day: 50/50 panels generated and publisher-approved in chat. Generated image files still require repository asset archival; lettering/layout is separate.
 - [ ] Chapter 002 — The Lazy Genius: begin visual production with Panels 01–04; follow 3–5 panels/page, 9:16, full color, clear anime lineart, no dialogue balloons/text, SFX only where needed, and visible sequence numbers.
 - [ ] After each chapter, record generated-panel coverage, owner QC state, and asset-archive state separately. Do not conflate generated/approved visuals with repository-archived source files.
+
+
+## Visual production queue — updated 2026-12-25
+- [x] Chapter 002 — “The Lazy Genius”: Panels 01–50 completed and approved page-by-page by the owner in chat. Binary page-image archival in the repository remains a separate outstanding task; do not claim the image files are committed until verified.
+- [ ] Chapter 003 — “Breakfast War”: continue page-by-page visual production, 3–5 numbered panels per page, 9:16, full color with firm lineart, no dialogue balloons/text, SFX directly on artwork when specified. Page 01 (Panels 01–04) generated and awaiting owner QC.
+- Mandatory gate before every page: read the exact panel descriptions/prompts in the corresponding episode script; fetch the character sheet and current outfit specification for every character appearing; verify room, prop, furniture, lighting, and spatial continuity against approved previous pages. Never infer character design from memory when repository references are available.
+- After each page, stop for owner QC. “Lanjut/next” means approved; “revisi” means not approved and requires correction before advancing.
+- Mark a chapter's visuals complete only after every scripted panel is generated and owner-approved. Then update this queue and repository tracking; separately verify and record whether image assets have actually been archived.
