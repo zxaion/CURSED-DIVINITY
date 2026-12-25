@@ -1353,3 +1353,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Carry forward Chapter 011's new dark trace at the apartment entrance: origin unknown, not confirmed as the Chapter 005 trace or linked to Chapter 010 entity.
 - [ ] Next: Chapters 012 and 013, complete both chapters before reporting.
 - [ ] Keep reference attachment, artwork generation, lettering proofread, adjacent-panel review, visual QC, and publisher approval as separate production gates.
+
+
+## Visual rebuild progress — pair 012–013 (2026-12-25)
+- [x] Chapter 012 — A Normal Lie: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Chapter 013 — The Old Pendant: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Verified sequential panel IDs 01–50 and all 16 fields in each matching lock.
+- [x] Preserved Chapter 012's injury and Stage 0 restrictions, unresolved family surveillance/parent history, and exact extraction-message wording.
+- [x] Preserved Chapter 013's angle-dependent incomplete pendant pattern and all no-activation/no-reveal restrictions.
+- [ ] Complete final per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher sign-off as separate gates.
+- [ ] Next: Chapters 014 and 015, complete both before reporting.
