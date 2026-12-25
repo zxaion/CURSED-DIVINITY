@@ -1640,3 +1640,16 @@ Last updated: 2026-12-25
 - [x] Preserved all 100 narrative panels and story beats. No artwork generation or publisher visual approval is implied.
 - **Total:** Chapters 001–005 now have 250/250 narrative panels with 16-field visual execution locks.
 - **Next pair:** Chapters 006–007.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 006–007 complete
+- [x] Chapter 006 — The Invisible World: 50/50 narrative panels; 50 sequential panel locks, each containing all 16 mandatory fields.
+- [x] Chapter 007 — The Broken Moon: 50/50 narrative panels; 50 sequential panel locks, each containing all 16 mandatory fields.
+- [x] Verified panel numbering 01–50 in both scripts and 16/16 field coverage in every lock.
+- [x] Cross-checked all 100 panel dialogue blocks against the narrative source; all exact wording and speaker order match after normalizing line breaks/whitespace. SFX remain transcribed in the same field.
+- [x] Preserved Chapter 006's anonymous rooftop silhouette, ordinary Moon, ambiguous disappearing posts, and Amaya's limited admission.
+- [x] Preserved Chapter 007's physically whole Moon, angle-dependent continuity seam, localized distortion, indistinct symbols, static pendant, and unidentified observer.
+- [x] Akira and Amaya canonical wardrobe directives retained. Exact PNG reference filenames were not invented; reference attachment remains a production gate.
+- **Total:** Chapters 001–007 now contain 350/350 narrative panels with 16-field written visual locks.
+- **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
+- **Next pair:** Chapters 008–009.
