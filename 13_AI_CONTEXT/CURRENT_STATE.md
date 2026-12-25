@@ -1631,3 +1631,12 @@ Last updated: 2026-12-25
 - [x] Chapters 001–003 now have complete panel-by-panel visual specifications: 150 narrative panels / 150 visual locks.
 - **Remaining production gates:** verified reference attachment, final lettering proofread, adjacent-panel review, artwork lineart/color generation, artwork QC and publisher approval. Scripts are specification-complete, not artwork-complete.
 - **Next pair:** Chapters 004–005, in order.
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 004–005 complete
+- [x] Chapter 004 — The Unusual Visitor: 50/50 narrative panels; 50 sequential 16-field visual locks.
+- [x] Chapter 005 — A Strange Incident: 50/50 narrative panels; 50 sequential 16-field visual locks.
+- [x] Exact multi-speaker dialogue in panels 047 (Chapter 004) and 022 (Chapter 005) was checked against source scripts and retained in full.
+- [x] Amaya's canonical lavender-cardigan daily outfit is now the controlling costume for every appearance in Chapter 004; Akira's canonical outfit remains locked in both chapters.
+- [x] Preserved all 100 narrative panels and story beats. No artwork generation or publisher visual approval is implied.
+- **Total:** Chapters 001–005 now have 250/250 narrative panels with 16-field visual execution locks.
+- **Next pair:** Chapters 006–007.
