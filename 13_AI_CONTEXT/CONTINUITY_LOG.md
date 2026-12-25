@@ -1631,3 +1631,19 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - P39–48: Same apartment facade at dusk; evening interior and dinner table preserve Akira screen-left / Amaya screen-right. Amaya's concern grows subtly; Akira deflects; Amaya does not laugh. No reveal or ability use.
 - P49–50: Short corridor, warm living-area light fading into cool bedroom shadow. Amaya privately lifts a small old pendant from dark cloth; exactly one reflected silver glint, no emitted light, symbol, activation, or explanation.
 - Chapter 001 visual locks now cover Panels 01–50. Chapter is specification-complete only; asset mapping, artwork, continuity sign-off and publisher approval remain outstanding.
+
+## 2026-12-25 — Visual execution continuity locks: Chapters 002–003
+### Chapter 002 — The Lazy Genius
+- P01–10: Same classroom axis established from back-left toward front-right door; display board uses one rectangular face, two side supports and one rear brace. The brace is visibly unseated before the door closes and the board tips. No one is struck or stands in the fall zone.
+- P11–25: Accused student holds the marker; proximity is not proof. Akira observes rather than touching the unstable board. The teacher supervises a safe reset, brace is seated before the door test, and the board remains upright. No villain, sabotage or supernatural event is established.
+- P26–35: Same unnamed invitation classmate and paper stack recur. Akira accepts exactly one schedule sheet with his right hand, reviews it later in the afternoon, folds it once and stores it in his bag.
+- P36–45: Same apartment. Akira places bag against wall, removes high-top shoes at P38, and holds the single folded schedule sheet. Pendant drawer stays closed; Amaya says only that it is an old family object and does not reveal or handle it.
+- P46–50: Same apartment at nightfall. Observer sees only indistinct silhouettes through a window; cannot read/hear conversation. A printed photo shows both siblings in unspecified context; a matte red circle marks Amaya alone. Photo provenance, observer identity and motive remain unknown.
+### Chapter 003 — Breakfast War
+- P01–12: Same compact kitchen; single bread heel, one fruit bowl, and fixed food count. Amaya divides remaining bread fairly; no food duplication. All Amaya appearances use latest canonical lavender-cardigan outfit.
+- P13–18: Kitchen/refrigerator/short-hallway geometry remains fixed. Bathroom door stays closed until Amaya passes Akira and closes it. Phone display is an abstract clock only; no exact time or app text.
+- P19–24: One grocery list with stable doodle positions; Amaya crosses out snacks until exactly one remains. Breakfast then settles; no additional food appears.
+- P25–36: Plain unmarked envelope and folded note remain beside list. Cash is shown only partly inside envelope, without denomination or amount. Akira closes and accepts it; envelope is placed in his bag. The same closed food container introduced at P29 is handed to him at P36.
+- P37–44: Amaya's packed handbag remains with her through departure. Contents are not disclosed. She leaves through apartment entrance; Akira remains inside. Dialogue does not disclose her destination or purpose.
+- P45–50: The anonymous observer from Chapter 002 watches Amaya from across the road. Phone graphic is only one abstract line/bar with a small electronic beep; the indicator pauses without result. Amaya remains unaware; no successful identification or device capability is confirmed.
+- All new outfit locks use Amaya's current approved daily cardigan outfit; no older homewear variation carries forward.
