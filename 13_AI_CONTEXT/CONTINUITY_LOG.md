@@ -1822,3 +1822,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The perception test is a small controlled optical misalignment beside a concrete support. Akira observes it through ordinary visual comparison; it is not NULL SIGHT, NULL TRACE, a portal, an awakening, or a power grant.
 - Akira remains injured and Stage 0; Amaya remains missing and unseen; pendant remains passive and in Akira's possession.
 - Both chapters retain 50 sequential panels and 50 matching 16-field locks; exact dialogue/SFX checked with zero mismatches. Artwork and publisher approval remain pending.
+
+
+### Visual-lock continuity — Chapters 024–025
+- Chapter 024 continues directly from Chapter 023 in the same disused transit maintenance corridor. Soren's initial waist-high geometric boundary and later compact field plane are distinct staged field actions; retain their geometry and position exactly as scripted.
+- Akira crosses the initial barrier to help the trapped civilian. The civilian frees themself by slipping out of the caught jacket and escapes uninjured. Akira's ordinary strike is ineffective; the entity knocks him into empty crates, aggravating the existing Chapter 011 injury. Do not add a separate injury or diagnosis.
+- Akira remains Stage 0; his observation of the entity's weight shift is ordinary inference and provides no exploitable combat advantage. Soren redirects the entity with a narrow controlled field; it withdraws into the side passage and is not killed or identified.
+- Amaya remains missing and unseen. Moonveil Pendant remains passive and in Akira's possession; no reaction to the entity or instrument.
+- Chapter 024's final instrument reading remains preliminary and contradictory: outer trace zero, deeper measurement beyond scale. No diagnosis or explanation.
+- Chapter 025 begins immediately with transfer to the Eclipse Order secure assessment suite. Preserve corridor, room, chair, console, observation glass, sample station, marked staff line and short mechanical rail geometry.
+- Assessment is consent-first and non-invasive. No stable Eidolon path is selected. The field contour briefly drops from the instrument display only; no visible void or bodily effect.
+- The reference sample remains inside its intact capsule; its internal geometric structure briefly loses alignment, but containment holds and causation is unproven. Akira's headache and subjective blank last only a few seconds; no vision, memory, or ability.
+- Competing hypotheses remain unresolved. Soren argues against detention without evidence but does not guarantee protection or finding Amaya. Final screen wording remains exactly “UNREGISTERED ANOMALY — NULL SIGNATURE,” a warning label, not a diagnosis or confirmed power.
+- Both chapters retain 50 sequential panels and 50 matching 16-field locks; exact dialogue/SFX checked with zero mismatches. Artwork and publisher approval remain pending.
