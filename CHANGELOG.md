@@ -1649,3 +1649,12 @@
 - Used verified Akira and Amaya character-sheet paths; no unverified reference filenames were invented.
 - Chapters 001–021 now total 1,050/1,050 specification-locked panels. Reference attachment, lettering proofread, adjacent-panel visual review, artwork generation, artwork QC and publisher approval remain separate pending gates.
 - Next pair: Chapters 022–023.
+
+
+## 2026-12-25 — Chapter 022–023 visual execution rebuild completed
+- Added 50 complete 16-field panel visual execution locks to Chapter 022 — The Unknown Symbol and 50 to Chapter 023 — The First Hunter.
+- Verified both chapters retain 50 sequential narrative panels and have 50 matching sequential locks; every lock contains exactly 16 numbered fields.
+- Cross-checked exact dialogue and SFX for all 100 panels against their source panels; no mismatches found.
+- Preserved the partial insignia evidence, ordinary research methods, passive pendant, unidentified creature/figures, sealed door, Akira's injury and Stage 0, Soren's limited introduction, and bounded perception test.
+- Reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC and publisher approval remain separate pending gates. No artwork is claimed generated or approved.
+- Next pair: Chapters 024–025.
