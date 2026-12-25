@@ -1565,3 +1565,12 @@
 - Cross-checked full dialogue against the source, including multi-speaker exchanges; aligned Chapter 004 Amaya outfit references to the current approved canonical daily outfit.
 - Chapters 001–005 now total 250 panel specifications. No artwork is claimed generated or publisher-approved.
 - Next batch: Chapters 006–007.
+
+
+## 2026-12-25 — Chapter 006–007 visual execution rebuild completed
+- Added 50 complete 16-field panel visual locks to Chapter 006 — The Invisible World and 50 to Chapter 007 — The Broken Moon.
+- Verified 50 narrative panels and 50 sequential visual locks per chapter; all 100 locks contain exactly 16 numbered fields.
+- Cross-checked all 100 dialogue blocks against their narrative source, preserving exact wording and speaker order; SFX are carried into the visual lock lettering field.
+- Preserved the ordinary Moon in Chapter 006, anonymous rooftop silhouette, Chapter 007's physically whole Moon and angle-dependent seam, localized city anomalies, inactive pendant, and unidentified observer.
+- Kept character reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval as separate pending gates. No artwork is claimed generated or approved.
+- Chapters 001–007 now total 350 specification-locked panels. Next batch: Chapters 008–009.
