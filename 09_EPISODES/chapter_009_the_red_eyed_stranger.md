@@ -1633,7 +1633,7 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 9. **Environment and props:** Generic apartment blocks, rooftops, and distant streetlights. Do not identify the Kurogane residence or establish which window belongs to Amaya.
 10. **Lighting and palette:** Nightfall blue-grey ambient sky with restrained warm window lights. The single lit upper window is a visual accent, not a supernatural beacon.
 11. **Motion and effects:** Minimal city ambience only. No beam, tracking effect, aura, moving silhouette, or supernatural signal.
-12. **Dialogue / narration / SFX:** Stranger (off-panel): “The moon-blood is still there.” SFX: NONE. Preserve as a voice-over across the cut; no visible speaker.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger (off-panel): “The moon-blood is still there.” Exact SFX/ambience: NONE. Preserve as a voice-over across the cut; no visible speaker.
 13. **Image-generation prompt:** Premium owner-approved anime/Korean manhwa WEBTOON final wide cityscape at nightfall, generic residential blocks and several ordinary windows, one upper apartment window softly illuminated, distant atmospheric depth, no visible figure, no identifiable building, no supernatural beam, no text.
 14. **Negative prompt / prohibitions:** No stranger visible, no face, no silhouette, no window observer, no confirmation of entry or surveillance, no identifiable Kurogane apartment, no moon symbol, no blood imagery, no beam, no aura, no text, no captions, no balloon, no watermark.
 15. **Continuity handoff:** End the chapter with the stranger's claim unresolved. Do not show the entity entering the residence or watching Amaya directly. Preserve the uncertainty established in Panels 42–49.
