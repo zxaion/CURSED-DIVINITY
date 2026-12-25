@@ -1342,3 +1342,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Akira Stage 0, the ordinary alarm/sprinkler escape, and unresolved entity claims.
 - [ ] Next: Chapters 010 and 011, complete both chapters before reporting.
 - [ ] Keep reference attachment, artwork generation, lettering proofread, adjacent-panel review, visual QC, and publisher approval as separate production gates.
+
+
+## Visual rebuild progress — pair 010–011 (2026-12-25)
+- [x] Chapter 010 — Don't Touch My Sister: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Chapter 011 — The First Wound: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Verified sequential IDs 01–50, 16/16 fields per lock, and exact dialogue/SFX alignment for all 100 panels.
+- [x] Corrected Chapter 010 apartment/lobby geography, sign-stand continuity, single-pulse timing, and stale blocking after the confrontation.
+- [x] Preserved Amaya's bounded early expression and Akira's Stage 0 status; Chapter 011 first aid remains ordinary.
+- [ ] Carry forward Chapter 011's new dark trace at the apartment entrance: origin unknown, not confirmed as the Chapter 005 trace or linked to Chapter 010 entity.
+- [ ] Next: Chapters 012 and 013, complete both chapters before reporting.
+- [ ] Keep reference attachment, artwork generation, lettering proofread, adjacent-panel review, visual QC, and publisher approval as separate production gates.
