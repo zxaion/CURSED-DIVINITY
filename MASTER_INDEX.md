@@ -526,3 +526,9 @@
 ## Visual production status
 - Chapter 001 — An Ordinary Day: 50/50 panels generated and publisher-approved in chat; source-image archival to the repository and final lettering/layout remain pending. See [Chapter 001 visual production record](09_EPISODES/chapter_001_an_ordinary_day.md#visual-production-closeout--2026-12-25).
 - Current visual production: Chapter 002 — The Lazy Genius, Panels 01–04.
+
+
+## Visual production status
+- **Chapter 002 — The Lazy Genius:** 50/50 panels generated and owner-approved page-by-page in chat. Repository binary-image archival is not yet verified; approval status must not be confused with asset archival.
+- **Chapter 003 — Breakfast War:** in production. Page 01 (Panels 01–04) generated; awaiting owner QC.
+- Production rules: 3–5 numbered panels per page, 9:16; full color with clear, deliberate lineart; no dialogue balloons or dialogue text; SFX included directly only where specified. Before each generation, consult the exact panel script and all relevant character/outfit/environment/prop references in the repository.
