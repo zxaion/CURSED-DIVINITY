@@ -1321,3 +1321,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Verified exact dialogue against the source, including multi-speaker panels; corrected Chapter 004 Amaya outfit authority to current canonical design.
 - [ ] Next: Chapters 006 and 007, in numerical order.
 - [ ] Keep artwork generation, reference attachment, lettering proofread, adjacent-panel review, visual QC and publisher approval as separate gates.
+
+
+## Visual rebuild progress — pair 006–007 (2026-12-25)
+- [x] Chapter 006 — The Invisible World: 50/50 panels with 50 complete 16-field visual locks.
+- [x] Chapter 007 — The Broken Moon: 50/50 panels with 50 complete 16-field visual locks.
+- [x] Verified all 16 numbered fields in all 100 locks and exact dialogue/speaker order against source panels.
+- [x] Preserved lunar continuity, pendant inactivity, anonymous observer boundaries, and Chapter 006's ordinary-Moon restriction.
+- [x] Updated wardrobe authority to the current Akira and Amaya canonical looks; exact PNG attachment is still required at image-generation time.
+- [ ] Next: Chapters 008 and 009, complete both chapters before reporting.
+- [ ] Keep artwork generation, reference attachment, lettering proofread, adjacent-panel review, visual QC and publisher approval as separate gates.
