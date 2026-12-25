@@ -624,7 +624,7 @@ Amaya reaches him after the presence withdraws. Her anger gives way to fear, and
 - [x] Second hostile presence remains unidentified.
 - [x] Injury is consequential but depicted non-graphically.
 - [x] Residue disappearance is shown as an observation, not explained as a power.
-- [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
+- [x] Written panel-by-panel visual locks are complete. [ ] Panel artwork, lettering, visual QC, and publisher approval remain pending.
 
 
 ---
@@ -1595,7 +1595,7 @@ This execution layer expands camera, staging, acting, geography, prop continuity
 ## 8. Visual production acceptance checklist
 
 - [ ] Original story remains exactly 50 sequential panels, 01–50.
-- [ ] Detailed execution layer contains exactly 50 sequential entries, 01–50.
+- [x] Detailed execution layer contains exactly 50 sequential 16-field visual locks, 01–50.
 - [ ] Akira's initial soreness is distinct from the new parking-structure injury; neither is depicted graphically.
 - [ ] The second hostile presence remains visually unidentified and unlinked to the Red-Eyed Stranger or any named faction.
 - [ ] Amaya uses ordinary first aid only; no lunar pulse or supernatural healing recurs.
