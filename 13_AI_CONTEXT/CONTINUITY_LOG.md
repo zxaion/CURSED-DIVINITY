@@ -1733,3 +1733,24 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya recovers the pendant and keeps it passive. Her line that it was never meant to answer Akira is dialogue, not an explanation of the object's function or intended recipient.
 - Akira's Chapter 011 injury and Stage 0 status remain unchanged.
 - Both chapters retain 50 sequential panels and 50 corresponding 16-field visual locks each; artwork and publisher approval remain pending.
+
+
+## Visual production continuity locks — Chapters 014–015
+### Chapter 014 — The Night Visitors
+- Building lights fail progressively floor by floor; do not render a simultaneous citywide blackout or reveal the cause.
+- Figures first appear in reflections and only later in the corresponding physical hallway. Keep reflection optics coherent; do not establish teleportation, portals, or a mechanism.
+- Intruders remain anonymous humanlike silhouettes. No face, species, faction, insignia, rank, weapon, leader or identity is established.
+- Akira uses only ordinary household objects and a fire door to delay an intruder. He remains Stage 0, injured and physically limited; no combat upgrade or supernatural perception.
+- Amaya's silver seal blocks one corridor temporarily and costs her visible strength. It does not attack, injure, destroy or defeat an intruder; fatigue persists.
+- The street barrier is already in place at the glass exit. Its creator, limits, source, opening and mechanics remain unknown.
+- Moonveil Pendant remains passive, concealed and in Amaya's custody.
+### Chapter 015 — The Man in Black
+- Continue the same lobby, glazed exit, exterior barrier, fixed column and partly obscured service-corridor door from Chapter 014. Do not shift the spatial layout.
+- The Envoy is an adult human-facing man in plain immaculate dark formal clothing. He has no verified character sheet in the mapped references; do not invent a filename, personal name, insignia, species, rank or faction design. He identifies himself only as “the Envoy.”
+- Distant silhouettes remain indistinct and unidentified.
+- The Envoy's offer is conditional and does not guarantee Akira's safety. His family knowledge source and sender remain unknown.
+- Amaya's service-corridor signal is noticed; Akira stops when warned. No successful escape attempt occurs.
+- Amaya's silver defense is a narrow temporary partition that delays but does not attack or defeat the Envoy. It fades and further exhausts her.
+- “Lunar Heir” is the final title reveal. Its meaning remains unexplained; do not introduce “Tsukuyomi” or additional lore here.
+- Moonveil Pendant stays concealed, passive and in Amaya's custody. Akira remains injured and Stage 0.
+- Both scripts retain 50 sequential panels with matching 16-field locks; dialogue/SFX were cross-checked. Artwork and publisher approval remain pending.
