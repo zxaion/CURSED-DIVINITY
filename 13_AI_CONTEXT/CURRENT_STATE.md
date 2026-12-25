@@ -1793,3 +1793,15 @@ Last updated: 2026-12-25
 - Chapter 003 — “Breakfast War”: visual production started. Page 01 covers Panels 01–04 in one 9:16 full-color page; status: AWAITING OWNER QC.
 - Mandatory pre-generation gate reaffirmed: fetch the exact panel specification from the chapter script and inspect every appearing character's current character sheet and outfit specification; also check environment/prop continuity against approved prior pages.
 - Current visual format: 3–5 numbered panels per page (4 as default when pacing allows), 9:16, full color with clearly defined lineart, no dialogue balloons or dialogue text; render only specified SFX directly in the artwork.
+
+
+## 2026-12-26 — Chapter 002 editorial revision
+- Chapter 002 — The Lazy Genius revised from 50 to 54 panels; script, Section 5A and 16-field visual locks synchronized.
+- Final numbering 01–54 verified in all three layers: 54 narrative panels, 54 Section 5A entries, 54 visual locks; each visual lock has exactly 16 numbered fields.
+- Four inserted beats: P10 door hand releases and door begins closing; P15 unnamed teacher enters and asks “What happened? Is anyone hurt?”; P41 Akira retrieves the folded schedule from his bag; P46 Akira sees only a corner of dark cloth in a slightly open drawer.
+- Original panel mapping: 01–09→01–09; 10–13→11–14; 14–38→16–40; 39–42→42–45; 43–50→47–54. New panels occupy P10, P15, P41 and P46.
+- Classroom request conversation now occurs inside the classroom near the door. P04 support misalignment is subtle. The post-fall clue is a straight tab partly inserted but not locked into an intact, untorn slot; no dust trace. Akira's revised explanation is exact at P22.
+- Amaya says “An old pendant” at P47 and closes the drawer. P48 retains “It's an old family object” with the drawer closed. Akira never sees or touches the pendant; only the dark cloth corner is visible at P46.
+- All other dialogue, character identities, approved outfits, principal event order, no-supernatural rule, unidentified watcher and final red-circled Amaya photograph are preserved.
+- The previous Chapter 002 Phase 20 PASS from 2026-12-25 is explicitly SUPERSEDED; this 54-panel DRAFT requires a fresh audit and publisher review.
+- Artwork is not generated or approved by this revision. Lettering, visual QC and publisher sign-off remain pending.
