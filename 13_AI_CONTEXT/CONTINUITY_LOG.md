@@ -1791,3 +1791,23 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The prepared spatial threshold remains unexplained and its destination unseen. The kidnappers depart; no rescue or interruption occurs.
 - Final broken-moon brightening has no demonstrated connection to the pendant. Akira remains alone, injured and Stage 0.
 - Both chapters have 50 sequential panels and matching 16-field locks; all dialogue/SFX were checked. Artwork and publisher approval remain pending.
+
+
+
+## Visual production continuity locks — Chapters 020–021
+### Chapter 020 — Empty Room
+- Continues immediately after Chapter 019. Akira remains exhausted and injured; Stage 0. Do not add diagnosis, recovery interval, power, special perception or combat.
+- Amaya remains missing after the extraction. No present-day cutaway, location, condition, voice, dream or new communication from her.
+- Apartment damage and furniture positions follow Chapter 019. Untouched breakfast items and two cups remain in their established kitchen positions; Amaya's emergency bag is absent; pendant cloth remains in the apartment.
+- Moonveil Pendant is in Akira's custody and remains dark/passive. Panel 44 is a single reflected moonlight glint only; no activation, signal, image, message, map or readable pattern.
+- Police/responders use ordinary visible evidence and remain unaware of supernatural events. Akira's statement is deliberately limited; no secret authority knowledge is implied.
+- Exact final message remains: “If you want your sister alive, stop looking.” Sender and access method remain unknown.
+### Chapter 021 — No Way Back
+- Akira continues injured and Stage 0; all investigation is ordinary observation and public information.
+- The message trace ends at a disposable relay/shared public network. No sender, person, device, address or actionable route is identified.
+- Civilian witness recollection remains subjective and incomplete. Do not depict memory alteration or infer a supernatural cause.
+- The passerby is innocent and unrelated. Akira does not touch, threaten, block, chase or follow them; he recognizes the unsupported accusation, apologizes and disengages.
+- The second exact message remains: “You can't afford to keep asking questions. You have nothing left to lose except what remains.” Sender identity and relationship to the first message remain unresolved.
+- Plain spare key remains ordinary. Akira compares only the incomplete curved line and broken cross-stroke in his existing sketch and surviving record; no complete insignia, faction, location or organization is identified.
+- The pendant remains passive and is not the investigative lead. It is packed with its cloth in Panel 48; papers and notebook remain accessible.
+- Both chapters retain 50 sequential narrative panels and 50 matching 16-field locks; exact dialogue/SFX were checked. Artwork and publisher approval remain pending.
