@@ -521,3 +521,8 @@
 
 ## Visual production standards
 - [Panel Visual Execution Standard](11_VISUAL_BIBLE/panel_visual_execution_standard.md)
+
+
+## Visual production status
+- Chapter 001 — An Ordinary Day: 50/50 panels generated and publisher-approved in chat; source-image archival to the repository and final lettering/layout remain pending. See [Chapter 001 visual production record](09_EPISODES/chapter_001_an_ordinary_day.md#visual-production-closeout--2026-12-25).
+- Current visual production: Chapter 002 — The Lazy Genius, Panels 01–04.
