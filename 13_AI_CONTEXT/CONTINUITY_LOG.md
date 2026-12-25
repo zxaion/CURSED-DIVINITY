@@ -1855,3 +1855,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Generated artwork is considered owner-QC-approved in the conversation. Source-image archival to the repository remains pending and must not be represented as complete.
 - Visual production advances to Chapter 002 — The Lazy Genius, beginning Panels 01–04.
 - Publisher's current page specification: 3–5 panels per page, 9:16 canvas, full color with clear anime lineart, no dialogue balloons or dialogue text, SFX embedded when appropriate, visible sequential panel numbers.
+
+
+### Chapter 002 editorial revision — 2026-12-26
+- Final panel order is 54 panels. New panels: P10 door release/closing arc; P15 teacher arrival and exact safety question; P41 schedule retrieval from bag; P46 drawer/cloth glimpse. Original numbering maps as recorded in the chapter's Editorial Revision Note.
+- Classroom P05–P08 are inside the classroom near the door, not in the corridor. P04's support irregularity is only faintly visible and not emphasized.
+- Rear support mechanism: a straight tab is partly inserted into its receiving slot but not fully locked; tab is not bent; slot edges are intact and not torn. No dust outline, dust trail or dust clue. The student's release of the door and its ordinary closing movement precede the board fall in separate panels.
+- Teacher enters after the accusation at P15 and asks exactly: “What happened? Is anyone hurt?” Teacher remains unnamed.
+- P22 exact dialogue: “The tab isn't bent, and the slot isn't torn. It wasn't locked in. The door moved, and the board shifted.”
+- The single folded schedule remains the same prop: folded/stored in Akira's bag, retrieved at P41, then noticed by Amaya in P42 and placed on the table afterward.
+- P46 shows a slightly open drawer with only a small corner of dark cloth. Akira does not touch the drawer, cloth or pendant. P47 dialogue is Akira: “What's wrapped in that cloth?” Amaya: “An old pendant.” Amaya closes the drawer. P48 drawer remains closed and Amaya says: “It's an old family object.” No origin/function is disclosed.
+- Pendant stays wrapped, passive and in Amaya's custody. No supernatural power or effect occurs. The unidentified watcher and final red-circled photograph remain unchanged.
+- Previous 2026-12-25 Chapter 002 PASS audit is superseded by the revised DRAFT; fresh audit/publisher review pending.
