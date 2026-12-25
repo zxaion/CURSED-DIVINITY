@@ -1372,3 +1372,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Akira's injury and Stage 0 restrictions, Amaya's cumulative seal fatigue, unidentified intruders, barrier uncertainty, Envoy anonymity and the unexplained “Lunar Heir” title.
 - [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher sign-off as separate gates.
 - [ ] Next: Chapters 016 and 017, complete both before reporting.
+
+
+## Visual rebuild progress — pair 016–017 (2026-12-25)
+- [x] Chapter 016 — The Forgotten Name: 50/50 narrative panels; 50 complete 16-field visual locks.
+- [x] Chapter 017 — The Last Dinner: 50/50 narrative panels; 50 complete 16-field visual locks.
+- [x] Verified sequential narrative/lock IDs 01–50, exactly 16 fields per lock, and exact dialogue/SFX alignment for all 100 panels.
+- [x] Preserved the Chapter 016 bloodline/record/barrier/Astaroth boundaries and Chapter 017's temporary safety interval, injury/fatigue continuity, diner geography, key handoff, and exact encrypted message.
+- [ ] Complete reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher sign-off as separate production gates.
+- [ ] Next pair: Chapters 018 and 019; complete both before reporting.
