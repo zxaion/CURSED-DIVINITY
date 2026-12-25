@@ -1619,6 +1619,26 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 15. **Continuity handoff:** Carry forward exact character screen positions, wardrobe, bag/phone/notebook hand, prop placement, wetness, reflections, architecture, time, and knowledge. Update only the state changed by this panel. Next panel inherits the resulting state; no prop teleportation, impossible reflection, unmotivated axis reversal, or sudden identity detail reveal.
 16. **QC acceptance criteria:** (a) Identity/reference and costume match; (b) camera and geography match the source; (c) hands, face, and anatomy are correct; (d) exact dialogue/SFX preserved and absent from artwork; (e) no forbidden lore/reveal/effect; (f) continuity handoff and physical optics pass. Check identity, anatomy, camera geography, props, and the absence of unscripted reveals.
 
+
+### PANEL 50 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** 009-50. Far across the city, one upper apartment window is illuminated. The stranger's voice carries over the cut, but its source remains visually unconfirmed.
+2. **Scroll function and format:** Final wide vertical cityscape, approximately 9:16; use a quiet, distant closing image with ample sky and urban negative space.
+3. **Location and time:** Generic city residential skyline at nightfall; exact building, address, travel distance, and target window OPEN.
+4. **POV and camera:** Objective long wide shot from an unspecified elevated or street-level city vantage; do not imply Akira's exact physical position.
+5. **Composition and blocking:** Multiple residential blocks and scattered windows; one upper-floor window glows softly. No person or silhouette appears in or near the window. Preserve broad city depth.
+6. **Character identity and appearance:** No visible character. The stranger is off-panel and unlocated; do not attach a visible character reference to the final image.
+7. **Pose and action:** NONE. The image is a static city view; only the off-panel voice continues across the cut.
+8. **Expression and performance:** NONE; no visible face or character performance.
+9. **Environment and props:** Generic apartment blocks, rooftops, and distant streetlights. Do not identify the Kurogane residence or establish which window belongs to Amaya.
+10. **Lighting and palette:** Nightfall blue-grey ambient sky with restrained warm window lights. The single lit upper window is a visual accent, not a supernatural beacon.
+11. **Motion and effects:** Minimal city ambience only. No beam, tracking effect, aura, moving silhouette, or supernatural signal.
+12. **Dialogue / narration / SFX:** Stranger (off-panel): “The moon-blood is still there.” SFX: NONE. Preserve as a voice-over across the cut; no visible speaker.
+13. **Image-generation prompt:** Premium owner-approved anime/Korean manhwa WEBTOON final wide cityscape at nightfall, generic residential blocks and several ordinary windows, one upper apartment window softly illuminated, distant atmospheric depth, no visible figure, no identifiable building, no supernatural beam, no text.
+14. **Negative prompt / prohibitions:** No stranger visible, no face, no silhouette, no window observer, no confirmation of entry or surveillance, no identifiable Kurogane apartment, no moon symbol, no blood imagery, no beam, no aura, no text, no captions, no balloon, no watermark.
+15. **Continuity handoff:** End the chapter with the stranger's claim unresolved. Do not show the entity entering the residence or watching Amaya directly. Preserve the uncertainty established in Panels 42–49.
+16. **QC acceptance criteria:** (a) One lit upper window among ordinary buildings; (b) no visible speaker or silhouette; (c) exact off-panel dialogue retained; (d) no identifiable residence or exact location; (e) no supernatural signal effect; (f) chapter ends on unresolved threat.
+
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
 **Chapter:** 009 — The Red-Eyed Stranger  
