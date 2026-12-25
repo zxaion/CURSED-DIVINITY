@@ -1,6 +1,8 @@
 # CHAPTER 002 — THE LAZY GENIUS
 
 **AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use the former broad white jacket panels, blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
+
+**AMAYA OUTFIT LOCK — 2026-12-25:** The latest owner-approved daily outfit in 04_CHARACTERS/amaya_daily_outfit.md overrides every older "Elegant Casual" or homewear variation in this chapter. Use cool lavender knitted cardigan, plain black high-neck top, charcoal pleated skirt, black tights, simple black shoes, silver-lavender hair, violet eyes and dark-violet star earrings in every appearance.
 ## Complete Vertical WEBTOON Production Script — Detailed Panel Execution Blueprint
 
 **Project:** SEVEN SAGA  
@@ -30,7 +32,7 @@ At home, Akira asks about the old pendant. Amaya gives only the already-establis
 
 - Akira is 17 (working profile) and wears the same approved revised canonical daily outfit established for Chapter 001: predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white T-shirt, dark trousers, blue accent/strap, and black-white-blue high-top sneakers. Preserve the exact Chapter 001 outfit design.
 - Akira's identity remains consistent: layered messy deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build.
-- Amaya is 21 (working profile) and uses the approved identity reference: long silver-lavender layered hair, violet eyes, elegant facial identity, and dark-violet star-shaped dangling earrings. For the home scene, use her established Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, and minimalist black ankle boots.
+- Amaya is 21 (working profile) and uses the approved identity reference: long silver-lavender layered hair, violet eyes, elegant facial identity, and dark-violet star-shaped dangling earrings. For every appearance in this chapter, use the latest owner-approved canonical daily outfit from `04_CHARACTERS/amaya_daily_outfit.md`: cool lavender knitted button-front cardigan, plain black high-neck top, charcoal/black pleated skirt, black tights, understated black shoes, silver-lavender hair, violet eyes and dark-violet star earrings. Do not use an earlier homewear variation.
 - The pendant is described only as an old family object. Do not establish who made it, when it was made, why Amaya has it, or what it does.
 - The pendant does not speak, project symbols, show memories, provide coordinates, reveal a hidden image, or reliably respond to Akira.
 - No supernatural power, transformation, aura, curse, or unexplained visual effect occurs in this chapter.
@@ -53,7 +55,7 @@ Use the project-wide owner-approved premium anime-stylized illustration directio
 
 **AKIRA ANCHOR:** Match the owner-approved Akira reference and Chapter 001. Medium-length layered messy deep-black hair with irregular fringe, deep-black eyes, refined youthful face, tall lean-athletic proportions. revised canonical daily outfit predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only) over a plain white T-shirt, black cargo joggers with blue hanging straps, blue accent/strap, black-white-blue high-top sneakers. Calm observant gaze; dry, understated expressions.
 
-**AMAYA ANCHOR:** Match the owner-approved Amaya reference. Long, voluminous silver-lavender layered hair, luminous violet eyes, elegant mature-young facial identity, dark-violet star-shaped dangling earrings with metallic details. Elegant Casual Design 01: fitted black high-neck top, soft lavender cardigan, dark charcoal pleated skirt, black tights, minimalist black ankle boots. Her expression is natural and scene-dependent.
+**AMAYA ANCHOR:** Match the owner-approved Amaya reference. Long, voluminous silver-lavender layered hair, luminous violet eyes, elegant mature-young facial identity, dark-violet star-shaped dangling earrings with metallic details. Canonical daily outfit: cool lavender knitted button-front cardigan, plain black high-neck top, charcoal/black pleated skirt, black tights, understated black shoes, silver-lavender hair, violet eyes and dark-violet star earrings. Her expression is natural and scene-dependent.
 
 **GENERAL NEGATIVE:** no photorealistic/live-action shift, no 3D game render, no chibi, no exaggerated facial distortion, no malformed hands, no extra or missing fingers, no duplicate people, no inconsistent faces, no outfit changes, no supernatural effects, no text, no watermark, no logo, no speech balloons.
 
@@ -692,7 +694,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - **Framing:** Medium interior shot from living area toward entrance. Akira enters frame-left; Amaya is visible in the midground near the living area.
 - **Blocking:** Akira sets his school bag beside the wall, not in the walkway. Amaya sorts a small number of ordinary household items.
 - **Performance:** Amaya's gaze lifts to greet him; Akira answers casually.
-- **Wardrobe:** Akira remains in revised canonical daily outfit from school. Amaya wears Elegant Casual Design 01. Keep earrings visible where angle allows.
+- **Wardrobe:** Akira remains in revised canonical daily outfit from school. Amaya wears the latest owner-approved canonical daily outfit: lavender knitted cardigan, black high-neck top, charcoal pleated skirt, black tights, simple black shoes, silver-lavender hair, violet eyes and star earrings. Keep these consistent.
 
 **PANEL 38 — Shoes**
 - **Framing:** Medium two-shot from entrance side, slightly above waist level.
@@ -818,7 +820,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 ## 7. Art and lettering QC checklist
 
 - [ ] Akira's face, hair, eyes, proportions, and revised canonical daily outfit match the approved reference and Chapter 001.
-- [ ] Amaya's face, silver-lavender hair, violet eyes, earrings, and Elegant Casual Design 01 match the approved reference.
+- [ ] Amaya's face, silver-lavender hair, violet eyes, star earrings, and canonical lavender-cardigan daily outfit match the approved references.
 - [ ] School and apartment environments remain contemporary and visually consistent.
 - [ ] The display-board mechanism is visually understandable and remains consistent across Panels 03–04 and 10–24.
 - [ ] No supernatural effects, symbols, or pendant activation are introduced.
