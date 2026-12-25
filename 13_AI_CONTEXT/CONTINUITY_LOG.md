@@ -1680,3 +1680,21 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Pendant engraving remains static and inactive; reflected streetlight is not emitted light. Amaya's whispered name stays indistinct and is not lettered.
 - Distant observer remains unidentified and is not linked to Chapter 002, 004, or 006 observers. No faction or recipient is identified.
 - Visual locks preserve both chapters' 50-panel sequence and exact dialogue/speaker order; artwork and publisher approval remain separate pending gates.
+
+
+## Visual production continuity locks — Chapters 008–009
+### Chapter 008 — Someone Is Watching
+- Akira's notebook contains only three rough location sketches: rooftop, street corner, and the Chapter 007 lunar-event intersection. Notes and Amaya's name remain illegible in artwork; no exact addresses or extra sightings.
+- Akira follows the distant figure at an ordinary pace after school. He is inexperienced and cautious, not a professional investigator or fighter.
+- Shop-window, bus-shelter, and parked-car reflections obey real glass angle, perspective, and light. The figure's apparent route anticipation remains unexplained; no teleportation or mirror ability is established.
+- Alley geography remains fixed: entrance, pipes, utility cabinet, closed gate, continuous wall. The watcher is absent in Panel 30, but no disappearance method or hidden exit is shown.
+- The cold sensation and voice saying “Akira” remain unexplained; no frost, breath plume, energy, telepathy label, or visible speaker.
+- Watcher remains unidentified and unlinked to earlier silhouettes. The red pupil anomaly occurs only in Panel 50; no full face or identity reveal.
+### Chapter 009 — The Red-Eyed Stranger
+- Red-Eyed Stranger character sheet is an internal visual consistency reference only. Do not reveal the character's name, species, faction, rank, motive, or information source in story dialogue or narration.
+- Gradual reveal is preserved: early concealment, scripted hair/face reveal, crimson concentric-ring irises first clearly visible in Panel 21; no premature signature detail or full creature reveal.
+- Arcade geography remains fixed: tiled wall camera-left, shop glass camera-right, closed kiosk, convex security mirror, alarm call point within reach, overhead sprinklers, and one exit. Reflections obey physical optics.
+- Entity's short-range speed is a hard motion cut, not teleportation. No portal, spatial fold, afterimage duplicate, or named ability.
+- Akira is pinned by jacket fabric, not throat. Escape comes from ordinary alarm activation, loosened grip, sprinklers, and incidental reflections/pedestrian movement. This is not a repeatable tactic or confirmed weakness; entity does not pursue.
+- Sprinkler evacuation remains orderly, without stampede, injury, or lasting harm. Akira remains Stage 0; no power, transformation, pendant activation, or confirmed residue connection.
+- “You are not the one they came for” and “The moon-blood is still there” remain entity claims, not objective exposition. Final voice is off-panel and not visually located at the apartment.
