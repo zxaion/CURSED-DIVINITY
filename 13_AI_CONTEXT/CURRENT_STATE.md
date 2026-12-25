@@ -1716,3 +1716,16 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–017 now contain 850/850 narrative panels with written 16-field visual locks.
 - **Not complete:** Reference attachment per panel, lettering proofread, artwork generation, adjacent-panel visual review, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
 - **Next pair:** Chapters 018–019.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 018–019 complete
+- [x] Chapter 018 — Fallen Light: 50/50 narrative panels; 50 matching sequential 16-field visual locks.
+- [x] Chapter 019 — The Abduction: 50/50 narrative panels; 50 matching sequential 16-field visual locks.
+- [x] Verified source panel IDs 01–50 and matching lock IDs 01–50 in each chapter; exactly 16 numbered fields per lock.
+- [x] Cross-checked exact dialogue and SFX for all 100 panels; no mismatches found.
+- [x] Chapter 018 preserves Astaroth as an unseen formless pale-light presence, the incomplete emblem and still pool, unnamed Black Seraphim operatives, Amaya's located-descendant status, pendant non-response, Akira's unclassified/apparently powerless status, and the exact final command. No abduction occurs in this chapter.
+- [x] Chapter 019 preserves Akira's existing injury and Stage 0 status, Amaya's exhaustion and deliberate choice to lower the unstable seal, the Envoy's barrier, the passive pendant's physical fall and recovery, the unexplained prepared threshold, and the broken-moon cliffhanger.
+- [x] Canonical Akira and Amaya outfits retained; no missing character/location reference filenames were invented.
+- **Total:** Chapters 001–019 now contain 950/950 narrative panels with written 16-field visual locks.
+- **Not complete:** Per-panel asset attachment, lettering proofread, artwork generation, adjacent-panel visual approval, artwork QC, and publisher signoff remain separate gates. No artwork is claimed generated or approved.
+- **Next pair:** Chapters 020–021.
