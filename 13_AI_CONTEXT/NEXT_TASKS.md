@@ -1402,3 +1402,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Chapter 021's ordinary relay limit, unresolved witness recollection, nonviolent self-correction, incomplete evidence comparison and no supernatural investigative shortcut.
 - [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate production gates.
 - [ ] Next pair: Chapters 022 and 023; complete both before reporting.
+
+
+## Visual rebuild progress — pair 022–023 (2026-12-25)
+- [x] Chapter 022 — The Unknown Symbol: 50/50 narrative panels; 50 complete 16-field visual locks.
+- [x] Chapter 023 — The First Hunter: 50/50 narrative panels; 50 complete 16-field visual locks.
+- [x] Verified sequential source/lock IDs 01–50, exactly 16 fields per lock, and exact dialogue/SFX alignment for all 100 panels; zero mismatches.
+- [x] Preserved the incomplete symbol lead, passive pendant, unidentified hostile presence and figures, sealed door, Akira's injury/Stage 0, Soren's bounded perception test, and unresolved rescue capability.
+- [ ] Complete verified per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate production gates.
+- [ ] Next pair: Chapters 024 and 025; complete both before reporting.
