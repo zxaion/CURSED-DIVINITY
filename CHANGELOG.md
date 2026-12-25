@@ -1615,3 +1615,14 @@
 - Mapped verified Akira and Amaya character sheets; did not invent reference assets for the Envoy or intruders.
 - Chapters 001–015 now total 750 specification-locked panels. Artwork generation, lettering, adjacent-panel visual review, artwork QC and publisher approval remain separate pending gates.
 - Next pair: Chapters 016–017.
+
+
+## 2026-12-25 — Chapter 016–017 visual execution rebuild completed
+- Added 50 complete 16-field panel visual locks to Chapter 016 — The Forgotten Name and 50 to Chapter 017 — The Last Dinner.
+- Verified both scripts retain 50 sequential narrative panels and have 50 matching sequential visual locks; every lock contains exactly 16 numbered fields.
+- Cross-checked exact dialogue and SFX for all 100 panels against their source panels.
+- Preserved Chapter 016's restrained Tsukuyomi designation, Amaya's agency, physical carried record, unresolved barrier pressure, and Astaroth cliffhanger without adding lore or a visible attacker.
+- Preserved Chapter 017's temporary side-passage departure, unresolved barrier, diner cooldown, injury/fatigue continuity, sibling food ritual, ordinary key handoff, and exact final message.
+- Applied current Akira and Amaya canonical wardrobe specifications; did not invent missing character/location reference assets.
+- Chapters 001–017 now total 850/850 specification-locked panels. Reference attachment, artwork generation, lettering proofread, adjacent-panel review, artwork QC and publisher approval remain separate pending gates.
+- Next pair: Chapters 018–019.
