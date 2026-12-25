@@ -1626,3 +1626,14 @@
 - Applied current Akira and Amaya canonical wardrobe specifications; did not invent missing character/location reference assets.
 - Chapters 001–017 now total 850/850 specification-locked panels. Reference attachment, artwork generation, lettering proofread, adjacent-panel review, artwork QC and publisher approval remain separate pending gates.
 - Next pair: Chapters 018–019.
+
+
+## 2026-12-25 — Chapter 018–019 visual execution rebuild completed
+- Added 50 complete 16-field panel visual locks to Chapter 018 — Fallen Light and 50 to Chapter 019 — The Abduction.
+- Verified both scripts retain 50 sequential narrative panels and have 50 matching sequential locks; every lock contains exactly 16 numbered fields.
+- Cross-checked exact dialogue and SFX for all 100 panels against the original scripts; no mismatches found.
+- Preserved Chapter 018's hidden chamber geography, Astaroth's unseen/abstract presence, anonymous Black Seraphim personnel, report boundaries and exact cliffhanger.
+- Preserved Chapter 019's planned abduction, Akira's injury and Stage 0, Amaya's deliberate choice, Envoy barrier, passive pendant custody change and unexplained threshold.
+- Retained canonical Akira and Amaya wardrobe instructions; no unverified reference filenames were invented.
+- Chapters 001–019 now total 950/950 specification-locked panels. Reference attachment, lettering proofread, artwork generation, adjacent-panel review, artwork QC and publisher approval remain separate pending gates.
+- Next pair: Chapters 020–021.
