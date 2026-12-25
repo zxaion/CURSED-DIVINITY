@@ -1704,3 +1704,15 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–015 now contain 750/750 narrative panels with written 16-field visual locks.
 - **Not complete:** Per-panel reference attachment, artwork generation, lettering proofread, adjacent-panel visual review, artwork QC, and publisher approval remain separate gates.
 - **Next pair:** Chapters 016–017.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 016–017 complete
+- [x] Chapter 016 — The Forgotten Name: preserved 50 narrative panels and added 50 matching sequential 16-field visual locks.
+- [x] Chapter 017 — The Last Dinner: preserved 50 narrative panels and added 50 matching sequential 16-field visual locks.
+- [x] Verified 50 narrative panels and 50 locks per chapter, panel IDs 01–50, exactly 16 numbered fields per lock, and exact dialogue/SFX transcription for all 100 panels.
+- [x] Preserved Chapter 016's Tsukuyomi bloodline designation without explanatory lore, Amaya's rejection of imposed identity, the Envoy's physical carried record, barrier instability without breach, and the Astaroth cliffhanger.
+- [x] Preserved Chapter 017's temporary side-passage departure, unresolved street barrier, diner cooldown, Akira's continuing injury, Amaya's exhaustion, shared final food ritual, ordinary spare key, and exact final encrypted message.
+- [x] Applied current Akira and Amaya canonical wardrobe specifications. No unverified Envoy, diner, or resting-room reference filenames were invented.
+- **Total:** Chapters 001–017 now contain 850/850 narrative panels with written 16-field visual locks.
+- **Not complete:** Reference attachment per panel, lettering proofread, artwork generation, adjacent-panel visual review, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
+- **Next pair:** Chapters 018–019.
