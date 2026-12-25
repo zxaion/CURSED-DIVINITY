@@ -1754,3 +1754,15 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–023 now contain 1,150/1,150 narrative panels with written 16-field visual locks.
 - **Not complete:** Per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
 - **Next pair:** Chapters 024–025.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 024–025 complete
+- [x] Chapter 024 — You Can't Fight Them: retained 50 narrative panels and added 50 sequential 16-field visual locks.
+- [x] Chapter 025 — The Unclassified Boy: retained 50 narrative panels and added 50 sequential 16-field visual locks.
+- [x] Verified both chapters: 50 source panels, 50 locks, IDs 01–50, exactly 16 numbered fields per lock, exact dialogue/SFX alignment; zero mismatches across 100 panels.
+- [x] Chapter 024 preserves Akira's existing injury aggravation and Stage 0 status, the civilian's safe escape, the barrier/field geometry, Soren's controlled Eidolon technique, entity withdrawal without death/identification, and the contradictory preliminary instrument result.
+- [x] Chapter 025 preserves the secure assessment-room geography, consent-first procedure, no stable Eidolon path, momentary instrument contour absence, contained sample disruption with unproven causation, brief subjective gap, competing hypotheses, and exact final warning label.
+- [x] Verified reference paths used where available: Akira, Soren Vale, and visual-only Nhalvek entity sheet. Unapproved staff/civilian/facility references remain text-lock only; no filenames invented.
+- **Total:** Chapters 001–025 now contain 1,250/1,250 narrative panels with written 16-field visual locks.
+- **Not complete:** Per-panel reference attachment in generation sessions, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
+- **Next pair:** Chapters 026–027.
