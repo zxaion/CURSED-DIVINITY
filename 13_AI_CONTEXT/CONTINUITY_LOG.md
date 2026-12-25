@@ -1835,3 +1835,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The reference sample remains inside its intact capsule; its internal geometric structure briefly loses alignment, but containment holds and causation is unproven. Akira's headache and subjective blank last only a few seconds; no vision, memory, or ability.
 - Competing hypotheses remain unresolved. Soren argues against detention without evidence but does not guarantee protection or finding Amaya. Final screen wording remains exactly “UNREGISTERED ANOMALY — NULL SIGNATURE,” a warning label, not a diagnosis or confirmed power.
 - Both chapters retain 50 sequential panels and 50 matching 16-field locks; exact dialogue/SFX checked with zero mismatches. Artwork and publisher approval remain pending.
+
+
+### Visual-lock continuity — Chapters 026–027
+- Chapter 026 has 55 narrative panels, intentionally within the required 45–70 range. Do not normalize it to 50 panels.
+- Akira's arrangement with the Eclipse Order is conditional, provisional and reviewable: temporary protection, selected records, a requested missing-person investigation and conditional supervised training after recovery/assessment. It is not unconditional membership or unrestricted access.
+- Akira agrees to limited cooperation only. He retains personal-effects custody; Moonveil Pendant remains wrapped, passive and concealed in his sealed bag in the property compartment. The Order does not inspect or take it.
+- No guarantee is made that Amaya will be found or rescued. Her short record-review scene remains deliberately locationless: incomplete marks, refusal to certify, paper withdrawn, no captor/route/location/identity reveal.
+- The senior official remains unnamed and visually non-distinctive. The exact instruction “Do not let the Divine Watchers learn he has appeared” remains unexplained; do not add Watcher identity, motive, powers or jurisdiction.
+- Chapter 027 starts with the mundane street-level building and access-controlled service threshold. Corridor anchors remain matte wall panels, narrow amber floor strip, repeating three-slot ceiling lights and maintenance hatch; spatial inconsistency is communicated by changing anchor relationships, not a camera-axis error or flashy portal.
+- Lift descent exceeds apparent building dimensions but has no exact floor count, depth or duration. Medical ward remains clean and non-graphic; patient identities/diagnoses unknown. Containment being remains obscured and unidentified behind intact layered seals; no breach or escape.
+- Final panel reveals the vast underground concourse only as a broad distant glimpse. No individual vendor, named faction, market transaction, Black Seraphim sighting or Chapter 028 side plot is introduced.
+- Akira remains injured and Stage 0; observations are ordinary reasoning. Amaya remains missing/unseen in Chapter 027; pendant remains passive and in Akira's custody.
+- Both chapters have matching sequential locks with exactly 16 fields; dialogue/SFX checked across all 105 panels with zero mismatches. Artwork and publisher approval remain pending.
