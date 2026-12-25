@@ -1604,3 +1604,14 @@
 - Used verified Akira and Amaya character-sheet paths; no missing pendant or environment reference filename was invented.
 - Chapters 001–013 now total 650/650 specification-locked panels. Artwork generation, lettering proofread, adjacent-panel visual review, artwork QC and publisher approval remain separate pending gates.
 - Next pair: Chapters 014–015.
+
+
+## 2026-12-25 — Chapter 014–015 visual execution rebuild completed
+- Added 50 complete 16-field visual locks to Chapter 014 — The Night Visitors and 50 to Chapter 015 — The Man in Black.
+- Verified 50 sequential narrative panels and 50 matching sequential visual locks per chapter; all 100 locks contain exactly 16 numbered fields.
+- Cross-checked all dialogue and SFX fields against the source panels.
+- Preserved Chapter 014's progressive blackout, reflection-first figures, anonymous intruders, ordinary defensive delay, costly silver seal and unexplained street barrier.
+- Preserved Chapter 015's Envoy anonymity, conditional offer, failed escape signal, temporary defensive seal and “Lunar Heir” reveal without explaining its meaning.
+- Mapped verified Akira and Amaya character sheets; did not invent reference assets for the Envoy or intruders.
+- Chapters 001–015 now total 750 specification-locked panels. Artwork generation, lettering, adjacent-panel visual review, artwork QC and publisher approval remain separate pending gates.
+- Next pair: Chapters 016–017.
