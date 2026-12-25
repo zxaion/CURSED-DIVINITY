@@ -1309,8 +1309,8 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 1. [x] Chapter 001 — Panels 01–50; 50/50 locks.
 2. [x] Chapter 002 — Panels 01–50; 50/50 locks.
 3. [x] Chapter 003 — Panels 01–50; 50/50 locks.
-4. [ ] Continue with Chapters 004 and 005 as the next two-chapter batch; complete every panel in both before reporting.
-5. [ ] Continue in numerical pairs (006–007, 008–009, etc.) through the active 700-chapter main-series order.
+4. [x] Chapters 004 and 005 completed as a two-chapter batch; both have 50/50 panels and 16-field locks.
+5. [x] Continue sequentially in numerical pairs; Chapters 006–007 and 008–009 are now complete. Next pair is 010–011.
 6. [ ] For each chapter, verify 45–70 narrative panels, sequential IDs, 16 fields per lock, exact dialogue/SFX, approved character references, costume continuity and adjacent-panel handoffs.
 7. [ ] Keep artwork status separate: detailed prompts are not generated or publisher-approved art. Complete asset mapping, lineart/color generation, artwork QC and publisher sign-off as separate gates.
 
@@ -1319,7 +1319,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Chapter 005 — A Strange Incident: 50/50 detailed panel locks.
 - [x] Verified 50 narrative panels and 50 matching sequential visual locks per chapter; every lock has all 16 mandatory fields.
 - [x] Verified exact dialogue against the source, including multi-speaker panels; corrected Chapter 004 Amaya outfit authority to current canonical design.
-- [ ] Next: Chapters 006 and 007, in numerical order.
+- [x] Chapters 006 and 007, in numerical order.
 - [ ] Keep artwork generation, reference attachment, lettering proofread, adjacent-panel review, visual QC and publisher approval as separate gates.
 
 
@@ -1329,5 +1329,16 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Verified all 16 numbered fields in all 100 locks and exact dialogue/speaker order against source panels.
 - [x] Preserved lunar continuity, pendant inactivity, anonymous observer boundaries, and Chapter 006's ordinary-Moon restriction.
 - [x] Updated wardrobe authority to the current Akira and Amaya canonical looks; exact PNG attachment is still required at image-generation time.
-- [ ] Next: Chapters 008 and 009, complete both chapters before reporting.
+- [x] Chapters 008 and 009, complete both chapters before reporting.
 - [ ] Keep artwork generation, reference attachment, lettering proofread, adjacent-panel review, visual QC and publisher approval as separate gates.
+
+
+## Visual rebuild progress — pair 008–009 (2026-12-25)
+- [x] Chapter 008 — Someone Is Watching: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Chapter 009 — The Red-Eyed Stranger: 50/50 narrative panels; 50 complete 16-field locks.
+- [x] Verified 100/100 panel IDs sequentially, exactly 16 numbered fields per lock, and exact dialogue/SFX alignment with the narrative script.
+- [x] Kept the Chapter 008 watcher unidentified and the red pupil anomaly restricted to Panel 50.
+- [x] Used the Red-Eyed Stranger approved sheet as a visual consistency reference in Chapter 009 without revealing story identity or lore; kept gradual visual reveal intact.
+- [x] Preserved Akira Stage 0, the ordinary alarm/sprinkler escape, and unresolved entity claims.
+- [ ] Next: Chapters 010 and 011, complete both chapters before reporting.
+- [ ] Keep reference attachment, artwork generation, lettering proofread, adjacent-panel review, visual QC, and publisher approval as separate production gates.
