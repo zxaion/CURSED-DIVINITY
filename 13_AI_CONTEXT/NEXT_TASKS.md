@@ -1297,3 +1297,10 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 3. Continue Chapter 002 onward in strict numerical order, applying all 16 fields in `11_VISUAL_BIBLE/panel_visual_execution_standard.md` to every narrative panel.
 4. Attach only verified approved character/environment/prop references. Mark missing assets `TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE`.
 5. Preserve story beats, panel sequence and panel counts unless a concrete visual/canon contradiction requires a documented correction. Do not claim artwork has been generated or approved.
+
+## Highest-priority production task — sequential visual rebuild (status 2026-12-25)
+1. [x] Complete Chapter 001 visual execution locks for Panels 01–50; each narrative panel now has a matching 16-field lock.
+2. [ ] Run final reference-asset mapping and adjacent-panel continuity review for Chapter 001; proofread lettering; generate and review lineart/color artwork only with approved references. Do not label the chapter artwork-approved until publisher sign-off.
+3. [ ] Begin Chapter 002, Panel 01 and proceed in strict numerical order through all panels and chapters. Do not jump ahead to Chapter 085+ while this rebuild remains the active priority.
+4. [ ] Preserve original story beats and panel counts unless a concrete canon/visual contradiction requires a documented correction. Attach only verified reference files; missing references must be marked `TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE`.
+5. [ ] Apply all 16 fields from `11_VISUAL_BIBLE/panel_visual_execution_standard.md` to every panel. A detailed prompt is not proof that artwork exists or has been approved.
