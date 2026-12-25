@@ -1647,3 +1647,19 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - P37–44: Amaya's packed handbag remains with her through departure. Contents are not disclosed. She leaves through apartment entrance; Akira remains inside. Dialogue does not disclose her destination or purpose.
 - P45–50: The anonymous observer from Chapter 002 watches Amaya from across the road. Phone graphic is only one abstract line/bar with a small electronic beep; the indicator pauses without result. Amaya remains unaware; no successful identification or device capability is confirmed.
 - All new outfit locks use Amaya's current approved daily cardigan outfit; no older homewear variation carries forward.
+
+## 2026-12-25 — Visual execution continuity locks: Chapters 004–005
+### Chapter 004 — The Unusual Visitor
+- Apartment geography remains the same modest Kurogane residence established in Chapters 001–003. Preserve entrance, chain/deadbolt, hallway, kitchen table and cabinet/drawer positions.
+- Akira's observations are ordinary and inconclusive: faint shoe mark, slightly open cupboard, disturbed cloth wrapping and corrupted camera interval. No proof of entry method, visitor identity, or missing property.
+- The pendant remains inside its familiar wrapping and partly obscured; no design reveal, activation or glow.
+- Doorway conversation: Akira stays inside, visitor stays in shared corridor, chain remains engaged; visitor never crosses threshold. Visitor's face, gender identity, age, faction and motive remain unresolved. Plain card has no readable information.
+- Amaya returns after visitor leaves. “Miss Amahara” remains unexplained; it is not confirmed as legal name, alias, lineage or faction. Amaya's reaction is restrained; she handles the card with tissue and places it in an envelope.
+- All Amaya appearances use the current lavender-cardigan / black-high-neck / black-pleated-skirt daily outfit; no older Elegant Casual variant.
+### Chapter 005 — A Strange Incident
+- Crossing geography: ordinary neighborhood zebra crossing, curb, pedestrian signal and traffic. Akira helps one commuter reach the curb before a second invisible impact hits empty pavement only.
+- Distortion remains localized, subtle and deniable. Civilians do not identify a source; the phone recording is inconclusive and partly obscured.
+- The commuter remains conscious and non-graphically unharmed. Crowd response is concerned, not a panic stampede. Attendant remains non-recurring.
+- Akira's contribution is ordinary observation and assistance; no ability activation or explanation. The tiny matte charcoal trace is not glowing and is not a wound.
+- Residue sequence: adheres to two fingertips, remains faint, becomes smaller during handwashing, is no longer visible, reappears as a dust-sized fleck, moves against gravity, then disappears beneath intact skin without injury. It is gone again in the final panel.
+- No named power, diagnosis, classification, source, attacker, or supernatural explanation is established.
