@@ -1680,3 +1680,15 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–011 now contain 550/550 narrative panels with 16-field written visual locks.
 - **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
 - **Next pair:** Chapters 012–013.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 012–013 complete
+- [x] Chapter 012 — A Normal Lie: preserved all 50 narrative panels and added 50 sequential 16-field visual locks.
+- [x] Chapter 013 — The Old Pendant: preserved all 50 narrative panels and added 50 sequential 16-field visual locks.
+- [x] Verified panel IDs 01–50 and one matching lock per panel in both scripts; every lock contains exactly 16 numbered fields.
+- [x] Preserved Chapter 012's unresolved family-watcher testimony, parents' deaths, Akira's continuing injury, Stage 0 status, and exact final extraction message.
+- [x] Preserved Chapter 013's passive pendant behavior: incomplete subsurface pattern visible only at a narrow ordinary moonlight angle; no readable symbol, message, glow, activation, or response to touch.
+- [x] Mapped verified Akira and Amaya character sheets; no unverified pendant/environment asset filename was invented.
+- **Total:** Chapters 001–013 now contain 650/650 narrative panels with written 16-field visual locks.
+- **Not complete:** Artwork generation, reference attachment per panel, lettering proofread, adjacent-panel visual review, artwork QC, and publisher approval remain separate gates.
+- **Next pair:** Chapters 014–015.
