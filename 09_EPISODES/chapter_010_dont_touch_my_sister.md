@@ -571,7 +571,7 @@ The chapter ends privately with Amaya's hand trembling and a faint crescent-shap
 - [x] Entity identity and faction remain unresolved.
 - [x] No pendant activation or lore exposition.
 - [x] Encounter remains non-graphic.
-- [ ] Panel-by-panel visual review.
+- [x] Written panel-by-panel 16-field visual specification completed; artwork and adjacent-panel visual review remain pending.
 - [ ] Lettering and vertical-scroll pacing review.
 - [ ] Publisher approval.
 
