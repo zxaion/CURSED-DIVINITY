@@ -1429,3 +1429,9 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved conditional agreement terms, Amaya's locationless independent record review, Divine Watchers mystery, hidden entrance geography, non-ability-based observation, stable containment and concourse reveal boundary.
 - [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate production gates.
 - [ ] Next pair: Chapters 028 and 029; complete both before reporting.
+
+
+## Visual production queue — 2026-12-25
+- [x] Chapter 001 — An Ordinary Day: 50/50 panels generated and publisher-approved in chat. Generated image files still require repository asset archival; lettering/layout is separate.
+- [ ] Chapter 002 — The Lazy Genius: begin visual production with Panels 01–04; follow 3–5 panels/page, 9:16, full color, clear anime lineart, no dialogue balloons/text, SFX only where needed, and visible sequence numbers.
+- [ ] After each chapter, record generated-panel coverage, owner QC state, and asset-archive state separately. Do not conflate generated/approved visuals with repository-archived source files.
