@@ -1653,3 +1653,16 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–007 now contain 350/350 narrative panels with 16-field written visual locks.
 - **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
 - **Next pair:** Chapters 008–009.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 008–009 complete
+- [x] Chapter 008 — Someone Is Watching: 50/50 narrative panels; 50 sequential visual locks with exactly 16 fields each.
+- [x] Chapter 009 — The Red-Eyed Stranger: 50/50 narrative panels; 50 sequential visual locks with exactly 16 fields each.
+- [x] Verified panel IDs 01–50, field counts 16/16, and exact dialogue/SFX against all 100 source panels.
+- [x] Chapter 008 watcher remains unidentified; ordinary reflections remain physically plausible; alley geometry and locked wall remain continuous; the red pupil anomaly appears only in Panel 50.
+- [x] Chapter 009 uses the approved Red-Eyed Stranger visual sheet only as a controlled design reference; story identity, species, faction, rank, motive, and information source remain unrevealed. Silver-white hair and crimson iris details are revealed only at scripted points.
+- [x] Akira's escape remains an improvised ordinary fire-alarm/sprinkler response, not a repeatable tactic or confirmed entity weakness. Akira remains Stage 0 with no new ability.
+- [x] Exact dialogue/SFX, including final off-panel line “The moon-blood is still there,” were checked against source panels.
+- **Total:** Chapters 001–009 now contain 450/450 narrative panels with 16-field written visual locks.
+- **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
+- **Next pair:** Chapters 010–011.
