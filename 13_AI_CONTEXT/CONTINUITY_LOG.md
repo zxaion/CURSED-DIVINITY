@@ -1715,3 +1715,21 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The blood-contact event at Panels 48–49 is silent and localized. The dark trace disappears at the contact point without glow, outward energy, symbol, vapor, or explanation. Akira remains Stage 0.
 - A dark trace is present by Chapter 011 Panel 48 at the apartment entrance streetlight base, but its origin is not established. It is not confirmed to be the Chapter 005 trace (which had already disappeared) or a residue from the Chapter 010 entity. Keep the question open; do not retrofit a connection without later canon support.
 - All 100 visual locks preserve exact dialogue/SFX and non-graphic presentation. Artwork and publisher approval remain separate gates.
+
+
+## Visual production continuity locks — Chapters 012–013
+### Chapter 012 — A Normal Lie
+- Akira's Chapter 011 injury remains present as guarded movement and practical limitation only; no diagnosis, precise recovery interval, graphic wound, or supernatural healing.
+- Akira remains Stage 0. The residue/blood interaction remains unexplained and cannot be reproduced or controlled.
+- Amaya's statement that the family has been watched for years remains testimony; watcher identity, faction and motive are unknown. The parents' deaths remain unexplained.
+- The parking-structure attacker is not confirmed as the Red-Eyed Stranger. Amaya's Chapter 010 silver pulse is not repeated.
+- The Moonveil Pendant remains inactive and is not shown or moved in this chapter.
+- The final encrypted message is preserved exactly: “The extraction order has been moved forward. Tonight.” Sender, authentication, target, organization and method remain unknown.
+### Chapter 013 — The Old Pendant
+- Pendant design must match the existing approved prop canon; no verified standalone pendant image asset was located, so do not invent a filename.
+- A few incomplete subsurface line fragments are perceptible only at one narrow angle under ordinary moonlight. A slight angle change makes them difficult to see; ordinary phone light washes them out.
+- No complete symbol, readable glyph, message, map, coordinates, hidden compartment, latch, projection, voice, memory, glow, activation, or response to Akira's touch.
+- Akira's notebook sketch is rough and potentially inaccurate. The fragment arrangement remains uninterpretable; do not convert it into a known emblem or clue.
+- Amaya recovers the pendant and keeps it passive. Her line that it was never meant to answer Akira is dialogue, not an explanation of the object's function or intended recipient.
+- Akira's Chapter 011 injury and Stage 0 status remain unchanged.
+- Both chapters retain 50 sequential panels and 50 corresponding 16-field visual locks each; artwork and publisher approval remain pending.
