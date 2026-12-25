@@ -1190,3 +1190,549 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 
 
 **Rebuild progress:** Chapter 001 — Panels 01–20 have expanded execution locks. Panels 21–50 remain pending the same full-field rebuild. This is a staged visual-production rewrite, not a claim that all 50 panels are complete.
+
+# 9. VISUAL EXECUTION REBUILD — PANEL LOCKS 21–50
+
+**Shared authority for Panels 21–50:** Attach approved Akira and/or Amaya identity sheets whenever visible, plus their canonical outfit references. Use the approved premium anime-film WEBTOON style. One image per panel; no grids or merged moments. All lettering is added separately: never render words, balloons, SFX glyphs, readable signs, phone UI, or readable receipt content. Akira remains in his canonical daily outfit from P15 through P50. Amaya remains in her canonical lavender cardigan, black high-neck top, charcoal pleated skirt, black tights, simple black shoes, silver-lavender hair, violet eyes and dark-violet star earrings. Use **TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE** for any environment/prop reference not verified in the repository. No supernatural effects or watcher details beyond the script.
+
+### VISUAL LOCK — PANEL 21 — THE RECEIPT
+1. **ID / beat / purpose:** CH001-P21. Amaya slides the household receipt into the center of breakfast, shifting the conversation from banter to practical budgeting.
+2. **Scroll / format:** Square insert, 1:1; short visual punctuation after Akira's close-up in P20.
+3. **Location / time:** Same small apartment breakfast table, morning, continuous with P19–20.
+4. **POV / camera:** Objective slight top-down view from Amaya's side, close tabletop distance, natural 50mm feel. Preserve table axis.
+5. **Composition / blocking:** Receipt centered between Akira's plate at screen-left and Amaya's plate at screen-right; cup remains near Amaya's side. Only Amaya's right forearm/hand enters from upper-right. Keep receipt fully in frame and blank/unreadable.
+6. **Identity / references:** Amaya's right hand and lavender cardigan cuff only; canonical cardigan knit and cool lavender tone. Attach Amaya outfit sheet. Environment/receipt: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose / action:** Right wrist aligned with forearm; palm down, fingertips lightly push the paper's upper edge. Thumb rests to the side; four fingers separated naturally. Capture receipt just coming to rest, not a second movement.
+8. **Expression / performance:** Face not visible; hand gesture is matter-of-fact, lightly teasing.
+9. **Environment / props:** Same two plates, cups and small table from P19. Receipt is generic household paper, no identifiable provider, address, amount, QR code or legible print.
+10. **Lighting / palette:** Warm morning amber with soft window fill, consistent with P19–20.
+11. **Motion / effects:** Short slide implied by paper angle only; no motion streaks.
+12. **Lettering:** Amaya, off-panel from screen-right: “And this is interesting?” One balloon; no SFX.
+13. **Image prompt:** “Single square premium anime-film WEBTOON tabletop insert, slight top-down objective view of the same modest apartment breakfast table. Amaya Kurogane's right hand enters from upper-right, lavender knitted cardigan cuff visible, and gently slides a completely generic unreadable household receipt to rest at the center between two simple breakfast plates, with a cup near the right plate. Natural right-hand anatomy, thumb at side and four distinct fingertips lightly touching paper. Warm morning amber and soft window fill, same table geography, clean painterly anime finish, no text or legible print.”
+14. **Negative constraints:** No readable receipt, amounts, personal data, logos, extra hands, wrong sleeve color, moved plates/cup, or lettering.
+15. **Continuity handoff:** Receipt now rests at table center. Amaya's hand withdraws after this instant. P22 views it over Akira's left shoulder; preserve receipt orientation and cup position.
+16. **QC:** Receipt centered; Amaya's right hand; lavender cuff; two plates and cup in stable positions; paper entirely unreadable.
+
+### VISUAL LOCK — PANEL 22 — CALCULATION
+1. **ID / beat / purpose:** CH001-P22. Akira studies the receipt and notices the household price increase through ordinary reading and comparison.
+2. **Scroll / format:** Medium close-up, 4:3; shift from insert to analytical over-shoulder.
+3. **Location / time:** Same breakfast table, morning.
+4. **POV / camera:** Objective over Akira's left shoulder, slightly elevated, looking down at receipt; natural 40mm perspective, same table axis.
+5. **Composition / blocking:** Akira's hair and left jacket shoulder form soft foreground at left; receipt sharp at center; cup and edge of plate remain visible. Partial side of his face and one eye visible, gaze directed down.
+6. **Identity / references:** Akira Kurogane, approved face, layered deep-black hair, deep-black eyes; canonical black zip-front jacket, white crew-neck T-shirt. Attach identity and daily outfit references.
+7. **Pose / action:** Seated, upper torso inclines slightly forward; forearms near table edge, head tilted down. No hand touches receipt.
+8. **Expression / performance:** Brows draw together a fraction; upper eyelids narrow in concentration; lips at rest. No dramatic shock.
+9. **Environment / props:** Same unreadable generic receipt, cup, plate and table. No calculator, notebook or extra document.
+10. **Lighting / palette:** Warm morning light across paper and hair edge, soft cool shadows under fringe.
+11. **Motion / effects:** None.
+12. **Lettering:** Akira: “The price went up again.” One balloon. No SFX.
+13. **Image prompt:** “Single 4:3 premium anime-film WEBTOON over-the-left-shoulder close view of Akira Kurogane seated at the same breakfast table, his layered deep-black hair and canonical predominantly black zip-front hooded jacket with white T-shirt softly framing a generic completely unreadable household receipt. Partial profile shows deep-black eyes tracking the paper, head inclined and brows subtly focused. Cup and plate remain beside receipt in their established positions. Warm morning daylight, restrained painterly background, no legible text.”
+14. **Negative constraints:** No readable numbers or print, no added calculator, no jacket stripe on front, no eye-color shift, no supernatural analysis effect.
+15. **Continuity handoff:** Akira remains seated and focused on receipt. P23 isolates his right hand beside the same paper; receipt does not move.
+16. **QC:** Correct over-left-shoulder view; Akira canonical outfit; receipt unreadable; cup/plate placement preserved; expression subtle.
+
+### VISUAL LOCK — PANEL 23 — FINGER TAP
+1. **ID / beat / purpose:** CH001-P23. Akira marks one point beside the receipt and proposes changing brands; a measured practical observation.
+2. **Scroll / format:** Narrow detail insert, 5:4; visual emphasis on one deliberate tap.
+3. **Location / time:** Same breakfast table, continuous.
+4. **POV / camera:** Objective low oblique tabletop close-up from Akira's side, near table height; 65mm close detail feel.
+5. **Composition / blocking:** Akira's complete right hand occupies lower-center; receipt lies just above it; plate rim and cup edge anchor the same tabletop geography.
+6. **Identity / references:** Akira's right hand and black jacket cuff only; attach Akira outfit/identity reference. Receipt/table: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose / action:** Right index and middle fingertips make one light tap on the table beside receipt; ring and little fingers rest naturally, thumb relaxed to side. Wrist aligns with forearm. Do not depict repeated tapping.
+8. **Expression / performance:** Face not visible.
+9. **Environment / props:** Same generic receipt, plate edge and cup. No writing, pen or calculator.
+10. **Lighting / palette:** Warm soft morning light; small natural shadow beneath fingers.
+11. **Motion / effects:** Single contact instant; no impact lines.
+12. **Lettering:** Akira, off-panel from screen-left: “We should switch brands.” One balloon; no SFX.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON low oblique tabletop detail of Akira Kurogane's complete right hand beside the same generic unreadable receipt. Index and middle fingertips make one measured tap on the tabletop, ring and little fingers rest naturally, thumb relaxed, five distinct fingers and aligned wrist, plain black jacket cuff visible. Plate rim and cup edge preserve breakfast table continuity. Warm morning light, natural hand anatomy, no writing or text.”
+14. **Negative constraints:** No extra fingers, fused digits, left hand substitution, rapid tapping, readable receipt, written calculations, or effects.
+15. **Continuity handoff:** Right hand lifts after the tap; receipt remains centered. P24 cuts to Amaya's left hand moving the extra plate from her side toward Akira.
+16. **QC:** Correct right hand; five distinct fingers; one tap only; receipt unmoved; plate/cup anchors retained.
+
+### VISUAL LOCK — PANEL 24 — EXTRA PORTION
+1. **ID / beat / purpose:** CH001-P24. Amaya quietly offers Akira an extra portion, showing practical care beneath teasing.
+2. **Scroll / format:** Medium close-up, 4:3; keep Amaya's face and moving plate readable.
+3. **Location / time:** Same breakfast table, morning.
+4. **POV / camera:** Objective eye-level camera from Akira's side of table, three-quarter view toward Amaya; natural 45mm feel.
+5. **Composition / blocking:** Amaya occupies right half; extra small plate travels across lower foreground from right to left. Akira may be an off-frame eyeline target at left. Leave clean negative space above plate for balloon.
+6. **Identity / references:** Amaya approved face, long wavy silver-lavender hair, violet eyes, dark-violet star earrings; canonical lavender cardigan, black high-neck top. Attach identity and outfit references.
+7. **Pose / action:** Amaya's left hand gently slides the extra plate toward screen-left; right hand remains beside her own plate. Shoulders relaxed; wrist aligned and fingers naturally curved around plate rim.
+8. **Expression / performance:** Softness at eyes, mouth composed with a faint practical warmth; no sentimental smile.
+9. **Environment / props:** Same plates, cup and centered unreadable receipt. Extra portion is a small ordinary breakfast serving, no elaborate garnish.
+10. **Lighting / palette:** Warm morning light across Amaya's face and plate, cool lavender hair shadows.
+11. **Motion / effects:** Plate movement only, no streaks.
+12. **Lettering:** Amaya: “Eat first. Save the economy later.” One balloon. No SFX.
+13. **Image prompt:** “Single 4:3 premium anime-film WEBTOON medium close-up at the same breakfast table, Amaya Kurogane on the right side, matching approved identity: long flowing silver-lavender hair, violet eyes and dark-violet star earrings. She wears her cool lavender knitted cardigan over black high-neck top. Her left hand gently slides a small extra breakfast plate from her side toward Akira off-frame left; right hand rests near her own plate. Her expression is practical and affectionate, subtly softened eyes, restrained mouth. Same receipt and cup remain on table, warm morning daylight, painterly anime finish, no text.”
+14. **Negative constraints:** No outfit variation, missing earrings, wrong hand, plate hovering, exaggerated smile, legible receipt, or text.
+15. **Continuity handoff:** Extra plate reaches Akira's side at end of action. P25 shows Akira drawing it closer with his right hand; do not duplicate the portion.
+16. **QC:** Amaya on screen-right; left hand moves plate leftward; canonical outfit/hair/earrings; extra plate distinct from her own; receipt remains center.
+
+### VISUAL LOCK — PANEL 25 — QUIET ACCEPTANCE
+1. **ID / beat / purpose:** CH001-P25. Akira accepts the extra portion with a brief softened look, then covers it with dry humor.
+2. **Scroll / format:** Face close-up with plate foreground, 5:4; intimate reaction beat.
+3. **Location / time:** Same breakfast table, morning.
+4. **POV / camera:** Objective slight three-quarter angle from table height, on Amaya's side of axis; natural 55mm portrait feel.
+5. **Composition / blocking:** Akira's face upper-center; extra plate lower foreground. His right hand draws plate toward him, fingers visible without blocking face. Amaya remains off-camera right.
+6. **Identity / references:** Akira's approved face, deep-black eyes, messy layered black hair; canonical black zip-front jacket and white T-shirt. Attach identity and outfit references.
+7. **Pose / action:** Seated, right hand gently pulls plate a few centimeters toward his place; left hand remains off-frame. Capture the plate just settling.
+8. **Expression / performance:** Eyes lower to food and soften briefly; eyelids relax, mouth corner loosens almost imperceptibly, then returns toward neutral. Not a grin.
+9. **Environment / props:** Extra plate now near Akira; his original plate remains in its established position. Receipt stays at center, blurred and unreadable.
+10. **Lighting / palette:** Warm domestic morning light, subtle cool hair shadow; consistent with P24.
+11. **Motion / effects:** Small plate slide only.
+12. **Lettering:** Akira: “I wasn't complaining.” One balloon. No SFX.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON close-up of Akira Kurogane at the same breakfast table, approved youthful face, messy layered deep-black hair and deep-black eyes, canonical black zip-front hooded jacket and white crew-neck T-shirt. He gently draws the extra breakfast plate closer with his right hand; eyes briefly soften as they drop to the food, mouth relaxes almost imperceptibly before returning to dry neutral. Plate in lower foreground, unreadable receipt soft in background, warm morning light, refined painterly anime style, no text.”
+14. **Negative constraints:** No broad smile, no left-hand pull, no duplicated plate, no changed outfit, no readable receipt, no magical glint.
+15. **Continuity handoff:** Extra portion is now at Akira's place. P26 returns to the established two-shot: Akira left, Amaya right, receipt between them.
+16. **QC:** Right hand draws plate; expression is subtly softened not sentimental; plate location changes only toward Akira; receipt remains unreadable.
+
+### VISUAL LOCK — PANEL 26 — EFFICIENT USE OF TIME
+1. **ID / beat / purpose:** CH001-P26. Amaya calls out Akira's out-loud calculations; he answers with a concise joke.
+2. **Scroll / format:** Medium two-shot, 16:10; dialogue rhythm returns to breakfast master composition.
+3. **Location / time:** Same breakfast table, morning.
+4. **POV / camera:** Objective slight high angle from dining-area corner, natural 35mm perspective. Keep established axis and screen positions.
+5. **Composition / blocking:** Akira screen-left, Amaya screen-right; plates in front of each, receipt at center, cups in same places. Keep both faces visible and separate balloon-safe areas above their respective heads.
+6. **Identity / references:** Akira canonical black jacket, white T-shirt, black cargo joggers/blue straps; Amaya canonical lavender cardigan, black high-neck top, charcoal pleated skirt, black tights, black shoes, silver-lavender hair, violet eyes and star earrings. Attach both identity and outfit sheets.
+7. **Pose / action:** Amaya rests one hand beside her cup and turns her gaze toward Akira. Akira continues eating, shoulders relaxed, gaze lowered to plate; no utensil raised high.
+8. **Expression / performance:** Amaya mildly amused, eyes gently narrowed, no laugh. Akira deliberately neutral, slight mouth movement as he replies.
+9. **Environment / props:** Same table, plates, cups, receipt and extra portion now near Akira. Ceiling fixture in distant kitchen remains steady.
+10. **Lighting / palette:** Warm morning amber and soft window fill.
+11. **Motion / effects:** None.
+12. **Lettering:** Amaya: “You were calculating out loud.” Akira: “Efficient use of time.” Balloon order: Amaya first, Akira second. No SFX.
+13. **Image prompt:** “Single 16:10 premium anime-film WEBTOON medium two-shot from a slight high angle at the same breakfast table. Akira Kurogane sits screen-left in canonical black zip hoodie, white T-shirt and black cargo joggers with blue hanging straps, continuing breakfast with eyes on plate and deliberately neutral face. Amaya Kurogane sits screen-right in canonical lavender knitted cardigan, black high-neck top and charcoal pleated skirt, silver-lavender hair, violet eyes and star earrings, giving him a small amused look. Two plates, cups and centered unreadable receipt retain established positions; extra portion is beside Akira. Warm morning light, no text.”
+14. **Negative constraints:** Do not reverse seats; no broad laughter; no changed outfits; no legible paper; no missing plate/cup; no text.
+15. **Continuity handoff:** Breakfast conversation closes. P27 moves to entrance area; Akira has finished breakfast and is preparing to leave with bag, phone and keys.
+16. **QC:** Akira left, Amaya right; canonical looks; extra plate near Akira; receipt centered; two dialogue performances differentiated.
+
+### VISUAL LOCK — PANEL 27 — READY TO LEAVE
+1. **ID / beat / purpose:** CH001-P27. Akira prepares to leave while Amaya reminds him to take his keys.
+2. **Scroll / format:** Medium side-view, 4:3; transition from breakfast to entrance.
+3. **Location / time:** Apartment living/entry area, morning, shortly after breakfast.
+4. **POV / camera:** Objective eye-level view from living area toward simple entrance door; natural 35mm lens feel. Establish door and short corridor.
+5. **Composition / blocking:** Akira near entrance at screen-left; Amaya farther back at dining/kitchen area on screen-right. Door and corridor visible; keep both figures spatially grounded.
+6. **Identity / references:** Akira canonical outfit: solid-black zip-front hooded jacket, white T-shirt, loose black cargo joggers with narrow blue straps, black-white-blue high-top sneakers; plain unbranded shoulder bag. Amaya canonical lavender cardigan, black high-neck top, charcoal pleated skirt, tights, simple black shoes, star earrings. Attach both sheets.
+7. **Pose / action:** Akira stands still, left shoulder slightly raised under bag strap; left hand adjusts strap, right hand checks phone at chest/waist height. Amaya carries one plate toward kitchen counter, torso moving away from him.
+8. **Expression / performance:** Akira neutral, attention on phone; Amaya practical and casual, gaze angled toward him while reminding.
+9. **Environment / props:** Simple apartment door, short corridor, breakfast dishes and compact counter. Plain shoulder bag with no logo. Phone screen unreadable.
+10. **Lighting / palette:** Clear morning light from apartment window, warm interior bounce.
+11. **Motion / effects:** Small strap adjustment and Amaya's carrying step only.
+12. **Lettering:** Amaya: “Don't forget your keys.” One balloon from background-right. No SFX.
+13. **Image prompt:** “Single 4:3 premium anime-film WEBTOON side-view of a modest apartment entryway and short corridor. Akira Kurogane stands near entrance screen-left, wearing exact canonical black zip-front hooded jacket, plain white T-shirt, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers. A plain unbranded shoulder bag hangs from his shoulder; left hand adjusts strap while right hand checks an unreadable phone. Amaya Kurogane is farther back screen-right carrying one breakfast plate toward compact kitchen, wearing lavender knitted cardigan, black high-neck top, charcoal pleated skirt, black tights, simple black shoes and violet star earrings, silver-lavender hair. Natural morning light, clear room geography, no text.”
+14. **Negative constraints:** No branded bag, readable phone screen, keys in hand yet, wrong shoulder strap, changed outfits, luxury entryway, or extra characters.
+15. **Continuity handoff:** Akira's phone remains in right hand; bag remains on same shoulder. Keys have not yet been shown. P28 isolates his right hand lifting keyring.
+16. **QC:** Akira left foreground; Amaya back right; phone right hand, strap adjusted with left; canonical clothing; keys not prematurely visible.
+
+### VISUAL LOCK — PANEL 28 — ALREADY ACCOUNTED FOR
+1. **ID / beat / purpose:** CH001-P28. Akira produces the keys, demonstrating he has already remembered them.
+2. **Scroll / format:** Tight hand insert, 1:1; quick visual punchline.
+3. **Location / time:** Same apartment entrance, morning.
+4. **POV / camera:** Objective chest-height close-up looking toward Akira's torso and right hand; natural 60mm detail perspective.
+5. **Composition / blocking:** Akira's right hand centered, keyring suspended in front of black jacket; a restrained cobalt-blue trouser strap appears near lower frame as outfit anchor. Crop safely around wrist and fingers.
+6. **Identity / references:** Akira right hand and canonical black jacket/blue trouser detail only. Attach Akira outfit reference.
+7. **Pose / action:** Thumb and index finger pinch simple metal keyring; middle, ring and little fingers relaxed and separated. Keys hang downward under gravity.
+8. **Expression / performance:** Face not shown; confident casual gesture.
+9. **Environment / props:** Small simple keyring with a few ordinary keys; no special emblem, charm or logo.
+10. **Lighting / palette:** Neutral warm morning interior light, small controlled metallic highlights.
+11. **Motion / effects:** Keys hang with slight natural swing; no exaggerated motion streak.
+12. **Lettering:** Akira: “Already accounted for.” SFX: “JINGLE.” Dialogue first; SFX near hanging keys. No generated text.
+13. **Image prompt:** “Single square premium anime-film WEBTOON close insert of Akira Kurogane's right hand holding a simple metal keyring in front of his canonical predominantly solid-black zip-front hooded jacket. Thumb and index finger pinch the ring naturally, other three fingers relaxed and distinct, keys hang downward under gravity. A narrow cobalt-blue trouser strap is visible near lower edge as a continuity cue. Warm morning apartment light, clean hand anatomy and metal shapes, no logo, no text.”
+14. **Negative constraints:** No extra fingers, fused keys, left hand, elaborate keychain, readable tags, jacket front stripe, or text.
+15. **Continuity handoff:** Akira has keys secured in right hand; phone from P27 is no longer in that hand and may be put away, not shown. P29 shows him crossing threshold with keys not necessarily visible.
+16. **QC:** Right hand holds ring; keys point downward; simple design; black jacket and blue trouser accent; five natural fingers.
+
+### VISUAL LOCK — PANEL 29 — THE FAMILIAR GOODBYE
+1. **ID / beat / purpose:** CH001-P29. The siblings exchange a familiar goodbye as Akira leaves.
+2. **Scroll / format:** Medium two-shot, 16:10; emotional punctuation before the exterior sequence.
+3. **Location / time:** Apartment entrance viewed from inside, morning.
+4. **POV / camera:** Objective eye-level camera inside apartment facing open entrance; natural 35mm perspective. Maintain door orientation established in P27.
+5. **Composition / blocking:** Akira crosses into hallway at left foreground; Amaya remains inside on right beside door. Doorframe divides indoor/outdoor light. Keep both faces readable.
+6. **Identity / references:** Akira canonical outfit and plain shoulder bag; Amaya canonical lavender cardigan outfit, silver-lavender hair, violet eyes and star earrings. Attach both approved sheets.
+7. **Pose / action:** Akira's right foot has crossed threshold, left foot still inside; torso faces hallway, head turned back toward Amaya. Amaya upright, relaxed shoulders, one hand lightly touching door edge.
+8. **Expression / performance:** Amaya small warm everyday smile, eyes on Akira. Akira tiny side smirk, eyes back toward her; not a broad grin.
+9. **Environment / props:** Plain apartment door, short hallway, modest interior; no new decor. Bag strap remains on same shoulder.
+10. **Lighting / palette:** Warm interior morning light; cooler hallway daylight beyond threshold.
+11. **Motion / effects:** Natural step only; no dramatic wind.
+12. **Lettering:** Amaya: “Have a good day.” Akira: “Try not to miss me.” Balloon order Amaya then Akira.
+13. **Image prompt:** “Single 16:10 premium anime-film WEBTOON medium two-shot from inside a modest apartment toward its open plain entrance door. Akira Kurogane in canonical black zip-front hoodie, white T-shirt, black cargo joggers with blue straps and black-white-blue high-top sneakers steps into hallway, right foot beyond threshold and left foot still inside, plain shoulder bag on same shoulder, head turned back with tiny side smirk. Amaya Kurogane stands inside on right with one hand lightly touching door edge, canonical lavender cardigan, black high-neck top, charcoal pleated skirt, tights, simple black shoes, silver-lavender hair, violet eyes and star earrings; she gives a small warm smile. Warm interior and cooler hallway daylight, no text.”
+14. **Negative constraints:** No broad grin, no changed footwear, no missing bag, no reversed door geography, no additional person, no text.
+15. **Continuity handoff:** Akira exits; Amaya remains inside. P30 moves outdoors to same building entrance and street, with Akira walking away from left toward right.
+16. **QC:** Right foot outside, left inside; Amaya remains inside; correct outfits; bag strap consistent; doorway lighting direction clear.
+
+### VISUAL LOCK — PANEL 30 — INTO THE CITY
+1. **ID / beat / purpose:** CH001-P30. Akira rejoins ordinary street life after leaving home.
+2. **Scroll / format:** Medium-wide vertical-feeling street panel, 3:4; expands the space after the close goodbye.
+3. **Location / time:** Sidewalk outside the same modest apartment building, morning.
+4. **POV / camera:** Objective street-level wide shot from across sidewalk at eye height; natural 35mm perspective.
+5. **Composition / blocking:** Apartment entrance in left background; Akira walks from left toward right across mid-ground; commuters create depth but never hide his silhouette. Storefronts remain abstract and unreadable.
+6. **Identity / references:** Akira canonical daily outfit, same plain shoulder bag on same shoulder, messy black hair and deep-black eyes. Attach identity/outfit reference.
+7. **Pose / action:** Natural walking stride with left foot forward, right arm swinging slightly, left hand near bag strap; torso faces travel direction.
+8. **Expression / performance:** Neutral, gaze ahead; no awareness of watcher yet.
+9. **Environment / props:** Same modest apartment facade, sidewalk, ordinary commuters, urban storefronts with unreadable signage.
+10. **Lighting / palette:** Clear morning daylight, neutral urban colors, soft shadows.
+11. **Motion / effects:** Walking and commuter motion only.
+12. **Lettering:** Narration: “The city kept moving.” No SFX.
+13. **Image prompt:** “Single 3:4 premium anime-film WEBTOON street-level wide view outside the same modest apartment building. Akira Kurogane walks from left toward right into ordinary morning foot traffic, natural left-foot-forward stride, right arm swinging slightly and left hand near the plain shoulder-bag strap. Exact canonical black zip-front hooded jacket, white T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers, messy deep-black hair. A few commuters and generic contemporary storefronts establish depth, no one obscures him. Clear daylight, painterly anime city background, no readable signage or text.”
+14. **Negative constraints:** No watcher visible yet, no supernatural details, no different bag shoulder, no outfit drift, no identifiable city landmark, no text.
+15. **Continuity handoff:** Akira moves into street crowd. P31 changes to distant observational framing across road; the anonymous stranger is introduced as a separate background figure.
+16. **QC:** Akira walking left-to-right; apartment entrance remains behind-left; bag consistent; canonical outfit; watcher not accidentally included.
+
+### VISUAL LOCK — PANEL 31 — A STILL FIGURE
+1. **ID / beat / purpose:** CH001-P31. Introduce an anonymous distant figure whose stillness creates unease without identifying them.
+2. **Scroll / format:** Tall observation panel, 2:3; slow visual hold.
+3. **Location / time:** Opposite sidewalk across the same road, morning.
+4. **POV / camera:** Objective distant long-lens-like view from Akira's side of road, framed through soft foreground pedestrians; compressed perspective, no fisheye.
+5. **Composition / blocking:** Anonymous adult-sized figure stands upper-middle background near a plain blank wall. Foreground commuters are soft silhouettes. Same apartment building sits farther behind figure. Keep figure small in frame.
+6. **Identity / references:** Anonymous adult-sized stranger only; no defined face, gender, age beyond adult-sized silhouette, hairstyle, insignia or signature costume. No character reference; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose / action:** Figure stands still, body generally oriented toward apartment building. Arms relaxed and indistinct; no object visible in hands.
+8. **Expression / performance:** Face fully unidentifiable by distance, shadow or turned angle.
+9. **Environment / props:** Blank wall, opposite sidewalk, same street and apartment building. Ordinary pedestrians partially frame view.
+10. **Lighting / palette:** Neutral morning daylight; figure's clothing dark neutral but not pure featureless black.
+11. **Motion / effects:** Foreground pedestrians move naturally; stranger remains still. No blur on stranger beyond distance.
+12. **Lettering:** None. Silence/ordinary street ambience only.
+13. **Image prompt:** “Single tall 2:3 premium anime-film WEBTOON distant street observation view across an ordinary urban road, looking through soft foreground commuter silhouettes. One anonymous adult-sized stranger in plain dark-neutral everyday clothing stands still near a blank wall on the far sidewalk, generally facing a modest apartment building farther behind. Keep the figure small and face completely unidentifiable due to distance and angle. Ordinary morning daylight, subdued urban palette, subtle unease from stillness and framing only, no insignia, no weapon, no special accessory, no supernatural effect, no text.”
+14. **Negative constraints:** No readable face, no hooded-villain cliché, no weapon, no glowing eyes, no emblem, no faction cue, no distinctive accessory, no supernatural aura.
+15. **Continuity handoff:** The stranger occupies one precise patch of opposite sidewalk. P32 cuts to Akira noticing something off-screen; P33 bus completely occludes this patch; P34 shows it empty without explaining why.
+16. **QC:** Figure is distant and anonymous; blank wall and sidewalk identifiable; no weapon/insignia; no magic; apartment remains background.
+
+### VISUAL LOCK — PANEL 32 — AKIRA NOTICES
+1. **ID / beat / purpose:** CH001-P32. Akira's attention shifts toward the far sidewalk, indicating ordinary observation.
+2. **Scroll / format:** Extreme close-up, 5:4; a subtle reaction insert.
+3. **Location / time:** Same sidewalk, morning.
+4. **POV / camera:** Objective three-quarter profile close-up from Akira's left side; eye-level, natural 85mm portrait feel.
+5. **Composition / blocking:** One eye, brow, cheek and part of nose dominate; black fringe frames eye. Background is soft urban blur. Preserve eye direction toward screen-right across road.
+6. **Identity / references:** Akira approved face, deep-black eye with visible iris detail, layered deep-black hair. Canonical black jacket collar/shoulder may appear. Attach identity/outfit references.
+7. **Pose / action:** Head turns only a few degrees; shoulders implied still facing forward. No full-body turn.
+8. **Expression / performance:** Upper eyelid lifts fractionally, brow tightens almost imperceptibly; neutral becomes attentive, not alarmed.
+9. **Environment / props:** Abstract blurred daylight street; no watcher visible in this close crop.
+10. **Lighting / palette:** Clear morning light with soft natural cheek highlight; no dramatic eye shine.
+11. **Motion / effects:** Tiny eye shift/head turn only.
+12. **Lettering:** NONE. No SFX.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON extreme close-up of Akira Kurogane in three-quarter profile from his left side, one deep-black eye with clear iris detail shifting toward something across the street. Preserve approved face and irregular layered deep-black fringe. Upper eyelid lifts slightly and brow tightens almost imperceptibly; shoulders remain facing forward, no fear or panic. Soft blurred ordinary urban daylight background, natural skin shading, no eye glow, no text.”
+14. **Negative constraints:** No glowing iris, no supernatural sight marks, no full head snap, no panic, no altered eye color or hair.
+15. **Continuity handoff:** Akira's gaze remains across road toward stranger's position. P33 is his POV as a bus crosses left-to-right and blocks the sightline.
+16. **QC:** Correct eye color; subtle shift only; no supernatural effect; gaze direction matches far sidewalk; identity stable.
+
+### VISUAL LOCK — PANEL 33 — PASSING BUS
+1. **ID / beat / purpose:** CH001-P33. A bus crosses Akira's sightline and fully blocks the stranger.
+2. **Scroll / format:** Wide horizontal-feeling POV, approximately 16:9; abrupt occlusion.
+3. **Location / time:** Same road and opposite sidewalk, morning.
+4. **POV / camera:** Akira's street-level POV from near sidewalk edge, across road; fixed camera axis, natural 35mm perspective.
+5. **Composition / blocking:** Bus body spans middle of frame and travels left-to-right, completely covering the exact blank-wall patch where stranger stood. Road markings and far curb remain partial anchors. No view through windows.
+6. **Identity / references:** No cast visible. Bus is generic city transit with no legible route number, branding or operator logo.
+7. **Pose / action:** Bus captured mid-pass; wheels aligned to road; no collision or sudden stop.
+8. **Expression / performance:** NONE; POV shot.
+9. **Environment / props:** Same road, opposite sidewalk and blank wall hidden behind bus.
+10. **Lighting / palette:** Daylight reflections on bus side; neutral urban palette.
+11. **Motion / effects:** Bus motion left-to-right; restrained wheel blur only if needed.
+12. **Lettering:** SFX: “BUS HISS.” Add near lower bus edge later.
+13. **Image prompt:** “Single wide 16:9-feeling premium anime-film WEBTOON street-level point of view across the same ordinary urban road as a generic city bus passes from left to right. Bus body dominates the middle of frame and completely blocks the far sidewalk and exact blank-wall location; do not show anyone through the windows. Road markings and opposite curb establish the same street axis. Natural daylight, realistic bus proportions, restrained motion, no route text, no branding, no text.”
+14. **Negative constraints:** No watcher visible through glass, no bus reversing direction, no teleportation, no dramatic crash, no readable route number, no extra vehicles crossing focus.
+15. **Continuity handoff:** Bus is about to clear frame to the right. P34 holds same POV and reveals the previously occupied sidewalk patch empty.
+16. **QC:** Bus travels left-to-right; fully occludes stranger's position; same road axis; no face through windows; no text.
+
+### VISUAL LOCK — PANEL 34 — EMPTY SIDEWALK
+1. **ID / beat / purpose:** CH001-P34. Once the bus passes, the spot where the stranger stood is empty; mystery remains unresolved.
+2. **Scroll / format:** Wide horizontal-feeling panel, same 16:9 crop as P33; matching visual pair.
+3. **Location / time:** Same opposite sidewalk, morning, immediately after P33.
+4. **POV / camera:** Same Akira POV, same height, lens feel and camera axis as P33. No cut to a new vantage.
+5. **Composition / blocking:** Same blank wall and exact patch of sidewalk are visible. Bus tail may just exit at far-right edge; stranger is absent. Ordinary pedestrians may remain only at distant frame edges.
+6. **Identity / references:** No featured character. Do not depict the stranger or a substitute figure.
+7. **Pose / action:** No focal action; empty location is the beat.
+8. **Expression / performance:** Akira is off-panel; the held empty frame carries his uncertainty.
+9. **Environment / props:** Blank wall, curb, sidewalk, same road markings and distant apartment geometry.
+10. **Lighting / palette:** Unchanged natural morning daylight; no shadow suggesting disappearance.
+11. **Motion / effects:** Bus tail exits right; ordinary distant pedestrian motion only. No fade, smoke, particles or distortion.
+12. **Lettering:** Akira, off-panel: “...Huh.” One small balloon. No SFX.
+13. **Image prompt:** “Single wide 16:9-feeling premium anime-film WEBTOON image matching the exact street-level POV and camera axis of the preceding bus panel after it has passed. The same blank wall and precise patch of opposite sidewalk where the anonymous stranger stood are now empty. A small bus tail may be just leaving the far-right edge; a few ordinary distant pedestrians remain at frame edges. Natural daylight and unchanged urban perspective, quiet unresolved absence, no disappearance effect, no smoke, no supernatural clues, no text.”
+14. **Negative constraints:** No figure, silhouette, reflection, shadow-person, teleportation effect, magical residue, changed wall or camera axis.
+15. **Continuity handoff:** Akira's view remains fixed for this beat, then P35 cuts back to him resuming his walk and dismissing the incident.
+16. **QC:** Same composition as P33; blank wall patch empty; no supernatural disappearance cue; daylight unchanged; no watcher trace.
+
+### VISUAL LOCK — PANEL 35 — DISMISSED, NOT FORGOTTEN
+1. **ID / beat / purpose:** CH001-P35. Akira resumes walking and rationalizes the empty sidewalk as probably nothing.
+2. **Scroll / format:** Medium close-up, 4:3; return from POV to protagonist.
+3. **Location / time:** Same sidewalk, morning.
+4. **POV / camera:** Objective eye-level frontal three-quarter view, natural 50mm feel, camera just ahead of Akira's walking path.
+5. **Composition / blocking:** Akira upper torso centered, shoulder-bag strap visible; urban background softly blurred. Keep negative space beside head for balloon.
+6. **Identity / references:** Akira approved face/hair/eyes and canonical daily outfit; bag on same shoulder. Attach approved references.
+7. **Pose / action:** Head turns forward again; right shoulder leads into walking stride; one hand lightly adjusts bag strap. Capture stride without full arm swing.
+8. **Expression / performance:** Brief skeptical narrowing of eyes relaxes to neutral; mouth closed, no fear.
+9. **Environment / props:** Soft urban street background, no watcher visible.
+10. **Lighting / palette:** Clear morning daylight, neutral soft highlights.
+11. **Motion / effects:** Natural walking motion only; no speed lines.
+12. **Lettering:** Akira: “Probably nothing.” One balloon.
+13. **Image prompt:** “Single 4:3 premium anime-film WEBTOON medium close-up of Akira Kurogane resuming his walk along an ordinary city sidewalk. Preserve approved deep-black eyes and messy layered black hair; exact canonical predominantly black zip-front hoodie, white T-shirt, black cargo joggers with blue hanging straps, black-white-blue high-top sneakers and plain shoulder bag on same shoulder. His head turns forward, one hand lightly adjusts strap, a brief skeptical eye narrowing fades to neutral. Soft daylight and painterly blurred city background, no text.”
+14. **Negative constraints:** No panic, no grin, no watcher in background, no bag shoulder switch, no outfit drift, no eye glow.
+15. **Continuity handoff:** Akira looks ahead and continues walking. P36 pulls back behind him into commuter flow.
+16. **QC:** Canonical outfit and bag; expression shifts subtly; gaze forward; no watcher; no supernatural effect.
+
+### VISUAL LOCK — PANEL 36 — AMONG COMMUTERS
+1. **ID / beat / purpose:** CH001-P36. Akira blends into the city's ordinary movement, closing the watcher beat without resolving it.
+2. **Scroll / format:** Tall vertical panel, 2:3; broader environmental release.
+3. **Location / time:** Same sidewalk corridor, late morning.
+4. **POV / camera:** Objective slightly elevated rear view looking down sidewalk; natural 35mm perspective.
+5. **Composition / blocking:** Akira centered but not oversized, walking away into a small crowd. His black jacket and narrow upper-back stripe are readable. Pedestrians move both directions with plausible spacing.
+6. **Identity / references:** Akira back view, canonical jacket with single narrow light stripe across upper back only, black cargo joggers with blue hanging straps, high-top shoes, plain bag on same shoulder. Attach outfit reference.
+7. **Pose / action:** Full-body rear walk, natural alternating stride, arms relaxed, bag stable.
+8. **Expression / performance:** Face not visible; body language ordinary and unhurried.
+9. **Environment / props:** Contemporary sidewalk, shopfronts with unreadable signs, ordinary pedestrians, no recognizable landmark.
+10. **Lighting / palette:** Clear late-morning daylight, neutral urban colors, soft ground shadows.
+11. **Motion / effects:** Crowd movement only.
+12. **Lettering:** NONE. No SFX.
+13. **Image prompt:** “Single tall 2:3 premium anime-film WEBTOON rear view of Akira Kurogane walking away along an ordinary busy sidewalk and blending among a small crowd. Exact canonical black hooded jacket with one narrow subtle light-grey stripe across upper back only, black cargo joggers with restrained blue hanging straps, black-white-blue high-top sneakers and plain shoulder bag on same shoulder. Natural full-body stride, relaxed arms, pedestrians spaced plausibly and moving in both directions. Contemporary urban background with unreadable storefronts, late-morning daylight, painterly depth, no text.”
+14. **Negative constraints:** No stripe on jacket front, no extra stripes, no changed bag shoulder, no crowd duplication, no watcher, no magic.
+15. **Continuity handoff:** Street sequence ends. P37 cuts to an ordinary classroom at a later daytime point; no claim that this is the same location as the apartment.
+16. **QC:** Back stripe only; full-body anatomy; bag consistent; natural crowd spacing; no watcher.
+
+### VISUAL LOCK — PANEL 37 — A SMALL INCONSISTENCY
+1. **ID / beat / purpose:** CH001-P37. Akira notices an unfinished final notebook page that contradicts a classmate's claim; establishes everyday deduction, not a supernatural ability.
+2. **Scroll / format:** Medium classroom panel, 16:10; introduce new ordinary location.
+3. **Location / time:** Modest contemporary classroom, daytime. Exact school name and city unspecified.
+4. **POV / camera:** Objective eye-level diagonal view from back-side corner of room, natural 35mm lens feel.
+5. **Composition / blocking:** Akira seated at desk in mid-ground, slightly left of center; one unnamed classmate stands beside desk on right holding notebook. Background students are soft generic figures. Notebook page must be visible as mostly blank but contain no legible text.
+6. **Identity / references:** Akira approved identity and canonical outfit. Classmate is an unnamed ordinary student; no distinct recurring-character design. Attach Akira identity/outfit sheets; classroom reference TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose / action:** Akira sits relaxed, one elbow near desk edge, right hand loosely holding a pen; gaze directed to notebook page, not aggressively at classmate. Classmate holds notebook against torso with both hands, shoulders slightly tense.
+8. **Expression / performance:** Akira calm and observant, brows neutral. Classmate mildly uncomfortable, gaze avoiding Akira. No villainous expression.
+9. **Environment / props:** Ordinary desks, chairs, windows, notebook, pen, background students. No school logo, readable board text or named classmate detail.
+10. **Lighting / palette:** Neutral daylight through classroom windows, soft ambient fill, no dramatic shadows.
+11. **Motion / effects:** Still conversational beat; no visualized deduction graphics.
+12. **Lettering:** Classmate: “I finished it before class.” Akira: “Then why is the last page still blank?” Balloon order classmate first, Akira second.
+13. **Image prompt:** “Single 16:10 premium anime-film WEBTOON view inside a modest contemporary classroom, objective eye-level diagonal camera from back-side corner. Akira Kurogane sits at a desk slightly left of center in exact canonical black zip-front hoodie, white T-shirt, black cargo joggers with blue straps and black-white-blue high-top sneakers, holding a pen loosely in his right hand and calmly looking at an open notebook. An unnamed classmate stands at right holding the notebook close to torso with both hands, shoulders mildly tense and gaze averted. The final page is visibly blank but contains no readable writing. Other students softly blurred, ordinary daylight, grounded everyday deduction, no text.”
+14. **Negative constraints:** No supernatural overlay, no glowing eyes, no named/new recurring classmate design, no public humiliation, no readable notebook text, no dramatic spotlight.
+15. **Continuity handoff:** Notebook remains open and angled between them. P38 moves to closer two-shot; Akira's pen points loosely toward the blank page without touching it.
+16. **QC:** Akira seated; classmate standing; notebook page visibly blank; Akira calm; no supernatural deduction visual.
+
+### VISUAL LOCK — PANEL 38 — NOT MAKING A SCENE
+1. **ID / beat / purpose:** CH001-P38. The classmate concedes the unfinished work quietly; Akira does not humiliate them.
+2. **Scroll / format:** Medium close two-shot, 4:3; intimate conversational resolution.
+3. **Location / time:** Same classroom and desk, continuous with P37.
+4. **POV / camera:** Objective seated eye-level side angle; Akira foreground-left, classmate mid-ground-right; natural 45mm feel.
+5. **Composition / blocking:** Akira left foreground looking toward notebook; classmate right lowers notebook slightly. Notebook remains between them, page still blank. Keep pen and both relevant hands visible without cropping joints.
+6. **Identity / references:** Akira same canonical identity/outfit. Classmate same anonymous unnamed student as P37, same clothing and proportions. Attach Akira references; classmate continuity follows P37 text-lock.
+7. **Pose / action:** Akira's right hand loosely holds pen, tip angled toward page but does not touch it. Classmate lowers notebook a few centimeters, hands remain on its sides.
+8. **Expression / performance:** Akira matter-of-fact, no smug smile. Classmate glances down with mild embarrassment; shoulders relax slightly.
+9. **Environment / props:** Same desk, notebook, pen, daylight and blurred classroom background. No crowd reaction.
+10. **Lighting / palette:** Same neutral classroom daylight as P37.
+11. **Motion / effects:** Notebook lowering only; no dramatic movement.
+12. **Lettering:** Classmate: “...I was going to.” Akira: “Sure.” Classmate balloon first, Akira second.
+13. **Image prompt:** “Single 4:3 premium anime-film WEBTOON medium close two-shot in the same modest classroom. Akira Kurogane sits in left foreground in his canonical black zip hoodie and white T-shirt, calmly holding a pen in his right hand with its tip loosely indicating—but not touching—the open blank final notebook page. The same unnamed classmate stands on right, lowering the notebook slightly and looking down with mild embarrassment; shoulders relax. Akira's expression remains neutral and non-smug. Same desk, daylight and softly blurred students, quiet everyday resolution, no text.”
+14. **Negative constraints:** No smug grin, no laughter from classmates, no accusation gesture, no readable writing, no extra pen, no altered classmate outfit.
+15. **Continuity handoff:** Classroom moment resolves with no conflict. P39 returns to exterior apartment at dusk; time shifts to evening and facade remains the same building from P02.
+16. **QC:** Same classmate and notebook; pen does not touch page; Akira remains calm; no crowd reaction; daylight consistent.
+
+### VISUAL LOCK — PANEL 39 — THE BUILDING AT DUSK
+1. **ID / beat / purpose:** CH001-P39. Re-establish the apartment building in evening light, signaling Akira's return.
+2. **Scroll / format:** Tall exterior establishing panel, 2:3; temporal transition.
+3. **Location / time:** Same modest apartment building and street as P01–02, dusk.
+4. **POV / camera:** Objective street-level upward view from similar street axis as P02; natural 28–35mm perspective.
+5. **Composition / blocking:** Facade rises through frame; several windows glow warm amber. The apartment window is present but not highlighted. Keep same facade proportions and simple geometry; no new balcony/sign.
+6. **Identity / references:** No visible character. Attach verified exterior building reference if available; otherwise TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose / action:** NONE.
+8. **Expression / performance:** NONE; mood is calm normality.
+9. **Environment / props:** Same facade, windows, street edge and modest neighborhood; fewer pedestrians than morning.
+10. **Lighting / palette:** Blue-grey dusk sky, scattered warm window lights, soft cool shadows; no moonbeam.
+11. **Motion / effects:** Minimal distant traffic only.
+12. **Lettering:** Narration: “By evening, everything looked normal again.” One narration balloon in uncluttered sky/wall space.
+13. **Image prompt:** “Single tall 2:3 premium anime-film WEBTOON street-level upward view of the exact same modest contemporary apartment building established in morning exterior panels. Preserve simple facade geometry and window arrangement; several ordinary windows glow warm amber, including the relevant apartment window without emphasizing it. Blue-grey dusk sky, calm neighborhood street, subtle cool shadows, painterly anime background depth, no supernatural glow, no readable signage or text.”
+14. **Negative constraints:** No new balcony, no changed facade, no glowing special window, no watcher, no moon symbol, no recognizable landmark.
+15. **Continuity handoff:** Establishes evening exterior. P40 enters the same apartment from kitchen/dining side; warm practical lights are now on.
+16. **QC:** Same facade as P02; dusk palette; ordinary windows; no supernatural emphasis; no new architecture.
+
+### VISUAL LOCK — PANEL 40 — AKIRA RETURNS
+1. **ID / beat / purpose:** CH001-P40. Akira returns home and announces himself; re-establishes ordinary sibling routine.
+2. **Scroll / format:** Medium interior panel, 4:3; transition from exterior to home.
+3. **Location / time:** Same apartment kitchen/dining area looking toward entrance, evening.
+4. **POV / camera:** Objective eye-level view from kitchen/dining area toward short corridor and entrance; natural 35mm feel.
+5. **Composition / blocking:** Akira enters from corridor on left; Amaya visible deeper in kitchen on right. Door and corridor remain short and modest. Keep bag strap and both characters' faces readable.
+6. **Identity / references:** Akira canonical black jacket, white T-shirt, black cargo joggers with blue straps, black-white-blue high-top sneakers, same shoulder bag. Amaya canonical lavender cardigan, black high-neck top, charcoal pleated skirt, black tights, simple black shoes, silver-lavender hair, violet eyes, star earrings. Attach both references.
+7. **Pose / action:** Akira has just crossed threshold, torso turning toward kitchen, one hand loosening shoulder-bag strap. Amaya stands deeper in kitchen, partially turned toward him.
+8. **Expression / performance:** Akira everyday tiredness, calm face; Amaya familiar attentive look, no alarm.
+9. **Environment / props:** Same compact kitchen, dining table and corridor; no new furniture. No bag logos.
+10. **Lighting / palette:** Warm kitchen practical light mixes with cool dusk spill from hallway.
+11. **Motion / effects:** One natural entrance step and strap adjustment.
+12. **Lettering:** Akira: “I'm back.” One balloon from Akira.
+13. **Image prompt:** “Single 4:3 premium anime-film WEBTOON medium interior view from the compact kitchen/dining area toward the apartment entrance at evening. Akira Kurogane enters from the short corridor on left in unchanged canonical black zip-front hoodie, white T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-top sneakers, plain shoulder bag on same shoulder, one hand loosening its strap. Amaya Kurogane stands deeper in kitchen on right in canonical lavender cardigan, black high-neck top, charcoal pleated skirt, black tights and simple black shoes, long silver-lavender hair, violet eyes and star earrings, turning toward him. Warm practical light and cool dusk spill, no text.”
+14. **Negative constraints:** No changed outfit, no bag shoulder swap, no additional family member, no dramatic distress, no supernatural effect, no text.
+15. **Continuity handoff:** Akira's bag remains with him until set beside chair in P42. P41 focuses on Amaya by counter; Akira may be a soft foreground shoulder.
+16. **QC:** Akira enters from left; Amaya deeper right; bag still on shoulder; canonical outfits; evening lighting.
+
+### VISUAL LOCK — PANEL 41 — FOOD IS READY
+1. **ID / beat / purpose:** CH001-P41. Amaya tells Akira dinner is ready; quiet domestic welcome.
+2. **Scroll / format:** Medium close-up, 4:3; shift focus to Amaya.
+3. **Location / time:** Same compact kitchen, evening.
+4. **POV / camera:** Objective three-quarter view from near dining table toward Amaya at counter; eye-level, natural 50mm feel.
+5. **Composition / blocking:** Amaya occupies right half; counter and simple covered dinner dish in lower frame. Akira may appear as soft shoulder silhouette at left edge, not a second focal face.
+6. **Identity / references:** Amaya approved face, silver-lavender hair, violet eyes, star earrings; canonical lavender cardigan, black high-neck top, charcoal pleated skirt, tights and black shoes. Attach references.
+7. **Pose / action:** Torso remains facing counter; head turns toward entrance. One hand rests near covered serving dish; other hand relaxed out of focus.
+8. **Expression / performance:** Calm familiar expression, subtle warmth in eyes, mouth relaxed.
+9. **Environment / props:** Same counter and modest kitchen; one simple covered dinner dish. No elaborate banquet or new appliance.
+10. **Lighting / palette:** Warm practical kitchen light, gentle shadow under hair; evening palette.
+11. **Motion / effects:** Small head turn only.
+12. **Lettering:** Amaya: “There's food on the table.” One balloon.
+13. **Image prompt:** “Single 4:3 premium anime-film WEBTOON medium close-up of Amaya Kurogane in the same compact apartment kitchen at evening. Preserve approved identity: long wavy silver-lavender hair, violet eyes, dark-violet star earrings; canonical cool lavender knitted cardigan over black high-neck top, charcoal pleated skirt, black tights and simple black shoes. Her torso faces counter while her head turns toward Akira at entrance; one hand rests near a simple covered dinner dish. Calm familiar expression with slight warmth in eyes. Warm practical light, no text.”
+14. **Negative constraints:** No coat/alternate outfit, no missing earrings, no different dish, no broad smile, no text or magical glow.
+15. **Continuity handoff:** Amaya remains at counter; P42 cuts to table height as Akira sets bag beside chair and reaches toward plate. Do not show bag on tabletop.
+16. **QC:** Canonical Amaya appearance; torso/head directions correct; covered dish simple; warm evening light; no alternate costume.
+
+### VISUAL LOCK — PANEL 42 — DINNER SET DOWN
+1. **ID / beat / purpose:** CH001-P42. Akira settles his bag beside the chair and reaches toward dinner, showing routine familiarity.
+2. **Scroll / format:** Detail insert, 5:4; transition from standing to seated dinner.
+3. **Location / time:** Same dining table, evening.
+4. **POV / camera:** Objective table-height close-up angled slightly down; natural 50mm detail feel.
+5. **Composition / blocking:** Simple dinner plate and cup centered. Akira's black sleeve and right hand enter from left; bag is placed beside chair on floor, not touching food or tabletop. Keep chair leg and floor edge visible to clarify bag location.
+6. **Identity / references:** Akira right hand/sleeve, canonical black jacket cuff and white T-shirt edge if visible. Attach Akira outfit reference.
+7. **Pose / action:** Single captured instant after bag has been placed beside chair and as right hand reaches toward plate. Do not combine lifting bag and setting plate in one action. Right hand relaxed, fingers naturally extended toward plate.
+8. **Expression / performance:** Face not visible.
+9. **Environment / props:** One simple home-cooked dinner plate, cup, table, chair, plain shoulder bag beside chair. No bag on food surface.
+10. **Lighting / palette:** Warm evening practical light with soft cool ambient shadows.
+11. **Motion / effects:** Small reach only; no motion streak.
+12. **Lettering:** Akira: “You didn't have to wait.” One balloon, off-panel from left.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON table-height detail in the same modest apartment dining area at evening. A simple home-cooked dinner plate and cup sit on the small table. Akira Kurogane's right forearm enters from left in a plain predominantly black canonical hoodie sleeve; his right hand reaches naturally toward the plate with five distinct fingers. A plain shoulder bag rests on the floor beside the chair, clearly not touching table or food. Warm evening practical light, soft cool ambient shadow, no text.”
+14. **Negative constraints:** No bag on table, no bag touching food, no extra hand, no malformed fingers, no changed sleeve color, no elaborate meal.
+15. **Continuity handoff:** Bag remains on floor beside Akira's chair. P43 shows both siblings seated at table, Akira left and Amaya right, dinner plates/cups in place.
+16. **QC:** Bag on floor beside chair; right hand reaches plate; plate/cup visible; no two-step action collage; warm evening light.
+
+### VISUAL LOCK — PANEL 43 — COMFORTABLE SILENCE
+1. **ID / beat / purpose:** CH001-P43. Akira and Amaya eat quietly, showing comfortable everyday closeness before Amaya's question.
+2. **Scroll / format:** Wide two-shot, 16:10; calm held beat.
+3. **Location / time:** Same dining table and kitchen, evening.
+4. **POV / camera:** Objective eye-level side view of table, medium distance, natural 35mm feel. Match breakfast geography.
+5. **Composition / blocking:** Akira screen-left, Amaya screen-right; plates and cups visible, table edge anchors foreground. Modest kitchen soft in background. Leave space above heads for future dialogue but this panel has none.
+6. **Identity / references:** Akira canonical daily outfit; Amaya canonical cardigan outfit, hair, eyes and earrings. Attach both references.
+7. **Pose / action:** Both seated naturally. Akira's shoulders relaxed, utensil held casually near plate; Amaya holds utensil lightly. Both look toward their food, not each other.
+8. **Expression / performance:** Comfortable, ordinary neutral expressions. Neither looks sad, worried or suspicious yet.
+9. **Environment / props:** Two dinner plates, cups, ordinary tableware, same compact kitchen; Akira's bag remains beside his chair off-frame or just below table.
+10. **Lighting / palette:** Warm amber practical light on table and faces, cool blue-grey shadow beyond table.
+11. **Motion / effects:** Tiny ordinary eating movements only.
+12. **Lettering:** Soft cutlery sounds as subtle SFX, lettered separately. No dialogue.
+13. **Image prompt:** “Single 16:10 premium anime-film WEBTOON wide two-shot of Akira Kurogane seated screen-left and Amaya Kurogane screen-right at their same small apartment dining table, quietly eating simple dinner. Akira wears canonical black zip hoodie, white T-shirt and black cargo joggers; Amaya wears canonical lavender cardigan, black high-neck top and charcoal pleated skirt with silver-lavender hair, violet eyes and star earrings. Relaxed shoulders, natural utensil handling, both focused on food, no sadness yet. Two plates and cups, modest kitchen softly blurred, warm amber table light against blue-grey evening shadows, no text.”
+14. **Negative constraints:** No reversed seats, no visible worry, no romantic framing, no exaggerated expressions, no extra diner, no outfit drift, no text.
+15. **Continuity handoff:** The comfortable silence is interrupted in P44 when Amaya pauses and looks toward Akira. Preserve table positions and dinner props.
+16. **QC:** Akira left, Amaya right; both seated; dinner props consistent; neutral mood; evening lighting.
+
+### VISUAL LOCK — PANEL 44 — THE QUESTION
+1. **ID / beat / purpose:** CH001-P44. Amaya asks whether Akira has noticed anything strange; her concern begins to surface.
+2. **Scroll / format:** Face close-up, 5:4; first clear emotional shift.
+3. **Location / time:** Same dinner table, evening.
+4. **POV / camera:** Objective slight three-quarter close-up on Amaya from Akira's side; eye-level, natural 65mm feel.
+5. **Composition / blocking:** Amaya's face and upper shoulder; one violet star earring visible. Dinner setting softly recognizable behind; utensil lowered near lower frame.
+6. **Identity / references:** Amaya approved face, silver-lavender hair, violet eyes, star earrings; canonical lavender cardigan and black high-neck top. Attach references.
+7. **Pose / action:** She pauses with utensil lowered beside plate; eyes lift from food toward Akira off-camera left. Head turns slightly, shoulders remain composed.
+8. **Expression / performance:** Small warmth fades; brows settle, eyelids steady, lips part slightly as she asks. Concern is careful and restrained, not fear.
+9. **Environment / props:** Same dinner plate and utensil; soft warm kitchen background.
+10. **Lighting / palette:** Warm key light with a cool shadow along hair edge; retain evening contrast.
+11. **Motion / effects:** Small eye/head movement only.
+12. **Lettering:** Amaya: “Have you noticed anything strange lately?” One balloon.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON close-up of Amaya Kurogane at dinner, three-quarter angle from Akira's side. Preserve long silver-lavender hair, violet eyes, one visible dark-violet star earring, canonical lavender knitted cardigan and black high-neck top. Her utensil is lowered near plate; gaze lifts toward Akira off-camera left. Her earlier warmth fades into careful seriousness: brows settle, eyes steady, lips slightly parted, no panic. Warm practical light with soft cool shadow at hair edge, dinner background softly blurred, no text.”
+14. **Negative constraints:** No tears, no panic, no supernatural eye effect, no missing earring, no alternate outfit, no text.
+15. **Continuity handoff:** Amaya holds gaze toward Akira. P45 is matching reverse close-up; Akira pauses mid-bite and looks back.
+16. **QC:** Correct off-camera-left eyeline; utensil lowered; expression careful not frightened; canonical appearance; dinner context.
+
+### VISUAL LOCK — PANEL 45 — DEFINE STRANGE
+1. **ID / beat / purpose:** CH001-P45. Akira asks Amaya to define “strange”; curiosity briefly replaces his usual deadpan.
+2. **Scroll / format:** Face close-up, 5:4; matching reverse shot to P44.
+3. **Location / time:** Same dinner table, evening.
+4. **POV / camera:** Objective eye-level three-quarter reverse close-up from Amaya's side; natural 65mm feel; preserve shot/reverse axis.
+5. **Composition / blocking:** Akira's face and one shoulder dominate; utensil paused halfway to mouth in lower foreground if visible. Gaze points off-camera right toward Amaya.
+6. **Identity / references:** Akira approved face, messy layered deep-black hair, deep-black eyes; canonical black zip jacket and white T-shirt. Attach references.
+7. **Pose / action:** Seated, utensil held in one hand at a natural height; eating pauses. Chin level, eyes lift toward Amaya. Avoid hand crop at joints.
+8. **Expression / performance:** Mild attentive curiosity; brow slightly lifted, eyelids more open than neutral, mouth pauses naturally. Not fearful.
+9. **Environment / props:** Same plate, utensil and warm dining background. No additional food prop.
+10. **Lighting / palette:** Warm evening key light, soft cool hair shadow; match P44.
+11. **Motion / effects:** Eating motion pauses; no effects.
+12. **Lettering:** Akira: “Define strange.” One balloon.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON reverse close-up of Akira Kurogane at the same dinner table, eye-level three-quarter angle from Amaya's side. Preserve approved face, messy layered deep-black hair and deep-black eyes; canonical black zip-front hoodie and white T-shirt visible. His utensil pauses naturally halfway toward his mouth in lower foreground; eyes lift toward Amaya off-camera right, brows slightly raised with mild attentive curiosity, not fear. Warm evening light and soft cool hair shadow matching reverse shot, no text.”
+14. **Negative constraints:** No panic, no supernatural eye glow, no changed eye color, no utensil through face, no extra fingers, no outfit drift.
+15. **Continuity handoff:** Akira remains attentive and pauses eating. P46 widens to both characters, Amaya leans forward slightly and sets utensil beside plate.
+16. **QC:** Reverse axis matches P44; gaze off-camera right; utensil paused safely; expression curious; canonical appearance.
+
+### VISUAL LOCK — PANEL 46 — AROUND THE BUILDING
+1. **ID / beat / purpose:** CH001-P46. Amaya broadens her question to the building and Akira's route, making clear she has a specific concern.
+2. **Scroll / format:** Medium two-shot, 16:10; conversation expands from close-up to shared space.
+3. **Location / time:** Same dinner table, evening.
+4. **POV / camera:** Objective slight high angle from far end of table; natural 35mm perspective. Preserve P43 screen positions.
+5. **Composition / blocking:** Akira screen-left, Amaya screen-right; plates and cup remain between/near them. Amaya leans slightly forward; Akira sits upright, hands still near plate.
+6. **Identity / references:** Both approved identities and canonical outfits. Attach Akira and Amaya identity/outfit sheets.
+7. **Pose / action:** Amaya places utensil beside her plate and leans forward only a few centimeters, forearms relaxed. Akira remains upright, hands still and shoulders slightly more attentive.
+8. **Expression / performance:** Amaya restrained and careful; Akira attentive but guarded, eyes fixed on her.
+9. **Environment / props:** Same dinner table, plates, cups, utensils, modest kitchen background; no props move except Amaya's utensil to plate side.
+10. **Lighting / palette:** Warm practical light and cool evening shadows, slightly quieter contrast than P43.
+11. **Motion / effects:** Small lean and utensil placement only.
+12. **Lettering:** Amaya: “Around the building. On your way home. Anywhere.” One balloon.
+13. **Image prompt:** “Single 16:10 premium anime-film WEBTOON medium two-shot from a slight high angle at the same dinner table. Akira Kurogane remains seated screen-left in canonical black zip hoodie and white T-shirt, upright with hands still near plate and guarded attentive gaze. Amaya Kurogane remains screen-right in canonical lavender cardigan and black high-neck top, silver-lavender hair and violet star earrings; she has set utensil beside plate and leans forward only a few centimeters with careful restrained expression. Dinner plates/cups and modest kitchen background unchanged, warm practical light and cool evening shadows, no text.”
+14. **Negative constraints:** No reversed seats, no dramatic lean, no touching Akira, no tears, no new props, no outfit drift or text.
+15. **Continuity handoff:** Amaya holds her slight forward posture. P47 cuts to Akira deflecting with a small shrug and half-smirk.
+16. **QC:** Amaya right and Akira left; utensil beside Amaya's plate; slight lean only; guarded attention; props stable.
+
+### VISUAL LOCK — PANEL 47 — THE JOKE
+1. **ID / beat / purpose:** CH001-P47. Akira deflects the concern with a dry joke about traffic and prices.
+2. **Scroll / format:** Close-up, 5:4; one-character deflection beat.
+3. **Location / time:** Same dinner table, evening.
+4. **POV / camera:** Objective eye-level three-quarter front close-up on Akira; natural 65mm feel.
+5. **Composition / blocking:** Akira's face and upper shoulders fill center; leave negative space to one side for balloon. Background softly blurred but warm kitchen remains recognizable.
+6. **Identity / references:** Akira approved face/hair/eyes, canonical black zip jacket and white T-shirt. Attach references.
+7. **Pose / action:** One shoulder rises in a small shrug; hands remain low and relaxed, preferably out of crop. Head turns a few degrees away from Amaya.
+8. **Expression / performance:** Restrained half-smirk, one brow barely raised, eyes briefly shift away. Humor is defensive and mild, not smug.
+9. **Environment / props:** Same dinner setting; no new object.
+10. **Lighting / palette:** Warm kitchen key light, soft cool shadow on far cheek.
+11. **Motion / effects:** Small shoulder shrug only.
+12. **Lettering:** Akira: “Only the usual. Bad traffic. Worse prices.” One balloon.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON close-up of Akira Kurogane at dinner, eye-level three-quarter front. Preserve approved messy deep-black hair, deep-black eyes and canonical black zip-front hoodie with white T-shirt. One shoulder lifts in a small restrained shrug; his head angles slightly away, one brow barely raised, a faint half-smirk used to deflect concern, gaze briefly averted from Amaya. Warm kitchen practical light with soft cool cheek shadow, blurred domestic background, no text.”
+14. **Negative constraints:** No broad grin, no mocking expression, no panic, no power effects, no outfit drift, no text.
+15. **Continuity handoff:** Akira's half-smirk fades after the line. P48 holds on Amaya, who does not laugh and lowers her gaze.
+16. **QC:** Shoulder shrug restrained; one subtle half-smirk; eyes averted; identity/outfit correct; evening light consistent.
+
+### VISUAL LOCK — PANEL 48 — AMAYA DOES NOT LAUGH
+1. **ID / beat / purpose:** CH001-P48. Amaya does not respond to the joke; her concern remains beneath composure.
+2. **Scroll / format:** Held face close-up, 5:4; quiet emotional pause with no dialogue.
+3. **Location / time:** Same dinner table, evening.
+4. **POV / camera:** Objective static eye-level close-up on Amaya; natural 85mm portrait feel.
+5. **Composition / blocking:** Amaya centered with enough shoulder and hair to preserve silhouette; background soft and quiet. No visible speech balloon area needed.
+6. **Identity / references:** Amaya approved face, long silver-lavender hair, violet eyes, dark-violet star earrings; canonical lavender cardigan and black high-neck top. Attach references.
+7. **Pose / action:** She remains still, gaze holds Akira off-camera left for a beat, then lowers slightly toward her plate. Head barely moves.
+8. **Expression / performance:** No smile, no laugh. Lips close gently; brows remain composed; concern visible only in sustained eyes. No tears or overt distress.
+9. **Environment / props:** Soft dinner setting; plate edge may be low in frame, no new prop.
+10. **Lighting / palette:** Warm key remains; one side of face falls into soft cool shadow, slightly more subdued than P44.
+11. **Motion / effects:** Minimal eye movement and slight gaze drop only.
+12. **Lettering:** NONE. No SFX.
+13. **Image prompt:** “Single 5:4 premium anime-film WEBTOON static portrait close-up of Amaya Kurogane at dinner, matching approved silver-lavender hair, violet eyes, dark-violet star earrings, lavender cardigan and black high-neck top. She holds Akira's off-camera-left gaze for one quiet beat without smiling or laughing, lips gently closed, then lowers her eyes slightly toward her plate. Composed face carries restrained concern, no tears or overt distress. Warm practical light with soft cool shadow across one side, quiet blurred dinner background, no text.”
+14. **Negative constraints:** No tears, no frown exaggeration, no laugh, no supernatural eye glow, no alternate outfit, no text.
+15. **Continuity handoff:** Amaya lowers her gaze; conversation ends without explanation. P49 moves to the corridor at night as Akira goes to his room and Amaya remains in living area.
+16. **QC:** No smile/laugh; concern restrained; gaze lowers slightly; identity/outfit correct; no distress exaggeration.
+
+### VISUAL LOCK — PANEL 49 — SEPARATE ROOMS
+1. **ID / beat / purpose:** CH001-P49. Akira retreats to his bedroom while Amaya stays in the living area; emotional distance without conflict.
+2. **Scroll / format:** Tall corridor panel, 2:3; vertical depth and quiet transition.
+3. **Location / time:** Same modest apartment corridor, night, after dinner.
+4. **POV / camera:** Objective rear medium-long shot from living area looking down short corridor toward Akira's bedroom; natural 35mm perspective.
+5. **Composition / blocking:** Akira seen from behind near bedroom doorway in mid-ground; Amaya remains farther back in living/dining area, softly visible. Corridor is short, not an endless hallway. Warm light behind Amaya fades into cooler bedroom shadow.
+6. **Identity / references:** Akira back view in canonical black jacket, black cargo joggers with blue straps, high-top sneakers; Amaya in canonical lavender cardigan outfit and silver-lavender hair. Attach both references.
+7. **Pose / action:** Akira's right hand lightly touches doorframe/door edge; left arm hangs relaxed as he steps into room. Bag is omitted from crop to avoid uncertain placement. Amaya stands still in living area, torso slightly turned toward corridor, hands relaxed.
+8. **Expression / performance:** Faces not readable from rear/distance. Body language quiet, no dramatic rejection.
+9. **Environment / props:** Same short corridor, bedroom doorway, living area; no new doors or floor plan. No bag visible.
+10. **Lighting / palette:** Warm living-area practical light recedes into cool blue-grey bedroom shadow; no moonbeam.
+11. **Motion / effects:** One quiet step into bedroom only.
+12. **Lettering:** Narration: “Some questions were easier to leave unanswered.” One narration balloon in upper corridor negative space.
+13. **Image prompt:** “Single tall 2:3 premium anime-film WEBTOON rear medium-long view from the living area down the same short modest apartment corridor at night. Akira Kurogane is seen from behind near his bedroom doorway, wearing canonical black zip hoodie, black cargo joggers with restrained blue hanging straps and black-white-blue high-top sneakers; right hand lightly touches doorframe as he steps inside, left arm relaxed. Amaya Kurogane remains farther back in living/dining area, softly visible in lavender cardigan, charcoal pleated skirt and silver-lavender hair, body turned slightly toward corridor with hands relaxed. Warm living-area light fades into cool blue-grey bedroom shadow, quiet restraint, no text.”
+14. **Negative constraints:** No long mansion corridor, no bag in uncertain position, no moonbeam, no watcher, no dramatic separation pose, no text.
+15. **Continuity handoff:** Akira enters his room; Amaya remains in living area. P50 cuts to Amaya privately opening a drawer and lifting the old pendant.
+16. **QC:** Corridor short; Akira back view at doorway; Amaya distant in living area; canonical outfits; warm-to-cool lighting transition.
+
+### VISUAL LOCK — PANEL 50 — THE OLD PENDANT
+1. **ID / beat / purpose:** CH001-P50. Amaya privately lifts an old family pendant; the final image introduces an unresolved mystery object without activating or explaining it.
+2. **Scroll / format:** Tall final close-up, 2:3; deliberate ending image, single still composition, no inset montage.
+3. **Location / time:** Amaya's private storage/drawer area within the same apartment, night, after Akira enters his room. Exact furniture design remains unspecified beyond one ordinary open drawer.
+4. **POV / camera:** Objective close over-drawer / hand-level view from slightly above, natural 65mm close-up feel. Do not use Amaya's subjective POV.
+5. **Composition / blocking:** Open drawer occupies lower-middle frame; dark cloth rests inside. Amaya's left hand supports cloth, right hand lifts small pendant. Narrow edge of silver-lavender hair and lavender cardigan sleeve may appear at top edge to identify her. Pendant stays partly obscured by cloth and fingers.
+6. **Identity / references:** Amaya's hands, hair edge and cardigan sleeve only; approved identity/outfit references. Pendant: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not invent a definitive design.
+7. **Pose / action:** Left hand gently supports the cloth inside drawer. Right thumb and index finger carefully lift pendant, other fingers naturally curved; five distinct fingers on each visible hand, correct thumb orientation and wrist alignment. Capture pendant just above cloth, not floating.
+8. **Expression / performance:** Face mostly outside frame; no visible tears or dramatic expression. Careful handling implies private concern.
+9. **Environment / props:** One ordinary drawer, dark cloth, one small aged family pendant. Pendant surface detail remains indistinct and non-readable; no explicit symbol, text, gem, mechanism or defined chain design.
+10. **Lighting / palette:** Dim warm apartment practical light, one small cold silver reflection on pendant surface. Reflection is environmental, not emitted light. Minimal bloom.
+11. **Motion / effects:** One brief reflected glint only. No aura, particles, levitation, activation, projection or sound wave.
+12. **Lettering:** No dialogue. Optional very faint SFX “TINK” only if desired in lettering; do not render it in art.
+13. **Image prompt:** “Single tall 2:3 premium anime-film WEBTOON final close-up from slightly above an open ordinary apartment drawer at night. Dark cloth rests inside. Amaya Kurogane's left hand supports the cloth while her right hand carefully lifts one small aged family pendant just above it; both hands have natural anatomy, five distinct fingers each and correct thumb placement. A narrow edge of her silver-lavender hair and lavender knitted cardigan sleeve may appear near upper frame. Keep pendant mostly obscured and deliberately undesigned: no readable symbol, inscription, gem, mechanism or distinctive chain. One brief cold silver reflected highlight on its surface from ordinary room light, not emitted glow. Dim warm practical lighting, restrained mystery, painterly anime-film rendering, no text.”
+14. **Negative constraints:** No moon symbol, readable engraving, glyph, gem, chain design, floating pendant, aura, magical glow, projection, voice, memory image, map, locator signal, extra jewelry, deformed fingers or text.
+15. **Continuity handoff:** This is the chapter's final image. The pendant remains unidentified and inactive. The watcher remains anonymous. No character learns the watcher's identity or pendant function in Chapter 001.
+16. **QC:** Both hands anatomically correct; pendant partly obscured; one reflected silver glint only; no symbol/text; no magical activation or explanation.
+
+**Chapter 001 visual rebuild completion note:** Narrative Panels 01–50 now each have one corresponding 16-field visual execution lock. The original 50 narrative panel headings and story beats are preserved. Chapter visual-production readiness remains conditional on attaching verified reference assets, proofreading final lettering, reviewing adjacent-panel continuity, generating lineart/color artwork, and publisher visual approval. Detailed locks do not constitute generated or approved artwork.
