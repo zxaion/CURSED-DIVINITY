@@ -1663,3 +1663,20 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira's contribution is ordinary observation and assistance; no ability activation or explanation. The tiny matte charcoal trace is not glowing and is not a wound.
 - Residue sequence: adheres to two fingertips, remains faint, becomes smaller during handwashing, is no longer visible, reappears as a dust-sized fleck, moves against gravity, then disappears beneath intact skin without injury. It is gone again in the final panel.
 - No named power, diagnosis, classification, source, attacker, or supernatural explanation is established.
+
+
+## Visual production continuity locks — Chapters 006–007
+### Chapter 006 — The Invisible World
+- Akira's investigation remains ordinary public-source research using generic unreadable feeds, approximate times/locations, a notebook, and a phone. Disappearing posts remain ambiguous observations; no named organization is confirmed.
+- Amaya's only explicit admission is that some things exist beyond ordinary human perception. She does not disclose realms, institutions, pendant mechanics, watcher identity, or a full explanation.
+- The bell-like sound has no visible source. Other household occupants do not react.
+- Rooftop silhouette remains distant, motionless, humanlike, and unidentifiable; it faces the ordinary Moon and is not confirmed as any earlier watcher.
+- Moon remains astronomically ordinary in Chapter 006. No residue, power, aura, NULL SIGHT, or NULL TRACE is introduced.
+### Chapter 007 — The Broken Moon
+- The Moon's physical circular outline remains whole. The dark seam is an angle-dependent cross-realm continuity distortion, not a physical lunar fracture; camera recordings remain inconsistent.
+- Streetlight flicker, opposing shadow, and momentary civilian disorientation remain localized and brief. No mass panic, injury, or large-scale destruction.
+- Air fold remains a localized refractive crease with no portal or destination. Amaya pulls Akira back before he reaches the affected area.
+- Pale sky shapes remain incomplete and unreadable; Akira cannot reconstruct them afterward. No new ability or classification is gained.
+- Pendant engraving remains static and inactive; reflected streetlight is not emitted light. Amaya's whispered name stays indistinct and is not lettered.
+- Distant observer remains unidentified and is not linked to Chapter 002, 004, or 006 observers. No faction or recipient is identified.
+- Visual locks preserve both chapters' 50-panel sequence and exact dialogue/speaker order; artwork and publisher approval remain separate pending gates.
