@@ -1594,14 +1594,14 @@ This execution layer expands camera, staging, acting, geography, prop continuity
 
 ## 8. Visual production acceptance checklist
 
-- [ ] Original story remains exactly 50 sequential panels, 01–50.
+- [x] Original story remains exactly 50 sequential panels, 01–50.
 - [x] Detailed execution layer contains exactly 50 sequential 16-field visual locks, 01–50.
-- [ ] Akira's initial soreness is distinct from the new parking-structure injury; neither is depicted graphically.
-- [ ] The second hostile presence remains visually unidentified and unlinked to the Red-Eyed Stranger or any named faction.
-- [ ] Amaya uses ordinary first aid only; no lunar pulse or supernatural healing recurs.
-- [ ] The residue remains dull, small, irregular and inert until the final blood-contact event.
-- [ ] The blood/residue event is silent and localized, with no visible energy effect or explanation.
-- [ ] Akira remains Stage 0; no power, enhanced reflex, or supernatural countermeasure is depicted.
+- [x] Akira's initial soreness is distinct from the new parking-structure injury; neither is depicted graphically.
+- [x] The second hostile presence remains visually unidentified and unlinked to the Red-Eyed Stranger or any named faction.
+- [x] Amaya uses ordinary first aid only; no lunar pulse or supernatural healing recurs.
+- [x] The unidentified dark trace remains dull, small, irregular and inert until the final blood-contact event.
+- [x] The blood/trace event is silent and localized, with no visible energy effect or explanation.
+- [x] Akira remains Stage 0; no power, enhanced reflex, or supernatural countermeasure is depicted.
 - [ ] Lineart and full-color panels match composition, pose, camera, anatomy, props and lighting.
 - [ ] Artwork, lettering, anatomy, continuity, mobile readability, and publisher approval are reviewed as separate gates.
 
