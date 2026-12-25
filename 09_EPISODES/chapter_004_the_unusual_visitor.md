@@ -1,6 +1,10 @@
 # CHAPTER 004 — THE UNUSUAL VISITOR
 
 **AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use the former broad white jacket panels, blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
+
+
+**AMAYA OUTFIT LOCK — 2026-12-25:** The latest owner-approved daily outfit in `04_CHARACTERS/amaya_daily_outfit.md` overrides all older Elegant Casual wording in this chapter. Use the cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights, understated black shoes, silver-lavender hair, violet eyes and dark-violet star earrings in every appearance.
+
 ## Complete Vertical WEBTOON Production Script
 
 **Project:** SEVEN SAGA  
@@ -44,7 +48,7 @@ Use the approved Korean manhwa / premium anime WEBTOON direction. Keep apartment
 
 **AKIRA:** Match approved reference exactly: layered messy deep-black hair, deep-black eyes, youthful refined face, lean build. Approved revised canonical daily outfit when outside; the revised canonical daily outfit in all scenes. No new permanent accessories.
 
-**AMAYA:** Match approved reference: long silver-lavender layered hair, violet eyes, dark-violet star-shaped dangling earrings. Preserve Elegant Casual identity. No pendant close-up or glow.
+**AMAYA:** Attach `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` and follow `04_CHARACTERS/amaya_daily_outfit.md`: long voluminous wavy silver-lavender hair, violet eyes, dark-violet star earrings, cool lavender knitted button-front cardigan, black high-neck top, black pleated skirt, black tights and understated black shoes. No older Elegant Casual/homewear variation in this chapter. No pendant close-up or glow.
 
 **VISITOR:** New anonymous figure, formally dressed in a neat dark coat and understated neutral clothing. Face visible only in partial, non-distinct angles; do not establish identifying scars, insignia, unusual eyes, or signature accessories. Their appearance should be memorable through composure, not a detailed character design. No visible faction mark.
 
@@ -676,7 +680,7 @@ The following pass refines staging and image-generation consistency only. It doe
 - Keep the card and notebook out of the immediate doorway area.
 
 **PANEL 39 — Amaya enters**
-- Match Amaya's approved identity exactly: long silver-lavender layered hair, violet eyes, dark-violet star-shaped dangling earrings, and approved Elegant Casual outfit.
+- Match Amaya's approved identity exactly: long silver-lavender layered hair, violet eyes, dark-violet star-shaped dangling earrings, and canonical lavender-cardigan daily outfit.
 - She appears tired from an ordinary day but unharmed. Do not imply she has been followed or attacked.
 - Akira remains inside and gives her clear space to close the door.
 
@@ -742,7 +746,7 @@ The following pass refines staging and image-generation consistency only. It doe
 
 ### Character identity locks
 - Akira: use the approved Akira Kurogane reference as the single identity authority. Preserve deep-black layered hair, deep-black eyes, youthful face, lean proportions, and the approved revised canonical daily outfit/homewear choice appropriate to the scene. Do not blend him with another character design.
-- Amaya: use the approved Amaya Kurogane reference as the single identity authority. Preserve long silver-lavender layered hair, violet eyes, star-shaped dark-violet dangling earrings, face shape, and approved Elegant Casual wardrobe. Do not shift her hair to black or pure white.
+- Amaya: use the approved Amaya Kurogane reference as the single identity authority. Preserve long silver-lavender layered hair, violet eyes, star-shaped dark-violet dangling earrings, face shape, and canonical lavender-cardigan daily outfit. Do not shift her hair to black or pure white.
 - Visitor: treat as the anonymous design associated with the Unidentified Visitor dossier only at the level of broad formal silhouette. Do not expose the registered identity Alaric Voss or add any identifying visual signature before the story's reveal point. Keep the visitor's exact age, affiliation, species, motive, and method of access unresolved.
 
 ### Prop and environment ledger
@@ -805,7 +809,8 @@ The following pass refines staging and image-generation consistency only. It doe
 9. **Environment / props / continuity anchors:** Maintain apartment props exactly: key and intact lock/chain/deadbolt; faint dusty shoe mark; slightly ajar cupboard; small drawer and shifted familiar cloth wrapping with pendant still inside and partly obscured; ordinary home camera; phone with unreadable generic interface; small notebook with illegible writing; plain unmarked card; tissue; clear sleeve or clean glass; small envelope. No object confirmed missing.
 10. **Lighting / palette:** Natural daylight through apartment windows and ordinary hallway lighting. Neutral warm domestic palette with restrained cool shadows. Keep light direction consistent across the apartment; visitor corridor may be slightly cooler but remains natural.
 11. **Motion / effects:** Only the physical motion stated in the panel: Distant traffic.. No decorative speed lines or supernatural energy. No aura, curse, glyph, magic, energy beam or added supernatural effect unless explicitly present in the original beat; for these chapters, no such power effect is permitted.
-12. **Dialogue / narration / SFX:** Dialogue/narration: None.. SFX/ambience: Distant traffic.. Add the exact wording separately in lettering, in the listed order; all writing, device UI and SFX lettering must be added in post, not rendered in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “What did you bring into our lives, Amaya?”. SFX/ambience: Low room tone.. Add the exact wording separately in lettering, in the listed order; all writing, device UI and SFX lettering must be added in post, not rendered in artwork.
+
 13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, refined clean linework and painterly cel shading, consistent established character designs. Exterior approach to the Kurogane apartment building and entrance, daylight. Tall exterior establishing shot, eye-level. The apartment building sits in an ordinary neighborhood. Akira approaches from the sidewalk with his bag over one shoulder. Preserve clear foreground/midground/background separation, safe crop around faces/hands/story props, and a clean negative-space zone for later lettering. Do not add an extra person or prop. Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels. Pose/action: The apartment building sits in an ordinary neighborhood. Akira approaches from the sidewalk with his bag over one shoulder. Expression: Akira's performance is restrained and observant: sleepy neutrality becomes focused scrutiny, then guarded composure; avoid exaggerated anger or supernatural perception.  Props/environment: Maintain apartment props exactly: key and intact lock/chain/deadbolt; faint dusty shoe mark; slightly ajar cupboard; small drawer and shifted familiar cloth wrapping with pendant still inside and partly obscured; ordinary home camera; phone with unreadable generic interface; small notebook with illegible writing; plain unmarked card; tissue; clear sleeve or clean glass; small envelope. No object confirmed missing. Lighting: Natural daylight through apartment windows and ordinary hallway lighting. Neutral warm domestic palette with restrained cool shadows. Keep light direction consistent across the apartment; visitor corridor may be slightly cooler but remains natural. Motion: Only the physical motion stated in the panel: Distant traffic.. No decorative speed lines or supernatural energy. Single frozen instant only. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos or watermark.”
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not identify the visitor, explain Miss Amahara, reveal pendant details, show an intruder silhouette in the camera gap, or imply anything was stolen.
 15. **Continuity handoff:** P02 continues Akira's approach to the same entrance; maintain building facade and shoulder bag.
