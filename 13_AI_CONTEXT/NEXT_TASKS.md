@@ -1381,3 +1381,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved the Chapter 016 bloodline/record/barrier/Astaroth boundaries and Chapter 017's temporary safety interval, injury/fatigue continuity, diner geography, key handoff, and exact encrypted message.
 - [ ] Complete reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher sign-off as separate production gates.
 - [ ] Next pair: Chapters 018 and 019; complete both before reporting.
+
+
+## Visual rebuild progress — pair 018–019 (2026-12-25)
+- [x] Chapter 018 — Fallen Light: 50/50 narrative panels; 50 complete 16-field visual locks.
+- [x] Chapter 019 — The Abduction: 50/50 narrative panels; 50 complete 16-field visual locks.
+- [x] Verified source/lock panel IDs 01–50, all 16 fields per lock, and exact dialogue/SFX for all 100 panels.
+- [x] Preserved Astaroth's unseen presence and all Chapter 018 information limits; kept the planned abduction exclusively in Chapter 019.
+- [x] Preserved Akira's injury/Stage 0, Amaya's fatigue and deliberate surrender, passive pendant custody change, and unexplained threshold.
+- [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate gates.
+- [ ] Next pair: Chapters 020 and 021; complete both before reporting.
