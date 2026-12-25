@@ -1443,3 +1443,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - Mandatory gate before every page: read the exact panel descriptions/prompts in the corresponding episode script; fetch the character sheet and current outfit specification for every character appearing; verify room, prop, furniture, lighting, and spatial continuity against approved previous pages. Never infer character design from memory when repository references are available.
 - After each page, stop for owner QC. “Lanjut/next” means approved; “revisi” means not approved and requires correction before advancing.
 - Mark a chapter's visuals complete only after every scripted panel is generated and owner-approved. Then update this queue and repository tracking; separately verify and record whether image assets have actually been archived.
+
+
+## Chapter 002 — revised editorial draft (2026-12-26)
+- [x] Revise to 54 panels and renumber 01–54.
+- [x] Synchronize narrative script, Section 5A and all 54 16-field visual locks.
+- [x] Verify panel sequence and exact 16-field structure per lock.
+- [x] Supersede the prior 2026-12-25 PASS audit; it no longer certifies the revised draft.
+- [ ] Publisher review of the 54-panel draft, including the door/brace mechanics and drawer/cloth reveal.
+- [ ] Fresh continuity/structural audit after the revised draft is accepted for review.
+- [ ] English lettering proofread, adjacent-panel review, artwork generation/QC and publisher artwork approval remain separate pending gates. No artwork is currently claimed generated or approved.
