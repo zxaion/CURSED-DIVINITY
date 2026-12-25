@@ -1766,3 +1766,15 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–025 now contain 1,250/1,250 narrative panels with written 16-field visual locks.
 - **Not complete:** Per-panel reference attachment in generation sessions, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
 - **Next pair:** Chapters 026–027.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 026–027 complete
+- [x] Chapter 026 — A Deal with Hunters: retained 55 narrative panels and added 55 sequential 16-field visual locks. The chapter's 55-panel length is intentional and remains within the 45–70 panel rule.
+- [x] Chapter 027 — The Hidden Entrance: retained 50 narrative panels and added 50 sequential 16-field visual locks.
+- [x] Verified source/lock panel IDs, exactly 16 numbered fields per lock, and exact dialogue/SFX alignment across all 105 panels; zero mismatches.
+- [x] Chapter 026 preserves the conditional, reviewable Order agreement; Akira's limited cooperation and personal-effects custody; wrapped passive pendant; no guarantee to find Amaya; Amaya's locationless independent refusal to certify an incomplete record; and the unnamed senior official's unexplained Divine Watchers order.
+- [x] Chapter 027 preserves the mundane public building, access-controlled layered threshold, recurring corridor anchors and spatial discrepancies, lift descent without exact depth, non-graphic medical ward, stable layered containment of an unidentified being, and final broad concourse reveal only.
+- [x] Verified character-sheet references used where available: Akira, Soren Vale and Amaya. Unnamed staff/patients/officials/contained being remain text-locked only; no substitute creature sheet or invented filenames.
+- **Total:** Chapters 001–027 now contain 1,355/1,355 narrative panels with written 16-field visual locks (Chapter 026 contains 55 panels).
+- **Not complete:** Per-panel reference attachment in generation sessions, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
+- **Next pair:** Chapters 028–029.
