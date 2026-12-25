@@ -1785,3 +1785,11 @@ Last updated: 2026-12-25
 - Status: generated artwork and owner visual QC approved in conversation. Complete source-image archive has not yet been committed to the repository; lettering/layout remains separate.
 - Active visual production chapter: Chapter 002 — The Lazy Genius, starting Panels 01–04.
 - Current page rule from publisher: 3–5 panels per generated page, 9:16 canvas, full color with clear anime lineart, no dialogue balloons or dialogue text, embed SFX when needed, and visibly number each panel in sequence.
+
+
+## Visual production update — 2026-12-25
+- Chapter 002 — “The Lazy Genius”: all 50 numbered panels have passed the owner's page-by-page visual review in chat. Visual review status: COMPLETE / OWNER-APPROVED.
+- Important archive distinction: the generated page-image files have not yet been committed into the repository asset folders. Repository status records review completion, not verified binary-asset archival.
+- Chapter 003 — “Breakfast War”: visual production started. Page 01 covers Panels 01–04 in one 9:16 full-color page; status: AWAITING OWNER QC.
+- Mandatory pre-generation gate reaffirmed: fetch the exact panel specification from the chapter script and inspect every appearing character's current character sheet and outfit specification; also check environment/prop continuity against approved prior pages.
+- Current visual format: 3–5 numbered panels per page (4 as default when pacing allows), 9:16, full color with clearly defined lineart, no dialogue balloons or dialogue text; render only specified SFX directly in the artwork.
