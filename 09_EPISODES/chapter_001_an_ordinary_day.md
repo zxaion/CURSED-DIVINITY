@@ -1,6 +1,6 @@
 # CHAPTER 001 — AN ORDINARY DAY
 
-**AKIRA OUTFIT LOCK — 2026-12-24:** Every appearance of Akira in this chapter uses the latest owner-approved character sheet and the canonical outfit in `04_CHARACTERS/akira_daily_outfit.md`: predominantly solid-black zip-front hooded jacket (single narrow light stripe on the upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. This replaces all earlier Akira outfit descriptions and all previous casual/homewear defaults in this chapter. Do not use broad white jacket panels, any blue sleeve patch, low-top shoes, or other superseded designs. Preserve scene actions, poses, camera angles, expressions, props, and backgrounds.
+**AKIRA OUTFIT LOCK — 2026-12-25:** Akira's owner-approved canonical daily outfit from `04_CHARACTERS/akira_daily_outfit.md` applies from his first dressed appearance in Panel 15 through the remainder of this chapter: predominantly solid-black zip-front hooded jacket (single narrow light stripe on upper back only), plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. Exception: during the bedroom wake-up sequence, Panels 03–14, Akira wears only a plain white crew-neck sleep T-shirt while in bed/before dressing. Do not use broad white jacket panels, any blue sleeve patch, low-top shoes, or superseded designs. Preserve story actions and all other scene details.
 ## Complete Vertical WEBTOON Production Script — Detailed Panel Blueprint
 
 **Project:** SEVEN SAGA  
@@ -1189,7 +1189,7 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 16. **QC acceptance:** Akira's identity and outfit match reference; utensil is held naturally in right hand; bite is a single clear instant; eyeline angles toward but not directly at Amaya; warm breakfast lighting is consistent.
 
 
-**Rebuild progress:** Chapter 001 — Panels 01–20 have expanded execution locks. Panels 21–50 remain pending the same full-field rebuild. This is a staged visual-production rewrite, not a claim that all 50 panels are complete.
+**Rebuild progress:** Chapter 001 — Panels 01–50 each have a corresponding 16-field visual execution lock. Reference attachment, final lettering proofread, artwork generation, adjacent-panel review, and publisher visual approval remain separate production gates.
 
 # 9. VISUAL EXECUTION REBUILD — PANEL LOCKS 21–50
 
