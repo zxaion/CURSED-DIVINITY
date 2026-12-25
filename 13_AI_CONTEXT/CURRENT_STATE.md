@@ -1622,3 +1622,12 @@ Last updated: 2026-12-25
 - [x] Preserved all 50 narrative panels and existing story beats. No artwork is claimed generated or publisher-approved.
 - **Remaining production gates:** verify/attach actual reference assets; final lettering proofread; adjacent-panel continuity review; lineart generation and approval; color pass; publisher visual approval. Chapter 001 is specification-complete, not artwork-complete.
 - Chapter file: `09_EPISODES/chapter_001_an_ordinary_day.md`.
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 002–003 complete
+- [x] Chapter 002 — The Lazy Genius: 50/50 narrative panels verified; 50 sequential 16-field visual locks added.
+- [x] Chapter 003 — Breakfast War: 50/50 narrative panels verified; 50 sequential 16-field visual locks added.
+- [x] Aligned Amaya's chapter-level outfit authority in both scripts with the latest owner-approved lavender-cardigan daily outfit. Chapter 002 Panel 38 explicitly removes Akira's high-top shoes at the apartment entrance; his remaining outfit stays unchanged.
+- [x] Preserved both chapters' 50-panel narrative sequences, existing dialogue and story beats. Verified every new panel lock contains all 16 required fields.
+- [x] Chapters 001–003 now have complete panel-by-panel visual specifications: 150 narrative panels / 150 visual locks.
+- **Remaining production gates:** verified reference attachment, final lettering proofread, adjacent-panel review, artwork lineart/color generation, artwork QC and publisher approval. Scripts are specification-complete, not artwork-complete.
+- **Next pair:** Chapters 004–005, in order.
