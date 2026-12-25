@@ -1622,3 +1622,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - P15–P18: Same compact kitchen, same ceiling fixture above work area. P16 shows one fixture flicker; P17 stable chair placement and right-hand inspection; P18 close-up of right hand securing only the intact outer cover. No exposed wiring, sparks or magic.
 - P19–P20: Breakfast table axis established and retained: Akira screen-left, Amaya screen-right, receipt between plates, fixture steady in background. P20 is a closer view of Akira from Amaya's side.
 - Visual locks completed: CH001 Panels 01–20. Panels 21–50 remain pending.
+
+## 2026-12-25 — CH001 visual execution continuity, Panels 21–50
+- P21–26: Breakfast geography remains Akira screen-left and Amaya screen-right; receipt remains centered and unreadable; extra portion moves from Amaya's side to Akira's side. Amaya uses her right hand for receipt and left hand for the extra plate; Akira's right hand taps beside receipt and draws the extra plate.
+- P27–29: Akira prepares at the entrance with bag on the same shoulder, phone in right hand in P27, right hand lifts keyring in P28, and he crosses the threshold right-foot-first in P29. Amaya remains inside.
+- P30–36: Akira walks left-to-right; anonymous watcher remains distant and unidentifiable at fixed blank-wall location; bus passes left-to-right and fully occludes that position; P34 shows the same patch empty without disappearance effect. Akira resumes walking; no supernatural perception.
+- P37–38: Classroom deduction is ordinary observation of a visibly blank notebook page; unnamed classmate remains non-recurring and is not humiliated.
+- P39–48: Same apartment facade at dusk; evening interior and dinner table preserve Akira screen-left / Amaya screen-right. Amaya's concern grows subtly; Akira deflects; Amaya does not laugh. No reveal or ability use.
+- P49–50: Short corridor, warm living-area light fading into cool bedroom shadow. Amaya privately lifts a small old pendant from dark cloth; exactly one reflected silver glint, no emitted light, symbol, activation, or explanation.
+- Chapter 001 visual locks now cover Panels 01–50. Chapter is specification-complete only; asset mapping, artwork, continuity sign-off and publisher approval remain outstanding.
