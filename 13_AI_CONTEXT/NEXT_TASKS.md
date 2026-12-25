@@ -1420,3 +1420,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Akira's injury/Stage 0, Soren's controlled field technique, the civilian's safe escape, entity withdrawal, contradictory preliminary reading, non-invasive assessment boundaries, inconclusive test outcomes, and exact final warning label.
 - [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate production gates.
 - [ ] Next pair: Chapters 026 and 027; complete both before reporting.
+
+
+## Visual rebuild progress — pair 026–027 (2026-12-25)
+- [x] Chapter 026 — A Deal with Hunters: 55/55 narrative panels; 55 complete 16-field visual locks. 55 panels are intentional and within the 45–70 rule.
+- [x] Chapter 027 — The Hidden Entrance: 50/50 narrative panels; 50 complete 16-field visual locks.
+- [x] Verified sequential source/lock IDs, exactly 16 fields per lock, and exact dialogue/SFX alignment for all 105 panels; zero mismatches.
+- [x] Preserved conditional agreement terms, Amaya's locationless independent record review, Divine Watchers mystery, hidden entrance geography, non-ability-based observation, stable containment and concourse reveal boundary.
+- [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate production gates.
+- [ ] Next pair: Chapters 028 and 029; complete both before reporting.
