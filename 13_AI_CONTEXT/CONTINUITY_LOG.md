@@ -1848,3 +1848,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Final panel reveals the vast underground concourse only as a broad distant glimpse. No individual vendor, named faction, market transaction, Black Seraphim sighting or Chapter 028 side plot is introduced.
 - Akira remains injured and Stage 0; observations are ordinary reasoning. Amaya remains missing/unseen in Chapter 027; pendant remains passive and in Akira's custody.
 - Both chapters have matching sequential locks with exactly 16 fields; dialogue/SFX checked across all 105 panels with zero mismatches. Artwork and publisher approval remain pending.
+
+
+## 2026-12-25 — Chapter 001 visual production closeout
+- Publisher approved Chapter 001 visual production through Panels 50; final generated page contains Panels 48–50 and was explicitly approved.
+- Generated artwork is considered owner-QC-approved in the conversation. Source-image archival to the repository remains pending and must not be represented as complete.
+- Visual production advances to Chapter 002 — The Lazy Genius, beginning Panels 01–04.
+- Publisher's current page specification: 3–5 panels per page, 9:16 canvas, full color with clear anime lineart, no dialogue balloons or dialogue text, SFX embedded when appropriate, visible sequential panel numbers.
