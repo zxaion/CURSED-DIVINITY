@@ -1541,3 +1541,11 @@
 - Locked the sleepwear-to-daily-outfit transition: Akira remains in a plain white sleep T-shirt through P14 and wears his canonical daily outfit from P15 onward.
 - Locked the kitchen fixture and breakfast table geography across P15–P20. No story beat or narrative panel count was changed.
 - Chapter 001 visual-lock coverage: 20/50 panels.
+
+## 2026-12-25 — Chapter 001 visual execution rebuild completed (Panels 01–50)
+- Added full 16-field visual execution locks for Panels 21–50, bringing Chapter 001 to 50/50 locked panels in sequence.
+- Preserved the 50 original narrative panels and story beats; specified exact dialogue/SFX, camera/POV, blocking, identity/outfits, pose, expression, environment/props, lighting, self-contained prompts, negative constraints, continuity handoffs and QC gates.
+- Corrected the chapter-level Akira outfit directive: plain white sleep T-shirt during bedroom wake-up Panels 03–14; canonical daily outfit from Panel 15 onward.
+- Locked breakfast receipt/extra-portion movement, entrance bag/keys, watcher and bus occlusion, ordinary classroom deduction, dusk return, dinner concern, short corridor, and final pendant reflection.
+- Chapter 001 is now **visual-specification complete**, not artwork-complete. Actual reference attachment, lineart/color production, adjacent-panel QC, lettering proofread and publisher approval remain separate gates.
+- Next sequential visual task: Chapter 002, Panel 01.
