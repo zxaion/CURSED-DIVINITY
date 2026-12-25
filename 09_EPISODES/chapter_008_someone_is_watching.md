@@ -1712,6 +1712,26 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 15. **Continuity handoff:** Carry forward exact character screen positions, wardrobe, bag/phone/notebook hand, prop placement, wetness, reflections, architecture, time, and knowledge. Update only the state changed by this panel. Next panel inherits the resulting state; no prop teleportation, impossible reflection, unmotivated axis reversal, or sudden identity detail reveal.
 16. **QC acceptance criteria:** (a) Identity/reference and costume match; (b) camera and geography match the source; (c) hands, face, and anatomy are correct; (d) exact dialogue/SFX preserved and absent from artwork; (e) no forbidden lore/reveal/effect; (f) continuity handoff and physical optics pass. Do not establish which window is theirs, watcher identity, face, outfit, or relation to earlier silhouettes.
 
+
+### PANEL 50 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** 008-50. The anonymous watcher's single eye opens in darkness; the pupil briefly contracts into an unnatural sharp red shape. Immediate cut; no full face reveal.
+2. **Scroll function and format:** Extreme close-up, narrow vertical crop approximately 4:5; use a hard final reveal beat followed by immediate chapter-end negative space.
+3. **Location and time:** Unspecified dark vantage, exact location and time OPEN. Do not establish that the eye is in the apartment, rooftop, alley, or any previously shown location.
+4. **POV and camera:** Objective extreme macro close-up, camera level with the eye, shallow depth of field; crop tightly enough to exclude full facial structure.
+5. **Composition and blocking:** One eye occupies the central focal area, with surrounding skin and shadow only. No nose bridge, full brow line, ear, hair silhouette, neck, or identifiable background landmark.
+6. **Character identity and appearance:** Anonymous watcher only; no named character reference attached. Humanlike eye presentation remains ambiguous. Do not infer age, gender, species, faction, or identity from the pupil.
+7. **Pose and action:** Eye initially nearly closed, then opens just enough for the pupil to contract once. Capture the precise instant of the red shape becoming visible; no second action.
+8. **Expression and performance:** No readable full-face expression. The eyelid remains controlled and still; the pupil contraction is the only anomalous visual change.
+9. **Environment and props:** Deep unlocated darkness with no props, architecture, insignia, or environmental clue.
+10. **Lighting and palette:** Minimal motivated low-key light grazing the eye; surrounding area falls into neutral black shadow. Red appears only within the pupil shape, not as emitted illumination.
+11. **Motion and effects:** One brief pupil contraction only. No aura, glow beam, particles, distortion, or motion trail.
+12. **Dialogue / narration / SFX:** Dialogue: NONE. SFX: “TIK.” Add SFX in post-lettering only.
+13. **Image-generation prompt:** Premium owner-approved anime/manhwa WEBTOON extreme close-up of a single anonymous humanlike eye opening slightly in deep shadow, pupil briefly contracting into an unnatural sharp red shape, tight crop excludes full face and identifying features, non-graphic, restrained low-key lighting, no text.
+14. **Negative prompt / prohibitions:** No full face, no second eye, no nose bridge, no hair/ear/neck mark, no character sheet, no horns, no creature anatomy, no faction symbol, no laser glow, no aura, no gore, no text, no balloon, no watermark.
+15. **Continuity handoff:** This is the only red-pupil anomaly in Chapter 008. Do not retroactively add red eyes to prior watcher panels or confirm a connection to Chapter 009 or any earlier silhouette.
+16. **QC acceptance criteria:** (a) Exactly one eye; (b) full identity remains concealed; (c) pupil red shape is brief and localized; (d) no emitted light or additional effect; (e) SFX remains post-lettering; (f) cut immediately after the reveal.
+
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
 **Chapter:** 008 — Someone Is Watching  
