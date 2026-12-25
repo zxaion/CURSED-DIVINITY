@@ -1811,3 +1811,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Plain spare key remains ordinary. Akira compares only the incomplete curved line and broken cross-stroke in his existing sketch and surviving record; no complete insignia, faction, location or organization is identified.
 - The pendant remains passive and is not the investigative lead. It is packed with its cloth in Panel 48; papers and notebook remain accessible.
 - Both chapters retain 50 sequential narrative panels and 50 matching 16-field locks; exact dialogue/SFX were checked. Artwork and publisher approval remain pending.
+
+
+### Visual-lock continuity — Chapters 022–023
+- Chapter 022's insignia comparison remains partial: only the incomplete curved line and broken cross-stroke align. Public archives and the old utility map provide an unverified lead, not a translation, organization, or proof of location purpose.
+- Moonveil Pendant remains wrapped, passive, and in Akira's bag throughout Chapter 022; it does not provide direction, signal, projection, or detection.
+- The creature and two figures in Chapter 022 remain unidentified; “lunar extraction” and “failed perimeter” remain overheard phrases without confirmed meaning. The person who catches Akira remains unidentified through Chapter 022.
+- The service door remains sealed, undamaged, and untouched. The scratched partial mark is not activated.
+- Chapter 023's hunter is Soren Vale, Field Hunter of the Eclipse Order, but his limited disclosure does not establish benevolence, a rescue commitment, or the Order's ability to locate Amaya.
+- The perception test is a small controlled optical misalignment beside a concrete support. Akira observes it through ordinary visual comparison; it is not NULL SIGHT, NULL TRACE, a portal, an awakening, or a power grant.
+- Akira remains injured and Stage 0; Amaya remains missing and unseen; pendant remains passive and in Akira's possession.
+- Both chapters retain 50 sequential panels and 50 matching 16-field locks; exact dialogue/SFX checked with zero mismatches. Artwork and publisher approval remain pending.
