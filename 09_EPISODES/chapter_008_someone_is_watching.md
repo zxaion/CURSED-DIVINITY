@@ -1726,7 +1726,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 9. **Environment and props:** Deep unlocated darkness with no props, architecture, insignia, or environmental clue.
 10. **Lighting and palette:** Minimal motivated low-key light grazing the eye; surrounding area falls into neutral black shadow. Red appears only within the pupil shape, not as emitted illumination.
 11. **Motion and effects:** One brief pupil contraction only. No aura, glow beam, particles, distortion, or motion trail.
-12. **Dialogue / narration / SFX:** Dialogue: NONE. SFX: “TIK.” Add SFX in post-lettering only.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: None. Exact SFX/ambience: TIK. Add SFX in post-lettering only.
 13. **Image-generation prompt:** Premium owner-approved anime/manhwa WEBTOON extreme close-up of a single anonymous humanlike eye opening slightly in deep shadow, pupil briefly contracting into an unnatural sharp red shape, tight crop excludes full face and identifying features, non-graphic, restrained low-key lighting, no text.
 14. **Negative prompt / prohibitions:** No full face, no second eye, no nose bridge, no hair/ear/neck mark, no character sheet, no horns, no creature anatomy, no faction symbol, no laser glow, no aura, no gore, no text, no balloon, no watermark.
 15. **Continuity handoff:** This is the only red-pupil anomaly in Chapter 008. Do not retroactively add red eyes to prior watcher panels or confirm a connection to Chapter 009 or any earlier silhouette.
