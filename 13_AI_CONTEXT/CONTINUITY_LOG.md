@@ -1772,3 +1772,22 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Panel 50's only readable screen text is exactly: “If they come tonight, keep him out of this.” Recipient, affiliation, delivery status and reply remain unknown.
 - Akira's Chapter 011 injury and Amaya's exhaustion persist; no new ability, healing, silver defense or permanent safety is established.
 - Both chapters retain 50 sequential narrative panels and 50 matching 16-field visual locks; exact dialogue/SFX were checked. Artwork and publisher approval remain pending.
+
+
+## Visual production continuity locks — Chapters 018–019
+### Chapter 018 — Fallen Light
+- Hidden chamber geography remains fixed: narrow central bridge, still black pool, damaged incomplete celestial emblem suspended above it. Pool reflections must remain optically plausible.
+- Astaroth is never shown as a full body or face. The presence speaks only through formless pale-light distortion; broken halo/fractured-wing impressions are brief, incomplete abstractions, never complete anatomy.
+- Three unnamed Black Seraphim personnel remain anonymous in restrained dark uniforms. No ranks, insignia, weapons, identities or organizational chart are added.
+- Amaya is reported located through the Envoy's visual confirmation. The pendant has not responded. Akira remains unclassified and apparently powerless; this is a report, not objective confirmation of his nature.
+- The command not to kill Akira without cause remains strategic and unexplained. The extraction is ordered but not depicted here.
+- The brief resting-room transition preserves Akira's injury, Amaya's exhaustion, the plain spare key beside Akira's phone, and pendant custody with Amaya.
+### Chapter 019 — The Abduction
+- Continue the same temporary resting room from Chapter 017–018. Spare key begins beside Akira's phone; Akira remains injured and Stage 0.
+- The breach starts with the scripted sound drop, then the door impact. Akira and Amaya use the established narrow service corridor; cleaning trolley is an ordinary temporary obstruction only. Akira delays one pursuer briefly and does not defeat or seriously injure anyone.
+- The Envoy's barrier divides the same corridor. Amaya's stronger silver seal is costly and unstable; the crescent mark is visible only while the seal is active.
+- Amaya deliberately lowers her defense because widening the gap would expose Akira to backlash. She remains conscious and makes the choice; do not depict unconscious surrender or a rescue.
+- Moonveil Pendant remains passive. It falls physically near the barrier and is later collected by Akira; no activation, glow, transmission or new clue transfer.
+- The prepared spatial threshold remains unexplained and its destination unseen. The kidnappers depart; no rescue or interruption occurs.
+- Final broken-moon brightening has no demonstrated connection to the pendant. Akira remains alone, injured and Stage 0.
+- Both chapters have 50 sequential panels and matching 16-field locks; all dialogue/SFX were checked. Artwork and publisher approval remain pending.
