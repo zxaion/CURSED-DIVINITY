@@ -1594,3 +1594,13 @@
 - Preserved Amaya's one bounded involuntary pulse and temporary crescent afterimage; no permanent Lunar Scar or full awakening.
 - Preserved Chapter 011 injury separation, ordinary first aid, unidentified attacker, and silent localized blood/residue interaction. Flagged the origin of the Panel 48 dark trace as unresolved rather than inventing a connection.
 - No artwork is claimed generated or publisher-approved. Chapters 001–011 now total 550 specification-locked panels. Next batch: Chapters 012–013.
+
+
+## 2026-12-25 — Chapter 012–013 visual execution rebuild completed
+- Added 50 complete 16-field visual locks to Chapter 012 — A Normal Lie and 50 to Chapter 013 — The Old Pendant.
+- Verified both scripts retain 50 sequential narrative panels and have 50 matching sequential visual locks; all 100 locks contain exactly 16 numbered fields.
+- Preserved exact dialogue/SFX, Chapter 012's unresolved surveillance and extraction-message boundaries, and Chapter 013's passive angle-dependent pendant pattern.
+- Kept Akira's injury and Stage 0 restrictions intact; no new power, diagnosis, family-history answer, faction identity or pendant mechanism was introduced.
+- Used verified Akira and Amaya character-sheet paths; no missing pendant or environment reference filename was invented.
+- Chapters 001–013 now total 650/650 specification-locked panels. Artwork generation, lettering proofread, adjacent-panel visual review, artwork QC and publisher approval remain separate pending gates.
+- Next pair: Chapters 014–015.
