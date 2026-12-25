@@ -1391,3 +1391,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Preserved Akira's injury/Stage 0, Amaya's fatigue and deliberate surrender, passive pendant custody change, and unexplained threshold.
 - [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate gates.
 - [ ] Next pair: Chapters 020 and 021; complete both before reporting.
+
+
+
+## Visual rebuild progress — pair 020–021 (2026-12-25)
+- [x] Chapter 020 — Empty Room: 50/50 narrative panels; 50 complete 16-field visual execution locks.
+- [x] Chapter 021 — No Way Back: 50/50 narrative panels; 50 complete 16-field visual execution locks.
+- [x] Verified sequential source/lock IDs 01–50, exactly 16 numbered fields per lock, and exact dialogue/SFX alignment for all 100 panels.
+- [x] Preserved Chapter 020's post-abduction aftermath, ordinary authority response, Akira's injury/Stage 0 status, Amaya's absence, passive pendant and exact threat message.
+- [x] Preserved Chapter 021's ordinary relay limit, unresolved witness recollection, nonviolent self-correction, incomplete evidence comparison and no supernatural investigative shortcut.
+- [ ] Complete per-panel reference attachment, lettering proofread, adjacent-panel review, artwork generation/QC, and publisher approval as separate production gates.
+- [ ] Next pair: Chapters 022 and 023; complete both before reporting.
