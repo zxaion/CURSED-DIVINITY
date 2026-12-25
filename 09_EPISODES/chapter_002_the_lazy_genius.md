@@ -227,10 +227,10 @@ Use the project-wide owner-approved premium anime-stylized illustration directio
 
 ### PANEL 22
 - **Shot / camera:** Insert shot, side angle.
-- **Visual action:** Akira points to the brace and the door, keeping his hands away from the broken display.
+- **Visual action:** Akira points from a safe distance toward the straight support tab, its intact receiving slot, and the classroom door, keeping his hands away from the broken display.
 - **Text:** Akira: “The tab isn't bent, and the slot isn't torn. It wasn't locked in. The door moved, and the board shifted.”
 - **SFX:** None.
-- **Image prompt:** Premium anime-stylized WEBTOON insert composition of Akira's hand pointing toward an straight partly inserted support tab, intact receiving slot and classroom door in the same visual line, clear spatial explanation, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON insert composition of Akira's hand pointing toward a straight partly inserted support tab, intact receiving slot and classroom door in the same visual line, clear spatial explanation, no text.
 - **Continuity:** Akira is explaining a mechanical cause, not claiming certainty beyond the visible evidence.
 
 ### PANEL 23
@@ -417,7 +417,7 @@ Use the project-wide owner-approved premium anime-stylized illustration directio
 
 ### PANEL 47
 - **Shot / camera:** Medium two-shot, table height.
-- **Visual action:** Akira sits across from Amaya. His attention shifts to the slightly open drawer and the small corner of dark wrapping cloth visible inside; he does not approach or touch it. The pendant itself remains completely hidden.
+- **Visual action:** Akira sits across from Amaya. His attention shifts to the slightly open drawer and the small corner of dark wrapping cloth visible inside; he does not approach or touch it. After answering, Amaya closes the drawer. The pendant itself remains completely hidden.
 - **Text:** Akira: “What's wrapped in that cloth?”  
   Amaya: “An old pendant.”
 - **SFX:** Chair movement.
@@ -569,8 +569,6 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### Sequence B — The accusation and deduction (Panels 12–27)
 
-### Sequence B — The accusation and deduction (Panels 12–27)
-
 **PANEL 12 — Immediate reaction**
 - **Framing:** Wide eye-level shot from the classroom's front-left. Fallen board in foreground, students form a loose semicircle behind it.
 - **Blocking:** Accuser points from frame-right; accused student stands near the marker side, holding the marker still. Akira is not yet the center of attention.
@@ -673,8 +671,6 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### Sequence C — A small commitment (Panels 28–37)
 
-### Sequence C — A small commitment (Panels 28–37)
-
 **PANEL 28 — Corridor follow-up**
 - **Framing:** Wide hallway perspective with Akira walking toward the foreground-right and classmate catching up from behind-left.
 - **Blocking:** Classmate carries the same paper stack; Akira does not stop abruptly.
@@ -734,8 +730,6 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - **Action:** He folds the sheet once and slides it into the main compartment.
 - **Continuity:** The paper is now in his bag and will be present when he returns home in Panel 42.
 - **Performance:** His pace is unhurried; no heroic exit pose.
-
-### Sequence D — Home and the pendant question (Panels 38–49)
 
 ### Sequence D — Home and the pendant question (Panels 38–49)
 
@@ -814,8 +808,6 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - **Performance:** Akira's brows tighten slightly at the incomplete answer; Amaya shifts her gaze toward the kitchen as she redirects to dinner.
 - **Tone:** The exchange ends without confrontation or revelation.
 - **Continuity:** Do not show a pendant glint, symbol, glow, or movement.
-
-### Sequence E — The unidentified observer (Panels 50–54)
 
 ### Sequence E — The unidentified observer (Panels 50–54)
 
