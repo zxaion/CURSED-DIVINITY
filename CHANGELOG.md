@@ -1549,3 +1549,11 @@
 - Locked breakfast receipt/extra-portion movement, entrance bag/keys, watcher and bus occlusion, ordinary classroom deduction, dusk return, dinner concern, short corridor, and final pendant reflection.
 - Chapter 001 is now **visual-specification complete**, not artwork-complete. Actual reference attachment, lineart/color production, adjacent-panel QC, lettering proofread and publisher approval remain separate gates.
 - Next sequential visual task: Chapter 002, Panel 01.
+
+## 2026-12-25 — Chapter 002–003 visual execution rebuild completed
+- Expanded all 50 panels of Chapter 002 — The Lazy Genius into 16-field execution locks, preserving the story sequence and exact dialogue. Detailed the loose display brace, safe accident verification, schedule-sheet transfer, pendant conversation limits and anonymous photograph/red-circle hook.
+- Expanded all 50 panels of Chapter 003 — Breakfast War into 16-field execution locks, preserving the story sequence and exact dialogue. Detailed food-count continuity, household routine, grocery list, money/envelope and food-container handoff, Amaya's unexplained departure and the observer's unresolved phone scan.
+- Verified 50 narrative panels and 50 sequential locks in each chapter; each new lock has all 16 required fields.
+- Updated both chapter-level Amaya outfit authorities to the latest owner-approved canonical lavender-cardigan look. Clarified Akira's entrance footwear removal in Chapter 002 Panel 38.
+- Chapters 001–003 now total 150 specification-locked panels. Actual artwork generation, lettering proofread, asset mapping, visual QC and publisher approval remain pending.
+- Next batch: Chapters 004–005.
