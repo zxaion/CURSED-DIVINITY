@@ -62,9 +62,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Distant traffic
 - **Image prompt:** Modern apartment building at quiet evening, a few warm illuminated windows, cinematic painterly anime manhwa background, vertical WEBTOON composition.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Vertical exterior establishing panel at evening. Use a restrained 24–28 mm equivalent wide view from street level, apartment building occupying the upper two-thirds with a few warm windows. The Kurogane unit is not explicitly marked; no watcher, silhouette, or ominous symbol. Traffic and evening atmosphere only.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 01**
+1. **Panel ID and story beat:** Chapter 013 / Panel 01. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Exterior of Kurogane apartment building, evening. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel chapter opening reference for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 02
 - **Camera:** Wide interior.
@@ -72,9 +87,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Clock ticking
 - **Image prompt:** Quiet modest apartment living room at evening, familiar storage area in frame, soft ambient lighting, painterly anime manhwa background.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Interior wide shot from living-room entrance toward the familiar storage wall and window. The folded cloth is visible at the drawer/shelf location already established by prior chapters. Keep the room empty and quiet; no pendant visible yet. Preserve the apartment's existing furniture and warm practical lighting.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 02**
+1. **Panel ID and story beat:** Chapter 013 / Panel 02. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 01 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 03
 - **Camera:** Medium shot.
@@ -82,9 +112,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira (thought): “She's taking longer than usual.”
 - **SFX:** Refrigerator hum
 - **Image prompt:** Akira in revised canonical daily outfit standing in modest apartment kitchen, subtle guarded posture, black layered hair, anime manhwa style.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium three-quarter profile of Akira near the kitchen counter, framed waist-up. His shoulders are relaxed except for a subtle guard on the previously injured side. He listens toward the entry corridor; expression mildly impatient, not frightened. Keep his approved black layered hair, deep-black eyes and revised canonical daily outfit.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 03**
+1. **Panel ID and story beat:** Chapter 013 / Panel 03. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 02 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 04
 - **Camera:** Insert, phone screen.
@@ -92,9 +137,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Tap
 - **Image prompt:** Close-up of smartphone in Akira's hand, neutral dark screen interface without readable text, accurate hand anatomy.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Phone insert from Akira's point of view. Generic lock-screen / message interface with no readable content, sender, timestamp, badge or notification. The hand holds the phone naturally; do not introduce any new message or imply a reply to Chapter 012's encrypted sender.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 04**
+1. **Panel ID and story beat:** Chapter 013 / Panel 04. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 03 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 05
 - **Camera:** Medium close-up.
@@ -102,9 +162,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira (thought): “She said she'd be back.”
 - **SFX:** —
 - **Image prompt:** Akira glancing from apartment entrance toward a nearby drawer, restrained thoughtful expression, painterly anime manhwa.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium close-up with Akira's eyeline traveling from the entry door to the storage drawer. Use a small head turn rather than a dramatic camera whip. Keep the drawer in the background on the correct side of the room and maintain his guarded posture.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 05**
+1. **Panel ID and story beat:** Chapter 013 / Panel 05. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 04 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 06
 - **Camera:** Close-up, hand and drawer.
@@ -112,9 +187,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Close-up of Akira's hand paused on a wooden drawer handle, accurate fingers and thumb, quiet suspense.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close insert on the drawer handle and Akira's hand. Fingers hover, then rest lightly; show five fingers and a correctly placed thumb. The drawer remains closed in this panel. No pendant, cloth or hidden mechanism visible.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 06**
+1. **Panel ID and story beat:** Chapter 013 / Panel 06. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 05 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 07
 - **Camera:** Profile close-up.
@@ -122,9 +212,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira (thought): “Don't touch what she won't explain.”
 - **SFX:** —
 - **Image prompt:** Side profile close-up of Akira, deep-black eyes, conflicted restrained expression, soft apartment light.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Side-profile close-up at eye level. Akira remembers Amaya's warning through his expression only; do not add a flashback panel, ghost image, overlay text or visualized memory. His eyes narrow slightly and jaw sets, showing hesitation.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 07**
+1. **Panel ID and story beat:** Chapter 013 / Panel 07. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 06 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 08
 - **Camera:** Medium.
@@ -132,9 +237,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Drawer slide
 - **Image prompt:** Akira carefully opening a modest apartment drawer, natural hand anatomy, cinematic anime manhwa illustration.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium shot from the living-room side as Akira pulls the drawer open slowly. His uninjured hand does most of the work; avoid strain or a sudden twist. Drawer slides straight along its rails and remains attached to the cabinet.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 08**
+1. **Panel ID and story beat:** Chapter 013 / Panel 08. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 07 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 09
 - **Camera:** Top-down insert.
@@ -142,9 +262,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Top-down view of a folded plain cloth inside a wooden drawer, minimal domestic objects, painterly detail.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Top-down drawer insert. The familiar folded cloth lies neatly inside, with no other item added or missing. Preserve the cloth's plain color and fold shape; no pendant chain should protrude yet.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 09**
+1. **Panel ID and story beat:** Chapter 013 / Panel 09. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 08 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 10
 - **Camera:** Close-up.
@@ -152,9 +287,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Fabric rustle
 - **Image prompt:** Close-up of careful hands lifting folded cloth from drawer, accurate fingers, subdued warm lighting.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of both hands lifting the cloth by its outer edges. The pendant remains mostly concealed inside. Natural finger articulation and fabric tension; keep the metal from appearing through the cloth before the next reveal.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 10**
+1. **Panel ID and story beat:** Chapter 013 / Panel 10. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Tall emphasis panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 09 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 11
 - **Camera:** Insert.
@@ -162,9 +312,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Established Moonveil Pendant resting in plain folded cloth, exact existing design, passive metal object, no glow, detailed anime manhwa prop illustration.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Dedicated prop close-up: the established Moonveil Pendant rests inside the cloth, fully matching its approved silhouette, scale, material and existing engraving. It is inert, unlit and physically ordinary. No new gem, chain ornament, symbol or design feature.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 11**
+1. **Panel ID and story beat:** Chapter 013 / Panel 11. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 10 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 12
 - **Camera:** Close-up Akira.
@@ -172,9 +337,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “So this is what you've been hiding.”
 - **SFX:** —
 - **Image prompt:** Akira looking down at pendant just outside frame, quiet analytical expression, black eyes, anime manhwa close-up.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of Akira looking down just outside frame. His expression is analytical and slightly resentful. Keep enough negative space for the exact line; do not show a second pendant or a reflection that changes its shape.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 12**
+1. **Panel ID and story beat:** Chapter 013 / Panel 12. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 11 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 13
 - **Camera:** Over-shoulder.
@@ -182,9 +362,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira (thought): “Not enough to connect anything.”
 - **SFX:** —
 - **Image prompt:** Over-shoulder Akira studying a small pendant in his palm, notebook blurred in background, no readable symbols.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Over-shoulder view of Akira holding the pendant in the cloth. He compares its crescent-like outline to his vague memory of earlier incidents, but the two shapes must not align cleanly. Do not show a notebook in the background; it has not yet been introduced into this examination sequence. No complete glyph.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 13**
+1. **Panel ID and story beat:** Chapter 013 / Panel 13. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 12 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 14
 - **Camera:** Macro.
@@ -192,9 +387,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Macro close-up of established pendant metal surface, fine realistic wear, exact design continuity, no added markings.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Macro on the pendant's already-established engraved surface. Show age through tiny scratches and gentle wear only. Do not add a second pattern in this panel; the secondary subsurface detail has not yet been seen.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 14**
+1. **Panel ID and story beat:** Chapter 013 / Panel 14. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 13 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 15
 - **Camera:** Medium.
@@ -202,9 +412,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Soft fabric contact
 - **Image prompt:** Akira moving carefully toward apartment table with small pendant and cloth, consistent room geography, painterly anime manhwa.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium tracking shot as Akira moves from drawer to table. He carries the cloth-supported pendant carefully, with a slight restriction from his continuing injury. Maintain clear screen direction and keep the window visible deeper in the room.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 15**
+1. **Panel ID and story beat:** Chapter 013 / Panel 15. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 14 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 16
 - **Camera:** Insert.
@@ -212,9 +437,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Light metal tap
 - **Image prompt:** Small pendant placed flat on wooden table, no glow or movement, cinematic close-up, anime manhwa prop detail.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Low tabletop insert as he places the pendant flat on the wood. The object settles through ordinary gravity and stops. No bounce, vibration, pulse, glow, sound effect beyond the light metal tap, or movement after contact.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 16**
+1. **Panel ID and story beat:** Chapter 013 / Panel 16. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 15 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 17
 - **Camera:** Close-up.
@@ -222,9 +462,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “No latch. No obvious seam.”
 - **SFX:** —
 - **Image prompt:** Accurate close-up of Akira's fingers gently turning a small pendant, natural anatomy, no mechanism visible.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of Akira gently turning the pendant between two fingertips to inspect its edge. Use a clear silhouette, correct thumb opposition and natural nail/knuckle detail. His grip is exploratory, not forceful; no latch or seam is revealed.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 17**
+1. **Panel ID and story beat:** Chapter 013 / Panel 17. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 16 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 18
 - **Camera:** Macro side angle.
@@ -232,9 +487,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Side macro view of solid pendant edge, no hatch or compartment, exact established design, detailed metal finish.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Extreme side macro showing the pendant's solid edge. No opening, hinge, slot, hidden compartment, removable plate or mechanism. Keep the edge profile identical to the established design reference.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 18**
+1. **Panel ID and story beat:** Chapter 013 / Panel 18. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 17 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 19
 - **Camera:** Medium-wide, window in background.
@@ -242,9 +512,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Night breeze outside
 - **Image prompt:** Ordinary moonlight entering apartment window and crossing wooden table, calm night atmosphere, painterly anime manhwa background.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium-wide composition linking the window, moonlight path and table. A cloud moves away outside, allowing ordinary moonlight to reach the tabletop. The light is a natural cool reflection, not a beam, spotlight or supernatural effect.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 19**
+1. **Panel ID and story beat:** Chapter 013 / Panel 19. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 18 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 20
 - **Camera:** Close-up Akira.
@@ -252,9 +537,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “Wait.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira leaning toward a pendant under narrow moonlight, focused eyes, subtle natural lighting.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of Akira leaning closer to the pendant, eyes narrowing as he notices a subtle surface difference. His movement is small and controlled; no sudden flash or magical reaction. The moonlight remains the only change in illumination.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 20**
+1. **Panel ID and story beat:** Chapter 013 / Panel 20. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Tall emphasis panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 19 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 21
 - **Camera:** Macro, shallow angle.
@@ -262,9 +562,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Extreme macro of established pendant surface, faint incomplete subsurface line pattern visible only at a narrow moonlight angle, no glow, no text.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Extreme macro at a very shallow oblique viewing angle. A few faint incomplete lines can be perceived beneath the metal's visible surface. They are fragments, not readable writing, a complete sigil, map, coordinates or instruction. The detail must remain physically on the pendant and must not emit light.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 21**
+1. **Panel ID and story beat:** Chapter 013 / Panel 21. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 20 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 22
 - **Camera:** Alternate macro angle.
@@ -272,9 +587,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Same pendant from slightly altered viewing angle, faint pattern almost invisible, consistent metal and design, no supernatural effect.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Second macro from a slightly shifted camera/viewing angle. The subsurface fragments fade from visibility because of angle and reflection, not because the object changes. Keep the pendant's physical orientation consistent with Akira's small head shift; no morphing.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 22**
+1. **Panel ID and story beat:** Chapter 013 / Panel 22. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 21 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 23
 - **Camera:** Close-up Akira's eye.
@@ -282,9 +612,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira (thought): “The angle.”
 - **SFX:** —
 - **Image prompt:** Tight close-up of Akira's deep-black eye observing a tiny object, precise restrained anime manhwa rendering.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Extreme close-up on Akira's eye and upper cheek. His gaze tracks the narrow angle where the fragments were visible. Preserve deep-black iris/pupil appearance and approved eye design; do not introduce special vision or supernatural pupil changes.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 23**
+1. **Panel ID and story beat:** Chapter 013 / Panel 23. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 22 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 24
 - **Camera:** Overhead.
@@ -292,9 +637,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Soft metal scrape
 - **Image prompt:** Top-down close-up of Akira carefully rotating a small pendant on a wooden table, accurate fingers, ordinary moonlight.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Overhead view of Akira nudging the pendant a few degrees on the table. One fingertip moves the rim gently; the object rotates on the same plane without sliding far. Injury posture remains guarded. Do not let the pendant open or respond.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 24**
+1. **Panel ID and story beat:** Chapter 013 / Panel 24. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 23 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 25
 - **Camera:** Macro.
@@ -302,9 +662,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Macro of pendant with a few partial subsurface pattern fragments visible under oblique moonlight, deliberately incomplete, no legible glyphs.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Macro from the same narrow angle as Panel 21. The same incomplete fragments reappear in the same locations, with no additional line revealed. Avoid making them resemble readable letters, a known faction crest, a map, or a complete moon-phase diagram.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 25**
+1. **Panel ID and story beat:** Chapter 013 / Panel 25. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 24 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 26
 - **Camera:** Close-up Akira.
@@ -312,9 +687,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “What am I looking at?”
 - **SFX:** —
 - **Image prompt:** Akira studying pendant with analytical uncertainty, soft moonlight across face, painterly anime manhwa.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium close-up of Akira studying the pattern. His brows knit in genuine uncertainty; he considers mundane explanations such as wear or craftsmanship. Keep the pendant visible low in frame, with no dramatic magical rim-light.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 26**
+1. **Panel ID and story beat:** Chapter 013 / Panel 26. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 25 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 27
 - **Camera:** Insert.
@@ -322,9 +712,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Phone tap
 - **Image prompt:** Smartphone held near pendant on table, phone light washing out faint surface detail, no readable interface, accurate hands.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Insert of Akira bringing his phone close and switching on its ordinary light. The white phone light washes out the subtle contrast; interface stays unreadable and generic. The phone is not used as a scanner and no app or diagnostic overlay appears.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 27**
+1. **Panel ID and story beat:** Chapter 013 / Panel 27. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 26 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 28
 - **Camera:** Macro.
@@ -332,9 +737,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Pendant under ordinary phone light, no visible special pattern, unchanged solid surface, realistic metal detail.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Macro of the pendant under the phone's ordinary light. Only the normal metal surface is visible; the partial lines are no longer distinguishable. No hidden image, data, reaction, heat, vibration or change in material.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 28**
+1. **Panel ID and story beat:** Chapter 013 / Panel 28. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 27 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 29
 - **Camera:** Medium.
@@ -342,9 +762,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira (thought): “Only the moonlight?”
 - **SFX:** Phone click
 - **Image prompt:** Akira lowering phone and looking toward apartment window, thoughtful profile, nighttime anime manhwa lighting.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium profile of Akira switching the phone light off and looking back toward the window. Keep the device screen dark and avoid displaying notifications. The moment reads as a simple lighting comparison, not a discovery of a power or ritual.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 29**
+1. **Panel ID and story beat:** Chapter 013 / Panel 29. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 28 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 30
 - **Camera:** Wide vertical composition.
@@ -352,9 +787,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Distant traffic
 - **Image prompt:** Vertical composition connecting apartment window, moonlit table, and Akira returning to inspect pendant, calm night.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Wide vertical composition: moon visible through the apartment window, Akira seated/leaning at the table, pendant in the foreground. Maintain accurate scale and room geography. Do not enlarge the moon or add a lunar fracture, silhouette or exterior anomaly.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 30**
+1. **Panel ID and story beat:** Chapter 013 / Panel 30. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Tall emphasis panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 29 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 31
 - **Camera:** Macro, exact angle continuity.
@@ -362,9 +812,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Same pendant and same narrow moonlight angle, identical incomplete surface pattern fragments, no extra detail, no glow.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Return to the exact macro framing and angle of Panel 21. The same partial fragments appear again, identical in number, position and faintness. This is a repeatable optical visibility condition, not activation; do not reveal new content.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 31**
+1. **Panel ID and story beat:** Chapter 013 / Panel 31. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 30 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 32
 - **Camera:** Extreme close-up.
@@ -372,9 +837,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Extreme macro of one incomplete line fragment beneath pendant metal surface, no readable symbol, precise material rendering.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Extreme macro isolating one fragment that terminates abruptly beneath the surface. Its endpoint is irregular and incomplete, not an arrow, letter or symbol. Keep the rest of the pattern out of focus and avoid inventing connected lines.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 32**
+1. **Panel ID and story beat:** Chapter 013 / Panel 32. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE beyond ordinary changes in reflected moonlight caused by the specified viewing angle; the partial subsurface lines do not emit light, move, animate or expand.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 31 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 33
 - **Camera:** Close-up Akira.
@@ -382,9 +862,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “That's it?”
 - **SFX:** —
 - **Image prompt:** Close-up Akira with restrained frustration, black layered hair, deep-black eyes, moonlit anime manhwa style.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up on Akira's face, slight three-quarter angle. His frown conveys frustration at the lack of information. Avoid a heroic pose or supernatural eye highlight; the pendant remains a small object outside the sharpest focus.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 33**
+1. **Panel ID and story beat:** Chapter 013 / Panel 33. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 32 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 34
 - **Camera:** Insert, notebook.
@@ -392,9 +887,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Pencil on paper
 - **Image prompt:** Notebook page with rough disconnected abstract line fragments copied from a pendant, no words, no complete emblem, pencil sketch.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Top-down notebook insert. Akira opens his existing notebook and copies only the few fragments he can currently see. The sketch is rough, disconnected and visibly uncertain. No complete emblem, readable words or new clue is added.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 34**
+1. **Panel ID and story beat:** Chapter 013 / Panel 34. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 33 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 35
 - **Camera:** Close-up hand.
@@ -402,9 +912,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Pencil stop
 - **Image prompt:** Close-up of hand drawing a simple question mark beside incomplete abstract line fragments in notebook, accurate fingers.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close insert on pencil and hand as Akira adds a simple question mark beside the sketch. Ensure the question mark is the only legible mark; fingers and pencil grip are anatomically correct. The notebook's page orientation must match Panel 34.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 35**
+1. **Panel ID and story beat:** Chapter 013 / Panel 35. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 34 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 36
 - **Camera:** Medium close-up.
@@ -412,9 +937,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira (thought): “I can't even tell if I copied it correctly.”
 - **SFX:** —
 - **Image prompt:** Akira comparing a rough notebook sketch with a small pendant, uncertain analytical expression, anime manhwa.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium close-up from table height, Akira compares notebook and pendant side by side. His expression acknowledges that his drawing may be inaccurate. The copied fragments must not become more complete or more precise than the original observation.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 36**
+1. **Panel ID and story beat:** Chapter 013 / Panel 36. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 35 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 37
 - **Camera:** Close-up, hand and pendant.
@@ -422,9 +962,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Akira's fingertip resting lightly on passive pendant, accurate hand anatomy, no glow, no energy, no reaction.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of Akira's fingertip touching the pendant once, lightly and briefly. Show no pressure mark, energy, glow, heat shimmer, vibration or visual response. The hand enters and exits naturally; no extra fingers.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 37**
+1. **Panel ID and story beat:** Chapter 013 / Panel 37. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 36 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 38
 - **Camera:** Macro.
@@ -432,9 +987,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Room tone
 - **Image prompt:** Static close-up of unchanged pendant on wooden table, ordinary moonlight, no magical effect or movement.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Static macro of the pendant after the touch. Its position, surface, lighting and pattern visibility remain unchanged from the preceding angle. No sound effect beyond ordinary room tone; absolutely no magical response.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 38**
+1. **Panel ID and story beat:** Chapter 013 / Panel 38. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 37 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 39
 - **Camera:** Close-up Akira.
@@ -442,9 +1012,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “Of course.”
 - **SFX:** Soft exhale
 - **Image prompt:** Akira withdrawing hand from pendant, quiet disappointment, restrained anime manhwa close-up.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up on Akira withdrawing his hand and exhaling. His disappointment is understated; he does not recoil or look injured. Keep his continuing shoulder/side restriction consistent and his face/hair unchanged.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 39**
+1. **Panel ID and story beat:** Chapter 013 / Panel 39. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Ordinary cool moonlight enters from the established window and falls across the table; soft neutral room fill, realistic metal reflections only, no emitted light. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 38 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 40
 - **Camera:** Medium.
@@ -452,9 +1037,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Fabric rustle
 - **Image prompt:** Akira folding plain cloth beside pendant on table, careful natural hands, warm-cool mixed apartment lighting.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium shot of Akira folding the plain cloth beside the pendant. He pauses before wrapping it, leaving the object on the table. The cloth does not cover or conceal the pattern in this panel; no transfer back to the drawer yet.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 40**
+1. **Panel ID and story beat:** Chapter 013 / Panel 40. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Tall emphasis panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 39 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 41
 - **Camera:** Close-up, entry door.
@@ -462,9 +1062,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Door lock click
 - **Image prompt:** Close-up of apartment entry lock turning from outside, quiet suspense, consistent apartment door.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of the entry lock turning from the hallway side. Use the established door hardware and direction. The lock moves through ordinary mechanical action; no shadow, hand anomaly or unexplained intrusion is visible.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 41**
+1. **Panel ID and story beat:** Chapter 013 / Panel 41. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 40 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 42
 - **Camera:** Medium-wide.
@@ -472,9 +1087,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Amaya: “Akira.”
 - **SFX:** Door closing
 - **Image prompt:** Amaya entering modest apartment and immediately noticing pendant on table, silver-lavender hair, violet eyes, controlled expression.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium-wide from inside the living room as Amaya enters and closes the door. Her gaze travels in a clear sequence: Akira, open drawer/storage location, then pendant on the table. Preserve silver-lavender hair, violet eyes, star earrings and established clothing. Her recognition is immediate but controlled.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 42**
+1. **Panel ID and story beat:** Chapter 013 / Panel 42. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 41 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 43
 - **Camera:** Close-up Akira.
@@ -482,9 +1112,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “I was careful.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira facing Amaya, guarded but not defensive, pendant blurred in foreground, anime manhwa.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of Akira facing Amaya, pendant softly blurred in the foreground. He does not hide it or reach to cover it. His expression is guarded and slightly defensive; preserve the exact line and keep the injury posture unchanged.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 43**
+1. **Panel ID and story beat:** Chapter 013 / Panel 43. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 42 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 44
 - **Camera:** Two-shot.
@@ -492,9 +1137,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Amaya: “You went through my things.”
 - **SFX:** —
 - **Image prompt:** Tense two-shot of siblings separated by apartment table, Amaya near doorway and Akira beside pendant, cinematic anime manhwa composition.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Balanced two-shot with Amaya near the entry and Akira beside the table. The open drawer is visible in the background, linking her accusation to the physical evidence. Maintain their screen positions and a deliberate gap between them.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 44**
+1. **Panel ID and story beat:** Chapter 013 / Panel 44. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 43 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 45
 - **Camera:** Medium close-up Akira.
@@ -502,9 +1162,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “You keep telling me to stay away from things you won't explain.”
 - **SFX:** —
 - **Image prompt:** Akira gesturing toward notebook during quiet argument, controlled frustration, accurate hand anatomy.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium close-up of Akira gesturing toward his notebook rather than the pendant. Use a restrained open-hand gesture with correct finger count; his frustration is controlled, not aggressive. Keep the notebook on the same side of the pendant as in Panels 34–36.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 45**
+1. **Panel ID and story beat:** Chapter 013 / Panel 45. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 44 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 46
 - **Camera:** Close-up Amaya.
@@ -512,9 +1187,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Amaya: “Because some answers put people in danger.”
 - **SFX:** —
 - **Image prompt:** Close-up Amaya with conflicted protective expression, violet eyes, silver-lavender hair, subtle apartment moonlight.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up of Amaya. Her expression briefly softens, then settles into protective firmness. Her eyes remain on Akira; no silver glow, crescent mark, pulse, or flashback. Preserve her exact identity and hair color.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 46**
+1. **Panel ID and story beat:** Chapter 013 / Panel 46. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 45 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 47
 - **Camera:** Close-up Akira.
@@ -522,9 +1212,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Akira: “I didn't find an answer. Just a pattern I can't read.”
 - **SFX:** —
 - **Image prompt:** Akira looking down at notebook with incomplete abstract line sketch, quiet frustration, anime manhwa close-up.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Close-up on Akira looking down at the incomplete sketch. Frame the notebook clearly enough to show disconnected pencil fragments, but do not let the drawing become legible as a full symbol. His expression is disappointed, not triumphant.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 47**
+1. **Panel ID and story beat:** Chapter 013 / Panel 47. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 46 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 48
 - **Camera:** Medium.
@@ -532,9 +1237,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** —
 - **SFX:** Soft metal movement
 - **Image prompt:** Amaya carefully lifting the established pendant from table, exact design continuity, natural hand anatomy, no glow or effect.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Medium shot as Amaya approaches the table from the doorway. She reaches for the pendant only after arriving at the table; her movement is deliberate and gentle. Keep the cloth and notebook stationary. No aura or reaction from the object.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 48**
+1. **Panel ID and story beat:** Chapter 013 / Panel 48. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 47 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 49
 - **Camera:** Tight two-shot, pendant foreground.
@@ -542,9 +1262,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Dialogue:** Amaya: “It was never meant to answer you.”
 - **SFX:** —
 - **Image prompt:** Tight emotional two-shot, Amaya holding passive pendant in foreground, Akira watching with unanswered questions, cinematic painterly anime manhwa.
-- **Visual execution detail:**
-  - **Camera / composition / blocking:** Tight two-shot with the pendant in the foreground and Amaya holding it close to herself. Akira watches her, waiting for an explanation. Keep the pendant passive and unchanged; her posture communicates protectiveness without implying that it recognizes her or responds to her touch.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+**16-FIELD VISUAL LOCK — PANEL 49**
+1. **Panel ID and story beat:** Chapter 013 / Panel 49. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Standard vertical-scroll panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 48 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
 
 ### PANEL 50
 - **Camera:** Final vertical close-up.
@@ -555,6 +1290,137 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 
 
 ---
+## 6. Chapter-end state
+
+- Akira has secretly examined the Moonveil Pendant and observed a faint, incomplete subsurface pattern visible only at one particular moonlight angle.
+- Akira has made a rough sketch, but the pattern remains unreadable and may be inaccurately copied.
+- The pendant has not activated or responded to Akira.
+- Amaya has recovered the pendant and knows Akira handled it.
+- Amaya's statement that the pendant was never meant to answer Akira adds emotional tension but does not explain its purpose or intended recipient.
+- Akira remains Stage 0 and physically not fully recovered from the Chapter 011 injury.
+- The encrypted extraction message from Chapter 012 remains unresolved and urgent.
+- No new faction, antagonist, power, location, or family-history fact is revealed.
+
+## 7. Production QA checklist
+
+- [ ] Exactly 50 panels, numbered sequentially.
+- [ ] Pendant design matches the established prop reference.
+- [ ] Pattern appears only as a partial subsurface surface detail under one narrow moonlight angle.
+- [ ] No complete symbol, readable message, map, coordinates, or instruction.
+- [ ] No glow, projection, voice, image, memory, hidden compartment, or activation.
+- [ ] Akira's touch produces no response.
+- [ ] Akira remains Stage 0; no new ability or transformation.
+- [ ] Injury continuity from Chapter 011 is maintained without diagnosis or exact recovery interval.
+- [ ] Apartment geography and character designs remain consistent.
+- [ ] Dialogue is English master; Indonesian localization is separate.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate status gates.
+
+**Status:** DRAFT — script created; artwork, lettering, visual QC, and publisher approval pending.
+- **Additional visual execution:** - **Visual execution detail:**
+  - **Camera / composition / blocking:** Final vertical close-up focused on Amaya's hand closing around the pendant. The incomplete pencil sketch remains softly visible on the table behind her. This is a quiet emotional ending: the physical object is back in Amaya's custody, and the siblings remain separated by unanswered questions. No glow, text overlay, magical effect or extra clue.
+  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+
+## Global execution locks
+- **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and revised canonical daily outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and established outfit. No redesign, age shift or proportion drift.
+- **Injury:** Akira's Chapter 011 injury remains a mild movement/reach restriction. No diagnosis, exact recovery interval, graphic wound, new injury or sudden recovery.
+- **Pendant identity:** Reuse the approved Moonveil Pendant reference exactly: silhouette, scale, chain/holding point, material, existing engraving and wear. Do not invent a new emblem or component.
+- **Pattern visibility:** The incomplete subsurface fragments are visible only at the single narrow moonlight angle established in Panels 21, 25 and 31. They remain physically on the metal, faint and incomplete. Phone light washes them out. No new fragment, completed design, readable glyph, map or instruction.
+- **No activation:** No glow, aura, vibration, heat, sound, opening, hidden compartment, projection, voice, image, memory, location signal, recognition response or on-demand effect. Akira's single touch produces no response.
+- **Prop continuity:** The pendant begins wrapped in the familiar cloth inside Amaya's drawer/storage place; Akira temporarily handles it for examination; Amaya visibly retrieves it in Panel 48 and holds it in Panels 49–50. Notebook appears only when introduced in Panel 34. Phone is only an ordinary light source. No extra evidence or props.
+- **Character / knowledge continuity:** Akira remains Stage 0 with no NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation or conscious power. Amaya's knowledge remains partial and unexplained. Her final line does not disclose the pendant's full purpose or intended recipient.
+- **World / chronology:** Preserve the established apartment geography and relative evening-to-night lighting. Do not add a watcher, visitor, faction, parent flashback, lunar anomaly or new location. Exact elapsed time remains open.
+- **Anatomy / production:** Correct five-finger hands, thumb placement, natural joints, stable faces and clean object contact. No malformed hands, extra limbs, random text, watermark or unintended symbols.
+- **Workflow:** Produce black-and-white lineart first, then a full-color version matching the lineart composition exactly. Lettering is applied separately. Artwork, lettering, visual QC and publisher approval remain independent gates.
+
+---
+
+## 6. Chapter-end state
+
+- Akira has secretly examined the Moonveil Pendant and observed a faint, incomplete subsurface pattern visible only at one particular moonlight angle.
+- Akira has made a rough sketch, but the pattern remains unreadable and may be inaccurately copied.
+- The pendant has not activated or responded to Akira.
+- Amaya has recovered the pendant and knows Akira handled it.
+- Amaya's statement that the pendant was never meant to answer Akira adds emotional tension but does not explain its purpose or intended recipient.
+- Akira remains Stage 0 and physically not fully recovered from the Chapter 011 injury.
+- The encrypted extraction message from Chapter 012 remains unresolved and urgent.
+- No new faction, antagonist, power, location, or family-history fact is revealed.
+
+## 7. Production QA checklist
+
+- [ ] Exactly 50 panels, numbered sequentially.
+- [ ] Pendant design matches the established prop reference.
+- [ ] Pattern appears only as a partial subsurface surface detail under one narrow moonlight angle.
+- [ ] No complete symbol, readable message, map, coordinates, or instruction.
+- [ ] No glow, projection, voice, image, memory, hidden compartment, or activation.
+- [ ] Akira's touch produces no response.
+- [ ] Akira remains Stage 0; no new ability or transformation.
+- [ ] Injury continuity from Chapter 011 is maintained without diagnosis or exact recovery interval.
+- [ ] Apartment geography and character designs remain consistent.
+- [ ] Dialogue is English master; Indonesian localization is separate.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate status gates.
+
+**Status:** DRAFT — script created; artwork, lettering, visual QC, and publisher approval pending.
+
+
+## 6. Chapter-end state
+
+- Akira has secretly examined the Moonveil Pendant and observed a faint, incomplete subsurface pattern visible only at one particular moonlight angle.
+- Akira has made a rough sketch, but the pattern remains unreadable and may be inaccurately copied.
+- The pendant has not activated or responded to Akira.
+- Amaya has recovered the pendant and knows Akira handled it.
+- Amaya's statement that the pendant was never meant to answer Akira adds emotional tension but does not explain its purpose or intended recipient.
+- Akira remains Stage 0 and physically not fully recovered from the Chapter 011 injury.
+- The encrypted extraction message from Chapter 012 remains unresolved and urgent.
+- No new faction, antagonist, power, location, or family-history fact is revealed.
+
+## 7. Production QA checklist
+
+- [ ] Exactly 50 panels, numbered sequentially.
+- [ ] Pendant design matches the established prop reference.
+- [ ] Pattern appears only as a partial subsurface surface detail under one narrow moonlight angle.
+- [ ] No complete symbol, readable message, map, coordinates, or instruction.
+- [ ] No glow, projection, voice, image, memory, hidden compartment, or activation.
+- [ ] Akira's touch produces no response.
+- [ ] Akira remains Stage 0; no new ability or transformation.
+- [ ] Injury continuity from Chapter 011 is maintained without diagnosis or exact recovery interval.
+- [ ] Apartment geography and character designs remain consistent.
+- [ ] Dialogue is English master; Indonesian localization is separate.
+- [ ] Artwork, lettering, visual QC, and publisher approval remain separate status gates.
+
+**Status:** DRAFT — script created; artwork, lettering, visual QC, and publisher approval pending.
+
+
+---
+
+## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+
+**Chapter:** 013 — The Old Pendant  
+**Audit verdict:** PASS  
+**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
+**Finding:** PASS. Injury restriction and passive pendant behavior persist; custody and knowledge state remain consistent. No diagnosis or recovery interval is invented.  
+**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
+**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
+**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
+
+**16-FIELD VISUAL LOCK — PANEL 50**
+1. **Panel ID and story beat:** Chapter 013 / Panel 50. — Narrative purpose: advance only the stated beat; do not add exposition.
+2. **Scroll function and format:** Tall emphasis panel; approx. 4:5 for standard framing or 3:5 for tall framing. Preserve breathing room and a clear transition from the preceding panel.
+3. **Location and time:** Kurogane apartment living room, kitchen edge, entry and window as established, interior, evening/night. Weather: not visible / NONE unless explicitly shown.
+4. **POV and camera:** — Camera is objective; specify a stable eye-level or object-level view appropriate to the stated shot, with a natural 50mm lens feel for dialogue and 85–100mm macro feel for inserts. Master axis runs from the living-room side toward the apartment entry; keep the table central, storage drawer/shelf on the established living-room side, kitchen opening frame-right and window as the moonlight source. Akira occupies the table side; Amaya enters from the entry and remains on that side until she approaches the table. Preserve screen direction; no arbitrary axis flip.
+5. **Composition and blocking:** Single readable instant matching this panel's stated visual: — Frame foreground/midground/background clearly; keep the named subject and story-critical prop unobstructed, leave clean negative space for later lettering, and maintain mobile-safe crop. Do not add a second action or unlisted person.
+6. **Character identity and appearance:** No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. If no character is visible, do not add one. Reference availability for any unlisted prop/environment: TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+7. **Pose and action:** Capture only the exact instant described: — Specify natural torso/head/shoulder orientation, limb placement, hand used and contact point where relevant; preserve weight and balance. If no body action is described, keep the subject/object still.
+8. **Expression and performance:** Keep performance restrained and legible; do not invent a reaction beyond the stated beat.
+9. **Environment and props:** Keep only props established in this panel: —. Preserve their scale, material, handoff and exact relative placement. Do not invent readable notes, labels, interface text, symbols, sender identities or additional objects.
+10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials.
+11. **Motion and effects:** NONE. No aura, glow, particles, energy, supernatural distortion or decorative motion effects.
+12. **Dialogue / narration / SFX:** Dialogue/narration: —. SFX/ambience: —. Preserve exact wording, punctuation, speaker and order from the source panel; add all lettering in post-production. No rendered text, balloons or SFX lettering in the art.
+13. **Self-contained image-generation prompt:** —. No identifiable character face is visible; show only the explicitly described object/space. Character reference: NONE. Preserve the exact story beat and camera framing specified above. Premium anime-stylized WEBTOON illustration, clean intentional linework, refined cel shading with painterly materials and stable character proportions. Reserve balloon-safe negative space. No text, captions, speech balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only.
+15. **Continuity handoff:** Match Panel 49 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states.
+16. **QC acceptance criteria:** (1) Camera and screen direction match the stated shot and master axis. (2) Character identity/outfit matches the approved sheet and canon. (3) Pose and prop contact match the single described instant. (4) Lighting and environment match adjacent panels. (5) Dialogue/SFX are absent from rendered art and preserved exactly for lettering.
+
+
 ## 6. Chapter-end state
 
 - Akira has secretly examined the Moonveil Pendant and observed a faint, incomplete subsurface pattern visible only at one particular moonlight angle.
