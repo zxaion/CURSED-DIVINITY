@@ -1584,3 +1584,13 @@
 - Added controlled reference mapping for the Chapter 009 Red-Eyed Stranger design while keeping identity/lore unrevealed and the visual reveal gradual.
 - Preserved the ordinary alarm/sprinkler escape, non-pursuit, and Akira's Stage 0 status. No artwork is claimed generated or publisher-approved.
 - Chapters 001–009 now total 450 specification-locked panels. Next batch: Chapters 010–011.
+
+
+## 2026-12-25 — Chapter 010–011 visual execution rebuild completed
+- Added 50 complete 16-field visual locks to Chapter 010 — Don't Touch My Sister and 50 to Chapter 011 — The First Wound.
+- Verified 50 sequential narrative panels and 50 sequential visual locks per chapter; every lock contains exactly 16 numbered fields.
+- Cross-checked exact dialogue, speaker order, and SFX for all 100 panels.
+- Corrected Chapter 010's apartment/lobby geography, sign-stand continuity, duplicate entity-recoil/departure staging, and accidental implication of a second silver pulse.
+- Preserved Amaya's one bounded involuntary pulse and temporary crescent afterimage; no permanent Lunar Scar or full awakening.
+- Preserved Chapter 011 injury separation, ordinary first aid, unidentified attacker, and silent localized blood/residue interaction. Flagged the origin of the Panel 48 dark trace as unresolved rather than inventing a connection.
+- No artwork is claimed generated or publisher-approved. Chapters 001–011 now total 550 specification-locked panels. Next batch: Chapters 012–013.
