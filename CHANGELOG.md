@@ -1677,3 +1677,11 @@
 - Used verified Akira, Soren and Amaya references. Unapproved staff, patients, official, facility and unidentified containment being remain text-locked only; no invented reference paths or substituted entity design.
 - Reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC and publisher approval remain separate pending gates. No artwork is claimed generated or approved.
 - Next pair: Chapters 028–029.
+
+
+## 2026-12-25 — Chapter 002 visual review completed; Chapter 003 started
+- Recorded all 50 Chapter 002 panels as generated and owner-approved page-by-page in chat.
+- Explicitly distinguished owner approval from binary image archival: generated page-image files are not yet verified as committed to repository asset folders.
+- Began Chapter 003 — “Breakfast War”; generated the first 9:16 full-color page containing Panels 01–04, pending owner QC.
+- Reaffirmed mandatory pre-generation checks for exact chapter panel specs, character sheets, current outfit sheets, and environment/prop continuity.
+- Locked page format to 3–5 numbered panels, full color with firm lineart, no dialogue balloons/text, and SFX directly on artwork when specified.
