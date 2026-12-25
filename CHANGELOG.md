@@ -1574,3 +1574,13 @@
 - Preserved the ordinary Moon in Chapter 006, anonymous rooftop silhouette, Chapter 007's physically whole Moon and angle-dependent seam, localized city anomalies, inactive pendant, and unidentified observer.
 - Kept character reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval as separate pending gates. No artwork is claimed generated or approved.
 - Chapters 001–007 now total 350 specification-locked panels. Next batch: Chapters 008–009.
+
+
+## 2026-12-25 — Chapter 008–009 visual execution rebuild completed
+- Added 50 complete 16-field visual locks to Chapter 008 — Someone Is Watching and 50 to Chapter 009 — The Red-Eyed Stranger.
+- Verified 50 sequential narrative panels and 50 sequential visual locks per chapter; every lock contains exactly 16 numbered fields.
+- Cross-checked all 100 dialogue and SFX fields against source panels, including multi-speaker dialogue and the final off-panel line.
+- Preserved Chapter 008's unidentified watcher, realistic reflections, continuous locked alley, unexplained voice/cold, and red-pupil anomaly only in Panel 50.
+- Added controlled reference mapping for the Chapter 009 Red-Eyed Stranger design while keeping identity/lore unrevealed and the visual reveal gradual.
+- Preserved the ordinary alarm/sprinkler escape, non-pursuit, and Akira's Stage 0 status. No artwork is claimed generated or publisher-approved.
+- Chapters 001–009 now total 450 specification-locked panels. Next batch: Chapters 010–011.
