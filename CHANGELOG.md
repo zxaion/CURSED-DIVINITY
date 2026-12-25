@@ -1637,3 +1637,15 @@
 - Retained canonical Akira and Amaya wardrobe instructions; no unverified reference filenames were invented.
 - Chapters 001–019 now total 950/950 specification-locked panels. Reference attachment, lettering proofread, artwork generation, adjacent-panel review, artwork QC and publisher approval remain separate pending gates.
 - Next pair: Chapters 020–021.
+
+
+
+## 2026-12-25 — Chapter 020–021 visual execution rebuild completed
+- Added 50 complete 16-field panel visual execution locks to Chapter 020 — Empty Room and 50 to Chapter 021 — No Way Back.
+- Verified both chapters retain 50 sequential narrative panels and have 50 matching sequential locks; every lock contains exactly 16 numbered fields.
+- Cross-checked exact dialogue and SFX for all 100 panels against their source panels; no mismatches found.
+- Preserved Chapter 020's post-abduction aftermath, ordinary police response, Akira's injury/Stage 0 status, Amaya's absence, passive pendant and reflected moonlight-only glint.
+- Preserved Chapter 021's unresolved anonymous senders, ordinary public relay, unexplained witness recollection, innocent passerby and Akira's nonviolent self-correction, incomplete evidence comparison and passive pendant custody.
+- Used verified Akira and Amaya character-sheet paths; no unverified reference filenames were invented.
+- Chapters 001–021 now total 1,050/1,050 specification-locked panels. Reference attachment, lettering proofread, adjacent-panel visual review, artwork generation, artwork QC and publisher approval remain separate pending gates.
+- Next pair: Chapters 022–023.
