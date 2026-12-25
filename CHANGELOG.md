@@ -1668,3 +1668,12 @@
 - Used verified Akira/Soren visual references; kept unapproved staff/civilian/facility references text-locked only. No unverified asset filenames added.
 - Reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC and publisher approval remain separate pending gates. No artwork is claimed generated or approved.
 - Next pair: Chapters 026–027.
+
+
+## 2026-12-25 — Chapter 026–027 visual execution rebuild completed
+- Added 55 complete 16-field panel visual locks to Chapter 026 — A Deal with Hunters (55 narrative panels; valid within the 45–70 rule) and 50 to Chapter 027 — The Hidden Entrance.
+- Verified sequential panel IDs, exact 16-field structure per lock, and exact dialogue/SFX alignment for all 105 panels; no mismatches found.
+- Preserved the conditional Order agreement, Amaya's locationless record-review beat, Divine Watchers mystery, mundane hidden entrance, corridor spatial anchors, non-ability-based observations, stable containment and final concourse reveal boundary.
+- Used verified Akira, Soren and Amaya references. Unapproved staff, patients, official, facility and unidentified containment being remain text-locked only; no invented reference paths or substituted entity design.
+- Reference attachment, lettering proofread, adjacent-panel review, artwork generation, artwork QC and publisher approval remain separate pending gates. No artwork is claimed generated or approved.
+- Next pair: Chapters 028–029.
