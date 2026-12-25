@@ -1313,3 +1313,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 5. [ ] Continue in numerical pairs (006–007, 008–009, etc.) through the active 700-chapter main-series order.
 6. [ ] For each chapter, verify 45–70 narrative panels, sequential IDs, 16 fields per lock, exact dialogue/SFX, approved character references, costume continuity and adjacent-panel handoffs.
 7. [ ] Keep artwork status separate: detailed prompts are not generated or publisher-approved art. Complete asset mapping, lineart/color generation, artwork QC and publisher sign-off as separate gates.
+
+## Visual rebuild progress — pair 004–005 (2026-12-25)
+- [x] Chapter 004 — The Unusual Visitor: 50/50 detailed panel locks.
+- [x] Chapter 005 — A Strange Incident: 50/50 detailed panel locks.
+- [x] Verified 50 narrative panels and 50 matching sequential visual locks per chapter; every lock has all 16 mandatory fields.
+- [x] Verified exact dialogue against the source, including multi-speaker panels; corrected Chapter 004 Amaya outfit authority to current canonical design.
+- [ ] Next: Chapters 006 and 007, in numerical order.
+- [ ] Keep artwork generation, reference attachment, lettering proofread, adjacent-panel review, visual QC and publisher approval as separate gates.
