@@ -1666,3 +1666,17 @@ Last updated: 2026-12-25
 - **Total:** Chapters 001–009 now contain 450/450 narrative panels with 16-field written visual locks.
 - **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
 - **Next pair:** Chapters 010–011.
+
+
+## 2026-12-25 — Sequential visual execution rebuild: Chapters 010–011 complete
+- [x] Chapter 010 — Don't Touch My Sister: 50/50 narrative panels; 50 sequential visual locks with exactly 16 fields each.
+- [x] Chapter 011 — The First Wound: 50/50 narrative panels; 50 sequential visual locks with exactly 16 fields each.
+- [x] Verified IDs 01–50, exactly 16 fields per lock, and exact dialogue/SFX alignment across all 100 source panels.
+- [x] Corrected Chapter 010 staging conflicts: apartment interior is not rendered as a public lobby; the sign stand is a temporary barrier and remains on the pavement after Panel 25; the single silver pulse occurs only at Panel 33; later blocking no longer repeats the entity's recoil or departure.
+- [x] Preserved Amaya's early involuntary Lunar Echo expression as brief, defensive, unstable, and non-defeating. No permanent Lunar Scar, deliberate technique, or second pulse.
+- [x] Preserved Chapter 011's separation between Chapter 010 shoulder soreness/bruising and the new non-graphic parking-structure injury, including the hand cut from Panel 38.
+- [x] Amaya's care remains ordinary first aid. Akira remains Stage 0 and physically outmatched; the second hostile presence remains unidentified.
+- [ ] Carry-forward clarification: Chapter 011 Panels 48–49 introduce a dark trace at the apartment entrance without establishing its origin. Keep it distinct from the Chapter 005 trace and Chapter 010 entity unless a later script establishes a connection; do not invent one.
+- **Total:** Chapters 001–011 now contain 550/550 narrative panels with 16-field written visual locks.
+- **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
+- **Next pair:** Chapters 012–013.
