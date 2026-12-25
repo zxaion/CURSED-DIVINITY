@@ -1736,3 +1736,12 @@ Introduce Akira and Amaya through a complete ordinary day. The first half establ
 16. **QC:** Both hands anatomically correct; pendant partly obscured; one reflected silver glint only; no symbol/text; no magical activation or explanation.
 
 **Chapter 001 visual rebuild completion note:** Narrative Panels 01–50 now each have one corresponding 16-field visual execution lock. The original 50 narrative panel headings and story beats are preserved. Chapter visual-production readiness remains conditional on attaching verified reference assets, proofreading final lettering, reviewing adjacent-panel continuity, generating lineart/color artwork, and publisher visual approval. Detailed locks do not constitute generated or approved artwork.
+
+
+## VISUAL PRODUCTION CLOSEOUT — 2026-12-25
+- **Generated artwork:** 50/50 narrative panels represented in generated visual pages across the production session.
+- **Publisher visual QC:** OWNER-APPROVED; the publisher explicitly approved the final Chapter 001 page (Panels 48–50) and confirmed the chapter's preceding pages/panels as passed.
+- **Visual production status:** GENERATED AND OWNER-QC-APPROVED IN CHAT.
+- **Important asset custody note:** the generated page images remain in the ChatGPT conversation outputs; a complete source-image archive has not yet been committed to this repository. Do not describe the image files as repository-archived until they are uploaded and verified.
+- **Lettering/layout:** dialogue balloons and narrative lettering are intentionally omitted from generated artwork per publisher's latest direction; SFX are embedded only where requested/needed. Final Clip Studio Paint lettering/layout remains a separate step.
+- **Next visual production chapter:** Chapter 002 — The Lazy Genius, beginning with Panels 01–04 in a single 9:16 page, with visible panel sequence numbers.
