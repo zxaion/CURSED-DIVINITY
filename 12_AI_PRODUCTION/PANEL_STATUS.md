@@ -66,3 +66,11 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 |---:|---|---|---|---|
 | 25 | Revised full color generated — awaiting creator review | Bold manga linework integrated | Revised Version 2 generated; awaiting creator review | Re-generated paired sheet using uploaded Akira character sheet as canon: messy jet-black layered fringe, dark eyes, black hooded jacket with white/cobalt-blue panels, white tee; left close-up crop, plate pulled forward. No outer frame; single center divider. |
 | 26 | Revised full color generated — awaiting creator review | Bold manga linework integrated | Revised Version 2 generated; awaiting creator review | Re-generated paired sheet: Akira canonical black-white-cobalt jacket design; Amaya silver-lavender hair, violet eyes/star earrings, black high-neck and lavender cardigan; right two-shot with breakfast continuity. No outer frames; center divider only. |
+
+## Chapter 001 — Panels 31–32 (paired line-art sheet)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 31 | Line art approved by creator — color pending | Approved by creator ("ACC") | Not started | Distant view across the street; anonymous figure stands near the wall in the apartment-street morning scene. |
+| 32 | Line art approved by creator — color pending | Approved by creator ("ACC") | Not started | Extreme close-up of Akira noticing the figure; creator approved the generated paired sheet. |
+
