@@ -116,3 +116,8 @@ The user clarified that the comic should lean more strongly toward **stylized an
 - Avoid photorealism, live-action appearance, realistic cosplay/CGI rendering, hyperreal skin pores, and photographic lens simulation.
 - Preserve the approved palette and environment direction from the two primary reference images.
 - Character identity and approved costume sheets remain the source of truth; this style refinement does not change canon designs.
+
+
+## 9. Owner visual clarification — Japanese manga / Webtoon paneling (2026-12-27)
+
+The owner has clarified the comic-wide style: all drawing, character acting, expression language, visual humor and graphic storytelling must be distinctly Japanese manga. The only Webtoon-specific element is paneling and delivery: vertical scroll composition, variable panel heights, controlled gaps, reveal spacing and mobile-first reading rhythm. This clarification supersedes prior references to Korean manhwa as the governing character/comic style. Avoid flat expressions and monotonous panel sequences. Use expressive manga conventions—including deadpan, chibi reaction, exaggerated shock, sweat-drop, anger marks, speedlines and visual gags—when the scene's tone supports them, never as mandatory decoration. Preserve approved character identity, outfits, scenic color references and story continuity.
