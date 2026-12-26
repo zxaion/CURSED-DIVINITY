@@ -1693,3 +1693,10 @@
 - Synchronized 54 narrative panels, 54 Section 5A entries and 54 16-field visual locks; all panel numbers sequential 01–54 and all locks contain exactly 16 fields.
 - Previous Chapter 002 Phase 20 PASS is marked SUPERSEDED. Current script status remains DRAFT; fresh audit and publisher review pending.
 - No artwork is claimed generated or approved; lettering and visual production gates remain pending.
+
+
+## 2026-12-26 — Chapter 002 revised script approved
+- Publisher approved the revised Chapter 002 — The Lazy Genius script: 54 narrative panels, revised panel sequence and dialogue, and all four inserted beats.
+- Recorded script approval and production status in the episode release gate, CURRENT_STATE, NEXT_TASKS, and CONTINUITY_LOG.
+- Narrative structure and dialogue are locked for production. The previous 50-panel Phase 20 PASS remains superseded; a fresh audit of the approved 54-panel version is still required.
+- Lettering proofread, reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival remain separate pending gates. No artwork is claimed generated or approved by this approval.
