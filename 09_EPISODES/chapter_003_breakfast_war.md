@@ -300,10 +300,10 @@ Use the approved premium anime-stylized WEBTOON visual direction: expressive cha
 
 ### PANEL 35
 - **Shot / camera:** Close-up on Akira.
-- **Visual action:** Akira accepts the envelope and places it in his bag without looking at her.
+- **Visual action:** Akira takes the envelope and places it into the main compartment of his school bag, which is resting open on the chair beside him. He closes the bag after the envelope is inside; the bag remains on the chair.
 - **Text:** Akira: “I'll keep the receipt.”
 - **SFX:** ZIP.
-- **Image prompt:** Premium anime-stylized WEBTOON close-up of Akira putting a plain envelope into his bag, dry humor returning to his expression, no readable text, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON close-up of Akira seated beside his chair, placing a plain envelope into the main compartment of his own school bag resting open on that chair. He closes the bag after inserting the envelope; keep the bag on the chair, not on his shoulder or in his hand. His dry humor returns. No readable text.
 
 ### PANEL 36
 - **Shot / camera:** Medium two-shot, slight high angle.
@@ -655,17 +655,17 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 - **Camera:** Slight three-quarter angle.
 
 **PANEL 35 — Receipt**
-- **Composition:** Close-up of Akira placing the envelope into his bag. Face remains partly visible in upper frame to preserve his dry expression.
-- **Action:** Envelope goes into the main compartment; bag stays open until the movement finishes.
-- **Prop continuity:** Do not add wallet, receipts, or extra money.
+- **Composition:** Close-up of Akira beside his chair, with the open school bag resting on the seat and his face partly visible in the upper frame.
+- **Action:** He places the envelope into the bag's main compartment, then closes the bag. The bag remains on the chair after the action.
+- **Prop continuity:** This is the same school bag shown on the chair in P24. Do not add a wallet, receipt, or extra money.
 - **Camera:** Side close-up, 50 mm.
 - **Performance:** His humor returns as a way to accept the care without making a speech.
 
 **PANEL 36 — Food container**
-- **Composition:** Medium two-shot, slight high angle, table and bag visible.
+- **Composition:** Medium two-shot, slight high angle, table and Akira's chair visible.
 - **Action:** Amaya hands the same closed food container to Akira. He receives it with both hands or one natural supporting hand.
 - **Performance:** Both share only a faint, brief smile; keep the sibling tone grounded.
-- **Continuity:** Envelope is now inside Akira's bag; food container is in Akira's possession.
+- **Continuity:** The envelope is inside Akira's closed school bag, which remains on the chair beside him; the food container is now in Akira's possession.
 
 ### Sequence D — The unexplained appointment (Panels 37–44)
 
@@ -1495,22 +1495,22 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 
 ### VISUAL LOCK — PANEL 35 — RECEIPT
 
-1. **Panel ID / story beat / purpose:** CH003-P35. Akira accepts the help by putting the envelope in his bag and joking about keeping the receipt.
-2. **Scroll function / format:** Close side close-up 5:4. One frozen image, paced for vertical reading.
-3. **Location / time:** Same kitchen table, morning.
-4. **POV / camera:** Objective side close-up, 50 mm; partial face remains in upper frame.
-5. **Composition / blocking:** Akira face partly visible; plain school bag open beside chair or on lap; envelope enters main compartment.
-6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
-7. **Pose / action:** One hand guides envelope into main compartment; bag stays open until insertion finishes; other hand steadies bag if visible.
-8. **Expression / performance:** Dry humor returns; expression less guarded but still understated.
-9. **Environment / props:** Same envelope; no wallet, receipt or extra cash; grocery list remains on table.
-10. **Lighting / palette:** Warm interior daylight.
-11. **Motion / effects:** One insertion action only.
-12. **Dialogue / narration / SFX:** Akira: “I'll keep the receipt.” One balloon. Add lettering in post-production in stated order; do not render text in art.
-13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, clean controlled linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained palette. One standalone still panel only. Same kitchen table, morning. Objective side close-up, 50 mm; partial face remains in upper frame. Akira face partly visible; plain school bag open beside chair or on lap; envelope enters main compartment. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. One hand guides envelope into main compartment; bag stays open until insertion finishes; other hand steadies bag if visible. Dry humor returns; expression less guarded but still understated. Same envelope; no wallet, receipt or extra cash; grocery list remains on table. Warm interior daylight. One insertion action only. Add lettering later; no rendered words, speech balloons, SFX glyphs, readable signs, logos or watermark.”
-14. **Negative prompt / prohibitions:** No wallet, extra bills, new receipt, bag logo, envelope on floor or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved effects.
-15. **Continuity handoff:** P36 shows Amaya giving same closed food container; envelope now inside bag.
-16. **QC acceptance criteria:** Envelope fully inside bag; bag remains identifiable; container remains on table.
+1. **Panel ID / story beat / purpose:** CH003-P35. Akira accepts Amaya's practical help and puts the envelope into his own school bag.
+2. **Scroll function / format:** Close side close-up 5:4; quiet action beat with dialogue space.
+3. **Location / time:** Same kitchen/dining table, morning.
+4. **POV / camera:** Objective side close-up, 50 mm; partial face and chair remain in frame.
+5. **Composition / blocking:** Akira sits beside the chair. His school bag rests open on the chair seat, close enough to reach; the envelope is entering its main compartment.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md; messy layered deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build; canonical black zip-front hooded jacket with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers.
+7. **Pose / action:** Akira guides the envelope into the bag's main compartment with one hand and steadies the opening with the other if visible. Freeze as he finishes inserting it; the bag remains on the chair.
+8. **Expression / performance:** Dry humor returns; expression is understated and less guarded.
+9. **Environment / props:** Same school bag from P24, same envelope, grocery list on the table. No wallet, receipt, or extra cash.
+10. **Lighting / palette:** Warm natural morning daylight, continuous with P24–34.
+11. **Motion / effects:** One insertion followed by the zipper closing; no motion effects.
+12. **Dialogue / narration / SFX:** Akira: “I'll keep the receipt.” One balloon; SFX: ZIP. Add lettering in post-production.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, clean controlled linework, coherent perspective, natural anatomy and restrained domestic palette. One standalone still panel in the same Kurogane kitchen, morning. Objective side close-up, 50 mm. Akira sits beside his chair; his own school bag rests open on the chair seat. He places the plain envelope into the main compartment and closes the zipper; keep the bag on the chair, never on his shoulder or in his hand. Show part of Akira's face in the upper frame with his restrained dry expression. Akira: attach approved Akira identity sheet and canonical outfit reference; messy layered deep-black hair, deep-black eyes, youthful refined face, black zip-front hooded jacket with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers. Keep the grocery list on the table. Warm natural morning light. One insertion action, no wallet, no receipt, no extra money, no readable writing, no rendered text, balloons, SFX lettering, logos or watermark.”
+14. **Negative prompt / prohibitions:** No new bag design or logo, no bag on floor/shoulder, no wallet, no visible receipt, no extra cash, no extra hands/fingers, no readable text, no outfit/identity drift, no supernatural effects.
+15. **Continuity handoff:** P36 shows the closed school bag still on the chair and the food container passing to Akira. The envelope remains inside the bag through P44.
+16. **QC acceptance criteria:** Same bag as P24; envelope inside; bag closed and still on chair; no new props; dialogue and ZIP SFX exact.
 
 ### VISUAL LOCK — PANEL 36 — FOOD CONTAINER
 
