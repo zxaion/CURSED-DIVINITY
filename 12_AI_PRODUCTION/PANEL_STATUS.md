@@ -74,3 +74,11 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | 31 | Style direction approved — artwork revision pending | Existing line art previously approved | Prior color pass is not approved as revised style artwork | Revise rendering only to match the owner-approved anime-film art direction; preserve the specified distant street composition and all continuity. |
 | 32 | Style direction approved — artwork revision pending | Existing line art previously approved | Prior color pass is not approved as revised style artwork | Revise rendering only to match the owner-approved anime-film art direction; preserve the specified extreme close-up, deep-black eye, gaze, and all continuity. |
 
+
+
+## Chapter 001 — Panels 34–35 (paired monochrome artwork)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 34 | Complete — creator approved | Monochrome artwork approved by creator (“ACC”) | Not started | Empty sidewalk after bus clears; approved final revision. |
+| 35 | Complete — creator approved | Monochrome artwork approved by creator (“ACC”) | Not started | Akira close-up; approved final revision. |
