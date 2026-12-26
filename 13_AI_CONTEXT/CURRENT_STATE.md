@@ -1,6 +1,6 @@
 # CURRENT STATE
 
-Last updated: 2026-12-25
+Last updated: 2026-12-26
 
 ## Repository
 - GitHub: https://github.com/zxaion/CURSED-DIVINITY
@@ -1812,3 +1812,12 @@ Last updated: 2026-12-25
 - The approved script contains 54 sequential narrative panels; the four inserted beats and all approved dialogue/story changes are locked for production.
 - The earlier 2026-12-25 Phase 20 PASS remains superseded as an audit of the old 50-panel draft. A fresh structural/continuity audit of the approved 54-panel version remains required.
 - Lettering proofread, reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival remain separate pending gates. Approval of the script does not certify artwork completion.
+
+## 2026-12-26 — Chapter 003 owner-directed canon/editorial revision
+- Chapter 003 — “Breakfast War” was revised in four sequential work batches: P01–12, P13–24, P25–36, and P37–50.
+- The 50 narrative panels and their 50 visual locks remain in the same order; each lock retains the mandatory 16 fields.
+- Canon clarification: the Moonveil Pendant remains wrapped in its usual drawer at home throughout Chapter 003. The anonymous observer directs the phone scan at Amaya herself; purpose, capability, and result remain unknown.
+- P02 now uses Akira's official canonical daily outfit. Amaya's daily skirt is black pleated. P10 keeps the bread uncut until P11. P24 adds Amaya's discreet envelope/note placement and Akira's school bag on the chair; P35 uses that same bag, which remains on the chair through P44.
+- P41 dialogue is exactly “No. Not today.” P46 no longer requires silhouette/clothing matching with Chapter 002. P49 contains no pendant-outline instruction.
+- The Saga I Chapter 003 outline and CANON_RULES.md were synchronized. Chapters 002, 004, and other chapter scripts were not modified by this revision.
+- The prior Chapter 003 Phase 20 PASS is marked SUPERSEDED; re-audit is pending. Script status remains DRAFT. Artwork is not generated or approved.
