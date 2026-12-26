@@ -64,3 +64,16 @@ Every narrative panel must contain all fields below. Use **NONE** explicitly whe
 
 ## G. Chapter completion gate
 A chapter is not considered visually production-ready until every panel has the complete fields above, every required reference is mapped, all dialogue/SFX is proofread, and panel-to-panel continuity has passed review.
+
+
+## H. Governing visual language — Japanese manga with Webtoon paneling (owner instruction, 2026-12-27)
+
+This section supersedes any earlier wording that makes Korean manhwa the governing art style. The comic's visual identity is Japanese manga; only the panel layout and reading flow are Webtoon vertical.
+
+- Character drawing and acting: Japanese manga visual grammar, expressive and individually designed faces, deliberate eye/brow/mouth acting, confident variable-weight ink lines, stylized hair and readable silhouettes. Do not render characters with blank, repeated or uniformly restrained expressions.
+- Expression range: use subtle acting when appropriate, but allow full manga range when motivated—deadpan reaction, comedic squash/stretch, chibi reaction cutaway, sweat-drop, anger mark, shock face, speedlines, impact accents and visual gags. These are tools, not mandatory decorations; never undercut serious or traumatic beats.
+- Visual comedy: use timing, contrast, reaction framing, simplified reaction inserts and background response where the script supports it. Do not make every panel serious or every panel comedic.
+- Paneling: vertical Webtoon scroll only. Vary panel height, width, gutters, negative space, close-up inserts, stacked reactions, silent pauses and full-bleed reveals. Avoid repetitive grids, identical shot sizes and flat sequences.
+- Color/rendering: full-color manga illustration with polished anime-film backgrounds, painterly environments, intentional palette and cinematic light. Keep the approved scenic references as environment/color guidance, not as a reason to use manhwa character shorthand.
+- Consistency: character sheets govern identity/outfit; script governs action and tone; this standard governs manga drawing language and Webtoon scroll composition. No text/balloons/SFX embedded in generated art.
+- Prompt wording: explicitly say “Japanese manga visual language; vertical Webtoon scroll paneling.” Do not use “Korean manhwa composition” as a style anchor.
