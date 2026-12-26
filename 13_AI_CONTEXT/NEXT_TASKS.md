@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2026-12-23
+Last updated: 2026-12-26
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
@@ -1454,3 +1454,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Run a fresh structural/continuity audit on the approved 54-panel version; do not reuse the superseded PASS.
 - [ ] Complete English lettering proofread, verified character-reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival as separate production gates. No artwork is claimed generated or approved.
 - [ ] Next story-script task: Chapter 003, subject to the normal continuity workflow.
+
+## Chapter 003 — owner-directed editorial revision (2026-12-26)
+- [x] Revise P01–12, P13–24, P25–36, and P37–50 in four sequential repository updates without changing the 50-panel order or dialogue except P41.
+- [x] Synchronize narrative script, Section 4A, 16-field visual locks, image prompts, continuity handoffs, chapter intent, continuity state, prop ledger, and QC checklist.
+- [x] Keep Moonveil Pendant wrapped in its usual home drawer; direct the anonymous observer's unexplained scan at Amaya, with no result or capability confirmed.
+- [x] Synchronize Chapter 003's Saga I outline and CANON_RULES.md; do not revise Chapter 002, Chapter 004, or other chapter scripts without publisher instruction.
+- [x] Mark the old Chapter 003 PASS as SUPERSEDED. Script remains DRAFT.
+- [ ] Perform a fresh structural and continuity re-audit of the revised Chapter 003 before assigning any new verdict.
+- [ ] Complete lettering proofread, reference attachment, adjacent-panel artwork review, generation/QC and publisher approval as separate gates. No artwork is generated or approved by this revision.
