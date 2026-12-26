@@ -1874,3 +1874,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The pendant remains entirely unseen by Akira, passive and in Amaya's custody; its origin/function and the observer's identity remain unrevealed. No supernatural power is added.
 - Script structure and dialogue are locked. The old 50-panel Phase 20 PASS remains superseded; a fresh structural/continuity audit is still required.
 - Lettering, reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival remain pending and must not be conflated with script approval.
+
+## 2026-12-26 — Chapter 003 canon and visual-script revision
+- Chapter 003 remains a 50-panel DRAFT. Its four editorial passes were applied in order: P01–12, P13–24, P25–36, and P37–50. Panel order and count were preserved.
+- Moonveil Pendant remains wrapped in its usual drawer at the Kurogane apartment; Amaya does not wear or carry it during Chapter 003. The phone scan at the end is directed at Amaya herself, not the pendant. Scan purpose, capability, and result remain unknown.
+- Amaya's discreet envelope and folded note are placed beside the grocery list in P24; Akira does not notice them until P25. His school bag is visible on the chair from P24, used for the envelope in P35, and remains on the chair through P44.
+- Akira's P02 outfit follows the official daily outfit sheet. Amaya's daily skirt is black pleated. P10's bread remains uncut until P11. P41 exact dialogue: “No. Not today.”
+- P46 keeps the observer anonymous without silhouette/clothing matching to Chapter 002. P49 has no pendant-outline cue. Chapter 002, Chapter 004 and other chapter scripts were not changed.
+- The Saga I Chapter 003 outline and CANON_RULES.md now reflect this clarification. The former Chapter 003 PASS applies only to the prior text and is superseded; re-audit is pending. Script status remains DRAFT; no artwork is generated or approved.
