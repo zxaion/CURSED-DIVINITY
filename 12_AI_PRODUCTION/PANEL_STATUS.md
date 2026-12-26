@@ -71,6 +71,6 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 31 | Complete — full color approved by creator | Approved by creator ("ACC") | Full color approved by creator ("ACC") | Distant view across the street; anonymous figure stands near the wall in the apartment-street morning scene. |
-| 32 | Complete — full color approved by creator | Approved by creator ("ACC") | Full color approved by creator ("ACC") | Extreme close-up of Akira noticing the figure; creator approved the generated paired sheet. |
+| 31 | Style direction approved — artwork revision pending | Existing line art previously approved | Prior color pass is not approved as revised style artwork | Revise rendering only to match the owner-approved anime-film art direction; preserve the specified distant street composition and all continuity. |
+| 32 | Style direction approved — artwork revision pending | Existing line art previously approved | Prior color pass is not approved as revised style artwork | Revise rendering only to match the owner-approved anime-film art direction; preserve the specified extreme close-up, deep-black eye, gaze, and all continuity. |
 
