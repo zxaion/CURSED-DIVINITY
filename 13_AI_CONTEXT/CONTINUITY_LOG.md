@@ -1866,4 +1866,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The single folded schedule remains the same prop: folded/stored in Akira's bag, retrieved at P41, then noticed by Amaya in P42 and placed on the table afterward.
 - P46 shows a slightly open drawer with only a small corner of dark cloth. Akira does not touch the drawer, cloth or pendant. P47 dialogue is Akira: “What's wrapped in that cloth?” Amaya: “An old pendant.” Amaya closes the drawer. P48 drawer remains closed and Amaya says: “It's an old family object.” No origin/function is disclosed.
 - Pendant stays wrapped, passive and in Amaya's custody. No supernatural power or effect occurs. The unidentified watcher and final red-circled photograph remain unchanged.
-- Previous 2026-12-25 Chapter 002 PASS audit is superseded by the revised DRAFT; fresh audit/publisher review pending.
+- Publisher approved the revised 54-panel Chapter 002 script on 2026-12-26; narrative structure and dialogue are locked. The old 50-panel PASS remains superseded; a fresh audit of the approved version is still required.
+
+
+## 2026-12-26 — Chapter 002 publisher approval
+- Publisher approved the revised 54-panel Chapter 002 script, including the door-release/closing sequence, teacher's safety question, folded-schedule retrieval, straight-tab/intact-slot evidence, and limited cloth-only drawer reveal.
+- The pendant remains entirely unseen by Akira, passive and in Amaya's custody; its origin/function and the observer's identity remain unrevealed. No supernatural power is added.
+- Script structure and dialogue are locked. The old 50-panel Phase 20 PASS remains superseded; a fresh structural/continuity audit is still required.
+- Lettering, reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival remain pending and must not be conflated with script approval.
