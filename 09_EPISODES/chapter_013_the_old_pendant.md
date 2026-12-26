@@ -61,7 +61,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Evening settles over the apartment building. A few windows are lit; the Kurogane apartment is quiet.
 - **Dialogue:** —
 - **SFX:** Distant traffic
-- **Image prompt:** Modern apartment building at quiet evening, a few warm illuminated windows, cinematic painterly anime manhwa background, vertical WEBTOON composition.
+- **Image prompt:** Modern apartment building at quiet evening, a few warm illuminated windows, cinematic painterly Japanese manga illustration background, vertical WEBTOON composition.
 
 **16-FIELD VISUAL LOCK — PANEL 01**
 1. **Panel ID and story beat:** Chapter 013 / Panel 01. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -86,7 +86,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** The living room is empty. A folded cloth rests on the familiar shelf or drawer area where Amaya keeps the pendant.
 - **Dialogue:** —
 - **SFX:** Clock ticking
-- **Image prompt:** Quiet modest apartment living room at evening, familiar storage area in frame, soft ambient lighting, painterly anime manhwa background.
+- **Image prompt:** Quiet modest apartment living room at evening, familiar storage area in frame, soft ambient lighting, painterly Japanese manga illustration background.
 
 **16-FIELD VISUAL LOCK — PANEL 02**
 1. **Panel ID and story beat:** Chapter 013 / Panel 02. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -111,7 +111,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira stands near the kitchen counter, listening to the apartment's silence. One side of his posture remains slightly guarded.
 - **Dialogue:** Akira (thought): “She's taking longer than usual.”
 - **SFX:** Refrigerator hum
-- **Image prompt:** Akira in revised canonical daily outfit standing in modest apartment kitchen, subtle guarded posture, black layered hair, anime manhwa style.
+- **Image prompt:** Akira in revised canonical daily outfit standing in modest apartment kitchen, subtle guarded posture, black layered hair, anime manga style.
 
 **16-FIELD VISUAL LOCK — PANEL 03**
 1. **Panel ID and story beat:** Chapter 013 / Panel 03. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -161,7 +161,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** He looks toward the entry door, then toward the storage area.
 - **Dialogue:** Akira (thought): “She said she'd be back.”
 - **SFX:** —
-- **Image prompt:** Akira glancing from apartment entrance toward a nearby drawer, restrained thoughtful expression, painterly anime manhwa.
+- **Image prompt:** Akira glancing from apartment entrance toward a nearby drawer, restrained thoughtful expression, painterly Japanese manga illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 05**
 1. **Panel ID and story beat:** Chapter 013 / Panel 05. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -236,7 +236,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** He pulls the drawer open carefully.
 - **Dialogue:** —
 - **SFX:** Drawer slide
-- **Image prompt:** Akira carefully opening a modest apartment drawer, natural hand anatomy, cinematic anime manhwa illustration.
+- **Image prompt:** Akira carefully opening a modest apartment drawer, natural hand anatomy, cinematic Japanese manga illustration illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 08**
 1. **Panel ID and story beat:** Chapter 013 / Panel 08. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -311,7 +311,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** The pendant is revealed in its established design, resting in the cloth. It looks entirely ordinary and inactive.
 - **Dialogue:** —
 - **SFX:** —
-- **Image prompt:** Established Moonveil Pendant resting in plain folded cloth, exact existing design, passive metal object, no glow, detailed anime manhwa prop illustration.
+- **Image prompt:** Established Moonveil Pendant resting in plain folded cloth, exact existing design, passive metal object, no glow, detailed Japanese manga illustration prop illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 11**
 1. **Panel ID and story beat:** Chapter 013 / Panel 11. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -336,7 +336,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira studies it without touching it yet.
 - **Dialogue:** Akira: “So this is what you've been hiding.”
 - **SFX:** —
-- **Image prompt:** Akira looking down at pendant just outside frame, quiet analytical expression, black eyes, anime manhwa close-up.
+- **Image prompt:** Akira looking down at pendant just outside frame, quiet analytical expression, black eyes, Japanese manga illustration close-up.
 
 **16-FIELD VISUAL LOCK — PANEL 12**
 1. **Panel ID and story beat:** Chapter 013 / Panel 12. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -411,7 +411,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira moves toward the table, setting the cloth down beside the pendant.
 - **Dialogue:** —
 - **SFX:** Soft fabric contact
-- **Image prompt:** Akira moving carefully toward apartment table with small pendant and cloth, consistent room geography, painterly anime manhwa.
+- **Image prompt:** Akira moving carefully toward apartment table with small pendant and cloth, consistent room geography, painterly Japanese manga illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 15**
 1. **Panel ID and story beat:** Chapter 013 / Panel 15. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -436,7 +436,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** He places the pendant flat on the table. It remains still.
 - **Dialogue:** —
 - **SFX:** Light metal tap
-- **Image prompt:** Small pendant placed flat on wooden table, no glow or movement, cinematic close-up, anime manhwa prop detail.
+- **Image prompt:** Small pendant placed flat on wooden table, no glow or movement, cinematic close-up, Japanese manga illustration prop detail.
 
 **16-FIELD VISUAL LOCK — PANEL 16**
 1. **Panel ID and story beat:** Chapter 013 / Panel 16. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -511,7 +511,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** A band of moonlight reaches across the table as a cloud moves away from the moon.
 - **Dialogue:** —
 - **SFX:** Night breeze outside
-- **Image prompt:** Ordinary moonlight entering apartment window and crossing wooden table, calm night atmosphere, painterly anime manhwa background.
+- **Image prompt:** Ordinary moonlight entering apartment window and crossing wooden table, calm night atmosphere, painterly Japanese manga illustration background.
 
 **16-FIELD VISUAL LOCK — PANEL 19**
 1. **Panel ID and story beat:** Chapter 013 / Panel 19. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -611,7 +611,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** His eye tracks the narrow angle where the lines were visible.
 - **Dialogue:** Akira (thought): “The angle.”
 - **SFX:** —
-- **Image prompt:** Tight close-up of Akira's deep-black eye observing a tiny object, precise restrained anime manhwa rendering.
+- **Image prompt:** Tight close-up of Akira's deep-black eye observing a tiny object, precise restrained Japanese manga illustration rendering.
 
 **16-FIELD VISUAL LOCK — PANEL 23**
 1. **Panel ID and story beat:** Chapter 013 / Panel 23. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -686,7 +686,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** He studies the pattern, trying to understand whether it is wear, craftsmanship, or something else.
 - **Dialogue:** Akira: “What am I looking at?”
 - **SFX:** —
-- **Image prompt:** Akira studying pendant with analytical uncertainty, soft moonlight across face, painterly anime manhwa.
+- **Image prompt:** Akira studying pendant with analytical uncertainty, soft moonlight across face, painterly Japanese manga illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 26**
 1. **Panel ID and story beat:** Chapter 013 / Panel 26. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -761,7 +761,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira turns the phone light off and looks back toward the window.
 - **Dialogue:** Akira (thought): “Only the moonlight?”
 - **SFX:** Phone click
-- **Image prompt:** Akira lowering phone and looking toward apartment window, thoughtful profile, nighttime anime manhwa lighting.
+- **Image prompt:** Akira lowering phone and looking toward apartment window, thoughtful profile, nighttime Japanese manga illustration lighting.
 
 **16-FIELD VISUAL LOCK — PANEL 29**
 1. **Panel ID and story beat:** Chapter 013 / Panel 29. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -861,7 +861,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** He frowns, frustrated by how little the clue gives him.
 - **Dialogue:** Akira: “That's it?”
 - **SFX:** —
-- **Image prompt:** Close-up Akira with restrained frustration, black layered hair, deep-black eyes, moonlit anime manhwa style.
+- **Image prompt:** Close-up Akira with restrained frustration, black layered hair, deep-black eyes, moonlit anime manga style.
 
 **16-FIELD VISUAL LOCK — PANEL 33**
 1. **Panel ID and story beat:** Chapter 013 / Panel 33. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -936,7 +936,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira looks from the sketch to the pendant. He knows the drawing may be inaccurate.
 - **Dialogue:** Akira (thought): “I can't even tell if I copied it correctly.”
 - **SFX:** —
-- **Image prompt:** Akira comparing a rough notebook sketch with a small pendant, uncertain analytical expression, anime manhwa.
+- **Image prompt:** Akira comparing a rough notebook sketch with a small pendant, uncertain analytical expression, Japanese manga illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 36**
 1. **Panel ID and story beat:** Chapter 013 / Panel 36. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -1011,7 +1011,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** He withdraws his hand and exhales, more disappointed than surprised.
 - **Dialogue:** Akira: “Of course.”
 - **SFX:** Soft exhale
-- **Image prompt:** Akira withdrawing hand from pendant, quiet disappointment, restrained anime manhwa close-up.
+- **Image prompt:** Akira withdrawing hand from pendant, quiet disappointment, restrained Japanese manga illustration close-up.
 
 **16-FIELD VISUAL LOCK — PANEL 39**
 1. **Panel ID and story beat:** Chapter 013 / Panel 39. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -1111,7 +1111,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira does not attempt to hide the pendant. He looks back at her.
 - **Dialogue:** Akira: “I was careful.”
 - **SFX:** —
-- **Image prompt:** Close-up Akira facing Amaya, guarded but not defensive, pendant blurred in foreground, anime manhwa.
+- **Image prompt:** Close-up Akira facing Amaya, guarded but not defensive, pendant blurred in foreground, Japanese manga illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 43**
 1. **Panel ID and story beat:** Chapter 013 / Panel 43. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -1136,7 +1136,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Amaya remains near the doorway. Akira stays by the table. The distance between them feels deliberate.
 - **Dialogue:** Amaya: “You went through my things.”
 - **SFX:** —
-- **Image prompt:** Tense two-shot of siblings separated by apartment table, Amaya near doorway and Akira beside pendant, cinematic anime manhwa composition.
+- **Image prompt:** Tense two-shot of siblings separated by apartment table, Amaya near doorway and Akira beside pendant, cinematic anime manga composition.
 
 **16-FIELD VISUAL LOCK — PANEL 44**
 1. **Panel ID and story beat:** Chapter 013 / Panel 44. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -1211,7 +1211,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Akira looks down at the incomplete sketch.
 - **Dialogue:** Akira: “I didn't find an answer. Just a pattern I can't read.”
 - **SFX:** —
-- **Image prompt:** Akira looking down at notebook with incomplete abstract line sketch, quiet frustration, anime manhwa close-up.
+- **Image prompt:** Akira looking down at notebook with incomplete abstract line sketch, quiet frustration, Japanese manga illustration close-up.
 
 **16-FIELD VISUAL LOCK — PANEL 47**
 1. **Panel ID and story beat:** Chapter 013 / Panel 47. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -1261,7 +1261,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Amaya holds the pendant close to herself. Akira watches, waiting for an explanation she is not ready to give.
 - **Dialogue:** Amaya: “It was never meant to answer you.”
 - **SFX:** —
-- **Image prompt:** Tight emotional two-shot, Amaya holding passive pendant in foreground, Akira watching with unanswered questions, cinematic painterly anime manhwa.
+- **Image prompt:** Tight emotional two-shot, Amaya holding passive pendant in foreground, Akira watching with unanswered questions, cinematic painterly Japanese manga illustration.
 
 **16-FIELD VISUAL LOCK — PANEL 49**
 1. **Panel ID and story beat:** Chapter 013 / Panel 49. — Narrative purpose: advance only the stated beat; do not add exposition.
@@ -1286,7 +1286,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 - **Visual:** Amaya closes her hand around the pendant. Akira's incomplete pencil sketch remains on the table behind her. End on the distance between the two siblings, not on a supernatural effect.
 - **Dialogue:** —
 - **SFX:** —
-- **Image prompt:** Final vertical close-up of Amaya's hand holding the unchanged pendant, Akira's incomplete abstract sketch softly visible on table behind, restrained emotional anime manhwa composition, no glow, no text.
+- **Image prompt:** Final vertical close-up of Amaya's hand holding the unchanged pendant, Akira's incomplete abstract sketch softly visible on table behind, restrained emotional anime manga composition, no glow, no text.
 
 
 ---
@@ -1318,7 +1318,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 **Status:** DRAFT — script created; artwork, lettering, visual QC, and publisher approval pending.
 - **Additional visual execution:** - **Visual execution detail:**
   - **Camera / composition / blocking:** Final vertical close-up focused on Amaya's hand closing around the pendant. The incomplete pencil sketch remains softly visible on the table behind her. This is a quiet emotional ending: the physical object is back in Amaya's custody, and the siblings remain separated by unanswered questions. No glow, text overlay, magical effect or extra clue.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese manga character design within Japanese manga panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
 
 ## Global execution locks
 - **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and revised canonical daily outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and established outfit. No redesign, age shift or proportion drift.
@@ -1392,6 +1392,960 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 
 ---
 
+## PANEL VISUAL EXECUTION LOCKS — JAPANESE MANGA / WEBTOON
+
+**Owner style authority:** Japanese manga is the governing illustration language for character design, acting, expression, linework and visual humor. Webtoon applies only to vertical panel layout and scroll pacing. Preserve story facts and canon; visual comedy must not undercut serious beats. Generate one panel at a time.
+
+### PANEL 01 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P01. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 02 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P02. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 03 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P03. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 04 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P04. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 05 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P05. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 06 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P06. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 07 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P07. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 08 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P08. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 09 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P09. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 10 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P10. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 11 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P11. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 12 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P12. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 13 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P13. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 14 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P14. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 15 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P15. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 16 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P16. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 17 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P17. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 18 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P18. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 19 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P19. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 20 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P20. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 21 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P21. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 22 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P22. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 23 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P23. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 24 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P24. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 25 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P25. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 26 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P26. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 27 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P27. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 28 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P28. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 29 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P29. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 30 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P30. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 31 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P31. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 32 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P32. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 33 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P33. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 34 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P34. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 35 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P35. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 36 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P36. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 37 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P37. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 38 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P38. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 39 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P39. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 40 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P40. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 41 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P41. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 42 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P42. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 43 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P43. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 44 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P44. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 45 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P45. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 46 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P46. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 47 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P47. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 48 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P48. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 49 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P49. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
+### PANEL 50 — 16-FIELD VISUAL LOCK
+
+1. **Panel ID and story beat:** Chapter 013 / P50. —.
+2. **Scroll function and format:** Standard 4:5 vertical Webtoon panel; vary panel height and negative space against adjacent beats. Vertical Webtoon paneling only; illustration language is Japanese manga.
+3. **Location and time:** —. Use exact location, chronology and weather from chapter continuity; do not infer.
+4. **POV and camera:** —. Preserve shot type, eyeline and master axis from adjacent panels; no unmotivated axis flip or fisheye.
+5. **Composition and blocking:** —. Preserve positions, gaze, foreground/midground/background and negative space; do not invent blocking or combine actions.
+6. **Character identity and appearance:** Use only the identities and appearances explicitly established in this panel; no new identifying design.
+7. **Pose and action:** —. Freeze one instant only; preserve head/torso/shoulders, limb positions, hand used, contact and weight. Five-finger anatomy, stable prop handling.
+8. **Expression and performance:** Specific Japanese manga facial acting: brows, eyelids, pupils, mouth, jaw and posture visibly communicate this beat. Avoid blank or repeated neutral faces; exaggerate only when motivated. Use brows, eyelids, pupils, mouth, jaw and posture; no flat repeated expression.
+9. **Environment and props:** —. Preserve exact room/street geometry, object count, materials and prop handoff. No added signage, insignia or unlisted equipment.
+10. **Lighting and palette:** Follow the exact time-of-day and practical light sources in the script. Maintain continuity and avoid unmotivated spotlight/bloom.
+11. **Motion and effects:** No supernatural effect unless explicitly stated in this panel. Natural movement only as stated; no decorative particles or camera shake.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: NONE. Do not render lettering in the image.
+13. **Image-generation prompt:** —. Japanese manga visual language: expressive manga face design and acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background treatment. Webtoon applies only to vertical scroll paneling, mobile-first composition, variable panel heights, gutters and reveal spacing. Preserve exact camera, identity, costume, props, lighting, action and canon. No text, balloons, captions, SFX lettering, logos or watermark.
+14. **Negative prompt / prohibitions:** No Korean manhwa visual shorthand, photorealism, CGI/3D, blank or repeated expressions, mannequin posing, monotonous identical panels, random chibi gag, unsupported speedlines, extra fingers, altered outfits, invented props, lore, symbols or power effects, readable text, logos or watermark. Manga exaggeration is allowed when the scripted beat supports it.
+15. **Continuity handoff:** Match next panel's screen direction, geography, costume, prop placement, light direction and emotional progression; change only what the next scripted beat changes.
+16. **QC acceptance criteria:** Verify exact source action/camera/dialogue/SFX, identity/outfit, anatomy, location/prop continuity, motivated manga expression, vertical Webtoon readability and absence of unapproved story information.
+
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
 **Chapter:** 013 — The Old Pendant  
@@ -1449,7 +2403,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 **Status:** DRAFT — script created; artwork, lettering, visual QC, and publisher approval pending.
 - **Additional visual execution:** - **Visual execution detail:**
   - **Camera / composition / blocking:** Final vertical close-up focused on Amaya's hand closing around the pendant. The incomplete pencil sketch remains softly visible on the table behind her. This is a quiet emotional ending: the physical object is back in Amaya's custody, and the siblings remain separated by unanswered questions. No glow, text overlay, magical effect or extra clue.
-  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese-anime character design within Korean manhwa panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
+  - **Lettering / render control:** Preserve only the original dialogue and SFX. Keep clear mobile-safe negative space near the speaker or sound source. Use the project's Japanese manga character design within Japanese manga panel composition, clean intentional linework and painterly backgrounds. Do not bake text into generated artwork.
 
 ## Global execution locks
 - **Identity:** Akira retains his approved face, layered black hair, deep-black eyes and revised canonical daily outfit. Amaya retains silver-lavender hair, violet eyes, star-shaped earrings and established outfit. No redesign, age shift or proportion drift.
