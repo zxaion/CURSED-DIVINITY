@@ -1445,11 +1445,12 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - Mark a chapter's visuals complete only after every scripted panel is generated and owner-approved. Then update this queue and repository tracking; separately verify and record whether image assets have actually been archived.
 
 
-## Chapter 002 — revised editorial draft (2026-12-26)
+## Chapter 002 — revised editorial script approved (2026-12-26)
 - [x] Revise to 54 panels and renumber 01–54.
 - [x] Synchronize narrative script, Section 5A and all 54 16-field visual locks.
-- [x] Verify panel sequence and exact 16-field structure per lock.
-- [x] Supersede the prior 2026-12-25 PASS audit; it no longer certifies the revised draft.
-- [ ] Publisher review of the 54-panel draft, including the door/brace mechanics and drawer/cloth reveal.
-- [ ] Fresh continuity/structural audit after the revised draft is accepted for review.
-- [ ] English lettering proofread, adjacent-panel review, artwork generation/QC and publisher artwork approval remain separate pending gates. No artwork is currently claimed generated or approved.
+- [x] Verify panel sequence and the 16-field lock structure.
+- [x] Supersede the prior 2026-12-25 PASS audit of the old 50-panel draft.
+- [x] Publisher approved the revised 54-panel script on 2026-12-26, including the door/brace mechanics and drawer/cloth reveal. Narrative structure and dialogue are locked.
+- [ ] Run a fresh structural/continuity audit on the approved 54-panel version; do not reuse the superseded PASS.
+- [ ] Complete English lettering proofread, verified character-reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival as separate production gates. No artwork is claimed generated or approved.
+- [ ] Next story-script task: Chapter 003, subject to the normal continuity workflow.
