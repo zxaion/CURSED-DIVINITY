@@ -1,7 +1,7 @@
 # VISUAL BIBLE — ART DIRECTION
 
 ## Primary target
-Premium anime-stylized WEBTOON illustration with cinematic, richly rendered painterly environments. The comic-wide owner-approved references and the anime-forward refinement in `primary_visual_validation.md` are the governing style authority.
+Japanese manga illustration language with vertical Webtoon paneling with cinematic, richly rendered painterly environments. The comic-wide owner-approved references and the anime-forward refinement in `primary_visual_validation.md` are the governing style authority.
 
 ## Character rendering
 - Clearly illustrated anime character design; expressive eyes and readable facial acting.
@@ -44,3 +44,8 @@ For each recurring character maintain canonical front/side/back/three-quarter vi
 - Avoid photorealism, live-action appearance, realistic cosplay/CGI rendering, hyperreal skin pores, plastic materials, excessive bloom, oversharpening, malformed anatomy, duplicated objects, and inconsistent perspective.
 - A generated image is not canonical until approved and stored in the reference library.
 - When documents conflict, use this precedence: owner-approved identity references and canon decisions; `primary_visual_validation.md`; chapter-specific approved script; exploratory generated concepts.
+
+
+## Japanese manga character language / Webtoon scroll format — owner instruction (2026-12-27)
+
+SEVEN SAGA must read visually as a Japanese manga: manga-specific facial design and performance, dynamic linework, elastic expression range, visual comedy, reaction timing, graphic emphasis and varied emotional acting. The Webtoon influence applies to paneling alone: vertical scroll order, variable panel heights, gutters, spacing, reveal timing and mobile-first readability. Do not default to generic manhwa character rendering or flat, repetitive anime expressions. Use chibi reactions, sweat drops, anger marks, speedlines and squash/stretch only when the character and beat justify them; serious scenes remain tonally protected. Backgrounds retain the owner-approved richly painted anime-film environment treatment. Identity/outfit references remain authoritative.
