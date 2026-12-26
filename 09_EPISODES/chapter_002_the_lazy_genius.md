@@ -899,7 +899,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - [ ] Generated artwork contains no text, logos, watermark, or speech balloons.
 - [ ] English lettering is proofread and readable on a narrow mobile viewport.
 - [ ] Panel rhythm and vertical-scroll transitions are checked.
-- [ ] Publisher approval recorded separately from script completion.
+- [x] Publisher approval recorded separately from script completion (2026-12-26).
 
 ## 8. Release gate
 
@@ -924,7 +924,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ## VISUAL EXECUTION REBUILD — PANEL LOCKS 01–54
 
-**Authority:** These locks expand the existing Section 5A visual breakdown into the mandatory 16-field standard in 11_VISUAL_BIBLE/panel_visual_execution_standard.md. Preserve all 50 narrative beats and exact dialogue. Attach only verified character sheets; all generic classmates/teacher and unverified locations remain text-locked. The anonymous observer must not be assigned an identity.
+**Authority:** These locks expand the existing Section 5A visual breakdown into the mandatory 16-field standard in 11_VISUAL_BIBLE/panel_visual_execution_standard.md. Preserve all 54 approved narrative panels and exact dialogue. Attach only verified character sheets; all generic classmates/teacher and unverified locations remain text-locked. The anonymous observer must not be assigned an identity.
 
 ### VISUAL LOCK — PANEL 01 — ESTABLISH THE SCHOOL
 
@@ -1953,7 +1953,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 16. **QC acceptance criteria:** Amaya circled alone, Akira still visible/unmarked, no identifying clue.
 
 
-**Chapter 002 visual rebuild status:** 54/54 narrative panels now have matching 16-field execution locks. Reference mapping, lettering proofread, adjacent-panel artwork review, lineart/color generation and publisher approval remain separate gates. No artwork is claimed generated or approved.
+**Chapter 002 visual rebuild status:** 54/54 narrative panels have written 16-field execution locks. Publisher approval of the script is recorded (2026-12-26). Reference mapping, lettering proofread, adjacent-panel artwork review, lineart/color generation, artwork QC and source-image archival remain separate gates. No artwork is claimed generated or approved.
 
 
 
