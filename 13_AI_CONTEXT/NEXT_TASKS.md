@@ -1463,3 +1463,11 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Mark the old Chapter 003 PASS as SUPERSEDED. Script remains DRAFT.
 - [ ] Perform a fresh structural and continuity re-audit of the revised Chapter 003 before assigning any new verdict.
 - [ ] Complete lettering proofread, reference attachment, adjacent-panel artwork review, generation/QC and publisher approval as separate gates. No artwork is generated or approved by this revision.
+
+
+## 2026-12-27 — Immediate visual production handoff
+- [x] Lock comic-wide style as Japanese manga visual language with Webtoon vertical paneling only.
+- [x] Complete 16-field panel visual locks for Chapter 028 — The World Beneath (50 panels).
+- [x] Complete 16-field panel visual locks for Chapter 029 — The Name Astaroth (50 panels).
+- [ ] Continue the same paired chapter visual rebuild with Chapters 030–031; preserve all 16 mandatory fields and exact dialogue/SFX.
+- Artwork for Chapters 001–029 remains not generated/not approved; reference attachment, lineart/color pass, adjacent-panel QC and publisher signoff remain separate gates.
