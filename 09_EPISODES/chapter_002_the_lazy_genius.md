@@ -8,7 +8,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 002  
-**Script status:** DRAFT — revised detailed production draft; assistant-authored under delegated creative authority; pending publisher sign-off and artwork QC  
+**Script status:** APPROVED — publisher-approved 54-panel script (2026-12-26); narrative structure and dialogue locked for production; lettering and artwork QC remain separate  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 54 panels · vertical scrolling · premium anime-stylized WEBTOON illustration · lineart-first / matching full-color workflow  
 **Dialogue and on-art text:** English only  
@@ -904,11 +904,11 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 ## 8. Release gate
 
 - **Panel count:** 54.
-- **Script status:** DRAFT.
+- **Script status:** APPROVED — SCRIPT LOCKED FOR PRODUCTION.
 - **Artwork status:** Not started / not verified.
 - **Artwork QC:** Not started.
-- **Publisher approval:** Pending.
-- **Next script:** Chapter 003, after Chapter 002 review and continuity update.
+- **Publisher approval:** Approved by publisher on 2026-12-26 (revised 54-panel draft).
+- **Next script:** Chapter 003; Chapter 002 script approval is recorded.
 
 
 ---
@@ -920,7 +920,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 **Previous structural verification:** 50 panels, superseded by this revised 54-panel structure (01–54).  
 **Historical finding only:** The earlier audit assessed the previous 50-panel draft; it does not certify this revision.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
-**Current production status:** DRAFT. Fresh audit, lettering proofread, artwork QC and publisher approval are pending; no artwork is claimed generated or approved.
+**Current production status:** Publisher-approved 54-panel script (2026-12-26). Fresh structural/continuity audit, lettering proofread, artwork QC and asset archival remain separate gates; no artwork is claimed generated or approved.
 
 ## VISUAL EXECUTION REBUILD — PANEL LOCKS 01–54
 
@@ -1959,7 +1959,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ## EDITORIAL REVISION NOTE — 2026-12-26
 
-**Status:** DRAFT. This revision supersedes the previous Chapter 002 Phase 20 PASS as the current working version; the old PASS is retained only as historical audit context. A fresh audit and publisher review are pending.
+**Status:** APPROVED — publisher approved the revised 54-panel script on 2026-12-26. This revision supersedes the previous Chapter 002 Phase 20 PASS as the current version; the old PASS remains historical context. Fresh structural/continuity audit and all visual-production gates remain separate.
 
 ### Old-to-new panel numbering
 
@@ -1987,9 +1987,8 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 8. Renumbered and synchronized the narrative script, Section 5A, all 16-field visual locks, handoffs, panel ranges, QC checklist and release gate.
 9. Preserved the ending photograph with Amaya circled red, the unidentified observer, both siblings' approved outfits, all other dialogue, and the no-supernatural-power rule.
 
-### Publisher approval still required
+### Publisher approval recorded
 
-- Confirm the revised 54-panel script and the four inserted beats.
-- Confirm the physical staging of the straight tab partly inserted into the intact slot as sufficient evidence that it was not locked.
-- Confirm the drawer/cloth reveal is limited to the cloth corner and that the pendant remains entirely unseen.
-- Approve the final English lettering and artwork separately; neither is completed by this script revision.
+- The publisher approved the revised 54-panel script on 2026-12-26, including the four inserted beats, classroom door/brace mechanics, and cloth-only drawer reveal.
+- Narrative structure and dialogue are locked for production. Any later story change requires a new revision.
+- English lettering, panel-reference attachment, adjacent-panel visual review, artwork generation, artwork QC, and source-image archival remain separate pending production gates.
