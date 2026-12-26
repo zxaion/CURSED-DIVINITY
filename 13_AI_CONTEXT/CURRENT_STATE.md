@@ -1805,3 +1805,10 @@ Last updated: 2026-12-25
 - All other dialogue, character identities, approved outfits, principal event order, no-supernatural rule, unidentified watcher and final red-circled Amaya photograph are preserved.
 - The previous Chapter 002 Phase 20 PASS from 2026-12-25 is explicitly SUPERSEDED; this 54-panel DRAFT requires a fresh audit and publisher review.
 - Artwork is not generated or approved by this revision. Lettering, visual QC and publisher sign-off remain pending.
+
+
+## 2026-12-26 — Chapter 002 revised script approved
+- Publisher approved the revised Chapter 002 — The Lazy Genius script on 2026-12-26.
+- The approved script contains 54 sequential narrative panels; the four inserted beats and all approved dialogue/story changes are locked for production.
+- The earlier 2026-12-25 Phase 20 PASS remains superseded as an audit of the old 50-panel draft. A fresh structural/continuity audit of the approved 54-panel version remains required.
+- Lettering proofread, reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival remain separate pending gates. Approval of the script does not certify artwork completion.
