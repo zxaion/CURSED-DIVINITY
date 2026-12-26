@@ -90,7 +90,7 @@
 - Amaya quietly leaves extra cash and food for him; he notices but pretends not to.
 - Akira asks if she is going somewhere. She says she has something to take care of.
 
-**Cliffhanger:** Amaya leaves the apartment. Across the road, the same watcher raises a phone—not to photograph her, but to scan the pendant beneath her clothes.
+**Cliffhanger:** Amaya leaves the apartment while the Moonveil Pendant remains wrapped in its usual drawer at home. Across the road, an unidentified watcher raises a phone and directs an unexplained scan at Amaya herself; its purpose, capability, and result remain unknown.
 
 ## CHAPTER 004 — THE UNUSUAL VISITOR
 
