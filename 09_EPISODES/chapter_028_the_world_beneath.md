@@ -297,9 +297,9 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 ### PANEL 30
 - **Camera:** Insert access reader.
 - **Visual:** Soren presents his card; the reader shows a simple green indicator without readable text. The gate opens for them only.
-- **Dialogue / narration:** SFX: Beep.
-- **SFX:** Access card and plain reader, no readable interface.
-- **Image prompt:** undefined Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no text or watermark.
+- **Dialogue / narration:** —
+- **SFX:** Beep.
+- **Image prompt:** Close insert of Soren's authorization card at a plain reader; one green indicator confirms access, gate hardware opens only for the authorized pair. Japanese manga illustration style, painterly full-color environment, no readable interface or lettering.
 - **Visual execution:** Preserve the established concourse geography and character identity. Akira's latest outfit and injury continuity apply; Soren's established appearance applies. Keep lettering clear of faces and essential props.
 
 ### PANEL 31
