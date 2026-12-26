@@ -1708,3 +1708,11 @@
 - Corrected P02 Akira outfit, P10 bread timing, P24 envelope/note placement, Akira's school-bag continuity P24–P44, P41 exact dialogue, P46 anonymous observer staging, P49 pendant-outline removal, and Amaya's black pleated skirt.
 - Updated the Chapter 003 section of the Saga I detailed outline and added the episode-specific canon clarification to CANON_RULES.md. Other chapter scripts, including Chapters 002 and 004, were not modified.
 - The old Chapter 003 PASS is explicitly SUPERSEDED. Script remains DRAFT; fresh audit, lettering, artwork generation/QC and publisher approval remain pending. No artwork is claimed generated or approved.
+
+
+## 2026-12-27 — Japanese manga / Webtoon visual standard and Chapters 028–029
+- Clarified comic-wide style as Japanese manga visual language; Webtoon applies only to vertical paneling and scroll pacing.
+- Updated panel visual execution standard, art direction and primary visual validation to cover expressive manga acting, non-monotonous panel rhythm and tonally appropriate visual comedy.
+- Added 16-field panel-specific visual execution locks to all 50 panels of Chapter 028 — The World Beneath and all 50 panels of Chapter 029 — The Name Astaroth.
+- Corrected malformed dialogue/SFX/image-prompt metadata in Chapter 028 Panel 30 and Chapter 029 Panels 40 and 45 without changing story content.
+- Chapters 001–029 now total 1,455 narrative panels with written visual locks; artwork remains not generated/not approved.
