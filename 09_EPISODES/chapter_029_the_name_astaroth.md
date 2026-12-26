@@ -384,9 +384,9 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 ### PANEL 40
 - **Camera:** Insert Akira's bag.
 - **Visual:** Akira's closed bag rests beside the chair. The wrapped Moonveil Pendant remains unseen and passive inside; no reaction or glow.
-- **Dialogue / narration:** SFX: Fabric shifts.
-- **SFX:** Closed bag beside chair, no pendant visible, ordinary room lighting.
-- **Image prompt:** undefined Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no random text, watermark or lettering.
+- **Dialogue / narration:** —
+- **SFX:** Fabric shifts.
+- **Image prompt:** Close insert of Akira's closed bag beside the chair, fabric shifting slightly; pendant remains fully concealed and passive, ordinary booth lighting, no glow or visible object. Japanese manga illustration style, no text or watermark.
 - **Visual execution:** Maintain registry geography, character identity, Akira's current outfit and injury-aware posture, and Soren's established appearance. Keep all sensitive display content redacted except the exact words explicitly specified for this panel. Leave clean lettering space.
 
 ### PANEL 41
