@@ -63,3 +63,11 @@ The project owner has delegated story creation and execution of the remaining de
 6. Separate objective author-side truth from in-world misinformation, character theories, unreliable records, and deliberate mysteries.
 7. Keep the story original; do not copy protected characters, plots, scenes, or distinctive expression.
 8. Label new decisions as assistant-authored canon under delegated authority; do not imply the owner personally selected those details.
+
+## Chapter 003 owner-directed canon clarification — 2026-12-26
+
+- During Chapter 003 — “Breakfast War,” the Moonveil Pendant remains wrapped and stored in its usual drawer in the Kurogane apartment. Amaya does not wear, carry, expose, or move it during this chapter.
+- The unidentified observer's phone is directed at Amaya herself from across the street, not at the pendant. The device's capability, scan purpose, and result remain unknown; no successful identification or readout is established.
+- The observer remains anonymous. Chapter 003 must not require matching or reproducing a silhouette or clothing outline from Chapter 002.
+- This clarification applies to Chapter 003 and its outline/production materials. It does not silently revise pendant events or references in any other chapter; those remain subject to their own established continuity.
+- Chapter 003's script status remains DRAFT pending re-audit and publisher review. The previous PASS audit of the pre-revision text is superseded. Artwork is not generated or approved by this canon update.
