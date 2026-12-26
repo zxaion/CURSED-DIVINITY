@@ -1882,3 +1882,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira's P02 outfit follows the official daily outfit sheet. Amaya's daily skirt is black pleated. P10's bread remains uncut until P11. P41 exact dialogue: “No. Not today.”
 - P46 keeps the observer anonymous without silhouette/clothing matching to Chapter 002. P49 has no pendant-outline cue. Chapter 002, Chapter 004 and other chapter scripts were not changed.
 - The Saga I Chapter 003 outline and CANON_RULES.md now reflect this clarification. The former Chapter 003 PASS applies only to the prior text and is superseded; re-audit is pending. Script status remains DRAFT; no artwork is generated or approved.
+
+
+## 2026-12-27 — Japanese manga visual language / Webtoon paneling
+- Owner clarified the comic-wide visual requirement: Japanese manga style for all character drawing, expressions, visual comedy and graphic storytelling; Webtoon applies only to vertical panel layout and scroll rhythm.
+- Updated the governing visual execution standard, art direction and primary visual validation references. Generic Korean manhwa wording is superseded.
+- Rebuilt Chapter 028 and Chapter 029 with 50 sequential panels each and 16 panel-specific visual execution fields per panel. Added exact references, manga-style performance guidance, Webtoon scroll rhythm, negative prompts and QC criteria.
+- Corrected malformed script metadata in Chapter 028 Panel 30 and Chapter 029 Panels 40 and 45: dialogue/SFX fields and placeholder image prompts. Story beats and canon were not changed.
+- Visual-lock total now covers Chapters 001–029: 1,455 narrative panels. Generated artwork remains a separate uncompleted production gate.
