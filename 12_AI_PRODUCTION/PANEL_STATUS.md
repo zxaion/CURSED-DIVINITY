@@ -71,6 +71,6 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 
 | Panel | Artwork status | Line art | Color version | Notes |
 |---:|---|---|---|---|
-| 31 | Line art approved by creator — color pending | Approved by creator ("ACC") | Not started | Distant view across the street; anonymous figure stands near the wall in the apartment-street morning scene. |
-| 32 | Line art approved by creator — color pending | Approved by creator ("ACC") | Not started | Extreme close-up of Akira noticing the figure; creator approved the generated paired sheet. |
+| 31 | Color generated — awaiting creator review | Approved by creator ("ACC") | Color version generated; pending creator review | Distant view across the street; anonymous figure stands near the wall in the apartment-street morning scene. |
+| 32 | Color generated — awaiting creator review | Approved by creator ("ACC") | Color version generated; pending creator review | Extreme close-up of Akira noticing the figure; creator approved the generated paired sheet. |
 
