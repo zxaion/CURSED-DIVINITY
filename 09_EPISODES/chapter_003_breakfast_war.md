@@ -221,10 +221,10 @@ Use the approved premium anime-stylized WEBTOON visual direction: expressive cha
 
 ### PANEL 24
 - **Shot / camera:** Wide shot, dining table.
-- **Visual action:** Amaya places a small bowl of food in front of Akira. He quietly eats while she checks the time.
+- **Visual action:** Amaya places a small bowl of food in front of Akira. While his attention stays on breakfast, she quietly sets a plain envelope and folded note beside the grocery list. Akira's school bag is already visible resting on the chair beside him. He does not notice the papers yet.
 - **Text:** None.
 - **SFX:** Spoon against bowl.
-- **Image prompt:** Premium anime-stylized WEBTOON wide domestic shot of Akira eating a simple breakfast while Amaya checks the time near the kitchen counter, warm natural light, gentle quiet moment, no text.
+- **Image prompt:** Premium anime-stylized WEBTOON wide domestic shot of Akira eating a simple breakfast at the dining table while Amaya quietly places a plain envelope and folded note beside the grocery list without drawing his attention. Akira's closed school bag is clearly visible resting on the chair beside him. Amaya remains near the counter; warm natural morning light, gentle domestic moment, no readable text.
 
 ## Sequence C — Money, pride, and practical care (Panels 25–36)
 
@@ -580,12 +580,15 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 - **Camera:** 50 mm portrait, shallow illustrated background.
 - **Continuity:** The single snack doodle remains.
 
-**PANEL 24 — Quiet breakfast**
-- **Composition:** Wide domestic shot including table, Akira eating and Amaya near the counter checking the time.
-- **Blocking:** Akira remains seated; Amaya is a few steps away, not suddenly across the room. Bowl and spoon are visible.
-- **Performance:** Akira eats quietly; Amaya's attention shifts briefly to the clock. The mood softens after the joke.
-- **Camera:** Wide 35 mm interior view.
-- **Light:** Same morning daylight as earlier panels.
+**PANEL 24 — Quiet breakfast / discreet placement**
+- **Composition:** Wide domestic frame includes the dining table, Akira seated at the near side, Amaya a few steps away at the counter/table edge, and the chair beside Akira. Keep the grocery list visible on the tabletop.
+- **Blocking:** Akira remains focused on his bowl. Amaya reaches in discreetly from the counter side and places one plain envelope with one folded note beside the grocery list. The closed school bag is already resting on the chair beside Akira and is clearly identifiable as his.
+- **Action timing:** Freeze at the instant Amaya finishes placing the envelope and note; Akira has not noticed them. Do not show him looking toward the papers yet.
+- **Props:** One bowl, spoon, grocery list, one plain envelope, one folded note, and one closed school bag on the chair. Keep the papers separate from the bag.
+- **Performance:** Akira eats quietly; Amaya's movement is casual and unannounced, expressing practical care rather than a staged gesture.
+- **Camera:** Objective wide 35 mm interior view at seated eye level; preserve table, counter and chair geography.
+- **Lighting:** Same soft morning daylight, slightly brighter than the opening sequence.
+- **Continuity:** P25 is the first moment Akira notices the envelope and folded note. The school bag remains on the chair until P35.
 
 ### Sequence C — Money, pride, and practical care (Panels 25–36)
 
@@ -1281,24 +1284,24 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 15. **Continuity handoff:** P24 widens to quiet breakfast; bowl/spoon visible and Amaya checks time.
 16. **QC acceptance criteria:** One snack mark visible; Akira's face understated; same outfit.
 
-### VISUAL LOCK — PANEL 24 — QUIET BREAKFAST
+### VISUAL LOCK — PANEL 24 — QUIET BREAKFAST / DISCREET PLACEMENT
 
-1. **Panel ID / story beat / purpose:** CH003-P24. After the joke, the household settles into a quieter breakfast rhythm.
-2. **Scroll function / format:** Wide domestic 16:10. One frozen image, paced for vertical reading.
-3. **Location / time:** Same dining table/kitchen, later morning.
-4. **POV / camera:** Objective wide 35 mm interior view; show table and counter.
-5. **Composition / blocking:** Akira remains seated eating; Amaya is a few steps away near counter checking time; bowl/spoon visible; not across entire room.
-6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, black pleated skirt, black tights and simple understated black shoes.
-7. **Pose / action:** Akira eats quietly with one hand near bowl; Amaya turns eyes/head toward clock while standing by counter.
-8. **Expression / performance:** Akira calm; Amaya briefly distracted by time, mood softened.
-9. **Environment / props:** Bowl, spoon, plates, same grocery list and clock in background.
-10. **Lighting / palette:** Same morning daylight, slightly brighter/warmer than early sequence.
-11. **Motion / effects:** Small eating motion and glance toward clock.
-12. **Dialogue / narration / SFX:** NONE; subtle cutlery ambience only if lettered. Add lettering in post-production in stated order; do not render text in art.
-13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, clean controlled linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained palette. One standalone still panel only. Same dining table/kitchen, later morning. Objective wide 35 mm interior view; show table and counter. Akira remains seated eating; Amaya is a few steps away near counter checking time; bowl/spoon visible; not across entire room. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, black pleated skirt, black tights and simple understated black shoes. Akira eats quietly with one hand near bowl; Amaya turns eyes/head toward clock while standing by counter. Akira calm; Amaya briefly distracted by time, mood softened. Bowl, spoon, plates, same grocery list and clock in background. Same morning daylight, slightly brighter/warmer than early sequence. Small eating motion and glance toward clock. Add lettering later; no rendered words, speech balloons, SFX glyphs, readable signs, logos or watermark.”
-14. **Negative prompt / prohibitions:** No new food abundance, exact clock reading, empty room, outfit drift or dramatic concern. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved effects.
-15. **Continuity handoff:** P25 shows envelope and folded note beside list; Akira notices them.
-16. **QC acceptance criteria:** Same table/food/list; Amaya checks wall clock without a visible exact time.
+1. **Panel ID / story beat / purpose:** CH003-P24. Amaya quietly leaves practical support beside the grocery list while Akira remains focused on breakfast.
+2. **Scroll function / format:** Wide domestic 16:10. A quiet visual beat before the money conversation.
+3. **Location / time:** Kurogane apartment kitchen/dining area, later morning.
+4. **POV / camera:** Objective wide interior view, seated eye level, 35 mm; stable kitchen-table axis.
+5. **Composition / blocking:** Akira sits at the near side of the dining table eating. Amaya stands a few steps away near the counter/table edge. The grocery list lies on the table; the adjacent chair and Akira's closed school bag are clearly visible.
+6. **Character identity / appearance / references:** Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md; messy layered deep-black hair, deep-black eyes, youthful refined face, tall lean-athletic build; canonical black zip-front hooded jacket with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md; long wavy silver-lavender hair, violet eyes, dark-violet star earrings; cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights, simple black shoes.
+7. **Pose / action:** Akira holds his spoon near the bowl and continues eating. Amaya's hand has just placed one plain envelope and one folded note beside the grocery list; her other arm remains relaxed. The school bag stays closed on the chair.
+8. **Expression / performance:** Akira is calm and absorbed in breakfast, unaware of the papers. Amaya's expression is composed and discreet, with no staged or sentimental gesture.
+9. **Environment / props:** One bowl and spoon, grocery list, one envelope, one folded note, one closed school bag on the adjacent chair, table and counter. Papers remain separate from the bag.
+10. **Lighting / palette:** Soft natural morning window light with warm interior fill; consistent with P19–23.
+11. **Motion / effects:** A single small hand movement completing the placement; no effects.
+12. **Dialogue / narration / SFX:** NONE. No lettering in generated art.
+13. **Self-contained image-generation prompt:** “Premium anime-film WEBTOON illustration, clean controlled linework, painterly detailed domestic background, natural anatomy and restrained warm palette. One standalone still panel in the Kurogane apartment kitchen/dining area, later morning. Objective wide interior view at seated eye level, 35 mm. Akira sits at the near side of the dining table eating from one simple bowl; Amaya stands a few steps away near the counter/table edge. Show the grocery list on the tabletop, one plain envelope and one folded note just placed beside it, and Akira's closed school bag clearly resting on the chair beside him. Akira is unaware of the papers and remains focused on breakfast. Akira: attach approved Akira sheet and canonical outfit reference; messy layered deep-black hair, deep-black eyes, youthful refined face; black zip-front hooded jacket with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers. Amaya: attach approved Amaya sheet and canonical outfit reference; long silver-lavender hair, violet eyes, dark-violet star earrings; cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. Amaya's hand has just released the envelope and note; her posture remains casual and discreet. Soft natural morning light, warm interior fill. Single frozen instant, no additional props, no readable writing, no dialogue, no balloons, no SFX lettering, no logos or watermark.”
+14. **Negative prompt / prohibitions:** No pendant or necklace visible, no extra envelope/note, no duplicate food, no school bag on the floor or in Akira's hands, no readable writing, no supernatural effects, no altered outfit or face, no malformed hands, no extra/missing fingers, no text, balloons, logos or watermark.
+15. **Continuity handoff:** P25 is the first moment Akira notices the envelope and folded note. The school bag remains on the chair until P35.
+16. **QC acceptance criteria:** Envelope and note are beside the grocery list; Akira has not noticed them; school bag is visibly on the chair; Amaya's outfit and identity match approved references.
 
 ### VISUAL LOCK — PANEL 25 — ENVELOPE NOTICED
 
