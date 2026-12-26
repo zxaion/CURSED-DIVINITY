@@ -82,3 +82,11 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 |---:|---|---|---|---|
 | 34 | Complete — creator approved | Monochrome artwork approved by creator (“ACC”) | Not started | Empty sidewalk after bus clears; approved final revision. |
 | 35 | Complete — creator approved | Monochrome artwork approved by creator (“ACC”) | Not started | Akira close-up; approved final revision. |
+
+
+## Chapter 001 — Panels 46–47 (paired full-color artwork)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 46 | Complete — full color approved by creator | Approved by creator (ACC) | Full color approved by creator (ACC) | Dinner-table medium two-shot; Amaya screen-right places utensil beside plate and leans forward slightly; Akira screen-left remains upright and attentive. |
+| 47 | Complete — full color approved by creator | Approved by creator (ACC) | Full color approved by creator (ACC) | Akira close-up; restrained shoulder shrug, subtle half-smirk, one brow slightly raised, gaze briefly averted. Same evening dinner setting. |
