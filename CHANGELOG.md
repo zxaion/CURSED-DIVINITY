@@ -1700,3 +1700,11 @@
 - Recorded script approval and production status in the episode release gate, CURRENT_STATE, NEXT_TASKS, and CONTINUITY_LOG.
 - Narrative structure and dialogue are locked for production. The previous 50-panel Phase 20 PASS remains superseded; a fresh audit of the approved 54-panel version is still required.
 - Lettering proofread, reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival remain separate pending gates. No artwork is claimed generated or approved by this approval.
+
+## 2026-12-26 — Chapter 003 owner-directed revision and canon clarification
+- Revised `09_EPISODES/chapter_003_breakfast_war.md` in four staged updates (P01–12, P13–24, P25–36, P37–50), preserving all 50 panels and their order.
+- Updated the narrative script, Section 4A, affected 16-field visual locks, self-contained image prompts, continuity handoffs, chapter intent, state notes, prop ledger, negative prompts and QC checklist.
+- Locked the Moonveil Pendant in its usual home drawer for Chapter 003; the anonymous observer scans Amaya herself from across the street. No scan result, capability or purpose is revealed.
+- Corrected P02 Akira outfit, P10 bread timing, P24 envelope/note placement, Akira's school-bag continuity P24–P44, P41 exact dialogue, P46 anonymous observer staging, P49 pendant-outline removal, and Amaya's black pleated skirt.
+- Updated the Chapter 003 section of the Saga I detailed outline and added the episode-specific canon clarification to CANON_RULES.md. Other chapter scripts, including Chapters 002 and 004, were not modified.
+- The old Chapter 003 PASS is explicitly SUPERSEDED. Script remains DRAFT; fresh audit, lettering, artwork generation/QC and publisher approval remain pending. No artwork is claimed generated or approved.
