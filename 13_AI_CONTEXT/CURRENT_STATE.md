@@ -1821,3 +1821,10 @@ Last updated: 2026-12-26
 - P41 dialogue is exactly “No. Not today.” P46 no longer requires silhouette/clothing matching with Chapter 002. P49 contains no pendant-outline instruction.
 - The Saga I Chapter 003 outline and CANON_RULES.md were synchronized. Chapters 002, 004, and other chapter scripts were not modified by this revision.
 - The prior Chapter 003 Phase 20 PASS is marked SUPERSEDED; re-audit is pending. Script status remains DRAFT. Artwork is not generated or approved.
+
+
+## 2026-12-27 — Japanese manga visual language / Webtoon paneling locked
+- Owner instruction: SEVEN SAGA is to be drawn with Japanese manga visual language throughout—expressive manga faces, varied emotional performance, visual comedy and manga graphic conventions where tonally appropriate. Webtoon applies only to vertical paneling/scroll pacing.
+- Updated `11_VISUAL_BIBLE/panel_visual_execution_standard.md`, `art_direction.md` and `primary_visual_validation.md` as governing references.
+- Chapters 028 and 029 now contain 50 panels each with 16-field panel-specific visual execution locks. Artwork remains not generated/not approved.
+- Visual-lock progress: Chapters 001–029 = 1,455 narrative panels; prior verified count for Chapters 001–027 was 1,355, plus 100 panels in Chapters 028–029.
