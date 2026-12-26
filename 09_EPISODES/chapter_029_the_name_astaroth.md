@@ -424,9 +424,9 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 ### PANEL 45
 - **Camera:** Insert terminal.
 - **Visual:** The record is closed. A small receipt confirms only that Akira viewed the approved extract; no copy is issued.
-- **Dialogue / narration:** SFX: Click.
-- **SFX:** Secure terminal closing record, no printable document.
-- **Image prompt:** undefined Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no random text, watermark or lettering.
+- **Dialogue / narration:** —
+- **SFX:** Click.
+- **Image prompt:** Close insert of the secure terminal closing the approved record session; a small confirmation indicator only, no printable receipt or readable extra text. Japanese manga illustration style, no text or watermark.
 - **Visual execution:** Maintain registry geography, character identity, Akira's current outfit and injury-aware posture, and Soren's established appearance. Keep all sensitive display content redacted except the exact words explicitly specified for this panel. Leave clean lettering space.
 
 ### PANEL 46
