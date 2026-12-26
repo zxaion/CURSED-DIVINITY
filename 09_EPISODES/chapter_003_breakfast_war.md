@@ -384,7 +384,7 @@ Use the approved premium anime-stylized WEBTOON visual direction: expressive cha
 
 ### PANEL 46
 - **Shot / camera:** Long lens view from across the road.
-- **Visual action:** An unidentified watcher stands partially concealed near a building edge. The face remains outside the frame; no distinctive appearance is established.
+- **Visual action:** The same unidentified observer established at the end of Chapter 002 stands partially concealed near a building edge. The face remains outside the frame; no distinctive appearance is established.
 - **Text:** None.
 - **SFX:** Traffic passing.
 - **Image prompt:** Premium anime-stylized WEBTOON long-lens view across an ordinary street, Amaya walking in the middle distance, an unidentified observer partly concealed near a building edge in the foreground, face fully obscured, no insignia, no text.
@@ -1705,7 +1705,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 
 ### VISUAL LOCK — PANEL 46 — ANONYMOUS OBSERVER
 
-1. **Panel ID / story beat / purpose:** CH003-P46. Establish that an unidentified observer is watching Amaya from across the road without revealing any identifying appearance.
+1. **Panel ID / story beat / purpose:** CH003-P46. Establish that the observer from Chapter 002 is watching Amaya from across the road while remaining entirely anonymous.
 2. **Scroll function / format:** Long-lens exterior 2:3; restrained surveillance reveal.
 3. **Location / time:** Ordinary neighborhood street across from the apartment building, later morning.
 4. **POV / camera:** Objective compressed static long-lens view from across the road; no identifiable watcher POV.
