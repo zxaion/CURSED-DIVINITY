@@ -11,7 +11,7 @@
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Neighborhood street / pedestrian crossing / Kurogane apartment  
 **Characters:** Akira Kurogane, unidentified pedestrian, cyclist, bystanders  
-**Relative chronology:** After Chapter 004; exact calendar date and elapsed interval remain OPEN.
+**Relative chronology:** After Chapter 004; the commute and return journey take place in the late afternoon. Exact calendar date and elapsed interval remain OPEN.
 
 ---
 
@@ -309,7 +309,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - **Visual:** Akira walks home more slowly than before, his attention returning to his fingertips.
 - **Dialogue:** Akira (thought): “I saw it. I know I saw it.”
 - **SFX:** Footsteps.
-- **Image prompt:** Vertical tracking shot of Akira walking alone along a city sidewalk, glancing at his fingertips, thoughtful and unsettled, daylight, no text.
+- **Image prompt:** Vertical tracking shot of Akira walking alone along a city sidewalk, glancing at his fingertips, thoughtful and unsettled, late-afternoon light, no text.
 
 ### PANEL 36
 - **Camera:** Close-up on his hand.
@@ -323,7 +323,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - **Visual:** The Kurogane apartment building comes into view. Akira approaches.
 - **Dialogue:** None.
 - **SFX:** Neighborhood ambience.
-- **Image prompt:** Japanese manga illustration with vertical Webtoon paneling exterior shot of the same modest apartment building from earlier chapters, Akira approaching in the foreground, ordinary daylight, no text.
+- **Image prompt:** Japanese manga illustration with vertical Webtoon paneling exterior shot of the same modest apartment building from earlier chapters, Akira approaching in the foreground, late-afternoon natural light, no text.
 
 ### PANEL 38
 - **Camera:** Interior medium shot.
@@ -463,7 +463,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - [ ] Residue remains on the RIGHT hand only, with the exact finger-by-finger progression recorded above.
 - [ ] Every visual lock and image prompt includes only the location and props visible in that panel.
 - [ ] No street/crossing props appear in apartment interiors; no apartment props appear in street panels.
-- [ ] The return journey and street incident take place in the late afternoon; no “morning” wording remains.
+- [ ] The return journey and street incident take place in the late afternoon; no early-day wording remains.
 - [ ] The distortion remains subtle and deniable; no creature or attacker is shown.
 - [ ] The first impact is non-graphic; the second impact damages empty pavement.
 - [ ] The phone recording does not reveal the cause.
@@ -484,7 +484,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - **Publisher approval:** Pending.
 - **Next chapter:** Chapter 006 — The Invisible World.
 
-## 8. Detailed visual execution pass — panel-by-panel locks
+## 9. Detailed visual execution pass — panel-by-panel locks
 
 This pass clarifies staging, camera, expression, environmental continuity, and image-generation constraints. It does not add plot beats, dialogue, or an explanation for the phenomenon. Preserve the original script text in Panels 01–50.
 
@@ -750,7 +750,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 - Notebook writing remains illegible. Phone screen is dark and contains no message or reflection anomaly. No road, crossing, or bathroom props appear in this kitchen-table panel.
 - No residue remains visible. End on Akira's question; add no extra caption, symbol, or supernatural reveal.
 
-## 9. Global generation and continuity controls
+## 10. Global generation and continuity controls
 
 ### Character and civilian locks
 - Akira must match the approved identity reference: layered black hair, deep-black eyes, established face shape and proportions, and the casual outfit used for this commute. Do not alter his design between street and apartment scenes.
@@ -1008,7 +1008,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 ### VISUAL LOCK — PANEL 11 — ONE FOOT STOPS ABRUPTLY AS IF MEETING RESISTANCE THAT IS NOT V
 
-1. **Panel ID / story beat / purpose:** CH005-P11. One foot stops abruptly as if meeting resistance that is not visible.
+1. **Panel ID / story beat / purpose:** CH005-P11. The shoe/foot is explicitly the same paper-bag commuter established in Panels 06 and 10.
+
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Neighborhood pedestrian crossing, late afternoon; tight ground-level insert on the same commuter's foot. No other location is visible.
 
@@ -1016,7 +1017,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** One foot of the same commuter identified in Panels 06 and 10 by the plain paper bag stops abruptly as if meeting resistance that is not visible. Frame only the local subjects and setting listed for this panel. Keep the crossing axis and movement toward the near curb consistent. Do not import props or architecture from another panel.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** One foot stops abruptly as if meeting resistance that is not visible. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** One foot belonging to the same commuter who carries the plain paper bag in Panels 06 and 10 stops abruptly on the painted crossing lines; no physical barrier is visible.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** One shoe and lower leg belonging to the same ordinary commuter who was carrying the plain paper bag in Panels 06 and 10; painted crosswalk lines only. The bag and Akira are outside this tight crop.
 
@@ -1029,7 +1031,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P12 follows the same paper-bag commuter as the foot shown here; keep the commuter's identity and crossing direction consistent.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Distortion is subtle; commuter remains unharmed and the second impact hits empty pavement only.
+16. **QC acceptance criteria:** QC: the foot is clearly the same paper-bag commuter by sequence continuity; no object or barrier is depicted.
+
 
 ### VISUAL LOCK — PANEL 12 — THE COMMUTER IS KNOCKED SIDEWAYS AND DROPS THE PAPER BAG. NEAR
 
@@ -1058,7 +1061,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 ### VISUAL LOCK — PANEL 13 — HIS EXPRESSION CHANGES INSTANTLY. HE MOVES BEFORE THINKING
 
-1. **Panel ID / story beat / purpose:** CH005-P13. His expression changes instantly. He moves before thinking.
+1. **Panel ID / story beat / purpose:** CH005-P13. Akira's own expression changes from confusion to immediate concern as he moves to help.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Neighborhood pedestrian crossing, late afternoon; close-up on Akira. No other location is visible.
 
@@ -1066,8 +1070,10 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira's expression changes instantly from confusion to immediate concern. He moves before thinking. Frame only the local subjects and setting listed for this panel. Keep the crossing axis and movement toward the near curb consistent. Do not import props or architecture from another panel.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** His expression changes instantly. He moves before thinking. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
-8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
+7. **Pose / action:** Akira's face is the subject; his expression changes from confusion to immediate concern, with brows tightening and gaze fixing toward the fallen commuter.
+
+8. **Expression / performance:** Akira: brows tighten, eyes focus toward the fallen commuter, and the mouth parts slightly in an immediate concerned reaction; this expression change belongs to Akira, not the pedestrian.
+
 9. **Environment / props / continuity anchors:** Akira's face only, with a softly blurred street-crossing background. No paper bag, phone, crack, apartment, or residue in this close-up.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
@@ -1079,7 +1085,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Distortion is subtle; commuter remains unharmed and the second impact hits empty pavement only.
+16. **QC acceptance criteria:** QC: the face and changing expression belong unmistakably to Akira; no supernatural eye effect or power activation.
+
 
 ### VISUAL LOCK — PANEL 14 — AKIRA CUTS THROUGH THE GAP BETWEEN TWO STARTLED PEDESTRIANS
 
@@ -1483,7 +1490,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 ### VISUAL LOCK — PANEL 30 — A TRAFFIC OFFICER OR BUILDING ATTENDANT APPROACHES THE AREA AN
 
-1. **Panel ID / story beat / purpose:** CH005-P30. A traffic officer or building attendant approaches the area and asks people to clear the crossing. Do not make this person a recurring character.
+1. **Panel ID / story beat / purpose:** CH005-P30. The generic attendant retrieves the commuter's dropped paper bag and returns it while asking people to clear the crossing.
+
 2. **Scroll function / format:** tall vertical WEBTOON panel, approximate 2:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Neighborhood crossing near the curb, late afternoon; wide slightly elevated view. No other location is visible.
 
@@ -1491,7 +1499,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** A generic traffic attendant approaches, picks up the commuter's dropped paper bag from the ground, and returns it to the commuter while asking people to clear the crossing. Do not make this person a recurring character. Frame only the local subjects and setting listed for this panel. Preserve the curb-side crack position and street axis where visible. Do not import props or architecture from another panel.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels. Incidental commuter — non-recurring adult passerby, no character sheet. Ordinary contemporary clothing in neutral everyday colors, carries one plain paper bag. Do not assign a distinctive face, name, faction, injury or recurring identity. Incidental bystanders/cyclist/attendant — non-recurring civilians only, no character sheets. Distinct ordinary contemporary clothing and varied silhouettes; avoid duplicated faces or crowd clones. The attendant is a generic public-safety worker, not a recurring character.
-7. **Pose / action:** A traffic officer or building attendant approaches the area and asks people to clear the crossing. Do not make this person a recurring character. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** The attendant picks up the same plain paper bag from the ground and hands it back to the conscious commuter while speaking the existing line. Capture the handoff as one clear instant.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** One generic attendant, the same conscious commuter, the single dropped plain paper bag being picked up and returned, and bystanders being directed away from the crossing. Keep the action and bag clearly visible; no extra public-safety equipment.
 
@@ -1504,11 +1513,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** The attendant has returned the same paper bag to the commuter; P31 shifts to Akira inspecting the crack from the sidewalk edge without entering the roadway.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence.
+16. **QC acceptance criteria:** QC: the bag is the same dropped bag, the attendant is returning it to the commuter, and the existing dialogue is unchanged.
+
 
 ### VISUAL LOCK — PANEL 31 — AKIRA CROUCHES NEAR THE CRACK, KEEPING CLEAR OF TRAFFIC. HE TO
 
-1. **Panel ID / story beat / purpose:** CH005-P31. Akira crouches near the crack, keeping clear of traffic. He touches the edge of the damaged surface with two fingertips.
+1. **Panel ID / story beat / purpose:** CH005-P31. Akira inspects the crack from the sidewalk edge; the crack lies immediately beside the curb.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Sidewalk edge at the curb beside the neighborhood crossing, late afternoon; close-up at pavement level. No other location is visible.
 
@@ -1516,7 +1527,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** The short crack lies immediately beside the curb. Akira stays at the sidewalk edge, crouches without stepping into the roadway, and reaches down with his RIGHT hand to touch the curb-side edge of the damaged asphalt using the tips of his right index and middle fingers. Frame only the local subjects and setting listed for this panel. Preserve the curb-side crack position and street axis where visible. Do not import props or architecture from another panel.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira crouches near the crack, keeping clear of traffic. He touches the edge of the damaged surface with two fingertips. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira stays on the sidewalk, crouched at the curb edge, and reaches down with his RIGHT hand. Only the tips of his right index and middle fingers touch the damaged asphalt immediately beside the curb.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Curb edge, sidewalk surface, the short crack in asphalt immediately beside the curb, and Akira's RIGHT hand. Akira remains on the sidewalk; only the tips of his right index and middle fingers touch the crack edge. No roadway-lane positioning, phone, paper bag, or home props.
 
@@ -1529,11 +1541,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P32 isolates the same RIGHT index and middle fingertips that touched the curb-side crack; the trace is tiny and matte.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: Akira's feet/body remain on the sidewalk; crack is adjacent to curb; right index and middle fingertips make contact; no roadway entry.
+
 
 ### VISUAL LOCK — PANEL 32 — A TINY MATTE CHARCOAL-DARK TRACE CLINGS TO HIS SKIN. IT IS EAS
 
-1. **Panel ID / story beat / purpose:** CH005-P32. A tiny matte charcoal-dark trace clings to his skin. It is easy to mistake for ordinary dust.
+1. **Panel ID / story beat / purpose:** CH005-P32. A tiny matte trace appears on the tips of Akira's RIGHT index and middle fingers.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Extreme macro of Akira's RIGHT hand, late afternoon at the crossing; background fully defocused. No other location is visible.
 
@@ -1541,7 +1555,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** A tiny matte charcoal-dark trace clings to the tips of Akira's RIGHT index and middle fingers, the same two fingertips that touched the damaged surface. It is easy to mistake for ordinary dust. Frame only the local subjects and setting listed for this panel. Preserve the curb-side crack position and street axis where visible. Do not import props or architecture from another panel.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** A tiny matte charcoal-dark trace clings to his skin. It is easy to mistake for ordinary dust. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Extreme close-up of the tips of Akira's RIGHT index and middle fingers; the same two fingertips that touched the crack now carry one tiny matte charcoal-dark trace.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Only the tips of Akira's right index and middle fingers and one tiny matte charcoal-dark residue trace on those exact fingertips. No left hand, road, curb, bag, or other props in frame.
 
@@ -1554,11 +1569,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P33 shows the same tiny trace on the tips of the RIGHT index and middle fingers; do not change hands or fingers.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: residue is on the RIGHT index and middle fingertips only; tiny, matte, non-glowing, no symbol; skin intact.
+
 
 ### VISUAL LOCK — PANEL 33 — AKIRA RUBS HIS FINGERTIPS TOGETHER ONCE. THE TRACE DOES NOT SM
 
-1. **Panel ID / story beat / purpose:** CH005-P33. Akira rubs his fingertips together once. The trace does not smear like ordinary dust.
+1. **Panel ID / story beat / purpose:** CH005-P33. Akira tests the residue by rubbing the tips of his RIGHT index and middle fingers together once.
+
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Tight close-up of Akira's RIGHT hand at the crossing, late afternoon; background defocused. No other location is visible.
 
@@ -1566,7 +1583,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira rubs the tips of his RIGHT index and middle fingers together once. The trace does not smear like ordinary dust. Frame only the local subjects and setting listed for this panel. Preserve the curb-side crack position and street axis where visible. Do not import props or architecture from another panel.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira rubs his fingertips together once. The trace does not smear like ordinary dust. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira rubs the tips of his RIGHT index and middle fingers together once; the tiny trace does not smear like ordinary dust.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's right index and middle fingers rubbing together once, with the same tiny matte charcoal-dark trace on their tips. No other hand, paper bag, phone, road furniture, or indoor props.
 
@@ -1579,7 +1597,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P34 returns to the crossing; residue remains on the same right-hand fingertips and Akira stays at the curb.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: correct right-hand anatomy and exact two fingertips; residue does not spread, multiply, glow, or move in this panel.
+
 
 ### VISUAL LOCK — PANEL 34 — THE CROSSING RETURNS TO NORMAL. PEOPLE MOVE ON. AKIRA REMAINS 
 
@@ -1608,7 +1627,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 ### VISUAL LOCK — PANEL 35 — AKIRA WALKS HOME MORE SLOWLY THAN BEFORE, HIS ATTENTION RETURN
 
-1. **Panel ID / story beat / purpose:** CH005-P35. Akira walks home more slowly than before, his attention returning to his fingertips.
+1. **Panel ID / story beat / purpose:** CH005-P35. Akira walks home along a neighborhood sidewalk in the late afternoon, looking toward his RIGHT fingertips.
+
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Neighborhood sidewalk on Akira's route home, late afternoon; exterior tracking view. No other location is visible.
 
@@ -1616,7 +1636,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira walks home more slowly than before, his attention returning to his fingertips. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira walks home more slowly than before, his attention returning to his fingertips. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira walks slowly along the sidewalk toward home; his attention drops toward his RIGHT hand. His shoulder bag remains on the same shoulder.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira walking alone with his shoulder bag on the same shoulder; sidewalk and ordinary neighborhood frontage only. No crossing crack, crossing signal, commuter, apartment interior, or home furniture.
 
@@ -1629,11 +1650,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P36 isolates the same RIGHT hand; keep the residue on the tips of the right index and middle fingers. The route remains an ordinary late-afternoon sidewalk.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: late-afternoon sidewalk only; no crossing or apartment interior; right-hand residue remains on the tips of index and middle fingers.
+
 
 ### VISUAL LOCK — PANEL 36 — THE RESIDUE IS STILL THERE, BARELY VISIBLE AGAINST HIS SKIN
 
-1. **Panel ID / story beat / purpose:** CH005-P36. The residue is still there, barely visible against his skin.
+1. **Panel ID / story beat / purpose:** CH005-P36. The same residue remains on the tips of Akira's RIGHT index and middle fingers.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Neighborhood sidewalk on the route home, late afternoon; close-up on Akira's RIGHT hand. No other location is visible.
 
@@ -1641,7 +1664,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** The same tiny residue remains on the tips of Akira's RIGHT index and middle fingers, barely visible against his skin. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** The residue is still there, barely visible against his skin. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Close-up of Akira's RIGHT hand; the same tiny trace remains on the tips of the right index and middle fingers.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand only, with the tiny charcoal-dark trace still on the tips of his right index and middle fingers. Background is a softly blurred sidewalk; no apartment or crossing props.
 
@@ -1654,11 +1678,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: residue remains on the same two RIGHT fingertips only; no change in size/location beyond slight fading; intact skin.
+
 
 ### VISUAL LOCK — PANEL 37 — THE KUROGANE APARTMENT BUILDING COMES INTO VIEW. AKIRA APPROAC
 
-1. **Panel ID / story beat / purpose:** CH005-P37. The Kurogane apartment building comes into view. Akira approaches.
+1. **Panel ID / story beat / purpose:** CH005-P37. The established Kurogane apartment building exterior comes into view as Akira approaches in the late afternoon.
+
 2. **Scroll function / format:** tall vertical WEBTOON panel, approximate 2:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Exterior of the established Kurogane apartment building, late afternoon. No other location is visible.
 
@@ -1666,7 +1692,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** The Kurogane apartment building comes into view. Akira approaches. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** The Kurogane apartment building comes into view. Akira approaches. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira approaches the established apartment building from its immediate exterior approach path; bag strap and outfit remain unchanged.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** The apartment building facade, its ordinary entrance and immediate approach path, Akira approaching with his shoulder bag. No interior furniture, sink, notebook, phone, or pedestrian-crossing details.
 
@@ -1679,11 +1706,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P38 cuts from the exterior building entrance to the apartment entry interior; do not carry street or crossing scenery into the interior.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: exterior building and immediate entrance only; no apartment interior, sink, notebook, or crossing scene.
+
 
 ### VISUAL LOCK — PANEL 38 — AKIRA ENTERS THE APARTMENT AND PLACES HIS BAG DOWN. THE ROOM I
 
-1. **Panel ID / story beat / purpose:** CH005-P38. Akira enters the apartment and places his bag down. The room is quiet.
+1. **Panel ID / story beat / purpose:** CH005-P38. Akira enters the Kurogane apartment entry interior and sets down his shoulder bag.
+
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment entry interior, late afternoon. No other location is visible.
 
@@ -1691,7 +1720,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira enters the apartment and places his bag down. The room is quiet. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira enters the apartment and places his bag down. The room is quiet. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira passes through the ordinary apartment door and places his shoulder bag on the entry floor; capture the quiet interior instant.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Apartment entry door, the immediate interior floor/entry area, and Akira setting down his shoulder bag. No exterior street, crossing, pedestrian signal, notebook, or sink.
 
@@ -1704,11 +1734,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P39 moves to the bathroom sink; keep all exterior street and crossing props out of the apartment interior.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: apartment interior only; no road, crossing, traffic, or exterior sidewalk props.
+
 
 ### VISUAL LOCK — PANEL 39 — AKIRA WASHES HIS HANDS CAREFULLY. THE RESIDUE REMAINS VISIBLE 
 
-1. **Panel ID / story beat / purpose:** CH005-P39. Akira washes his hands carefully. The residue remains visible for a moment, then seems to thin.
+1. **Panel ID / story beat / purpose:** CH005-P39. Akira washes his RIGHT hand; the trace on the right index and middle fingertips remains briefly visible.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment bathroom sink, late afternoon. No other location is visible.
 
@@ -1716,7 +1748,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira washes his hands carefully. The residue on the tips of his RIGHT index and middle fingers remains visible for a moment, then seems to thin. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira washes his hands carefully. The residue remains visible for a moment, then seems to thin. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira washes his RIGHT hand under ordinary running water; the tiny trace remains on the tips of the right index and middle fingers, then begins to thin.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** One ordinary sink, running water, Akira's hands with focus on his RIGHT index and middle fingertips, and only the small dark trace on those two right-hand fingertips. No road, curb, paper bag, notebook, or phone.
 
@@ -1729,11 +1762,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: bathroom sink only; residue remains on the same two RIGHT fingertips; ordinary water; intact skin.
+
 
 ### VISUAL LOCK — PANEL 40 — HE TURNS OFF THE TAP AND STUDIES THE DAMP SKIN. THE TRACE IS N
 
-1. **Panel ID / story beat / purpose:** CH005-P40. He turns off the tap and studies the damp skin. The trace is now smaller, not fully gone.
+1. **Panel ID / story beat / purpose:** CH005-P40. The trace on the tips of Akira's RIGHT index and middle fingers is smaller but not gone.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment bathroom sink, late afternoon; extreme close-up. No other location is visible.
 
@@ -1741,7 +1776,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** He turns off the tap and studies the damp skin of his RIGHT hand. The trace on the tips of his right index and middle fingers is now smaller, not fully gone. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** He turns off the tap and studies the damp skin. The trace is now smaller, not fully gone. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** The damp RIGHT hand is shown after the tap is turned off; the tiny trace remains on the tips of the right index and middle fingers, now smaller.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Damp skin on Akira's RIGHT hand, especially the tips of the right index and middle fingers where the same tiny trace is now smaller. Sink/water may be softly present at the edge only. No street or other room props.
 
@@ -1754,11 +1790,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: correct RIGHT hand and same two fingertips; trace is smaller but still visible; no injury or glow.
+
 
 ### VISUAL LOCK — PANEL 41 — AKIRA DRIES HIS HANDS AND CHECKS HIS REFLECTION, UNSETTLED BY 
 
-1. **Panel ID / story beat / purpose:** CH005-P41. Akira dries his hands and checks his reflection, unsettled by how normal he looks.
+1. **Panel ID / story beat / purpose:** CH005-P41. Akira dries his hands and checks his reflection in the bathroom mirror; his face looks normal.
+
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment bathroom doorway and mirror, late afternoon. No other location is visible.
 
@@ -1766,7 +1804,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira dries his hands and checks his reflection, unsettled by how normal he looks. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira dries his hands and checks his reflection, unsettled by how normal he looks. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira dries his hands with the towel and looks at his own reflection from the bathroom doorway. If the right hand is visible, residue remains confined to the same two fingertips.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira, the bathroom mirror, and one towel as he dries his hands and checks his reflection. The trace remains only on the RIGHT index and middle fingertips if visible; no road, crossing, or kitchen table.
 
@@ -1779,11 +1818,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: bathroom mirror/towel only; reflection is Akira's ordinary face; no second face, street, or kitchen props.
+
 
 ### VISUAL LOCK — PANEL 42 — THE RESIDUE IS NEARLY INVISIBLE. AKIRA TURNS HIS HAND TO CATCH
 
-1. **Panel ID / story beat / purpose:** CH005-P42. The residue is nearly invisible. Akira turns his hand to catch the light.
+1. **Panel ID / story beat / purpose:** CH005-P42. The residue is almost invisible on the tips of Akira's RIGHT index and middle fingers.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment bathroom, late afternoon; close-up against a neutral indoor background. No other location is visible.
 
@@ -1791,7 +1832,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** The residue on the tips of Akira's RIGHT index and middle fingers is nearly invisible. Akira turns his right hand to catch the light. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** The residue is nearly invisible. Akira turns his hand to catch the light. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira turns his RIGHT hand slightly under soft indoor light; the tiny residue on the right index and middle fingertips is almost impossible to see.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand turned toward the light; the nearly invisible trace remains on the tips of the right index and middle fingers. No sink clutter, notebook, phone, road, or curb.
 
@@ -1804,11 +1846,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: residue remains on the same two RIGHT fingertips, nearly invisible; no movement, glow, or artificial highlighting.
+
 
 ### VISUAL LOCK — PANEL 43 — AKIRA SITS DOWN AND OPENS HIS NOTEBOOK. HE WRITES: “CROSSING /
 
-1. **Panel ID / story beat / purpose:** CH005-P43. Akira sits down and opens his notebook. He writes: “crossing / distortion / impact / residue.” Handwriting should be illegible in the art.
+1. **Panel ID / story beat / purpose:** CH005-P43. Akira records four observations in an ordinary notebook at the apartment kitchen table.
+
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon. No other location is visible.
 
@@ -1816,7 +1860,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira sits down and opens his notebook. He writes: “crossing / distortion / impact / residue.” Handwriting should be illegible in the art. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira sits down and opens his notebook. He writes: “crossing / distortion / impact / residue.” Handwriting should be illegible in the art. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira sits at the kitchen table and writes the four observations in his notebook. Any visible right hand retains the nearly invisible trace on the right index and middle fingertips; handwriting remains illegible.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira seated at the kitchen table, one ordinary notebook and one pencil; the page contains only illegible observational marks. If his right hand is visible, the nearly invisible residue remains confined to the tips of the right index and middle fingers. No bathroom sink, road, crossing, or paper bag.
 
@@ -1829,11 +1874,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: kitchen table, notebook and pencil only; no street or bathroom props; all handwriting unreadable; right-hand residue does not change location.
+
 
 ### VISUAL LOCK — PANEL 44 — THE RESIDUE IS NO LONGER VISIBLE. AKIRA NOTICES AND TURNS HIS 
 
-1. **Panel ID / story beat / purpose:** CH005-P44. The residue is no longer visible. Akira notices and turns his palm over.
+1. **Panel ID / story beat / purpose:** CH005-P44. The residue is no longer visible on Akira's RIGHT hand; he turns his right palm beside the notebook.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon; close-up. No other location is visible.
 
@@ -1841,7 +1888,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** The residue is no longer visible on Akira's RIGHT hand. He notices and turns his right palm over. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** The residue is no longer visible. Akira notices and turns his palm over. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira turns his RIGHT palm upward beside the open notebook; no residue is visible anywhere on the hand.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand beside the open notebook, right palm turning upward; no visible residue. Notebook marks remain illegible. No bathroom, road, curb, or paper bag.
 
@@ -1854,11 +1902,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P45 reintroduces one tiny matte fleck at the base of the RIGHT index finger; no cause or meaning is established.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: no residue visible; right hand is clearly identified; notebook writing remains illegible; no flash or effect.
+
 
 ### VISUAL LOCK — PANEL 45 — A FAINT DARK FLECK REAPPEARS NEAR THE BASE OF ONE FINGER. IT I
 
-1. **Panel ID / story beat / purpose:** CH005-P45. A faint dark fleck reappears near the base of one finger. It is no larger than a grain of dust.
+1. **Panel ID / story beat / purpose:** CH005-P45. A tiny matte fleck reappears at the base of Akira's RIGHT index finger.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon; tall close-up on the tabletop. No other location is visible.
 
@@ -1866,7 +1916,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** A faint dark fleck reappears at the base of Akira's RIGHT index finger, no larger than a grain of dust. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** A faint dark fleck reappears near the base of one finger. It is no larger than a grain of dust. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira's RIGHT hand rests on the tabletop; one tiny matte fleck reappears at the base of the right index finger.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand resting on the tabletop; one tiny matte charcoal-dark fleck reappearing at the base of the right index finger. No notebook text, road, sink, or other objects unless visible at the frame edge.
 
@@ -1879,11 +1930,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P46 follows the same fleck along the side of the RIGHT index finger toward its knuckle; right hand remains still.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: fleck is at the base of the RIGHT index finger only; dust-grain scale, matte, no wound or glow.
+
 
 ### VISUAL LOCK — PANEL 46 — THE FLECK SLIDES UPWARD ALONG THE SIDE OF HIS FINGER, MOVING A
 
-1. **Panel ID / story beat / purpose:** CH005-P46. The fleck slides upward along the side of his finger, moving against gravity. Akira's hand stays still.
+1. **Panel ID / story beat / purpose:** CH005-P46. The fleck moves upward along the side of Akira's RIGHT index finger toward its knuckle.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon; extreme macro on the RIGHT index finger. No other location is visible.
 
@@ -1891,7 +1944,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** The fleck slides upward along the side of Akira's RIGHT index finger toward its knuckle, moving against gravity. His right hand stays still. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** The fleck slides upward along the side of his finger, moving against gravity. Akira's hand stays still. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** The fleck travels a short distance upward along the side of the still RIGHT index finger toward its knuckle; Akira's hand remains still.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Only the side of Akira's RIGHT index finger, its knuckle direction, intact skin, and the tiny matte charcoal fleck moving upward against gravity. No other hand, room geography, or unrelated prop.
 
@@ -1904,11 +1958,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P47 widens to include Akira's face and the same raised RIGHT hand; fleck remains tiny.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: movement follows the RIGHT index finger toward its knuckle; one fleck only, no trail, tendril, creature, or skin injury.
+
 
 ### VISUAL LOCK — PANEL 47 — AKIRA FREEZES, EYES FIXED ON THE MOVING TRACE
 
-1. **Panel ID / story beat / purpose:** CH005-P47. Akira freezes, eyes fixed on the moving trace.
+1. **Panel ID / story beat / purpose:** CH005-P47. Akira freezes while staring at the tiny fleck on his raised RIGHT hand.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon; close-up including Akira's face and raised RIGHT hand. No other location is visible.
 
@@ -1916,8 +1972,10 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira freezes, eyes fixed on the moving trace on his raised RIGHT hand. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira freezes, eyes fixed on the moving trace. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
-8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
+7. **Pose / action:** Akira's face and raised RIGHT hand share the focal plane; his gaze fixes on the fleck moving along the right index finger.
+
+8. **Expression / performance:** Akira: eyes widen slightly, brows lift and draw inward, jaw still; startled stillness rather than panic. His gaze is fixed on his RIGHT index finger.
+
 9. **Environment / props / continuity anchors:** Akira's face and his raised RIGHT hand; his gaze fixed on the tiny fleck moving along the right index finger. Background limited to a soft indoor blur.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
@@ -1929,11 +1987,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P48 isolates the RIGHT index-finger knuckle where the fleck disappears beneath intact skin.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: Akira's face and RIGHT hand are both legible; expression is restrained shock; no power effect or eye glow.
+
 
 ### VISUAL LOCK — PANEL 48 — THE FLECK REACHES THE SKIN NEAR HIS KNUCKLE AND DISAPPEARS BEN
 
-1. **Panel ID / story beat / purpose:** CH005-P48. The fleck reaches the skin near his knuckle and disappears beneath the surface without a wound or visible mark.
+1. **Panel ID / story beat / purpose:** CH005-P48. The fleck disappears beneath intact skin near the knuckle of Akira's RIGHT index finger.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon; extreme macro on the RIGHT index-finger knuckle. No other location is visible.
 
@@ -1941,7 +2001,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** The fleck reaches the skin near the knuckle of Akira's RIGHT index finger and disappears beneath the surface without a wound or visible mark. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** The fleck reaches the skin near his knuckle and disappears beneath the surface without a wound or visible mark. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** The tiny fleck reaches the skin near the knuckle of Akira's RIGHT index finger and vanishes beneath intact skin without a visible wound or mark.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** The intact skin near the knuckle of Akira's RIGHT index finger and the tiny matte fleck disappearing beneath it. No blood, wound, swelling, other hand, or unrelated props.
 
@@ -1954,11 +2015,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P49 shows Akira checking the normal-looking RIGHT hand; no visible mark remains.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: correct RIGHT index-finger knuckle; intact skin; no puncture, blood, swelling, wound, or glow.
+
 
 ### VISUAL LOCK — PANEL 49 — AKIRA PULLS HIS HAND BACK AND CHECKS IT FROM EVERY ANGLE. HIS 
 
-1. **Panel ID / story beat / purpose:** CH005-P49. Akira pulls his hand back and checks it from every angle. His skin looks normal.
+1. **Panel ID / story beat / purpose:** CH005-P49. Akira inspects his normal-looking RIGHT hand from different angles; no residue remains visible.
+
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon; medium static view. No other location is visible.
 
@@ -1966,7 +2029,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira pulls his RIGHT hand back and checks it from every angle. The skin on his right hand looks normal. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira pulls his hand back and checks it from every angle. His skin looks normal. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira pulls his RIGHT hand back and checks the palm and fingers from different angles; the skin looks normal and no residue remains visible.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira inspecting his normal-looking RIGHT hand, the open notebook on the table, and only the immediate kitchen-table setting. No visible residue, bathroom sink, road, or crossing.
 
@@ -1979,11 +2043,13 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P50 ends on the RIGHT hand beside the notebook and dark phone; no residue remains visible.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: right hand only; normal skin; no scar, mark, vein glow, or residue trail; notebook remains in its established position.
+
 
 ### VISUAL LOCK — PANEL 50 — AKIRA'S HAND RESTS BESIDE THE NOTEBOOK. THE PAGE CONTAINS ONLY
 
-1. **Panel ID / story beat / purpose:** CH005-P50. Akira's hand rests beside the notebook. The page contains only illegible notes. His face is reflected faintly in the dark phone screen nearby.
+1. **Panel ID / story beat / purpose:** CH005-P50. Akira's RIGHT hand rests beside the notebook; his face is faintly reflected in the dark phone screen.
+
 2. **Scroll function / format:** short vertical WEBTOON panel, approximate 4:5; one captured instant, with negative space reserved for mobile lettering.
 3. **Location / time / weather:** Kurogane apartment kitchen table, late afternoon; tall final close-up. No other location is visible.
 
@@ -1991,7 +2057,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 5. **Composition / blocking:** Akira's RIGHT hand rests beside the notebook. The page contains only illegible notes. His face is reflected faintly in the dark phone screen nearby. Frame only the local subjects and setting listed for this panel. Do not show the crossing in apartment panels or the apartment in street panels. Keep the right hand and residue position exact where visible.
 
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
-7. **Pose / action:** Akira's hand rests beside the notebook. The page contains only illegible notes. His face is reflected faintly in the dark phone screen nearby. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
+7. **Pose / action:** Akira's RIGHT hand rests beside the open notebook; the dark phone screen nearby faintly reflects part of his face. No residue is visible.
+
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand beside the open notebook with illegible notes; one dark smartphone screen nearby faintly reflecting part of Akira's face. No visible residue, road, crossing, or bathroom props.
 
@@ -2004,7 +2071,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
-16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Residue is matte, tiny, non-graphic and non-glowing; no ability/classification is revealed.
+16. **QC acceptance criteria:** QC: kitchen table only; right hand, illegible notebook and dark phone screen; faint face reflection; no residue or supernatural reveal.
+
 
 
 **Visual specification status:** 50/50 panels have 16-field execution locks. Artwork generation, asset attachment verification, lettering proofread, adjacent-panel artwork review, color pass, visual QC and publisher approval remain separate production gates.
