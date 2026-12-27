@@ -1630,3 +1630,14 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 **Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
 **Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
+
+
+---
+
+## PHASE 21 — CROSS-CHAPTER STORY AUDIT (2026-12-27)
+
+**Audit verdict:** PASS WITH TRANSITION REPAIR.  
+**Structural verification:** 50 sequential narrative panels (01–50); 50 matching 16-field visual locks.  
+**Finding:** Added a two-panel ordinary movement bridge: Akira leaves the emptied service corridor, then reaches the Kurogane apartment building. This resolves the location jump from Chapter 019 without adding a rescue, supernatural transport, exact travel duration, or new encounter. The aftermath remains quiet; authorities interpret only ordinary visible evidence.  
+**Repair:** Replaced Panels 01–02 and their corresponding visual locks; all later panel IDs, dialogue, SFX, and story beats remain in sequence.  
+**Status:** Artwork, lettering, visual QC and publisher approval remain separate.
