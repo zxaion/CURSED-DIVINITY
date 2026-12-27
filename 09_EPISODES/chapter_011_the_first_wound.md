@@ -1633,3 +1633,12 @@ This execution layer expands camera, staging, acting, geography, prop continuity
 **Finding:** The Chapter 010 soreness/bruising remains separate from the new Chapter 011 parking-structure injury. The apartment-entrance site residue is a separate physical trace from Chapter 005's hand residue; no shared source or mechanism is established. The blood-contact disappearance remains an observation, not a confirmed ability.  
 **Repair:** Added the explicit distinction to the continuity locks. No panel count, action, or dialogue changed.  
 **Status:** Artwork, lettering, visual QC and publisher approval remain separate.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS WITH CONTINUITY CLARIFICATION.
+- Structural source: 50 sequential narrative panels (01–50); 50 matching 16-field locks retained.
+- The first-wound parking-structure injury is distinct from Chapter 010's minor soreness/bruising. Preserve one persistent injury across later chapters; do not assign a diagnosis, precise left/right if not established, recovery interval or instant improvement.
+- The apartment-entrance physical trace remains separate from Chapter 005's hand residue. No common cause is confirmed. The blood-contact disappearance remains an observation, not an established ability.
+- Amaya's treatment remains ordinary first aid. Do not imply supernatural healing or a new silver expression in this chapter.
+- Akira remains Stage 0; no power, combat skill or NULL ability is granted. Newcomers from Batch 09 do not debut here retroactively.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
