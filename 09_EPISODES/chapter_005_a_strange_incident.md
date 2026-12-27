@@ -440,6 +440,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - The incident and walk home occur in the late afternoon.
 - P01–34 remain at the crossing / adjacent sidewalk. The crack is immediately beside the curb; Akira touches it from the sidewalk edge in P31 without entering the roadway.
 - P35–36 show the sidewalk route home; P37 shows only the apartment exterior; P38–50 take place inside the apartment. Crossing props never enter the apartment panels; home props never enter the street panels.
+- Amaya and the Chapter 004 visitor do not appear. The “Miss Amahara” mystery remains unresolved.
 
 ### Unresolved questions
 - What caused the air distortion and impacts?
@@ -2181,7 +2182,8 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 **Visual specification status:** 50/50 panels have 16-field execution locks. Artwork generation, asset attachment verification, lettering proofread, adjacent-panel artwork review, color pass, visual QC and publisher approval remain separate production gates.
 
 ## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
-**Original audit verdict:** PASS WITH CARRY-FORWARD CONTROLS.\n**Owner-directed follow-up:** Targeted editorial and visual-lock corrections applied 2026-12-28; see the Chapter-end state, QC, and Release gate above.
+**Original audit verdict:** PASS WITH CARRY-FORWARD CONTROLS.
+**Owner-directed follow-up:** Targeted editorial and visual-lock corrections applied 2026-12-28; see the Chapter-end state, QC, and Release gate above.
 - Structural source: 50 sequential narrative panels (01–50); retained the detailed VISUAL EXECUTION REBUILD entries as the panel-specific authority.
 - Removed the redundant generic lock set whose camera and dialogue/SFX/image-prompt fields were placeholders; story beats and detailed visual execution entries remain unchanged.
 - The pedestrian incident remains deniable: two invisible impacts, no identifiable attacker/projectile/creature, ordinary bystander explanations and a recording that does not capture the cause.
