@@ -1451,7 +1451,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Verify panel sequence and the 16-field lock structure.
 - [x] Supersede the prior 2026-12-25 PASS audit of the old 50-panel draft.
 - [x] Publisher approved the revised 54-panel script on 2026-12-26, including the door/brace mechanics and drawer/cloth reveal. Narrative structure and dialogue are locked.
-- [ ] Run a fresh structural/continuity audit on the approved 54-panel version; do not reuse the superseded PASS.
+- [x] Phase 22 fresh structural/continuity audit of the current publisher-approved 54-panel version completed; superseded 50-panel PASS not reused. See `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
 - [ ] Complete English lettering proofread, verified character-reference attachment, adjacent-panel visual review, artwork generation/QC, and source-image archival as separate production gates. No artwork is claimed generated or approved.
 - [ ] Next story-script task: Chapter 003, subject to the normal continuity workflow.
 
@@ -1461,7 +1461,7 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Keep Moonveil Pendant wrapped in its usual home drawer; direct the anonymous observer's unexplained scan at Amaya, with no result or capability confirmed.
 - [x] Synchronize Chapter 003's Saga I outline and CANON_RULES.md; do not revise Chapter 002, Chapter 004, or other chapter scripts without publisher instruction.
 - [x] Mark the old Chapter 003 PASS as SUPERSEDED. Script remains DRAFT.
-- [ ] Perform a fresh structural and continuity re-audit of the revised Chapter 003 before assigning any new verdict.
+- [x] Phase 22 fresh structural/continuity re-audit of the current 50-panel DRAFT completed; old PASS remains superseded and the script remains DRAFT. See `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
 - [ ] Complete lettering proofread, reference attachment, adjacent-panel artwork review, generation/QC and publisher approval as separate gates. No artwork is generated or approved by this revision.
 
 
@@ -1481,3 +1481,14 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [ ] Carry forward the Phase 21 evidence/identity/injury/Amaya-agency controls into all later chapters.
 - [ ] Continue the existing paired visual rebuild queue with Chapters 030–031; preserve the 16 mandatory fields and exact dialogue/SFX.
 - Artwork remains a separate uncompleted production gate; no artwork is claimed generated or approved by this story audit.
+
+
+## 2026-12-27 — Phase 22 re-audit complete: Chapters 002–027
+- [x] Audit 26 chapter scripts against source canon, roadmap, character roles, injuries, prop ownership, mystery/payoff boundaries, chronology, locations and visual standards.
+- [x] Verify 1,309/1,309 sequential source panels and 1,309/1,309 matching 16-field visual locks. Exact dialogue/narration and SFX were checked against source panels.
+- [x] Remove competing generic panel-lock duplicates and replace placeholder locks with panel-specific instructions where needed.
+- [x] Normalize illustration language to Japanese manga; Webtoon remains the vertical panel layout/scroll format only.
+- [x] Retain Chapter 002 at 54 panels and Chapter 026 at 55 panels; neither is forced to 50.
+- [x] Publish `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
+- [ ] Continue with paired visual rebuild of Chapters 030–031 under the Japanese manga / Webtoon paneling rule.
+- [ ] Complete reference attachment, artwork generation, lettering, adjacent-panel QC, publisher approval and source-image archival as separate gates. No artwork is certified generated or approved by this audit.
