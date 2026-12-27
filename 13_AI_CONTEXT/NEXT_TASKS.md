@@ -1471,3 +1471,13 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Complete 16-field panel visual locks for Chapter 029 — The Name Astaroth (50 panels).
 - [ ] Continue the same paired chapter visual rebuild with Chapters 030–031; preserve all 16 mandatory fields and exact dialogue/SFX.
 - Artwork for Chapters 001–029 remains not generated/not approved; reference attachment, lineart/color pass, adjacent-panel QC and publisher signoff remain separate gates.
+
+
+## 2026-12-27 — Phase 21 audit completed: Chapters 002–027
+- [x] Complete cross-chapter story, canon, character, mystery, injury, possession and location audit for Chapters 002–027.
+- [x] Verify 1,309 sequential narrative panels across 26 chapters; all counts remain within the 45–70 rule.
+- [x] Apply targeted repairs in Chapters 008, 011, 013 and 020; refresh audit records for Chapters 002 and 003.
+- [x] Publish `13_AI_CONTEXT/PHASE_21_STORY_CONTINUITY_AUDIT_002-027.md`.
+- [ ] Carry forward the Phase 21 evidence/identity/injury/Amaya-agency controls into all later chapters.
+- [ ] Continue the existing paired visual rebuild queue with Chapters 030–031; preserve the 16 mandatory fields and exact dialogue/SFX.
+- Artwork remains a separate uncompleted production gate; no artwork is claimed generated or approved by this story audit.
