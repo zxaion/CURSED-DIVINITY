@@ -1890,3 +1890,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Rebuilt Chapter 028 and Chapter 029 with 50 sequential panels each and 16 panel-specific visual execution fields per panel. Added exact references, manga-style performance guidance, Webtoon scroll rhythm, negative prompts and QC criteria.
 - Corrected malformed script metadata in Chapter 028 Panel 30 and Chapter 029 Panels 40 and 45: dialogue/SFX fields and placeholder image prompts. Story beats and canon were not changed.
 - Visual-lock total now covers Chapters 001–029: 1,455 narrative panels. Generated artwork remains a separate uncompleted production gate.
+
+
+## 2026-12-27 — Phase 21 continuity repairs: Chapters 002–027
+- Chapter 011: the apartment-entrance site residue associated with the Chapter 010 encounter is distinct from the Chapter 005 residue that briefly moved across Akira's hand and disappeared beneath his skin. No common source or mechanism is established.
+- Chapter 013: the visible engraved pendant mark shown in Chapter 007 and the secondary subsurface pattern noticed in Chapter 013 are separate unresolved physical details. Pendant is in its usual drawer at Chapter 013 opening; Amaya takes it back in Panel 48.
+- Chapter 019–020: Chapter 020 Panels 01–02 now show Akira leaving the emptied service corridor and reaching the Kurogane apartment building by ordinary movement. No supernatural transport, rescue, exact route, or travel time is implied. Chapter 020 remains 50 panels.
+- Chapter 008's 50 visual locks are confirmed; its stale 49/49 section label was corrected.
+- Chapters 002–027 pass the Phase 21 cross-chapter audit with targeted controls. The 54-panel Chapter 002 revision remains publisher-approved; Chapter 003 remains DRAFT. Full per-chapter findings are in `13_AI_CONTEXT/PHASE_21_STORY_CONTINUITY_AUDIT_002-027.md`.
