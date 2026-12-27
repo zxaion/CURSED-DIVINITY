@@ -44,7 +44,7 @@ A formally dressed visitor arrives during the same midday-to-late-afternoon peri
 
 ## 3. Visual direction
 
-Use the approved Japanese manga / Japanese manga illustration with vertical Webtoon paneling direction. Keep apartment geography consistent with Chapters 002–003. Use one continuous midday-to-late-afternoon timeline. Begin in midday natural light and let the light gradually warm and lower toward late afternoon; do not show midday, late afternoon, night, or an exact clock time.
+Use the approved Japanese manga / Japanese manga illustration with vertical Webtoon paneling direction. Keep apartment geography consistent with Chapters 002–003. Use one continuous midday-to-late-afternoon timeline. Begin in midday natural light and let the light gradually warm and lower toward late afternoon; do not show morning, evening, night, or an exact clock time.
 
 **AKIRA:** Match approved reference exactly: layered messy deep-black hair, deep-black eyes, youthful refined face, lean build. Approved revised canonical daily outfit when outside; the revised canonical daily outfit in all scenes. No new permanent accessories.
 
@@ -1549,7 +1549,7 @@ The following pass refines staging and image-generation consistency only. It doe
 15. **Continuity handoff:** Card is now inside the apartment and has been handled only through a tissue. Door is closed and both deadbolt and chain are secured. Next panel places the card into one clear sleeve only.
 16. **QC acceptance criteria:** - Peephole inset clearly shows an empty corridor. - Door remains chain-secured during card retrieval. - Tissue separates Akira's hand from the card. - Door ends closed with deadbolt and chain secured. - No visitor identity, route or supernatural clue is revealed.
 
-### VISUAL LOCK — PANEL 37 — THE CARD LIES INSIDE A CLEAR SLEEVE OR BENEATH A CLEAN GLASS O
+### VISUAL LOCK — PANEL 37 — THE CARD IS FULLY ENCLOSED IN ONE CLEAR SLEEVE ON THE TABLE
 
 1. **Panel ID / story beat / purpose:** CH004-P37. The card lies fully enclosed in one transparent clear sleeve only on the table; no glass or other covering is present. Akira's notebook is open beside it.
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
@@ -1798,7 +1798,7 @@ The following pass refines staging and image-generation consistency only. It doe
 15. **Continuity handoff:** Next panel continues the same apartment/door/card geography. Preserve character positions, prop state and midday-to-late-afternoon natural light.
 16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Amaya's response is restrained; the meaning of Miss Amahara remains unexplained.
 
-### VISUAL LOCK — PANEL 50 — AMAYA TAKES THE PLAIN CARD WITH A TISSUE, keeps it flat without bending or folding, AND P
+### VISUAL LOCK — PANEL 50 — AMAYA TRANSFERS THE SLEEVED CARD FLAT INTO AN ENVELOPE
 
 1. **Panel ID / story beat / purpose:** CH004-P50. Amaya uses a tissue to lift the card while it remains fully enclosed in its clear sleeve, then places the entire sleeve flat into a small envelope without bending or folding the card.
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
@@ -1875,11 +1875,11 @@ The following pass refines staging and image-generation consistency only. It doe
 16. **QC acceptance criteria:** - Character identity, hair, eyes, proportions and canonical outfit match the approved reference. - Camera angle, screen direction and location geometry match adjacent panels. - Hands, fingers, feet and prop contact are anatomically and spatially correct. - Only the single scripted instant is shown; no invented action, clue or reveal. - Exact dialogue/SFX can be lettered clearly without covering the face or key evidence. - Amaya's response is restrained; the meaning of Miss Amahara remains unexplained.
 
 
-**Visual specification status:** 50/53 panels have 16-field execution locks. Artwork generation, asset attachment verification, lettering proofread, adjacent-panel artwork review, color pass, visual QC and publisher approval remain separate production gates.
+**Visual specification status:** 53/53 panels have 16-field execution locks. Artwork generation, asset attachment verification, lettering proofread, adjacent-panel artwork review, color pass, visual QC and publisher approval remain separate production gates.
 
 ## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
 **Historical verdict (superseded by the owner-directed Chapter 004 revision below):** PASS WITH CARRY-FORWARD CONTROLS.
-- Structural source: 50 sequential narrative panels (01–50); the detailed VISUAL EXECUTION REBUILD entries remain the single panel-specific production authority.
+- Historical structural source: 50 sequential narrative panels (01–50), superseded by the 53-panel owner-directed revision below; the detailed VISUAL EXECUTION REBUILD entries remain the panel-specific production authority.
 - Removed the redundant generic lock block with placeholder camera, composition, pose, prop, dialogue/SFX and image-prompt values. The detailed panel instructions and story panels are retained.
 - The visitor remains anonymous. “Miss Amahara” is an address used by the visitor, not proof of identity, faction or relationship. The visitor remains outside the threshold, leaves a plain card and does not attack Akira.
 - The disturbed drawer, shoe mark, cupboard and corrupted local-camera interval remain inconclusive; no item is confirmed missing and the visitor is not proven to have caused the camera gap.
