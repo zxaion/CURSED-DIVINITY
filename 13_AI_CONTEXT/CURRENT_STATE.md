@@ -1828,3 +1828,17 @@ Last updated: 2026-12-26
 - Updated `11_VISUAL_BIBLE/panel_visual_execution_standard.md`, `art_direction.md` and `primary_visual_validation.md` as governing references.
 - Chapters 028 and 029 now contain 50 panels each with 16-field panel-specific visual execution locks. Artwork remains not generated/not approved.
 - Visual-lock progress: Chapters 001–029 = 1,455 narrative panels; prior verified count for Chapters 001–027 was 1,355, plus 100 panels in Chapters 028–029.
+
+
+## 2026-12-27 — Phase 21 story and continuity re-audit: Chapters 002–027
+- [x] Audited all 26 current episode scripts against canon, roadmap, continuity log, mystery ledger, injury ledger, and current manga/Webtoon visual standard.
+- [x] Verified 1,309 sequential narrative panels across Chapters 002–027; every chapter remains within the 45–70-panel rule.
+- [x] Freshly audited Chapter 002's owner-approved 54-panel revision; previous 50-panel PASS remains superseded.
+- [x] Freshly audited Chapter 003's current 50-panel DRAFT; previous PASS remains superseded. Script status remains DRAFT.
+- [x] Corrected Chapter 008's stale visual-lock count label from 49/49 to 50/50.
+- [x] Clarified Chapter 011's apartment-entrance site residue as distinct from Chapter 005's hand residue.
+- [x] Clarified Chapter 013's visible engraved mark vs. secondary subsurface pattern, pendant custody, and Amaya's Panel 48 return; removed duplicate historical Phase 20 audit text.
+- [x] Repaired Chapter 019–020 location transition by revising Chapter 020 Panels 01–02 and their matching 16-field locks; 50-panel count preserved.
+- [x] Created `13_AI_CONTEXT/PHASE_21_STORY_CONTINUITY_AUDIT_002-027.md` with per-chapter findings and forward controls.
+- **Verdict:** PASS WITH TARGETED CONTINUITY / EDITORIAL REPAIRS. No wholesale rewrite required.
+- **Artwork:** Not certified generated, approved, or archived by this audit. Lettering, adjacent-panel QC, lineart/color approval and publisher signoff remain separate.
