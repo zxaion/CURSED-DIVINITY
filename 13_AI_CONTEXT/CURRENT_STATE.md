@@ -1775,7 +1775,7 @@ Last updated: 2026-12-26
 - [x] Chapter 026 preserves the conditional, reviewable Order agreement; Akira's limited cooperation and personal-effects custody; wrapped passive pendant; no guarantee to find Amaya; Amaya's locationless independent refusal to certify an incomplete record; and the unnamed senior official's unexplained Divine Watchers order.
 - [x] Chapter 027 preserves the mundane public building, access-controlled layered threshold, recurring corridor anchors and spatial discrepancies, lift descent without exact depth, non-graphic medical ward, stable layered containment of an unidentified being, and final broad concourse reveal only.
 - [x] Verified character-sheet references used where available: Akira, Soren Vale and Amaya. Unnamed staff/patients/officials/contained being remain text-locked only; no substitute creature sheet or invented filenames.
-- **Total:** Chapters 001–027 now contain 1,355/1,355 narrative panels with written 16-field visual locks (Chapter 026 contains 55 panels).
+- **Total:** Chapters 001–027 now contain 1,359/1,359 narrative panels with written 16-field visual locks (Chapter 026 contains 55 panels).
 - **Not complete:** Per-panel reference attachment in generation sessions, lettering proofread, adjacent-panel review, artwork generation, artwork QC, and publisher approval remain separate gates. No artwork is claimed generated or approved.
 - **Next pair:** Chapters 028–029.
 
@@ -1827,7 +1827,7 @@ Last updated: 2026-12-26
 - Owner instruction: SEVEN SAGA is to be drawn with Japanese manga visual language throughout—expressive manga faces, varied emotional performance, visual comedy and manga graphic conventions where tonally appropriate. Webtoon applies only to vertical paneling/scroll pacing.
 - Updated `11_VISUAL_BIBLE/panel_visual_execution_standard.md`, `art_direction.md` and `primary_visual_validation.md` as governing references.
 - Chapters 028 and 029 now contain 50 panels each with 16-field panel-specific visual execution locks. Artwork remains not generated/not approved.
-- Visual-lock progress: Chapters 001–029 = 1,455 narrative panels; prior verified count for Chapters 001–027 was 1,355, plus 100 panels in Chapters 028–029.
+- Visual-lock progress: Chapters 001–029 = 1,459 narrative panels; prior verified count for Chapters 001–027 was 1,359, plus 100 panels in Chapters 028–029.
 
 
 ## 2026-12-27 — Phase 21 story and continuity re-audit: Chapters 002–027
@@ -1842,3 +1842,15 @@ Last updated: 2026-12-26
 - [x] Created `13_AI_CONTEXT/PHASE_21_STORY_CONTINUITY_AUDIT_002-027.md` with per-chapter findings and forward controls.
 - **Verdict:** PASS WITH TARGETED CONTINUITY / EDITORIAL REPAIRS. No wholesale rewrite required.
 - **Artwork:** Not certified generated, approved, or archived by this audit. Lettering, adjacent-panel QC, lineart/color approval and publisher signoff remain separate.
+
+
+## 2026-12-27 — Phase 22 owner-directed audit: Chapters 002–027
+- [x] Re-audited all 26 current scripts, panel counts, sequence, canon, character agency, injuries, prop custody, mystery boundaries, cross-chapter location/time continuity, dialogue/SFX, and current Japanese manga / Webtoon paneling rule.
+- [x] Verified 1,309 sequential narrative panels and 1,309 matching visual locks across Chapters 002–027. Every lock contains exactly 16 numbered fields; panel IDs are sequential; dialogue/narration and SFX in field 12 match the source panel.
+- [x] Applied targeted repairs: removed redundant generic lock blocks in Chapters 002–005 and 014–017; rebuilt placeholder visual locks in Chapters 012–013 and 016–017; restored Chapter 013 Panel 50 lock; corrected Chapter 009 stale 49/49 label; repaired exact dialogue/SFX fields in Chapters 002–005 and 020–021; normalized legacy positive Korean manhwa language across the range.
+- [x] Preserved current source panel counts: Chapter 002 = 54; Chapter 026 = 55; all other Chapters 003–025 and 027 = 50 each.
+- [x] Created `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md` with chapter-by-chapter findings and production gates.
+- **Verdict:** PASS WITH TARGETED EDITORIAL / VISUAL-LOCK REPAIRS AND CARRY-FORWARD CONTROLS. No wholesale story rewrite required.
+- **Current total:** Chapters 001–029 contain 1,459 narrative panels with written visual locks (Chapter 001 = 50; Chapters 002–027 = 1,309; Chapters 028–029 = 100).
+- **Not complete:** Artwork generation, verified per-panel reference attachment at generation time, lettering proofread, adjacent-panel visual review, final artwork QC, publisher approval and source-image archival remain separate pending gates. No artwork is claimed generated or approved by this audit.
+- **Next paired visual rebuild:** Chapters 030–031.
