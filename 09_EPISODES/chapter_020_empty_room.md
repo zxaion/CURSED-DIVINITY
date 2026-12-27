@@ -1641,3 +1641,12 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 **Finding:** Added a two-panel ordinary movement bridge: Akira leaves the emptied service corridor, then reaches the Kurogane apartment building. This resolves the location jump from Chapter 019 without adding a rescue, supernatural transport, exact travel duration, or new encounter. The aftermath remains quiet; authorities interpret only ordinary visible evidence.  
 **Repair:** Replaced Panels 01–02 and their corresponding visual locks; all later panel IDs, dialogue, SFX, and story beats remain in sequence.  
 **Status:** Artwork, lettering, visual QC and publisher approval remain separate.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS — Phase 21 transition repair retained.
+- Structural source and panel locks: 50 sequential narrative panels (01–50); two ordinary-movement bridge panels remain at the opening and no new encounter/rescue is introduced.
+- Chapter 019 ends at the emptied service corridor; Chapter 020 Panels 01–02 now show Akira leaving it and reaching the apartment building through ordinary movement. No exact travel duration or supernatural transport is inferred.
+- Apartment damage, missing emergency bag, wrapped cloth left behind and passive pendant in Akira's possession remain distinct. Police/responders assess only ordinary visible evidence; Akira withholds supernatural details.
+- Guilt/anger progression remains private and restrained. The moonlight glint is reflected light only; cliffhanger message remains exact and sender unknown.
+- Japanese manga character acting and vertical Webtoon scroll pacing remain the style authority; no action/chibi gag is added to the aftermath.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
