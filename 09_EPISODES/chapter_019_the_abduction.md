@@ -1496,3 +1496,13 @@ The kidnappers leave through a prepared spatial threshold. Akira is left amid th
 **Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
 **Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS WITH CONTINUITY CONTROLS.
+- Structural source and lock set: 50 sequential narrative panels (01–50), 50 matching 16-field locks retained.
+- The planned abduction remains irreversible in this chapter; no rescue, counterattack victory or interruption is added. Akira remains Stage 0/injured and uses only improvised ordinary tactics to delay one pursuer briefly.
+- Amaya's choice remains deliberate: she lowers the failing silver defense because forcing escape would expose Akira to backlash. She is not depicted as simply unconscious or surrendering from incapacity. Silver seal is costly and bounded.
+- Envoy's barrier separates the siblings; mechanics remain unexplained. The Moonveil Pendant remains passive and is left near the barrier; Akira takes custody afterward with only the already-established incomplete phase-imprint. No transfer activation or new engraving.
+- The kidnappers use a prepared spatial threshold whose destination/mechanics remain unknown. Moon fracture language remains an angle-dependent/cross-realm visual disturbance, not physical lunar damage.
+- Japanese manga visual language and dramatic acting are used; Webtoon governs vertical pacing only. Action silhouettes must remain readable without gore or superhero power framing.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
