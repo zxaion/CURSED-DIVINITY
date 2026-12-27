@@ -532,3 +532,10 @@
 - **Chapter 002 — The Lazy Genius:** 50/50 panels generated and owner-approved page-by-page in chat. Repository binary-image archival is not yet verified; approval status must not be confused with asset archival.
 - **Chapter 003 — Breakfast War:** in production. Page 01 (Panels 01–04) generated; awaiting owner QC.
 - Production rules: 3–5 numbered panels per page, 9:16; full color with clear, deliberate lineart; no dialogue balloons or dialogue text; SFX included directly only where specified. Before each generation, consult the exact panel script and all relevant character/outfit/environment/prop references in the repository.
+
+
+## Phase 22 — Owner-directed re-audit, Chapters 002–027
+- [Phase 22 report](13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md) — all 26 current scripts audited; 1,309 sequential panels with 1,309 matching 16-field locks; targeted duplicate/placeholder-lock, dialogue/SFX and continuity repairs documented.
+- Preserved Chapter 002's current 54-panel publisher-approved version and Chapter 026's valid 55-panel structure. Chapter 003 remains DRAFT.
+- Japanese manga is the illustration/character-acting language; Webtoon applies only to vertical panel layout and scroll pacing.
+- Next visual rebuild pair: Chapters 030–031. Artwork, lettering, per-panel reference attachment, visual QC, publisher approval and asset archival remain separate gates.
