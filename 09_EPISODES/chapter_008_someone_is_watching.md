@@ -1752,3 +1752,11 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 **Structural verification:** 50 sequential narrative panels (01–50); 50 matching 16-field visual locks. Corrected the stale section label from 49/49 to 50/50.  
 **Finding:** The observer's route anticipation, alley disappearance, voice, and final single-eye red-pupil anomaly remain unresolved. The red-pupil detail is not evidence that this figure is the Chapter 009 red-eyed entity. Amaya's warning is a safety boundary, not a lore explanation.  
 **Status:** No narrative rewrite required. Artwork and publisher gates remain separate.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS — current version.
+- Structural source and detailed visual-lock set: 50 sequential narrative panels (01–50), 50 matching 16-field locks.
+- Confirmed the Phase 21 distinction remains active: the observer's red-pupil detail is not proof of identity match with Chapter 009's red-eyed entity. Do not merge the rooftop silhouette, earlier phone observer, Chapter 004 visitor, alley watcher or Chapter 009 entity without direct evidence.
+- Amaya's warning remains a protective boundary; it does not reveal faction knowledge, motive or supernatural mechanism.
+- Japanese manga visual language governs acting and illustration; vertical Webtoon paneling alone governs layout. No extra reaction/gag is inserted into the suspense beats.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
