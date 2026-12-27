@@ -1484,3 +1484,13 @@ Astaroth remains unseen. The presence communicates through a distortion of light
 **Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
 **Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS WITH CARRY-FORWARD CONTROLS.
+- Structural source and lock set: 50 sequential narrative panels (01–50), 50 matching 16-field locks retained.
+- The hidden-chamber interlude runs concurrently with the siblings' temporary diner/resting interval. It does not depict the abduction before Chapter 019 and does not insert an early rescue.
+- Astaroth remains physically unseen and communicates through distorted light above the pool. The damaged celestial emblem and broken-halo/fractured-wing silhouette remain suggestive, not biography or explanation.
+- Black Seraphim hierarchy/tension is limited to this scene. The “other anomaly” remains a question; the boy is reported unclassified and apparently powerless. Akira remains Stage 0 and injured.
+- Moonveil Pendant has not responded. Amaya is reported located by the Envoy but no live captive cutaway or location/condition detail is added. Astaroth's command and warning are preserved exactly; motive remains unknown.
+- Japanese manga visual language governs illustration; vertical Webtoon paneling only. Do not add comedic reactions to the threatening chamber scene.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
