@@ -1715,7 +1715,7 @@
 - Updated panel visual execution standard, art direction and primary visual validation to cover expressive manga acting, non-monotonous panel rhythm and tonally appropriate visual comedy.
 - Added 16-field panel-specific visual execution locks to all 50 panels of Chapter 028 — The World Beneath and all 50 panels of Chapter 029 — The Name Astaroth.
 - Corrected malformed dialogue/SFX/image-prompt metadata in Chapter 028 Panel 30 and Chapter 029 Panels 40 and 45 without changing story content.
-- Chapters 001–029 now total 1,455 narrative panels with written visual locks; artwork remains not generated/not approved.
+- Chapters 001–029 now total 1,459 narrative panels with written visual locks; artwork remains not generated/not approved.
 
 
 ## 2026-12-27 — Phase 21 story and continuity audit: Chapters 002–027
@@ -1728,3 +1728,14 @@
 - Added ordinary service-corridor exit / apartment-return transition to Chapter 020 Panels 01–02 and rebuilt their 16-field visual locks. The chapter remains 50 panels.
 - Created `13_AI_CONTEXT/PHASE_21_STORY_CONTINUITY_AUDIT_002-027.md`.
 - Verdict: PASS WITH TARGETED CONTINUITY / EDITORIAL REPAIRS; no wholesale rewrite required. Artwork, lettering, visual QC and publisher approval remain separate gates.
+
+
+## 2026-12-27 — Phase 22 owner-directed audit and revisions: Chapters 002–027
+- Audited 26 current chapter scripts and verified 1,309 sequential source panels with 1,309 matching 16-field visual locks; all panel counts remain within 45–70.
+- Kept Chapter 002 at its current 54-panel publisher-approved revision and Chapter 026 at 55 panels; all other chapters in scope have 50 panels.
+- Removed redundant generic visual-lock blocks in Chapters 002–005 and 014–017; rebuilt panel-specific locks from current source camera/action/dialogue/SFX/prompts where placeholders or competing instructions existed.
+- Restored Chapter 013 Panel 50 visual lock; corrected Chapter 009's stale 49/49 lock count; aligned exact dialogue and SFX in Chapters 002–005 and 020–021.
+- Clarified cross-chapter injury, residue, pendant custody, observer/visitor/hostile-entity identity boundaries, Ch019–020 ordinary movement transition, and conditional Eclipse Order agreement.
+- Normalized positive illustration direction to Japanese manga language; Webtoon applies to vertical paneling/scroll pacing only.
+- Created `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
+- Chapters 001–029 total 1,459 narrative panels with written visual locks; artwork generation/approval/archival remains a separate pending production workflow.
