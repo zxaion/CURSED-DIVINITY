@@ -684,7 +684,7 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 
 
 
-## 8A. MANDATORY 16-FIELD PANEL VISUAL LOCKS — 009 (49/49)
+## 8A. MANDATORY 16-FIELD PANEL VISUAL LOCKS — 009 (50/50)
 
 **Execution status:** Written panel visual specifications complete. Artwork generation, lineart approval, color pass, lettering proofread, adjacent-panel review, and publisher sign-off remain separate production gates.  
 **Approved character references:** Akira — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Use these exact PNGs as attached references whenever the character appears. Canonical wardrobe: `04_CHARACTERS/akira_daily_outfit.md` and `04_CHARACTERS/amaya_daily_outfit.md`.  
@@ -1649,3 +1649,12 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 **Finding:** PASS. The stranger encounter remains bounded; no lasting injury or premature identity/faction reveal is introduced.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS WITH CARRY-FORWARD CONTROLS.
+- Structural source: 50 sequential narrative panels (01–50); 50 matching 16-field visual locks. Corrected the stale lock-section label from 49/49 to 50/50; no panel was added or removed.
+- The hostile stranger remains unidentified. Its red eyes and brief facial distortion are the only overt visual anomalies; movement is extremely fast but not teleportation, a portal or a spatial fold.
+- Akira escapes through ordinary environmental improvisation (fire alarm, sprinklers, reflections and pedestrian movement), not a repeatable combat skill, power activation or confirmed weakness of the entity.
+- “You are not the one they came for” and “the moon-blood is still there” remain claims by the entity, not verified exposition. Do not identify it as the Chapter 008 watcher, rooftop silhouette or Chapter 004 visitor.
+- Japanese manga linework and expressive acting govern; panel flow is vertical Webtoon only. Suspense should use cut timing, close reaction inserts and negative-space pauses, not repeated identical close-ups.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
