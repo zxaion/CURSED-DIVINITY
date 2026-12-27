@@ -410,8 +410,8 @@ Use the approved Japanese manga illustration with vertical Webtoon paneling visu
 - **Visual action:** Amaya continues walking, unaware of the watcher. Her everyday outfit remains natural and unaltered.
 - **Text:** None.
 - **SFX:** Footsteps.
-- **Image prompt:** Japanese manga illustration with vertical Webtoon paneling side-profile medium close-up of Amaya walking naturally along a neighborhood sidewalk, long silver-lavender hair moving slightly in the breeze, canonical cool lavender cardigan, black high-neck top and black pleated skirt where visible, black tights and understated black shoes, no necklace or pendant, no supernatural effects, no text.
-- **Continuity:** Keep the framing respectful and non-suggestive. Do not add any jewelry or object beneath or over her clothing.
+- **Image prompt:** Japanese manga illustration with vertical Webtoon paneling side-profile medium close-up of Amaya walking naturally along a neighborhood sidewalk, long silver-lavender hair moving slightly in the breeze, canonical cool lavender cardigan, black high-neck top and black pleated skirt where visible, black tights and understated black shoes, no supernatural effects, no text.
+- **Continuity:** Keep the framing respectful and non-suggestive. Preserve only the approved daily outfit and her established handbag.
 
 ### PANEL 50
 - **Shot / camera:** Tall final panel, close-up on watcher phone in foreground with Amaya distant.
@@ -1720,7 +1720,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, painterly ordinary street background, coherent perspective and natural anatomy. One standalone still panel, later morning, viewed from across the road with compressed long-lens perspective. Amaya is the clear midground subject walking along the sidewalk. At one near frame edge, show only a vague, partially occluded human presence behind a building edge; crop out the face and all distinctive features. Amaya: attach approved Amaya identity sheet and canonical outfit reference; long silver-lavender hair, violet eyes, dark-violet star earrings, cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. The observer has no identifiable gender, face, clothing details, insignia, accessories, or character reference. Do not add identifying visual details to the observer. Amaya remains unaware; the observer does not approach. Neutral morning daylight, no noir shadows, no supernatural effects, no readable text, no balloons, no SFX lettering, no logos or watermark.”
 14. **Negative prompt / prohibitions:** No watcher face, gender, identifiable clothing, insignia, footwear, jewelry, Veil likeness, weapon, faction clue, scan graphic, supernatural effects, text, balloons, logos or watermark.
 15. **Continuity handoff:** P47 moves behind the anonymous observer as a phone is raised toward Amaya; keep the observer's identity concealed.
-16. **QC acceptance criteria:** Amaya remains clear and unaware; observer remains unidentifiable; no comparison with Chapter 002's silhouette or clothing.
+16. **QC acceptance criteria:** Amaya remains clear and unaware; observer remains unidentifiable; no identifying visual details are added.
 
 ### VISUAL LOCK — PANEL 47 — PHONE RAISED
 
