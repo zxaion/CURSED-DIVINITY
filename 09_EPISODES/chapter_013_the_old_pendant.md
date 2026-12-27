@@ -27,8 +27,8 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 
 - Akira remains Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, supernatural combat skill, or conscious power activation.
 - Akira's Chapter 011 injury remains present as a guarded movement or mild restriction. Use ordinary care; do not invent a diagnosis or exact recovery interval.
-- The Moonveil Pendant remains a passive physical object throughout this chapter.
-- The secondary pattern is a partial surface imprint beneath the metal, visible only at a particular angle when moonlight strikes it. It is not readable text, a complete symbol, a map, or an instruction.
+- The Moonveil Pendant remains a passive physical object throughout this chapter. It is back in its usual drawer at the chapter opening; the exact time Amaya returned it after Chapter 007 is not shown. Akira handles it only during this chapter, and Amaya takes it back in Panel 48.
+- Chapter 007 showed the pendant's visible, fixed engraved mark. This chapter's secondary pattern is a separate, incomplete subsurface detail beneath the metal, visible only at a particular angle when moonlight strikes it. Do not conflate the two details or infer that they share a meaning. It is not readable text, a complete symbol, a map, or an instruction.
 - The pattern is not projected into the air, reflected onto another surface, or emitted as light. It is seen on the pendant itself.
 - No hidden compartment, mechanism, opening, voice, person-image, memory playback, location signal, coordinates, or on-demand response.
 - Akira's touch does not trigger a reliable response. Do not imply that the pendant recognizes him.
@@ -2477,12 +2477,4 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 
 ---
 
-## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
-**Chapter:** 013 — The Old Pendant  
-**Audit verdict:** PASS  
-**Structural verification:** 50 numbered panels; sequential numbering 01–50.  
-**Finding:** PASS. Injury restriction and passive pendant behavior persist; custody and knowledge state remain consistent. No diagnosis or recovery interval is invented.  
-**Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
-**Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
-**Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
