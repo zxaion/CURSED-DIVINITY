@@ -30,7 +30,8 @@ Amaya reaches him after the presence withdraws. Her anger gives way to fear, and
 - Akira's initial soreness/bruising follows the physical impact in Chapter 010. Do not imply a major injury from that encounter.
 - The new injury occurs during the parking-structure ambush. Keep its depiction non-graphic; its severity and recovery interval are not numerically defined.
 - Amaya's care is ordinary first aid. Her lunar pulse does not recur and is not used for healing.
-- The residue is a physical trace associated with the previous encounter location. Its origin and exact composition remain unknown.
+- The apartment-entrance site residue is a physical trace associated with the Chapter 010 hostile encounter location. Its origin and exact composition remain unknown.
+- This Chapter 011 site residue is distinct from the Chapter 005 residue that briefly moved across Akira's hand and disappeared beneath his skin. No shared source, composition, or mechanism is established between the two observations.
 - Akira's blood causing the residue to disappear is an unexplained observation, not proof of a deliberate ability, immunity, nullification technique, or control.
 - Do not identify the second hostile presence, reveal its face clearly, or confirm its connection to Astaroth, the Black Seraphim, or the red-eyed entity.
 - The Moonveil Pendant remains passive and uninvolved.
