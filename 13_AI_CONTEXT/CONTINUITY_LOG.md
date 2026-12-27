@@ -1889,7 +1889,7 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Updated the governing visual execution standard, art direction and primary visual validation references. Generic Korean manhwa wording is superseded.
 - Rebuilt Chapter 028 and Chapter 029 with 50 sequential panels each and 16 panel-specific visual execution fields per panel. Added exact references, manga-style performance guidance, Webtoon scroll rhythm, negative prompts and QC criteria.
 - Corrected malformed script metadata in Chapter 028 Panel 30 and Chapter 029 Panels 40 and 45: dialogue/SFX fields and placeholder image prompts. Story beats and canon were not changed.
-- Visual-lock total now covers Chapters 001–029: 1,455 narrative panels. Generated artwork remains a separate uncompleted production gate.
+- Visual-lock total now covers Chapters 001–029: 1,459 narrative panels. Generated artwork remains a separate uncompleted production gate.
 
 
 ## 2026-12-27 — Phase 21 continuity repairs: Chapters 002–027
@@ -1898,3 +1898,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 019–020: Chapter 020 Panels 01–02 now show Akira leaving the emptied service corridor and reaching the Kurogane apartment building by ordinary movement. No supernatural transport, rescue, exact route, or travel time is implied. Chapter 020 remains 50 panels.
 - Chapter 008's 50 visual locks are confirmed; its stale 49/49 section label was corrected.
 - Chapters 002–027 pass the Phase 21 cross-chapter audit with targeted controls. The 54-panel Chapter 002 revision remains publisher-approved; Chapter 003 remains DRAFT. Full per-chapter findings are in `13_AI_CONTEXT/PHASE_21_STORY_CONTINUITY_AUDIT_002-027.md`.
+
+
+## 2026-12-27 — Phase 22 cross-chapter continuity and visual-lock audit: Chapters 002–027
+- Re-audited all 26 current episode scripts. Structural result: 1,309 sequential source panels, within 45–70 per chapter, with one matching 16-field panel lock each.
+- Chapter 002 remains the latest publisher-approved 54-panel script; its former 50-panel audit is superseded. Chapter 003 remains a 50-panel DRAFT; Phase 22 does not upgrade its editorial status.
+- Consolidated competing lock blocks in Chapters 002–005 and 014–017; rebuilt placeholder locks in Chapters 012–013 and 016–017; corrected Chapter 013 Panel 50; exact dialogue/SFX lock fields repaired in Chapters 002–005 and 020–021.
+- Chapter 005 hand residue, later apartment-site trace and Chapter 011 injury are separate observations. Akira remains Stage 0 through Chapter 027; Soren's external field and all instrument anomalies are not Akira abilities.
+- Amaya remains an independent decision-maker. Her silver defense remains brief, defensive and costly. Moonveil Pendant remains passive; custody follows explicit chapter beats. Chapter 013's visible engraving and secondary subsurface pattern remain separate, unresolved details.
+- Watchers, visitor, red-eyed stranger, Chapter 014 intruders, Chapter 022 entity/figures and other unknown actors are not merged without evidence. “Lunar Heir”, “Tsukuyomi”, “lunar extraction”, “failed perimeter”, the Envoy's “Fallen Seraph” reference and Astaroth attribution retain their stated reveal boundaries.
+- Chapter 019–020 exit/return transition remains ordinary physical movement. Chapter 026's Eclipse Order agreement remains provisional/conditional, and its Divine Watchers instruction remains unexplained. Chapter 027's underground route is conveyed through spatial anchors, not a flashy portal.
+- The governing illustration language is Japanese manga; Webtoon applies only to vertical paneling/scroll pacing. Serious beats remain tonally protected from random comedy.
+- Full findings: `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
+- Artwork, lettering, per-panel reference attachment, adjacent-panel QC, publisher approval and asset archival remain separate and incomplete gates.
