@@ -1622,3 +1622,14 @@ This execution layer expands camera, staging, acting, geography, prop continuity
 **Continuity gate:** Akira's injury, Amaya's fatigue/knowledge, pendant custody and behavior, Stage 0/power restrictions, and scene-to-scene handoffs were checked where applicable.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
 **Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
+
+
+---
+
+## PHASE 21 — CROSS-CHAPTER STORY AUDIT (2026-12-27)
+
+**Audit verdict:** PASS WITH CONTINUITY CLARIFICATION.  
+**Structural verification:** 50 sequential narrative panels (01–50).  
+**Finding:** The Chapter 010 soreness/bruising remains separate from the new Chapter 011 parking-structure injury. The apartment-entrance site residue is a separate physical trace from Chapter 005's hand residue; no shared source or mechanism is established. The blood-contact disappearance remains an observation, not a confirmed ability.  
+**Repair:** Added the explicit distinction to the continuity locks. No panel count, action, or dialogue changed.  
+**Status:** Artwork, lettering, visual QC and publisher approval remain separate.
