@@ -2753,3 +2753,14 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 16. **QC acceptance criteria:** Phone is directed at Amaya; one paused abstract line/bar only; no identification or result; Amaya remains unaware; pendant stays at home.
 
 **Chapter 003 visual rebuild status:** 50/50 narrative panels retain matching 16-field execution locks; affected locks were synchronized in this owner-directed revision. Reference mapping, lettering proofread, adjacent-panel artwork review, lineart/color generation, re-audit and publisher approval remain separate gates. Artwork is not generated or approved.
+
+
+---
+
+## PHASE 21 — CROSS-CHAPTER STORY AUDIT (2026-12-27)
+
+**Audit verdict:** PASS WITH CARRY-FORWARD CONTROLS.  
+**Structural verification:** 50 sequential narrative panels (01–50); 50 matching 16-field visual locks.  
+**Finding:** The latest revision preserves the sibling-comedy purpose and adds practical financial/emotional pressure without inventing debt, income, or family history. The pendant stays wrapped in its usual drawer. The observer's phone is directed at Amaya herself; scan capability, purpose and result remain unknown.  
+**Cross-chapter controls:** No silhouette/clothing match to Chapter 002 is required. Do not identify the observer, infer successful recognition, or connect the scan to the pendant.  
+**Status:** Script remains DRAFT pending publisher review. The old Phase 20 PASS for the superseded version remains historical only. Artwork, lettering, visual QC and publisher approval remain separate gates.
