@@ -3022,3 +3022,14 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 - The publisher approved the revised 54-panel script on 2026-12-26, including the four inserted beats, classroom door/brace mechanics, and cloth-only drawer reveal.
 - Narrative structure and dialogue are locked for production. Any later story change requires a new revision.
 - English lettering, panel-reference attachment, adjacent-panel visual review, artwork generation, artwork QC, and source-image archival remain separate pending production gates.
+
+
+---
+
+## PHASE 21 — CROSS-CHAPTER STORY AUDIT (2026-12-27)
+
+**Audit verdict:** PASS — current publisher-approved revision.  
+**Structural verification:** 54 sequential narrative panels (01–54); 54 matching 16-field visual locks.  
+**Finding:** The 2026-12-26 publisher-approved revision is internally coherent. The classroom incident is mechanically explainable and Akira's reasoning follows observable evidence. The teacher's safety question, folded-schedule retrieval, straight support tab/intact slot, and dark-cloth-only drawer glimpse are synchronized. Akira never sees or touches the pendant; Amaya retains custody. The final photograph and unidentified observer remain unresolved.  
+**Cross-chapter controls:** Chapter 003's observer scan is directed at Amaya, not the pendant. No identity match, supernatural ability, or new pendant fact is inferred.  
+**Status:** Script remains APPROVED. This fresh audit supersedes the old 50-panel Phase 20 verdict as the current-version audit. Artwork, lettering, asset archival, visual QC and publisher sign-off remain separate gates.
