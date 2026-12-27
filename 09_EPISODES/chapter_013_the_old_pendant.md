@@ -2478,3 +2478,12 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 ---
 
 
+---
+
+## PHASE 21 — CROSS-CHAPTER STORY AUDIT (2026-12-27)
+
+**Audit verdict:** PASS WITH CONTINUITY CLARIFICATION.  
+**Structural verification:** 50 sequential narrative panels (01–50); 50 matching 16-field visual locks.  
+**Finding:** Akira's inspection remains a personal boundary-crossing choice; the pendant stays passive. The visible engraved mark shown in Chapter 007 and the secondary subsurface pattern noticed here are separate unresolved physical details. The pendant begins this chapter in its usual drawer; Amaya takes it back in Panel 48.  
+**Repair:** Added these object/custody distinctions to the continuity locks and removed one duplicate historical Phase 20 audit entry. No story beat or dialogue changed.  
+**Status:** Artwork, lettering, visual QC and publisher approval remain separate.
