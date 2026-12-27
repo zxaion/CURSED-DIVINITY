@@ -840,7 +840,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 **Historical audit verdict:** PASS — SUPERSEDED by the owner-directed revision dated 2026-12-26. This verdict applies only to the prior text and is not a PASS for the revised version.
 **Re-audit status:** PENDING — recheck the revised script and all synchronized visual locks before assigning a new verdict.  
 **Structural verification:** 50 numbered panels; sequential numbering 01–50.  
-**Finding:** PASS. Domestic relationship and routine remain coherent with Chapters 001–002; no new-cast insertion is justified.  
+**Historical finding (not a current verdict):** Domestic relationship and routine remained coherent with Chapters 001–002; no new-cast insertion was justified for that version.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
 
