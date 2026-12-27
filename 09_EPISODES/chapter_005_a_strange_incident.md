@@ -21,7 +21,7 @@ Give Akira his first direct but deniable encounter with a supernatural phenomeno
 
 Akira later touches the damaged surface and notices a faint dark residue on his hand. At home, the residue briefly moves against gravity before disappearing beneath his skin. This is not an awakening, a controlled ability, or proof that Akira understands what happened.
 
-**Tone:** ordinary urban morning, sudden disorientation, instinctive rescue, then quiet unease. The incident must be frightening through uncertainty, not graphic injury.
+**Tone:** ordinary late-afternoon urban routine, sudden disorientation, instinctive rescue, then quiet unease. The incident must be frightening through uncertainty, not graphic injury.
 
 ## 2. Continuity locks
 
