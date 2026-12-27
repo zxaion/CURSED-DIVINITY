@@ -1742,3 +1742,13 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 **Finding:** PASS. Surveillance remains partial and does not reveal the watcher; Amaya's warning preserves her independent knowledge boundary.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
+
+
+---
+
+## PHASE 21 — CROSS-CHAPTER STORY AUDIT (2026-12-27)
+
+**Audit verdict:** PASS.  
+**Structural verification:** 50 sequential narrative panels (01–50); 50 matching 16-field visual locks. Corrected the stale section label from 49/49 to 50/50.  
+**Finding:** The observer's route anticipation, alley disappearance, voice, and final single-eye red-pupil anomaly remain unresolved. The red-pupil detail is not evidence that this figure is the Chapter 009 red-eyed entity. Amaya's warning is a safety boundary, not a lore explanation.  
+**Status:** No narrative rewrite required. Artwork and publisher gates remain separate.
