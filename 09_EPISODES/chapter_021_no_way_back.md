@@ -1641,3 +1641,13 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 **Continuity gate:** Injury progression, Stage 0/unclassified status, NULL SIGHT/NULL TRACE exclusions, evidence/knowledge limits, and chapter handoffs were checked where applicable.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment; later newcomers retain their planned debut chapters.  
 **Production status:** Artwork/lettering/publisher gates remain unchanged; audit does not imply visual approval.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS WITH CARRY-FORWARD CONTROLS.
+- Structural source and panel locks: 50 sequential narrative panels (01–50); current 16-field visual execution set retained.
+- Akira's motivation remains personal: find Amaya, not join a cause. Message tracing ends at a disposable relay/shared public network; neither sender identity nor relation between the first and second message is confirmed.
+- Witness memory blur remains an observation with no assigned faction, power or mechanism. Akira's near-verbal outburst toward an innocent person ends in self-correction and apology; no assault.
+- Pendant remains passive. The incomplete symbol match comes only from ordinary sketch-to-incident-record comparison; no pendant response, projection or new lore. Spare apartment key remains ordinary.
+- Akira remains injured and Stage 0; Amaya remains missing/unseen. The Eclipse Order is not introduced early.
+- Japanese manga visual acting and vertical Webtoon scroll paneling remain the standard. Tension uses varied framing, reaction close-ups and scroll pauses, not monotonous panels.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
