@@ -1716,3 +1716,15 @@
 - Added 16-field panel-specific visual execution locks to all 50 panels of Chapter 028 — The World Beneath and all 50 panels of Chapter 029 — The Name Astaroth.
 - Corrected malformed dialogue/SFX/image-prompt metadata in Chapter 028 Panel 30 and Chapter 029 Panels 40 and 45 without changing story content.
 - Chapters 001–029 now total 1,455 narrative panels with written visual locks; artwork remains not generated/not approved.
+
+
+## 2026-12-27 — Phase 21 story and continuity audit: Chapters 002–027
+- Audited all 26 current scripts against current canon, roadmap, character roles, mystery/payoff ledger, injury continuity and visual-language standards.
+- Verified 1,309 sequential narrative panels across Chapters 002–027; all chapter counts remain within 45–70.
+- Freshly audited Chapter 002's approved 54-panel revision and Chapter 003's current 50-panel DRAFT; superseded Phase 20 verdicts are not reused.
+- Corrected Chapter 008's stale visual-lock count label to 50/50.
+- Clarified the distinct Chapter 005 and Chapter 011 residue observations.
+- Clarified Chapter 013's separate visible engraving and secondary subsurface pendant pattern, custody at chapter opening, and return to Amaya in Panel 48; removed one duplicate historical audit block.
+- Added ordinary service-corridor exit / apartment-return transition to Chapter 020 Panels 01–02 and rebuilt their 16-field visual locks. The chapter remains 50 panels.
+- Created `13_AI_CONTEXT/PHASE_21_STORY_CONTINUITY_AUDIT_002-027.md`.
+- Verdict: PASS WITH TARGETED CONTINUITY / EDITORIAL REPAIRS; no wholesale rewrite required. Artwork, lettering, visual QC and publisher approval remain separate gates.
