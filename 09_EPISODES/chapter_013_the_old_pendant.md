@@ -1241,6 +1241,24 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 
 
 ---
+**16-FIELD VISUAL LOCK — PANEL 50**
+1. **Panel ID and story beat:** Chapter 013 / P50. Amaya closes her hand around the pendant. Akira's incomplete pencil sketch remains on the table behind her. End on the distance between the two siblings, not on a supernatural effect. Narrative purpose: end on the emotional distance between Akira and Amaya; do not add a supernatural effect or a new clue.
+2. **Scroll function and format:** Tall vertical final emphasis panel, approximately 9:16–3:4; hold the hand/pendant in the foreground and preserve the incomplete sketch as a soft secondary layer. Use a deliberate scroll pause.
+3. **Location and time:** Kurogane apartment living room and dining table, interior, evening/night. Same window, table and storage geography as the prior pendant panels; no weather visible.
+4. **POV and camera:** Final vertical close-up. Objective close view with natural hand/object perspective; preserve the room's master axis and moonlight direction from the established window. No fisheye or reverse-angle change.
+5. **Composition and blocking:** Amaya's closed hand around the pendant occupies the foreground; Akira's incomplete pencil sketch remains on the table behind her, softly visible but not legible as a completed design. Keep space between their positions as the emotional endpoint.
+6. **Character identity and appearance:** Amaya: approved silver-lavender hair, violet eyes and dark-violet star earrings; use the official Amaya sheet and canonical outfit. Akira: approved face, layered deep-black hair, deep-black eyes and canonical black jacket/white T-shirt/black cargo outfit only if any part of him is visible. Do not invent a pose or face outside the source.
+7. **Pose and action:** Amaya closes her hand around the unchanged pendant. Fingers curl naturally with correct thumb opposition and believable pressure; the pendant remains a small physical object. Akira's sketch stays still on the table.
+8. **Expression and performance:** If Amaya's face is visible, use restrained serious manga acting—held gaze, slight brow tension and a controlled mouth; no triumphant or mystical expression. Akira's unanswered question is carried by the distance/composition, not an invented expression if his face is out of frame.
+9. **Environment and props:** Use the unchanged Moonveil Pendant model, existing chain, material, engraving, wear and size. Keep the incomplete pencil sketch behind Amaya on the same table. No new component, completed mark, note, map or extra object.
+10. **Lighting and palette:** Restrained warm apartment practical light with cool reflected moonlight from the established window. No glow on the pendant; silver on the metal is ordinary reflected light only.
+11. **Motion and effects:** Hand closing is the only action. No vibration, heat, sound, opening, projection, signal, aura, image, memory or directional effect.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: —. Exact SFX/ambience: —. Preserve as written; lettering/audio added separately. No text, caption, balloon or SFX glyph in artwork.
+13. **Self-contained image-generation prompt:** Final vertical close-up of Amaya's hand holding the unchanged pendant, Akira's incomplete abstract sketch softly visible on table behind, restrained emotional anime manga composition, no glow, no text.. Japanese manga visual language, expressive but restrained character acting, confident variable-weight ink linework, painterly full-color anime background, intimate cinematic close-up. Vertical Webtoon scroll composition only. Preserve the exact passive pendant and incomplete pencil sketch; no lettering or watermark.
+14. **Negative prompt / prohibitions:** No pendant glow, activation, projection, memory, voice, map, message, completed symbol, new pattern, hidden compartment, extra jewelry, altered pendant design, new clue, chibi gag, photorealism, CGI/3D, extra fingers, text, logos or watermark.
+15. **Continuity handoff:** Amaya has retrieved and retains the pendant from Panel 48; it remains in her hand in Panels 49–50. The sketch remains Akira's incomplete copy and must not resolve the pattern. End on the unresolved space between siblings.
+16. **QC acceptance criteria:** Confirm exact camera/action/dialogue/SFX, correct approved Amaya/pendant reference, five-finger grip, pendant unchanged and passive, sketch incomplete and soft-focus, fixed window light, manga acting and Webtoon final-scroll pause. Reject any activation or additional symbol.
+
 ## 6. Chapter-end state
 
 - Akira has secretly examined the Moonveil Pendant and observed a faint, incomplete subsurface pattern visible only at one particular moonlight angle.
