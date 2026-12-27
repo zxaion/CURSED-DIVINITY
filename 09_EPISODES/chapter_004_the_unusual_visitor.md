@@ -12,7 +12,7 @@
 **Chapter:** 004  
 **Script status:** DRAFT — assistant-authored under delegated creative authority; pending publisher review  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
-**Target:** 50 panels · vertical scroll · English master  
+**Target:** 53 panels · vertical scroll · English master  
 **Primary location:** Kurogane apartment  
 **Relative chronology:** Follows Chapter 003; exact date and elapsed interval remain OPEN  
 **Characters:** Akira Kurogane, Amaya Kurogane, one unidentified visitor  
@@ -24,7 +24,7 @@
 
 Turn the unease seeded by the watcher into a direct intrusion into the siblings' private space. Akira returns to the apartment and notices small physical inconsistencies: an unfamiliar shoe mark, a cupboard left ajar, and a disturbed drawer associated with the pendant. Nothing is missing. He checks the locks and the apartment camera, finding a short corrupted interval that cannot establish who entered or how.
 
-A formally dressed visitor arrives and politely asks for “Miss Amahara.” Akira has never heard the name. The visitor does not threaten him, force entry, or explain their purpose. They study Akira briefly, leave a plain card with no readable contact information, and depart. Amaya returns, recognizes the seriousness of the encounter, and tells Akira to deny knowing anything about their family if questioned.
+A formally dressed visitor arrives during the same midday-to-late-afternoon period and politely asks for “Miss Amahara.” Akira has never heard the name. The visitor does not threaten him, force entry, or explain their purpose. They study Akira briefly, leave a plain card with no readable contact information, and depart. Amaya returns, recognizes the seriousness of the encounter, and tells Akira to deny knowing anything about their family if questioned.
 
 **Tone:** domestic realism sliding into quiet threat. The visitor should be controlled and courteous, not theatrical or openly villainous. The tension comes from what Akira cannot verify.
 
@@ -44,7 +44,7 @@ A formally dressed visitor arrives and politely asks for “Miss Amahara.” Aki
 
 ## 3. Visual direction
 
-Use the approved Japanese manga / Japanese manga illustration with vertical Webtoon paneling direction. Keep apartment geography consistent with Chapters 002–003. Use restrained morning-to-daylight continuity; do not invent an exact clock time.
+Use the approved Japanese manga / Japanese manga illustration with vertical Webtoon paneling direction. Keep apartment geography consistent with Chapters 002–003. Use one continuous midday-to-late-afternoon timeline. Begin in midday natural light and let the light gradually warm and lower toward late afternoon; do not show midday, late afternoon, night, or an exact clock time.
 
 **AKIRA:** Match approved reference exactly: layered messy deep-black hair, deep-black eyes, youthful refined face, lean build. Approved revised canonical daily outfit when outside; the revised canonical daily outfit in all scenes. No new permanent accessories.
 
@@ -65,7 +65,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - **Visual:** The apartment building sits in an ordinary neighborhood. Akira approaches from the sidewalk with his bag over one shoulder.
 - **Dialogue:** None.
 - **SFX:** Distant traffic.
-- **Image prompt:** Japanese manga illustration style with vertical Webtoon scroll paneling establishing shot of a modest contemporary apartment building on an ordinary neighborhood street, Akira approaching with a shoulder bag, calm daylight, cinematic but grounded, no text.
+- **Image prompt:** Japanese manga illustration style with vertical Webtoon scroll paneling establishing shot of a modest contemporary apartment building on an ordinary neighborhood street, Akira approaching with a shoulder bag, calm midday natural light, cinematic but grounded, no text.
 
 ### PANEL 02
 - **Camera:** Medium rear three-quarter shot.
@@ -82,11 +82,11 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - **Image prompt:** Detailed vertical WEBTOON close-up of a normal apartment door lock as a key turns, realistic metal and wood texture, no damage, no text.
 
 ### PANEL 04
-- **Camera:** Interior wide shot from behind the door.
-- **Visual:** Akira enters. The apartment looks normal at first glance.
+- **Camera:** Interior wide shot from behind the door, 28–35 mm equivalent, eye-level, master axis from the entrance toward the living area and kitchen.
+- **Visual:** Akira enters. The apartment looks normal at first glance. A small ordinary home-security camera is already visible, very subtly mounted high on the wall near the entrance and aimed toward the doorway; it is a background continuity detail, not the focal point.
 - **Dialogue:** Akira: “I'm home.”
 - **SFX:** Door closes softly.
-- **Image prompt:** Premium anime-stylized wide interior view from behind an apartment door as Akira enters a modest, familiar home, kitchen and hallway layout consistent with prior chapters, no text.
+- **Image prompt:** Japanese manga illustration with vertical Webtoon scroll paneling, wide interior establishing view from behind the apartment door as Akira enters the familiar Kurogane home. Preserve the established compact entrance, hallway, living area and kitchen geography. Include one small ordinary home-security camera faintly visible high on the entrance-side wall in the background, easy to overlook but clearly present on inspection. Midday natural light beginning the chapter's gradual progression toward late afternoon, grounded domestic atmosphere, no text, no supernatural effects.
 
 ### PANEL 05
 - **Camera:** Low close-up at floor level.
@@ -1485,7 +1485,7 @@ The following pass refines staging and image-generation consistency only. It doe
 
 1. **Panel ID / story beat / purpose:** CH004-P37. The card lies inside a clear sleeve or beneath a clean glass on the table. Akira's notebook is open beside it.
 2. **Scroll function / format:** standard vertical WEBTOON panel, approximate 4:3; one captured instant, with negative space reserved for mobile lettering.
-3. **Location / time / weather:** Kurogane apartment interior, kitchen table and entrance, later daylight; Amaya returns after the visitor has left. Kurogane apartment: modest contemporary home, same compact entrance/hallway, living area, kitchen and small table established in Chapters 001–003. Keep door, chain/deadbolt, cabinet/drawer, table and hallway geography stable. Daylight only; no exact clock time. Visitor remains outside the threshold. Weather remains ordinary unless the source explicitly shows otherwise.
+3. **Location / time / weather:** Kurogane apartment interior, kitchen table and entrance, late-afternoon natural light; Amaya returns after the visitor has left. Kurogane apartment: modest contemporary home, same compact entrance/hallway, living area, kitchen and small table established in Chapters 001–003. Keep door, chain/deadbolt, cabinet/drawer, table and hallway geography stable. Daylight only; no exact clock time. Visitor remains outside the threshold. Weather remains ordinary unless the source explicitly shows otherwise.
 4. **POV / camera:** Medium shot, kitchen table. Use an objective camera unless the source explicitly identifies character POV or over-shoulder. State a single stable camera axis; do not cross the established axis in adjacent dialogue/action panels. Natural 35–70 mm equivalent perspective unless macro/peephole is specified.
 5. **Composition / blocking:** The card lies inside a clear sleeve or beneath a clean glass on the table. Akira's notebook is open beside it. Preserve clear foreground/midground/background separation, safe crop around faces/hands/story props, and a clean negative-space zone for later lettering. Do not add an extra person or prop.
 6. **Character identity / appearance / references:** Akira Kurogane — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and canonical outfit `04_CHARACTERS/akira_daily_outfit.md`. Age presentation 17; youthful refined face; tall lean-athletic proportions; medium-length layered messy deep-black hair and deep-black eyes. Exact outfit: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. No extra accessories. Keep identity and outfit identical in all panels.
