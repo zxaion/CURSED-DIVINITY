@@ -1549,3 +1549,12 @@ The chapter ends privately with Amaya's hand trembling and a faint crescent-shap
 **Finding:** PASS. Akira's protective choice and Amaya's bounded Lunar Echo expression are maintained; no full awakening, named technique, or faction identification is introduced.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
+
+## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
+**Verdict:** PASS WITH CARRY-FORWARD CONTROLS.
+- Structural source: 50 sequential narrative panels (01–50); 50 matching 16-field locks retained.
+- The red-eyed entity remains unidentified and is not retrospectively matched to the Chapter 008 watcher or any earlier visitor. Its “lunar bloodline” language is a claim, not full lore exposition.
+- Akira remains Stage 0 and physically outmatched; the portable sign stand is a momentary barrier, not a weapon technique or repeatable counter.
+- Amaya's silver pulse is brief, involuntary, defensive and costly; it only makes the entity recoil. No stable Stage I technique, healing, domain, threshold manipulation or lasting Lunar Scar is established. Crescent afterimage fades.
+- Japanese manga acting may heighten the siblings' reactions where the beat allows, but the danger sequence remains tense rather than comedic. Webtoon applies to vertical panel flow only.
+- **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
