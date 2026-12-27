@@ -51,26 +51,20 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 # 4. PANEL-BY-PANEL SCRIPT
 
 ### PANEL 01
-- **Camera:** Extreme wide vertical shot, apartment interior.
-- **Visual:** The damaged apartment is silent. Furniture is overturned, glass is scattered, and the entry door hangs crooked. No people are visible.
+- **Camera:** Rear three-quarter medium-wide shot from the service-corridor junction, eye level.
+- **Visual:** The threshold is gone and the corridor is empty. Akira, still injured and unsteady, moves away from the damaged corridor toward the building's ordinary exit. He holds the recovered Moonveil Pendant securely in one hand.
 - **Dialogue:** —
-- **SFX:** [SILENCE]
-- **Image prompt:** Empty damaged apartment at night, overturned furniture, scattered broken glass, crooked entry door, cinematic vertical anime manhwa, quiet aftermath, no people.
-- **Visual execution detail:**
-  - **Composition/camera:** Establishing extreme-wide vertical frame from just inside the apartment entry, camera at standing eye level. Keep the doorway and crooked door in the upper third; overturned furniture and scattered glass lead the eye into the empty living area.
-  - **Staging/continuity:** No character silhouette, responder, or visible movement. Use the same damage positions in all later apartment views. Leave negative space where a person would normally stand.
-  - **Lighting/finish:** Cool low-key night ambience with a narrow natural moonlight source; quiet painterly surfaces, readable silhouettes, no dramatic supernatural color.
+- **SFX:** Uneven footsteps
+- **Image prompt:** Rear three-quarter medium-wide view of injured Akira Kurogane limping away from an empty damaged service corridor toward an ordinary building exit, one hand securely holding a small dark pendant, no barrier or portal, subdued night lighting, Japanese manga visual language, vertical Webtoon paneling, no text.
+- **Continuity:** Continue directly from Chapter 019's final corridor state. The threshold and barrier have closed/vanished. Akira has recovered the passive pendant. He does not encounter Amaya or any pursuer.
 
 ### PANEL 02
-- **Camera:** Low close-up, floor level.
-- **Visual:** A small piece of glass rests beside a fallen cushion. Dust drifts through a thin line of moonlight.
+- **Camera:** Exterior long shot at street level, viewed from the opposite sidewalk.
+- **Visual:** Akira reaches the exterior of the Kurogane apartment building by an ordinary route. He remains alone, injured, and visibly exhausted, with the pendant in his hand. The street is physically ordinary; no barrier, threshold, or supernatural effect remains.
 - **Dialogue:** —
-- **SFX:** —
-- **Image prompt:** Floor-level close-up of glass fragment beside fallen cushion, dust in narrow moonlight, restrained painterly anime manhwa.
-- **Visual execution detail:**
-  - **Composition/camera:** Floor-level macro, shallow depth of field. Place the glass fragment in the lower foreground beside the fallen cushion; moonlight cuts diagonally through dust in the background.
-  - **Staging/continuity:** Glass remains a small isolated fragment, not a dangerous field of shards. Cushion orientation must match the wide establishing view.
-  - **Lighting/finish:** A single narrow cool highlight on glass; dust is ordinary airborne dust, not glowing particles or magical residue.
+- **SFX:** Distant traffic
+- **Image prompt:** Night exterior of a contemporary apartment building, Akira Kurogane approaching alone from the sidewalk with a guarded injured posture and a small dark pendant in one hand, ordinary streetlights and distant traffic, no portal, no barrier, Japanese manga visual language, vertical Webtoon paneling, no text.
+- **Continuity:** This is a brief location bridge after Chapter 019. The exact route and elapsed travel time are not specified. Do not imply teleportation, supernatural transport, rescue, or a new encounter.
 
 ### PANEL 03
 - **Camera:** Medium shot from the hallway.
@@ -660,41 +654,41 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 
 ### PANEL 01 — VISUAL EXECUTION LOCK
 
-1. **Panel ID and story beat:** Chapter 020 / Panel 01. — Narrative purpose: make the abduction's absence and procedural aftermath emotionally legible without advancing the mystery beyond established evidence.
-2. **Scroll function and format:** Vertical WEBTOON; tall / full-bleed emphasis; preserve a deliberate quiet-scroll rhythm, with no extra montage or multi-instant composite.
-3. **Location and time:** Damaged apartment interior, night; fixed apartment layout from Chapters 017–019. Weather and exact clock time are not established; do not add date/time labels.
-4. **POV and camera:** — Objective camera; no subjective supernatural viewpoint. Maintain the established scene axis; no unexplained 180-degree reversal.
-5. **Composition and blocking:** — Frame as —; preserve clear foreground/midground/background separation, a readable focal subject, safe mobile crop and balloon-safe negative space. Panel source execution notes: - **Composition/camera:** Establishing extreme-wide vertical frame from just inside the apartment entry, camera at standing eye level. Keep the doorway and crooked door in the upper third; overturned furniture and scattered glass lead the eye into the empty living area.   - **Staging/continuity:** No character silhouette, responder, or visible movement. Use the same damage positions in all later apartment views. Leave negative space where a person would normally stand.   - **Lighting/finish:** Cool low-key night ambience with a narrow natural moonlight source; quiet painterly surfaces, readable silhouettes, no dramatic supernatural color.
-6. **Character identity and appearance:** No character is required in the focal composition; if a partial human element is shown, it must be limited to the source-described hand/arm and must not introduce a new identity. Approved visual references: No character sheet required for this object/environment-only panel.
-7. **Pose and action:** Capture one instant only: — Hands are not a focal action; keep any visible hands relaxed, anatomically correct, and consistent with body orientation. Keep shoulder, hip and weight alignment physically plausible; Akira's injured side remains guarded whenever he is standing, sitting, reaching or walking.
-8. **Expression and performance:** No expressive character performance is required unless the source panel explicitly includes a person; keep the focal object/environment emotionally restrained.
-9. **Environment and props:** — Preserve the exact described furniture, debris, device, record, notebook, cloth, pendant and key positions. Use ordinary modern materials and realistic scale; no new clue or decorative symbol.
-10. **Lighting and palette:** Cool subdued night ambience and natural moonlight; emergency red/blue washes only when sourced from vehicles outside. Maintain restrained low-key contrast. Match adjacent panels' light direction and temperature.
-11. **Motion and effects:** NONE beyond the stillness inherent in the composition.
-12. **Dialogue / narration / SFX:** Dialogue exactly: —. SFX/ambience exactly: —. Add lettering separately in the listed reading order; do not render text, balloons or SFX inside generated artwork. 
-13. **Image-generation prompt:** — Preserve the approved SEVEN SAGA painterly anime/manhwa visual language, correct character reference and canonical outfit where applicable, exact camera/composition, realistic anatomy and prop scale. Clean artwork only; no text, lettering, balloons, SFX, logos or watermark.
-14. **Negative prompt / prohibitions:** No Amaya present-day cutaway or location reveal; no new faction or clue; no supernatural ability, aura, perception or combat; no pendant glow, activation, message, map, signal or readable symbol; no secret police knowledge; no graphic injury; no extra props, random text, logos, watermarks, malformed anatomy.
-15. **Continuity handoff:** Opening geography anchor: establish damaged doorway, overturned furniture and glass positions for all apartment returns. Preserve screen direction, hand/prop custody, costume, injury, time progression and character knowledge into the next panel.
-16. **QC acceptance criteria:** (a) panel depicts only the stated single beat; (b) camera and spatial axis are unambiguous; (c) approved identity/outfit and injury continuity are correct where visible; (d) props and evidence remain in correct custody and position; (e) no prohibited reveal/effect/text is present; (f) dialogue and SFX match the source script exactly.
+1. **Panel ID and story beat:** Chapter 020 / Panel 01. Akira leaves the now-empty service corridor after the threshold closes; this is the physical transition out of Chapter 019's final location.
+2. **Scroll function and format:** Vertical Webtoon; medium-tall transition panel, 9:16 composition within a vertical scroll. Use a deliberate down-scroll exit beat, not a splash-page reveal.
+3. **Location and time:** The same narrow service corridor and ordinary building exit established in Chapter 019; night. The threshold and barrier are already gone.
+4. **POV and camera:** Objective rear three-quarter medium-wide view from the corridor junction, eye-level. Keep the corridor axis consistent with Chapter 019; exit remains ahead of Akira.
+5. **Composition and blocking:** Akira occupies the middle distance, moving away from the empty corridor toward the ordinary exit. The empty threshold area remains visible behind him. No pursuer, Amaya, operative, or new figure. Leave clear negative space around the corridor opening.
+6. **Character identity and appearance:** Akira Kurogane, approved face, layered messy deep-black hair, deep-black eyes, tall lean-athletic build. Canonical outfit: predominantly black zip-front hooded jacket with one narrow light stripe only on upper back, plain white crew-neck T-shirt, black cargo joggers with narrow cobalt-blue hanging straps, black/white/blue high-top sneakers. Attach `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+7. **Pose and action:** Capture one instant of Akira limping carefully away from the corridor, injured side guarded, one hand securely holding the recovered Moonveil Pendant. Natural weight shift and limited stride; no sudden recovery.
+8. **Expression and performance:** Exhausted, stunned, and focused on getting out. Use restrained manga facial acting; no heroic grin or exaggerated rage.
+9. **Environment and props:** Same service-corridor walls, damaged floor and ordinary exit from Chapter 019. Pendant remains a small inert physical object in Akira's hand. No new bag, weapon, clue, or device.
+10. **Lighting and palette:** Low ordinary building practical light with subdued cool night spill. No supernatural illumination, bloom, or colored energy.
+11. **Motion and effects:** Only natural limping movement and slight clothing motion. No portal residue, particles, speed lines, or aura.
+12. **Dialogue / narration / SFX:** Dialogue: —. SFX: “Uneven footsteps”. Lettering is added separately; generated art contains no text or balloons.
+13. **Image-generation prompt:** Rear three-quarter medium-wide view of Akira Kurogane limping away from the empty damaged service corridor toward the ordinary building exit, holding a small dark inactive pendant securely in one hand, guarded injured posture, exact canonical black hoodie/jacket, white T-shirt, black cargo joggers with cobalt straps, black-white-blue high-top sneakers, Japanese manga visual language, vertical Webtoon paneling, painterly full-color manga illustration, clean anatomy, no text.
+14. **Negative prompt / prohibitions:** No Amaya, no operatives, no pursuer, no barrier, no portal, no teleportation, no new injury, no visible blood, no power, no glow, no pendant activation, no extra props, no text, no balloons, no logos, no watermark, no malformed hands.
+15. **Continuity handoff:** The corridor remains empty behind Akira. The pendant is in Akira's custody. He moves toward an ordinary exit; next panel establishes the exterior return to the Kurogane apartment building. Injury and Stage 0 status remain unchanged.
+16. **QC acceptance criteria:** Match Chapter 019 corridor geometry and screen direction; show only Akira and the passive pendant; preserve injury-limited gait and canonical outfit; no supernatural travel or additional character; no continuity jump within the captured instant.
 
 ### PANEL 02 — VISUAL EXECUTION LOCK
 
-1. **Panel ID and story beat:** Chapter 020 / Panel 02. — Narrative purpose: make the abduction's absence and procedural aftermath emotionally legible without advancing the mystery beyond established evidence.
-2. **Scroll function and format:** Vertical WEBTOON; standard panel; preserve a deliberate quiet-scroll rhythm, with no extra montage or multi-instant composite.
-3. **Location and time:** Damaged apartment interior, night; fixed apartment layout from Chapters 017–019. Weather and exact clock time are not established; do not add date/time labels.
-4. **POV and camera:** — Objective camera; no subjective supernatural viewpoint. Maintain the established scene axis; no unexplained 180-degree reversal.
-5. **Composition and blocking:** — Frame as —; preserve clear foreground/midground/background separation, a readable focal subject, safe mobile crop and balloon-safe negative space. Panel source execution notes: - **Composition/camera:** Floor-level macro, shallow depth of field. Place the glass fragment in the lower foreground beside the fallen cushion; moonlight cuts diagonally through dust in the background.   - **Staging/continuity:** Glass remains a small isolated fragment, not a dangerous field of shards. Cushion orientation must match the wide establishing view.   - **Lighting/finish:** A single narrow cool highlight on glass; dust is ordinary airborne dust, not glowing particles or magical residue.
-6. **Character identity and appearance:** No character is required in the focal composition; if a partial human element is shown, it must be limited to the source-described hand/arm and must not introduce a new identity. Approved visual references: No character sheet required for this object/environment-only panel.
-7. **Pose and action:** Capture one instant only: — Hands are not a focal action; keep any visible hands relaxed, anatomically correct, and consistent with body orientation. Keep shoulder, hip and weight alignment physically plausible; Akira's injured side remains guarded whenever he is standing, sitting, reaching or walking.
-8. **Expression and performance:** No expressive character performance is required unless the source panel explicitly includes a person; keep the focal object/environment emotionally restrained.
-9. **Environment and props:** — Preserve the exact described furniture, debris, device, record, notebook, cloth, pendant and key positions. Use ordinary modern materials and realistic scale; no new clue or decorative symbol.
-10. **Lighting and palette:** Cool subdued night ambience and natural moonlight; emergency red/blue washes only when sourced from vehicles outside. Maintain restrained low-key contrast. Match adjacent panels' light direction and temperature.
-11. **Motion and effects:** NONE beyond the stillness inherent in the composition.
-12. **Dialogue / narration / SFX:** Dialogue exactly: —. SFX/ambience exactly: —. Add lettering separately in the listed reading order; do not render text, balloons or SFX inside generated artwork. 
-13. **Image-generation prompt:** — Preserve the approved SEVEN SAGA painterly anime/manhwa visual language, correct character reference and canonical outfit where applicable, exact camera/composition, realistic anatomy and prop scale. Clean artwork only; no text, lettering, balloons, SFX, logos or watermark.
-14. **Negative prompt / prohibitions:** No Amaya present-day cutaway or location reveal; no new faction or clue; no supernatural ability, aura, perception or combat; no pendant glow, activation, message, map, signal or readable symbol; no secret police knowledge; no graphic injury; no extra props, random text, logos, watermarks, malformed anatomy.
-15. **Continuity handoff:** Carry forward exact room damage, prop positions, injury, clothing disarray, pendant custody and night lighting; change only the action stated in this panel. Preserve screen direction, hand/prop custody, costume, injury, time progression and character knowledge into the next panel.
-16. **QC acceptance criteria:** (a) panel depicts only the stated single beat; (b) camera and spatial axis are unambiguous; (c) approved identity/outfit and injury continuity are correct where visible; (d) props and evidence remain in correct custody and position; (e) no prohibited reveal/effect/text is present; (f) dialogue and SFX match the source script exactly.
+1. **Panel ID and story beat:** Chapter 020 / Panel 02. Establish Akira's ordinary return to the Kurogane apartment building after leaving the service corridor.
+2. **Scroll function and format:** Vertical Webtoon; tall exterior transition, 9:16 composition. Use a quiet establishing beat to separate the service corridor from the apartment interior.
+3. **Location and time:** Exterior of the Kurogane apartment building, night. Exact elapsed time and travel route remain unspecified.
+4. **POV and camera:** Objective street-level long shot from the opposite sidewalk, facing the building entrance. Natural 35–50mm perspective; no dramatic lens distortion.
+5. **Composition and blocking:** Show the recognizable ordinary apartment façade and entrance. Akira approaches alone from the sidewalk, small in frame but identifiable by outfit and posture. No other character approaches him.
+6. **Character identity and appearance:** Akira Kurogane, approved face and layered messy deep-black hair, deep-black eyes, tall lean-athletic build. Canonical outfit: predominantly black zip-front hooded jacket with one narrow light stripe only on upper back, plain white crew-neck T-shirt, black cargo joggers with narrow cobalt-blue hanging straps, black/white/blue high-top sneakers. Attach `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+7. **Pose and action:** Akira walks toward the entrance with a careful, guarded gait, pendant held in one hand. Do not imply he has recovered or is moving normally.
+8. **Expression and performance:** If his face is visible, keep it tired and emotionally blank from shock. No confident or triumphant expression.
+9. **Environment and props:** Ordinary sidewalk, apartment façade, entrance and streetlights. Pendant remains small, dark and passive. Do not add police vehicles yet; responders enter later in the chapter.
+10. **Lighting and palette:** Ordinary night street lighting with cool ambient shadows and restrained warm windows. No magical colors or special glow.
+11. **Motion and effects:** Natural walking only; traffic ambience may be implied. No supernatural effects, speed lines, particles, or visual distortion.
+12. **Dialogue / narration / SFX:** Dialogue: —. SFX: “Distant traffic”. Add lettering separately; no generated text or signage.
+13. **Image-generation prompt:** Night exterior long shot of the Kurogane apartment building from across the ordinary street, Akira Kurogane approaching alone with a guarded injured gait, small dark pendant held in one hand, ordinary streetlights and warm apartment windows, Japanese manga visual language, vertical Webtoon paneling, painterly full-color illustration, no readable signs or text.
+14. **Negative prompt / prohibitions:** No portal, barrier, teleportation, supernatural transport, pursuers, Amaya, operatives, police presence, new clue, pendant glow, injury recovery, text, balloons, logos, watermarks, or malformed anatomy.
+15. **Continuity handoff:** Akira has reached the Kurogane apartment building by an ordinary route. The next panel cuts inside to the damaged apartment; do not add a precise travel time or explain an unshown route.
+16. **QC acceptance criteria:** Building and street remain ordinary; Akira's injury and outfit match Chapter 019; pendant custody remains with Akira; no new character or supernatural effect; location transition is clear and readable.
 
 ### PANEL 03 — VISUAL EXECUTION LOCK
 
