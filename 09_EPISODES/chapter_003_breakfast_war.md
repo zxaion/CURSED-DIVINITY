@@ -388,7 +388,7 @@ Use the approved Japanese manga illustration with vertical Webtoon paneling visu
 - **Text:** None.
 - **SFX:** Traffic passing.
 - **Image prompt:** Japanese manga illustration with vertical Webtoon paneling long-lens view across an ordinary street, Amaya walking in the middle distance, an unidentified observer partly concealed near a building edge in the foreground, face fully obscured, no insignia, no text.
-- **Continuity:** Keep the observer anonymous. Do not compare or reproduce a silhouette, clothing outline, or identifying detail from another chapter.
+- **Continuity:** Keep the observer anonymous. Do not reveal identifying visual details.
 
 ### PANEL 47
 - **Shot / camera:** Close-up, over-the-shoulder behind watcher.
@@ -730,7 +730,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 **PANEL 46 — Observer continuity**
 - **Composition:** Long-lens view across the road. Amaya remains the primary midground subject; watcher is partly obscured at a building edge in foreground.
 - **Identity concealment:** Keep face entirely outside frame or hidden by crop/shadow. No distinctive insignia, footwear, jewelry, or costume details that could identify the watcher.
-- **Continuity:** Keep the observer anonymous. Do not compare or reproduce a silhouette, clothing outline, or identifying detail from Chapter 002.
+- **Continuity:** Keep the observer anonymous. Do not reveal identifying visual details.
 - **Camera:** Compressed perspective, static viewpoint. Avoid revealing exact watcher position beyond the immediate visual needed.
 
 **PANEL 47 — Phone raised**
@@ -771,7 +771,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 4. **Wardrobe continuity:** Akira wears the same the revised canonical daily outfit throughout the apartment sequence. Amaya wears the same latest owner-approved canonical daily outfit in the apartment and outdoors; she does not change clothes between scenes.
 5. **Prop ledger:** Bread bag and remaining bread; two plates; fruit bowl; breakfast plate; refrigerator list; pencil; phone; grocery list; plain envelope and folded note; prepared food container; Akira's school bag (on dining chair from P24, used in P35, remains there through P44); wall clock; Amaya's separate handbag; apartment door; watcher phone. Keep quantities, positions, and custody consistent.
 6. **Pendant restriction:** Moonveil Pendant remains wrapped in its usual drawer at home and is not worn, carried, exposed, outlined, or scanned in this chapter. No pendant appears in the street sequence.
-7. **Watcher restriction:** The observer remains anonymous; do not match or compare their silhouette or clothing with Chapter 002. Keep face, identity, faction, species, motive, and exact location unknown. The phone is directed at Amaya, not the pendant; scan result and capability remain unknown.
+7. **Watcher restriction:** The observer remains anonymous. Keep face, gender, identifying clothing, faction, species, motive, and exact location unknown. The phone is directed at Amaya herself; scan result and device capability remain unknown.
 8. **Anatomy:** Every visible hand must have correct wrist alignment, natural grip, and five distinct fingers when fully visible. Pay special attention to plates, pencil, envelope, bag strap, door handle and phone.
 9. **Time and geography:** All apartment and street scenes remain in the same morning. The street outside must visually match the modest apartment building and ordinary neighborhood direction established earlier.
 10. **Lettering:** Add dialogue, thought text and SFX in Clip Studio Paint after artwork. No generated words, balloons, logos, watermarks or legible phone interfaces.
@@ -813,7 +813,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 - [ ] Kitchen, table, refrigerator, hallway, bathroom door, and apartment entrance remain spatially consistent.
 - [ ] Breakfast props and grocery list remain consistent across panels.
 - [ ] Envelope contains no legible denomination or exact amount.
-- [ ] Watcher remains anonymous without matching or comparing silhouette/clothing to Chapter 002.
+- [ ] Watcher remains anonymous; no face, gender, identifying clothing, insignia, faction, or motive is revealed.
 - [ ] Phone is directed at Amaya, not the pendant; interface contains no readable text, identification, successful result, or invented symbol.
 - [ ] Moonveil Pendant remains wrapped in its home drawer; no pendant or necklace is visible or scanned in the street sequence.
 - [ ] Hands, fingers, utensils, bag straps, envelope, and phone pass anatomy/prop QC.
@@ -1705,20 +1705,20 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 
 ### VISUAL LOCK — PANEL 46 — ANONYMOUS OBSERVER
 
-1. **Panel ID / story beat / purpose:** CH003-P46. Establish that the observer from Chapter 002 is watching Amaya from across the road while remaining entirely anonymous.
+1. **Panel ID / story beat / purpose:** CH003-P46. Establish that an unidentified observer is watching Amaya from across the road while remaining entirely anonymous.
 2. **Scroll function / format:** Long-lens exterior 2:3; restrained surveillance reveal.
 3. **Location / time:** Ordinary neighborhood street across from the apartment building, later morning.
 4. **POV / camera:** Objective compressed static long-lens view from across the road; no identifiable watcher POV.
 5. **Composition / blocking:** Amaya remains the primary midground subject on the sidewalk. A vague, partially occluded human presence occupies a small foreground edge; crop excludes the face and distinctive features.
-6. **Character identity / appearance / references:** Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md; long silver-lavender hair, violet eyes, dark-violet star earrings; cool lavender cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. The observer is anonymous and has no approved character sheet; do not assign gender, face, costume, insignia, footwear, accessories, faction, or identity.
+6. **Character identity / appearance / references:** Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md; long silver-lavender hair, violet eyes, dark-violet star earrings; cool lavender cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. The observer remains anonymous and has no approved character sheet; do not assign gender, face, costume, insignia, footwear, accessories, faction, or identity.
 7. **Pose / action:** Amaya walks at an ordinary pace. The observer remains partly concealed and does not approach.
 8. **Expression / performance:** Amaya is unaware and looks toward her destination. The observer's expression and intention cannot be seen.
-9. **Environment / props:** Same ordinary road, building edge and sidewalk established in P45. The observer is only an indistinct presence; do not reproduce or compare any silhouette or clothing from Chapter 002.
+9. **Environment / props:** Same ordinary road, building edge and sidewalk established in P45. The observer is only an indistinct, partially occluded presence; do not add identifying visual details.
 10. **Lighting / palette:** Neutral morning daylight, ordinary city colors; no noir treatment.
 11. **Motion / effects:** Amaya walking; observer stationary; no effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Traffic passing.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
-13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, painterly ordinary street background, coherent perspective and natural anatomy. One standalone still panel, later morning, viewed from across the road with compressed long-lens perspective. Amaya is the clear midground subject walking along the sidewalk. At one near frame edge, show only a vague, partially occluded human presence behind a building edge; crop out the face and all distinctive features. Amaya: attach approved Amaya identity sheet and canonical outfit reference; long silver-lavender hair, violet eyes, dark-violet star earrings, cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. The observer has no identifiable gender, face, clothing details, insignia, accessories, or character reference. Do not match or compare any prior silhouette or clothing. Amaya remains unaware; the observer does not approach. Neutral morning daylight, no noir shadows, no supernatural effects, no readable text, no balloons, no SFX lettering, no logos or watermark.”
-14. **Negative prompt / prohibitions:** No watcher face, gender, identifiable clothing, silhouette comparison, insignia, footwear, jewelry, Veil likeness, weapon, faction clue, scan graphic, supernatural effects, text, balloons, logos or watermark.
+13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, painterly ordinary street background, coherent perspective and natural anatomy. One standalone still panel, later morning, viewed from across the road with compressed long-lens perspective. Amaya is the clear midground subject walking along the sidewalk. At one near frame edge, show only a vague, partially occluded human presence behind a building edge; crop out the face and all distinctive features. Amaya: attach approved Amaya identity sheet and canonical outfit reference; long silver-lavender hair, violet eyes, dark-violet star earrings, cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. The observer has no identifiable gender, face, clothing details, insignia, accessories, or character reference. Do not add identifying visual details to the observer. Amaya remains unaware; the observer does not approach. Neutral morning daylight, no noir shadows, no supernatural effects, no readable text, no balloons, no SFX lettering, no logos or watermark.”
+14. **Negative prompt / prohibitions:** No watcher face, gender, identifiable clothing, insignia, footwear, jewelry, Veil likeness, weapon, faction clue, scan graphic, supernatural effects, text, balloons, logos or watermark.
 15. **Continuity handoff:** P47 moves behind the anonymous observer as a phone is raised toward Amaya; keep the observer's identity concealed.
 16. **QC acceptance criteria:** Amaya remains clear and unaware; observer remains unidentifiable; no comparison with Chapter 002's silhouette or clothing.
 
@@ -1770,14 +1770,14 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 6. **Character identity / appearance / references:** Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md; long voluminous wavy silver-lavender hair, violet eyes, approved face and dark-violet star-shaped dangling earrings; cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes.
 7. **Pose / action:** Amaya walks naturally with her head facing her destination and hands relaxed; no object is carried other than her established handbag.
 8. **Expression / performance:** Neutral and unaware; no glance toward camera or observer.
-9. **Environment / props:** Ordinary sidewalk and street background; canonical outfit and handbag only. No necklace, pendant, or additional object.
+9. **Environment / props:** Ordinary sidewalk and street background; canonical outfit and handbag only.
 10. **Lighting / palette:** Soft morning daylight, natural street colors.
 11. **Motion / effects:** Ordinary walking only; no supernatural effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
-13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, painterly ordinary neighborhood background, coherent perspective and natural anatomy. One standalone still panel on the same sidewalk, later morning. Objective natural side-tracking medium close-up, 50 mm, Amaya framed from head to upper torso with the street behind her; her handbag stays on the same side as in the previous exterior panel; the watcher is outside the composition. Amaya: attach approved identity sheet and canonical outfit reference; long voluminous wavy silver-lavender hair, violet eyes, dark-violet star-shaped dangling earrings, cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. She walks naturally, looking ahead, unaware of surveillance. Do not add a necklace, pendant, or any other carried object. Soft ordinary morning daylight, no supernatural effects, no suggestive framing, no text, no speech balloons, no SFX lettering, no logos or watermark.”
-14. **Negative prompt / prohibitions:** No necklace, pendant, pendant outline, additional accessory, awareness, fear, eye contact with watcher, suggestive crop, supernatural effect, text, balloons, logos or watermark.
+13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, painterly ordinary neighborhood background, coherent perspective and natural anatomy. One standalone still panel on the same sidewalk, later morning. Objective natural side-tracking medium close-up, 50 mm, Amaya framed from head to upper torso with the street behind her; her handbag stays on the same side as in the previous exterior panel; the watcher is outside the composition. Amaya: attach approved identity sheet and canonical outfit reference; long voluminous wavy silver-lavender hair, violet eyes, dark-violet star-shaped dangling earrings, cool lavender knitted cardigan, black high-neck top, black pleated skirt, black tights and simple black shoes. She walks naturally, looking ahead, unaware of surveillance. Do not add any accessory beyond her canonical outfit or her established handbag. Soft ordinary morning daylight, no supernatural effects, no suggestive framing, no text, no speech balloons, no SFX lettering, no logos or watermark.”
+14. **Negative prompt / prohibitions:** No added accessory, awareness, fear, eye contact with watcher, suggestive crop, supernatural effect, text, balloons, logos or watermark.
 15. **Continuity handoff:** P50 returns to the observer's phone in the foreground while Amaya continues away in the background.
-16. **QC acceptance criteria:** Amaya remains unaware; handbag side and canonical black pleated skirt remain consistent; no pendant/necklace or outline appears.
+16. **QC acceptance criteria:** Amaya remains unaware; handbag side and canonical black pleated skirt remain consistent; canonical black pleated skirt is clearly preserved.
 
 ### VISUAL LOCK — PANEL 50 — UNRESOLVED SCAN OF AMAYA
 
@@ -1805,17 +1805,31 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 
 ## PHASE 21 — CROSS-CHAPTER STORY AUDIT (2026-12-27)
 
-**Audit verdict:** PASS WITH CARRY-FORWARD CONTROLS.  
+**Audit verdict:** SUPERSEDED — this PASS applied to the prior revision and is not a current approval.  
 **Structural verification:** 50 sequential narrative panels (01–50); 50 matching 16-field visual locks.  
 **Finding:** The latest revision preserves the sibling-comedy purpose and adds practical financial/emotional pressure without inventing debt, income, or family history. The pendant stays wrapped in its usual drawer. The observer's phone is directed at Amaya herself; scan capability, purpose and result remain unknown.  
-**Cross-chapter controls:** No silhouette/clothing match to Chapter 002 is required. Do not identify the observer, infer successful recognition, or connect the scan to the pendant.  
+**Cross-chapter controls:** The observer remains anonymous. Do not identify the observer, infer successful recognition, or connect the scan to the pendant.  
 **Status:** Script remains DRAFT pending publisher review. The old Phase 20 PASS for the superseded version remains historical only. Artwork, lettering, visual QC and publisher approval remain separate gates.
 
 ## PHASE 22 — OWNER-DIRECTED RE-AUDIT (2026-12-27)
-**Verdict:** PASS WITH CARRY-FORWARD CONTROLS.
+**Verdict:** SUPERSEDED — this PASS applied to the prior revision and is not a current approval.
 - Structural source: 50 sequential narrative panels (01–50); retained 50 detailed panel-by-panel VISUAL EXECUTION REBUILD entries as the production authority.
 - Removed the redundant generic 50-panel lock set with placeholder camera/dialogue/SFX/prompt fields. Story, exact dialogue, SFX and detailed visual execution entries remain unchanged.
 - Sibling-comedy rhythm and practical financial/emotional pressure remain grounded; do not invent debt, income or family history. The pendant remains wrapped in its established drawer and Amaya retains custody.
 - The closing observer scan is aimed at Amaya herself; its method, purpose and outcome remain unknown. Do not connect it to the pendant or identify the observer.
 - Japanese manga acting is required: facial reactions and visual comedy may be heightened in the domestic beats, but must remain character-specific; Webtoon applies only to scroll paneling.
 - **Production status:** Draft pending publisher review. Artwork, lettering, visual QC and approval remain separate gates.
+
+
+## PHASE 23 — OWNER-DIRECTED REVISION (2026-12-27)
+
+**Status:** DRAFT — revision synchronized; re-audit and publisher review pending.
+- Preserved all 50 narrative panels in their original order and preserved every dialogue line except the owner-specified P41 wording, which is “No. Not today.”
+- P02 uses Akira's official canonical daily outfit. Amaya's black pleated skirt is the required default throughout.
+- P10 retains the whole uncut bread slice until P11 performs the division.
+- P24 shows Amaya discreetly placing one envelope and one folded note beside the grocery list; Akira's school bag is already visible on the adjacent chair. The same bag is used at P35 and remains on the chair through the end of the apartment sequence.
+- The Moonveil Pendant remains wrapped in its usual drawer at home. It is not worn, carried, exposed, outlined, or scanned in the street sequence. The phone is directed at Amaya herself; scan result and device capability remain unknown.
+- P46 keeps the observer anonymous without instructions to compare or match appearance against another chapter. P49 contains no pendant, necklace, or under-clothing outline reference.
+- Updated the chapter intent, continuity locks, panel script, 4A visual locks, handoff, character/continuity state, and QC checklist to the same constraints. No lore, character, or power was added.
+- All earlier PASS verdicts for superseded versions are historical and superseded. This revision is not marked PASS.
+- Artwork has not been generated, approved, or signed off. Lettering, visual QC, and publisher approval remain separate production gates.
