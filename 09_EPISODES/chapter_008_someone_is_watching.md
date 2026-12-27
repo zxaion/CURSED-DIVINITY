@@ -777,7 +777,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 
 
-## 8A. MANDATORY 16-FIELD PANEL VISUAL LOCKS — 008 (49/49)
+## 8A. MANDATORY 16-FIELD PANEL VISUAL LOCKS — 008 (50/50)
 
 **Execution status:** Written panel visual specifications complete. Artwork generation, lineart approval, color pass, lettering proofread, adjacent-panel review, and publisher sign-off remain separate production gates.  
 **Approved character references:** Akira — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Use these exact PNGs as attached references whenever the character appears. Canonical wardrobe: `04_CHARACTERS/akira_daily_outfit.md` and `04_CHARACTERS/amaya_daily_outfit.md`.  
