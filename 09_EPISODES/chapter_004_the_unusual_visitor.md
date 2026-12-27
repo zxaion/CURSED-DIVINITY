@@ -459,7 +459,8 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 ### Amaya
 - **Physical condition:** Returns unharmed.
 - **Knowledge:** Recognizes the address “Miss Amahara” as significant; exact knowledge and reason remain undisclosed.
-- **Pendant:** No activation. Drawer disturbance is noted; object remains in its wrapping. Custody remains Amaya's.
+- **Pendant:** No activation, visibility, outline, touch by Akira, or reaction. Amaya inspects the still-closed wrapping without opening it; the pendant remains fully concealed inside it and in her custody.
+- **Drawer check:** Amaya checks the wrapping after seeing Akira's photograph, then closes the same hallway-cabinet drawer. This does not establish that no item was ever removed.
 - **Objective:** Protect Akira by restricting what he tells outsiders. Her wider plan remains OPEN.
 
 ### Unidentified visitor
@@ -486,7 +487,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 - **Pendant restriction:** The pendant is never shown clearly, outlined, touched by Akira, activated, or made to react. It remains fully concealed inside its closed wrapping and in Amaya's custody.
 - **Card custody:** P36 Akira checks the corridor through the peephole, keeps the chain attached while retrieving the card with a tissue, then closes and locks the door. P37 the card is placed inside one transparent clear sleeve only. P50 Amaya transfers the sleeved card flat into an envelope using a tissue; the card is never folded or removed from its sleeve.
 - **Security camera:** A small ordinary home camera is faintly visible in P04 and is the same device examined in P18. Its location, size and orientation do not change.
-- **Time:** The full chapter progresses continuously from midday toward late afternoon. No time outside the continuous midday-to-late-afternoon window is shown.
+- **Time:** The full chapter progresses continuously from midday toward late afternoon. The chapter remains within one continuous midday-to-late-afternoon window; no morning, evening, or night scene is shown.
 - **Visitor mystery:** The visitor remains unidentified; identity, motive, faction, route and method of arrival remain OPEN. “Miss Amahara” remains unexplained. No supernatural event occurs.
 
 ## 6. Production and lettering QC
@@ -854,9 +855,9 @@ The following pass refines staging and image-generation consistency only. It doe
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
 **Chapter:** 004 — The Unusual Visitor  
-**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Historical audit verdict (superseded by the owner-directed Chapter 004 revision below):** PASS — this applied only to the pre-revision 50-panel draft.  
 **Structural verification:** 50 numbered panels; sequential numbering 01–50.  
-**Finding:** PASS. Visitor remains anonymous and non-identifiable; evidence and apartment-prop continuity are explicitly constrained; no identity is retroactively assigned to Batch 09.  
+**Historical finding (superseded):** PASS. This finding applied only to the pre-revision 50-panel draft and is not the current verdict.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
 **Production status:** Existing artwork/lettering/publisher gates remain unchanged; this audit does not imply visual approval.
 
@@ -1710,10 +1711,10 @@ The following pass refines staging and image-generation consistency only. It doe
 3. **Location / time / weather:** Kurogane apartment, kitchen/living area with hallway cabinet visible in the background; late-afternoon natural light, continuous with P44.
 4. **POV / camera:** Over-Amaya's-shoulder medium close-up toward Akira and the phone; maintain the established sibling conversation axis.
 5. **Composition / blocking:** Amaya occupies the near foreground at frame-right; Akira stands or sits frame-left and angles the phone toward her. The phone photograph shows only the familiar drawer and shifted closed cloth wrapping. No readable UI, timestamps or hidden image detail.
-6. **Character identity / appearance / references:** Akira — attach approved Akira sheet and `04_CHARACTERS/akira_daily_outfit.md`; messy layered deep-black hair, deep-black eyes, black zip-front hoodie/jacket, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Amaya — attach approved Amaya sheet and `04_CHARACTERS/amaya_daily_outfit.md`; long wavy silver-lavender hair, violet eyes, dark-violet star earrings, lavender knitted cardigan, black high-neck top, black pleated skirt, black tights, understated black shoes.
+6. **Character identity / appearance / references:** Akira — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and outfit specification `04_CHARACTERS/akira_daily_outfit.md`; messy layered deep-black hair, deep-black eyes, black zip-front hoodie/jacket, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Amaya — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` and outfit specification `04_CHARACTERS/amaya_daily_outfit.md`; long wavy silver-lavender hair, violet eyes, dark-violet star earrings, lavender knitted cardigan, black high-neck top, black pleated skirt, black tights, understated black shoes.
 7. **Pose / action:** Akira's right hand holds the phone upright and angles the screen toward Amaya; left hand relaxed. Amaya leans her gaze toward the screen without touching the phone.
 8. **Expression / performance:** Akira is serious and measured, brows slightly drawn; Amaya's expression shifts from guarded attention to focused concern without panic.
-9. **Environment / props / continuity anchors:** The photo depicts the same hallway-cabinet drawer established in P12–P16. The cloth wrapping remains closed. The real drawer is still closed at this point. No new object or evidence appears.
+9. **Environment / props / continuity anchors:** The photo depicts the same hallway-cabinet drawer established in P12–P16. The cloth wrapping remains closed. The real drawer is still closed at this point. No new object or evidence appears. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE for a dedicated Kurogane apartment hallway-cabinet environment sheet; preserve the existing apartment geometry from the chapter's text and approved prior-panel continuity.
 10. **Lighting / palette:** Soft natural late-afternoon light, warm neutral apartment palette, subtle cool shadows; screen brightness low and non-glowing.
 11. **Motion / effects:** Minimal wrist movement only; no supernatural or decorative effects.
 12. **Dialogue / narration / SFX:** Akira: “Someone may have been here before that.” SFX: Soft phone tap. Lettering added separately; no baked-in text.
@@ -1732,7 +1733,7 @@ The following pass refines staging and image-generation consistency only. It doe
 6. **Character identity / appearance / references:** Amaya — attach approved sheet and `04_CHARACTERS/amaya_daily_outfit.md`; silver-lavender hair, violet eyes, star earrings, lavender cardigan, black high-neck top, black pleated skirt, black tights, black shoes. Akira — attach approved sheet and `04_CHARACTERS/akira_daily_outfit.md`; black hair/eyes, black zip-front jacket, white T-shirt, black cargo joggers with blue straps, black-white-blue high-tops.
 7. **Pose / action:** Amaya uses her right hand to slide the drawer open and her left hand hovers above the closed wrapping without lifting, unfolding or touching it. Akira watches without reaching.
 8. **Expression / performance:** Amaya's eyes narrow slightly in careful inspection; her mouth stays neutral and controlled. Akira remains attentive and uncertain.
-9. **Environment / props / continuity anchors:** Same hallway cabinet and same drawer. One closed dark cloth wrapping remains inside, undisturbed by Amaya. The pendant is completely concealed and remains in Amaya's custody. No other contents are removed.
+9. **Environment / props / continuity anchors:** Same hallway cabinet and same drawer. One closed dark cloth wrapping remains inside, undisturbed by Amaya. The pendant is completely concealed and remains in Amaya's custody. No other contents are removed. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE for a dedicated Kurogane apartment hallway-cabinet environment sheet; preserve the existing apartment geometry from the chapter's text and approved prior-panel continuity.
 10. **Lighting / palette:** Late-afternoon natural light, soft warm key from the apartment window and neutral hallway fill.
 11. **Motion / effects:** Drawer slides open gently; no other movement or effects.
 12. **Dialogue / narration / SFX:** Dialogue: NONE. SFX: Soft drawer slide. Letter separately; no text in artwork.
@@ -1748,10 +1749,10 @@ The following pass refines staging and image-generation consistency only. It doe
 3. **Location / time / weather:** Kurogane apartment hallway cabinet, late afternoon; same established apartment geography.
 4. **POV / camera:** Medium two-shot at cabinet height, objective side angle on the existing axis.
 5. **Composition / blocking:** Amaya stands at the cabinet on frame-right and closes the drawer; Akira remains just behind and to frame-left. Keep the drawer front, both faces and hand action readable.
-6. **Character identity / appearance / references:** Amaya — approved sheet and canonical lavender cardigan, black high-neck top, black pleated skirt, black tights, black shoes, silver-lavender hair, violet eyes and star earrings. Akira — approved sheet and canonical black zip-front jacket, white T-shirt, black cargo joggers with blue straps, black-white-blue high-tops, black hair and eyes.
+6. **Character identity / appearance / references:** Amaya — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` and outfit specification `04_CHARACTERS/amaya_daily_outfit.md`; canonical lavender cardigan, black high-neck top, black pleated skirt, black tights, black shoes, silver-lavender hair, violet eyes and star earrings. Akira — attach approved sheet `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` and outfit specification `04_CHARACTERS/akira_daily_outfit.md`; canonical black zip-front jacket, white T-shirt, black cargo joggers with blue straps, black-white-blue high-tops, black hair and eyes.
 7. **Pose / action:** Amaya's right hand pushes the drawer fully closed. Akira keeps both hands away from the cabinet and answers while looking at the drawer.
 8. **Expression / performance:** Amaya asks with quiet concern, not panic; Akira answers cautiously and precisely, avoiding certainty.
-9. **Environment / props / continuity anchors:** The drawer closes over the still-closed dark cloth wrapping. The pendant remains concealed inside and in Amaya's custody. No item is visibly missing, but the script does not prove that no item was ever removed.
+9. **Environment / props / continuity anchors:** The drawer closes over the still-closed dark cloth wrapping. The pendant remains concealed inside and in Amaya's custody. No item is visibly missing, but the script does not prove that no item was ever removed. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE for a dedicated Kurogane apartment hallway-cabinet environment sheet; preserve the existing apartment geometry from the chapter's text and approved prior-panel continuity.
 10. **Lighting / palette:** Late-afternoon natural light, warm domestic tones and restrained neutral shadows.
 11. **Motion / effects:** One gentle drawer-closing movement; no decorative or supernatural effects.
 12. **Dialogue / narration / SFX:** Amaya: “Was anything taken?” Akira: “Not that I can see.” SFX: Soft wooden slide. Lettering added separately.
