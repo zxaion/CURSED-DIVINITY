@@ -50,8 +50,11 @@ Every ability must define source/path, activation, range/duration, energy cost, 
 NULL GENESIS is not an ordinary Eidolon path and needs separate rules. Amaya's Lunar Authority is a bloodline-linked Divine expression, not an unrestricted source of power. Neither character bypasses all constraints.
 
 
-## Akira's Seven Origin Transformations — concept approved 2026-12-18
-Akira can access seven distinct transformations associated with the Seven Divine Origins: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. These are high-complexity combat states, not ordinary Eidolon paths and not simple costume changes. Their exact source, activation conditions, duration, costs, counters, and whether forms can be combined or chained remain OPEN and require a dedicated balance specification. NULL GENESIS is a separate anomalous soul-expression and does not automatically unlock, fuel, combine with, or dominate the transformations. Do not assume that Akira can freely use all seven from the beginning.
+## Akira's Seven Transformations — concept approved 2026-12-18; roster clarified 2026-12-29
+Akira's seven distinct transformation states are: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara. The roster is a character-power classification and is not a one-to-one restatement of the Seven Divine Origins. The cosmological Seven Origins remain Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis; Resonara belongs to Akira's seven-form roster and does not replace Genesis in cosmology. These seven forms are high-complexity combat states, not ordinary Eidolon paths or simple costume changes. Their exact source, activation conditions, duration, costs, counters, and combination rules remain OPEN. Do not assume Akira can freely use all seven from the beginning.
+
+### Separate final-conflict transformation — NULL GENESIS
+NULL GENESIS is a distinct endgame transformation/manifestation reserved for the final-conflict progression. It is outside Akira's seven-form roster and is not an eighth Origin. Its visual manifestation is documented as NULL AWAKENING / NULL REGALIA in the transformation design file; that design proposal still requires owner approval. Its underlying anomaly mechanics and five-stage progression remain bounded and separate from the seven forms. It does not automatically unlock, fuel, combine with, or dominate any of the seven transformations.
 
 
 ## NULL GENESIS — separate anomalous soul-expression (Phase 9 canon)
