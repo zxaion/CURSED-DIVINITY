@@ -1561,7 +1561,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 ## 2026-12-29 — Asset dependency mapping closeout
 - [x] Complete panel-level text mapping for Chapters 001–084: 4,274 sequential panel rows across 84 scripts.
-- [x] Add exact character-reference paths and outfit-authority links where names are explicitly present in source panel blocks.
+- [x] Add exact character-reference paths and outfit-authority links; distinguish visible identities from speaker-only/mention candidates.
 - [x] Add location and visible/environment dependency cues per panel; record absent/unverified environment-sheet coverage rather than inventing a reference.
 - [x] Add asset catalog and verification queue; synchronize Master Index, Visual Reference Index, master dependency map, asset integrity register, Current State, and Continuity Log.
 - [ ] Verify remaining image binaries visually and technically. Exact supplied-file hash matches are currently confirmed for Akira and Amaya only; pendant candidate and legacy environment-folder images remain unresolved.
