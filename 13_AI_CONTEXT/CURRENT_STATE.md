@@ -1,6 +1,6 @@
 # CURRENT STATE
 
-Last updated: 2026-12-28
+Last updated: 2026-12-29
 
 ## Repository
 - GitHub: https://github.com/zxaion/SEVEN-SAGA
@@ -1931,3 +1931,18 @@ Last updated: 2026-12-28
 - Verified all 125 unique PNG paths referenced by the dependency map exist in the current repository tree.
 - The current Visual Reference Index explicitly confirms publisher approval of uploaded character sheets, including Veil. Corrected the Asset Integrity Register accordingly. Full image decoding and visual identification remain separate technical/visual gates.
 - Next: extract exact visible character/prop dependencies from all panel locks in Chapters 001–084 and map environment/weapon/transformation assets to canon and panel usage. No assets were moved or renamed.
+
+
+## 2026-12-29 — Panel-level asset dependency mapping, Chapters 001–084
+- [x] Created six panel-level dependency maps covering all 84 active episode scripts.
+- [x] Verified **4,274 panel rows** across the six maps; each chapter's mapped panel IDs are sequential with no missing or duplicate IDs in the generated tables.
+- [x] Each row records source chapter path, panel ID, explicit named-character matches to exact repository reference paths, a written location cue, and a visible/environment cue.
+- [x] Added Akira and Amaya's current outfit-authority documents to their panel-level character references.
+- [x] Added explicit panel references for the Hollow Wraith visual-reference use in Chapter 024, Seraphine Noctis in Chapter 046, Shirome Akio in Chapter 065, and Natsuki Kisaragi in Chapter 074.
+- [x] Verified exact Git blob identity matches between publisher-supplied attachments and organized Akira and Amaya identity sheets.
+- [x] Created `11_VISUAL_BIBLE/ASSET_CATALOG_AND_VERIFICATION_QUEUE.md` and linked all six panel maps from the master dependency map, Visual Reference Index, and Master Index.
+- [x] Corrected stale dependency records: Reina Ashford's active scripted introduction is Chapter 076; the Kengo Nishimura / Shunpei Kanda identity discrepancy remains OPEN and no sheet substitution is authorized.
+- **Mapping boundary:** Character assignments are text-derived from the active panel source. The two legacy files in `Enviorment/` are not treated as verified location sheets; one is a pendant candidate and the other remains unclassified. No dedicated environment/location sheet was verified.
+- **Technical boundary:** Full binary decode/visual verification of all remaining image assets is not complete. The supplied pendant attachment is not an exact Git blob match to either repository image in the misnamed folder.
+- **Canon boundary:** No Veil appearance is assigned to Chapters 001–084. No artwork was generated, modified, approved, or archived by this mapping pass.
+- **Next:** Continue paired visual rebuild Chapters 030–031 under the 16-field Japanese manga / Webtoon paneling standard after any required visual-reference verification.
