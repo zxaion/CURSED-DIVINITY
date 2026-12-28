@@ -1910,3 +1910,9 @@ Last updated: 2026-12-28
 - Chapters 003–084 have no chapter-level completion approval recorded in `PRODUCTION_APPROVALS.md`. The artwork tracker has no panel rows for Chapters 003–084; absence of rows is not proof of no off-repository artwork.
 - Declared panel counts in active chapter headers are all within 45–70. This status pass did not perform a full sequential panel-ID or 16-field lock recount across all 84 chapters.
 - Full evidence and caveats: `13_AI_CONTEXT/PRODUCTION_STATUS_RECONCILIATION_001-084.md`. `CHAPTER_STATUS_INDEX.md` refreshed. No scripts or binary artwork were changed.
+
+
+## 2026-12-29 — Chapter 008 staged revision re-verified
+- Re-fetched the active Chapter 008 script. All four owner-directed ranges (P01–P08, P09–P22, P23–P42, P43–P50) are marked complete; 50/50 source panels, detailed execution entries, and 16-field locks are recorded as synchronized.
+- Chapter 008 remains DRAFT pending publisher review. Artwork, lettering, final visual QC, repository image archive, and chapter-level approval remain separate pending states.
+- Next active workstream: build the character/outfit/location/prop-to-chapter dependency map before any large-scale folder migration.
