@@ -23,6 +23,7 @@
 - [Change and Approval Log](00_PROJECT_CONTROL/CHANGE_APPROVAL_LOG.md)
 - [Chapter Status Index](13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md)
 - [Visual Reference Index](11_VISUAL_BIBLE/REFERENCE_INDEX.md)
+- [Asset Integrity Register](11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md)
 
 ## Canon governance
 - [Canon Rules](CANON_RULES.md)
