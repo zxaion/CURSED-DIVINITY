@@ -1,6 +1,6 @@
 # VISUAL REFERENCE INDEX
 
-**Last checked:** 2026-12-28 — asset metadata audit and publisher approval confirmation recorded  
+**Last checked:** 2026-12-29 — panel-level dependency mapping completed for Chapters 001–084; selected supplied-reference hashes checked  
 **Purpose:** Find the authoritative identity, outfit, environment, and prop references before writing panel locks or generating artwork.
 
 ## Reference priority
@@ -33,7 +33,7 @@ The current repository contains the following distinct character-sheet groups:
 
 The written main-cast index defines 73 main-series identities: 62 Batch 01–07, ten integrated Batch 09 identities, and Veil. Batch 08's 17 supplementary identities are not counted again in the main-series total.
 
-See [Asset Integrity Register](ASSET_INTEGRITY_REGISTER.md) for the complete 128-image metadata manifest, integrity findings, and review limits. See [Visual Asset Dependency Map](ASSET_DEPENDENCY_MAP.md) for character-to-sheet, outfit, environment, weapon, transformation, and registered debut dependencies.
+See [Asset Integrity Register](ASSET_INTEGRITY_REGISTER.md) for the complete 128-image metadata manifest, integrity findings, and review limits. See [Visual Asset Dependency Map](ASSET_DEPENDENCY_MAP.md) for character-to-sheet, outfit, environment, weapon, transformation, and registered debut dependencies. The panel-level map is split into [001–014](ASSET_DEPENDENCY_MAP_001-014.md), [015–028](ASSET_DEPENDENCY_MAP_015-028.md), [029–042](ASSET_DEPENDENCY_MAP_029-042.md), [043–056](ASSET_DEPENDENCY_MAP_043-056.md), [057–070](ASSET_DEPENDENCY_MAP_057-070.md), and [071–084](ASSET_DEPENDENCY_MAP_071-084.md). See [Asset Catalog & Visual Verification Queue](ASSET_CATALOG_AND_VERIFICATION_QUEUE.md) for non-character asset classification and outstanding image checks.
 
 ## Character source documents
 - Akira Kurogane: `04_CHARACTERS/akira_kurogane.md`
@@ -64,3 +64,13 @@ For every panel, list only the characters and props actually visible. Attach the
 The publisher has explicitly confirmed that **all character sheets uploaded to this repository are official designs already approved by the publisher**. This applies to the character-sheet assets across the organized main-series batches, supplementary character-design batches, the Veil sheet, and adaptation character-sheet folders. Do not request visual-design approval again for these uploaded sheets. Use the relevant approved sheet as the visual authority for its character.
 
 Approval and file integrity are separate states: the three 2-byte root-level PNG stubs remain technically invalid and must not be used as image inputs. Their invalidity does not revoke approval of the separate organized character sheets. Full binary decoding and technical integrity checks remain pending where not yet performed.
+
+
+## Panel-level reference coverage — checked 2026-12-29
+
+- **4,274 unique panel rows** are mapped across active Chapters 001–084. The maps capture explicit named-character matches, exact repository paths, written location cues, and visible/environment cues.
+- Character mapping is text-derived from active panel source blocks. It is not a claim that every reference image has been visually inspected or that every image is correct for every panel.
+- Exact binary matches against supplied attachments are confirmed for the organized Akira and Amaya identity sheets.
+- The supplied pendant image is a visual candidate only; its binary SHA does not match either PNG in the misnamed `Enviorment/` directory. One repository image remains a pendant candidate and the second remains unclassified. **No dedicated location/environment sheet has been verified.**
+- The 11 weapon/artifact and eight transformation images remain in a visual verification queue; filenames alone do not establish their canon identity or panel use.
+- Veil's sheet is publisher-approved as a visual reference, but the creator-reserved appearance schedule remains strict: no assignment to Chapters 001–084.
