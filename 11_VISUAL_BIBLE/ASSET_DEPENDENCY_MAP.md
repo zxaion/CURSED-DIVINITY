@@ -197,8 +197,8 @@ Do not conflate Haruto Saeki (film-only) with Haruto Shimizu (main series).
 ## 6. Environment, prop, and transformation asset inventory
 
 ### Misfiled / unclassified legacy visual assets
-- `Enviorment/Liontin shet 2.png` — pendant candidate based on the visually inspected publisher-supplied conversation reference; exact repository binary match remains unverified.
-- `Enviorment/Lionyin shet 1.png` — unclassified; do not infer subject from the folder name.
+- `Enviorment/Liontin shet 2.png` — pendant-like circular silver design; does not match the supplied oval pendant candidate; not approved as Moonveil Pendant.
+- `Enviorment/Lionyin shet 1.png` — pendant-like circular silver design; does not match the supplied oval pendant candidate; not approved as Moonveil Pendant.
 - `Enviorment/.md` is a 1-byte placeholder, not an image.
 
 **Environment-sheet finding:** no dedicated, clearly identified location/environment PNG sheet has been verified in the current repository tree. The panel maps preserve written location and environmental cues. Until an approved location sheet is identified, use the script's scene description and mark missing visual references TEXT-LOCK ONLY.
