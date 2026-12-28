@@ -1949,10 +1949,17 @@ Last updated: 2026-12-29
 
 ## Phase 2 asset classification — 2026-12-29
 - [x] Reclassify both PNGs in Enviorment/ as pendant-like images rather than location/environment sheets; neither matches the supplied oval Moonveil Pendant candidate.
-- [x] Cross-check transformation filenames against current cosmology and Eidolon rules; record the Solarius/Solaris naming mismatch, Resonara/Genesis seven-form conflict, and separate NULL GENESIS anomaly.
+- [x] Cross-check transformation filenames against current cosmology and Eidolon rules; record the Solarius/Solaris filename mismatch and distinguish Resonara in Akira's seven-form roster from Genesis in the Seven Divine Origins; NULL GENESIS is a separate final-conflict transformation.
 - [x] Preserve unresolved visual/canon decisions as explicit blocks; no disputed image is assigned to panels 001–084.
 - [ ] Complete full visual and technical review of all eight transformation binaries; image-preview transport did not expose all files reliably.
-- [ ] Resolve the Resonara/Genesis roster conflict through an authorized canon decision before any transformation sheet is approved or panel-mapped.
+- [x] Resolve the Resonara/Genesis category conflation through creator clarification: Genesis is the seventh Divine Origin; Resonara is Akira's seventh named transformation; NULL GENESIS is a separate final-conflict transformation/manifestation outside the seven-form roster.
 - [ ] Create approved location/environment references for recurring settings; none are verified in the current inventory.
 - [ ] Continue outfit/character-sheet full-decode review as a separate asset-integrity task.
 - **Preservation:** no asset binary was moved, renamed, overwritten, recompressed, deleted, or promoted to approved status in this pass.
+
+## Creator canon clarification — 2026-12-29
+- [x] Confirmed the Seven Divine Origins remain Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis.
+- [x] Confirmed Akira's separate seven-form transformation roster is Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara.
+- [x] Confirmed Resonara is the seventh transformation in Akira's roster, not a replacement for Genesis in cosmology.
+- [x] Confirmed NULL GENESIS is a separate endgame transformation/manifestation reserved for the final conflict, outside the seven-form roster and not an eighth Origin.
+- [ ] Continue visual/technical verification of the eight transformation-directory assets and owner approval of the revised NULL AWAKENING / NULL REGALIA design.
