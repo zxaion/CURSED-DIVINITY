@@ -1946,3 +1946,13 @@ Last updated: 2026-12-29
 - **Technical boundary:** Full binary decode/visual verification of all remaining image assets is not complete. The supplied pendant attachment is not an exact Git blob match to either repository image in the misnamed folder.
 - **Canon boundary:** No Veil appearance is assigned to Chapters 001–084. No artwork was generated, modified, approved, or archived by this mapping pass.
 - **Next:** Continue paired visual rebuild Chapters 030–031 under the 16-field Japanese manga / Webtoon paneling standard after any required visual-reference verification.
+
+## Phase 2 asset classification — 2026-12-29
+- [x] Reclassify both PNGs in Enviorment/ as pendant-like images rather than location/environment sheets; neither matches the supplied oval Moonveil Pendant candidate.
+- [x] Cross-check transformation filenames against current cosmology and Eidolon rules; record the Solarius/Solaris naming mismatch, Resonara/Genesis seven-form conflict, and separate NULL GENESIS anomaly.
+- [x] Preserve unresolved visual/canon decisions as explicit blocks; no disputed image is assigned to panels 001–084.
+- [ ] Complete full visual and technical review of all eight transformation binaries; image-preview transport did not expose all files reliably.
+- [ ] Resolve the Resonara/Genesis roster conflict through an authorized canon decision before any transformation sheet is approved or panel-mapped.
+- [ ] Create approved location/environment references for recurring settings; none are verified in the current inventory.
+- [ ] Continue outfit/character-sheet full-decode review as a separate asset-integrity task.
+- **Preservation:** no asset binary was moved, renamed, overwritten, recompressed, deleted, or promoted to approved status in this pass.
