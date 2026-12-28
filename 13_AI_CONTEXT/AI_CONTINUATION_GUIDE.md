@@ -73,7 +73,7 @@ Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT
 - Illustration language is Japanese manga: expressive manga character acting, visual comedy where tone supports it, variable-weight linework, and polished full-color manga/anime backgrounds. Webtoon governs only vertical panel layout, scroll flow, panel heights, gutters and mobile-first pacing.
 - The 16-field panel standard supersedes older six-field guidance. Older six-field notes are historical source metadata, not the current production specification.
 - Panel-level asset dependency maps cover Chapters 001–084 (4,274 unique panel rows) in six range files linked from `11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP.md`.
-- Each map row records exact chapter source, panel ID, explicit named-character references, location cue and visible/environment cue. The mapping is text-derived; it does not certify every image binary or create environment sheets that are not present.
+- Each map row records exact chapter source, panel ID, character references labelled VISUAL or SPEAKER/MENTION — VISIBILITY CHECK, location cue and visible/environment cue. Speaker-only references are candidates, not confirmed image attachments. The mapping is text-derived; it does not certify every image binary or create environment sheets that are not present.
 - Use `11_VISUAL_BIBLE/ASSET_CATALOG_AND_VERIFICATION_QUEUE.md` for non-character visual references, pendant-candidate status and remaining technical checks.
 - Do not attach Veil to any panel in Chapters 001–084. Follow the creator-reserved appearance schedule and mystery blueprint.
 - Keep Kengo Nishimura and Shunpei Kanda distinct until the Chapter 081 identity conflict is reconciled. Do not attach Kengo's sheet to Shunpei Kanda.
