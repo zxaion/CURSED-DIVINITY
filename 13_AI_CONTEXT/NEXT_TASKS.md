@@ -1573,9 +1573,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Confirm no dedicated approved location/environment sheet is verified in the current inventory; keep recurring settings text-locked until references are approved.
 - [x] Cross-reference the eight transformation filenames with 02_MYTHOLOGY/cosmology.md, 05_POWER_SYSTEM/eidolon_system.md, Akira's dossier, and the transformation prompt specification.
 - [x] Record Solaris.png vs canonical Solarius naming mismatch; do not rename based on assumption.
-- [x] Record blocking Resonara vs Genesis seven-form canon conflict; do not attach disputed transformation sheets.
+- [x] Resolve Resonara/Genesis category conflation by creator clarification: Genesis is the seventh Divine Origin; Resonara is Akira's seventh named transformation.
 - [x] Keep Null genesis.png separate from the Seven Origin transformations; revised NULL AWAKENING design remains a proposal.
 - [ ] Complete full visual and technical inspection of all eight transformation binaries; image-preview transport did not expose all eight reliably.
-- [ ] Resolve the Resonara/Genesis roster conflict before promoting any transformation reference.
+- [x] Keep NULL GENESIS distinct as the separate final-conflict transformation/manifestation outside Akira's seven-form roster; maintain its separate anomaly mechanics and owner-approval gate.
 - [ ] Create approved recurring location/environment sheets and match them to the 001–084 panel maps.
 - [ ] Continue character/outfit image integrity checks; no missing or invalid root-level image stub may be silently replaced.
+
+## Creator clarification — transformation taxonomy (2026-12-29)
+- [x] Seven Divine Origins remain Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis.
+- [x] Akira's seven named transformations are Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara.
+- [x] NULL GENESIS is a distinct endgame transformation/manifestation for the final conflict, outside the seven-form roster and not an eighth Origin.
+- [ ] Complete visual/technical verification of the transformation PNGs; do not infer approval from filenames.
+- [ ] Obtain owner approval for the revised NULL AWAKENING / NULL REGALIA design before production use.
