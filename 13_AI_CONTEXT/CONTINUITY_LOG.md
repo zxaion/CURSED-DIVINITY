@@ -1911,3 +1911,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The governing illustration language is Japanese manga; Webtoon applies only to vertical paneling/scroll pacing. Serious beats remain tonally protected from random comedy.
 - Full findings: `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
 - Artwork, lettering, per-panel reference attachment, adjacent-panel QC, publisher approval and asset archival remain separate and incomplete gates.
+
+
+## 2026-12-29 — Panel-level asset dependency mapping completed
+- Created six chapter-range maps for Chapters 001–084, covering 4,274 unique panel rows with sequential panel IDs.
+- Each row links explicitly named visible characters to exact repository sheet paths and includes the panel's location and visible/environment cue.
+- Added Akira and Amaya outfit authority paths to their mapped panel references.
+- Added direct mapping for the approved visual-reference usage of the Hollow Wraith in Chapter 024, Seraphine Noctis in Chapter 046, Shirome Akio in Chapter 065, and Natsuki Kisaragi in Chapter 074.
+- Compared publisher-supplied image hashes: Akira and Amaya attachments exactly match their organized repository identity sheets. The supplied pendant image is a separate binary and remains a candidate reference, not an exact repository match.
+- Reclassified the two files in the legacy `Enviorment/` folder as unresolved non-location assets: one pendant candidate, one unclassified. No dedicated location/environment sheet was verified.
+- Corrected Reina Ashford's active scripted debut to Chapter 076 in the dependency map. The Kengo Nishimura / Shunpei Kanda discrepancy remains open; no identity merge or sheet substitution was made.
+- Linked all six range maps and the asset catalog from the master dependency map, Visual Reference Index, and Master Index.
+- No artwork generation, image modification, asset movement, rename, deletion, or chapter approval occurred.
