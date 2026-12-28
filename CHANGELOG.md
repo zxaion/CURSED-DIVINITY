@@ -1749,3 +1749,9 @@
 - Added `11_VISUAL_BIBLE/REFERENCE_INDEX.md` to identify organized visual references and flag legacy assets that require integrity/approval verification.
 - Linked the new navigation documents from `README.md` and `MASTER_INDEX.md`.
 - Preserved all existing top-level folders and assets; no story canon, chapter content, or production approval status was changed.
+
+
+## 2026-12-28 — Handoff consistency corrections
+- Updated `13_AI_CONTEXT/CURRENT_STATE.md` to point to the canonical `zxaion/SEVEN-SAGA` repository and new production navigation indexes.
+- Corrected stale Project Context handoff values to the current 45–70 narrative-panel rule, Saga I title `The Broken Moon`, and canonical repository identity.
+- No plot events, character facts, or power mechanics were changed.
