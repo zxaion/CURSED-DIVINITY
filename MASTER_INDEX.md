@@ -25,6 +25,13 @@
 - [Visual Reference Index](11_VISUAL_BIBLE/REFERENCE_INDEX.md)
 - [Asset Integrity Register](11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md)
 - [Visual Asset Dependency Map](11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP.md)
+- [Asset Catalog & Visual Verification Queue](11_VISUAL_BIBLE/ASSET_CATALOG_AND_VERIFICATION_QUEUE.md)
+- [Panel-Level Asset Map — Chapters 001–014](11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP_001-014.md)
+- [Panel-Level Asset Map — Chapters 015–028](11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP_015-028.md)
+- [Panel-Level Asset Map — Chapters 029–042](11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP_029-042.md)
+- [Panel-Level Asset Map — Chapters 043–056](11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP_043-056.md)
+- [Panel-Level Asset Map — Chapters 057–070](11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP_057-070.md)
+- [Panel-Level Asset Map — Chapters 071–084](11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP_071-084.md)
 
 ## Canon governance
 - [Canon Rules](CANON_RULES.md)
