@@ -72,6 +72,10 @@ The values below are taken from active chapter header/target statements. This ta
 
 All declared values are within the 45–70 narrative-panel rule. This is a header-level check only; it does not certify sequential panel completeness or 16-field visual-lock completeness for all 84 files.
 
+## Chapter 008 revision state
+
+The active Chapter 008 file was re-fetched and checked after the staged revision. It records all four ranges complete (P01–P08, P09–P22, P23–P42, P43–P50), 50/50 source panels, synchronized detailed execution entries and 16-field locks, and preserved dialogue/SFX. The script remains **DRAFT pending publisher review**. This is script/editorial completion only; artwork generation, lettering, final visual QC, binary archive, and chapter approval remain separate pending gates.
+
 ## Artwork evidence reconciliation
 
 ### Chapter 001
