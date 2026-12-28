@@ -1513,3 +1513,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Spot-checked PNG signatures/IHDR dimensions for Akira, Aoi Akane, and the Veil-labelled image. This does not replace full decode/visual inspection of the remaining files.
 - [x] Confirmed no exact approved image replacement for the three invalid root stubs; no assets were moved, renamed, overwritten, or deleted.
 - [ ] Full decode and visual identity/version/approval review for the 125 metadata-present image entries; confirm the Veil-labelled sheet's authority and recover exact Akira date-outfit / Amaya outfit image references if they exist.
+
+## 2026-12-28 — Chapter and artwork status reconciliation
+- [x] Confirmed 84 active chapter files (001–084) in the current repository tree.
+- [x] Reconciled Chapter 001 creator completion approval and chat-based 50/50 visual QC with the older partial tracker rows; clarified that archive and lettering/layout remain pending.
+- [x] Confirmed Chapter 002's 54-panel script approval (2026-12-26) is script-only; prior 50-panel artwork notes predate the revision and are not evidence of artwork approval for the current 54-panel version.
+- [x] Confirmed Chapter 008 remains DRAFT; Stage 1 P01–P08 is complete and later stages remain pending.
+- [x] Updated ARTWORK_PANEL_TRACKER.md, PRODUCTION_APPROVALS.md, CHAPTER_STATUS_INDEX.md, and Chapter 001's stale status header. Created PRODUCTION_RECONCILIATION_001-084.md.
+- [ ] Continue Chapter 008 staged revision, then build the asset-to-panel dependency map.
