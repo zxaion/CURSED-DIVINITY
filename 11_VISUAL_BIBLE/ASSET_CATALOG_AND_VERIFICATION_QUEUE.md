@@ -14,7 +14,7 @@
 | Veil character sheet | 1 | Publisher-approved visual reference; creator-reserved character; no assignment in Chapters 001–084 |
 | Akira outfit variants | 7 | Legacy variants; `04_CHARACTERS/akira_daily_outfit.md` remains current daily outfit authority |
 | Amaya outfit PNGs | 0 | `04_CHARACTERS/amaya_daily_outfit.md` is the written authority |
-| Pendant candidates in `Enviorment/` | 2 | One likely pendant candidate, one unclassified; neither is treated as an environment sheet |
+| Pendant-like images in `Enviorment/` | 2 | Both are misfiled pendant-like images; neither matches the supplied oval candidate or qualifies as an environment sheet |
 | Weapon-related imagery | Not catalogued in this mapping | Excluded from this assistance |
 | Transformation images | 8 | Identity candidates catalogued; Solaris/Solarius naming mismatch, Resonara/Genesis roster conflict, and separate NULL GENESIS anomaly; no panel assignment authorized |
 | Film-only character sheets | 7 | Separate adaptation production; never use for main-series character mapping |
@@ -96,7 +96,7 @@ Each panel row captures the exact chapter source, panel ID, named-character refe
 
 ## Environment mapping result
 
-No dedicated, clearly identified location/environment reference sheets were found in the current tree. The two PNGs in the misspelled `Enviorment/` directory are not assigned to environments based on their folder name. The publisher-provided pendant sheet supports classifying the subject matter as a pendant candidate, but it is not a binary match to either repository PNG. The second repository image remains unclassified until opened and compared.
+No dedicated, clearly identified location/environment reference sheets were found in the current tree. The two PNGs in the misspelled `Enviorment/` directory are not assigned to environments based on their folder name. The publisher-provided pendant sheet supports classifying the subject matter as a pendant candidate, but it is not a binary match to either repository PNG. Both repository images are classified as pendant-like; neither is a verified match to the supplied oval pendant candidate.
 
 The six panel maps still record each panel's written location and environmental cue. Character identity matches are separated into visual and speaker/mention candidates. These are scene dependencies, not image attachments. Until a true environment sheet is identified, use the script's environment description and mark any missing approved visual as **TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE**.
 
