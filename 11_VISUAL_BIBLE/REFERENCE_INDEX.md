@@ -1,6 +1,6 @@
 # VISUAL REFERENCE INDEX
 
-**Last checked:** 2026-12-28 — asset metadata audit completed  
+**Last checked:** 2026-12-28 — asset metadata audit and publisher approval confirmation recorded  
 **Purpose:** Find the authoritative identity, outfit, environment, and prop references before writing panel locks or generating artwork.
 
 ## Reference priority
@@ -28,7 +28,7 @@ The current repository contains the following distinct character-sheet groups:
 - `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01–BATCH_07/`: 62 numbered main-series character sheets.
 - `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/`: 17 supplementary faction/historical character sheets; these do not expand the numbered main-series roster.
 - `New character/`: 10 uploaded Batch 09 main-series character sheets, roster numbers 64–73. The folder's `README.md` maps all ten files to the active names and roles. Treat these as main-series visual references, not as film/adaptation cast.
-- `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png`: one validly stored PNG by metadata/header spot-check. **Veil is already an official canon character**: the male tritagonist whose single final-conflict punch weakens Astaroth. His identity and personal details remain creator-reserved and concealed until the creator authorizes disclosure. This file's applicability as the approved Veil model sheet is still UNVERIFIED; its filename alone does not establish that it matches the official male design.
+- `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png`: one validly stored PNG by metadata/header spot-check. **Veil is already an official canon character**: the male tritagonist whose single final-conflict punch weakens Astaroth. His identity and personal details remain creator-reserved and concealed until the creator authorizes disclosure. This is a publisher-approved character sheet and is authoritative for Veil's visual production. Keep the character's narrative identity and personal details concealed until creator authorization.
 - `12_ADAPTATIONS/Adaptation sheet char/`: seven film-only character sheets; keep separate from the 700-chapter main-series roster.
 
 The written main-cast index defines 73 main-series identities: 62 Batch 01–07, ten integrated Batch 09 identities, and Veil. Batch 08's 17 supplementary identities are not counted again in the main-series total.
@@ -57,3 +57,10 @@ Full metadata and limitations: [Asset Integrity Register](ASSET_INTEGRITY_REGIST
 
 ## Panel reference package
 For every panel, list only the characters and props actually visible. Attach the exact approved identity sheet and outfit reference for each visible recurring character, plus environment and prop references where available. If a needed reference is missing or its approval state is unclear, state that explicitly in the panel lock and do not fabricate a path.
+
+
+## Publisher approval authority — 2026-12-28
+
+The publisher has explicitly confirmed that **all character sheets uploaded to this repository are official designs already approved by the publisher**. This applies to the character-sheet assets across the organized main-series batches, supplementary character-design batches, the Veil sheet, and adaptation character-sheet folders. Do not request visual-design approval again for these uploaded sheets. Use the relevant approved sheet as the visual authority for its character.
+
+Approval and file integrity are separate states: the three 2-byte root-level PNG stubs remain technically invalid and must not be used as image inputs. Their invalidity does not revoke approval of the separate organized character sheets. Full binary decoding and technical integrity checks remain pending where not yet performed.
