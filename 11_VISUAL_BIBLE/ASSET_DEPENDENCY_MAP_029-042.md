@@ -664,24 +664,180 @@ Source: `09_EPISODES/chapter_039_the_silent_observer.md` · Blob SHA: `2802c4f48
 
 ### chapter 040 the crimson fist
 
-Source: `09_EPISODES/chapter_040_the_crimson_fist.md` · Blob SHA: `f88362cea60ba324ff6901de8b993a3a08d92b3f` · Unique panel IDs: **0**
+Source: `09_EPISODES/chapter_040_the_crimson_fist.md` · Blob SHA: `f88362cea60ba324ff6901de8b993a3a08d92b3f` · Unique panel IDs: **49**
 
 | Panel | Beat label | Character → exact repository reference | Location | Visible/environment dependency cue |
 |---|---|---|---|---|
-
+| P01 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P02 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | See source panel |
+| P03 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P04 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | See source panel |
+| P05 | — | Reina Ashford → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png` | Not separately stated | See source panel |
+| P06 | — | Reina Ashford → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png` | Not separately stated | See source panel |
+| P07 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P08 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P09 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P10 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P11 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P12 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P13 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P14 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P15 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P16 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P17 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P18 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P19 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P20 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P21 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P22 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P23 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P24 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P25 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P26 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P27 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P28 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P29 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P30 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P31 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P32 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P33 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P34 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P35 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P36 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P37 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P38 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P39 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P40 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P41 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P42 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P43 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P44 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P45 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P46 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P47 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P48 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P49 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>Reina Ashford → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png`<br>Reina Kurose → `New character/Reina Kurose.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
 
 ### chapter 041 a bad first impression
 
-Source: `09_EPISODES/chapter_041_a_bad_first_impression.md` · Blob SHA: `3a623bc81ca7241629037f312b90fecc82cce18b` · Unique panel IDs: **0**
+Source: `09_EPISODES/chapter_041_a_bad_first_impression.md` · Blob SHA: `3a623bc81ca7241629037f312b90fecc82cce18b` · Unique panel IDs: **58**
 
 | Panel | Beat label | Character → exact repository reference | Location | Visible/environment dependency cue |
 |---|---|---|---|---|
-
+| P01 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P02 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | See source panel |
+| P03 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P04 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P05 | — | Reina Ashford → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png` | Not separately stated | See source panel |
+| P06 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Reina Ashford → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P07 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P08 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P09 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P10 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P11 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P12 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P13 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P14 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P15 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P16 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P17 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P18 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P19 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P20 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P21 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P22 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P23 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P24 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P25 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P26 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P27 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P28 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P29 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P30 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P31 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P32 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P33 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P34 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P35 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P36 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P37 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P38 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P39 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P40 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P41 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P42 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P43 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P44 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P45 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P46 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P47 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P48 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | See source panel |
+| P49 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P50 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P51 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P52 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P53 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P54 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P55 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P56 | — | Amaya → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
+| P57 | — | Amaya → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
+| P58 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
 
 ### chapter 042 the arcane prodigy
 
-Source: `09_EPISODES/chapter_042_the_arcane_prodigy.md` · Blob SHA: `c289ce0e10deec60f248e807a22df07fc259a104` · Unique panel IDs: **0**
+Source: `09_EPISODES/chapter_042_the_arcane_prodigy.md` · Blob SHA: `c289ce0e10deec60f248e807a22df07fc259a104` · Unique panel IDs: **52**
 
 | Panel | Beat label | Character → exact repository reference | Location | Visible/environment dependency cue |
 |---|---|---|---|---|
-
+| P01 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P02 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P03 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P04 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | See source panel |
+| P05 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P06 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P07 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P08 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P09 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P10 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P11 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P12 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P13 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P14 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P15 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P16 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P17 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P18 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P19 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P20 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P21 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P22 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P23 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P24 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P25 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P26 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P27 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P28 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P29 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P30 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P31 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P32 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P33 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P34 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P35 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P36 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P37 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P38 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P39 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P40 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P41 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P42 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P43 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P44 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P45 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` | Not separately stated | See source panel |
+| P46 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P47 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P48 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P49 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P50 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P51 | — | No named approved-sheet character detected | Not separately stated | See source panel |
+| P52 | — | Akira → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
