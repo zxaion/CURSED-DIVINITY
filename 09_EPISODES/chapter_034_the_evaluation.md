@@ -66,7 +66,7 @@ The tests must not collapse into one generic “Akira is unclassified” result.
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime character design and painterly full-color environments. Use intentional, confident lineart and a composition-matched full-color finish. Lettering and SFX remain separate from generated art.
+Japanese manga visual language for character drawing, expression, linework and visual storytelling; vertical Webtoon paneling for layout and scroll rhythm only. Full-color manga illustration with painterly anime-film environments. Use intentional, confident lineart and a composition-matched full-color finish. Lettering and SFX remain separate from generated art.
 
 The evaluation wing should look like a practical training and assessment facility, not a futuristic laboratory or arena. Use matte neutral walls, clear glass partitions, floor markings, modest sensor equipment, storage racks and controlled overhead lighting. Keep the palette restrained: cool institutional neutrals with natural skin tones and small amber/green equipment indicators. No ominous red lighting.
 
@@ -87,7 +87,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Visual:** Akira remains behind the observation boundary, holding the plain evaluation band. Candidate D's challenge hangs in the air; Akira does not move toward the lane.
 - **Dialogue / narration:** Akira: “I can't show you something I don't have.”
 - **SFX:** Training ambience.
-- **Image prompt:** Akira in canonical black zip-front hooded jacket, white crew-neck shirt and black cargo joggers, standing behind a marked training boundary with a plain band in hand, controlled serious expression, premium anime manhwa.
+- **Image prompt:** Akira in canonical black zip-front hooded jacket, white crew-neck shirt and black cargo joggers, standing behind a marked training boundary with a plain band in hand, controlled serious expression, Japanese manga visual language, full-color manga illustration.
 - **Visual execution:** Match Chapter 033 Panel 50 screen direction and outfit. No aura, glow or supernatural cue.
 
 ### PANEL 02
@@ -135,7 +135,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Visual:** The room contains a balance strip, low step, floor markers, a light movable target and a desk for recording observations.
 - **Dialogue / narration:** Instructor: “First: ordinary movement and coordination.”
 - **SFX:** Quiet room tone.
-- **Image prompt:** Practical physical assessment room with balance strip, low step, floor markers and light movable target, neutral walls and clean overhead lighting, premium anime manhwa.
+- **Image prompt:** Practical physical assessment room with balance strip, low step, floor markers and light movable target, neutral walls and clean overhead lighting, Japanese manga visual language, full-color manga illustration.
 - **Visual execution:** No heavy gym equipment, sparring ring or futuristic holograms.
 
 ### PANEL 08
@@ -488,7 +488,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Dialogue:** Voice (off): “Review the procedure.”
 - **SFX:** Paper placed on surface.
 - **Continuity:** Non-identifying parallel scene. No face, location, room, captor identity, insignia or route is shown.
-- **Image prompt:** Restrained anime manhwa overhead close-up of a plain redacted procedure card beside a small inactive measuring instrument, a young woman's hand at the page edge, all environment absent, no readable names.
+- **Image prompt:** Restrained Japanese manga visual language overhead close-up of a plain redacted procedure card beside a small inactive measuring instrument, a young woman's hand at the page edge, all environment absent, no readable names.
 
 ### PANEL 52
 - **Camera:** Tight close-up on Amaya's violet eyes and the card's visible headings.
@@ -496,7 +496,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Dialogue:** Amaya: “What outcome are you measuring, and what happens if I decline?”
 - **SFX:** Quiet paper movement.
 - **Continuity:** Keep the procedure's purpose unknown. Amaya asks for informed terms; no supernatural perception or ability is used.
-- **Image prompt:** Anime manhwa close-up of Amaya Kurogane with silver-lavender hair and violet eyes reading a cropped form, composed and questioning expression, featureless neutral background.
+- **Image prompt:** Japanese manga visual language close-up of Amaya Kurogane with silver-lavender hair and violet eyes reading a cropped form, composed and questioning expression, featureless neutral background.
 
 ### PANEL 53
 - **Camera:** Detail shot of Amaya's hand sliding the unsigned card back.
@@ -504,7 +504,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Dialogue:** Voice (off): “The procedure is standard.” Amaya: “That is not an explanation.”
 - **SFX:** Paper slides softly.
 - **Continuity:** Do not show or imply threats, force, injury or the identity of the person speaking.
-- **Image prompt:** Minimalist anime manhwa detail of an unsigned paper procedure card being returned across an unseen surface, young woman's hand calm and steady, anonymous hand at crop edge, no identifiable setting or text.
+- **Image prompt:** Minimalist Japanese manga visual language detail of an unsigned paper procedure card being returned across an unseen surface, young woman's hand calm and steady, anonymous hand at crop edge, no identifiable setting or text.
 
 ### PANEL 54
 - **Camera:** Insert close-up on the card after it is withdrawn.
@@ -512,7 +512,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Dialogue:** Amaya (thought): “I decide what I agree to.”
 - **SFX:** Soft click as the instrument is lifted away.
 - **Continuity:** Her refusal postpones this specific procedure. It does not establish the procedure's real purpose, her location, or any new ability.
-- **Image prompt:** Anime manhwa insert of a plain procedure card marked postponed and explanation requested, blank signature line, an inactive measuring instrument being removed, featureless pale background, restrained composition.
+- **Image prompt:** Japanese manga visual language insert of a plain procedure card marked postponed and explanation requested, blank signature line, an inactive measuring instrument being removed, featureless pale background, restrained composition.
 
 ### PANEL 55
 - **Camera:** Wide shot, chamber door open.
@@ -559,7 +559,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep blank spa
 - **Visual:** Akira walks with his bag, slower but deliberate. Ahead, a closed door marked only by a neutral blank plaque leads to the review offices. Soren walks beside him, not ahead.
 - **Dialogue / narration:** Akira: “Then I need the next step to matter.”
 - **SFX:** Footsteps recede.
-- **Image prompt:** Vertical cinematic corridor composition, Akira in exact canonical black zip hoodie outfit carrying a closed bag, Soren beside him, neutral administrative review door ahead, premium anime manhwa.
+- **Image prompt:** Vertical cinematic corridor composition, Akira in exact canonical black zip hoodie outfit carrying a closed bag, Soren beside him, neutral administrative review door ahead, Japanese manga visual language, full-color manga illustration.
 - **Visual execution:** End on a concrete transition toward the institutional decision. No ominous watcher, no new mystery figure, no dramatic diagnostic screen. Chapter 035 begins with the provisional evaluation record entering review.
 
 ## 5. Chapter-end state
