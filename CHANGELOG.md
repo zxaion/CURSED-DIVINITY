@@ -1800,3 +1800,10 @@
 - Corrected `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md` to reflect the current Visual Reference Index, which explicitly identifies the Veil-labelled PNG as the official publisher-approved Veil character sheet.
 - Retained the technical integrity caveat: the PNG header spot-check passed, but full binary decoding remains pending.
 - No binary asset was changed or replaced.
+
+
+## 2026-12-29 — Initial visual asset dependency map
+- Added `11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP.md` covering 73 main-series character sheets, 17 supplementary Batch 08 sheets, seven film-only sheets, outfit authorities, environment assets, Origin weapons, transformation assets, and registered debut dependencies.
+- Verified all 125 unique PNG paths referenced by the dependency map exist in the repository tree.
+- Linked the dependency map from `11_VISUAL_BIBLE/REFERENCE_INDEX.md` and `MASTER_INDEX.md`; recorded progress in `13_AI_CONTEXT/NEXT_TASKS.md` and `CURRENT_STATE.md`.
+- No binary assets were moved, renamed, overwritten, deleted, or newly approved by this mapping pass.
