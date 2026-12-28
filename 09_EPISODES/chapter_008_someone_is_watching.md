@@ -838,7 +838,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 10. **Lighting and palette:** Soft late-afternoon side light; warm neutral bounce; direction persists through P06.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** None. SFX: Clock tick.
-13. **Image-generation prompt:** No Amaya, watcher, pendant, jewelry box, alarm, sprinkler, extra furniture or text. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No Amaya, watcher, pendant, jewelry box, extra furniture or text. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
 14. **Negative prompt / prohibitions:** Akira sits alone at the kitchen table; open notebook and pencil visible; hallway doorway in background; canonical outfit; no readable writing.
 15. **Continuity handoff:** Notebook begins open on table; preserve table and hallway geography through P06.
 16. **QC acceptance criteria:** Akira identity/outfit correct; notebook on kitchen table; doorway visible; no unapproved props.
