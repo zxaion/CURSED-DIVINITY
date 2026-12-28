@@ -1787,3 +1787,10 @@
 - Marked Phase 20, Phase 21 and the original Phase 22 no-rewrite/PASS conclusions as superseded for Chapter 008 only; historical records remain.
 - Chapter 008 remains DRAFT pending publisher review. No artwork generation, lettering, final visual QC, binary artwork archival or publisher release approval is claimed by this script revision.
 - Next production action is the asset-to-panel dependency map, beginning with Chapters 001–008.
+
+
+## 2026-12-29 — Production status reconciliation, Chapters 001–084
+- Added `13_AI_CONTEXT/PRODUCTION_STATUS_RECONCILIATION_001-084.md` covering active script presence, chapter-header status, declared panel counts, artwork tracker evidence, chapter approvals, stale historical labels, and limitations.
+- Refreshed `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md` and updated `13_AI_CONTEXT/NEXT_TASKS.md` and `13_AI_CONTEXT/CURRENT_STATE.md`.
+- Confirmed Chapter 001 is the only chapter-level completion approval currently recorded; Chapter 002 is publisher-approved at script level only; Chapters 003–084 have no chapter-level completion approval in the current log.
+- No chapter script or artwork binary was modified, moved, replaced, deleted, or newly approved.
