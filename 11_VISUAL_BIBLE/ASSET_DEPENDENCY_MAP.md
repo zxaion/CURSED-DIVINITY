@@ -317,3 +317,11 @@ Supplementary panel-to-prop summary: [PANEL_ASSET_DEPENDENCIES_001-010.md](PANEL
 - **Artwork status:** dependency mapping does not imply artwork generation, lineart/color approval, lettering/QC, chapter approval, or release approval.
 
 Phase 3 is complete as a **panel dependency index** for the active 001–084 range. The remaining items above are asset-verification and canon-resolution gates, not missing chapter coverage.
+
+## Phase 4 — Chapter 030–031 visual execution locks (2026-12-29)
+- [x] Created 50/50 detailed 16-field panel locks for Chapter 030: [CH030_VISUAL_EXECUTION_LOCKS.md](CH030_VISUAL_EXECUTION_LOCKS.md).
+- [x] Created 50/50 detailed 16-field panel locks for Chapter 031: [CH031_VISUAL_EXECUTION_LOCKS.md](CH031_VISUAL_EXECUTION_LOCKS.md).
+- [x] Replaced legacy Korean-manhwa-positive chapter direction with Japanese manga visual language and vertical Webtoon paneling in both active chapter scripts.
+- [x] Resolved Soren's approved character-sheet path in both lock files; Akira identity sheet and written daily-outfit authority are referenced.
+- [ ] Panel-by-panel visual QA against source and adjacent chapter continuity; image generation and lineart/color approval remain separate.
+- [ ] Confirm every panel's exact source dialogue/SFX and verify no derived camera/blocking detail introduces unapproved facts.
