@@ -67,7 +67,7 @@ The instructor briefly explains that hybrid disciplines exist but require compat
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime character design and painterly full-color environments. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
+Premium Japanese manga visual language for character drawing, expression, linework and storytelling, with vertical Webtoon paneling for layout and scroll rhythm only. Full-color manga illustration, confident variable-weight linework and painterly anime-film environments. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
 
 The demonstration hall is a single coherent institutional space: broad central aisle, six clearly separated stations around the perimeter, safety boundaries, instructor's central teaching position, observation rail and one controlled entry. Use consistent architectural anchors and screen direction. Each station has its own restrained visual language:
 - Aura: warm neutral contour accents close to the body; no giant aura plume.
