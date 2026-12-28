@@ -1,7 +1,7 @@
 # CHAPTER 033 — THE AWAKENED: PANEL VISUAL EXECUTION LOCKS
 
 **Status:** DRAFT visual execution locks; source chapter remains DRAFT. No artwork generation or approval is implied.
-**Source:** `09_EPISODES/chapter_033_the_awakened.md` · SHA `fab32d419c0a3e4d2930c195cc24419c0425dad8`
+**Source:** `09_EPISODES/chapter_033_the_awakened.md` · SHA `4a9feaf935d9907b8d9f89ff996d49b9184c493a`
 **Panel count:** 50 narrative panels, sequentially numbered.
 **Governing style:** Japanese manga visual language for character drawing, acting, expression, linework and visual storytelling; vertical Webtoon paneling and scroll rhythm only. Full-color manga illustration, variable-weight ink linework and expressive face acting. No Korean manhwa style anchor.
 **Background policy:** Selective BG-0 to BG-3. Detailed backgrounds are not the default. Every panel specifies background level, reason, continuity anchor and simplification.
