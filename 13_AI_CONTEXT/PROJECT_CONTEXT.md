@@ -1,9 +1,9 @@
 # AI PROJECT CONTEXT — READ FIRST
 
-Use this compact handoff in fresh conversations. Read MASTER_INDEX.md, CANON_RULES.md, and CURRENT_STATE.md first.
+Use this compact handoff in fresh conversations. Read MASTER_INDEX.md, CANON_RULES.md, CURRENT_STATE.md, `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md`, and `11_VISUAL_BIBLE/REFERENCE_INDEX.md` first.
 
 ## Identity
-SEVEN SAGA is an original long-running fantasy action-adventure WEBTOON on modern Earth with a hidden supernatural world. Tone balances serious action and natural comedy. Visual direction: premium anime-stylized illustration with expressive anime character design, clean intentional linework, and painterly cinematic environments. Target 40–60 panels per episode. The English edition is the current production master; Indonesian localization is a separate edition created after English approval. Intended ending: emotional bittersweet.
+SEVEN SAGA is an original long-running fantasy action-adventure WEBTOON on modern Earth with a hidden supernatural world. Tone balances serious action and natural comedy. Visual direction: premium anime-stylized illustration with expressive anime character design, clean intentional linework, and painterly cinematic environments. Target 45–70 narrative panels per episode. The English edition is the current production master; Indonesian localization is a separate edition created after English approval. Intended ending: emotional bittersweet.
 
 ## Premise
 Akira Kurogane seeks to rescue his older sister Amaya after she is abducted by forces serving Astaroth, a cursed fallen angel. Amaya is a genuine descendant of Tsukuyomi, the Moon Origin. Astaroth seeks to use the Eternal Soul Stone to awaken The Nameless Subject — Ketiadaan dan Kesempurnaan — and rebuild the world's entire order according to his will. Akira discovers NULL GENESIS, an anomalous ability outside ordinary classifications.
@@ -41,7 +41,7 @@ The 700-chapter main narrative is allocated across seven sagas: I 001–060; II 
 The Eternal Soul Stone is a bounded interface to extra-Origin power and central to Astaroth's plan. Its ordinary uses require specific offerings; the Nameless Subject awakening attempt requires Memory + True Name + Soul Covenant. Amaya is the Lunar Anchor who can influence threshold conditions, not a mandatory offering for every Stone use. Factions: Eclipse Order, Arcane Academy, Shadow Guild, Divine Watchers, Abyss Cult, Black Seraphim.
 
 ## Seven planned sagas
-The seven saga titles and current main-chapter ranges are: The Awakening 001–060; Arcane Academy 061–100; The Lost Kingdom 101–200; Abyssal Descent 201–300; The Divine War 301–420; The Eternal Moon 421–560; The Last Creation 561–700. This allocation is assistant-authored working canon under delegated authority and supersedes the earlier 061–200 Academy allocation.
+The seven saga titles and current main-chapter ranges are: The Broken Moon 001–060; Arcane Academy 061–100; The Lost Kingdom 101–200; Abyssal Descent 201–300; The Divine War 301–420; The Eternal Moon 421–560; The Last Creation 561–700. This allocation is assistant-authored working canon under delegated authority and supersedes the earlier 061–200 Academy allocation.
 
 ## Ending direction
 Bittersweet. One proposal has the realms stabilized at a permanent cost; Amaya survives with diminished lunar authority; Akira survives but loses NULL GENESIS and some memories. Exact outcome is PROPOSED, not locked.
@@ -55,7 +55,7 @@ Akira has five approved everyday outfits. Standard Casual (black-white-blue hood
 
 
 ## Official title and protagonist combat update — 2026-12-18
-The official comic title is **SEVEN SAGA** (the repository URL/name remains CURSED-DIVINITY). Akira uses his five approved everyday outfits for ordinary combat; he has no separate standard combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, and weaknesses remain to be developed. NULL GENESIS is separate and does not automatically unlock, fuel, combine with, or dominate the forms.
+The official comic title is **SEVEN SAGA** and the canonical repository is `zxaion/SEVEN-SAGA`. Akira uses his five approved everyday outfits for ordinary combat; he has no separate standard combat costume. For complex combat he can access seven distinct Origin-linked transformations: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Individual form designs, abilities, activation rules, costs, and weaknesses remain to be developed. NULL GENESIS is separate and does not automatically unlock, fuel, combine with, or dominate the forms.
 
 
 ## Amaya visual identity — owner-selected reference, 2026-12-19
