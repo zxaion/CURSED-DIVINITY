@@ -161,3 +161,8 @@ No new identity, faction, power, medical diagnosis, relationship, pendant functi
 **Publisher review:** Chapter 002 retains its explicit approval. Chapter 003 remains DRAFT. This audit does not grant blanket publisher approval to other scripts.  
 **Artwork:** Not certified generated, approved, or archived by this audit.  
 **Next recommended scope:** Continue with Chapter 028 onward while carrying forward the evidence, identity, injury, Amaya-agency, and manga/Webtoon style controls above.
+
+
+## Chapter 008 supersession notice — 2026-12-28
+
+The Chapter 008-specific “no narrative rewrite required” verdict recorded in this report is **SUPERSEDED** by the owner-directed Phase 23 revision. The prior audit missed opening location metadata, notebook storage, visible-character-only descriptions, prop discipline and watcher visual consistency. This supersession applies only to Chapter 008; the Phase 21 findings for Chapters 002–007 and 009–027 are not invalidated. Chapter 008 remains DRAFT, and its staged revision is tracked in `09_EPISODES/chapter_008_someone_is_watching.md`.
