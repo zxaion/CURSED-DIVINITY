@@ -891,7 +891,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ## 8A. MANDATORY 16-FIELD PANEL VISUAL LOCKS — 008 (50/50)
 
 **Execution status:** Written panel visual specifications complete. Artwork generation, lineart approval, color pass, lettering proofread, adjacent-panel review, and publisher sign-off remain separate production gates.  
-**Approved character references:** Akira — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Use these exact PNGs as attached references whenever the character appears. Canonical wardrobe: `04_CHARACTERS/akira_daily_outfit.md` and `04_CHARACTERS/amaya_daily_outfit.md`.  
+**Approved character references:** Akira — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Amaya — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. Attach each sheet only in panels where that character is actually visible. P49's distant anonymous shape and P50's isolated eye receive no named character-sheet reference. Canonical wardrobe: `04_CHARACTERS/akira_daily_outfit.md` and `04_CHARACTERS/amaya_daily_outfit.md`.  
 **Style lock:** Owner-approved Japanese manga illustration with vertical Webtoon paneling rendering, painterly material finish, consistent faces and anatomy, clean readable action. No text, balloons, SFX lettering, logos, watermarks, or readable UI inside generated art.
 
 ### PANEL 01 — 16-FIELD VISUAL LOCK
@@ -1847,7 +1847,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
 **Chapter:** 008 — Someone Is Watching  
-**Audit verdict:** PASS — no story rewrite required in this pass.  
+**Historical audit verdict:** PASS — no story rewrite required in this pass. **Superseded for Chapter 008 by Phase 23 (2026-12-28); retained as historical record only.**  
 **Structural verification:** 50 numbered panels; sequential numbering 01–50.  
 **Finding:** PASS. Surveillance remains partial and does not reveal the watcher; Amaya's warning preserves her independent knowledge boundary.  
 **Batch 09 integration decision:** No cameo or retroactive identity assignment. This chapter's existing dramatic function is stronger when preserved; later newcomers enter at their planned debut chapters.  
@@ -1875,7 +1875,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 **Status:** REVISION COMPLETE — all four staged ranges revised and structurally validated. Chapter script remains DRAFT pending publisher review.
 **Scope:** Correct locations, prop custody, visible-character-only descriptions, visible-prop discipline, physically plausible reflections and Chapter 001-consistent anonymous watcher design. Preserve all 50 panels, order, dialogue, SFX, story foundation and ending.
-**Supersession:** The “no rewrite required” verdict in Phase 21 and “PASS — current version” verdict in Phase 22 are superseded for Chapter 008 only. Their wider findings for Chapters 002–027 are not globally invalidated.
+**Supersession:** The “no rewrite required” verdict in Phase 20, the “no rewrite required” verdict in Phase 21, and the original “PASS — current version” verdict in Phase 22 are superseded for Chapter 008 only. Their records are retained as historical snapshots; wider findings for Chapters 002–027 are not globally invalidated. Their wider findings for Chapters 002–027 are not globally invalidated.
 
 ### Stage progress
 - [x] Stage 1 — P01–P08: kitchen / hallway locations; notebook in Akira's own writing-desk drawer; visible-character-only descriptions; synchronized source, detailed execution notes and 16-field locks.
