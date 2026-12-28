@@ -125,3 +125,8 @@ Still separate:
 ## 7. Next queue
 
 Continue the paired visual rebuild with **Chapter 030–031** under the Japanese manga / Webtoon paneling standard. Preserve canon, approved character sheets, exact dialogue/SFX and 16 visual fields per panel.
+
+
+## Chapter 008 supersession notice — 2026-12-28
+
+The Chapter 008-specific “PASS — current version” verdict in this report is **SUPERSEDED** by the owner-directed Phase 23 revision. The prior review did not catch incorrect opening locations, notebook-storage ambiguity, generic character descriptions, unrequested props, reflection staging and watcher-design mismatch. This supersession applies only to Chapter 008; the Phase 22 findings for Chapters 002–007 and 009–027 remain as recorded. Chapter 008 remains DRAFT; see `09_EPISODES/chapter_008_someone_is_watching.md` for staged progress.
