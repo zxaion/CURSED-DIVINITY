@@ -290,3 +290,30 @@ Both PNGs under Enviorment/ are pendant-like circular silver designs and not env
 
 ### Canon conflict gate
 The distinction is now explicit: Genesis is the seventh Divine Origin; Resonara is Akira's seventh named transformation. NULL GENESIS is a separate endgame transformation/manifestation for the final conflict. Do not merge these classifications or assign images to panels without visual approval.
+
+## 8. Phase 3 completion register — panel-level mapping, Chapters 001–084 (2026-12-29)
+
+The six detailed mapping volumes collectively cover all 84 active chapter scripts and **4,274 unique narrative-panel IDs**. Each volume maps panel IDs to character-reference candidates, location cues, and visual descriptions. Dialogue-only references are flagged separately from confirmed visible-character dependencies. Anonymous identities remain unassigned. These are reference dependencies, not proof that an image has been generated or approved.
+
+| Mapping volume | Chapter range | Chapter count | Unique panel IDs |
+|---|---:|---:|---:|
+| [Volume 1](ASSET_DEPENDENCY_MAP_001-014.md) | 001–014 | 14 | 707 |
+| [Volume 2](ASSET_DEPENDENCY_MAP_015-028.md) | 015–028 | 14 | 705 |
+| [Volume 3](ASSET_DEPENDENCY_MAP_029-042.md) | 029–042 | 14 | 732 |
+| [Volume 4](ASSET_DEPENDENCY_MAP_043-056.md) | 043–056 | 14 | 710 |
+| [Volume 5](ASSET_DEPENDENCY_MAP_057-070.md) | 057–070 | 14 | 732 |
+| [Volume 6](ASSET_DEPENDENCY_MAP_071-084.md) | 071–084 | 14 | 688 |
+| **Total** | **001–084** | **84** | **4,274** |
+
+Supplementary panel-to-prop summary: [PANEL_ASSET_DEPENDENCIES_001-010.md](PANEL_ASSET_DEPENDENCIES_001-010.md).
+
+### Completion boundary and remaining production gates
+- **Completed:** chapter-by-chapter, panel-ID-level dependency indexing across 001–084; named character reference candidates and written outfit authorities where applicable; text-derived location/visual cues; speaker/mention visibility flags; anonymous-identity protection; cross-volume coverage.
+- **Not certified by this mapping:** full visual decoding of every character sheet, panel-specific outfit approval for every cast member, complete inventory/identification of every weapon and prop image, or existence of approved environment sheets. No dedicated environment sheet is verified in the current inventory.
+- **Known identity gate:** Chapter 081's Kengo Nishimura vs Shunpei Kanda / Itsuki Arai discrepancy remains unresolved. Do not attach Kengo's sheet to Kanda or merge identities.
+- **Known source-revision gate:** Chapter 008 was revised after an earlier mapping pass; its entry must be checked against the current active source SHA before artwork production. The source SHA is recorded inside its mapping volume.
+- **Power/transformations:** do not attach any transformation sheet solely by filename. Akira's seven-form roster includes Resonara; NULL GENESIS is a separate final-conflict transformation/manifestation outside that roster. Genesis remains a Divine Origin.
+- **Environment and prop references:** continue text-locking unverified environments and props. The two Enviorment/ PNGs are pendant-like designs, not location sheets or verified Moonveil Pendant assets.
+- **Artwork status:** dependency mapping does not imply artwork generation, lineart/color approval, lettering/QC, chapter approval, or release approval.
+
+Phase 3 is complete as a **panel dependency index** for the active 001–084 range. The remaining items above are asset-verification and canon-resolution gates, not missing chapter coverage.
