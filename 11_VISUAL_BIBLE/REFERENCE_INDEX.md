@@ -33,7 +33,7 @@ The current repository contains the following distinct character-sheet groups:
 
 The written main-cast index defines 73 main-series identities: 62 Batch 01–07, ten integrated Batch 09 identities, and Veil. Batch 08's 17 supplementary identities are not counted again in the main-series total.
 
-See [Asset Integrity Register](ASSET_INTEGRITY_REGISTER.md) for the complete 128-image metadata manifest, integrity findings, and review limits.
+See [Asset Integrity Register](ASSET_INTEGRITY_REGISTER.md) for the complete 128-image metadata manifest, integrity findings, and review limits. See [Visual Asset Dependency Map](ASSET_DEPENDENCY_MAP.md) for character-to-sheet, outfit, environment, weapon, transformation, and registered debut dependencies.
 
 ## Character source documents
 - Akira Kurogane: `04_CHARACTERS/akira_kurogane.md`
