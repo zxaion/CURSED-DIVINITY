@@ -1857,3 +1857,9 @@
 - Updated Chapter 030 and 031 governing visual-direction sections: Japanese manga visual language; vertical Webtoon scroll paneling; removed Korean manhwa as a style anchor.
 - Added exact approved Akira and Soren identity-sheet paths and retained written outfit specifications as controlling outfit authorities. Unnamed staff and unavailable environment sheets remain explicitly text-lock only.
 - No narrative panel count, dialogue, SFX, chapter-end state, or Chapter 032 handoff was intentionally changed. Artwork generation and approval remain pending.
+
+## 2026-12-29 — Chapter 032 Six Paths visual execution lock
+- Created `11_VISUAL_BIBLE/CH032_VISUAL_EXECUTION_LOCKS.md` with 53 sequential panel entries and 16 required execution fields per panel.
+- Updated the active Chapter 032 visual direction to Japanese manga visual language and vertical Webtoon paneling.
+- Preserved the six-path demonstration, Stage 0/unassigned Akira, persistent injury, pending Amaya requests, passive concealed Moonveil Pendant, and mundane P25–P27 boundary correction.
+- Chapter 032 remains a DRAFT; manual QA, publisher script approval, artwork, lettering and release approval remain pending.
