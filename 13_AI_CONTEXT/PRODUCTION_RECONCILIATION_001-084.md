@@ -90,4 +90,4 @@ No binary artwork was changed or added. No unsupported chapter or artwork approv
 
 ## 8. Recommended next action
 
-Continue the active Chapter 008 revision under the approved staged brief. Complete P09–P22, then P23–P42 and P43–P50, with a fresh source/cross-reference check before each stage. Keep the chapter DRAFT until the entire revision is complete and publisher review is recorded. After that, build the character/outfit/location/prop-to-panel dependency map.
+Chapter 008's four-stage script revision (P01–P50) is now complete and structurally verified: 50 sequential source panels, 50 detailed execution entries, 50 matching 16-field visual locks, exactly 16 fields each, and zero dialogue/SFX mismatches. The chapter remains DRAFT pending publisher review; artwork generation, lettering, artwork QC, binary archival and release approval remain separate unfinished gates. Next: build the asset-to-panel dependency map, beginning with Chapters 001–008 in bounded batches.
