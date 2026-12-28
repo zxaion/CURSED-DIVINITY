@@ -1816,3 +1816,15 @@
 - Confirmed the map/catalog boundary: text-derived character and environment dependencies do not certify image suitability, full binary decoding, artwork generation, artwork QC, or publisher chapter approval.
 - Remaining visual verification is tracked in `11_VISUAL_BIBLE/ASSET_CATALOG_AND_VERIFICATION_QUEUE.md`. The two legacy `Enviorment/` PNGs and the eight transformation images remain unverified for panel assignment; no inference is made from filenames.
 - No chapter script, artwork, character sheet, or asset binary was modified by this verification and deduplication pass.
+
+
+## 2026-12-29 — Panel-level asset dependency mapping
+- Added six panel-level maps for Chapters 001–084, covering 4,274 sequential panel rows across 84 active chapter scripts.
+- Combined each source panel with its matching visual-lock block where present; excluded chapter-end summaries, audit notes and handoff text from panel matching.
+- Distinguished confirmed visual-field matches from speaker/mention-only candidates requiring visibility confirmation.
+- Added exact Akira and Amaya outfit-authority references where their identity sheets are mapped.
+- Recorded Batch 09 identity distinctions and kept the Chapter 081 false-student identity text-only pending approved individual reference.
+- Added an asset catalog and verification queue; documented the absence of a verified dedicated environment/location sheet and the unresolved pendant-file identity.
+- Corrected Reina Ashford's active introduction to Chapter 076 and retained the Kengo Nishimura / Shunpei Kanda discrepancy as OPEN.
+- Synchronized Master Index, Visual Reference Index, Current State, Next Tasks, Continuity Log and continuation guidance.
+- No image binaries were changed, moved, renamed, generated, approved or deleted. No chapter status was changed.
