@@ -1981,3 +1981,10 @@ Last updated: 2026-12-29
 - [x] Added exact Akira and Soren character-sheet paths plus canonical outfit text authorities; generic unnamed staff remain text-lock only.
 - [ ] Run manual source-by-source QA of all 100 lock entries, especially dialogue/SFX fidelity and inferred composition details.
 - [ ] Artwork generation, lineart/color review, lettering/QC, chapter approval and release remain pending.
+
+## Chapter 032 — Six Paths (2026-12-29)
+- [x] Created `11_VISUAL_BIBLE/CH032_VISUAL_EXECUTION_LOCKS.md` for all 53 narrative panels, with 16 fields per panel.
+- [x] Updated Chapter 032 visual direction to Japanese manga visual language and vertical Webtoon paneling.
+- [x] Preserved six recognized paths and all Akira constraints: Stage 0, no path, no technique, no supernatural perception, no participation in demonstrations.
+- [x] Preserved injury, Amaya off-page/pending requests, concealed passive pendant, and P25–P27 safety-boundary correction.
+- [ ] Chapter 032 English master remains DRAFT; manual QA, publisher approval and artwork production are not complete.
