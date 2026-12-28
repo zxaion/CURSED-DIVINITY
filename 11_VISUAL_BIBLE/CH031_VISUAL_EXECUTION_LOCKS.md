@@ -1,1777 +1,967 @@
 # CHAPTER 031 — THE ECLIPSE ORDER: PANEL VISUAL EXECUTION LOCKS
 
-**Status:** Detailed visual execution lock derived from active English master; artwork not generated or approved by this document.
-**Source:** `09_EPISODES/chapter_031_the_eclipse_order.md` — SHA `5fff2b010f9151284540197895f193926bb7beae`.
+**Status:** Corrected panel-level execution locks, rebuilt from the active English master on 2026-12-29. Artwork not generated or approved by this document.
+**Source:** `09_EPISODES/chapter_031_the_eclipse_order.md` — SHA `fe251236012be68b41e511b07620dcf7ed0034f1`.
 **Panel count:** 50 narrative panels, sequential 01–50.
-**Governing style:** Japanese manga visual language; vertical Webtoon scroll paneling. Full-color manga illustration, expressive manga face acting where motivated, confident variable-weight linework, painterly anime-film environments. No Korean manhwa style anchor.
-**Global reference package:** Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-**Global location lock:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room.
-**Global continuity:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira.
-**Lettering rule:** all exact dialogue/narration/SFX are supplied below for later lettering; generated artwork contains no text, balloons, readable signs, UI text, logos or watermark.
-**Camera axis:** preserve established booth/intake-room axis within each continuous scene. Where the source does not establish exact screen-left/right positions, retain neutral staging and do not invent a reversal; establish the first shot and match subsequent reverse angles.
-
-## Panel-by-panel locks
-
-### CH031-P### PANEL 01
-- **Camera:** Wide vertical establishing shot, slightly elevated.
-- **Visual:** Akira and Soren enter the public lane of the established underground concourse. The district continues its ordinary activity around them.
-- **Dialogue / narration:** —
-- **SFX:** Layered public ambience.
-- **Image prompt:** Established underground civic concourse from Chapters 028–030, Akira in canonical black hoodie outfit and Soren in dark practical coat walking together, premium anime manhwa, clean lineart, painterly full color, no text.
-- **Visual execution:** Reuse established concourse geometry and lighting. Akira carries his closed bag; no pendant visibility.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 01
-- **Camera:** Wide vertical establishing shot, slightly elevated.
-- **Visual:** Akira and Soren enter the public lane of the established underground concourse. The district continues its ordinary activity around them.
-- **Dialogue / narration:** —
-- **SFX:** Layered public ambience.
-- **Image prompt:** Established underground civic concourse from Chapters 028–030, Akira in canonical black hoodie outfit and Soren in dark practical coat walking together, premium anime manhwa, clean lineart, painterly full color, no text.
-- **Visual execution:** Reuse established concourse geometry and lighting. Akira carries his closed bag; no pendant visibility.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 02
-- **Camera:** Medium tracking shot from the side.
-- **Visual:** Soren guides Akira away from the registry corridor toward a quieter administrative passage.
-- **Dialogue / narration:** Soren: “Before another records request, intake needs to be completed.”
-- **SFX:** Footsteps.
-- **Image prompt:** Side tracking two-shot, Akira and Soren moving from concourse into administrative passage.
-- **Visual execution:** Their direction of travel must remain consistent. Soren does not physically steer or restrain Akira.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 02
-- **Camera:** Medium tracking shot from the side.
-- **Visual:** Soren guides Akira away from the registry corridor toward a quieter administrative passage.
-- **Dialogue / narration:** Soren: “Before another records request, intake needs to be completed.”
-- **SFX:** Footsteps.
-- **Image prompt:** Side tracking two-shot, Akira and Soren moving from concourse into administrative passage.
-- **Visual execution:** Their direction of travel must remain consistent. Soren does not physically steer or restrain Akira.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 03
-- **Camera:** Close-up Akira, three-quarter view.
-- **Visual:** Akira's expression tightens. His hand stays on the bag strap.
-- **Dialogue / narration:** Akira: “I already submitted the request.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, skeptical and tired, deep-black eyes, canonical outfit.
-- **Visual execution:** No supernatural eye effect. Keep his posture guarded because of the lingering injury.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 03
-- **Camera:** Close-up Akira, three-quarter view.
-- **Visual:** Akira's expression tightens. His hand stays on the bag strap.
-- **Dialogue / narration:** Akira: “I already submitted the request.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, skeptical and tired, deep-black eyes, canonical outfit.
-- **Visual execution:** No supernatural eye effect. Keep his posture guarded because of the lingering injury.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 04
-- **Camera:** Medium close-up Soren.
-- **Visual:** Soren answers while walking, calm and matter-of-fact.
-- **Dialogue / narration:** Soren: “Submitted. Not approved. Intake is part of the review.”
-- **SFX:** —
-- **Image prompt:** Soren Vale close-up, exact ash-brown hair and grey-green eyes, restrained expression.
-- **Visual execution:** Maintain Soren's established face and insignia. Do not imply he can approve the request.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 04
-- **Camera:** Medium close-up Soren.
-- **Visual:** Soren answers while walking, calm and matter-of-fact.
-- **Dialogue / narration:** Soren: “Submitted. Not approved. Intake is part of the review.”
-- **SFX:** —
-- **Image prompt:** Soren Vale close-up, exact ash-brown hair and grey-green eyes, restrained expression.
-- **Visual execution:** Maintain Soren's established face and insignia. Do not imply he can approve the request.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 05
-- **Camera:** Wide corridor reveal.
-- **Visual:** The administrative wing opens ahead: dispatch desk, glass-fronted evidence lockers, a medical station and a controlled access door.
-- **Dialogue / narration:** Akira: “This is intake?”
-- **SFX:** Distant terminal tones.
-- **Image prompt:** Practical supernatural organization administrative wing, dispatch desk, sealed evidence lockers, medical station, neutral architecture, no readable signage.
-- **Visual execution:** This is one connected institutional space, not a montage of unrelated rooms. Keep it functional and believable.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 05
-- **Camera:** Wide corridor reveal.
-- **Visual:** The administrative wing opens ahead: dispatch desk, glass-fronted evidence lockers, a medical station and a controlled access door.
-- **Dialogue / narration:** Akira: “This is intake?”
-- **SFX:** Distant terminal tones.
-- **Image prompt:** Practical supernatural organization administrative wing, dispatch desk, sealed evidence lockers, medical station, neutral architecture, no readable signage.
-- **Visual execution:** This is one connected institutional space, not a montage of unrelated rooms. Keep it functional and believable.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 06
-- **Camera:** Insert, dispatch desk.
-- **Visual:** Staff coordinate incident markers on a large board. The labels are blurred and unreadable.
-- **Dialogue / narration:** Soren (off): “Incident response, records, medical review, containment.”
-- **SFX:** Quiet keyboard taps.
-- **Image prompt:** Order dispatch staff reviewing abstract incident board, no readable names or locations.
-- **Visual execution:** No new incident details, faction logos or readable case identifiers.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 06
-- **Camera:** Insert, dispatch desk.
-- **Visual:** Staff coordinate incident markers on a large board. The labels are blurred and unreadable.
-- **Dialogue / narration:** Soren (off): “Incident response, records, medical review, containment.”
-- **SFX:** Quiet keyboard taps.
-- **Image prompt:** Order dispatch staff reviewing abstract incident board, no readable names or locations.
-- **Visual execution:** No new incident details, faction logos or readable case identifiers.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 07
-- **Camera:** Medium shot, evidence lockers.
-- **Visual:** Several sealed containers sit behind reinforced glass. Each has a plain tamper seal with no readable identifier.
-- **Dialogue / narration:** Akira: “And those?”
-- **SFX:** Soft lock click in background.
-- **Image prompt:** Secure evidence locker wall with sealed generic containers, neutral lighting, no visible artifacts.
-- **Visual execution:** Containers remain closed and unidentified. Do not reveal contents or add a new clue.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 07
-- **Camera:** Medium shot, evidence lockers.
-- **Visual:** Several sealed containers sit behind reinforced glass. Each has a plain tamper seal with no readable identifier.
-- **Dialogue / narration:** Akira: “And those?”
-- **SFX:** Soft lock click in background.
-- **Image prompt:** Secure evidence locker wall with sealed generic containers, neutral lighting, no visible artifacts.
-- **Visual execution:** Containers remain closed and unidentified. Do not reveal contents or add a new clue.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 08
-- **Camera:** Medium Soren, profile.
-- **Visual:** Soren glances toward the lockers without stopping.
-- **Dialogue / narration:** Soren: “Material recovered from incidents. Some items are harmless. Some aren't safe to leave unattended.”
-- **SFX:** —
-- **Image prompt:** Soren in profile beside secure evidence lockers.
-- **Visual execution:** His statement is general. Do not imply a specific artifact is present.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 08
-- **Camera:** Medium Soren, profile.
-- **Visual:** Soren glances toward the lockers without stopping.
-- **Dialogue / narration:** Soren: “Material recovered from incidents. Some items are harmless. Some aren't safe to leave unattended.”
-- **SFX:** —
-- **Image prompt:** Soren in profile beside secure evidence lockers.
-- **Visual execution:** His statement is general. Do not imply a specific artifact is present.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 09
-- **Camera:** Close-up Akira.
-- **Visual:** Akira looks from the lockers to the medical station.
-- **Dialogue / narration:** Akira: “And I get checked before I get answers.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, dry skeptical expression, administrative wing behind.
-- **Visual execution:** Keep his sarcasm restrained; do not turn the moment into hostility.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 09
-- **Camera:** Close-up Akira.
-- **Visual:** Akira looks from the lockers to the medical station.
-- **Dialogue / narration:** Akira: “And I get checked before I get answers.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, dry skeptical expression, administrative wing behind.
-- **Visual execution:** Keep his sarcasm restrained; do not turn the moment into hostility.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 10
-- **Camera:** Medium two-shot at intake desk.
-- **Visual:** An unnamed intake officer looks up from a plain terminal as Soren and Akira approach.
-- **Dialogue / narration:** Intake Officer: “Akira Kurogane?”
-- **SFX:** Terminal confirmation tone.
-- **Image prompt:** Generic adult intake officer in understated dark-grey institutional clothing, neutral badge without readable name, Akira and Soren at desk.
-- **Visual execution:** The officer is intentionally unnamed and visually generic. No distinctive signature design that implies a future named character.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 10
-- **Camera:** Medium two-shot at intake desk.
-- **Visual:** An unnamed intake officer looks up from a plain terminal as Soren and Akira approach.
-- **Dialogue / narration:** Intake Officer: “Akira Kurogane?”
-- **SFX:** Terminal confirmation tone.
-- **Image prompt:** Generic adult intake officer in understated dark-grey institutional clothing, neutral badge without readable name, Akira and Soren at desk.
-- **Visual execution:** The officer is intentionally unnamed and visually generic. No distinctive signature design that implies a future named character.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 11
-- **Camera:** Medium Akira.
-- **Visual:** Akira stops at the desk, keeping his bag close.
-- **Dialogue / narration:** Akira: “That's me.”
-- **SFX:** —
-- **Image prompt:** Akira standing at intake desk, closed bag beside leg, canonical outfit.
-- **Visual execution:** Preserve full outfit and bag continuity; his stance should not strain the sore side.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 11
-- **Camera:** Medium Akira.
-- **Visual:** Akira stops at the desk, keeping his bag close.
-- **Dialogue / narration:** Akira: “That's me.”
-- **SFX:** —
-- **Image prompt:** Akira standing at intake desk, closed bag beside leg, canonical outfit.
-- **Visual execution:** Preserve full outfit and bag continuity; his stance should not strain the sore side.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 12
-- **Camera:** Over-shoulder from officer toward terminal.
-- **Visual:** The officer checks a simple identity record. Personal details remain blurred and unreadable.
-- **Dialogue / narration:** Intake Officer: “Confirm your identity and provisional guest status.”
-- **SFX:** Two soft taps.
-- **Image prompt:** Over-shoulder intake terminal with abstract identity fields, no readable personal information.
-- **Visual execution:** Do not invent a birth date, address, ID number or other personal data.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 12
-- **Camera:** Over-shoulder from officer toward terminal.
-- **Visual:** The officer checks a simple identity record. Personal details remain blurred and unreadable.
-- **Dialogue / narration:** Intake Officer: “Confirm your identity and provisional guest status.”
-- **SFX:** Two soft taps.
-- **Image prompt:** Over-shoulder intake terminal with abstract identity fields, no readable personal information.
-- **Visual execution:** Do not invent a birth date, address, ID number or other personal data.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 13
-- **Camera:** Close-up Akira.
-- **Visual:** Akira looks at the screen without leaning over the desk.
-- **Dialogue / narration:** Akira: “I was told I could stay under supervision. I wasn't told this meant an interview.”
-- **SFX:** —
-- **Image prompt:** Akira controlled close-up at intake desk.
-- **Visual execution:** Keep the exchange procedural and grounded.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 13
-- **Camera:** Close-up Akira.
-- **Visual:** Akira looks at the screen without leaning over the desk.
-- **Dialogue / narration:** Akira: “I was told I could stay under supervision. I wasn't told this meant an interview.”
-- **SFX:** —
-- **Image prompt:** Akira controlled close-up at intake desk.
-- **Visual execution:** Keep the exchange procedural and grounded.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 14
-- **Camera:** Medium officer.
-- **Visual:** The officer folds their hands beside the terminal.
-- **Dialogue / narration:** Intake Officer: “It means we establish who is here, what happened, and what risks remain.”
-- **SFX:** —
-- **Image prompt:** Generic intake officer explaining process, neutral posture.
-- **Visual execution:** Officer is professional, not threatening. Keep badge unreadable.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 14
-- **Camera:** Medium officer.
-- **Visual:** The officer folds their hands beside the terminal.
-- **Dialogue / narration:** Intake Officer: “It means we establish who is here, what happened, and what risks remain.”
-- **SFX:** —
-- **Image prompt:** Generic intake officer explaining process, neutral posture.
-- **Visual execution:** Officer is professional, not threatening. Keep badge unreadable.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 15
-- **Camera:** Medium two-shot.
-- **Visual:** Soren stands slightly to one side, leaving Akira space to answer.
-- **Dialogue / narration:** Soren: “The incident statement is standard. I'll remain as escort.”
-- **SFX:** —
-- **Image prompt:** Three-person intake composition, Soren beside Akira, officer behind desk.
-- **Visual execution:** Soren does not answer on Akira's behalf or assume authority over the interview.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 15
-- **Camera:** Medium two-shot.
-- **Visual:** Soren stands slightly to one side, leaving Akira space to answer.
-- **Dialogue / narration:** Soren: “The incident statement is standard. I'll remain as escort.”
-- **SFX:** —
-- **Image prompt:** Three-person intake composition, Soren beside Akira, officer behind desk.
-- **Visual execution:** Soren does not answer on Akira's behalf or assume authority over the interview.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 16
-- **Camera:** Close-up Akira's shoulder and face.
-- **Visual:** Akira adjusts his bag strap, a small guarded movement from lingering discomfort.
-- **Dialogue / narration:** Akira: “Fine. But I want to know how long this takes.”
-- **SFX:** Fabric rustle.
-- **Image prompt:** Akira adjusting bag strap carefully, subtle shoulder discomfort, close framing.
-- **Visual execution:** No visible injury detail. Keep movement plausible and understated.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 16
-- **Camera:** Close-up Akira's shoulder and face.
-- **Visual:** Akira adjusts his bag strap, a small guarded movement from lingering discomfort.
-- **Dialogue / narration:** Akira: “Fine. But I want to know how long this takes.”
-- **SFX:** Fabric rustle.
-- **Image prompt:** Akira adjusting bag strap carefully, subtle shoulder discomfort, close framing.
-- **Visual execution:** No visible injury detail. Keep movement plausible and understated.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 17
-- **Camera:** Medium officer.
-- **Visual:** The officer gestures toward a side medical room.
-- **Dialogue / narration:** Intake Officer: “The medical check is brief. Then we take your statement.”
-- **SFX:** Door release click.
-- **Image prompt:** Officer indicating adjacent medical check room, practical clinic interior visible.
-- **Visual execution:** No exact duration is stated. Do not add medical diagnosis.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 17
-- **Camera:** Medium officer.
-- **Visual:** The officer gestures toward a side medical room.
-- **Dialogue / narration:** Intake Officer: “The medical check is brief. Then we take your statement.”
-- **SFX:** Door release click.
-- **Image prompt:** Officer indicating adjacent medical check room, practical clinic interior visible.
-- **Visual execution:** No exact duration is stated. Do not add medical diagnosis.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 18
-- **Camera:** Wide interior, medical station.
-- **Visual:** Akira sits on a plain examination chair. A medical staff member checks a simple screen and prepares a non-invasive assessment.
-- **Dialogue / narration:** Medical Staff: “Tell me if a movement causes discomfort.”
-- **SFX:** Equipment hum.
-- **Image prompt:** Clean practical medical check room, Akira seated, generic medical professional, non-invasive equipment.
-- **Visual execution:** Keep the scene non-graphic and ordinary. No supernatural scan or glowing readout.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 18
-- **Camera:** Wide interior, medical station.
-- **Visual:** Akira sits on a plain examination chair. A medical staff member checks a simple screen and prepares a non-invasive assessment.
-- **Dialogue / narration:** Medical Staff: “Tell me if a movement causes discomfort.”
-- **SFX:** Equipment hum.
-- **Image prompt:** Clean practical medical check room, Akira seated, generic medical professional, non-invasive equipment.
-- **Visual execution:** Keep the scene non-graphic and ordinary. No supernatural scan or glowing readout.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 19
-- **Camera:** Medium close-up Akira.
-- **Visual:** Akira carefully rotates his shoulder only within a comfortable range.
-- **Dialogue / narration:** Akira: “That side still complains.”
-- **SFX:** —
-- **Image prompt:** Akira demonstrating cautious shoulder movement, neutral clinical room.
-- **Visual execution:** The existing discomfort persists; do not specify severity, diagnosis or new injury.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 19
-- **Camera:** Medium close-up Akira.
-- **Visual:** Akira carefully rotates his shoulder only within a comfortable range.
-- **Dialogue / narration:** Akira: “That side still complains.”
-- **SFX:** —
-- **Image prompt:** Akira demonstrating cautious shoulder movement, neutral clinical room.
-- **Visual execution:** The existing discomfort persists; do not specify severity, diagnosis or new injury.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 20
-- **Camera:** Insert, medical screen.
-- **Visual:** A simple neutral check list and baseline movement marker appear, with no readable personal data.
-- **Dialogue / narration:** Medical Staff (off): “Then don't force it during candidate activities.”
-- **SFX:** Soft confirmation beep.
-- **Image prompt:** Minimal medical assessment interface, abstract check marks, no readable text or diagnosis.
-- **Visual execution:** No detailed measurements, diagnosis, treatment or recovery estimate.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 20
-- **Camera:** Insert, medical screen.
-- **Visual:** A simple neutral check list and baseline movement marker appear, with no readable personal data.
-- **Dialogue / narration:** Medical Staff (off): “Then don't force it during candidate activities.”
-- **SFX:** Soft confirmation beep.
-- **Image prompt:** Minimal medical assessment interface, abstract check marks, no readable text or diagnosis.
-- **Visual execution:** No detailed measurements, diagnosis, treatment or recovery estimate.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 21
-- **Camera:** Medium Akira and medical staff.
-- **Visual:** Akira looks toward the exit.
-- **Dialogue / narration:** Akira: “I'm not here to train. I'm here because my sister was taken.”
-- **SFX:** —
-- **Image prompt:** Akira serious in medical room, medical staff listening, restrained emotion.
-- **Visual execution:** Keep the line direct. Amaya remains off-page and unseen.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 21
-- **Camera:** Medium Akira and medical staff.
-- **Visual:** Akira looks toward the exit.
-- **Dialogue / narration:** Akira: “I'm not here to train. I'm here because my sister was taken.”
-- **SFX:** —
-- **Image prompt:** Akira serious in medical room, medical staff listening, restrained emotion.
-- **Visual execution:** Keep the line direct. Amaya remains off-page and unseen.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 22
-- **Camera:** Medium medical staff.
-- **Visual:** The staff member gives a small professional nod.
-- **Dialogue / narration:** Medical Staff: “I understand. This check is to avoid making your current condition worse.”
-- **SFX:** —
-- **Image prompt:** Calm medical professional, practical clinic room.
-- **Visual execution:** No false reassurance or claim to know Amaya's situation.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 22
-- **Camera:** Medium medical staff.
-- **Visual:** The staff member gives a small professional nod.
-- **Dialogue / narration:** Medical Staff: “I understand. This check is to avoid making your current condition worse.”
-- **SFX:** —
-- **Image prompt:** Calm medical professional, practical clinic room.
-- **Visual execution:** No false reassurance or claim to know Amaya's situation.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 23
-- **Camera:** Wide corridor transition.
-- **Visual:** Akira and Soren return to the intake room. Akira carries his closed bag; the medical staff remains in the background.
-- **Dialogue / narration:** Soren: “You can tell them exactly what you know. Nothing more.”
-- **SFX:** Footsteps.
-- **Image prompt:** Akira and Soren returning through the same administrative corridor, continuity match.
-- **Visual execution:** Maintain route and screen direction. No elapsed-time label.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 23
-- **Camera:** Wide corridor transition.
-- **Visual:** Akira and Soren return to the intake room. Akira carries his closed bag; the medical staff remains in the background.
-- **Dialogue / narration:** Soren: “You can tell them exactly what you know. Nothing more.”
-- **SFX:** Footsteps.
-- **Image prompt:** Akira and Soren returning through the same administrative corridor, continuity match.
-- **Visual execution:** Maintain route and screen direction. No elapsed-time label.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 24
-- **Camera:** Medium intake room.
-- **Visual:** Akira sits opposite the officer. Soren remains near the wall, not between them.
-- **Dialogue / narration:** Intake Officer: “Start with the residence incident. What did you personally witness?”
-- **SFX:** Chair movement.
-- **Image prompt:** Intake interview room, Akira seated across from generic officer, Soren standing to side.
-- **Visual execution:** Keep the room plain and the three-character blocking consistent.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 24
-- **Camera:** Medium intake room.
-- **Visual:** Akira sits opposite the officer. Soren remains near the wall, not between them.
-- **Dialogue / narration:** Intake Officer: “Start with the residence incident. What did you personally witness?”
-- **SFX:** Chair movement.
-- **Image prompt:** Intake interview room, Akira seated across from generic officer, Soren standing to side.
-- **Visual execution:** Keep the room plain and the three-character blocking consistent.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 25
-- **Camera:** Close-up Akira.
-- **Visual:** Akira pauses to organize the account rather than rushing.
-- **Dialogue / narration:** Akira: “There were intruders. I saw them inside the residence. I couldn't identify them.”
-- **SFX:** —
-- **Image prompt:** Akira speaking carefully, composed but emotionally strained.
-- **Visual execution:** He does not assign names, species, faction or number beyond what established scenes support.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 25
-- **Camera:** Close-up Akira.
-- **Visual:** Akira pauses to organize the account rather than rushing.
-- **Dialogue / narration:** Akira: “There were intruders. I saw them inside the residence. I couldn't identify them.”
-- **SFX:** —
-- **Image prompt:** Akira speaking carefully, composed but emotionally strained.
-- **Visual execution:** He does not assign names, species, faction or number beyond what established scenes support.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 26
-- **Camera:** Insert, officer's note interface.
-- **Visual:** The officer records the statement under broad headings. Text is unreadable.
-- **Dialogue / narration:** Intake Officer: “What did you see them do?”
-- **SFX:** Quiet typing.
-- **Image prompt:** Abstract incident statement interface, no readable details, officer's hand typing.
-- **Visual execution:** No invented transcript or new evidence fields.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 26
-- **Camera:** Insert, officer's note interface.
-- **Visual:** The officer records the statement under broad headings. Text is unreadable.
-- **Dialogue / narration:** Intake Officer: “What did you see them do?”
-- **SFX:** Quiet typing.
-- **Image prompt:** Abstract incident statement interface, no readable details, officer's hand typing.
-- **Visual execution:** No invented transcript or new evidence fields.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 27
-- **Camera:** Medium Akira.
-- **Visual:** Akira keeps his eyes on the officer.
-- **Dialogue / narration:** Akira: “They were after Amaya. One of them said the descendant was required. I don't know what that means.”
-- **SFX:** —
-- **Image prompt:** Akira explaining exact remembered phrase, serious close-medium shot.
-- **Visual execution:** Preserve the established wording and knowledge boundary. Do not explain “descendant.”
-
-
-
-1. **Panel ID and story beat:** ### PANEL 27
-- **Camera:** Medium Akira.
-- **Visual:** Akira keeps his eyes on the officer.
-- **Dialogue / narration:** Akira: “They were after Amaya. One of them said the descendant was required. I don't know what that means.”
-- **SFX:** —
-- **Image prompt:** Akira explaining exact remembered phrase, serious close-medium shot.
-- **Visual execution:** Preserve the established wording and knowledge boundary. Do not explain “descendant.”
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 28
-- **Camera:** Close-up officer.
-- **Visual:** The officer pauses typing.
-- **Dialogue / narration:** Intake Officer: “Did you recognize the speaker?”
-- **SFX:** —
-- **Image prompt:** Intake officer asking a neutral follow-up.
-- **Visual execution:** No suspicion or accusation in expression.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 28
-- **Camera:** Close-up officer.
-- **Visual:** The officer pauses typing.
-- **Dialogue / narration:** Intake Officer: “Did you recognize the speaker?”
-- **SFX:** —
-- **Image prompt:** Intake officer asking a neutral follow-up.
-- **Visual execution:** No suspicion or accusation in expression.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 29
-- **Camera:** Close-up Akira.
-- **Visual:** Akira shakes his head once.
-- **Dialogue / narration:** Akira: “No. I can't identify the voice or the person.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, honest uncertainty, no dramatic effects.
-- **Visual execution:** Do not imply he has recognized a voice or identity.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 29
-- **Camera:** Close-up Akira.
-- **Visual:** Akira shakes his head once.
-- **Dialogue / narration:** Akira: “No. I can't identify the voice or the person.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, honest uncertainty, no dramatic effects.
-- **Visual execution:** Do not imply he has recognized a voice or identity.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 30
-- **Camera:** Medium officer and Akira.
-- **Visual:** The officer marks the answer as unverified identity.
-- **Dialogue / narration:** Intake Officer: “Did you see how they entered or left?”
-- **SFX:** Keyboard tap.
-- **Image prompt:** Intake officer continuing structured interview, abstract screen.
-- **Visual execution:** The record is preliminary; no new conclusions.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 30
-- **Camera:** Medium officer and Akira.
-- **Visual:** The officer marks the answer as unverified identity.
-- **Dialogue / narration:** Intake Officer: “Did you see how they entered or left?”
-- **SFX:** Keyboard tap.
-- **Image prompt:** Intake officer continuing structured interview, abstract screen.
-- **Visual execution:** The record is preliminary; no new conclusions.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 31
-- **Camera:** Medium Akira.
-- **Visual:** Akira looks down briefly, recalling the chaotic sequence.
-- **Dialogue / narration:** Akira: “I saw them in the building. I can't prove how they got inside or where they went afterward.”
-- **SFX:** —
-- **Image prompt:** Akira speaking with restrained frustration, interview room.
-- **Visual execution:** Keep his account exact to his knowledge. No new portal or entry method.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 31
-- **Camera:** Medium Akira.
-- **Visual:** Akira looks down briefly, recalling the chaotic sequence.
-- **Dialogue / narration:** Akira: “I saw them in the building. I can't prove how they got inside or where they went afterward.”
-- **SFX:** —
-- **Image prompt:** Akira speaking with restrained frustration, interview room.
-- **Visual execution:** Keep his account exact to his knowledge. No new portal or entry method.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 32
-- **Camera:** Close-up officer.
-- **Visual:** The officer nods and types a final note.
-- **Dialogue / narration:** Intake Officer: “We'll record that as unknown, not fill the gap with a guess.”
-- **SFX:** Soft typing.
-- **Image prompt:** Officer recording unknown field, professional neutral expression.
-- **Visual execution:** Emphasize evidence discipline without making the officer a moral lecturer.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 32
-- **Camera:** Close-up officer.
-- **Visual:** The officer nods and types a final note.
-- **Dialogue / narration:** Intake Officer: “We'll record that as unknown, not fill the gap with a guess.”
-- **SFX:** Soft typing.
-- **Image prompt:** Officer recording unknown field, professional neutral expression.
-- **Visual execution:** Emphasize evidence discipline without making the officer a moral lecturer.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 33
-- **Camera:** Close-up Akira.
-- **Visual:** Akira's expression softens slightly, though his urgency remains.
-- **Dialogue / narration:** Akira: “Good. I don't want guesses in the file.”
-- **SFX:** —
-- **Image prompt:** Akira measured response, natural face acting.
-- **Visual execution:** No smile or sudden trust; this is a limited point of agreement.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 33
-- **Camera:** Close-up Akira.
-- **Visual:** Akira's expression softens slightly, though his urgency remains.
-- **Dialogue / narration:** Akira: “Good. I don't want guesses in the file.”
-- **SFX:** —
-- **Image prompt:** Akira measured response, natural face acting.
-- **Visual execution:** No smile or sudden trust; this is a limited point of agreement.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 34
-- **Camera:** Medium officer.
-- **Visual:** The officer turns the terminal slightly so Akira can see a redacted incident category and a preliminary status marker.
-- **Dialogue / narration:** Intake Officer: “This statement is preliminary. It will be checked against the surviving incident record.”
-- **SFX:** —
-- **Image prompt:** Officer showing abstract redacted record category, no readable names or IDs.
-- **Visual execution:** Do not expose private record content or create a new clue.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 34
-- **Camera:** Medium officer.
-- **Visual:** The officer turns the terminal slightly so Akira can see a redacted incident category and a preliminary status marker.
-- **Dialogue / narration:** Intake Officer: “This statement is preliminary. It will be checked against the surviving incident record.”
-- **SFX:** —
-- **Image prompt:** Officer showing abstract redacted record category, no readable names or IDs.
-- **Visual execution:** Do not expose private record content or create a new clue.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 35
-- **Camera:** Over-shoulder Akira toward terminal.
-- **Visual:** Several fields are obscured even on the officer's screen.
-- **Dialogue / narration:** Akira: “Even you can't see all of it?”
-- **SFX:** —
-- **Image prompt:** Over-shoulder view of redacted institutional record, officer and Akira.
-- **Visual execution:** Redactions are visible but their cause remains unknown. No secret message.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 35
-- **Camera:** Over-shoulder Akira toward terminal.
-- **Visual:** Several fields are obscured even on the officer's screen.
-- **Dialogue / narration:** Akira: “Even you can't see all of it?”
-- **SFX:** —
-- **Image prompt:** Over-shoulder view of redacted institutional record, officer and Akira.
-- **Visual execution:** Redactions are visible but their cause remains unknown. No secret message.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 36
-- **Camera:** Medium officer.
-- **Visual:** The officer keeps the terminal angled toward themself.
-- **Dialogue / narration:** Intake Officer: “Some records are restricted by role. Access isn't the same as clearance to know.”
-- **SFX:** —
-- **Image prompt:** Intake officer explaining access restriction, neutral office.
-- **Visual execution:** Do not specify the full hierarchy, reason for redactions or hidden leadership.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 36
-- **Camera:** Medium officer.
-- **Visual:** The officer keeps the terminal angled toward themself.
-- **Dialogue / narration:** Intake Officer: “Some records are restricted by role. Access isn't the same as clearance to know.”
-- **SFX:** —
-- **Image prompt:** Intake officer explaining access restriction, neutral office.
-- **Visual execution:** Do not specify the full hierarchy, reason for redactions or hidden leadership.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 37
-- **Camera:** Close-up Akira.
-- **Visual:** Akira looks from the redacted record to the officer.
-- **Dialogue / narration:** Akira: “Then what exactly can you tell me about my sister?”
-- **SFX:** —
-- **Image prompt:** Akira direct close-up, urgent but controlled.
-- **Visual execution:** Amaya remains absent. Do not show any response from her captors.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 37
-- **Camera:** Close-up Akira.
-- **Visual:** Akira looks from the redacted record to the officer.
-- **Dialogue / narration:** Akira: “Then what exactly can you tell me about my sister?”
-- **SFX:** —
-- **Image prompt:** Akira direct close-up, urgent but controlled.
-- **Visual execution:** Amaya remains absent. Do not show any response from her captors.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 38
-- **Camera:** Medium officer and Soren.
-- **Visual:** The officer begins to answer, but Soren speaks first after a brief pause.
-- **Dialogue / narration:** Soren: “He needs verified information connected to the extraction, not access to every restricted file.”
-- **SFX:** —
-- **Image prompt:** Three-person intake composition, Soren making a measured procedural request.
-- **Visual execution:** Soren advocates within his limited role. The officer remains in control of the intake process.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 38
-- **Camera:** Medium officer and Soren.
-- **Visual:** The officer begins to answer, but Soren speaks first after a brief pause.
-- **Dialogue / narration:** Soren: “He needs verified information connected to the extraction, not access to every restricted file.”
-- **SFX:** —
-- **Image prompt:** Three-person intake composition, Soren making a measured procedural request.
-- **Visual execution:** Soren advocates within his limited role. The officer remains in control of the intake process.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 39
-- **Camera:** Close-up officer.
-- **Visual:** The officer considers the request, then looks to Akira.
-- **Dialogue / narration:** Intake Officer: “A narrow request can be reviewed. It doesn't guarantee that a releasable record exists.”
-- **SFX:** —
-- **Image prompt:** Officer responding thoughtfully, neutral expression.
-- **Visual execution:** No approval or new result is implied.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 39
-- **Camera:** Close-up officer.
-- **Visual:** The officer considers the request, then looks to Akira.
-- **Dialogue / narration:** Intake Officer: “A narrow request can be reviewed. It doesn't guarantee that a releasable record exists.”
-- **SFX:** —
-- **Image prompt:** Officer responding thoughtfully, neutral expression.
-- **Visual execution:** No approval or new result is implied.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 40
-- **Camera:** Close-up Akira.
-- **Visual:** Akira leans forward a little, careful of his sore side.
-- **Dialogue / narration:** Akira: “I want records that can be verified. If there's nothing, tell me there's nothing.”
-- **SFX:** Chair creak.
-- **Image prompt:** Akira leaning forward with controlled urgency, canonical outfit.
-- **Visual execution:** Keep posture physically plausible and dialogue precise.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 40
-- **Camera:** Close-up Akira.
-- **Visual:** Akira leans forward a little, careful of his sore side.
-- **Dialogue / narration:** Akira: “I want records that can be verified. If there's nothing, tell me there's nothing.”
-- **SFX:** Chair creak.
-- **Image prompt:** Akira leaning forward with controlled urgency, canonical outfit.
-- **Visual execution:** Keep posture physically plausible and dialogue precise.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 41
-- **Camera:** Medium officer.
-- **Visual:** The officer opens a new request template.
-- **Dialogue / narration:** Intake Officer: “I'll register that as a limited information request concerning Amaya Kurogane and the extraction incident.”
-- **SFX:** Soft terminal tone.
-- **Image prompt:** Abstract request template on terminal, officer at desk, no readable private fields.
-- **Visual execution:** The request is registered for review only. Do not show an approval marker or invented case ID.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 41
-- **Camera:** Medium officer.
-- **Visual:** The officer opens a new request template.
-- **Dialogue / narration:** Intake Officer: “I'll register that as a limited information request concerning Amaya Kurogane and the extraction incident.”
-- **SFX:** Soft terminal tone.
-- **Image prompt:** Abstract request template on terminal, officer at desk, no readable private fields.
-- **Visual execution:** The request is registered for review only. Do not show an approval marker or invented case ID.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 42
-- **Camera:** Insert, terminal status.
-- **Visual:** A neutral pending marker appears beside the new request. No readable text.
-- **Dialogue / narration:** —
-- **SFX:** Single confirmation chime.
-- **Image prompt:** Minimal neutral pending status icon on secure terminal, no text.
-- **Visual execution:** Distinguish this request from the separate provenance-comparison request. Both remain pending review.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 42
-- **Camera:** Insert, terminal status.
-- **Visual:** A neutral pending marker appears beside the new request. No readable text.
-- **Dialogue / narration:** —
-- **SFX:** Single confirmation chime.
-- **Image prompt:** Minimal neutral pending status icon on secure terminal, no text.
-- **Visual execution:** Distinguish this request from the separate provenance-comparison request. Both remain pending review.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 43
-- **Camera:** Medium two-shot.
-- **Visual:** Akira sits back slightly. Soren remains standing beside the wall.
-- **Dialogue / narration:** Akira: “And the search already submitted?”
-- **SFX:** —
-- **Image prompt:** Akira asking officer, Soren beside wall, consistent intake room.
-- **Visual execution:** No change to the existing search request status.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 43
-- **Camera:** Medium two-shot.
-- **Visual:** Akira sits back slightly. Soren remains standing beside the wall.
-- **Dialogue / narration:** Akira: “And the search already submitted?”
-- **SFX:** —
-- **Image prompt:** Akira asking officer, Soren beside wall, consistent intake room.
-- **Visual execution:** No change to the existing search request status.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 44
-- **Camera:** Close-up officer.
-- **Visual:** The officer checks the record and answers plainly.
-- **Dialogue / narration:** Intake Officer: “Still pending. This request doesn't replace it.”
-- **SFX:** Quiet tap.
-- **Image prompt:** Officer confirming pending status on terminal, no readable interface.
-- **Visual execution:** No timeline, lead, location or rescue promise.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 44
-- **Camera:** Close-up officer.
-- **Visual:** The officer checks the record and answers plainly.
-- **Dialogue / narration:** Intake Officer: “Still pending. This request doesn't replace it.”
-- **SFX:** Quiet tap.
-- **Image prompt:** Officer confirming pending status on terminal, no readable interface.
-- **Visual execution:** No timeline, lead, location or rescue promise.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 45
-- **Camera:** Close-up Akira.
-- **Visual:** Akira's jaw tightens, then relaxes as he accepts the distinction.
-- **Dialogue / narration:** Akira: “Then keep both moving.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, firm but controlled expression.
-- **Visual execution:** His insistence is clear. Do not imply that either request has advanced beyond pending.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 45
-- **Camera:** Close-up Akira.
-- **Visual:** Akira's jaw tightens, then relaxes as he accepts the distinction.
-- **Dialogue / narration:** Akira: “Then keep both moving.”
-- **SFX:** —
-- **Image prompt:** Akira close-up, firm but controlled expression.
-- **Visual execution:** His insistence is clear. Do not imply that either request has advanced beyond pending.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 46
-- **Camera:** Medium officer.
-- **Visual:** The officer closes the statement screen and opens a separate assessment record.
-- **Dialogue / narration:** Intake Officer: “Your preliminary intake is complete. One final record to confirm.”
-- **SFX:** Soft interface click.
-- **Image prompt:** Officer opening a separate assessment record, abstract terminal display.
-- **Visual execution:** Keep the interface unreadable except for the final reveal planned in Panel 50.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 46
-- **Camera:** Medium officer.
-- **Visual:** The officer closes the statement screen and opens a separate assessment record.
-- **Dialogue / narration:** Intake Officer: “Your preliminary intake is complete. One final record to confirm.”
-- **SFX:** Soft interface click.
-- **Image prompt:** Officer opening a separate assessment record, abstract terminal display.
-- **Visual execution:** Keep the interface unreadable except for the final reveal planned in Panel 50.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 47
-- **Camera:** Over-shoulder from Akira toward display.
-- **Visual:** The record shows basic identity and provisional status fields, with the lower assessment section still closed.
-- **Dialogue / narration:** Akira: “What record?”
-- **SFX:** —
-- **Image prompt:** Abstract assessment record on secure display, Akira foreground, no readable personal details.
-- **Visual execution:** No diagnostic results or ability label appear yet.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 47
-- **Camera:** Over-shoulder from Akira toward display.
-- **Visual:** The record shows basic identity and provisional status fields, with the lower assessment section still closed.
-- **Dialogue / narration:** Akira: “What record?”
-- **SFX:** —
-- **Image prompt:** Abstract assessment record on secure display, Akira foreground, no readable personal details.
-- **Visual execution:** No diagnostic results or ability label appear yet.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 48
-- **Camera:** Medium officer.
-- **Visual:** The officer opens the assessment section. Soren watches without comment.
-- **Dialogue / narration:** Intake Officer: “Your Eidolon classification record.”
-- **SFX:** Terminal unlock tone.
-- **Image prompt:** Officer opening assessment section on secure display, Soren and Akira in frame.
-- **Visual execution:** This is a standard administrative classification field, not a new test or power activation.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 48
-- **Camera:** Medium officer.
-- **Visual:** The officer opens the assessment section. Soren watches without comment.
-- **Dialogue / narration:** Intake Officer: “Your Eidolon classification record.”
-- **SFX:** Terminal unlock tone.
-- **Image prompt:** Officer opening assessment section on secure display, Soren and Akira in frame.
-- **Visual execution:** This is a standard administrative classification field, not a new test or power activation.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 49
-- **Camera:** Tight insert, assessment display.
-- **Visual:** Six path categories are listed in a neutral column, but the field beside Akira's record is empty. No category is selected.
-- **Dialogue / narration:** —
-- **SFX:** Low electronic hum.
-- **Image prompt:** Minimal classification interface with six generic category rows and one blank selected-path field, no invented text labels.
-- **Visual execution:** Keep all categories visually neutral. The blank field must be unmistakable and not stylized as a hidden seventh path.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 49
-- **Camera:** Tight insert, assessment display.
-- **Visual:** Six path categories are listed in a neutral column, but the field beside Akira's record is empty. No category is selected.
-- **Dialogue / narration:** —
-- **SFX:** Low electronic hum.
-- **Image prompt:** Minimal classification interface with six generic category rows and one blank selected-path field, no invented text labels.
-- **Visual execution:** Keep all categories visually neutral. The blank field must be unmistakable and not stylized as a hidden seventh path.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-### CH031-P### PANEL 50
-- **Camera:** Extreme close-up of Akira's eyes reflected faintly in the blank field on the display.
-- **Visual:** The empty Eidolon-path field remains unchanged. Akira's reflection is ordinary screen reflection; no eye glow or anomaly.
-- **Dialogue / narration:** Intake Officer (off): “No registered path.”
-- **SFX:** —
-- **Image prompt:** Close-up of blank Eidolon classification field with subtle ordinary reflection of Akira's deep-black eyes, restrained cinematic composition, no supernatural effects, no text or watermark.
-- **Visual execution:** End on a bureaucratic fact, not a mystery-power reveal. Akira remains Stage 0 and has no reliable supernatural ability.
-
-
-
-1. **Panel ID and story beat:** ### PANEL 50
-- **Camera:** Extreme close-up of Akira's eyes reflected faintly in the blank field on the display.
-- **Visual:** The empty Eidolon-path field remains unchanged. Akira's reflection is ordinary screen reflection; no eye glow or anomaly.
-- **Dialogue / narration:** Intake Officer (off): “No registered path.”
-- **SFX:** —
-- **Image prompt:** Close-up of blank Eidolon classification field with subtle ordinary reflection of Akira's deep-black eyes, restrained cinematic composition, no supernatural effects, no text or watermark.
-- **Visual execution:** End on a bureaucratic fact, not a mystery-power reveal. Akira remains Stage 0 and has no reliable supernatural ability.
-
- — NONE Narrative purpose: preserve the exact beat in the source panel; no additional clue, action or reveal.
-2. **Scroll function and format:** standard vertical beat; portrait crop approximately 9:16 working canvas, with variable panel height applied at Webtoon layout stage. Keep face/hand/prop safe zones clear.
-3. **Location and time:** Eclipse Order intake area, adjacent medical check room, and intake interview room. Exact room dimensions/landmarks not specified in source; establish only neutral practical institutional interiors and preserve continuity within each room. Exact date/time and weather: OPEN / not established; do not add a time-of-day cue.
-4. **POV and camera:** NONE. Maintain the active scene axis; no unmotivated axis crossing.
-5. **Composition and blocking:** NONE Keep all visible objects in the described positions. Foreground/midground/background beyond source description: use restrained neutral staging; do not invent landmarks or props. Reserve negative space for later lettering.
-6. **Character identity and appearance:** No additional character identity beyond those explicitly visible in the source visual.   Exact references: Akira identity: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; Akira outfit: `04_CHARACTERS/akira_daily_outfit.md` (text authority; no approved outfit PNG verified). Soren exact approved character-sheet path must be resolved from current repository index before image generation. Intake officer, medical staff, guards/background staff: unnamed generic adult designs; TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
-7. **Pose and action:** NONE Capture one instant only. Handedness/contact/weight not specified in source: do not invent prop interaction or hand swap; where visible, keep anatomy natural and five-fingered.
-8. **Expression and performance:** NONE Use the emotional intent in the source; specify readable brows, eyelids, gaze and mouth consistent with that intent. Avoid generic blank faces and avoid exaggerated comedy in serious procedural beats.
-9. **Environment and props:** NONE Use only source-established booth, table, terminal, record panes, chair, closed bag or medical/intake furnishings when explicitly present. Material/condition details not specified: neutral practical finish; no added props. Moonveil Pendant stays wrapped and concealed in closed bag.
-10. **Lighting and palette:** neutral practical institutional lighting, soft overhead ambient fill, restrained cool-neutral palette, moderate contrast. No dramatic red/black villain lighting, supernatural glow or unmotivated rim light. Match adjacent panels in the same room.
-11. **Motion and effects:** NONE. No supernatural effects, aura, enhanced perception, transformation or decorative particles.
-12. **Dialogue / narration / SFX:** NONE; SFX: NONE. Lettering added separately in English, with balloon order following reading flow and no text embedded in generated art.
-13. **Image-generation prompt:** NONE Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, clean intentional variable-weight lineart, painterly anime-film background, consistent character model and canonical wardrobe; exact source-described composition and beat; reserve clear lettering space; no text, balloons, SFX lettering, logos or watermark.
-14. **Negative prompt / prohibitions:** no Korean manhwa style anchor; no identity/outfit drift; no invented staff names/ranks/factions, records, case IDs, locations, source identities, dates, clues or readable UI; no extra jewelry/armor; no supernatural activation; no extra/missing fingers; no text/balloons/watermarks; no accidental reveal. No Amaya appearance/location/condition; no diagnosis/recovery/clearance; no assigned Eidolon path; no hidden seventh category.
-15. **Continuity handoff:** Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira. NONE
-16. **QC acceptance criteria:** (a) character identity/outfit matches approved source; (b) camera and room continuity match adjacent panels; (c) only source-authorized objects and information are visible; (d) injury and bag/pendant state remain correct; (e) no text or unapproved effects in art; (f) composition preserves readable lettering-safe space.
-
-## Chapter-wide continuity gates
-
-- Preserve the exact 50-panel source sequence and exact dialogue/SFX; this document adds visual specificity but does not rewrite story content.
-- Akira remains Stage 0 with no usable Eidolon path, no transformation and no NULL GENESIS activation.
-- Akira's injury remains persistent and non-diagnostic; use guarded movement without graphic detail.
-- Amaya remains missing and off-page. Moonveil Pendant remains wrapped, passive, concealed in the closed bag and in Akira's custody.
-- Keep all separate pending requests distinct; never imply approval or results.
-- Chapter 032 handoff: Direct continuation of Chapter 030. Akira remains injured, Stage 0, provisional guest/candidate, no Eidolon path; bag closed and pendant concealed; Amaya off-page; three distinct requests remain pending; Chapter 032 begins guided six-path demonstration without assigning a path to Akira.
-- Artwork generation, lineart approval, color approval, lettering, QC, chapter approval and release approval are separate gates.
-
-## Production status
-
-**Visual lock status:** 50/50 panels specified against the active source. **Artwork status:** not generated by this pass. **Approval status:** pending publisher review.
+**Governing style:** Japanese manga drawing and storytelling; vertical Webtoon panel layout and scroll pacing only. Full-color manga illustration, confident variable-weight linework, expressive manga acting appropriate to scene tone, painterly anime-film backgrounds. No Korean manhwa style anchor.
+**Character references:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; canonical outfit text authority: `04_CHARACTERS/akira_daily_outfit.md`. Soren: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`. Unnamed staff are text-lock only; do not invent named identities or reuse unrelated sheets.
+**Global continuity lock:** Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+**Lettering:** exact English dialogue and SFX below are for separate lettering. Do not render text, speech balloons, readable UI, logos or watermark into artwork.
+
+### CH031-P01
+
+1. **Panel ID and story beat:** 01. Akira and Soren enter the public lane of the established underground concourse. The district continues its ordinary activity around them. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Wide vertical establishing shot, slightly elevated. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira and Soren enter the public lane of the established underground concourse. The district continues its ordinary activity around them. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira and Soren enter the public lane of the established underground concourse. The district continues its ordinary activity around them. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira and Soren enter the public lane of the established underground concourse. The district continues its ordinary activity around them. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Layered public ambience.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** —. SFX: Layered public ambience.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Established underground civic concourse from Chapters 028–030, Akira in canonical black hoodie outfit and Soren in dark practical coat walking together, premium anime manhwa, clean lineart, painterly full color, no text.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Reuse established concourse geometry and lighting. Akira carries his closed bag; no pendant visibility.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P02
+
+1. **Panel ID and story beat:** 02. Soren guides Akira away from the registry corridor toward a quieter administrative passage. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium tracking shot from the side. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Soren guides Akira away from the registry corridor toward a quieter administrative passage. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Soren guides Akira away from the registry corridor toward a quieter administrative passage. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Soren guides Akira away from the registry corridor toward a quieter administrative passage. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Footsteps.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Soren: “Before another records request, intake needs to be completed.”. SFX: Footsteps.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Side tracking two-shot, Akira and Soren moving from concourse into administrative passage.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Their direction of travel must remain consistent. Soren does not physically steer or restrain Akira.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P03
+
+1. **Panel ID and story beat:** 03. Akira's expression tightens. His hand stays on the bag strap. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira, three-quarter view. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira's expression tightens. His hand stays on the bag strap. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira's expression tightens. His hand stays on the bag strap. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira's expression tightens. His hand stays on the bag strap. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “I already submitted the request.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira close-up, skeptical and tired, deep-black eyes, canonical outfit.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No supernatural eye effect. Keep his posture guarded because of the lingering injury.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P04
+
+1. **Panel ID and story beat:** 04. Soren answers while walking, calm and matter-of-fact. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium close-up Soren. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Soren answers while walking, calm and matter-of-fact. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Soren answers while walking, calm and matter-of-fact. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Soren answers while walking, calm and matter-of-fact. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Soren: “Submitted. Not approved. Intake is part of the review.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Soren Vale close-up, exact ash-brown hair and grey-green eyes, restrained expression.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Maintain Soren's established face and insignia. Do not imply he can approve the request.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P05
+
+1. **Panel ID and story beat:** 05. The administrative wing opens ahead: dispatch desk, glass-fronted evidence lockers, a medical station and a controlled access door. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Wide corridor reveal. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The administrative wing opens ahead: dispatch desk, glass-fronted evidence lockers, a medical station and a controlled access door. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The administrative wing opens ahead: dispatch desk, glass-fronted evidence lockers, a medical station and a controlled access door. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The administrative wing opens ahead: dispatch desk, glass-fronted evidence lockers, a medical station and a controlled access door. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Distant terminal tones.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “This is intake?”. SFX: Distant terminal tones.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Practical supernatural organization administrative wing, dispatch desk, sealed evidence lockers, medical station, neutral architecture, no readable signage.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** This is one connected institutional space, not a montage of unrelated rooms. Keep it functional and believable.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P06
+
+1. **Panel ID and story beat:** 06. Staff coordinate incident markers on a large board. The labels are blurred and unreadable. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Insert, dispatch desk. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Staff coordinate incident markers on a large board. The labels are blurred and unreadable. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Staff coordinate incident markers on a large board. The labels are blurred and unreadable. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Staff coordinate incident markers on a large board. The labels are blurred and unreadable. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Quiet keyboard taps.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Soren (off): “Incident response, records, medical review, containment.”. SFX: Quiet keyboard taps.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Order dispatch staff reviewing abstract incident board, no readable names or locations.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No new incident details, faction logos or readable case identifiers.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P07
+
+1. **Panel ID and story beat:** 07. Several sealed containers sit behind reinforced glass. Each has a plain tamper seal with no readable identifier. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium shot, evidence lockers. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Several sealed containers sit behind reinforced glass. Each has a plain tamper seal with no readable identifier. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:**  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Several sealed containers sit behind reinforced glass. Each has a plain tamper seal with no readable identifier. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Several sealed containers sit behind reinforced glass. Each has a plain tamper seal with no readable identifier. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Soft lock click in background.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “And those?”. SFX: Soft lock click in background.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Secure evidence locker wall with sealed generic containers, neutral lighting, no visible artifacts.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Containers remain closed and unidentified. Do not reveal contents or add a new clue.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P08
+
+1. **Panel ID and story beat:** 08. Soren glances toward the lockers without stopping. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium Soren, profile. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Soren glances toward the lockers without stopping. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Soren glances toward the lockers without stopping. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Soren glances toward the lockers without stopping. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Soren: “Material recovered from incidents. Some items are harmless. Some aren't safe to leave unattended.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Soren in profile beside secure evidence lockers.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** His statement is general. Do not imply a specific artifact is present.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P09
+
+1. **Panel ID and story beat:** 09. Akira looks from the lockers to the medical station. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira looks from the lockers to the medical station. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira looks from the lockers to the medical station. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira looks from the lockers to the medical station. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “And I get checked before I get answers.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira close-up, dry skeptical expression, administrative wing behind.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep his sarcasm restrained; do not turn the moment into hostility.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P10
+
+1. **Panel ID and story beat:** 10. An unnamed intake officer looks up from a plain terminal as Soren and Akira approach. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium two-shot at intake desk. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** An unnamed intake officer looks up from a plain terminal as Soren and Akira approach. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** An unnamed intake officer looks up from a plain terminal as Soren and Akira approach. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** An unnamed intake officer looks up from a plain terminal as Soren and Akira approach. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Terminal confirmation tone.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Akira Kurogane?”. SFX: Terminal confirmation tone.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Generic adult intake officer in understated dark-grey institutional clothing, neutral badge without readable name, Akira and Soren at desk.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** The officer is intentionally unnamed and visually generic. No distinctive signature design that implies a future named character.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P11
+
+1. **Panel ID and story beat:** 11. Akira stops at the desk, keeping his bag close. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira stops at the desk, keeping his bag close. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira stops at the desk, keeping his bag close. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira stops at the desk, keeping his bag close. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “That's me.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira standing at intake desk, closed bag beside leg, canonical outfit.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Preserve full outfit and bag continuity; his stance should not strain the sore side.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P12
+
+1. **Panel ID and story beat:** 12. The officer checks a simple identity record. Personal details remain blurred and unreadable. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Over-shoulder from officer toward terminal. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer checks a simple identity record. Personal details remain blurred and unreadable. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer checks a simple identity record. Personal details remain blurred and unreadable. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer checks a simple identity record. Personal details remain blurred and unreadable. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Two soft taps.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Confirm your identity and provisional guest status.”. SFX: Two soft taps.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Over-shoulder intake terminal with abstract identity fields, no readable personal information.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Do not invent a birth date, address, ID number or other personal data.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P13
+
+1. **Panel ID and story beat:** 13. Akira looks at the screen without leaning over the desk. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira looks at the screen without leaning over the desk. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira looks at the screen without leaning over the desk. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira looks at the screen without leaning over the desk. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “I was told I could stay under supervision. I wasn't told this meant an interview.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira controlled close-up at intake desk.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep the exchange procedural and grounded.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P14
+
+1. **Panel ID and story beat:** 14. The officer folds their hands beside the terminal. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer folds their hands beside the terminal. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer folds their hands beside the terminal. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer folds their hands beside the terminal. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “It means we establish who is here, what happened, and what risks remain.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Generic intake officer explaining process, neutral posture.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Officer is professional, not threatening. Keep badge unreadable.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P15
+
+1. **Panel ID and story beat:** 15. Soren stands slightly to one side, leaving Akira space to answer. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium two-shot. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Soren stands slightly to one side, leaving Akira space to answer. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Soren stands slightly to one side, leaving Akira space to answer. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Soren stands slightly to one side, leaving Akira space to answer. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Soren: “The incident statement is standard. I'll remain as escort.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Three-person intake composition, Soren beside Akira, officer behind desk.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Soren does not answer on Akira's behalf or assume authority over the interview.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P16
+
+1. **Panel ID and story beat:** 16. Akira adjusts his bag strap, a small guarded movement from lingering discomfort. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira's shoulder and face. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira adjusts his bag strap, a small guarded movement from lingering discomfort. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira adjusts his bag strap, a small guarded movement from lingering discomfort. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira adjusts his bag strap, a small guarded movement from lingering discomfort. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Fabric rustle.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “Fine. But I want to know how long this takes.”. SFX: Fabric rustle.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira adjusting bag strap carefully, subtle shoulder discomfort, close framing.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No visible injury detail. Keep movement plausible and understated.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P17
+
+1. **Panel ID and story beat:** 17. The officer gestures toward a side medical room. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer gestures toward a side medical room. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer gestures toward a side medical room. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer gestures toward a side medical room. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Door release click.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “The medical check is brief. Then we take your statement.”. SFX: Door release click.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Officer indicating adjacent medical check room, practical clinic interior visible.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No exact duration is stated. Do not add medical diagnosis.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P18
+
+1. **Panel ID and story beat:** 18. Akira sits on a plain examination chair. A medical staff member checks a simple screen and prepares a non-invasive assessment. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Wide interior, medical station. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira sits on a plain examination chair. A medical staff member checks a simple screen and prepares a non-invasive assessment. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira sits on a plain examination chair. A medical staff member checks a simple screen and prepares a non-invasive assessment. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira sits on a plain examination chair. A medical staff member checks a simple screen and prepares a non-invasive assessment. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Equipment hum.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Medical Staff: “Tell me if a movement causes discomfort.”. SFX: Equipment hum.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Clean practical medical check room, Akira seated, generic medical professional, non-invasive equipment.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep the scene non-graphic and ordinary. No supernatural scan or glowing readout.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P19
+
+1. **Panel ID and story beat:** 19. Akira carefully rotates his shoulder only within a comfortable range. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira carefully rotates his shoulder only within a comfortable range. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira carefully rotates his shoulder only within a comfortable range. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira carefully rotates his shoulder only within a comfortable range. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “That side still complains.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira demonstrating cautious shoulder movement, neutral clinical room.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** The existing discomfort persists; do not specify severity, diagnosis or new injury.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P20
+
+1. **Panel ID and story beat:** 20. A simple neutral check list and baseline movement marker appear, with no readable personal data. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Insert, medical screen. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** A simple neutral check list and baseline movement marker appear, with no readable personal data. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** A simple neutral check list and baseline movement marker appear, with no readable personal data. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** A simple neutral check list and baseline movement marker appear, with no readable personal data. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Soft confirmation beep.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Medical Staff (off): “Then don't force it during candidate activities.”. SFX: Soft confirmation beep.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Minimal medical assessment interface, abstract check marks, no readable text or diagnosis.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No detailed measurements, diagnosis, treatment or recovery estimate.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P21
+
+1. **Panel ID and story beat:** 21. Akira looks toward the exit. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium Akira and medical staff. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira looks toward the exit. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira looks toward the exit. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira looks toward the exit. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “I'm not here to train. I'm here because my sister was taken.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira serious in medical room, medical staff listening, restrained emotion.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep the line direct. Amaya remains off-page and unseen.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P22
+
+1. **Panel ID and story beat:** 22. The staff member gives a small professional nod. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium medical staff. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The staff member gives a small professional nod. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The staff member gives a small professional nod. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The staff member gives a small professional nod. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Medical Staff: “I understand. This check is to avoid making your current condition worse.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Calm medical professional, practical clinic room.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No false reassurance or claim to know Amaya's situation.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P23
+
+1. **Panel ID and story beat:** 23. Akira and Soren return to the intake room. Akira carries his closed bag; the medical staff remains in the background. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Wide corridor transition. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira and Soren return to the intake room. Akira carries his closed bag; the medical staff remains in the background. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira and Soren return to the intake room. Akira carries his closed bag; the medical staff remains in the background. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira and Soren return to the intake room. Akira carries his closed bag; the medical staff remains in the background. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Footsteps.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Soren: “You can tell them exactly what you know. Nothing more.”. SFX: Footsteps.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira and Soren returning through the same administrative corridor, continuity match.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Maintain route and screen direction. No elapsed-time label.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P24
+
+1. **Panel ID and story beat:** 24. Akira sits opposite the officer. Soren remains near the wall, not between them. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium intake room. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira sits opposite the officer. Soren remains near the wall, not between them. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira sits opposite the officer. Soren remains near the wall, not between them. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira sits opposite the officer. Soren remains near the wall, not between them. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Chair movement.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Start with the residence incident. What did you personally witness?”. SFX: Chair movement.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Intake interview room, Akira seated across from generic officer, Soren standing to side.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep the room plain and the three-character blocking consistent.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P25
+
+1. **Panel ID and story beat:** 25. Akira pauses to organize the account rather than rushing. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira pauses to organize the account rather than rushing. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira pauses to organize the account rather than rushing. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira pauses to organize the account rather than rushing. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “There were intruders. I saw them inside the residence. I couldn't identify them.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira speaking carefully, composed but emotionally strained.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** He does not assign names, species, faction or number beyond what established scenes support.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P26
+
+1. **Panel ID and story beat:** 26. The officer records the statement under broad headings. Text is unreadable. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Insert, officer's note interface. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer records the statement under broad headings. Text is unreadable. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer records the statement under broad headings. Text is unreadable. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer records the statement under broad headings. Text is unreadable. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Quiet typing.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “What did you see them do?”. SFX: Quiet typing.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Abstract incident statement interface, no readable details, officer's hand typing.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No invented transcript or new evidence fields.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P27
+
+1. **Panel ID and story beat:** 27. Akira keeps his eyes on the officer. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira keeps his eyes on the officer. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira keeps his eyes on the officer. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira keeps his eyes on the officer. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “They were after Amaya. One of them said the descendant was required. I don't know what that means.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira explaining exact remembered phrase, serious close-medium shot.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Preserve the established wording and knowledge boundary. Do not explain “descendant.”. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P28
+
+1. **Panel ID and story beat:** 28. The officer pauses typing. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer pauses typing. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer pauses typing. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer pauses typing. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Did you recognize the speaker?”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Intake officer asking a neutral follow-up.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No suspicion or accusation in expression.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P29
+
+1. **Panel ID and story beat:** 29. Akira shakes his head once. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira shakes his head once. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira shakes his head once. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira shakes his head once. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “No. I can't identify the voice or the person.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira close-up, honest uncertainty, no dramatic effects.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Do not imply he has recognized a voice or identity.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P30
+
+1. **Panel ID and story beat:** 30. The officer marks the answer as unverified identity. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer and Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer marks the answer as unverified identity. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer marks the answer as unverified identity. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer marks the answer as unverified identity. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Keyboard tap.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Did you see how they entered or left?”. SFX: Keyboard tap.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Intake officer continuing structured interview, abstract screen.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** The record is preliminary; no new conclusions.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P31
+
+1. **Panel ID and story beat:** 31. Akira looks down briefly, recalling the chaotic sequence. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira looks down briefly, recalling the chaotic sequence. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira looks down briefly, recalling the chaotic sequence. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira looks down briefly, recalling the chaotic sequence. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “I saw them in the building. I can't prove how they got inside or where they went afterward.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira speaking with restrained frustration, interview room.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep his account exact to his knowledge. No new portal or entry method.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P32
+
+1. **Panel ID and story beat:** 32. The officer nods and types a final note. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer nods and types a final note. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer nods and types a final note. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer nods and types a final note. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Soft typing.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “We'll record that as unknown, not fill the gap with a guess.”. SFX: Soft typing.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Officer recording unknown field, professional neutral expression.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Emphasize evidence discipline without making the officer a moral lecturer.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P33
+
+1. **Panel ID and story beat:** 33. Akira's expression softens slightly, though his urgency remains. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira's expression softens slightly, though his urgency remains. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira's expression softens slightly, though his urgency remains. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira's expression softens slightly, though his urgency remains. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “Good. I don't want guesses in the file.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira measured response, natural face acting.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No smile or sudden trust; this is a limited point of agreement.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P34
+
+1. **Panel ID and story beat:** 34. The officer turns the terminal slightly so Akira can see a redacted incident category and a preliminary status marker. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer turns the terminal slightly so Akira can see a redacted incident category and a preliminary status marker. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer turns the terminal slightly so Akira can see a redacted incident category and a preliminary status marker. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer turns the terminal slightly so Akira can see a redacted incident category and a preliminary status marker. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “This statement is preliminary. It will be checked against the surviving incident record.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Officer showing abstract redacted record category, no readable names or IDs.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Do not expose private record content or create a new clue.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P35
+
+1. **Panel ID and story beat:** 35. Several fields are obscured even on the officer's screen. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Over-shoulder Akira toward terminal. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Several fields are obscured even on the officer's screen. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Several fields are obscured even on the officer's screen. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Several fields are obscured even on the officer's screen. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “Even you can't see all of it?”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Over-shoulder view of redacted institutional record, officer and Akira.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Redactions are visible but their cause remains unknown. No secret message.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P36
+
+1. **Panel ID and story beat:** 36. The officer keeps the terminal angled toward themself. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer keeps the terminal angled toward themself. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer keeps the terminal angled toward themself. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer keeps the terminal angled toward themself. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Some records are restricted by role. Access isn't the same as clearance to know.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Intake officer explaining access restriction, neutral office.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Do not specify the full hierarchy, reason for redactions or hidden leadership.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P37
+
+1. **Panel ID and story beat:** 37. Akira looks from the redacted record to the officer. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira looks from the redacted record to the officer. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira looks from the redacted record to the officer. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira looks from the redacted record to the officer. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “Then what exactly can you tell me about my sister?”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira direct close-up, urgent but controlled.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Amaya remains absent. Do not show any response from her captors.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P38
+
+1. **Panel ID and story beat:** 38. The officer begins to answer, but Soren speaks first after a brief pause. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer and Soren. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer begins to answer, but Soren speaks first after a brief pause. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer begins to answer, but Soren speaks first after a brief pause. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer begins to answer, but Soren speaks first after a brief pause. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Soren: “He needs verified information connected to the extraction, not access to every restricted file.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Three-person intake composition, Soren making a measured procedural request.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Soren advocates within his limited role. The officer remains in control of the intake process.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P39
+
+1. **Panel ID and story beat:** 39. The officer considers the request, then looks to Akira. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer considers the request, then looks to Akira. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer considers the request, then looks to Akira. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer considers the request, then looks to Akira. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “A narrow request can be reviewed. It doesn't guarantee that a releasable record exists.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Officer responding thoughtfully, neutral expression.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No approval or new result is implied.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P40
+
+1. **Panel ID and story beat:** 40. Akira leans forward a little, careful of his sore side. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira leans forward a little, careful of his sore side. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira leans forward a little, careful of his sore side. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira leans forward a little, careful of his sore side. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Chair creak.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “I want records that can be verified. If there's nothing, tell me there's nothing.”. SFX: Chair creak.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira leaning forward with controlled urgency, canonical outfit.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep posture physically plausible and dialogue precise.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P41
+
+1. **Panel ID and story beat:** 41. The officer opens a new request template. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer opens a new request template. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer opens a new request template. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer opens a new request template. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Soft terminal tone.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “I'll register that as a limited information request concerning Amaya Kurogane and the extraction incident.”. SFX: Soft terminal tone.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Abstract request template on terminal, officer at desk, no readable private fields.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** The request is registered for review only. Do not show an approval marker or invented case ID.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P42
+
+1. **Panel ID and story beat:** 42. A neutral pending marker appears beside the new request. No readable text. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Insert, terminal status. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** A neutral pending marker appears beside the new request. No readable text. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:**  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** A neutral pending marker appears beside the new request. No readable text. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** A neutral pending marker appears beside the new request. No readable text. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Single confirmation chime.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** —. SFX: Single confirmation chime.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Minimal neutral pending status icon on secure terminal, no text.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Distinguish this request from the separate provenance-comparison request. Both remain pending review.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P43
+
+1. **Panel ID and story beat:** 43. Akira sits back slightly. Soren remains standing beside the wall. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium two-shot. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira sits back slightly. Soren remains standing beside the wall. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira sits back slightly. Soren remains standing beside the wall. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira sits back slightly. Soren remains standing beside the wall. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “And the search already submitted?”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira asking officer, Soren beside wall, consistent intake room.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No change to the existing search request status.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P44
+
+1. **Panel ID and story beat:** 44. The officer checks the record and answers plainly. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer checks the record and answers plainly. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer checks the record and answers plainly. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer checks the record and answers plainly. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Quiet tap.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Still pending. This request doesn't replace it.”. SFX: Quiet tap.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Officer confirming pending status on terminal, no readable interface.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No timeline, lead, location or rescue promise.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P45
+
+1. **Panel ID and story beat:** 45. Akira's jaw tightens, then relaxes as he accepts the distinction. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Close-up Akira. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Akira's jaw tightens, then relaxes as he accepts the distinction. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Akira's jaw tightens, then relaxes as he accepts the distinction. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Akira's jaw tightens, then relaxes as he accepts the distinction. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “Then keep both moving.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Akira close-up, firm but controlled expression.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** His insistence is clear. Do not imply that either request has advanced beyond pending.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P46
+
+1. **Panel ID and story beat:** 46. The officer closes the statement screen and opens a separate assessment record. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer closes the statement screen and opens a separate assessment record. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer closes the statement screen and opens a separate assessment record. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer closes the statement screen and opens a separate assessment record. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Soft interface click.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Your preliminary intake is complete. One final record to confirm.”. SFX: Soft interface click.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Officer opening a separate assessment record, abstract terminal display.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep the interface unreadable except for the final reveal planned in Panel 50.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P47
+
+1. **Panel ID and story beat:** 47. The record shows basic identity and provisional status fields, with the lower assessment section still closed. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Over-shoulder from Akira toward display. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The record shows basic identity and provisional status fields, with the lower assessment section still closed. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The record shows basic identity and provisional status fields, with the lower assessment section still closed. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The record shows basic identity and provisional status fields, with the lower assessment section still closed. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Akira: “What record?”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Abstract assessment record on secure display, Akira foreground, no readable personal details.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** No diagnostic results or ability label appear yet.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P48
+
+1. **Panel ID and story beat:** 48. The officer opens the assessment section. Soren watches without comment. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Medium officer. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The officer opens the assessment section. Soren watches without comment. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement. Soren identity sheet; short ash-brown hair, muted grey-green eyes, composed face, dark practical long coat, eclipse-ring insignia crossed by one narrow silver line near inner lapel. Unnamed adult staff only where explicitly visible; neutral practical clothing, no invented rank, name, insignia or recurring identity. TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The officer opens the assessment section. Soren watches without comment. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The officer opens the assessment section. Soren watches without comment. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Terminal unlock tone.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer: “Your Eidolon classification record.”. SFX: Terminal unlock tone.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Officer opening assessment section on secure display, Soren and Akira in frame.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** This is a standard administrative classification field, not a new test or power activation.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P49
+
+1. **Panel ID and story beat:** 49. Six path categories are listed in a neutral column, but the field beside Akira's record is empty. No category is selected. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Tight insert, assessment display. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** Six path categories are listed in a neutral column, but the field beside Akira's record is empty. No category is selected. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** Six path categories are listed in a neutral column, but the field beside Akira's record is empty. No category is selected. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** Six path categories are listed in a neutral column, but the field beside Akira's record is empty. No category is selected. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** Only physical/environmental motion supported by the visual. SFX to letter separately: Low electronic hum.. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** —. SFX: Low electronic hum.. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Minimal classification interface with six generic category rows and one blank selected-path field, no invented text labels.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** Keep all categories visually neutral. The blank field must be unmistakable and not stylized as a hidden seventh path.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+### CH031-P50
+
+1. **Panel ID and story beat:** 50. The empty Eidolon-path field remains unchanged. Akira's reflection is ordinary screen reflection; no eye glow or anomaly. Narrative purpose: deliver this exact source beat only.
+2. **Scroll function and format:** Portrait panel, approximately 9:16 working canvas; use a standard beat unless the source camera/composition requires a taller reveal or closing pause. Final panel height and scroll spacing are layout-stage decisions. Keep faces, hands and story-critical props within crop-safe area.
+3. **Location, time and atmosphere:** Established underground civic concourse, Eclipse Order administrative/medical wing, and intake room; preserve separate room geography and do not invent distinctive architecture. Exact time/weather are not established; do not add a day/night cue. Atmosphere follows the source action, not generic ominous styling.
+4. **POV and camera:** Extreme close-up of Akira's eyes reflected faintly in the blank field on the display. Preserve scene axis and screen direction across adjacent panels. Use the source's stated shot scale and angle; do not replace with an unrelated cinematic angle.
+5. **Composition and blocking:** The empty Eidolon-path field remains unchanged. Akira's reflection is ordinary screen reflection; no eye glow or anomaly. Place only source-mentioned subjects/objects. Keep foreground, midground and background simple unless source execution establishes more. Preserve negative space for lettering; do not invent positions for unseen characters.
+6. **Character identity and appearance:** Akira identity sheet and canonical outfit; black zip hoodie with narrow light stripe only across upper back, white crew-neck T-shirt, black cargo joggers with cobalt hanging straps, black-white-blue high-top sneakers. Preserve injury-aware movement.  Other visible identities: only those expressly described in the source visual. No speculative identity or costume. References: Akira sheet and outfit authority; Soren approved sheet; unnamed staff text-lock only.
+7. **Pose and action:** The empty Eidolon-path field remains unchanged. Akira's reflection is ordinary screen reflection; no eye glow or anomaly. Capture the single instant described. Follow camera/visual for body orientation and action. Handedness, contact points and weight distribution not specified by source must remain neutral rather than fabricated. Maintain natural anatomy.
+8. **Expression and performance:** Infer only the emotional performance directly supported by the dialogue and visual beat. Make brows, eyelids, gaze and mouth readable and specific; avoid flat expressions. Do not add comedy or exaggeration to procedural/serious beats unless the source calls for it.
+9. **Environment and props:** The empty Eidolon-path field remains unchanged. Akira's reflection is ordinary screen reflection; no eye glow or anomaly. Use only the room, display, records, chair, table, terminal, bag or medical/intake objects explicitly established in this panel and continuity. No invented readable interface fields, badges, documents, case identifiers or decorative props. Pendant remains wrapped and concealed.
+10. **Lighting and palette:** Match adjacent panels in the same location. Use practical, plausible institutional or concourse lighting, controlled contrast and a restrained palette. Do not add supernatural glow, villain lighting or unmotivated dramatic rim light.
+11. **Motion and effects:** No added motion graphics or supernatural effects. No aura, enhanced perception, transformation or particles.
+12. **Exact dialogue, narration and SFX:** Intake Officer (off): “No registered path.”. SFX: —. Preserve wording, speaker and off-panel attribution exactly from source. Add lettering separately in English.
+13. **Self-contained image-generation prompt:** Close-up of blank Eidolon classification field with subtle ordinary reflection of Akira's deep-black eyes, restrained cinematic composition, no supernatural effects, no text or watermark.. Render in Japanese manga visual language with clean variable-weight lineart, full-color manga finish and painterly anime-film background; use the approved character sheets and canonical wardrobe; match the exact camera and composition above; preserve lettering-safe space; no embedded text, balloons, SFX, logos or watermark.
+14. **Negative prompt and prohibitions:** No Korean manhwa style anchor; no character/outfit drift; no invented identities, ranks, factions, clues, records, dates, addresses, locations or readable UI; no extra jewelry, armor or props; no supernatural activation; no graphic injury; no text, balloons, logos or watermark; no accidental reveal. Do not depict Amaya or infer her location/condition; do not invent diagnosis, treatment, recovery or clearance; do not assign an Eidolon path to Akira.
+15. **Continuity handoff:** End on a bureaucratic fact, not a mystery-power reveal. Akira remains Stage 0 and has no reliable supernatural ability.. Global lock: Direct continuation from Ch030. Akira injured, Stage 0, provisional guest/candidate, no Eidolon path. Closed bag and concealed pendant remain in his custody. Amaya remains missing/off-page. Three distinct requests remain pending. Ch032 handoff is a guided six-path demonstration; do not assign Akira a path.
+16. **QC acceptance criteria:** Match source camera and visual beat; preserve exact dialogue/SFX; verify identity and outfit against approved refs; maintain injury, bag, pendant and request states; maintain room geography and screen direction; exclude unapproved props/effects/text; preserve crop and lettering-safe space.
+
+## Chapter-level production gates
+
+- All 50 locks are tied to the current active source SHA above.
+- Preserve exact panel sequence and dialogue/SFX; no narrative rewrite is implied.
+- Injury, Stage 0 status, Amaya's off-page status, pendant custody and pending requests remain unchanged.
+- Artwork, lineart approval, color approval, lettering/QC, chapter approval and release approval are separate gates.
+- **Lock status:** 50/50 entries rebuilt. **Artwork:** not generated. **Publisher approval:** pending.
