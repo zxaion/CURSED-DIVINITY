@@ -35,6 +35,9 @@ If two sources conflict, do not silently choose one. Record the conflict, identi
 - Webtoon governs vertical panel layout, scroll flow, reading direction, and pacing only.
 - Use the active 16-field panel standard in `11_VISUAL_BIBLE/panel_visual_execution_standard.md`.
 
+## Operating procedure
+Follow `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md` for repository-first intake, source authority, editorial batches, visual locks, artwork evidence, QC, commit discipline, and session closeout.
+
 ## Required handoff
 Before continuing work in a fresh session, read:
 1. `README.md` and `MASTER_INDEX.md`
