@@ -71,11 +71,8 @@ The final panel opens his assessment record. The Eidolon-path field is blank. Th
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime character design and painterly full-color rendering. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate from generated art.
+Premium full-color Japanese manga illustration with vertical Webtoon scroll paneling. Character drawing, facial acting, linework and visual storytelling follow Japanese manga grammar; only panel layout and vertical reading flow follow Webtoon. Use expressive but tonally appropriate manga acting, confident variable-weight linework, polished painterly anime-film environments and neutral practical institutional lighting. Prepare clean intentional lineart first, then a composition-matched color pass. Lettering remains separate. No Korean manhwa style anchor.
 
-The underground concourse should match Chapters 028–030. The administrative/medical wing is functional and human-scaled: matte neutral walls, clear directional signage represented without readable text, controlled glass partitions, practical desks, evidence lockers and quiet medical stations. Avoid militaristic spectacle, giant holograms, villainous red lighting or excessive futuristic decoration.
-
-Maintain screen direction from the concourse into the wing and through the intake room. Keep the closed bag in Akira's possession and within sight unless a panel explicitly stages it. Soren's clothing and insignia must match his established design. The intake officer is generic and must not accidentally become a new named character. Akira's guarded shoulder/side movement remains subtle. Maintain accurate five-finger hands, stable facial identity, clean silhouettes and mobile-readable lettering space. No generated text, watermark or invented logos.
 
 ## 4. Panel-by-panel production script
 
