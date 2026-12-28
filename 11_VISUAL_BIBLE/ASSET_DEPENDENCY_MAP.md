@@ -34,7 +34,7 @@
 | 08 | Nhalvek (field designation: The Hollow Wraith) | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/CURSED ENTITY — Nhalvek.png` | Chapter 022 creature encounter; active threat Chapter 024 | One specific Cursed Entity; do not generalize its design to every entity. |
 | 09 | Soren Vale | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Chapter 023 | Preserve his role, outfit, escort scope, and access restrictions from current scripts. |
 | 10 | Lucien Valcrest | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Chapter 042 | Academy intellectual rival; retain his later arc continuity. |
-| 11 | Reina Ashford | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png` | Planned Saga II window, Chapters 061–100; exact chapter not assigned in Batch 01 register | Do not conflate with Reina Kurose (Batch 09). |
+| 11 | Reina Ashford | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png` | Chapter 076 — active script introduction | Chapter 076 contains the scripted non-contact tactical scenario; do not conflate with Reina Kurose (Batch 09). |
 | 12 | Kael Veyron | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Chapter 039 | Preserve the limited introduction and concealed history. |
 | 13 | Miko | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Chapter 044 | First on-page appearance Chapter 044; exact species and age remain unknown. |
 | 14 | Seraphine Noctis | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Chapter 046 | Keep forbidden-scholar role and knowledge limits. |
@@ -49,7 +49,7 @@
 | 18 | Eveline Ketteridge | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Eveline Ketteridge.png` | Chapter 077 aftermath / Chapters 085–095 recovery sequence | Check active script and timing before placing her in a panel. |
 | 19 | Hiroki Arisawa | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Chapter 062 | Status/ranking rival; not the infiltrator. |
 | 20 | Maren Whitlock | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Chapter 063 | Roommate / navigation and observation function; do not assign Shirome's strategist role. |
-| 21 | Kengo Nishimura | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Kengo Nishimura.png` | Chapter 080 under assumed student identity; exposed Chapter 081 | Keep the infiltrator's true identity concealed until the planned reveal. |
+| 21 | Kengo Nishimura | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Kengo Nishimura.png` | Register says Chapters 080–081; active Chapter 081 script names the exposed infiltrator Shunpei Kanda | Identity conflict OPEN. Do not attach Kengo's sheet to Shunpei Kanda or assume they are the same person. Reconcile the character register against the active script before using either identity. |
 | 22 | Pell Ardin | `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Pell Ardin sheet.png` | Possible brief archive presence Chapter 059; otherwise full introduction Chapter 062 | Chapter 059 appearance is conditional on the active script; do not infer it from the roadmap. |
 
 ### Batch 03 — Lost Kingdom & Lunar Legacy (8)
@@ -196,14 +196,14 @@ Do not conflate Haruto Saeki (film-only) with Haruto Shimizu (main series).
 
 ## 6. Environment, weapon, and transformation asset inventory
 
-These assets are present in the repository but have not yet been mapped to exact chapter/panel use or visually inspected in this dependency pass.
+These assets are present in the repository but have not yet been fully mapped to exact chapter/panel use or visually inspected. The folder name `Enviorment/` is not reliable evidence of subject category: the publisher-provided conversation attachment `Liontin sheet.png` visually depicts an aged oval pendant, while the exact binary identity of either repository PNG in that folder remains unverified.
 
-### Environment assets
-- `Enviorment/Liontin shet 2.png`
-- `Enviorment/Lionyin shet 1.png`
-- `Enviorment/.md` is a 1-byte placeholder, not an environment image.
+### Misfiled / unclassified legacy assets
+- `Enviorment/Liontin shet 2.png` — **PENDANT CANDIDATE** based on filename and the visually inspected publisher-supplied pendant reference; repository binary is not an exact hash match to that attachment and still requires visual inspection.
+- `Enviorment/Lionyin shet 1.png` — **UNCLASSIFIED**; do not assume it is an environment sheet or pendant until visually inspected.
+- `Enviorment/.md` is a 1-byte placeholder, not an image.
 
-The two environment filenames are retained exactly as stored. Their precise location/scene identity is **PENDING VISUAL IDENTIFICATION**; do not infer from filenames.
+**Environment-sheet finding:** no dedicated, clearly identified location/environment PNG sheet has been verified in the current tree. Panel maps preserve written location and environmental cues; until a real approved location sheet is identified, use script-based environment descriptions and mark missing references TEXT-LOCK ONLY.
 
 ### Origin weapon / artifact assets
 - `Seven origin weapon/ARBARA_septem.png`
@@ -255,7 +255,7 @@ Exact artifact/Origin/form-to-file mapping and chapter/panel use remain **PENDIN
 | Shirome Akio | 065 | Current Chapter 065 script contains her introduction role. |
 | Daichi Moriyama | 067 | Current Chapter 067 script contains his introduction role. |
 | Natsuki Kisaragi | 074 | Current Chapter 074 script is positioned for her debut. |
-| Kengo Nishimura | 080–081 | Registered assumed-identity / reveal window; preserve identity concealment. |
+| Kengo Nishimura / Shunpei Kanda | Register says 080–081; active Chapter 081 names Shunpei Kanda as the exposed infiltrator | OPEN identity conflict. No sheet substitution or identity merge until the register and script are reconciled. |
 
 **Important Batch 09 reconciliation:** The integration architecture's older summary says Haruto is the only Batch 09 character already introduced and the other nine are still planned. The current active Chapter 065, 067, and 074 scripts now contain the planned Shirome, Daichi Moriyama, and Natsuki Kisaragi introduction roles. For production, use the later active chapter scripts as the current scene source, while keeping the integration architecture's remaining planned placements for chapters that do not yet have active scripts. The exact panel IDs and visible-panel attachment still need extraction.
 
@@ -266,18 +266,31 @@ Exact artifact/Origin/form-to-file mapping and chapter/panel use remain **PENDIN
 
 ## 8. Known mapping gaps and conflicts
 
-1. **Full panel-level attachment not complete:** This map gives character-to-sheet and registered debut dependencies. It does not yet enumerate every panel where each character is visibly present in Chapters 001–084.
+1. **Panel-level text mapping completed:** Six range files now enumerate every unique narrative panel in Chapters 001–084, with exact chapter source, panel ID, explicit named-character reference paths, location cues, and visible/environment cues. These are text-derived mappings; they are not a substitute for visual inspection of every PNG.
 2. **Batch 09 architecture status is stale for some active scripts:** Chapter 065, 067, and 074 now contain the corresponding character-introduction roles. The active chapter scripts take precedence for production; update the architecture status when its next planned revision is performed.
-3. **Batch register status wording may be older than the publisher's current approval note:** The current Visual Reference Index says all uploaded character sheets are publisher-approved. Older batch-register statements about artwork not yet approved should be treated as historical where a matching uploaded sheet is covered by that later approval note. Do not generalize approval to any unuploaded design.
-4. **Akira outfit variants:** Seven PNGs exist, but the current daily outfit text specification overrides legacy variants unless a scene-specific canon exception applies.
-5. **Amaya outfit sheet:** No dedicated outfit PNG is mapped. The written daily outfit specification remains authoritative.
-6. **Environment/weapon/transformation files:** Inventory exists; semantic identity and chapter/panel dependencies are not yet verified.
+3. **Character-sheet approval and binary verification are separate:** The Visual Reference Index records publisher approval for uploaded designs. File presence, a text match, or a Git blob SHA does not prove that every image has been fully decoded or that it is suitable for every panel pose/outfit. Exact binary matches against supplied attachments are confirmed only for Akira and Amaya in this pass.
+4. **Akira outfit variants:** Seven PNGs exist, but the current daily outfit text specification overrides legacy variants unless a scene-specific canon exception applies. Panel rows naming Akira must also carry `04_CHARACTERS/akira_daily_outfit.md` as the outfit authority.
+5. **Amaya outfit sheet:** No dedicated outfit PNG is mapped. The written daily outfit specification remains authoritative; panel rows naming Amaya must also carry `04_CHARACTERS/amaya_daily_outfit.md`.
+6. **Environment/weapon/transformation files:** The two `Enviorment/` PNGs are misfiled/unclassified (one is a pendant candidate); no dedicated location sheet has been verified. Eleven weapon/artifact and eight transformation images remain semantically unverified and are not assigned to panels by filename.
 7. **Technical integrity:** See `ASSET_INTEGRITY_REGISTER.md`. A non-trivial file size is not proof of full image decode. Three root-level PNG stubs remain invalid and are excluded from all visual dependencies.
 
-## 9. Next mapping pass
+## 9. Panel-level maps and asset catalog
 
-1. Extract exact visible-character lists from each panel lock in Chapters 001–084 and attach the exact sheet/outfit path only where that character appears.
-2. Cross-map locations and recurring props from chapter locks to the two environment images and relevant artifact/weapon/transformation references after visual identification.
-3. Resolve the six future Batch 09 debut placements when active scripts are written; do not add them as cameos.
-4. Reconcile the stale Batch 09 integration summary and older batch-register artwork status wording against current approved character-sheet evidence.
-5. Only after dependencies are mapped, propose any folder migration. No move/rename/delete is authorized by this map.
+- [Panel-level map — Chapters 001–014](ASSET_DEPENDENCY_MAP_001-014.md)
+- [Panel-level map — Chapters 015–028](ASSET_DEPENDENCY_MAP_015-028.md)
+- [Panel-level map — Chapters 029–042](ASSET_DEPENDENCY_MAP_029-042.md)
+- [Panel-level map — Chapters 043–056](ASSET_DEPENDENCY_MAP_043-056.md)
+- [Panel-level map — Chapters 057–070](ASSET_DEPENDENCY_MAP_057-070.md)
+- [Panel-level map — Chapters 071–084](ASSET_DEPENDENCY_MAP_071-084.md)
+- [Asset Catalog & Visual Verification Queue](ASSET_CATALOG_AND_VERIFICATION_QUEUE.md)
+
+The six maps contain **4,274 panel rows across 84 active chapter scripts**. Character assignments are exact-name/explicit-alias text matches to existing paths; location and environment cues are extracted from the source panels. No hidden Veil appearance is inferred. The maps intentionally do not assign weapon, transformation, or environment images whose binary contents have not been visually verified.
+
+## 10. Remaining verification work
+
+1. Visually inspect both repository PNGs under `Enviorment/`; determine whether either is the exact approved Moonveil Pendant design. The conversation attachment is a separate binary and is not an exact match to either repository file.
+2. Inspect all 11 origin weapon/artifact files and eight transformation files; match them to canon objects, bearer, forms, and any panel use only after comparison with source dossiers.
+3. Verify full image decoding and visual identity for the remaining character-sheet PNGs. Akira and Amaya are exact binary matches to supplied attachments; other sheets are not claimed to have been visually verified here.
+4. Create/approve dedicated location and environment sheets; no clearly identified location sheet was verified in this asset inventory.
+5. Resolve Kengo Nishimura / Shunpei Kanda and update Batch 09 integration architecture to record the active 062/065/067/074 introductions.
+6. Only after these checks, propose any folder migration. No move/rename/delete is authorized by this map.
