@@ -1492,3 +1492,15 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 - [x] Publish `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
 - [ ] Continue with paired visual rebuild of Chapters 030–031 under the Japanese manga / Webtoon paneling rule.
 - [ ] Complete reference attachment, artwork generation, lettering, adjacent-panel QC, publisher approval and source-image archival as separate gates. No artwork is certified generated or approved by this audit.
+
+
+## Publisher-approved execution queue — 2026-12-28
+The following sequence supersedes conflicting historical "immediate next batch" notes above; historical phase records remain preserved.
+
+1. [ ] Asset integrity audit: inspect organized visual-bible assets and legacy root asset folders in bounded batches. Create an asset register with path, size, format, dimensions, hash where available, visual identity, approval state, and dependencies. Do not move/delete assets in this pass.
+2. [ ] Investigate the three known 2-byte legacy root image entries (`Akira date outftt.png`, `Amaya outfit.png`, `Amaya.png`). Locate and verify valid binaries before any replacement; written outfit specs remain usable textual authorities but are not image sheets.
+3. [ ] Reconcile chapter and artwork status from current chapter files, `ARTWORK_PANEL_TRACKER.md`, and `09_EPISODES/PRODUCTION_APPROVALS.md`; record evidence and correct only proven index errors.
+4. [ ] Continue Chapter 008 staged revision under its publisher brief. Review complete target ranges and all necessary cross-references before each stage; keep DRAFT until full editorial completion and publisher review.
+5. [ ] Build a dependency map for character sheets, outfits, locations, props, and episode locks before proposing any large-scale folder migration.
+
+Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. Do not infer completion or approval from task order or document existence.
