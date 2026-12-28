@@ -28,7 +28,7 @@
 |---|---:|---|---|
 | `11_VISUAL_BIBLE/` | 86 | Metadata-present | 79 character sheets + 7 Akira outfit variants. |
 | `New character/` | 10 | Metadata-present | Batch 09 main-series character sheets. |
-| `Character sheet/` | 1 | Metadata-present; identity unassigned | Rooftop Watcher 1 — Veil filename; authority not confirmed. |
+| `Character sheet/` | 1 | Metadata-present; Veil is canon; image applicability unverified | Rooftop Watcher 1 — Veil filename; authority not confirmed. |
 | `Enviorment/` | 2 | Metadata-present | Environment references; folder also contains a 1-byte `.md` stub. |
 | `Seven origin weapon/` | 11 | Metadata-present | Origin weapon/artifact image references. |
 | `Seven transform/` | 8 | Metadata-present | Transformation image references. |
@@ -50,7 +50,7 @@
 - Akira identity sheet exists at `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; seven named Akira outfit variants exist under `11_VISUAL_BIBLE/OUTFITS/AKIRA/`. The old filename `Akira date outftt.png` does not have an exact date-outfit replacement established by metadata alone.
 - Amaya identity sheet exists at `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. The dedicated `11_VISUAL_BIBLE/OUTFITS/AMAYA/` folder currently contains only its README; no separate Amaya outfit PNG was found.
 - Therefore, none of the three broken root entries has been replaced. The written outfit specifications remain the text authority; they are not substitutes for missing outfit image sheets.
-- The validly stored Veil-labelled PNG is not promoted to an approved identity reference by filename alone.
+- Veil's official canon status is confirmed by `04_CHARACTERS/veil.md` and `04_CHARACTERS/character_index.md`. The Veil-labelled PNG is not promoted to an approved visual reference by filename alone; its actual design must be checked against the male tritagonist dossier without exposing creator-reserved identity details.
 
 ## Audit interpretation
 
