@@ -31,7 +31,7 @@ Six panel maps enumerate each unique narrative panel ID in active Chapters 001�
 - [Chapters 057–070](ASSET_DEPENDENCY_MAP_057-070.md)
 - [Chapters 071–084](ASSET_DEPENDENCY_MAP_071-084.md)
 
-Each panel row captures the exact chapter source, panel ID, explicit named-character reference paths, location cue, and visible/environment dependency cue. This is a text-derived dependency map. It does not claim that every PNG has been visually decoded or that every location has a dedicated environment sheet.
+Each panel row captures the exact chapter source, panel ID, named-character reference paths, location cue, and visible/environment dependency cue. Character matches are labelled VISUAL or SPEAKER/MENTION — VISIBILITY CHECK; speaker-only mentions are not confirmed image attachments. This is a text-derived dependency map. It does not claim that every PNG has been visually decoded or that every location has a dedicated environment sheet.
 
 ## Non-character asset manifest
 
@@ -98,13 +98,13 @@ Each panel row captures the exact chapter source, panel ID, explicit named-chara
 
 No dedicated, clearly identified location/environment reference sheets were found in the current tree. The two PNGs in the misspelled `Enviorment/` directory are not assigned to environments based on their folder name. The publisher-provided pendant sheet supports classifying the subject matter as a pendant candidate, but it is not a binary match to either repository PNG. The second repository image remains unclassified until opened and compared.
 
-The six panel maps still record each panel's written location and environmental cue. These are scene dependencies, not image attachments. Until a true environment sheet is identified, use the script's environment description and mark any missing approved visual as **TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE**.
+The six panel maps still record each panel's written location and environmental cue. Character identity matches are separated into visual and speaker/mention candidates. These are scene dependencies, not image attachments. Until a true environment sheet is identified, use the script's environment description and mark any missing approved visual as **TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE**.
 
 ## Transformation mapping result
 
 The repository contains eight transformation images. Their filenames do not prove the pictured form, bearer, canon status, or chapter use. No transformation asset is assigned to a chapter panel solely from filename. Cross-check the image against the relevant mythology, power-system, character-state, and active panel source before attachment.
 
-Weapon-related imagery is not catalogued or mapped in this assistance.
+Weapon-related asset identification and mapping are outside this assistance.
 
 ## Outstanding verification queue
 
