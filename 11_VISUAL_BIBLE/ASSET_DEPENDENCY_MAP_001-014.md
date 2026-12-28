@@ -130,7 +130,7 @@ Source: `09_EPISODES/chapter_002_the_lazy_genius.md` · Blob SHA: `bf960c76c5f5b
 | P51 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
 | P52 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
 | P53 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
-| P54 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>Veil → `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png` | School, then Kurogane apartment; exact district and calendar date OPEN. | Akira and Amaya appear only as indistinct interior silhouettes. No facial detail, readable lips, or visible private object. |
+| P54 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>No Veil attachment — reserved character; no authorized appearance in Chapters 001–014 | School, then Kurogane apartment; exact district and calendar date OPEN. | Akira and Amaya appear only as indistinct interior silhouettes. No facial detail, readable lips, or visible private object. |
 
 ### chapter 003 breakfast war
 
@@ -187,7 +187,7 @@ Source: `09_EPISODES/chapter_003_breakfast_war.md` · Blob SHA: `32a18825c03a311
 | P47 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
 | P48 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
 | P49 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` | Not separately stated | See source panel |
-| P50 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>Veil → `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png` | Not separately stated | See source panel |
+| P50 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`<br>Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`<br>No Veil attachment — reserved character; no authorized appearance in Chapters 001–014 | Not separately stated | See source panel |
 
 ### chapter 004 the unusual visitor
 
