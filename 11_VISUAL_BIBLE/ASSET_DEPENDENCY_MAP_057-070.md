@@ -4,13 +4,13 @@
 **Scope:** Every unique narrative panel in Chapters 057–070.
 
 ## Mapping rules
-- Match only visible-character fields. Dialogue-only/off-panel mentions, chapter-end summaries and handoff notes do not trigger sheet attachment.
-- A matched path is a reference candidate, not a claim of full binary decoding or outfit suitability.
-- Akira and Amaya rows include current outfit authorities.
-- Batch 09 identities use their exact repository sheet paths. Similar names are not interchangeable: Daichi Moriyama is distinct from Daichi Shindou; Reina Kurose is distinct from Reina Ashford.
+- Source-panel and matching visual-lock blocks are combined by panel ID. Character references are read only from visible-character fields, not dialogue-only mentions, chapter-end summaries or handoff notes.
+- A matched path is a repository reference candidate, not proof of full image decode or suitability for every pose/outfit.
+- Akira and Amaya rows include current outfit-authority documents.
+- Batch 09 identities use their exact repository paths. Similar names are not interchangeable; Daichi Moriyama is distinct from Daichi Shindou.
 - Kengo Nishimura is not assigned to the false-student identity pending reconciliation with the active Chapter 081 script.
 - Veil is excluded from panel attachments; no appearance in this range is authorized by the mystery blueprint.
-- Location cues are text-derived and do not imply a verified environment sheet exists.
+- Location cues are text-derived; no dedicated environment sheet is implied.
 
 ## Panel map
 
