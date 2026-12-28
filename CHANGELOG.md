@@ -1778,3 +1778,12 @@
 - Recorded Chapter 008's DRAFT state and staged revision boundary.
 - Updated ARTWORK_PANEL_TRACKER.md, 09_EPISODES/PRODUCTION_APPROVALS.md, 13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md, 13_AI_CONTEXT/NEXT_TASKS.md, and 13_AI_CONTEXT/CURRENT_STATE.md; added 13_AI_CONTEXT/PRODUCTION_RECONCILIATION_001-084.md.
 - No unverified artwork, chapter approval, or release-ready status was promoted.
+
+## 2026-12-28 — Chapter 008 owner-directed staged script revision completed
+- Completed all four revision stages for `09_EPISODES/chapter_008_someone_is_watching.md`, covering all 50 panels (P01–P50).
+- Rebuilt/synchronized narrative source, detailed panel execution notes, image-generation prompts, end-state/QC/release gate and all 50 panel-specific 16-field visual locks.
+- Verified 50/50 sequential source panels, 50/50 execution entries, 50/50 locks, exactly 16 numbered fields in each lock, and zero dialogue/SFX mismatches between source panels and Field 12.
+- Corrected apartment room geography and notebook custody; enforced a single physically plausible P14 window reflection; made school/street route readable; fixed alley geometry and disappearance-by-absence; retained unknown voice source; limited visual descriptions to visible characters/props; preserved the apartment conversation and ambiguous P49/P50 ending.
+- Marked Phase 20, Phase 21 and the original Phase 22 no-rewrite/PASS conclusions as superseded for Chapter 008 only; historical records remain.
+- Chapter 008 remains DRAFT pending publisher review. No artwork generation, lettering, final visual QC, binary artwork archival or publisher release approval is claimed by this script revision.
+- Next production action is the asset-to-panel dependency map, beginning with Chapters 001–008.
