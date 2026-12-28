@@ -1837,3 +1837,10 @@
 - Kept Null genesis.png separate from the Seven Origin transformations; the revised NULL AWAKENING visual remains a proposal pending owner approval.
 - Updated the asset catalog, integrity register, master dependency map, reference index, Current State, and Next Tasks with the same status gates.
 - Full visual/technical certification of all eight transformation binaries remains pending because the image-preview transport did not expose all files reliably. No image was moved, renamed, overwritten, recompressed, deleted, or promoted to APPROVED.
+
+## 2026-12-29 — Creator clarification: Seven Origins vs Akira's transformations
+- Confirmed the Seven Divine Origins remain Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis.
+- Confirmed Akira's separate seven-form transformation roster is Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara. Resonara is the seventh named transformation, not a replacement for Genesis in cosmology.
+- Confirmed NULL GENESIS is a distinct endgame transformation/manifestation reserved for the final conflict, outside the seven-form roster and not an eighth Origin.
+- Updated cosmology, Eidolon rules, Akira's character dossier, Phase 9 cosmology dossier, transformation-sheet prompts, asset catalog, asset integrity register, dependency map, reference index, Current State, and Next Tasks.
+- Transformation image approval and panel assignment remain separate from this taxonomy clarification.
