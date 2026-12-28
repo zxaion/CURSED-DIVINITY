@@ -16,6 +16,13 @@
 - The 50-panel count used by Chapters 001–033 is historical, not a continuing quota. Existing chapters are not automatically rewritten solely to change their count.
 - Count narrative panels separately from visual-execution notes, prompt variants, thumbnails or production annotations. Those are not story panels.
 
+## Project control and production navigation
+- [Project Charter](00_PROJECT_CONTROL/PROJECT_CHARTER.md)
+- [Production Status Definitions](00_PROJECT_CONTROL/PRODUCTION_STATUS.md)
+- [Change and Approval Log](00_PROJECT_CONTROL/CHANGE_APPROVAL_LOG.md)
+- [Chapter Status Index](13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md)
+- [Visual Reference Index](11_VISUAL_BIBLE/REFERENCE_INDEX.md)
+
 ## Canon governance
 - [Canon Rules](CANON_RULES.md)
 - [Changelog](CHANGELOG.md)
