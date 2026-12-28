@@ -4,13 +4,14 @@
 **Scope:** Every unique narrative panel in Chapters 057–070.
 
 ## Mapping rules
-- Source-panel and matching visual-lock blocks are combined by panel ID. Character references are read only from visible-character fields, not dialogue-only mentions, chapter-end summaries or handoff notes.
-- A matched path is a repository reference candidate, not proof of full image decode or suitability for every pose/outfit.
+- Source-panel and matching visual-lock blocks are grouped by panel ID. Character references are matched against visible-character fields; non-visual speaker/dialogue mentions are marked **SPEAKER/MENTION — VISIBILITY CHECK**, not confirmed image attachments.
+- A matched path is a reference candidate, not proof of full image decode or panel-specific outfit suitability.
 - Akira and Amaya rows include current outfit-authority documents.
 - Batch 09 identities use their exact repository paths. Similar names are not interchangeable; Daichi Moriyama is distinct from Daichi Shindou.
 - Kengo Nishimura is not assigned to the false-student identity pending reconciliation with the active Chapter 081 script.
 - Veil is excluded from panel attachments; no appearance in this range is authorized by the mystery blueprint.
 - Location cues are text-derived; no dedicated environment sheet is implied.
+- Chapter-end state, audit notes and handoff sections are excluded from panel matching.
 
 ## Panel map
 
@@ -18,828 +19,828 @@
 
 Source: `09_EPISODES/chapter_057_the_hidden_report.md` · Blob SHA: `698fe16b7fa315268664b1a0443f5cc25c13380f` · Unique panel IDs: **54**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | A quiet records office sits beneath the Order's administrative wing. Rows of locked cabinets stand behind a counter. |
+| P02 | — | No named character reference detected | Not separately stated | A junior records clerk checks the day's intake queue against the office's access register. |
+| P03 | — | No named character reference detected | Not separately stated | Each restricted file has an index entry, a custody field, and a list of authorized actions. |
+| P04 | — | No named character reference detected | Not separately stated | The clerk scans the dispatch slip for the second copy requested in Chapter 056. |
+| P05 | — | No named character reference detected | Not separately stated | The destination is listed as an internal office code, not a department name visible to the clerk's role. |
+| P06 | — | No named character reference detected | Not separately stated | The authorization seal is valid in form, but the requesting office is outside the research directory. |
+| P07 | — | No named character reference detected | Not separately stated | The clerk flags the routing for supervisor confirmation rather than releasing the copy. |
+| P08 | — | No named character reference detected | Not separately stated | A supervisor checks the seal against the authorization register. The code is valid, but its scope is not displayed on the clerk's screen. |
+| P09 | — | No named character reference detected | Not separately stated | “Log the request. Do not infer the recipient,” the supervisor says. |
+| P10 | — | No named character reference detected | Not separately stated | The clerk records the request as pending verification. No report is copied or released. |
+| P11 | — | No named character reference detected | Not separately stated | While reconciling the index, the clerk notices a cross-reference attached to the Kurogane residence incident. |
+| P12 | — | No named character reference detected | Not separately stated | The reference points to an older sealed case. Only a case number fragment and a restricted status are visible. |
+| P13 | — | No named character reference detected | Not separately stated | The clerk checks the access rules. The cross-reference can be logged, but the sealed case itself cannot be opened. |
+| P14 | — | No named character reference detected | Not separately stated | A surname field reads Kurogane. No complete family record is available in the index view. |
+| P15 | — | No named character reference detected | Not separately stated | The clerk pauses, then records the cross-reference without expanding the protected entry. |
+| P16 | — | No named character reference detected | Not separately stated | A second index field shows that one associated document should be held in the adjacent archive drawer. |
+| P17 | — | No named character reference detected | Not separately stated | The drawer's inventory tag is present. Its document sleeve is not. |
+| P18 | — | No named character reference detected | Not separately stated | The clerk checks the transfer register. No completed withdrawal is recorded against the sleeve. |
+| P19 | — | No named character reference detected | Not separately stated | The supervisor examines the empty slot and confirms that the document is absent from its expected location. |
+| P20 | — | No named character reference detected | Not separately stated | “Don't call it stolen,” the supervisor says. “We only know the inventory doesn't reconcile.” |
+| P21 | — | No named character reference detected | Not separately stated | The clerk opens a discrepancy form and enters the missing item as an unresolved custody exception. |
+| P22 | — | No named character reference detected | Not separately stated | The form requires the last verified inventory state. The clerk attaches the prior register entry. |
+| P23 | — | No named character reference detected | Not separately stated | No one writes a guess about the document's contents or who may have moved it. |
+| P24 | — | No named character reference detected | Not separately stated | The supervisor orders a restricted internal review of the archive movement history. |
+| P25 | — | No named character reference detected | Not separately stated | At the field office, the hunter receives a formal notice: the Kurogane case has been escalated for records review. |
+| P26 | — | No named character reference detected | Not separately stated | The notice contains a case reference and a request to preserve existing field notes. It does not include the hidden report. |
+| P27 | — | No named character reference detected | Not separately stated | The hunter reads it twice, then asks the records liaison whether the escalation changes field authority. |
+| P28 | — | No named character reference detected | Not separately stated | The liaison answers: “No. It changes the review status. Your current assignment remains the same.” |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira is waiting nearby with Soren. He notices the hunter's expression. |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “Is this about the report?” Akira asks. |
+| P31 | — | No named character reference detected | Not separately stated | “The records office has escalated the family case,” the hunter replies. “I haven't been given the restricted report.” |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Akira asks whether Amaya's name appears in it. |
+| P33 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | The hunter checks the notice and the accessible case summary. “I can confirm the Kurogane family reference. I cannot confirm that this report names Amaya.” |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks down at his notebook. “So it doesn't tell us where she is.” |
+| P35 | — | No named character reference detected | Not separately stated | “Not from what I have,” the hunter says. “We won't turn a surname into an answer.” |
+| P36 | — | No named character reference detected | Not separately stated | Back in the records office, the clerk compares the access log with the formal incident-entry register. |
+| P37 | — | No named character reference detected | Not separately stated | The Kurogane residence incident's formal entry appears later in the system than expected. |
+| P38 | — | No named character reference detected | Not separately stated | The restricted file's access record is earlier than that formal entry. |
+| P39 | — | No named character reference detected | Not separately stated | The clerk checks for a correction notice, preliminary intake number, or linked authorization that would explain the order. |
+| P40 | — | No named character reference detected | Not separately stated | No matching explanatory entry appears in the clerk's permitted view. |
+| P41 | — | No named character reference detected | Not separately stated | The clerk calls the supervisor and points to the sequence without proposing a cause. |
+| P42 | — | No named character reference detected | Not separately stated | The supervisor verifies the two records independently. Both timestamps remain as originally logged. |
+| P43 | — | No named character reference detected | Not separately stated | “Preserve both,” the supervisor says. “Do not normalize the sequence.” |
+| P44 | — | No named character reference detected | Not separately stated | The clerk attaches a system-order discrepancy note. The original timestamps remain untouched. |
+| P45 | — | No named character reference detected | Not separately stated | A restricted internal review is opened to determine whether a preliminary intake or an administrative process is missing from the visible register. |
+| P46 | — | No named character reference detected | Not separately stated | The supervisor assigns the review to an authorized records auditor. The junior clerk's access ends at the discrepancy entry. |
+| P47 | — | No named character reference detected | Not separately stated | The clerk signs the custody note and returns the older sealed case index to its locked drawer. |
+| P48 | — | No named character reference detected | Not separately stated | The missing document's sleeve remains empty. The inventory discrepancy is still unresolved. |
+| P49 | — | No named character reference detected | Not separately stated | At the field office, the hunter files the escalation notice with the existing Kurogane case notes. |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether he can see the report. The hunter says access has not been granted and will not be bypassed. |
+| P51 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Akira accepts the answer but asks that the investigation keep Amaya's case separate from assumptions about his anomaly. |
+| P52 | — | No named character reference detected | Not separately stated | The hunter records that request in the field notes. “Separate evidence. Separate questions.” |
+| P53 | — | No named character reference detected | Not separately stated | Back at the records office, the clerk closes the discrepancy screen. The access sequence remains highlighted for the auditor. |
+| P54 | — | No named character reference detected | Not separately stated | Close on the access register: **RESTRICTED FILE OPENED — BEFORE FORMAL INCIDENT ENTRY.** The user identity field is masked from the clerk's role. **END CHAPTER 057.** |
 
 ### chapter 058 the black seraphim
 
 Source: `09_EPISODES/chapter_058_the_black_seraphim.md` · Blob SHA: `1d80d59f4738c245f81db7698317ee2a8456ea2f` · Unique panel IDs: **53**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | Morning light falls across the Eclipse Order's records annex. The restricted-copy request from Chapter 056 remains sealed in its pending tray. |
+| P02 | — | No named character reference detected | Not separately stated | A records supervisor compares the request's authorization code with the register. The code's scope is still awaiting confirmation. |
+| P03 | — | No named character reference detected | Not separately stated | A second file is opened: a courier-route incident report from the previous evening. |
+| P04 | — | No named character reference detected | Not separately stated | The report states that an external courier was asked to carry a sealed duplicate request to an internal dispatch point. |
+| P05 | — | No named character reference detected | Not separately stated | The supervisor circles the phrase “authorization supplied by requester.” No valid issuing office is listed. |
+| P06 | — | No named character reference detected | Not separately stated | In a secure interview room, the courier sits opposite the hunter and a records auditor. |
+| P07 | — | No named character reference detected | Not separately stated | The auditor explains: “We need only what you personally observed. Don't fill gaps.” |
+| P08 | — | No named character reference detected | Not separately stated | The courier says a person in a plain travel coat presented a sealed token and asked for the package to be routed without the ordinary queue. |
+| P09 | — | No named character reference detected | Not separately stated | The courier cannot describe the person's face clearly. The encounter was brief and the corridor was busy. |
+| P10 | — | No named character reference detected | Not separately stated | The hunter asks whether the courier heard a name. |
+| P11 | — | No named character reference detected | Not separately stated | “No name,” the courier says. “They said the authorization was already cleared.” |
+| P12 | — | No named character reference detected | Not separately stated | The courier confirms that the package was not accepted because the route code did not match the dispatch sheet. |
+| P13 | — | No named character reference detected | Not separately stated | The auditor records the statement as first-hand testimony, not proof of the requester's identity. |
+| P14 | — | No named character reference detected | Not separately stated | A sealed evidence pouch is placed on the table. Inside is the token the courier retained after refusing the package. |
+| P15 | — | No named character reference detected | Not separately stated | The pouch number is read aloud and checked against the courier's signed handover record. |
+| P16 | — | No named character reference detected | Not separately stated | The auditor photographs the pouch before opening it. The seal number matches the intake entry. |
+| P17 | — | No named character reference detected | Not separately stated | The token bears a dark feather-like insignia over a narrow ring. No personal name or rank appears. |
+| P18 | — | No named character reference detected | Not separately stated | The hunter asks whether the mark is familiar. |
+| P19 | — | No named character reference detected | Not separately stated | The auditor replies: “The design is consistent with a Black Seraphim faction marker in our reference archive.” |
+| P20 | — | No named character reference detected | Not separately stated | She adds: “That establishes a faction association for the token. It does not identify who carried it.” |
+| P21 | — | No named character reference detected | Not separately stated | The token is placed beside the courier's route slip. The two items are logged as separate exhibits with a documented association through the handover record. |
+| P22 | — | No named character reference detected | Not separately stated | A senior officer enters and reviews the evidence chain from the intake pouch to the current table. |
+| P23 | — | No named character reference detected | Not separately stated | “The courier refused the route. The package did not enter our dispatch system,” the officer says. |
+| P24 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | The hunter asks whether the faction is responsible for Amaya's abduction. |
+| P25 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | The officer answers: “The evidence is consistent with an organized group seeking Kurogane records. It does not prove who took Amaya, who ordered it, or whether every incident belongs to the same operation.” |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira listens from the visitor side of the glass, Soren beside him. He has not been given access to the restricted exhibits. |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks the hunter afterward: “Does this mean they have her?” |
+| P28 | — | No named character reference detected | Not separately stated | The hunter answers: “It gives us a faction lead. It does not give us her location.” |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the notebook in his hands, then closes it. He does not add the insignia to his sketch as a confirmed link. |
+| P30 | — | No named character reference detected | Not separately stated | The hunter shares one verified lead: the courier route was directed toward a dispatch junction serving the old east archive district. |
+| P31 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | He makes clear that the lead concerns the attempted records transfer, not Amaya's current whereabouts. |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks to accompany the next inquiry. |
+| P33 | — | No named character reference detected | Not separately stated | The hunter says the request will be considered through the existing supervision rules. No field permission is granted here. |
+| P34 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | In the research room, Seraphine reviews the E-13 casing photographs beside the token image. |
+| P35 | — | No named character reference detected | Not separately stated | She notes that the visible patterns are not the same. “No shared mark. No basis to merge these exhibits.” |
+| P36 | — | No named character reference detected | Not separately stated | The records auditor adds the courier token as a new institutional exhibit, separate from E-13. |
+| P37 | — | No named character reference detected | Not separately stated | The senior officer orders the token's provenance and the courier's route slip preserved for a formal faction-association review. |
+| P38 | — | No named character reference detected | Not separately stated | No one writes the carrier's name into the record. |
+| P39 | — | No named character reference detected | Not separately stated | Elsewhere, inside a modest rented room, an intermediary removes gloves and places a blank dispatch envelope on a table. |
+| P40 | — | No named character reference detected | Not separately stated | A small communication device lights up. No face or identifying insignia is shown. |
+| P41 | — | No named character reference detected | Not separately stated | A voice from the device says: “The Order has noticed the relay trace.” |
+| P42 | — | No named character reference detected | Not separately stated | The intermediary replies: “They have also found the courier marker.” |
+| P43 | — | No named character reference detected | Not separately stated | The voice answers: “Then preserve distance. No direct confrontation.” |
+| P44 | — | No named character reference detected | Not separately stated | The intermediary asks whether the ancient record fragment should be moved. |
+| P45 | — | No named character reference detected | Not separately stated | A pause. “No. The next assignment concerns the fragment. Observe first.” |
+| P46 | — | No named character reference detected | Not separately stated | The communication ends. The intermediary leaves the envelope unopened. |
+| P47 | — | No named character reference detected | Not separately stated | Back at the Order, the hunter adds the east archive district to the investigation board as a route lead, not a confirmed faction base. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the lead can be checked without exposing the courier. |
+| P49 | — | No named character reference detected | Not separately stated | The hunter confirms that the courier's identity will remain restricted and the route can be investigated from the public junction records. |
+| P50 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine adds a note to the evidence register: “Faction marker association — carrier unknown; no link to E-13 established.” |
+| P51 | — | No named character reference detected | Not separately stated | The senior officer seals the exhibit pouch again and signs the custody transfer. |
+| P52 | — | No named character reference detected | Not separately stated | In the rented room, the intermediary receives a new assignment slip. Only a partial drawing of an ancient symbol is visible. |
+| P53 | — | No named character reference detected | Not separately stated | Close on the assignment line: **ANCIENT RECORD FRAGMENT — OBSERVE AND REPORT.** No operative name is provided. **END CHAPTER 058.** |
 
 ### chapter 059 the unwritten symbol
 
 Source: `09_EPISODES/chapter_059_the_unwritten_symbol.md` · Blob SHA: `350980af0a3ff3a63683c6cdf5b1d68fa83b694f` · Unique panel IDs: **55**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P55 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | The research room is quiet. A sealed evidence case rests beneath a fixed overhead camera. |
+| P02 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the case number against the Chapter 055 custody record before opening it. |
+| P03 | — | No named character reference detected | Not separately stated | The case contains a recovered archival fragment associated with the relay investigation. Its exact original location is not fully documented. |
+| P04 | — | No named character reference detected | Not separately stated | She reads the custody note aloud. “Recovered with the record materials. Original context incomplete.” |
+| P05 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Miko leans toward the case, then stops when Seraphine raises one finger. |
+| P06 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | “Look first. Don't touch,” Seraphine says. |
+| P07 | — | No named character reference detected | Not separately stated | A magnified image of the fragment appears on the monitor. Its central symbol is incomplete along one edge. |
+| P08 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko tilts their head. “I've seen a shape like that.” |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks: “Where?” |
+| P10 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko frowns. “In old things. Not this exact mark. The structure feels familiar, but I can't place the page.” |
+| P11 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine asks Miko to describe only the visible structural resemblance. |
+| P12 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko points to three short strokes arranged around an open center. “This part repeats the same spacing.” |
+| P13 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine records the observation as a comparison, not a translation. |
+| P14 | — | No named character reference detected | Not separately stated | She opens the current reference sheet for the six recognized Eidolon paths. |
+| P15 | — | No named character reference detected | Not separately stated | The symbol does not match any of the six path marks in the reference set. |
+| P16 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine says: “That rules out a direct match to these six examples. It does not prove a seventh path.” |
+| P17 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira takes out his Chapter 053 notebook but keeps it closed for a moment. |
+| P18 | — | No named character reference detected | Not separately stated | He asks whether the team wants to compare the fragment with his remembered sketch. |
+| P19 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine answers: “Only if you are comfortable. The sketch is a memory record, not a physical source.” |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira opens the notebook to the page labeled “ONE PERCEPTION — NOT VERIFIED.” |
+| P21 | — | No named character reference detected | Not separately stated | The fragment and sketch are placed side by side on the monitor, with their sources clearly labeled. |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The central spacing appears somewhat similar, but the fragment has additional strokes absent from Akira's rough sketch. |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira says: “That isn't enough to say they're the same.” |
+| P24 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko leans closer. “Could be a name.” |
+| P25 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine replies: “Could be. It could also be a notation, a seal, or an archive classification.” |
+| P26 | — | No named character reference detected | Not separately stated | A junior researcher suggests that the open center may indicate a missing seventh path. |
+| P27 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine immediately marks the statement as a hypothesis. “The six-path chart is a reference system, not proof that every old symbol belongs to it.” |
+| P28 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko offers another possibility: the shape could mark a boundary or a place. |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks what evidence would distinguish those readings. |
+| P30 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine lists the missing requirements: a longer inscription, a verified source context, and a reliable comparison corpus. |
+| P31 | — | No named character reference detected | Not separately stated | The junior researcher proposes a clean digital reconstruction of the damaged edge. |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the reconstruction would replace the original scan. |
+| P33 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | “No,” Seraphine says. “It can be a working overlay, never a substitute for the source.” |
+| P34 | — | No named character reference detected | Not separately stated | The original image is duplicated into a read-only preservation file. Its checksum and custody reference are logged. |
+| P35 | — | No named character reference detected | Not separately stated | A separate working layer is created with uncertain strokes shown as dotted lines. |
+| P36 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko studies the dotted reconstruction. “It looks more complete now.” |
+| P37 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine answers: “It looks more complete because we drew the missing parts. That doesn't make them real.” |
+| P38 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes his notebook. “Keep the gaps visible.” |
+| P39 | — | No named character reference detected | Not separately stated | The research team records four competing hypotheses: notation, seal, name fragment, and archival classification. |
+| P40 | — | No named character reference detected | Not separately stated | Each hypothesis receives the same status: **UNCONFIRMED**. |
+| P41 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the six-path reference once more and adds a note that no direct match is present. |
+| P42 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko asks whether the symbol is dangerous. |
+| P43 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine says the fragment itself has shown no active response during the documented observation. That is not a universal safety finding. |
+| P44 | — | No named character reference detected | Not separately stated | The fragment remains inside its sealed case. No activation or contact test is authorized. |
+| P45 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks that the Chapter 053 sketch remain a separate record, not be filed as proof of the symbol's meaning. |
+| P46 | — | No named character reference detected | Not separately stated | The records assistant creates a restricted research reference for the fragment and its separate working reconstruction. |
+| P47 | — | No named character reference detected | Not separately stated | The assistant reads the reference aloud and verifies the preservation copy's checksum. |
+| P48 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine signs the entry. “Original preserved. Interpretations remain provisional.” |
+| P49 | — | No named character reference detected | Not separately stated | In a separate location, the unnamed intermediary from Chapter 058 studies a partial drawing of the same symbol. |
+| P50 | — | No named character reference detected | Not separately stated | A second sheet shows only the damaged edge and a blank space where context should be. |
+| P51 | — | No named character reference detected | Not separately stated | The intermediary records no translation, only the symbol's location in the fragment. |
+| P52 | — | No named character reference detected | Not separately stated | A short message arrives: “Do not retrieve it. Report whether the Order has reconstructed the missing strokes.” |
+| P53 | — | No named character reference detected | Not separately stated | The intermediary replies: “They have made a working overlay. The missing strokes are marked uncertain.” |
+| P54 | — | No named character reference detected | Not separately stated | The reply comes back: “Continue observing. No contact.” |
+| P55 | — | No named character reference detected | Not separately stated | Close on the Order's research label: **UNWRITTEN CLASSIFICATION — ORIGIN UNKNOWN.** Beneath it, the four hypotheses remain unconfirmed. **END CHAPTER 059.** |
 
 ### chapter 060 invitation to the academy
 
 Source: `09_EPISODES/chapter_060_invitation_to_the_academy.md` · Blob SHA: `f078c9596ad65d63c82c5834f2c0639132d9a5b4` · Unique panel IDs: **58**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P55 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P56 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P57 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P58 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The research room is being closed for the day. Seraphine checks that the original symbol fragment remains sealed and that its working overlay is stored separately. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira waits outside with Soren. His notebook is closed on his lap. |
+| P03 | — | No named character reference detected | Not separately stated | The hunter approaches carrying a slim folder marked **ACADEMY INTAKE — RECOMMENDATION**. |
+| P04 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the folder. “Is that about the report?” |
+| P05 | — | No named character reference detected | Not separately stated | “No,” the hunter says. “It's about what happens next for you.” |
+| P06 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | They move to a small meeting room. Soren remains present under the existing supervision arrangement. |
+| P07 | — | No named character reference detected | Not separately stated | The hunter places the folder on the table but keeps it closed. |
+| P08 | — | No named character reference detected | Not separately stated | “The Order is prepared to offer you a place in a supervised academy intake program.” |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira does not reach for the folder. “A place as a student?” |
+| P10 | — | No named character reference detected | Not separately stated | “A provisional intake candidate. Assessment first. Training access depends on the results and the staff responsible for each stage.” |
+| P11 | — | No named character reference detected | Not separately stated | The hunter opens the folder to a page listing attendance, medical review, observation, and conduct conditions. |
+| P12 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the conditions carefully. “So this isn't full admission.” |
+| P13 | — | No named character reference detected | Not separately stated | “Correct. It's a structured opportunity to be assessed. You can decline it.” |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the academy can help him understand what happened during the single event in Chapter 053. |
+| P15 | — | No named character reference detected | Not separately stated | The hunter answers: “It can provide qualified assessment and controlled training. It cannot promise an explanation.” |
+| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks down at the blank classification field on the recommendation sheet. |
+| P17 | — | No named character reference detected | Not separately stated | “And if they decide they can't classify it?” |
+| P18 | — | No named character reference detected | Not separately stated | “Then the record stays unresolved. No one gets to fill the blank just because they dislike it.” |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether joining the program gives him access to the restricted Kurogane report. |
+| P20 | — | No named character reference detected | Not separately stated | The hunter shakes his head. “No. Your intake status does not change the case's access restrictions.” |
+| P21 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | “Can the investigation into Amaya continue?” |
+| P22 | — | No named character reference detected | Not separately stated | “Yes. The verified leads remain active, and the academy won't replace the investigation.” |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the east archive district route will be checked. |
+| P24 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | The hunter confirms that the route lead is being reviewed through the proper records channels. It is not being treated as Amaya's location. |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods once. “I don't want the two things mixed up.” |
+| P26 | — | No named character reference detected | Not separately stated | The hunter writes that request into the intake meeting note. |
+| P27 | — | No named character reference detected | Not separately stated | Later, in the training hall, Reina is finishing a supervised practice session. |
+| P28 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira approaches with the folder. “They offered me an academy intake.” |
+| P29 | — | No named character reference detected | Not separately stated | Reina reads the heading, then hands it back. “That makes sense.” |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira raises an eyebrow. “You think I'm ready?” |
+| P31 | — | No named character reference detected | Not separately stated | “I think you've improved at saying what you actually know, listening when someone corrects you, and not moving before the team has agreed.” |
+| P32 | — | No named character reference detected | Not separately stated | She adds: “You still need the fundamentals. A lot of them.” |
+| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the point without arguing. “I know.” |
+| P34 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien has been reviewing a calibration board nearby. He looks over when he hears the word academy. |
+| P35 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | “An intake recommendation is not a performance certificate,” Lucien says. |
+| P36 | — | No named character reference detected | Not separately stated | Reina replies: “Nobody said it was.” |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien studies Akira's paperwork. “The academy can test whether you can learn within a system. That is more useful than pretending you already belong at the advanced level.” |
+| P38 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks, “You think I should go?” |
+| P39 | — | No named character reference detected | Not separately stated | “I think the assessment will expose what you lack. Whether you can tolerate that is another question.” |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira folds the folder shut. “Then I'll find out.” |
+| P41 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko appears beside the training hall door, holding a small snack wrapper. |
+| P42 | — | No named character reference detected | Not separately stated | “Does the academy have a food hall?” |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers before anyone else can. “Do meals come with the intake, or are they charged separately?” |
+| P44 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko looks offended. “You heard the important part and chose the boring question.” |
+| P45 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine arrives with a sealed document sleeve. “The anomaly report is being submitted for supervised academic review. The original field record remains preserved.” |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the report says what NULL SIGHT is. |
+| P47 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | “No,” Seraphine replies. “It says what was observed, what was recorded, and what remains unknown.” |
+| P48 | — | No named character reference detected | Not separately stated | She gives him a copy of the submission receipt, not the restricted report itself. |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the receipt. The classification field is still marked **UNRESOLVED**. |
+| P50 | — | No named character reference detected | Not separately stated | He returns to the meeting room and signs the provisional intake invitation. The signature acknowledges the conditions; it does not certify full admission. |
+| P51 | — | No named character reference detected | Not separately stated | The hunter countersigns the recommendation and explains that the academy will send a separate assessment schedule. |
+| P52 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Akira asks for two conditions to be attached to his acceptance: preserve every verified lead concerning Amaya, and do not describe his anomaly as a usable ability until it can be reliably established. |
+| P53 | — | No named character reference detected | Not separately stated | The hunter adds both conditions to the meeting record and confirms that neither changes the restricted-file rules. |
+| P54 | — | Kael Veyron [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Not separately stated | Elsewhere, Kael stands in a quiet records corridor, reading a public summary of the Black Seraphim courier incident. |
+| P55 | — | No named character reference detected | Not separately stated | His expression tightens at the east archive district reference. He folds the summary and puts it away without opening the separate document hidden inside his coat. |
+| P56 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Back at the Order's intake desk, a clerk creates Akira's provisional admission record. The status reads **INVITED — ASSESSMENT PENDING**. |
+| P57 | — | No named character reference detected | Not separately stated | Beside his name, the classification field remains blank. A new file tab is placed over the record: **ARCANE ACADEMY — PROVISIONAL OBSERVATION**. |
+| P58 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Akira stands at the transport platform with his notebook in hand. Beyond the rail, the academy route disappears into the morning haze. He looks once at the page bearing Amaya's name, then steps toward the waiting transpo |
 
 ### chapter 061 arcane academy
 
 Source: `09_EPISODES/chapter_061_arcane_academy.md` · Blob SHA: `0860fdfcc727d298ac420720515047dda154dffe` · Unique panel IDs: **52**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | The transport approaches a broad stone-and-glass campus built into a ridge beyond the city. The academy's outer towers rise behind a perimeter wall. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira watches through the window, notebook resting against his knee. |
+| P03 | — | No named character reference detected | Not separately stated | A small plaque beside the transport gate reads **ARCANE ACADEMY — ECLIPSE ORDER AFFILIATED / INDEPENDENT ADMINISTRATION**. |
+| P04 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the second line. “Independent administration?” |
+| P05 | — | No named character reference detected | Not separately stated | The escort answers: “The Order can recommend candidates. The Academy decides what it accepts and what it teaches.” |
+| P06 | — | No named character reference detected | Not separately stated | The transport stops at a security lane. A staff member checks the intake authorization against a slate. |
+| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira presents the Chapter 060 invitation receipt. |
+| P08 | — | No named character reference detected | Not separately stated | The staff member compares its seal with the academy registry and returns it. “Provisional sponsorship confirmed.” |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | A second staff member checks Akira's name against the arrival list. |
+| P10 | — | No named character reference detected | Not separately stated | The status beside his name reads **PROVISIONAL — ASSESSMENT PENDING**. |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether that means he can start classes today. |
+| P12 | — | No named character reference detected | Not separately stated | “Not until the intake review assigns your access level,” the staff member says. “Today is orientation and registration.” |
+| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks past the gate toward the campus. Students cross the central courtyard in small groups. |
+| P14 | — | No named character reference detected | Not separately stated | The escort points out the main hall, residential wing, training grounds, and medical building from the arrival map. |
+| P15 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks where the records office is. |
+| P16 | — | No named character reference detected | Not separately stated | “Not on your provisional access map,” the staff member replies. |
+| P17 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the map again, then folds it. “I expected that answer.” |
+| P18 | — | No named character reference detected | Not separately stated | They cross the courtyard. The campus is active but orderly: students carry books, equipment cases, and practice gear. |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Two students glance at Akira's provisional badge. One quietly asks whether he came from the Order's field office. |
+| P20 | — | No named character reference detected | Not separately stated | The other answers: “Maybe. His badge doesn't show a discipline.” |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira hears them but does not interrupt. |
+| P22 | — | No named character reference detected | Not separately stated | Inside the central hall, a six-part emblem is set into the floor. Each segment has a distinct material and color treatment. |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira pauses at the edge of the emblem, comparing it with the six-path reference he saw at the Order. |
+| P24 | — | No named character reference detected | Not separately stated | A bell sounds once. Students and staff move toward the assembly chamber. |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The escort leads Akira to a designated provisional seating area near the side aisle. |
+| P26 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | At the front of the chamber, Headmaster Yuto Takamine steps to the lectern. His darkwood authority staff rests beside him. |
+| P27 | — | No named character reference detected | Not separately stated | The room quiets without a shouted command. |
+| P28 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto welcomes the students and states that the Academy exists to teach disciplined understanding, not to manufacture symbols for public admiration. |
+| P29 | — | No named character reference detected | Not separately stated | He explains that the Academy's independence includes the right to assess referrals on their own evidence. |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | His gaze passes briefly over Akira's provisional badge. “A referral is a reason to examine someone. It is not a conclusion about them.” |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | A few students turn toward Akira. He keeps his eyes on the headmaster. |
+| P32 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto says that students are measured by conduct, learning, reliability, and the consequences of their decisions—not by a label printed on an arrival card. |
+| P33 | — | No named character reference detected | Not separately stated | He warns that access to restricted research, field assignments, and advanced training is earned through separate reviews. |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes the sentence in his notebook. |
+| P35 | — | No named character reference detected | Not separately stated | After the address, an intake administrator hands him a provisional campus guide and a list of permitted areas. |
+| P36 | — | No named character reference detected | Not separately stated | The list includes the main hall, general library floor, dining hall, and supervised orientation rooms. |
+| P37 | — | No named character reference detected | Not separately stated | The training grounds are marked **SUPERVISED ACCESS ONLY**. |
+| P38 | — | No named character reference detected | Not separately stated | The research wing and restricted records are marked **NOT AUTHORIZED**. |
+| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the restriction is because of his anomaly. |
+| P40 | — | No named character reference detected | Not separately stated | The administrator replies: “It's the standard limit for an entrant whose assessment is incomplete. Your case has additional review requirements, but the rule is not a verdict.” |
+| P41 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods. “Then I'll wait for the assessment.” |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Across the chamber, Lucien speaks with two students near a calibration display. He notices Akira but does not approach. |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Reina passes with a training group. She gives Akira a brief nod, then continues with the others. |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the distance between the two groups. He is not yet part of either. |
+| P45 | — | No named character reference detected | Not separately stated | The intake administrator leads him to a small registration desk beside the assembly chamber. |
+| P46 | — | No named character reference detected | Not separately stated | A form asks for his declared Eidolon discipline. The field is left blank with the note **UNCLASSIFIED — REVIEW PENDING**. |
+| P47 | — | No named character reference detected | Not separately stated | The administrator asks whether he wishes to dispute the blank entry. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers: “No. I don't have a reliable classification to put there.” |
+| P49 | — | No named character reference detected | Not separately stated | The administrator records his answer without adding a provisional path. |
+| P50 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto reviews the final intake notice from the upper gallery. He signs the conditional sponsorship, then hands the file back to the registrar. |
+| P51 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The registrar attaches a narrow card to Akira's guide: **PROVISIONAL STUDENT — ORIENTATION ACCESS ONLY**. |
+| P52 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira steps into the main courtyard as the assembly disperses. The academy is open to him, but almost every door still has a rule attached. **END CHAPTER 061.** |
 
 ### chapter 062 the new student
 
 Source: `09_EPISODES/chapter_062_the_new_student.md` · Blob SHA: `285479cbd3914a7e467e68820fc13f6b64759b15` · Unique panel IDs: **54**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Morning light crosses the provisional residence corridor. Akira stands beside the door with his campus guide and a small bag. |
+| P02 | — | No named character reference detected | Not separately stated | A notice on the wall lists the day's orientation stations: campus services, library rules, student conduct, and department introductions. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira checks the guide. His training access is still marked supervised only. |
+| P04 | — | No named character reference detected | Not separately stated | He folds the page and heads toward the central courtyard. |
+| P05 | — | No named character reference detected | Not separately stated | The courtyard is busier than the previous day. Students move between classes in uniforms and training clothes that reflect different disciplines. |
+| P06 | — | No named character reference detected | Not separately stated | A small group of students debate whether the morning's theory lecture will include a practical demonstration. Two speak over each other while a third tries to ask about the schedule. |
+| P07 | — | No named character reference detected | Not separately stated | A young man with messy black hair and grey-blue eyes pauses beside the group. His dark academy jacket is worn slightly open over a muted slate shirt; a small pocket notebook rests in one hand. |
+| P08 | — | No named character reference detected | Not separately stated | The young man asks, “Are you arguing about whether the lecture has a practical session, or whether provisional students can attend it? Those are two different questions.” The group pauses. He has simply separated the iss |
+| P09 | — | No named character reference detected | Not separately stated | He checks the campus map and follows the route toward the student services hall. |
+| P10 | — | No named character reference detected | Not separately stated | A temporary orientation desk has been set up near the entrance. Several students wait to collect their schedule cards. |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The clerk checks Akira's provisional badge. |
+| P12 | — | No named character reference detected | Not separately stated | “Your schedule is limited to general orientation until the assessment review,” the clerk says. |
+| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the card. It lists no discipline classes or ranking session. |
+| P14 | — | No named character reference detected | Not separately stated | A student behind him reads the badge and raises an eyebrow. |
+| P15 | — | No named character reference detected | Not separately stated | “Provisional intake?” the student asks. “Did the Order send you?” |
+| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers: “They recommended an assessment. The Academy decides the rest.” |
+| P17 | — | No named character reference detected | Not separately stated | The student shrugs. “At least you know the rules.” |
+| P18 | — | No named character reference detected | Not separately stated | In the adjoining hall, students gather around a large board displaying academy notices, event schedules, and the current ranking framework. |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the board from a respectful distance. The ranking test date is listed for the next stage of orientation. |
+| P20 | — | No named character reference detected | Not separately stated | A broad-shouldered student in a forest-green training jacket steps beside the board. A brass ranking tag sits on his right collar. |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | He glances at Akira's blank badge. “You're the new provisional entrant.” |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira turns. “That's what the card says.” |
+| P23 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | The student introduces himself as Hiroki Arisawa. |
+| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira gives his name in return. |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki asks which discipline Akira intends to enter. |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “I don't have one,” Akira says. “My classification is still under review.” |
+| P27 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki looks at the blank field. “Then you're here without a path and without a rank.” |
+| P28 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “I'm here for assessment,” Akira replies. “The rest isn't decided.” |
+| P29 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki studies him for a moment. “People usually arrive knowing what they want to prove.” |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers: “I know what I need to learn. That's different.” |
+| P31 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki gives a short, skeptical laugh. “We'll see what the board says.” |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the ranking display. “The test hasn't happened yet.” |
+| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | The young man notices Hiroki's exchange with Akira and approaches without taking either side. “Haruto Shimizu,” he says. “I keep track of how people move through groups here. It saves time when a conversation starts draw |
+| P34 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki taps the brass tag on his collar. “Some of us have already spent years earning a place here.” |
+| P35 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira does not dismiss that effort. “Then you have more to lose if you stop improving.” |
+| P36 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto glances at the students who have gathered around the board. “Half the group is watching the ranking board now. The other half has stopped listening. You have an audience, not an answer.” Hiroki gives him a narrowe |
+| P37 | — | No named character reference detected | Not separately stated | Before he can answer, a bell sounds from the adjoining hall. |
+| P38 | — | No named character reference detected | Not separately stated | A staff member announces that the orientation group should move to the student services briefing. |
+| P39 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki steps away from the board. “Don't mistake a recommendation for a result.” |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira replies: “I won't.” |
+| P41 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The students begin moving toward the briefing room. Akira lets the crowd pass before joining the line. |
+| P42 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | He notices that Hiroki walks with a group who already know one another. Haruto does not follow them; he exchanges brief greetings with two unrelated groups and notes the orientation schedule in his small notebook. |
+| P43 | — | No named character reference detected | Not separately stated | At the briefing, the clerk explains that academy rankings are based on scheduled assessments, not informal challenges or reputation alone. |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira listens and writes down the date. He does not ask for an exception or a shortcut. |
+| P45 | — | No named character reference detected | Not separately stated | The briefing also explains that provisional entrants may observe selected general sessions but cannot enter restricted practical classes without approval. |
+| P46 | — | No named character reference detected | Not separately stated | A student asks whether that rule can be waived for a referral from the Eclipse Order. |
+| P47 | — | No named character reference detected | Not separately stated | The clerk answers: “A referral can request review. It cannot replace the review.” |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks down at his badge again. The blank discipline field is still visible. |
+| P49 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | After the briefing, he sees Lucien speaking with students near a calibration display. Lucien's attention is on the equipment, not the newcomer. |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Reina passes the hall with a group from the training wing. She notices Akira waiting for the corridor to clear and gives him a small nod. |
+| P51 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira returns to the courtyard and opens his notebook. He writes three headings: **WHAT I KNOW / WHAT I NEED TO LEARN / WHAT I MUST NOT ASSUME**. |
+| P52 | — | No named character reference detected | Not separately stated | Under the first heading, he writes: “I have no rank yet.” |
+| P53 | — | No named character reference detected | Not separately stated | Under the second: “Find out how the assessment works.” |
+| P54 | — | No named character reference detected | Not separately stated | He pauses at the third heading, then writes: “A blank field is not proof of failure.” **END CHAPTER 062.** |
 
 ### chapter 063 roommates
 
 Source: `09_EPISODES/chapter_063_roommates.md` · Blob SHA: `7d52d02559268b087cd30bf23c70e4aa0e93c16a` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | A narrow afternoon bell rings through the residential wing. Students move between the assignment counter and the stairwell carrying folded bedding and small storage cases. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira waits at the end of the queue with his campus guide tucked beneath one arm. His provisional badge is visible. |
+| P03 | — | No named character reference detected | Not separately stated | A residence clerk checks the badge and compares it with a printed room ledger. |
+| P04 | — | No named character reference detected | Not separately stated | The clerk pauses at the status line. “Your placement is valid for the provisional residence block. It does not change your academic access.” |
+| P05 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers, “I understand. A room key isn't a rank.” |
+| P06 | — | No named character reference detected | Not separately stated | The clerk hands him a simple brass key and a folded floor plan. The room number is written in blue ink. |
+| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the plan. Two corridors share the same stairwell, but only one leads to the provisional rooms. |
+| P08 | — | No named character reference detected | Not separately stated | He follows the marked route, checking the room numbers rather than assuming the first matching corridor is correct. |
+| P09 | — | No named character reference detected | Not separately stated | At a doorway, a student is kneeling beside an open case, sorting rolled maps, spare cord, and a compact brass compass. |
+| P10 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The student looks up. “You're Akira, right?” |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira stops at a polite distance. “Yes. And you are?” |
+| P12 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | “Maren Whitlock. Apparently we're sharing this room.” |
+| P13 | — | No named character reference detected | Not separately stated | She points to the matching room number on the folded assignment slip, then checks the number above the door. |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares both. “Same room. At least the paperwork agrees with the building.” |
+| P15 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren gives a small, amused nod. “That's a better start than my last map.” |
+| P16 | — | No named character reference detected | Not separately stated | She gathers the loose maps into a brown case and stands. Her sand-beige overshirt has narrow teal piping; a brass compass hangs from her belt. |
+| P17 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira unlocks the door. The room is modest: two beds, two desks, a shared shelf, a washstand, and a window overlooking the inner courtyard. |
+| P18 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren steps inside first only far enough to set her case beside the empty desk. “I took the bed near the window. The latch sticks, but the light is better.” |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira tests the window latch without forcing it. It catches halfway. |
+| P20 | — | No named character reference detected | Not separately stated | “That's not a map problem,” he says. “That's a maintenance problem.” |
+| P21 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren replies, “I wrote it on the room sheet. I don't want to be the person who breaks the window trying to fix it.” |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira places his bag beside the other desk and leaves the shared shelf empty. “We should decide how to divide that before either of us claims all of it.” |
+| P23 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren takes out a small notebook. “Top shelf for shared supplies. Lower half for whoever needs it. We can change it if it doesn't work.” |
+| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the proposed arrangement. “Simple enough.” |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | They unpack in parallel. Maren places folded maps and a compass case in one drawer; Akira arranges his notebook, campus guide, and a few personal items. |
+| P26 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren notices the provisional badge on the desk. She does not pick it up. “Are they still deciding your discipline?” |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “There's no reliable classification yet,” Akira says. “The Academy wants its own assessment.” |
+| P28 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | “That's probably better than someone guessing,” Maren replies. “A wrong label can send you to the wrong place.” |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira glances at her maps. “You study routes?” |
+| P30 | — | No named character reference detected | Not separately stated | “Mostly. I want to qualify as a field navigator. I like knowing where the team is, what it needs, and which route is still usable.” |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “Not the loudest job,” Akira says. |
+| P32 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | “That's the point,” Maren replies. “A route matters before anyone notices it's missing.” |
+| P33 | — | No named character reference detected | Not separately stated | A knock sounds. The residence attendant enters with a maintenance slip and checks the window latch. |
+| P34 | — | No named character reference detected | Not separately stated | The attendant confirms the defect and marks it for repair. No one is asked to attempt a fix themselves. |
+| P35 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren watches the attendant write the room number. “Good. Now there's a record.” |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices that the maintenance slip lists the adjacent room rather than theirs. |
+| P37 | — | No named character reference detected | Not separately stated | He points to the number without touching the paper. “I think that says 214. We're 241.” |
+| P38 | — | No named character reference detected | Not separately stated | The attendant checks the door plate, then corrects the slip. “You're right. Thank you for catching it.” |
+| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren looks at Akira. “You read the small print.” |
+| P40 | — | No named character reference detected | Not separately stated | “I've learned that small mistakes become large detours.” |
+| P41 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | The attendant leaves with the corrected slip. Maren writes the repair request number in her notebook. |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks, “Do you record every maintenance request?” |
+| P43 | — | No named character reference detected | Not separately stated | “Only the ones that might affect where people sleep or move. I don't need a history of every squeaky hinge.” |
+| P44 | — | No named character reference detected | Not separately stated | A bell signals the evening meal period. Students begin crossing the courtyard below the window. |
+| P45 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren closes her notebook. “Dining hall is two turns past the west stair. I checked the route earlier.” |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the floor plan. “The guide says the east stair.” |
+| P47 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren checks the printed legend and spots a small notice: the east stair is temporarily reserved for deliveries. |
+| P48 | — | No named character reference detected | Not separately stated | She points to the notice. “The guide is older than the board. West stair is the current route.” |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira folds the guide. “Then we'll use the current notice, not the older map.” |
+| P50 | — | No named character reference detected | Not separately stated | They leave the room together, still learning each other's pace. On the shared shelf, the two sets of belongings occupy separate halves, with a narrow open space between them. **END CHAPTER 063.** |
 
 ### chapter 064 the ranking test
 
 Source: `09_EPISODES/chapter_064_the_ranking_test.md` · Blob SHA: `675e99efdf9ef66d0e16de17660316739a65e318` · Unique panel IDs: **56**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P55 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P56 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | Morning light falls across the academy's lower assessment court. Students gather beside numbered stations while instructors check slates and equipment. |
+| P02 | — | No named character reference detected | Not separately stated | A notice board reads: **FOUNDATION RANKING ASSESSMENT — THEORY, JUDGMENT, CONTROLLED PRACTICAL**. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Akira arrives with his provisional badge and a folded schedule. Maren walks beside him carrying her map case. |
+| P04 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren checks the schedule. “Theory hall first. Observation gallery after. The practical stations are on the lower court.” |
+| P05 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the order. “My notice says the physical stations require separate clearance.” |
+| P06 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | “Then we confirm it before the test,” Maren says. “No guessing.” |
+| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | At the registration table, a staff clerk checks Akira's file and finds the unresolved medical restriction. |
+| P08 | — | No named character reference detected | Not separately stated | The clerk marks the practical section **NOT ASSESSED — CLEARANCE REQUIRED**. The mark is administrative, not a score. |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the entry carefully. “That won't count as a failed station?” |
+| P10 | — | No named character reference detected | Not separately stated | “The assessor will see an incomplete profile,” the clerk replies. “A failure and a station not assessed are different records.” |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods and signs only the attendance line. |
+| P12 | — | No named character reference detected | Not separately stated | A woman in a slate-grey instructor jacket approaches. Her short dark-auburn hair is cropped unevenly, and a small scar crosses her right eyebrow. |
+| P13 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | She introduces herself as Instructor Elowen Calder, responsible for field-safety instruction and today's practical assessment. |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen checks the clerk's note, then looks at Akira. “You will not enter a physical station without clearance. That rule applies whether you're provisional or ranked.” |
+| P15 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers, “I understand. I'll complete the sections I'm allowed to take.” |
+| P16 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen gives a brief nod. “Good. Don't turn a limitation into a performance. The test measures what it can measure.” |
+| P17 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Across the court, Hiroki Arisawa adjusts the brass tag on his right collar while reviewing the station order. |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | He notices Akira's schedule. “You're taking the ranking test?” |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “Only the eligible sections,” Akira replies. |
+| P20 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki glances at the incomplete practical mark. “Then the board won't have much to compare.” |
+| P21 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen hears him. “The board compares recorded evidence. It does not invent evidence to make a neat table.” |
+| P22 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki straightens. “Understood, Instructor.” |
+| P23 | — | No named character reference detected | Not separately stated | In the theory hall, students receive a short scenario packet about a field team choosing between three marked routes after a weather barrier closes one passage. |
+| P24 | — | No named character reference detected | Not separately stated | The first question asks which facts are confirmed, which are reported, and which remain unknown. |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira separates the barrier status, the last verified route check, and the unconfirmed report of movement beyond the east marker. |
+| P26 | — | No named character reference detected | Not separately stated | He does not assume that the reported movement is hostile or that the closed route is permanently unusable. |
+| P27 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren, seated in a separate row, checks her own answer sheet and keeps her eyes on her work. |
+| P28 | — | No named character reference detected | Not separately stated | The second question asks students to select what information they would request before authorizing a route change. |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira lists a fresh route confirmation, a reliable count of team members, and a check that the alternate passage is actually open. |
+| P30 | — | No named character reference detected | Not separately stated | A timer sounds. The papers are collected without discussion. |
+| P31 | — | No named character reference detected | Not separately stated | In the observation gallery, students watch a controlled demonstration performed by two senior trainees using padded markers and a stationary route board. |
+| P32 | — | No named character reference detected | Not separately stated | The demonstration shows a team losing sight of one marker when a screen is moved. No real combat takes place. |
+| P33 | — | No named character reference detected | Not separately stated | Students must record the sequence and identify the first point at which the team should pause and verify its shared reference. |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the marker movement and the moment the two trainees begin using different reference points. |
+| P35 | — | No named character reference detected | Not separately stated | He writes that the cause of the mismatch is visible, but the reason the screen was moved is not established. |
+| P36 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen walks the rows, reading only the students' submitted observation sheets. |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | She stops beside Akira's desk. “You have not named a cause.” |
+| P38 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers, “The demonstration shows the mismatch. It doesn't show why the screen moved.” |
+| P39 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen replies, “That distinction is part of the assessment.” |
+| P40 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | On the lower court, Hiroki begins the controlled practical station. He demonstrates a stable guard, measured footwork, and a clean retreat to the marked boundary. |
+| P41 | — | No named character reference detected | Not separately stated | He completes the sequence without rushing and receives a neutral notation from the examiner. |
+| P42 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | A second trainee loses balance during a turn. Elowen stops the station before the trainee can continue with a poor landing. |
+| P43 | — | No named character reference detected | Not separately stated | She corrects the trainee's foot placement and explains that a stopped attempt is preferable to a preventable injury. |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Reina watches from the side with the other advanced students. She gives no instruction to Akira. |
+| P45 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien reviews a separate calibration sheet at the far end of the court, focused on his own assessment duties. |
+| P46 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | After the practical rotations, Elowen gathers the provisional and incomplete records at the registration table. |
+| P47 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira approaches only when the clerk calls his name. “May I clarify one item in the observation packet?” |
+| P48 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen gestures for him to continue. |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira points to the route card's printed legend. “The written schedule labels this marker as the north gate, but the demonstration board labels the same symbol as the west gate.” |
+| P50 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | The clerk compares both documents. Elowen checks the master key and confirms that the packet contains an inconsistent label. |
+| P51 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen asks, “Did you change your answer because of that?” |
+| P52 | — | No named character reference detected | Not separately stated | “No. I recorded the symbol as shown and noted the mismatch separately. I didn't know which label was intended.” |
+| P53 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen marks the packet for a fair review and tells the clerk to exclude the disputed label from scoring until the source is checked. |
+| P54 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki approaches after his station. “You found an error in the test?” |
+| P55 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “I found two labels that don't agree,” Akira says. “That's all I can prove.” |
+| P56 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen closes the assessment ledger. “The scores will be reviewed before any rank is posted. An incomplete assessment is not a verdict, and a confident guess is not a result.” Akira looks at the unfilled rank field on hi |
 
 ### chapter 065 lowest rank
 
 Source: `09_EPISODES/chapter_065_lowest_rank.md` · Blob SHA: `51b7f50ec068a04477257bdc2f1cc47167442fb7` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | The academy's assessment hall is quieter than it was during the test. The ranking board is covered by a grey cloth while clerks reconcile the disputed route-card label. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira waits at the marked candidate line with his badge turned outward. The discipline field is still blank. |
+| P03 | — | No named character reference detected | Not separately stated | He reads the status printed beneath it: **PROVISIONAL — ASSESSMENT PENDING**. |
+| P04 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen Calder enters with the assessment ledger. “The review is complete. We will explain the result before the board is uncovered.” |
+| P05 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki stands with the other candidates, arms folded. He looks confident but watches the ledger closely. |
+| P06 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto observes the group rather than the board. Two students whisper about the disputed route card; another asks them to wait for the official notice. |
+| P07 | — | No named character reference detected | Not separately stated | A student strategist steps forward. Her short silver-white hair and red neck bow match the academy uniform's restrained black-and-burgundy palette. |
+| P08 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | She introduces herself: “Shirome Akio. Student strategy committee. I was asked to review how incomplete assessments are represented—not to decide anyone's rank.” |
+| P09 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Elowen confirms the limit. “Shirome reviewed the scoring model. The assessment office made the final decision.” |
+| P10 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome displays a clean table with three columns: **COMPLETED**, **NOT ASSESSED**, and **REVIEWED**. |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | She explains that the written and observation components can be compared against the same completed criteria. Physical stations cannot be inserted as zeroes because Akira did not take them. |
+| P12 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the table. “Then the result is still incomplete.” |
+| P13 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | “Correct,” Shirome replies. “Incomplete does not mean unusable. It means the conclusion has a boundary.” |
+| P14 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki glances at her model. “A ranking with missing sections is barely a ranking.” |
+| P15 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome turns toward him. “A provisional comparison is better than pretending the missing data exists. You are objecting to the label, not the arithmetic.” |
+| P16 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen raises one hand before the exchange becomes an argument. “The review is about the record. Not about winning a debate.” |
+| P17 | — | No named character reference detected | Not separately stated | A clerk uncovers the board. The candidates' provisional cohort positions appear beside their names. |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's entry reads **LOWEST CURRENT COHORT BAND — PROVISIONAL**. |
+| P19 | — | No named character reference detected | Not separately stated | A smaller note sits directly beneath it: **BASED ON COMPLETED ELIGIBLE COMPONENTS ONLY**. |
+| P20 | — | No named character reference detected | Not separately stated | The physical-station column remains marked **NOT ASSESSED — CLEARANCE REQUIRED**. No failure marks appear there. |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the result without moving. The low position is still a result, even with its limits. |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki's provisional position is higher. He notices Akira looking and gives a restrained, competitive nod. |
+| P23 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | “I expected the board to be clearer,” Hiroki says. “But the result is the result.” |
+| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers, “The result is what it says. Not what you want it to mean.” |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto notices several students beginning to repeat that Akira failed the physical stations. |
+| P26 | — | No named character reference detected | Not separately stated | He corrects the wording without raising his voice. “The board says not assessed. Those are different records.” |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | One student asks whether the distinction matters if Akira is still at the bottom. |
+| P28 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto replies, “It matters if you want the story to be accurate. It doesn't make the position higher.” |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome studies Akira's completed-component scores. “Your written judgment is inconsistent. Your observation record is stronger, but you hesitate when the available evidence conflicts.” |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at her. “You have a model for that?” |
+| P31 | — | No named character reference detected | Not separately stated | “I have a model for the answers you gave. I do not have a model for what you would have done in stations you never took.” |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods. “Then don't fill those spaces in.” |
+| P33 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome's expression softens only slightly. “I didn't. But your completed scores still place you in the lowest current band.” |
+| P34 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen confirms that the cohort standing is provisional and reviewable after eligible assessment components are completed under medical clearance. |
+| P35 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether he can appeal the result. |
+| P36 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | “The scoring process can be appealed,” Elowen says. “A low result by itself is not grounds to erase a valid assessment.” |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira considers the table, then shakes his head. “I don't dispute the parts I completed. I want the missing parts kept missing until they're safe to assess.” |
+| P38 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen records that statement. “That is the correct distinction.” |
+| P39 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren arrives with the updated class timetable. She points out that the assessment review and the next lecture are in separate buildings. |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira checks the printed route against the current notice board. “West stair again?” |
+| P41 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren nods. “The east stair is still reserved for deliveries. The map hasn't been reprinted.” |
+| P42 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome watches the exchange. “You verify routes before moving?” |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira replies, “I learned that a printed instruction can be wrong.” |
+| P44 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome closes her tablet. “Then we have at least one method in common. Verify the inputs before trusting the result.” |
+| P45 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki walks past them toward the next hall. “A low position won't stay low if you actually improve. I intend to keep mine.” |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira does not answer with a challenge. He writes the result in his notebook exactly as printed. |
+| P47 | — | No named character reference detected | Not separately stated | Under it he adds: **NOT A FORMAL EIDOLON RANK. PHYSICAL COMPONENTS NOT ASSESSED.** |
+| P48 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen hands him the updated schedule. “Tomorrow's class is theory. No physical participation is required.” |
+| P49 | — | No named character reference detected | Not separately stated | Across the courtyard, a classroom display lights up with the title **THE SIX EIDOLON DISCIPLINES**. |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes his notebook and follows the posted route toward the lecture hall. His position is low, his classification remains blank, and the next step is still his to take. **END CHAPTER 065.** |
 
 ### chapter 066 the six disciplines
 
 Source: `09_EPISODES/chapter_066_the_six_disciplines.md` · Blob SHA: `2a557bdbe0e4a2eeb7e255e72a092f57a0d11acb` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | The lecture hall is arranged in six curved rows facing a wide slate display. Each row has a small symbol and a printed path name. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira enters with the rest of the provisional cohort. His badge still reads **UNCLASSIFIED — REVIEW PENDING**. |
+| P03 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome takes a seat where she can see both the display and the lecturer's notes. She opens a compact tablet folio. |
+| P04 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Hiroki sits two rows ahead. Haruto chooses a seat near the aisle, watching how the students distribute themselves. |
+| P05 | — | No named character reference detected | Not separately stated | A woman enters carrying a slate tablet folio. Her dark-indigo bob is cut precisely at the jaw; thin bronze spectacles catch the classroom light. |
+| P06 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | She writes her name on the display: **PROFESSOR HARUNA KISARAGI — EIDOLON THEORY**. |
+| P07 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | “Today's lesson is not a demonstration,” Haruna says. “You have already seen the six paths. Today you will learn what the names do—and do not—tell you.” |
+| P08 | — | No named character reference detected | Not separately stated | She displays three words in a triangle: **BODY — MIND — SOUL**. |
+| P09 | — | No named character reference detected | Not separately stated | “Eidolon is formed through their relationship. The body is the vessel and its durability. The mind governs awareness, intent, focus, and control. The soul carries identity and deep affinity.” |
+| P10 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna draws a line beneath the triangle. “A weakness in one component can destabilize expression in the others. Do not reduce Eidolon to a fuel gauge.” |
+| P11 | — | No named character reference detected | Not separately stated | The first path name appears: **AURA**. |
+| P12 | — | No named character reference detected | Not separately stated | “Aura reinforces the physical vessel: strength, speed, defense, and related forms of enhancement. Reinforcement does not make poor judgment harmless.” |
+| P13 | — | No named character reference detected | Not separately stated | A second name appears: **ARCANA**. |
+| P14 | — | No named character reference detected | Not separately stated | “Arcana uses structured spells, runes, elements, and formula-based effects. A correct formula can still fail if its conditions are misunderstood.” |
+| P15 | — | No named character reference detected | Not separately stated | The third name appears: **SOUL**. |
+| P16 | — | No named character reference detected | Not separately stated | “Soul techniques interact with spiritual identity and entities. Perception, illusion, and spirit interaction belong here in recognized forms, but they are not interchangeable.” |
+| P17 | — | No named character reference detected | Not separately stated | The fourth name appears: **CURSE**. |
+| P18 | — | No named character reference detected | Not separately stated | “Curse techniques use bindings, corruption, debuffs, and negative-energy effects. A binding is not automatically permanent, and a curse is not automatically impossible to counter.” |
+| P19 | — | No named character reference detected | Not separately stated | The fifth name appears: **DIVINE**. |
+| P20 | — | No named character reference detected | Not separately stated | “Divine expressions include blessings, inherited authority, and celestial power. Inheritance does not remove the need for control or responsibility.” |
+| P21 | — | No named character reference detected | Not separately stated | The sixth name appears: **ABYSSAL**. |
+| P22 | — | No named character reference detected | Not separately stated | “Abyssal expressions involve void energy, distortion, absence, and destructive interactions. The name is not permission to call every unexplained effect Abyssal.” |
+| P23 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna steps away from the display. “Six paths. None is a universal measure of strength.” |
+| P24 | — | No named character reference detected | Not separately stated | A student asks whether the highest-ranked practitioner must have the most advanced path. |
+| P25 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna replies, “Rank is an institutional estimate. It is not a universal measurement of power, judgment, or value.” |
+| P26 | — | No named character reference detected | Not separately stated | She places a separate heading on the display: **TECHNIQUE ≠ PATH**. |
+| P27 | — | No named character reference detected | Not separately stated | “A learned technique can be used by practitioners whose paths differ, provided the method is compatible. Do not mistake a method for the source that supports it.” |
+| P28 | — | No named character reference detected | Not separately stated | A second heading appears: **PERSONAL AUTHORITY ≠ PATH NAME**. |
+| P29 | — | No named character reference detected | Not separately stated | “An individual's authority may express a distinctive affinity. That does not rewrite the six-path taxonomy every time someone develops an unusual technique.” |
+| P30 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna displays a simple diagram of a bounded area with a core, boundary, effect, and maintenance cost. |
+| P31 | — | No named character reference detected | Not separately stated | “Domain Manifestation is a bounded rule imposed within an area. It can be disrupted, contested, outlasted, or countered. It is not an automatic victory.” |
+| P32 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome raises her hand. “Then a hybrid discipline is a combination of two paths, not a seventh path?” |
+| P33 | — | No named character reference detected | Not separately stated | “Correct. Compatibility, training, and control are required. A hybrid is not automatically stronger than either component.” |
+| P34 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna displays several established hybrid examples without ranking them. Their names are presented as curriculum references, not as a power ladder. |
+| P35 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki asks whether a student with a rare expression should receive a higher provisional cohort position. |
+| P36 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna answers, “Rarity is a description, not a score. Assessment measures what the student can demonstrate safely and consistently.” |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the blank field on his badge. He raises his hand only after the lecturer invites questions. |
+| P38 | — | No named character reference detected | Not separately stated | “If the six paths describe recognized expressions, what should be written when the assessment cannot identify one?” |
+| P39 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna pauses, then looks at the blank badge rather than the student. “The honest entry is unclassified. A missing answer is not evidence for a new category.” |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks, “Even if the result stays blank for a long time?” |
+| P41 | — | No named character reference detected | Not separately stated | “Then the record stays blank for as long as the evidence requires. A classification should describe what we know, not soothe our discomfort with uncertainty.” |
+| P42 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome writes that sentence in her notes. Her earlier scoring model remains open beside the lecture diagram. |
+| P43 | — | No named character reference detected | Not separately stated | A student asks whether every unusual effect should be tested until it fits one of the six paths. |
+| P44 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna's expression tightens. “No. Testing requires a question, a safe method, consent where applicable, and a reason to believe the result will be meaningful.” |
+| P45 | — | No named character reference detected | Not separately stated | She adds, “If the method is unsafe or the question is poorly formed, refusing the test is part of competent research.” |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira glances toward the assessment note on his badge, then closes his notebook. No one asks him to demonstrate anything. |
+| P47 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna assigns a written exercise: distinguish source, method, observed effect, and confidence level in three short case summaries. |
+| P48 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Hiroki begins immediately. Shirome organizes the variables into a table. Haruto notes which students are copying one another's first answers. |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes four separate headings and leaves the source field blank in the case where the evidence does not support one. |
+| P50 | — | Haruna Kisaragi [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Haruna Kisaragi.png` | Not separately stated | Haruna collects the first page and sees the blank left deliberately unfilled. “Good. You have not solved the case. You have kept it from becoming a false answer.” **END CHAPTER 066.** |
 
 ### chapter 067 the training ground
 
 Source: `09_EPISODES/chapter_067_the_training_ground.md` · Blob SHA: `60cdbd330036b9fb2de695807017c92217b42df9` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | Morning light falls across the academy's outdoor training ground. Three marked areas are prepared: controlled Aura drills, Arcana calibration, and a non-contact observation lane. |
+| P02 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen Calder checks the safety board with two assistants. Each station has a separate equipment list and stop condition. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the assignment attached to his badge: **OBSERVER / WRITTEN RECORD — NO PHYSICAL STATION**. |
+| P04 | — | No named character reference detected | Not separately stated | He looks toward the training lanes, then returns his attention to the assignment sheet without complaint. |
+| P05 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren arrives with a folded site map and compass. “The observation lane is behind the marked rail. The route on the old guide is outdated.” |
+| P06 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira checks the current board. “West access again?” |
+| P07 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | “Until deliveries are finished,” Maren says. “I checked the notice before we left.” |
+| P08 | — | No named character reference detected | Not separately stated | A young man with tousled dark-brown hair approaches carrying a cross-body supply strap and a compact field kit. A folded checklist protrudes from one pocket. |
+| P09 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | He introduces himself: “Daichi Moriyama. I keep the rotation supplied, unless the supplies decide to go somewhere else.” |
+| P10 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks, “Do they do that often?” |
+| P11 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | “Only when someone signs for a box and forgets where they put it.” Daichi gives a brief, self-conscious grin. |
+| P12 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen calls the group together. “Today's rotation is differentiated. You will not all perform the same task, and no one changes stations without a supervisor.” |
+| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | She points to Akira's observer assignment. “Your restrictions are unchanged. You may record the visible sequence from the marked lane. You will not carry equipment or enter the stations.” |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira confirms the instruction. “Understood.” |
+| P15 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi checks the equipment return table. His checklist shows six water containers, two repair kits, and a spare set of Arcana calibration markers. |
+| P16 | — | No named character reference detected | Not separately stated | The table contains only four water containers and one repair kit. The calibration markers are present but not signed back in. |
+| P17 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi checks the delivery tag twice. “The inventory says six. The table says four. I would prefer the table to stop disagreeing.” |
+| P18 | — | No named character reference detected | Not separately stated | An assistant says the missing containers may still be in the equipment shed. |
+| P19 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi asks for the return log before moving anything. “May be isn't the same as checked in.” |
+| P20 | — | No named character reference detected | Not separately stated | He finds the two containers listed under a different rotation group. The repair kit has no current return signature. |
+| P21 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen pauses the affected station. “No rotation starts until the equipment count and safe water supply are confirmed.” |
+| P22 | — | No named character reference detected | Not separately stated | One student complains that the delay will cost them practice time. |
+| P23 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi replies, “A shortened safe session is still a session. An unsafe full session is just a longer report.” |
+| P24 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren checks the delivery route notice. The shed is accessible through the west service path, but the route is temporarily shared with staff carts. |
+| P25 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi looks at the path, then at the return log. “I can ask the storekeeper to bring the containers to the handover point. We shouldn't send students through the cart lane.” |
+| P26 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen approves the request and assigns an assistant to supervise the handover. |
+| P27 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi marks the two containers as **LOCATED — NOT YET RETURNED** rather than changing their status to available. |
+| P28 | — | No named character reference detected | Not separately stated | He checks the repair kit's last recorded user and sends a request for a formal return check. He does not assume it is lost. |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the sequence: count mismatch, location verified, handover pending, repair kit status unresolved. |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi notices Akira's notes. “You write down the boring parts too?” |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “Those are the parts people argue about later,” Akira says. |
+| P32 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi laughs briefly, then checks his list again. “Unfortunately, that is accurate.” |
+| P33 | — | No named character reference detected | Not separately stated | The two water containers arrive at the handover point with the storekeeper. Their seals are intact. |
+| P34 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | The assistant signs the transfer. Only now does Daichi update their status to **AVAILABLE**. |
+| P35 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | The repair kit remains unresolved, so Elowen removes one optional station that depends on it from the day's rotation. |
+| P36 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | A student protests. Elowen answers, “The schedule is not more important than the equipment condition.” |
+| P37 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi looks disappointed at the shortened rotation. “I could have made the checklist clearer.” |
+| P38 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen replies, “Your checklist found the discrepancy. The missing return signature was not yours to invent.” |
+| P39 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren points out that the updated rotation now overlaps with the next class transfer by five minutes. |
+| P40 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi checks the time allowance and proposes moving the equipment return window, not shortening the safety briefing. |
+| P41 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen approves the adjusted schedule. The staff assistant records the change for all groups. |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | At the observation rail, Akira records the revised station order without entering the active area. |
+| P43 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome reviews the revised schedule. “The plan lost one station but kept its safety constraints. That is a better outcome than forcing the original model.” |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki begins his controlled station with the other cleared students. He does not look toward Akira. |
+| P45 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto notices that the students who complained about the delay are now following Daichi's revised handover list. |
+| P46 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi returns the signed checklist to the equipment clerk. “Please keep the unresolved kit unresolved until someone actually sees it.” |
+| P47 | — | No named character reference detected | Not separately stated | The clerk nods and places the repair-kit entry in a separate pending tray. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Akira finishes his observation record and hands it to Elowen from the marked lane. |
+| P49 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen checks the record. “You stayed within the assignment. That is the standard today.” |
+| P50 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi shoulders his field kit and looks at the shortened training schedule. “Not the most impressive first day. At least nobody had to guess where the water went.” The group moves toward the next rotation. **END CHAPTER |
 
 ### chapter 068 unwanted attention
 
 Source: `09_EPISODES/chapter_068_unwanted_attention.md` · Blob SHA: `e290d5bde7094769504a106c1b816d39bfa0f438` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | A notice board outside the lecture hall displays the previous day's provisional cohort standings. Akira's entry remains at the bottom band. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Two students read the board. One points at the note beneath Akira's result. |
+| P03 | — | No named character reference detected | Not separately stated | “Not assessed,” the first student reads. “That means he couldn't pass the physical stations.” |
+| P04 | — | No named character reference detected | Not separately stated | The second student shakes their head. “It says they didn't assess him. That's not the same thing.” |
+| P05 | — | No named character reference detected | Not separately stated | A third student joins the conversation. “Still means he's unclassified. Why put him in the same class?” |
+| P06 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira approaches and hears the final question. He stops before the group notices him. |
+| P07 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto is already nearby, watching the conversation move from the board to a small cluster of students. |
+| P08 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | He approaches Akira. “The wording changed twice between the board and the corridor.” |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks, “You heard what they said?” |
+| P10 | — | No named character reference detected | Not separately stated | “I heard three versions. I don't know who started the first one, and I don't know what any of them believe.” |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks back at the board. “Then what do you know?” |
+| P12 | — | No named character reference detected | Not separately stated | “That the official note says not assessed. The rest is being added by people who weren't in the review.” |
+| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | A student notices Akira and turns away. Another remains, waiting to see whether he will argue. |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira faces the board and says evenly, “The physical stations were not assessed because I don't have clearance. The completed sections were scored.” |
+| P15 | — | No named character reference detected | Not separately stated | The student replies, “So you still got the lowest standing.” |
+| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “Yes,” Akira says. “That part is accurate.” |
+| P17 | — | No named character reference detected | Not separately stated | The answer removes the opening for an easy argument. The student looks uncertain, then leaves with the others. |
+| P18 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto studies the group as it disperses. “You corrected the claim without pretending the result was better.” |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers, “I don't want to spend every day explaining a number.” |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | At the classroom entrance, Shirome reviews a shared exercise roster. Two groups have left Akira's name off their working list. |
+| P21 | — | No named character reference detected | Not separately stated | She checks the original roster against the copied version. “This is an omission, not a reassignment.” |
+| P22 | — | No named character reference detected | Not separately stated | A student says the group wanted someone with a registered path for the case exercise. |
+| P23 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome asks, “Does the assignment require a path demonstration?” |
+| P24 | — | No named character reference detected | Not separately stated | “No. It asks us to compare evidence and propose a safe next step.” |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | “Then your reason does not match the task,” Shirome says. She adds Akira's name back to the group list. |
+| P26 | — | No named character reference detected | Not separately stated | The student objects that an unclassified candidate may not understand the material. |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers, “I may not know the path. I can still read the case file.” |
+| P28 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome looks at him. “Then demonstrate that distinction in the exercise. Don't ask the roster to do it for you.” |
+| P29 | — | No named character reference detected | Not separately stated | The group receives a short case summary about a failed calibration station. Its cause is not provided. |
+| P30 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki reads the first page. “The equipment failed after the operator changed the sequence. That is the first thing I'd investigate.” |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira points to the timeline. “The sequence changed before the final reading, but the equipment fault was logged earlier.” |
+| P32 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki checks the time column again. “Then the sequence may not be the cause.” |
+| P33 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome writes three headings on the board: **OBSERVED**, **INFERRED**, and **UNKNOWN**. |
+| P34 | — | No named character reference detected | Not separately stated | She asks the group to place each claim under the correct heading before proposing an explanation. |
+| P35 | — | No named character reference detected | Not separately stated | One student writes “operator error” under observed. |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira moves the phrase to inferred. “The log shows an action. It doesn't prove the action caused the fault.” |
+| P37 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki studies the record. “Then we need the equipment inspection before assigning responsibility.” |
+| P38 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome marks the answer as acceptable. “A useful plan begins by identifying what evidence is missing.” |
+| P39 | — | No named character reference detected | Not separately stated | The group proposes a safe next step: preserve the equipment state, compare the maintenance record, and interview the operator without assuming fault. |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto notices the students who left Akira off the roster now reading the completed exercise. He does not claim they have changed their opinions. |
+| P41 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | At the break, Daichi offers the group a spare printed checklist. “The classroom printer missed the last page. I brought the corrected copy.” |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Akira asks whether Daichi checked the page count. |
+| P43 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi flips the stack. “Twice. I have learned that paper can also betray a schedule.” |
+| P44 | — | No named character reference detected | Not separately stated | A few students laugh. The tension eases, but the earlier remarks are not erased. |
+| P45 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki stops beside Akira. “Your standing is still low. People will keep comparing it.” |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira replies, “Then I'll keep the record accurate. I can't make them use it fairly.” |
+| P47 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki considers that. “Fair or not, the academy uses results. You will need better ones.” |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “I know,” Akira says. “When I'm allowed to complete the assessment.” |
+| P49 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome closes her tablet. “Until then, the only defensible comparison is the one the evidence supports.” |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira leaves with the corrected case notes. Behind him, the notice board still shows the low provisional band—and the precise note that the physical stations were not assessed. **END CHAPTER 068.** |
 
 ### chapter 069 the duel invitation
 
 Source: `09_EPISODES/chapter_069_the_duel_invitation.md` · Blob SHA: `0107d8c61bea1c4dad97b8cf300201551b52e459` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | The training hall is being reset after the afternoon rotation. A few students remain to review the day's results. |
+| P02 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien stands beside an Arcana calibration board, adjusting a set of geometric markers with precise movements. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira enters with his notebook under one arm. He keeps to the marked spectator route. |
+| P04 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien notices him. “You have been studying the academy's rules.” |
+| P05 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira replies, “They keep being relevant.” |
+| P06 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks at the provisional badge. “And the ranking board still says you are at the bottom.” |
+| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “It says lowest current cohort band,” Akira answers. “The physical stations are still not assessed.” |
+| P08 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's expression tightens. “You are very careful with the wording.” |
+| P09 | — | No named character reference detected | Not separately stated | “Because the wording changes what the record means.” |
+| P10 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien steps away from the calibration board. “Then let us see how carefully you can read something that moves.” |
+| P11 | — | No named character reference detected | Not separately stated | He gestures toward the central floor. “A duel. You and me.” |
+| P12 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Several students turn toward them. Haruto notices the attention gathering before either student raises their voice. |
+| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Akira looks toward the floor markings, then back at Lucien. “I don't have medical clearance.” |
+| P14 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien answers, “I know. I am asking whether you intend to use that as the answer to every challenge.” |
+| P15 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen Calder approaches from the equipment desk. “The answer is that no physical duel involving Akira is authorized.” |
+| P16 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien turns. “I did not ask you to ignore the restriction.” |
+| P17 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | “You asked for a duel in a training hall,” Elowen replies. “The default assumption is physical contact until the format is defined.” |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira says, “I won't risk the injury to prove I can ignore it.” |
+| P19 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks briefly disappointed. “Then there is no contest.” |
+| P20 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome, standing beside the calibration table, studies the geometric markers. “There may be a contest if the question is what each person can actually assess.” |
+| P21 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien asks what she means. |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome points to the calibration board. “A non-contact pattern-reading exercise. You control the Arcana projection. Akira identifies the sequence and predicts the next boundary state.” |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen considers the proposal. “No physical response, no direct energy exchange, and no requirement for Akira to activate Eidolon.” |
+| P24 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien studies the board. “That would test observation, not combat.” |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira replies, “Then it would test something I can actually attempt.” |
+| P26 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's pride is visible, but he does not dismiss the format. “The Arcana structure will change while you read it. A static diagram is not a challenge.” |
+| P27 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome asks for the scoring conditions. “Correct sequence, correct boundary prediction, and a justified response. No points for guessing.” |
+| P28 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen adds a limit: three short rounds, with the projection paused between them. No sensory overload or sustained exposure. |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether he can stop at any time. |
+| P30 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen answers, “Yes. The exercise ends immediately if you report discomfort or if the projection exceeds the approved range.” |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks at Akira. “Do you accept?” |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira considers the board. “I accept the pattern-reading contest. Not a physical duel.” |
+| P33 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien gives a small nod. “Agreed.” |
+| P34 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto watches the students who had gathered. “The rumor will probably call it a duel anyway.” |
+| P35 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira answers, “Then the official record should call it what it is.” |
+| P36 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi checks the equipment list and confirms the calibration board is cleared for the limited exercise. |
+| P37 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren checks the posted schedule. The hall has enough time for the three short rounds without delaying the next class. |
+| P38 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen records the conditions on the board: **NON-CONTACT ARCANA PATTERN READING — AKIRA: OBSERVER/ANALYST ONLY**. |
+| P39 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien begins arranging three different marker sequences. The first is simple; the second contains a deliberate branch; the third has a moving boundary. |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the arrangement without stepping closer. |
+| P41 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome notes the starting variables on a separate sheet. “The inputs are visible. The hidden condition is not.” |
+| P42 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien replies, “There is no hidden condition. There is an incomplete view.” |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at him. “That sounds like a distinction you want me to notice.” |
+| P44 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | “It is one you will have to notice,” Lucien says. |
+| P45 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen closes the equipment case and checks the safety stop. The projection remains inactive until the next session. |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes the contest conditions in his notebook, including the right to stop. |
+| P47 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks over the page. “You write down every limit.” |
+| P48 | — | No named character reference detected | Not separately stated | “I have learned what happens when I assume a limit is optional.” |
+| P49 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien turns back to the calibration board. “Then come prepared to be wrong.” |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes the notebook. The board's three unlit patterns wait between them, and the contest has a defined boundary before it begins. **END CHAPTER 069.** |
 
 ### chapter 070 a prodigys pride
 
 Source: `09_EPISODES/chapter_070_a_prodigys_pride.md` · Blob SHA: `c036c70f27d19cee0b690d449059594abd263f47` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | The training hall is quiet. The three Arcana marker patterns from Chapter 069 are arranged on the calibration board. |
+| P02 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen checks the safety stop and confirms the projection range is limited. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira takes the designated seat behind the observer line. His notebook and response sheet are on the table. |
+| P04 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien stands at the control side of the board. “Three rounds. You identify the sequence and predict the next boundary state.” |
+| P05 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome reads the scoring criteria aloud: “One point for the sequence, one for the boundary, one for a justified explanation. Three points available per round.” |
+| P06 | — | No named character reference detected | Not separately stated | She adds, “No credit for a correct guess without a supported reason.” |
+| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen confirms that Akira may stop the exercise at any time. Akira nods. |
+| P08 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien activates the first projection. Three Arcana markers form a simple triangular loop. |
+| P09 | — | No named character reference detected | Not separately stated | The outer boundary brightens in a steady order. The pattern is visible from the observer seat. |
+| P10 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes the sequence: first marker, second marker, third marker, return to first. |
+| P11 | — | No named character reference detected | Not separately stated | He predicts that the outer boundary will close along the same path. |
+| P12 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien completes the projection. The boundary closes exactly as Akira predicted. |
+| P13 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome records the first round: full points for the pattern and explanation. |
+| P14 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien does not look impressed. “The first structure was introductory.” |
+| P15 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira replies, “You said three rounds. You didn't say the first would be difficult.” |
+| P16 | — | No named character reference detected | Not separately stated | The second projection appears. Two markers activate in sequence while a third remains dim. |
+| P17 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the intervals. The second marker does not activate at the expected midpoint. |
+| P18 | — | No named character reference detected | Not separately stated | He marks the delay and predicts that the third marker will activate only after the inner line stabilizes. |
+| P19 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien maintains the pattern. The inner line stabilizes, then the third marker activates. |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The boundary holds. Akira's prediction is correct. |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome records the second round. Akira earns the sequence and boundary points, with a note that his explanation correctly identified the delayed condition. |
+| P22 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki watches the board. “He is reading the sequence, not controlling it.” |
+| P23 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto answers quietly, “That is the contest they agreed to.” |
+| P24 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien resets the board. “The final round changes the boundary while the sequence is still active.” |
+| P25 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen checks the projection limit again. “Proceed only within the approved range.” |
+| P26 | — | No named character reference detected | Not separately stated | The third pattern appears. Four markers form a shallow arc around a central point. |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the first two activations. The boundary begins moving clockwise. |
+| P28 | — | No named character reference detected | Not separately stated | He studies the third marker and predicts that the boundary will continue clockwise until it reaches the fourth point. |
+| P29 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien activates the third marker. A narrow interval appears between the marker and the center. |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices the interval but interprets it as a pause in the rotation rather than a change in the boundary's reference point. |
+| P31 | — | No named character reference detected | Not separately stated | The boundary shifts inward and reverses its direction around the center. |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's prediction is wrong. He looks back at the third marker and sees the interval he misread. |
+| P33 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien completes the pattern without instability. The projection closes cleanly. |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome checks the scoring sheet. Akira earns the observation point for identifying the active markers but loses the boundary and explanation points. |
+| P35 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | She totals the result: Akira has five of nine available points. Lucien has completed all three patterns within the agreed control limits. |
+| P36 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen confirms the result. “Lucien wins the challenge. The third-round error is a reading error, not a safety failure.” |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies his notes. “I followed the direction instead of checking what the boundary was rotating around.” |
+| P38 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien replies, “You tracked the visible movement. You missed the structure that made the movement possible.” |
+| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks, “Was the interval a signal?” |
+| P40 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien points to the third marker. “It was part of the formula. I did not hide it. You saw it and assigned it the wrong function.” |
+| P41 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome reviews the recording. “The pattern was available to observe. The distinction was in the relationship between the marker and the center.” |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the result. “Then I was right about the first two and wrong about the part that changed.” |
+| P43 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks at him. “That is a more useful answer than claiming the exercise was unfair.” |
+| P44 | — | Hiroki Arisawa [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Hiroki Arisawa.png` | Not separately stated | Hiroki folds his arms. “A good observation is not the same as technical skill.” |
+| P45 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods. “I know. I still have to learn what I am looking at.” |
+| P46 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's pride returns to his voice. “Arcana is not a puzzle that yields because you stare at it long enough. It takes years to control the formula, the timing, and the cost.” |
+| P47 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen closes the exercise. “The challenge is over. No rematch or additional station is authorized today.” |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes the result in his notebook: **5/9 — LOST. MISREAD THE MOVING BOUNDARY.** |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien gathers the markers. He does not offer to train Akira or soften the result. “When you can complete the fundamentals, ask for a proper assessment.” |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira leaves the hall with the score sheet folded inside his notebook. He has lost to a prodigy without being struck once—and now understands one more thing he cannot yet do. **END CHAPTER 070.** |
