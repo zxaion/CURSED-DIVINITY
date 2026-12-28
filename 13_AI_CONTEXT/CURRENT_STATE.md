@@ -1901,3 +1901,12 @@ Last updated: 2026-12-28
 - Phase 20, Phase 21 and the original Phase 22 no-rewrite/PASS conclusions are superseded for Chapter 008 only; their dated audit records remain for history. No wider Chapter 002–027 audit conclusion was invalidated.
 - Chapter 008 remains **DRAFT pending publisher review**. This is a script/visual-lock revision, not artwork production. Artwork generation, lineart/color approval, lettering, final visual QC, binary artwork archival and publisher release approval remain unfinished.
 - Next production task: construct the asset-to-panel dependency map, beginning with Chapters 001–008 in bounded batches.
+
+
+## 2026-12-29 — Production status reconciliation, Chapters 001–084
+- Audited the active `09_EPISODES/` tree: 84 chapter scripts exist (001–084); no active chapter scripts 085–700 were found there.
+- Chapter 001 is the only chapter with chapter-level completion approval recorded (2026-12-27). Its closeout records 50/50 generated and owner-QC-approved visuals in chat; binary archive and final lettering/layout remain pending.
+- Chapter 002 has a publisher-approved 54-panel script (2026-12-26), not chapter-level artwork/release approval. Earlier 50-panel visual notes predate the 54-panel revision and are not a verified map for the current script.
+- Chapters 003–084 have no chapter-level completion approval recorded in `PRODUCTION_APPROVALS.md`. The artwork tracker has no panel rows for Chapters 003–084; absence of rows is not proof of no off-repository artwork.
+- Declared panel counts in active chapter headers are all within 45–70. This status pass did not perform a full sequential panel-ID or 16-field lock recount across all 84 chapters.
+- Full evidence and caveats: `13_AI_CONTEXT/PRODUCTION_STATUS_RECONCILIATION_001-084.md`. `CHAPTER_STATUS_INDEX.md` refreshed. No scripts or binary artwork were changed.
