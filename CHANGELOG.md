@@ -1863,3 +1863,13 @@
 - Updated the active Chapter 032 visual direction to Japanese manga visual language and vertical Webtoon paneling.
 - Preserved the six-path demonstration, Stage 0/unassigned Akira, persistent injury, pending Amaya requests, passive concealed Moonveil Pendant, and mundane P25–P27 boundary correction.
 - Chapter 032 remains a DRAFT; manual QA, publisher script approval, artwork, lettering and release approval remain pending.
+
+
+## Chapter 033–034 visual execution locks — 2026-12-29
+- [x] Created `11_VISUAL_BIBLE/CH033_VISUAL_EXECUTION_LOCKS.md` with 50 sequential panel locks and 16 required fields per panel.
+- [x] Created `11_VISUAL_BIBLE/CH034_VISUAL_EXECUTION_LOCKS.md` with 60 sequential panel locks and 16 required fields per panel.
+- [x] Applied selective background levels BG-0–BG-3, with scene-level environment masters, continuity anchors and character/background separation.
+- [x] Normalized Chapter 033 and 034 visual-direction wording to Japanese manga visual language with vertical Webtoon paneling.
+- [x] Preserved Akira's Stage 0/unclassified status, persistent injury limits, bag/pendant custody, Chapter 033 observer-only boundary, and Chapter 034's three distinct assessment stages.
+- [ ] Manually audit all 110 locks against source for exact dialogue/SFX, panel-specific composition, hand/prop continuity and BG-level appropriateness.
+- [ ] Review both DRAFT chapter scripts and locks for publisher approval; artwork, lettering, QC and archival remain separate pending gates.
