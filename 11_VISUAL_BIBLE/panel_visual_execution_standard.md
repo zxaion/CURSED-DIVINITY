@@ -77,3 +77,58 @@ This section supersedes any earlier wording that makes Korean manhwa the governi
 - Color/rendering: full-color manga illustration with polished anime-film backgrounds, painterly environments, intentional palette and cinematic light. Keep the approved scenic references as environment/color guidance, not as a reason to use manhwa character shorthand.
 - Consistency: character sheets govern identity/outfit; script governs action and tone; this standard governs manga drawing language and Webtoon scroll composition. No text/balloons/SFX embedded in generated art.
 - Prompt wording: explicitly say “Japanese manga visual language; vertical Webtoon scroll paneling.” Do not use “Korean manhwa composition” as a style anchor.
+
+## I. Selective background rendering — publisher instruction (2026-12-29)
+
+Background detail is a narrative and continuity tool, not a mandatory fill requirement. Do not render a fully detailed background in every panel. Choose the lowest background-detail level that preserves spatial clarity, story information, mood, and continuity.
+
+### I.1 Background levels
+Assign one explicit level to each panel:
+
+- **BG-3 — Detailed environment:** use for first appearance of a location, establishing/wide shots, scene transitions requiring orientation, environment-led storytelling, spatially complex action, or a location whose architecture/objects carry plot information. Define a reusable master layout and stable landmarks.
+- **BG-2 — Simplified environment:** use for ordinary dialogue, medium shots, recurring views within an already established location, and character interaction where a few landmarks are enough. Reuse the same room geometry, window/door positions, furniture, light direction, and palette. Do not invent a new room arrangement for each camera angle.
+- **BG-1 — Minimal cue:** use for close-ups, reaction shots, hand/object inserts, short dialogue beats, and panels where setting is already understood. Use only a cropped architectural cue, soft blur, restrained gradient, vignette, sparse tone, or one relevant silhouette.
+- **BG-0 — No literal environment:** use when the emotional beat, expression, pause, gag, symbolic emphasis, or isolated action benefits from removing location detail. White/colored negative space, screentone, speedlines, radial lines, impact shapes, or other manga graphic devices may replace the environment when motivated. BG-0 must not make the reader lose essential spatial or action information.
+
+### I.2 Selection rules
+1. Start each new scene/location with enough environmental information to orient the reader; this is usually BG-3, but may be a deliberately withheld reveal when the script requires it.
+2. Once the location is established, do not redraw a complete detailed environment in every subsequent panel. Reuse stable landmarks and simplify to BG-2 or BG-1 as framing tightens.
+3. Prefer BG-1 or BG-0 for emotional close-ups and character-reaction panels unless a specific environmental detail carries story meaning.
+4. Use BG-3 when the reader must understand geography, distance, entrances/exits, character positions, obstacles, or environmental cause-and-effect.
+5. In action, simplify or remove the literal background only when movement direction, contact, distance, and screen geography remain unambiguous. Use motion graphics to clarify movement, not as generic decoration.
+6. For consecutive panels in the same scene, maintain the established environment's geometry, light direction, time, weather, and anchor objects even when most of the background is omitted.
+7. Do not alternate between unrelated detailed background designs for the same location. Reuse the approved master environment reference or mark the missing reference as text-lock only.
+8. Do not add decorative gradients, particles, speedlines, flowers, symbols, or abstract effects without a clear emotional, pacing, or action purpose.
+
+### I.3 Character-first rendering
+- Character identity, face, hair silhouette, eye color, body proportions, outfit, pose, expression, hands, and screen position take priority over background ornament.
+- Keep character line weight and contrast visually dominant. Background lines, texture, contrast, and saturation may be reduced or softened when needed to preserve separation.
+- Preserve enough negative space around the silhouette and lettering-safe zones. Never let background detail obscure facial acting, hands, important props, or dialogue reading order.
+- A simple or absent background is an intentional finished choice when the panel's purpose does not require more; it is not an incomplete panel.
+
+### I.4 Required additions to each visual lock
+Add these fields within the existing environment/composition specification (do not replace the 16-field structure):
+- **Background level:** BG-0 / BG-1 / BG-2 / BG-3.
+- **Reason:** the specific narrative, emotional, pacing, or spatial reason for this level.
+- **Environment continuity anchor:** exact reusable landmark(s), master environment reference ID/path, or **NONE — LOCATION NOT VISUALLY ESTABLISHED**.
+- **Simplification instruction:** what remains visible, what is omitted/softened, and what must remain geometrically consistent.
+- **Character/background separation:** relative line weight, contrast, blur/tone, and negative-space treatment as needed.
+
+Every visual lock must make an affirmative choice. “Detailed background” is not the default. Do not use BG-3 for every panel, and do not use BG-0 for every close-up automatically; choose according to the beat and information requirement.
+
+### I.5 Scene-level background continuity sheet
+For each scene, define one reusable environment master before producing its panels:
+- Stable room/street geometry and orientation.
+- Door/window/entrance/exit and major furniture or architectural anchors.
+- Character blocking map and master camera axis.
+- Time, weather, ambient palette, and key-light direction.
+- Which details are fixed, movable, or allowed outside the crop.
+Panel prompts may show only a portion of this master environment, but must not contradict it. If no approved environment image exists, use a text-only spatial lock and do not invent a reference filename.
+
+### I.6 Production acceptance
+A background passes QC when:
+- Its detail level is justified by the panel's purpose.
+- The established location remains spatially consistent with adjacent panels.
+- Character identity and acting remain the primary focal point when intended.
+- Any omitted background does not remove necessary story or action information.
+- No unapproved environmental design, prop, sign, or decorative effect has been introduced.
