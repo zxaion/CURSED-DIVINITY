@@ -1548,3 +1548,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Confirmed the active file records 50/50 source panels and synchronized detailed execution entries / 16-field locks; dialogue/SFX checks are recorded in its stage validation.
 - [x] Kept Chapter 008 at DRAFT pending publisher review. Artwork, lettering, final visual QC, binary archival, and chapter approval are not inferred from script revision completion.
 - [ ] Begin the character/outfit/location/prop-to-chapter dependency map.
+
+
+## 2026-12-29 — Initial visual asset dependency map
+- [x] Created `11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP.md` covering all 73 main-series identities (62 Batch 01–07, ten Batch 09, Veil), 17 supplementary Batch 08 sheets, and seven film-only adaptation sheets.
+- [x] Mapped official image paths, registered debut windows, core outfit authorities, seven conditional Akira outfit variants, Amaya's text-only outfit authority, and inventory paths for environment, Origin weapon, and transformation assets.
+- [x] Verified all 125 unique PNG paths referenced by the map exist in the current repository tree; no missing paths remain.
+- [x] Recorded that the current Visual Reference Index approves uploaded character sheets, including Veil; corrected the earlier Veil authority interpretation in the Asset Integrity Register.
+- [ ] Extract exact visible-character and prop dependencies from every panel lock in Chapters 001–084; visually identify environment/weapon/transformation assets and map them to canon and panels.
+- [ ] Reconcile the stale Batch 09 integration summary with current active scripts (Shirome in 065, Daichi Moriyama in 067, Natsuki in 074) before future architecture updates.
