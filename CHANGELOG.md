@@ -1851,3 +1851,9 @@
 - Mapping distinguishes visible-character dependencies from speaker/mention candidates, retains text-derived environment cues, and does not imply binary visual certification or artwork approval.
 - Remaining gates are explicitly tracked: Chapter 008 source-revision recheck; Chapter 081 Kengo/Kanda identity discrepancy; full visual asset decode; outfit-specific verification; weapon/prop mapping; and approved environment references.
 - Phase 3 is complete as a panel dependency index; downstream asset verification and production approval remain separate.
+
+## 2026-12-29 — Phase 4 Chapter 030–031 visual execution lock rebuild
+- Added `11_VISUAL_BIBLE/CH030_VISUAL_EXECUTION_LOCKS.md` and `CH031_VISUAL_EXECUTION_LOCKS.md`, each containing 50 sequential panel locks with the 16 mandatory execution fields.
+- Updated Chapter 030 and 031 governing visual-direction sections: Japanese manga visual language; vertical Webtoon scroll paneling; removed Korean manhwa as a style anchor.
+- Added exact approved Akira and Soren identity-sheet paths and retained written outfit specifications as controlling outfit authorities. Unnamed staff and unavailable environment sheets remain explicitly text-lock only.
+- No narrative panel count, dialogue, SFX, chapter-end state, or Chapter 032 handoff was intentionally changed. Artwork generation and approval remain pending.
