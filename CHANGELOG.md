@@ -1762,3 +1762,11 @@
 - Linked the protocol from the Project Charter, README, and Master Index.
 - Recorded the initial execution queue in `13_AI_CONTEXT/NEXT_TASKS.md` and handoff in `CURRENT_STATE.md`.
 - No story canon, chapter script, artwork approval, or release status was changed by this operating-system setup.
+
+
+## 2026-12-28 — Repository-wide asset integrity audit
+- Added `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md` with a complete 128-image path, byte-count, and Git blob SHA manifest.
+- Confirmed 125 image entries are metadata-present and three root-level 2-byte PNG entries are invalid stubs sharing one blob SHA; documented the 1-byte `Enviorment/.md` placeholder separately.
+- Reconciled 62 Batch 01–07 main-series sheets, ten Batch 09 main-series sheets, 17 supplementary Batch 08 sheets, one unassigned Veil-labelled sheet, seven film-only sheets, outfit variants, environment references, origin weapons, and transformation assets.
+- Updated `11_VISUAL_BIBLE/REFERENCE_INDEX.md`, `MASTER_INDEX.md`, `13_AI_CONTEXT/NEXT_TASKS.md`, and `13_AI_CONTEXT/CURRENT_STATE.md`.
+- No binary assets were moved, renamed, overwritten, deleted, or newly approved. Full decode and visual review remain pending.
