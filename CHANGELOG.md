@@ -1807,3 +1807,12 @@
 - Verified all 125 unique PNG paths referenced by the dependency map exist in the repository tree.
 - Linked the dependency map from `11_VISUAL_BIBLE/REFERENCE_INDEX.md` and `MASTER_INDEX.md`; recorded progress in `13_AI_CONTEXT/NEXT_TASKS.md` and `CURRENT_STATE.md`.
 - No binary assets were moved, renamed, overwritten, deleted, or newly approved by this mapping pass.
+
+## 2026-12-29 — Panel-level dependency map verification and deduplication
+- Re-verified the six active panel-level dependency maps for Chapters 001–084: 84 chapter sections and 4,274 panel rows in total.
+- Recounted chapter rows per range; all mapped panel IDs are sequential, with no missing or duplicate IDs in the six generated tables. Variable chapter lengths are preserved, including the current 53-panel Chapter 004 and other non-50-panel chapters.
+- Rechecked the current Chapter 001–008 panel-lock structure: 407 narrative panels, 407 matching visual locks, and complete Field 6 / Field 9 coverage. The 001–008 range is already included in the authoritative 001–014 map.
+- Removed a redundant draft map for Chapters 001–008 rather than maintaining two competing indexes for the same panels. The six existing range maps remain the canonical panel-level indexes.
+- Confirmed the map/catalog boundary: text-derived character and environment dependencies do not certify image suitability, full binary decoding, artwork generation, artwork QC, or publisher chapter approval.
+- Remaining visual verification is tracked in `11_VISUAL_BIBLE/ASSET_CATALOG_AND_VERIFICATION_QUEUE.md`. The two legacy `Enviorment/` PNGs and the eight transformation images remain unverified for panel assignment; no inference is made from filenames.
+- No chapter script, artwork, character sheet, or asset binary was modified by this verification and deduplication pass.
