@@ -262,7 +262,7 @@ Weapon-related asset identification and panel mapping are not included in this a
 - [Panel-level map — Chapters 071–084](ASSET_DEPENDENCY_MAP_071-084.md)
 - [Asset Catalog & Visual Verification Queue](ASSET_CATALOG_AND_VERIFICATION_QUEUE.md)
 
-The six maps contain **4,274 panel rows across 84 active chapter scripts**. Character assignments are exact-name/explicit-alias text matches to existing paths; location and environment cues are extracted from the source panels. No hidden Veil appearance is inferred. The maps intentionally do not assign transformation or environment images whose binary contents have not been visually verified. Weapon-related asset mapping is outside this assistance.
+The six maps contain **4,274 panel rows across 84 active chapter scripts**. Source-panel and matching visual-lock blocks are grouped by panel ID. Character matches are labelled either **VISUAL** or **SPEAKER/MENTION — VISIBILITY CHECK**; speaker-only or incidental mentions are not treated as confirmed image attachments. Location and environment cues are extracted from source panels. No hidden Veil appearance is inferred. The maps intentionally do not assign transformation or environment images whose binary contents have not been visually verified. Weapon-related asset mapping is outside this assistance.
 
 ## 10. Remaining verification work
 
