@@ -16,7 +16,7 @@
 | Amaya outfit PNGs | 0 | `04_CHARACTERS/amaya_daily_outfit.md` is the written authority |
 | Pendant-like images in `Enviorment/` | 2 | Both are misfiled pendant-like images; neither matches the supplied oval candidate or qualifies as an environment sheet |
 | Weapon-related imagery | Not catalogued in this mapping | Excluded from this assistance |
-| Transformation images | 8 | Identity candidates catalogued; Solaris/Solarius naming mismatch, Resonara/Genesis roster conflict, and separate NULL GENESIS anomaly; no panel assignment authorized |
+| Transformation images | 8 | Identity candidates catalogued; Solaris/Solarius filename mismatch remains; Resonara is confirmed in Akira's seven-form roster; NULL GENESIS is a separate final-conflict transformation/manifestation |
 | Film-only character sheets | 7 | Separate adaptation production; never use for main-series character mapping |
 | Invalid root-level PNG stubs | 3 | Excluded from all dependencies |
 
@@ -62,7 +62,7 @@ Each panel row captures the exact chapter source, panel ID, named-character refe
 | `Seven transform/Chronos.png` | 2859464 | `9d5c2bb1ab036e3ddaff498b685f2d6a21434628` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
 | `Seven transform/Noxaris.png` | 2466598 | `5002ed30f0359bdc279f18f9f1cdab60eabf9711` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
 | `Seven transform/Null genesis.png` | 2909354 | `e5efaeaafe4199bf28ab5f48740009d2252e2f76` | SEPARATE ANOMALY — not an Origin transformation; revised NULL AWAKENING visual remains a proposal |
-| `Seven transform/Resonara.png` | 2894750 | `9a09bd60de6656800cae294b080c6590003d31cb` | CANON CONFLICT — Akira dossier lists Resonara; cosmology/Eidolon rules list Genesis as seventh Origin |
+| `Seven transform/Resonara.png` | 2894750 | `9a09bd60de6656800cae294b080c6590003d31cb` | ROSTER CONFIRMED — Resonara is Akira's seventh named transformation; not a Divine Origin; binary visual/approval/panel use still pending |
 | `Seven transform/Solaris.png` | 3050630 | `37734c8c89948a31f72ae2bc7fda0ea499edda41` | NAME CONFLICT — canonical spelling is Solarius; do not rename or attach until reconciled |
 | `Seven transform/Terranus.png` | 2901476 | `1d27b102f3801b16bace2cfd8f17345e946eddc5` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
 | `Seven transform/Tsukuyomi.png` | 2541701 | `7f63d3ede72522956c6e0cee3c0e57bd839b6666` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
@@ -122,13 +122,13 @@ No PNG bytes were changed. No image was moved, renamed, recompressed, deleted, o
 ## Phase 2 — visual asset classification and canon reconciliation (2026-12-29)
 
 ### Transformation reference classification
-The canonical Seven Divine Origins in 02_MYTHOLOGY/cosmology.md are Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Filenames are not approval evidence and do not authorize panel attachment.
+The canonical Seven Divine Origins are Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Akira's separate seven-form roster is Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara. Filenames are not approval evidence and do not authorize panel attachment.
 
 - Aetherion, Chronos, Noxaris, Terranus, and Tsukuyomi are candidate labels only; binary-to-form identity, final costume approval, bearer-state, activation, and chapter use are not certified.
 - Solaris.png has a spelling mismatch against canonical Solarius. Preserve the source filename until identity and naming authority are reconciled.
-- Resonara.png exposes a blocking canon conflict: 04_CHARACTERS/akira_kurogane.md and the transformation prompt list Resonara as a transformation, while 02_MYTHOLOGY/cosmology.md and 05_POWER_SYSTEM/eidolon_system.md identify Genesis as the seventh Origin. Do not silently replace either term.
-- Null genesis.png is a separate NULL GENESIS anomaly reference, not an eighth Origin and not one of the Seven Origin transformations. The revised NULL AWAKENING / NULL REGALIA visual remains a proposal pending owner approval.
-- No transformation image is mapped to a panel in Chapters 001–084 by this audit.
+- Resonara.png belongs to Akira's confirmed seven-form transformation roster. Genesis remains the seventh Divine Origin but is not one of Akira's seven named forms. The earlier conflict was a category conflation and is resolved by the creator's 2026-12-29 clarification.
+- Null genesis.png is a separate final-conflict transformation/manifestation reference arising from Akira's anomalous soul-expression. It is outside the seven-form roster and is not an eighth Origin. The revised NULL AWAKENING / NULL REGALIA visual remains a proposal pending owner approval.
+- No transformation image is mapped to a panel in Chapters 001–084 by this audit. NULL GENESIS is a distinct final-conflict transformation/manifestation, not an additional member of the seven-form roster.
 
 ### Pendant and environment classification
 Both PNGs under Enviorment/ are pendant-like circular silver designs, not location/environment sheets. They do not match the supplied Liontin sheet.png reference, which depicts a worn oval pendant with a dark cord. Neither repository PNG is verified as the Moonveil Pendant model. The supplied sheet remains a visual candidate only; Chapter 001 P50's deliberate partial/obscured design lock remains controlling.
