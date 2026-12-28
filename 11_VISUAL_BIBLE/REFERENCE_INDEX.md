@@ -1,6 +1,6 @@
 # VISUAL REFERENCE INDEX
 
-**Last checked:** 2026-12-28  
+**Last checked:** 2026-12-28 — asset metadata audit completed  
 **Purpose:** Find the authoritative identity, outfit, environment, and prop references before writing panel locks or generating artwork.
 
 ## Reference priority
@@ -21,6 +21,20 @@ Never invent a filename or treat an unreviewed concept image as an approved refe
 | Panel execution | `11_VISUAL_BIBLE/panel_visual_execution_standard.md` | Mandatory 16-field panel specification. |
 | Primary validation | `11_VISUAL_BIBLE/primary_visual_validation.md` | Approved primary identity/environment validation rules. |
 
+## Character-sheet coverage — reconciled 2026-12-28
+
+The current repository contains the following distinct character-sheet groups:
+
+- `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01–BATCH_07/`: 62 numbered main-series character sheets.
+- `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/`: 17 supplementary faction/historical character sheets; these do not expand the numbered main-series roster.
+- `New character/`: 10 uploaded Batch 09 main-series character sheets, roster numbers 64–73. The folder's `README.md` maps all ten files to the active names and roles. Treat these as main-series visual references, not as film/adaptation cast.
+- `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png`: one validly stored PNG by metadata/header spot-check, but its identity and approval mapping remain UNASSIGNED. Do not treat its filename alone as confirmation of Veil's approved model sheet.
+- `12_ADAPTATIONS/Adaptation sheet char/`: seven film-only character sheets; keep separate from the 700-chapter main-series roster.
+
+The written main-cast index defines 73 main-series identities: 62 Batch 01–07, ten integrated Batch 09 identities, and Veil. Batch 08's 17 supplementary identities are not counted again in the main-series total.
+
+See [Asset Integrity Register](ASSET_INTEGRITY_REGISTER.md) for the complete 128-image metadata manifest, integrity findings, and review limits.
+
 ## Character source documents
 - Akira Kurogane: `04_CHARACTERS/akira_kurogane.md`
 - Akira daily outfit: `04_CHARACTERS/akira_daily_outfit.md`
@@ -37,7 +51,9 @@ The repository also contains root-level folders such as `Character sheet/`, `New
 - record whether it is approved, exploratory, or superseded;
 - do not silently move or rename it.
 
-**Integrity warning from the 2026-12-28 repository inspection:** three root-level image entries — `Akira date outftt.png`, `Amaya outfit.png`, and `Amaya.png` — were reported by GitHub with a size of only 2 bytes and the same blob SHA. They are not safe to treat as usable visual references until repaired and re-verified. This warning applies only to those exact root-level entries, not to the written outfit specifications.
+**Integrity warning confirmed by the 2026-12-28 audit:** three root-level image entries — `Akira date outftt.png`, `Amaya outfit.png`, and `Amaya.png` — are each 2 bytes and share the same Git blob SHA. Their stored payload is not a PNG image. Do not use them as visual references. The organized Akira identity sheet, seven Akira outfit variants, and Amaya identity sheet are separate validly stored files; no exact approved replacement was found for the old Akira date outfit or Amaya outfit image. The written outfit specifications remain text authorities, not image sheets.
+
+Full metadata and limitations: [Asset Integrity Register](ASSET_INTEGRITY_REGISTER.md).
 
 ## Panel reference package
 For every panel, list only the characters and props actually visible. Attach the exact approved identity sheet and outfit reference for each visible recurring character, plus environment and prop references where available. If a needed reference is missing or its approval state is unclear, state that explicitly in the panel lock and do not fabricate a path.
