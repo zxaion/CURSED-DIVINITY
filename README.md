@@ -11,6 +11,10 @@ A long-form original fantasy action-adventure WEBTOON set on modern Earth with a
 4. [AI Project Context](13_AI_CONTEXT/PROJECT_CONTEXT.md)
 5. [Current State](13_AI_CONTEXT/CURRENT_STATE.md)
 6. [Open Mysteries](13_AI_CONTEXT/OPEN_MYSTERIES.md)
+7. [Project Charter](00_PROJECT_CONTROL/PROJECT_CHARTER.md)
+8. [Production Status Rules](00_PROJECT_CONTROL/PRODUCTION_STATUS.md)
+9. [Chapter Status Index](13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md)
+10. [Visual Reference Index](11_VISUAL_BIBLE/REFERENCE_INDEX.md)
 
 ## Canon status
 Selected creative direction and core premise are recorded. Detailed lore, supporting character profiles, mechanics, and ending elements may still be proposals. See CANON_RULES.md and status labels in each document.
