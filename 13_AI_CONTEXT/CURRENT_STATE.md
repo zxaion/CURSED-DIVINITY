@@ -1877,3 +1877,11 @@ Last updated: 2026-12-28
 - Veil's identity and all further personal details remain creator-reserved and concealed until the creator authorizes disclosure. Do not infer that the character is unapproved or absent from canon.
 - Separate canon status from asset status: `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png` is a validly stored PNG by header spot-check, but whether this image is the approved Veil model sheet remains unverified. Do not use its filename as proof of visual authority or reveal content.
 - Updated `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md` and `11_VISUAL_BIBLE/REFERENCE_INDEX.md` to reflect this distinction. No story appearance, identity detail, or visual design has been changed.
+
+
+## Publisher confirmation — character-sheet approval authority — 2026-12-28
+- Publisher explicitly confirmed: **all character sheets uploaded to the SEVEN-SAGA repository are official designs already approved by the publisher**.
+- This applies to uploaded character sheets across main-series batches, supplementary character-design batches, the approved Veil sheet, and adaptation character-sheet folders. Do not request design approval again for these sheets; use the relevant uploaded sheet as the visual authority.
+- Veil's character sheet is publisher-approved. This does not authorize revealing Veil's identity or creator-reserved personal details in the narrative; the secrecy policy remains in force.
+- Design approval is separate from technical file integrity. The three 2-byte root PNG stubs remain invalid and unusable; their state does not invalidate separate approved character sheets. Full binary decoding of the remaining assets is still a technical verification task, not a design-approval task.
+- Updated `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md` and `11_VISUAL_BIBLE/REFERENCE_INDEX.md` accordingly.
