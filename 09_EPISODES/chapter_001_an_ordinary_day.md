@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 001  
-**Script status:** DETAILED PRODUCTION DRAFT — pending owner visual QC and publisher approval  
+**Script status:** COMPLETE — creator chapter-level completion approval recorded 2026-12-27. Visuals are recorded as generated and owner-QC-approved in chat; binary artwork archival and final lettering/layout remain pending.  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical-scroll WEBTOON · mobile-first  
 **Language:** English master; Indonesian localization is a separate pass  
