@@ -1,6 +1,6 @@
 # CHAPTER STATUS INDEX — MAIN SERIES
 
-**Last checked:** 2026-12-28  
+**Last checked:** 2026-12-28 — production evidence reconciliation  
 **Scope:** Main-series numbered chapters 001–700.  
 **Important:** This is a repository-presence and evidence index, not an approval register.
 
@@ -23,11 +23,23 @@
 | 421–560 | Saga VI — The Eternal Moon | No active script file found in `09_EPISODES/` at index date | Roadmap/architecture is separate from episode scripts. |
 | 561–700 | Saga VII — The Last Creation | No active script file found in `09_EPISODES/` at index date | Roadmap/architecture is separate from episode scripts. |
 
-## High-confidence approval evidence
-- **Chapter 001:** `09_EPISODES/PRODUCTION_APPROVALS.md` records creator chapter-level completion approval dated 2026-12-27. The same record explicitly says binary artwork archival was not yet verified. Treat these as separate facts.
-- **Chapter 008:** active editorial revision is in progress. Stage 1 (Panels 01–08) is recorded in the chapter file; later stages remain pending. Keep status DRAFT until the complete revision and subsequent publisher review.
-- **Other chapters:** do not infer publisher approval from audit PASS, visual locks, or file presence. Inspect the relevant approval records.
+## Reconciled production status — 2026-12-28
 
+### Script and chapter approval evidence
+- **Chapter 001:** Creator chapter-level completion approval is recorded in 09_EPISODES/PRODUCTION_APPROVALS.md dated 2026-12-27. The chapter file records 50/50 generated visuals and owner-QC approval in chat. Repository binary artwork archival is not verified, and final lettering/layout remains pending. The chapter header has been corrected to reflect the chapter-level approval without implying release readiness.
+- **Chapter 002:** The current 54-panel script is publisher-approved (2026-12-26), but this is script approval only. Artwork, lettering, visual QC, current-version asset mapping/archive and chapter-level release approval remain separate/pending.
+- **Chapter 003:** DRAFT; owner-directed revision dated 2026-12-26 is recorded, with re-audit/publisher review/artwork QC pending.
+- **Chapter 008:** DRAFT and actively under staged revision. Stage 1 (Panels 01–08) is recorded complete; Panels 09–50 remain in later revision stages. Do not treat the chapter as fully revised or approved.
+- **Other Chapters 004–007 and 009–084:** No chapter-level completion approval is recorded for these chapters in PRODUCTION_APPROVALS.md. Several chapter files and prior audits contain script or editorial statuses, but an audit PASS or a DRAFT/production-script label is not a publisher approval. Per-chapter content status outside the specifically checked files must be read from the active chapter source before making a more granular claim.
+
+### Artwork evidence
+- ARTWORK_PANEL_TRACKER.md contains historical panel rows only for Chapter 001 (Panels 01–06 and 15); it contains no panel rows for Chapters 002–084.
+- The Chapter 001 tracker rows include Pending values from an earlier snapshot. Those values are superseded as a chapter-level snapshot by the later Chapter 001 closeout recording 50/50 generated and owner-QC-approved visuals in chat. The rows are retained as historical notes; exact version-to-panel lineage is not fully itemized.
+- A prior production queue records a 50-panel visual pass for Chapter 002 before its script was revised and publisher-approved at 54 panels on 2026-12-26. No complete artwork mapping/approval is recorded for the current 54-panel version. Do not carry the old 50-panel approval forward automatically.
+- For Chapters 003–084, tracker absence means **NO TRACKER EVIDENCE**, not proof that no artwork exists outside GitHub or the ChatGPT conversation.
+
+### Scope and evidence limitation
+The current recursive repository tree was checked and confirms 84 active chapter files, Chapters 001–084. Content-level checks were made against the full source for Chapters 001, 002, 008, 029, 030, 040, 060, 061, 070 and 084, and header-level checks for Chapters 003–013. This was a status reconciliation, not a line-by-line editorial re-read of all 84 scripts. For chapter-specific claims beyond the evidence above, consult the active chapter file and latest applicable approval/artwork record.
 ## Per-chapter source of truth
 For each chapter, verify in this order:
 1. `09_EPISODES/chapter_NNN_*.md` — current script, panel count, visual locks, prompts, QC, and explicit status.
