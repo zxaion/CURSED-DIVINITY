@@ -70,7 +70,7 @@ Premium full-color Japanese manga illustration with vertical Webtoon scroll pane
 - **Visual:** Akira remains seated at the review table, eyes on the restricted record still visible on the wall display. His closed bag rests beside his chair; Soren stands near the booth entrance.
 - **Dialogue / narration:** Akira: “A name isn't a trail.”
 - **SFX:** Quiet ventilation.
-- **Image prompt:** Akira in secure registry review booth, restrained frustration, latest approved black hoodie outfit, closed bag beside chair, exact character design, painterly anime manhwa, clean lineart, no text or watermark.
+- **Image prompt:** Akira in secure registry review booth, restrained frustration, latest approved black hoodie outfit, closed bag beside chair, exact character design, painterly full-color Japanese manga illustration, clean lineart, no text or watermark.
 - **Visual execution:** Match Chapter 029 booth geography and screen direction. Preserve injury-aware posture and keep the pendant concealed.
 
 ### PANEL 02
@@ -454,7 +454,7 @@ Premium full-color Japanese manga illustration with vertical Webtoon scroll pane
 - **Visual:** Akira walks into the established public concourse with Soren beside him. They are small against the functioning underground district, but the composition keeps Akira's direction clear.
 - **Dialogue / narration:** —
 - **SFX:** Footsteps blending into public ambience.
-- **Image prompt:** Akira and Soren entering same underground concourse, premium anime manhwa wide vertical composition, consistent environment and outfits.
+- **Image prompt:** Akira and Soren entering same underground concourse, premium full-color Japanese manga illustration wide vertical composition, consistent environment and outfits.
 - **Visual execution:** Close Block I on forward movement and an investigative choice, not a new mission or power reveal.
 
 ### PANEL 50
