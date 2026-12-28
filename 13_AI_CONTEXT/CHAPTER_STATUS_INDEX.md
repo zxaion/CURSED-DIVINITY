@@ -29,7 +29,7 @@
 - **Chapter 001:** Creator chapter-level completion approval is recorded in 09_EPISODES/PRODUCTION_APPROVALS.md dated 2026-12-27. The chapter file records 50/50 generated visuals and owner-QC approval in chat. Repository binary artwork archival is not verified, and final lettering/layout remains pending. The chapter header has been corrected to reflect the chapter-level approval without implying release readiness.
 - **Chapter 002:** The current 54-panel script is publisher-approved (2026-12-26), but this is script approval only. Artwork, lettering, visual QC, current-version asset mapping/archive and chapter-level release approval remain separate/pending.
 - **Chapter 003:** DRAFT; owner-directed revision dated 2026-12-26 is recorded, with re-audit/publisher review/artwork QC pending.
-- **Chapter 008:** DRAFT and actively under staged revision. Stage 1 (Panels 01–08) is recorded complete; Panels 09–50 remain in later revision stages. Do not treat the chapter as fully revised or approved.
+- **Chapter 008:** Four-stage owner-directed script revision is complete for Panels 01–50; 50 sequential source panels, 50 detailed execution notes and 50 matching 16-field locks are verified, with exactly 16 fields per lock and no dialogue/SFX mismatches against the active source. Script remains **DRAFT pending publisher review**. Artwork generation, lettering, artwork QC, binary archive and chapter approval/release remain separate and pending.
 - **Other Chapters 004–007 and 009–084:** No chapter-level completion approval is recorded for these chapters in PRODUCTION_APPROVALS.md. Several chapter files and prior audits contain script or editorial statuses, but an audit PASS or a DRAFT/production-script label is not a publisher approval. Per-chapter content status outside the specifically checked files must be read from the active chapter source before making a more granular claim.
 
 ### Artwork evidence
@@ -53,3 +53,11 @@ For each chapter, verify in this order:
 - Record the checked date and distinguish VERIFIED from PUBLISHER-REPORTED.
 - Do not mark a whole chapter approved based on a partial panel approval.
 - Do not treat roadmap entries as completed episode scripts.
+
+
+### Chapter 008 revision closeout — 2026-12-28
+- **Script revision:** COMPLETE — Stages 1–4 cover P01–P08, P09–P22, P23–P42 and P43–P50.
+- **Structural verification:** 50/50 sequential narrative panels; 50/50 detailed execution entries; 50/50 matching visual locks; every lock has exactly 16 numbered fields.
+- **Dialogue/SFX check:** Field 12 was compared against the source dialogue and SFX for all 50 panels; zero mismatches found.
+- **Continuity fixes:** apartment kitchen/hallway geography, notebook custody, single-pane P14 reflection, school/street route, fixed alley/dead-end geometry, disappearance-by-absence, unknown off-panel voice source, visible-character-only descriptions, apartment conversation and anonymous P49/P50 ending.
+- **Status boundary:** Chapter 008 remains DRAFT pending publisher review. No artwork generation, lettering, final artwork QC, repository image archival or publisher chapter approval is claimed by this script revision.
