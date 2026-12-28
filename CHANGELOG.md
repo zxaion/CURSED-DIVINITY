@@ -1828,3 +1828,12 @@
 - Corrected Reina Ashford's active introduction to Chapter 076 and retained the Kengo Nishimura / Shunpei Kanda discrepancy as OPEN.
 - Synchronized Master Index, Visual Reference Index, Current State, Next Tasks, Continuity Log and continuation guidance.
 - No image binaries were changed, moved, renamed, generated, approved or deleted. No chapter status was changed.
+
+## 2026-12-29 — Phase 2 visual asset classification and canon reconciliation
+- Reclassified both Enviorment/ PNGs as pendant-like images, not environment/location sheets. Neither matches the publisher-supplied oval Moonveil Pendant candidate; neither is approved as the canonical pendant.
+- Confirmed that no dedicated approved location/environment sheet is verified in the current asset inventory. Existing location dependencies remain text-locked.
+- Cross-referenced the eight transformation filenames against cosmology, Eidolon rules, Akira's dossier, and the transformation prompt specification.
+- Recorded the Solaris / Solarius filename mismatch and the blocking Resonara / Genesis roster conflict. No disputed name or design was silently changed.
+- Kept Null genesis.png separate from the Seven Origin transformations; the revised NULL AWAKENING visual remains a proposal pending owner approval.
+- Updated the asset catalog, integrity register, master dependency map, reference index, Current State, and Next Tasks with the same status gates.
+- Full visual/technical certification of all eight transformation binaries remains pending because the image-preview transport did not expose all files reliably. No image was moved, renamed, overwritten, recompressed, deleted, or promoted to APPROVED.
