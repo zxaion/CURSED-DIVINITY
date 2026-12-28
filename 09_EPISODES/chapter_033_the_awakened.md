@@ -65,7 +65,7 @@ A trainee's technique briefly becomes unstable. The instructor stops it using es
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime character design and painterly full-color environments. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
+Japanese manga visual language for character drawing, expression, linework and visual storytelling; vertical Webtoon paneling for layout and scroll rhythm only. Full-color manga illustration with painterly anime-film environments. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
 
 The training floor should read as a real working facility, not a tournament arena: matte padded lanes, low impact frames, small practice targets, equipment racks, floor markings, a visible safety-control station and an observation boundary. Keep the four principal candidates visually distinguishable through restrained silhouette, hairstyle and practical training clothes, but avoid detailed designs that imply finalized character sheets.
 
@@ -86,7 +86,7 @@ Keep Akira's posture guarded because of his persistent discomfort. His bag remai
 - **Visual:** The same candidate floor is now seen from inside the threshold. Marked lanes, padded surfaces, equipment racks and a safety-control station establish the room's practical layout.
 - **Dialogue / narration:** Training ambience only.
 - **SFX:** Distant padded impacts.
-- **Image prompt:** Vertical establishing view of a practical supervised candidate training floor, marked lanes, padded surfaces, equipment racks and visible safety-control station, premium anime manhwa.
+- **Image prompt:** Vertical establishing view of a practical supervised candidate training floor, marked lanes, padded surfaces, equipment racks and visible safety-control station, Japanese manga visual language, full-color manga illustration.
 - **Visual execution:** Preserve the exact geography established in Chapter 032. Do not return to the evaluation reader.
 
 ### PANEL 02
@@ -102,7 +102,7 @@ Keep Akira's posture guarded because of his persistent discomfort. His bag remai
 - **Visual:** Akira studies the marked lanes and equipment rather than the candidates' faces.
 - **Dialogue / narration:** Akira: “You call this a candidate floor?”
 - **SFX:** Distant padded thumps.
-- **Image prompt:** Akira observing a working training floor with a skeptical, analytical expression, black layered hair and deep-black eyes, cinematic anime manhwa.
+- **Image prompt:** Akira observing a working training floor with a skeptical, analytical expression, black layered hair and deep-black eyes, cinematic Japanese manga visual language.
 - **Visual execution:** Keep his response grounded in ordinary observation. No supernatural perception.
 
 ### PANEL 04
@@ -110,7 +110,7 @@ Keep Akira's posture guarded because of his persistent discomfort. His bag remai
 - **Visual:** The training floor opens up: marked lanes, padded surfaces, equipment racks and a safety-control station.
 - **Dialogue / narration:** Soren: “Basic instruction and supervised practice. Nothing more.”
 - **SFX:** Controlled training ambience.
-- **Image prompt:** Functional underground training floor, padded lanes, small targets, racks, safety station, several trainees practicing, premium anime manhwa.
+- **Image prompt:** Functional underground training floor, padded lanes, small targets, racks, safety station, several trainees practicing, Japanese manga visual language, full-color manga illustration.
 - **Visual execution:** Avoid tournament staging, banners or faction spectacle.
 
 ### PANEL 05
@@ -478,7 +478,7 @@ Keep Akira's posture guarded because of his persistent discomfort. His bag remai
 - **Visual:** Soren stands beside him. Akira remains outside the marked lanes, holding the plain evaluation band. Candidate D's voice comes from behind.
 - **Dialogue / narration:** Candidate D (off): “If you're so sure you belong here, show us what you can do.”
 - **SFX:** Training ambience fades under the challenge.
-- **Image prompt:** Akira in exact canonical black zip hoodie outfit holding plain evaluation band, standing behind observation boundary with Soren, training floor receding behind, restrained serious expression, premium anime manhwa.
+- **Image prompt:** Akira in exact canonical black zip hoodie outfit holding plain evaluation band, standing behind observation boundary with Soren, training floor receding behind, restrained serious expression, Japanese manga visual language, full-color manga illustration.
 - **Visual execution:** End on Akira's real limitation. He has no reliable ability to demonstrate. Do not show a power, aura, hidden activation or answer in this chapter.
 
 ## 5. Chapter-end state
