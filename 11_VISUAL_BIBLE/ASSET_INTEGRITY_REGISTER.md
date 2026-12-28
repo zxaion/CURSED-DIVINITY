@@ -1,6 +1,6 @@
 # ASSET INTEGRITY REGISTER
 
-**Audit date:** 2026-12-28  
+**Audit date:** 2026-12-29 — panel-level dependency mapping and supplied-reference comparison update  
 **Repository:** `zxaion/SEVEN-SAGA`  
 **Branch:** `main`  
 **Method:** Git tree metadata audit (`git/trees/main?recursive=1`), GitHub Contents metadata, limited base64 header spot-checks, and publisher confirmation of design approval dated 2026-12-28.  
@@ -29,7 +29,7 @@
 | `11_VISUAL_BIBLE/` | 86 | Publisher-approved design; full binary decode pending | 79 character sheets + 7 Akira outfit variants. |
 | `New character/` | 10 | Metadata-present | Batch 09 main-series character sheets. |
 | `Character sheet/` | 1 | Publisher-approved design; PNG header spot-checked | Rooftop Watcher 1 — Veil; approved visual reference, identity secrecy remains locked. |
-| `Enviorment/` | 2 | Metadata-present | Environment references; folder also contains a 1-byte `.md` stub. |
+| `Enviorment/` | 2 | Metadata-present; semantic category unresolved | One pendant candidate, one unclassified image; no verified location/environment sheet. Folder also contains a 1-byte `.md` stub. |
 | `Seven origin weapon/` | 11 | Metadata-present | Origin weapon/artifact image references. |
 | `Seven transform/` | 8 | Metadata-present | Transformation image references. |
 | `12_ADAPTATIONS/` | 7 | Metadata-present | Film-only cast; separate canon/production stream. |
@@ -50,12 +50,22 @@
 - Akira identity sheet exists at `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; seven named Akira outfit variants exist under `11_VISUAL_BIBLE/OUTFITS/AKIRA/`. The old filename `Akira date outftt.png` does not have an exact date-outfit replacement established by metadata alone.
 - Amaya identity sheet exists at `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`. The dedicated `11_VISUAL_BIBLE/OUTFITS/AMAYA/` folder currently contains only its README; no separate Amaya outfit PNG was found.
 - Therefore, none of the three broken root entries has been replaced. The written outfit specifications remain the text authority; they are not substitutes for missing outfit image sheets.
-- Veil's official canon status is confirmed by `04_CHARACTERS/veil.md` and `04_CHARACTERS/character_index.md`. The Veil-labelled PNG is not promoted to an approved visual reference by filename alone; its actual design must be checked against the male tritagonist dossier without exposing creator-reserved identity details.
+- Veil's official canon status is confirmed by `04_CHARACTERS/veil.md` and `04_CHARACTERS/character_index.md`. The Veil-labelled PNG is recorded as a publisher-approved visual reference by the current `REFERENCE_INDEX.md` and the creator's reserved-character decision. The prior sentence denying promotion was stale and is superseded. Its binary header was spot-checked; do not infer or disclose creator-reserved identity details.
+
+## Panel-level dependency mapping update — 2026-12-29
+
+- Six new range files enumerate all unique narrative panel IDs in active Chapters 001–084: `ASSET_DEPENDENCY_MAP_001-014.md`, `...015-028.md`, `...029-042.md`, `...043-056.md`, `...057-070.md`, and `...071-084.md`.
+- Verified coverage: **4,274 panel rows across 84 chapter scripts**. Each row records exact source path, panel ID, named-character matches to existing reference paths, location cue, and visible/environment cue.
+- This is text-derived mapping. It does not claim every binary image has been fully decoded, every match visually verified, or every location has a dedicated environment sheet.
+- Exact Git blob matches were computed for two publisher-supplied images: supplied Akira image SHA `44c5d44a61218da8352bcc50d1fe04a68d73588a` equals organized `Akira.png`; supplied Amaya image SHA `c111cafd8da785258307c1e145b643bb6114cdb5` equals organized `Amaya.png`.
+- The supplied `Liontin sheet.png` depicts an aged oval pendant with a dark cord and worn surface marks, but its Git blob SHA `f47c1a57bf41327fbf7fe32ade47e7029270c169` does not match either `Enviorment/` repository PNG. It is therefore a conversation-only pendant candidate, not an exact repository-file match. Chapter 001 Panel 50's instruction to keep the pendant undesigned/partly obscured remains controlling.
+- The `Enviorment/` directory is not treated as a verified environment-sheet folder. No dedicated location/environment sheet was identified in this pass.
+- The Kengo Nishimura / Shunpei Kanda discrepancy remains unresolved. The character sheet must not be assigned to Shunpei Kanda until publisher reconciliation.
 
 ## Audit interpretation
 
 **VERIFIED:** Repository tree contains 128 image entries; 125 have non-trivial byte sizes and their uploaded character-sheet designs are publisher-approved per explicit publisher confirmation dated 2026-12-28; the three named root stubs are exactly 2 bytes and share one blob SHA; representative PNG headers are valid for the three spot-checked files.  
-**PENDING:** Full decode/visual inspection of the remaining 122 metadata-present image files; full binary decode/technical integrity checks; confirmation of the Veil-labelled sheet; recovery of exact Akira date outfit and Amaya outfit image assets.  
+**PENDING:** Full decode/visual inspection of the remaining metadata-present image files; full binary decode/technical integrity checks; visual confirmation of both `Enviorment/` PNGs and all 11 weapon/artifact and eight transformation sheets; recovery of exact Akira date outfit and Amaya outfit image assets. Veil's publisher-approved visual-reference status is confirmed by `REFERENCE_INDEX.md`; full binary decode beyond the existing header spot-check remains pending.  
 **NOT DONE:** No asset moves, renames, deletions, replacements, image edits, or approval-state changes.
 
 ## Complete image manifest
