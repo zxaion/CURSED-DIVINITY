@@ -3,13 +3,13 @@
 **Audit date:** 2026-12-28  
 **Repository:** `zxaion/SEVEN-SAGA`  
 **Branch:** `main`  
-**Method:** Git tree metadata audit (`git/trees/main?recursive=1`), GitHub Contents metadata, and limited base64 header spot-checks.  
+**Method:** Git tree metadata audit (`git/trees/main?recursive=1`), GitHub Contents metadata, limited base64 header spot-checks, and publisher confirmation of design approval dated 2026-12-28.  
 **Scope:** All raster/vector image extensions found in the current repository tree. No files were moved, renamed, overwritten, or deleted.
 
 ## Executive result
 
 - **128 image entries** found across the repository.
-- **125 entries** have non-trivial stored sizes and unique or otherwise normal Git blob metadata. These are **metadata-present**, not all fully decoded or visually approved.
+- **125 entries** have non-trivial stored sizes and unique or otherwise normal Git blob metadata. Their character-sheet designs are **PUBLISHER-APPROVED** per publisher confirmation dated 2026-12-28; full binary decoding remains a separate technical check.
 - **3 root-level PNG entries are invalid stubs:** each is 2 bytes, all share the same blob SHA, and their stored base64 payload decodes to CRLF bytes rather than a PNG signature.
 - One additional non-image anomaly exists: `Enviorment/.md` is a 1-byte file. It is not counted among the 128 image entries.
 - PNG header spot-checks: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` has a valid PNG signature and IHDR dimensions 1536×1024; `New character/Akane aoi.png` and `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png` have valid PNG signatures and IHDR dimensions 1672×941. These spot-checks do not establish full-file decode integrity for every other image.
@@ -18,7 +18,7 @@
 
 - `11_VISUAL_BIBLE/CHARACTER_SHEETS/`: 79 images — 62 numbered main-series identities from Batches 01–07 plus 17 supplementary Batch 08 identities.
 - `New character/`: 10 images — integrated main-series Batch 09 identities, roster numbers 64–73. The matching README identifies these as main-series sheets; they are not part of the 79-image archive count above.
-- `Character sheet/`: 1 image labelled as the Rooftop Watcher / Veil. **Veil is an OFFICIAL CANON CHARACTER**: the male tritagonist whose single final-conflict punch weakens Astaroth. His identity and further personal details remain creator-reserved and concealed until the creator authorizes disclosure. The binary has a valid PNG header, but whether this particular image is the approved Veil model sheet remains **UNVERIFIED**. Do not infer visual authority from the filename.
+- `Character sheet/`: 1 publisher-approved character sheet labelled as the Rooftop Watcher / Veil. Veil is an OFFICIAL CANON CHARACTER: the male tritagonist whose single final-conflict punch weakens Astaroth. His approved sheet is authoritative for visual production; his identity and further personal details remain creator-reserved and concealed in the narrative until the creator authorizes disclosure. The binary has a valid PNG header by spot-check.
 - Main-series roster source states 73 identities: 62 Batch 01–07, 10 Batch 09, and Veil. The 17 Batch 08 sheets are supplementary faction/historical identities and do not expand that 73-character count.
 - `12_ADAPTATIONS/Adaptation sheet char/`: 7 film-only sheets; keep separate from main-series character references.
 
@@ -26,15 +26,15 @@
 
 | Repository area | Image entries | Integrity status | Notes |
 |---|---:|---|---|
-| `11_VISUAL_BIBLE/` | 86 | Metadata-present | 79 character sheets + 7 Akira outfit variants. |
+| `11_VISUAL_BIBLE/` | 86 | Publisher-approved design; full binary decode pending | 79 character sheets + 7 Akira outfit variants. |
 | `New character/` | 10 | Metadata-present | Batch 09 main-series character sheets. |
-| `Character sheet/` | 1 | Metadata-present; Veil is canon; image applicability unverified | Rooftop Watcher 1 — Veil filename; visual applicability unverified. |
+| `Character sheet/` | 1 | Publisher-approved design; PNG header spot-checked | Rooftop Watcher 1 — Veil; approved visual reference, identity secrecy remains locked. |
 | `Enviorment/` | 2 | Metadata-present | Environment references; folder also contains a 1-byte `.md` stub. |
 | `Seven origin weapon/` | 11 | Metadata-present | Origin weapon/artifact image references. |
 | `Seven transform/` | 8 | Metadata-present | Transformation image references. |
 | `12_ADAPTATIONS/` | 7 | Metadata-present | Film-only cast; separate canon/production stream. |
 | Repository root | 3 | **INVALID** | Three 2-byte PNG stubs sharing one blob SHA. |
-| **Total** | **128** | **125 metadata-present / 3 invalid** | Metadata presence is not visual approval. |
+| **Total** | **128** | **125 metadata-present / 3 invalid** | Publisher approval is confirmed; metadata presence is not the same as binary decode integrity. |
 
 ## Critical integrity findings
 
@@ -54,13 +54,13 @@
 
 ## Audit interpretation
 
-**VERIFIED:** Repository tree contains 128 image entries; 125 have non-trivial byte sizes; the three named root stubs are exactly 2 bytes and share one blob SHA; representative PNG headers are valid for the three spot-checked files.  
-**PENDING:** Full decode/visual inspection of the remaining 122 metadata-present image files; visual identity/version matching; publisher approval-state reconciliation; confirmation of the Veil-labelled sheet; recovery of exact Akira date outfit and Amaya outfit image assets.  
+**VERIFIED:** Repository tree contains 128 image entries; 125 have non-trivial byte sizes and their uploaded character-sheet designs are publisher-approved per explicit publisher confirmation dated 2026-12-28; the three named root stubs are exactly 2 bytes and share one blob SHA; representative PNG headers are valid for the three spot-checked files.  
+**PENDING:** Full decode/visual inspection of the remaining 122 metadata-present image files; full binary decode/technical integrity checks; confirmation of the Veil-labelled sheet; recovery of exact Akira date outfit and Amaya outfit image assets.  
 **NOT DONE:** No asset moves, renames, deletions, replacements, image edits, or approval-state changes.
 
 ## Complete image manifest
 
-The byte count and Git blob SHA below are repository metadata from the audited `main` tree. For files marked metadata-present, these values establish that GitHub stores a non-trivial object; they do not independently certify image decoding, visual content, or approval.
+The byte count and Git blob SHA below are repository metadata from the audited `main` tree. Publisher confirmation establishes design approval for character sheets. Byte counts and Git blob SHAs establish repository object metadata only; they do not independently certify successful full-file decoding.
 
 ### 11_VISUAL_BIBLE
 
