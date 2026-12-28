@@ -183,7 +183,7 @@ Do not conflate Haruto Saeki (film-only) with Haruto Shimizu (main series).
 ### Akira Kurogane
 - Identity authority: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 - Active daily outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
-- Seven older variant PNGs are retained under `11_VISUAL_BIBLE/OUTFITS/AKIRA/`: `Combat 1.png`, `Home relax.png`, `Rainy.png`, `School outfit.png`, `Summer.png`, `Training.png`, and `Winter.png`.
+- Seven older variant PNGs are retained under `11_VISUAL_BIBLE/OUTFITS/AKIRA/`: `11_VISUAL_BIBLE/OUTFITS/AKIRA/Combat 1.png`, `11_VISUAL_BIBLE/OUTFITS/AKIRA/Home relax.png`, `11_VISUAL_BIBLE/OUTFITS/AKIRA/Rainy.png`, `11_VISUAL_BIBLE/OUTFITS/AKIRA/School outfit.png`, `11_VISUAL_BIBLE/OUTFITS/AKIRA/Summer.png`, `11_VISUAL_BIBLE/OUTFITS/AKIRA/Training.png`, and `11_VISUAL_BIBLE/OUTFITS/AKIRA/Winter.png`.
 - These variant images are legacy references, not permission to override the current global daily outfit. Use a variant only where canon and the scene explicitly permit it.
 
 ### Amaya Kurogane
