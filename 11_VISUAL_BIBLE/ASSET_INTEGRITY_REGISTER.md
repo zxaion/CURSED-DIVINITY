@@ -239,3 +239,12 @@ The byte count and Git blob SHA below are repository metadata from the audited `
 | `Akira date outftt.png` | 2 | `d3f5a12faa99758192ecc4ed3fc22c9249232e86` | INVALID |
 | `Amaya outfit.png` | 2 | `d3f5a12faa99758192ecc4ed3fc22c9249232e86` | INVALID |
 | `Amaya.png` | 2 | `d3f5a12faa99758192ecc4ed3fc22c9249232e86` | INVALID |
+
+## Phase 2 — asset classification and canon reconciliation (2026-12-29)
+
+- The two PNGs in Enviorment/ are pendant-like circular silver designs, not environment/location sheets. Neither is an exact match to the publisher-supplied oval, dark-cord Liontin sheet.png; neither is promoted as the canonical Moonveil Pendant.
+- No dedicated approved environment/location sheet was identified. Location backgrounds remain text-locked until approved environment references are available.
+- The eight Seven transform/ files are classified by filename and canon cross-reference only; full visual identity certification is not claimed. Solaris.png has a spelling mismatch against canonical Solarius. Resonara.png conflicts with the canonical Seven-Origin list, which includes Genesis as the seventh Origin. Null genesis.png is a separate soul anomaly, not an Origin transformation; its revised visual design remains a proposal.
+- Canon sources disagree: 04_CHARACTERS/akira_kurogane.md and 13_AI_CONTEXT/RESONARA_NULL_GENESIS_TRANSFORMATION_SHEETS.md list Resonara as a transformation and exclude Genesis, while 02_MYTHOLOGY/cosmology.md and 05_POWER_SYSTEM/eidolon_system.md include Genesis and do not include Resonara. This is a blocking canon conflict; no silent rewrite or panel assignment is permitted.
+- Image-preview transport did not reliably expose all eight transformation binaries for complete visual review. No new binary was approved or promoted by this pass. No image bytes or paths were modified.
+- Weapon-related asset identification/mapping is not performed. Character-sheet full-decode checks and dedicated location-sheet creation remain separate tasks.
