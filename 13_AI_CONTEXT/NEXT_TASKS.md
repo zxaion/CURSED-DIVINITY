@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2026-12-26
+Last updated: 2026-12-29
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
@@ -1557,3 +1557,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Recorded that the current Visual Reference Index approves uploaded character sheets, including Veil; corrected the earlier Veil authority interpretation in the Asset Integrity Register.
 - [ ] Extract exact visible-character and prop dependencies from every panel lock in Chapters 001–084; visually identify environment/weapon/transformation assets and map them to canon and panels.
 - [ ] Reconcile the stale Batch 09 integration summary with current active scripts (Shirome in 065, Daichi Moriyama in 067, Natsuki in 074) before future architecture updates.
+
+
+## 2026-12-29 — Asset dependency mapping closeout
+- [x] Complete panel-level text mapping for Chapters 001–084: 4,274 sequential panel rows across 84 scripts.
+- [x] Add exact character-reference paths and outfit-authority links where names are explicitly present in source panel blocks.
+- [x] Add location and visible/environment dependency cues per panel; record absent/unverified environment-sheet coverage rather than inventing a reference.
+- [x] Add asset catalog and verification queue; synchronize Master Index, Visual Reference Index, master dependency map, asset integrity register, Current State, and Continuity Log.
+- [ ] Verify remaining image binaries visually and technically. Exact supplied-file hash matches are currently confirmed for Akira and Amaya only; pendant candidate and legacy environment-folder images remain unresolved.
+- [ ] Resolve Kengo Nishimura / Shunpei Kanda register-script conflict and update Batch 09 integration architecture.
+- [ ] Resume paired visual rebuild Chapters 030–031; preserve source script and create one complete 16-field lock per narrative panel.
