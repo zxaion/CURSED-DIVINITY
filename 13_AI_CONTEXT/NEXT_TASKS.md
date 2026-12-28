@@ -1606,3 +1606,10 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Perform a manual 100-panel source-to-lock audit: exact dialogue/SFX, shot, pose, expression, prop continuity, scene geography and adjacent-panel handoffs.
 - [ ] Resolve any visual ambiguity using approved reference sheets and active chapter canon; keep missing environment/staff references text-locked.
 - [ ] Generate artwork one panel at a time only after panel QA; lineart approval precedes matched color; lettering remains separate.
+
+## Next chapter production — Chapter 032 (2026-12-29)
+- [x] Create 53-panel, 16-field visual execution locks for Chapter 032.
+- [x] Normalize visual direction to Japanese manga visual language and vertical Webtoon paneling.
+- [ ] Manually audit all 53 locks against the active English source for exact dialogue/SFX, visual beat, station geometry, and continuity.
+- [ ] Review Chapter 032 draft for publisher approval; no artwork until script/visual lock approval.
+- [ ] Continue to Chapter 033 from the Chapter 032 final image: Akira remains outside the candidate floor, observing supervised basic drills through glass; no assumption that he has joined training.
