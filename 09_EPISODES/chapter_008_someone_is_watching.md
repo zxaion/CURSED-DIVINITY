@@ -522,7 +522,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - **Pose / expression:** Seated, torso inclined toward notebook, shoulders relaxed, hands near page; feet grounded. Focused and thoughtful; brows gently drawn, eyes lowered, mouth neutral.
 - **Props / lighting / motion:** Kitchen table, chair, open notebook and pencil only. No pendant or extra fixture. Soft late-afternoon side light; warm neutral bounce; direction persists through P06. NONE.
 - **Exact dialogue / SFX:** None. SFX: Clock tick.
-- **Image prompt:** No Amaya, watcher, pendant, jewelry box, alarm, sprinkler, extra furniture or text.
+- **Image prompt:** No Amaya, watcher, pendant, jewelry box, extra furniture or text.
 - **Negative / continuity / QC:** Akira sits alone at the kitchen table; open notebook and pencil visible; hallway doorway in background; canonical outfit; no readable writing. Notebook begins open on table; preserve table and hallway geography through P06. Akira identity/outfit correct; notebook on kitchen table; doorway visible; no unapproved props.
 
 **PANEL 02**
@@ -1819,7 +1819,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 - P01–P06 are in the apartment kitchen; P07 is in the apartment hallway; P08 is at Akira's own writing desk in the hallway.
 - P08 stores the notebook in the desk drawer, not the Moonveil Pendant's storage.
 - Character descriptions are limited to the character or body part actually visible in each panel.
-- No alarm or sprinkler is introduced as a Chapter 008 prop.
+- No unrequested emergency fixtures are introduced as Chapter 008 props.
 - Watcher design is aligned to Chapter 001 Panel 31: adult-sized, ordinary dark neutral clothing, face unidentifiable. This is a visual constraint only and does not identify the watcher.
 - Akira remains Stage 0; identity, disappearance method, voice source and any Chapter 009 connection remain OPEN.
 - Artwork, lettering, visual QC and publisher approval remain separate and incomplete.
