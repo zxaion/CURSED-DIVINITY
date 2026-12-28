@@ -1567,3 +1567,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Verify remaining image binaries visually and technically. Exact supplied-file hash matches are currently confirmed for Akira and Amaya only; pendant candidate and legacy environment-folder images remain unresolved.
 - [ ] Resolve Kengo Nishimura / Shunpei Kanda register-script conflict and update Batch 09 integration architecture.
 - [ ] Resume paired visual rebuild Chapters 030–031; preserve source script and create one complete 16-field lock per narrative panel.
+
+## Phase 2 — Visual Asset Identification & Canon Reconciliation (2026-12-29)
+- [x] Reclassify both PNGs in Enviorment/: pendant-like circular silver designs, not environment sheets; neither matches the supplied oval Moonveil Pendant candidate.
+- [x] Confirm no dedicated approved location/environment sheet is verified in the current inventory; keep recurring settings text-locked until references are approved.
+- [x] Cross-reference the eight transformation filenames with 02_MYTHOLOGY/cosmology.md, 05_POWER_SYSTEM/eidolon_system.md, Akira's dossier, and the transformation prompt specification.
+- [x] Record Solaris.png vs canonical Solarius naming mismatch; do not rename based on assumption.
+- [x] Record blocking Resonara vs Genesis seven-form canon conflict; do not attach disputed transformation sheets.
+- [x] Keep Null genesis.png separate from the Seven Origin transformations; revised NULL AWAKENING design remains a proposal.
+- [ ] Complete full visual and technical inspection of all eight transformation binaries; image-preview transport did not expose all eight reliably.
+- [ ] Resolve the Resonara/Genesis roster conflict before promoting any transformation reference.
+- [ ] Create approved recurring location/environment sheets and match them to the 001–084 panel maps.
+- [ ] Continue character/outfit image integrity checks; no missing or invalid root-level image stub may be silently replaced.
