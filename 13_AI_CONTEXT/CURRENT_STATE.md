@@ -1916,3 +1916,9 @@ Last updated: 2026-12-28
 - Re-fetched the active Chapter 008 script. All four owner-directed ranges (P01–P08, P09–P22, P23–P42, P43–P50) are marked complete; 50/50 source panels, detailed execution entries, and 16-field locks are recorded as synchronized.
 - Chapter 008 remains DRAFT pending publisher review. Artwork, lettering, final visual QC, repository image archive, and chapter-level approval remain separate pending states.
 - Next active workstream: build the character/outfit/location/prop-to-chapter dependency map before any large-scale folder migration.
+
+
+## 2026-12-29 — Veil reference authority correction
+- The current `11_VISUAL_BIBLE/REFERENCE_INDEX.md` explicitly confirms that `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png` is Veil's official publisher-approved character sheet. Veil remains an official main-series character with personal details reserved by the creator.
+- Corrected the Asset Integrity Register's earlier UNASSIGNED wording. The file's PNG header spot-check passed; full binary decoding remains pending. This changes the authority/approval mapping, not the technical integrity result.
+- The publisher approval note in the Visual Reference Index confirms that all character sheets uploaded to the repository are official approved designs. Technical integrity and approval remain separate gates.
