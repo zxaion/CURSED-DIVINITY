@@ -94,3 +94,14 @@ At each batch end, update `CURRENT_STATE.md` and `NEXT_TASKS.md` only with verif
 
 ## 14. Non-negotiable reporting standard
 Use **VERIFIED**, **PENDING**, **PUBLISHER-REPORTED**, **CONFLICT**, and **NOT REVIEWED** accurately. Never report work complete solely because a tool call returned success; inspect the resulting repository content.
+
+## 15. Selective background rendering (publisher instruction, 2026-12-29)
+
+Backgrounds are not mandatory in every panel. Apply the BG-0 to BG-3 classification and the full selection, continuity, character-separation, scene-master, and acceptance rules in `11_VISUAL_BIBLE/panel_visual_execution_standard.md`.
+
+- BG-3 detailed environment: new/establishing locations, spatially complex action, environment-led beats, or plot-relevant architecture.
+- BG-2 simplified environment: recurring dialogue and medium shots where a few stable landmarks preserve orientation.
+- BG-1 minimal cue: close-ups, reactions, inserts, and short beats where a cropped landmark, soft blur, restrained gradient, vignette, or tone is sufficient.
+- BG-0 no literal environment: expressive pauses, emotional emphasis, gags, or isolated actions where negative space or motivated manga graphic devices serve the beat without losing essential spatial information.
+
+Every panel lock must state its background level, reason, continuity anchor, simplification instruction, and character/background separation. Establish a reusable scene-level environment master and preserve its geometry, anchors, light direction, time, and weather across the scene. Character identity, face, hair, outfit, pose, expression, hands, and action clarity take priority over background ornament. Detailed backgrounds are not the default, and omitted backgrounds are intentional when the panel does not need them.
