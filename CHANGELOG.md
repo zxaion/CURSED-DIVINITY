@@ -1739,3 +1739,13 @@
 - Normalized positive illustration direction to Japanese manga language; Webtoon applies to vertical paneling/scroll pacing only.
 - Created `13_AI_CONTEXT/PHASE_22_OWNER_DIRECTED_REAUDIT_002-027.md`.
 - Chapters 001–029 total 1,459 narrative panels with written visual locks; artwork generation/approval/archival remains a separate pending production workflow.
+
+
+## 2026-12-28 — Publisher-authorized repository production controls
+- Added `00_PROJECT_CONTROL/PROJECT_CHARTER.md` to define repository authority, role boundaries, canon governance, and fresh-session handoff.
+- Added `00_PROJECT_CONTROL/PRODUCTION_STATUS.md` to distinguish editorial, visual-lock, artwork, QC, publisher-approval, and release gates.
+- Added `00_PROJECT_CONTROL/CHANGE_APPROVAL_LOG.md` to record the publisher's structural authorization and migration limits.
+- Added `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md` as a dated evidence-based index of active chapter-script coverage; it does not infer approvals from file presence.
+- Added `11_VISUAL_BIBLE/REFERENCE_INDEX.md` to identify organized visual references and flag legacy assets that require integrity/approval verification.
+- Linked the new navigation documents from `README.md` and `MASTER_INDEX.md`.
+- Preserved all existing top-level folders and assets; no story canon, chapter content, or production approval status was changed.
