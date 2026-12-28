@@ -16,7 +16,7 @@
 | Amaya outfit PNGs | 0 | `04_CHARACTERS/amaya_daily_outfit.md` is the written authority |
 | Pendant candidates in `Enviorment/` | 2 | One likely pendant candidate, one unclassified; neither is treated as an environment sheet |
 | Weapon-related imagery | Not catalogued in this mapping | Excluded from this assistance |
-| Transformation images | 8 | Semantic identity and panel use unverified |
+| Transformation images | 8 | Identity candidates catalogued; Solaris/Solarius naming mismatch, Resonara/Genesis roster conflict, and separate NULL GENESIS anomaly; no panel assignment authorized |
 | Film-only character sheets | 7 | Separate adaptation production; never use for main-series character mapping |
 | Invalid root-level PNG stubs | 3 | Excluded from all dependencies |
 
@@ -39,8 +39,8 @@ Each panel row captures the exact chapter source, panel ID, named-character refe
 
 | Exact repository path | Bytes | Git blob SHA | Mapping status |
 |---|---:|---|---|
-| `Enviorment/Liontin shet 2.png` | 2737069 | `ed776e4b3843f844c6a8c254c1a083a50d7657c5` | PENDANT CANDIDATE — conversation reference visually inspected; repository binary not matched |
-| `Enviorment/Lionyin shet 1.png` | 2519557 | `c39e100b3b2953d27d422dd2c7382278e57da632` | UNCLASSIFIED IMAGE — inspect before assigning |
+| `Enviorment/Liontin shet 2.png` | 2737069 | `ed776e4b3843f844c6a8c254c1a083a50d7657c5` | PENDANT-LIKE IMAGE — not a location sheet; does not match the supplied oval pendant candidate; not approved as Moonveil Pendant |
+| `Enviorment/Lionyin shet 1.png` | 2519557 | `c39e100b3b2953d27d422dd2c7382278e57da632` | PENDANT-LIKE IMAGE — not a location sheet; does not match the supplied oval pendant candidate; not approved as Moonveil Pendant |
 
 ### Akira outfit variants (7)
 
@@ -58,7 +58,7 @@ Each panel row captures the exact chapter source, panel ID, named-character refe
 
 | Exact repository path | Bytes | Git blob SHA | Mapping status |
 |---|---:|---|---|
-| `Seven transform/Aetherion.png` | 2901875 | `e3a7377147bbab14bd7c5b89e25489570a51127d` | METADATA ONLY — image content not inspected |
+| `Seven transform/Aetherion.png` | 2901875 | `e3a7377147bbab14bd7c5b89e25489570a51127d` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
 | `Seven transform/Chronos.png` | 2859464 | `9d5c2bb1ab036e3ddaff498b685f2d6a21434628` | METADATA ONLY — image content not inspected |
 | `Seven transform/Noxaris.png` | 2466598 | `5002ed30f0359bdc279f18f9f1cdab60eabf9711` | METADATA ONLY — image content not inspected |
 | `Seven transform/Null genesis.png` | 2909354 | `e5efaeaafe4199bf28ab5f48740009d2252e2f76` | METADATA ONLY — image content not inspected |
@@ -118,3 +118,22 @@ Weapon-related asset identification and mapping are outside this assistance.
 ## Preservation
 
 No PNG bytes were changed. No image was moved, renamed, recompressed, deleted, or promoted to a new approval state during this mapping pass. Invalid stubs remain untouched and excluded.
+
+## Phase 2 — visual asset classification and canon reconciliation (2026-12-29)
+
+### Transformation reference classification
+The canonical Seven Divine Origins in 02_MYTHOLOGY/cosmology.md are Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Filenames are not approval evidence and do not authorize panel attachment.
+
+- Aetherion, Chronos, Noxaris, Terranus, and Tsukuyomi are candidate labels only; binary-to-form identity, final costume approval, bearer-state, activation, and chapter use are not certified.
+- Solaris.png has a spelling mismatch against canonical Solarius. Preserve the source filename until identity and naming authority are reconciled.
+- Resonara.png exposes a blocking canon conflict: 04_CHARACTERS/akira_kurogane.md and the transformation prompt list Resonara as a transformation, while 02_MYTHOLOGY/cosmology.md and 05_POWER_SYSTEM/eidolon_system.md identify Genesis as the seventh Origin. Do not silently replace either term.
+- Null genesis.png is a separate NULL GENESIS anomaly reference, not an eighth Origin and not one of the Seven Origin transformations. The revised NULL AWAKENING / NULL REGALIA visual remains a proposal pending owner approval.
+- No transformation image is mapped to a panel in Chapters 001–084 by this audit.
+
+### Pendant and environment classification
+Both PNGs under Enviorment/ are pendant-like circular silver designs, not location/environment sheets. They do not match the supplied Liontin sheet.png reference, which depicts a worn oval pendant with a dark cord. Neither repository PNG is verified as the Moonveil Pendant model. The supplied sheet remains a visual candidate only; Chapter 001 P50's deliberate partial/obscured design lock remains controlling.
+
+No dedicated approved environment/location sheet was verified in the repository tree. Recurring locations remain TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE until a dedicated location sheet is approved.
+
+### Inspection boundary
+This pass reconciles the inventory, source authority, filenames, and documented canon. The image-preview transport did not reliably expose all eight transformation binaries for complete visual-by-visual review; no full visual identity certification or promotion to APPROVED is claimed. Weapon-related asset mapping is not performed. No binary was moved, renamed, overwritten, recompressed, or deleted.
