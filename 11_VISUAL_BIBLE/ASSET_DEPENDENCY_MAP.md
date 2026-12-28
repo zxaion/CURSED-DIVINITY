@@ -272,3 +272,21 @@ The six maps contain **4,274 panel rows across 84 active chapter scripts**. Sour
 4. Create/approve dedicated location and environment sheets; no clearly identified location sheet was verified in this asset inventory.
 5. Resolve Kengo Nishimura / Shunpei Kanda and update Batch 09 integration architecture to record the active 062/065/067/074 introductions.
 6. Only after these checks, propose any folder migration. No move/rename/delete is authorized by this map.
+
+## 7. Phase 2 non-character asset classification — 2026-12-29
+
+### Transformations
+The current canonical Origin list in 02_MYTHOLOGY/cosmology.md is Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. The transformation asset directory is not a reliable canon register:
+
+- Solaris.png: spelling mismatch; candidate label only, not automatically Solarius.
+- Resonara.png: unresolved conflict between Akira's character dossier / prompt sheet and the cosmology / Eidolon list of seven Origins. No assignment.
+- Null genesis.png: separate NULL GENESIS anomaly, not an Origin transformation. The revised NULL AWAKENING / NULL REGALIA visual is still a proposal pending owner approval.
+- Aetherion.png, Chronos.png, Noxaris.png, Terranus.png, and Tsukuyomi.png: candidate labels only. No binary-to-form identity, approval state, or panel use is certified by filename.
+
+No transformation image is attached to any panel in Chapters 001–084 by this classification pass.
+
+### Pendant and environments
+Both PNGs under Enviorment/ are pendant-like circular silver designs and not environment references. Neither matches the supplied worn oval pendant sheet. Neither is approved as the canonical Moonveil Pendant. No dedicated approved location/environment sheet is present in the verified inventory; use each chapter's text lock and mark missing environment reference as TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+
+### Canon conflict gate
+The seven-form lists disagree: the Akira dossier and transformation prompt list Resonara and exclude Genesis; cosmology and Eidolon canon list Genesis as the seventh Origin. Keep this unresolved until an authorized canon reconciliation is recorded. Do not rename, merge, replace, or assign the disputed asset.
