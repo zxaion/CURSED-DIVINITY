@@ -1770,3 +1770,11 @@
 - Reconciled 62 Batch 01–07 main-series sheets, ten Batch 09 main-series sheets, 17 supplementary Batch 08 sheets, one unassigned Veil-labelled sheet, seven film-only sheets, outfit variants, environment references, origin weapons, and transformation assets.
 - Updated `11_VISUAL_BIBLE/REFERENCE_INDEX.md`, `MASTER_INDEX.md`, `13_AI_CONTEXT/NEXT_TASKS.md`, and `13_AI_CONTEXT/CURRENT_STATE.md`.
 - No binary assets were moved, renamed, overwritten, deleted, or newly approved. Full decode and visual review remain pending.
+
+## 2026-12-28 — Chapter and artwork status reconciliation
+- Confirmed 84 active chapter-script files (001–084) in the repository tree.
+- Corrected Chapter 001's stale top-level script status to match the explicit creator chapter-level completion approval dated 2026-12-27, while preserving pending artwork archival and lettering/layout gates.
+- Clarified Chapter 002's 54-panel script approval and prevented the earlier 50-panel artwork note from being applied to the revised current script.
+- Recorded Chapter 008's DRAFT state and staged revision boundary.
+- Updated ARTWORK_PANEL_TRACKER.md, 09_EPISODES/PRODUCTION_APPROVALS.md, 13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md, 13_AI_CONTEXT/NEXT_TASKS.md, and 13_AI_CONTEXT/CURRENT_STATE.md; added 13_AI_CONTEXT/PRODUCTION_RECONCILIATION_001-084.md.
+- No unverified artwork, chapter approval, or release-ready status was promoted.
