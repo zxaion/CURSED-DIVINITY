@@ -17,6 +17,7 @@
 - Count narrative panels separately from visual-execution notes, prompt variants, thumbnails or production annotations. Those are not story panels.
 
 ## Project control and production navigation
+- [AI Editorial & Production Operating Protocol](00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md)
 - [Project Charter](00_PROJECT_CONTROL/PROJECT_CHARTER.md)
 - [Production Status Definitions](00_PROJECT_CONTROL/PRODUCTION_STATUS.md)
 - [Change and Approval Log](00_PROJECT_CONTROL/CHANGE_APPROVAL_LOG.md)
