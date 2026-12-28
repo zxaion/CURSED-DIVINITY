@@ -1497,10 +1497,19 @@ Batch 05 is complete as written design documentation. See `04_CHARACTERS/master_
 ## Publisher-approved execution queue — 2026-12-28
 The following sequence supersedes conflicting historical "immediate next batch" notes above; historical phase records remain preserved.
 
-1. [ ] Asset integrity audit: inspect organized visual-bible assets and legacy root asset folders in bounded batches. Create an asset register with path, size, format, dimensions, hash where available, visual identity, approval state, and dependencies. Do not move/delete assets in this pass.
-2. [ ] Investigate the three known 2-byte legacy root image entries (`Akira date outftt.png`, `Amaya outfit.png`, `Amaya.png`). Locate and verify valid binaries before any replacement; written outfit specs remain usable textual authorities but are not image sheets.
+1. [x] Complete repository-wide image metadata inventory: 128 image entries found; 125 are metadata-present and three root-level 2-byte PNG entries are invalid stubs. Full manifest: `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md`. No assets were moved, renamed, overwritten, or deleted. Full decoding and visual review of all 125 metadata-present images remain separate pending gates.
+2. [x] Investigate the three known 2-byte legacy root image entries (`Akira date outftt.png`, `Amaya outfit.png`, `Amaya.png`). The canonical Akira identity sheet, seven Akira outfit variants, and Amaya identity sheet exist in organized folders, but no exact approved replacement was found for the Akira date outfit or Amaya outfit PNG. Do not replace any of the three root stubs without an exact verified and approved source. The written outfit specifications remain text authorities, not image sheets.
 3. [ ] Reconcile chapter and artwork status from current chapter files, `ARTWORK_PANEL_TRACKER.md`, and `09_EPISODES/PRODUCTION_APPROVALS.md`; record evidence and correct only proven index errors.
 4. [ ] Continue Chapter 008 staged revision under its publisher brief. Review complete target ranges and all necessary cross-references before each stage; keep DRAFT until full editorial completion and publisher review.
 5. [ ] Build a dependency map for character sheets, outfits, locations, props, and episode locks before proposing any large-scale folder migration.
 
 Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. Do not infer completion or approval from task order or document existence.
+
+
+## 2026-12-28 — Asset integrity audit completed
+- [x] Enumerated all 128 image entries in the recursive Git tree; 125 have non-trivial stored sizes and three root-level PNG stubs are invalid 2-byte files sharing one Git blob SHA.
+- [x] Reconciled main-series visual sheets: 62 Batch 01–07 sheets, ten Batch 09 sheets in `New character/`, and one Veil-labelled image whose identity/approval mapping remains unassigned. The 17 Batch 08 sheets are supplementary faction/historical identities; seven adaptation sheets remain film-only.
+- [x] Added the complete path/byte-count/blob-SHA manifest and status notes in `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md`; updated the Visual Reference Index and Master Index.
+- [x] Spot-checked PNG signatures/IHDR dimensions for Akira, Aoi Akane, and the Veil-labelled image. This does not replace full decode/visual inspection of the remaining files.
+- [x] Confirmed no exact approved image replacement for the three invalid root stubs; no assets were moved, renamed, overwritten, or deleted.
+- [ ] Full decode and visual identity/version/approval review for the 125 metadata-present image entries; confirm the Veil-labelled sheet's authority and recover exact Akira date-outfit / Amaya outfit image references if they exist.
