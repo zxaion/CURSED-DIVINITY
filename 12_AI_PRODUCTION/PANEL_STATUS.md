@@ -98,3 +98,12 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 - **Scope:** Chapter 1 — *An Ordinary Day*.
 - **Asset archive:** Generated artwork binaries are not verified as committed in this repository; repository asset archival remains a separate technical task.
 - **Record integrity:** This chapter-level declaration records the creator's stated approval. It does not retroactively change individual panel version details or certify unverified binary files.
+
+
+## Chapter 002 — Panels 01–02 (creator-approved paired artwork)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 01 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator (“ACC”) | Establishing view of the school entrance in spring; Akira approaches the gate. Two-panel 9:16 sheet, single divider, no outer frame, no dialogue or lettering. |
+| 02 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator (“ACC”) | Akira walking through the school corridor, medium close-up; same paired sheet and visual continuity. |
+
