@@ -1530,3 +1530,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Verify 50 source panels, 50 execution entries, 50 matching 16-field locks, exactly 16 fields per lock, sequential IDs 01–50, and zero dialogue/SFX mismatches.
 - [ ] Chapter remains DRAFT pending publisher review. Artwork generation, lettering, final visual QC, binary archival and release approval are separate unfinished gates.
 - [ ] Next: build the asset-to-panel dependency map, beginning with Chapter 001–008 in bounded batches.
+
+
+## 2026-12-29 — Production status reconciliation, Chapters 001–084
+- [x] Confirmed 84 active chapter files (001–084) in the current repository tree; no active chapter scripts 085–700 found in `09_EPISODES/`.
+- [x] Checked chapter-header status evidence and declared panel counts for all 84 active files. All declared counts are within 45–70; a full sequential panel/visual-lock recount was not performed in this pass.
+- [x] Cross-checked `ARTWORK_PANEL_TRACKER.md` and `PRODUCTION_APPROVALS.md`.
+- [x] Confirmed Chapter 001 is the only recorded chapter-level completion approval; Chapter 002 is script-approved at 54 panels only; Chapters 003–084 have no chapter-level completion approval in the current log.
+- [x] Recorded tracker limitations: partial historical Chapter 001 rows, no current-version 54-panel Chapter 002 artwork map, and no tracker rows for Chapters 003–084. Tracker absence is not proof that off-repository artwork does not exist.
+- [x] Published `13_AI_CONTEXT/PRODUCTION_STATUS_RECONCILIATION_001-084.md` and refreshed `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md`.
+- [ ] Build verified current-version artwork manifests for Chapters 001 and 002, then establish evidence for later chapters without assuming untracked artwork is absent.
