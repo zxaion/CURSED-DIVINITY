@@ -1963,3 +1963,13 @@ Last updated: 2026-12-29
 - [x] Confirmed Resonara is the seventh transformation in Akira's roster, not a replacement for Genesis in cosmology.
 - [x] Confirmed NULL GENESIS is a separate endgame transformation/manifestation reserved for the final conflict, outside the seven-form roster and not an eighth Origin.
 - [ ] Continue visual/technical verification of the eight transformation-directory assets and owner approval of the revised NULL AWAKENING / NULL REGALIA design.
+
+## Phase 3 — Panel-Level Asset Dependency Mapping (2026-12-29)
+- [x] Panel dependency index covers all 84 active chapter scripts, Chapters 001–084.
+- [x] Six mapping volumes contain 4,274 unique narrative-panel IDs: 001–014 (707), 015–028 (705), 029–042 (732), 043–056 (710), 057–070 (732), 071–084 (688).
+- [x] Master dependency map now links the six volumes and records scope, method, and completion boundaries.
+- [x] Character reference candidates, written outfit authorities where available, text-derived locations/visual cues, speaker/mention flags, and anonymous identity safeguards are indexed.
+- [ ] Remaining asset verification gates: full visual decoding of character/transformation sheets; panel-specific outfit verification; complete weapon/prop asset identification; approved environment references.
+- [ ] Reconcile Chapter 081 Kengo Nishimura vs Shunpei Kanda / Itsuki Arai identity discrepancy before attaching an infiltrator sheet.
+- [ ] Recheck Chapter 008 mapping against the current active source SHA after its later revision.
+- **Status:** Phase 3 is complete as a panel dependency index. Asset verification and canon-resolution gates remain open; no artwork or release approval is implied.
