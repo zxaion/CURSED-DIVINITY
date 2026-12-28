@@ -1893,3 +1893,11 @@ Last updated: 2026-12-28
 - Chapter 008 remains DRAFT; staged revision P01–P08 is complete, with later ranges pending.
 - The artwork tracker has historical rows only for Chapter 001 Panels 01–06 and 15; no tracker rows exist for Chapters 002–084. No chapter-level completion approvals for Chapters 003–084 appear in the current approval log.
 - See 13_AI_CONTEXT/PRODUCTION_RECONCILIATION_001-084.md for scope, evidence, conflicts and limitations. This was not a line-by-line editorial reread of all 84 scripts.
+
+## 2026-12-28 — Chapter 008 staged script revision closeout
+- Completed all four publisher-directed revision stages for `09_EPISODES/chapter_008_someone_is_watching.md`: P01–P08, P09–P22, P23–P42 and P43–P50.
+- Verified 50/50 sequential source panels, 50/50 detailed execution notes, 50/50 matching 16-field visual locks, exactly 16 numbered fields per lock, and zero dialogue/SFX mismatches between each source panel and Field 12.
+- Corrected apartment kitchen/hallway geography and notebook custody; made P14 a single physically plausible glass reflection; clarified school-to-street route; fixed alley geometry and showed the watcher absent without depicting the method; kept cold and voice unexplained; limited character/prop descriptions to visible elements; preserved Amaya's warning and the ambiguous P49/P50 ending.
+- Phase 20, Phase 21 and the original Phase 22 no-rewrite/PASS conclusions are superseded for Chapter 008 only; their dated audit records remain for history. No wider Chapter 002–027 audit conclusion was invalidated.
+- Chapter 008 remains **DRAFT pending publisher review**. This is a script/visual-lock revision, not artwork production. Artwork generation, lineart/color approval, lettering, final visual QC, binary artwork archival and publisher release approval remain unfinished.
+- Next production task: construct the asset-to-panel dependency map, beginning with Chapters 001–008 in bounded batches.
