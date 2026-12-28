@@ -59,13 +59,13 @@ Each panel row captures the exact chapter source, panel ID, named-character refe
 | Exact repository path | Bytes | Git blob SHA | Mapping status |
 |---|---:|---|---|
 | `Seven transform/Aetherion.png` | 2901875 | `e3a7377147bbab14bd7c5b89e25489570a51127d` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
-| `Seven transform/Chronos.png` | 2859464 | `9d5c2bb1ab036e3ddaff498b685f2d6a21434628` | METADATA ONLY — image content not inspected |
-| `Seven transform/Noxaris.png` | 2466598 | `5002ed30f0359bdc279f18f9f1cdab60eabf9711` | METADATA ONLY — image content not inspected |
-| `Seven transform/Null genesis.png` | 2909354 | `e5efaeaafe4199bf28ab5f48740009d2252e2f76` | METADATA ONLY — image content not inspected |
-| `Seven transform/Resonara.png` | 2894750 | `9a09bd60de6656800cae294b080c6590003d31cb` | METADATA ONLY — image content not inspected |
-| `Seven transform/Solaris.png` | 3050630 | `37734c8c89948a31f72ae2bc7fda0ea499edda41` | METADATA ONLY — image content not inspected |
-| `Seven transform/Terranus.png` | 2901476 | `1d27b102f3801b16bace2cfd8f17345e946eddc5` | METADATA ONLY — image content not inspected |
-| `Seven transform/Tsukuyomi.png` | 2541701 | `7f63d3ede72522956c6e0cee3c0e57bd839b6666` | METADATA ONLY — image content not inspected |
+| `Seven transform/Chronos.png` | 2859464 | `9d5c2bb1ab036e3ddaff498b685f2d6a21434628` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
+| `Seven transform/Noxaris.png` | 2466598 | `5002ed30f0359bdc279f18f9f1cdab60eabf9711` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
+| `Seven transform/Null genesis.png` | 2909354 | `e5efaeaafe4199bf28ab5f48740009d2252e2f76` | SEPARATE ANOMALY — not an Origin transformation; revised NULL AWAKENING visual remains a proposal |
+| `Seven transform/Resonara.png` | 2894750 | `9a09bd60de6656800cae294b080c6590003d31cb` | CANON CONFLICT — Akira dossier lists Resonara; cosmology/Eidolon rules list Genesis as seventh Origin |
+| `Seven transform/Solaris.png` | 3050630 | `37734c8c89948a31f72ae2bc7fda0ea499edda41` | NAME CONFLICT — canonical spelling is Solarius; do not rename or attach until reconciled |
+| `Seven transform/Terranus.png` | 2901476 | `1d27b102f3801b16bace2cfd8f17345e946eddc5` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
+| `Seven transform/Tsukuyomi.png` | 2541701 | `7f63d3ede72522956c6e0cee3c0e57bd839b6666` | LABEL CANDIDATE ONLY — binary-to-form identity, approval, and panel use not certified |
 
 ### Film-only character sheets (7)
 
