@@ -474,10 +474,13 @@ Use Japanese manga illustration for character design, facial acting, linework, a
 
 ## 7. Release gate
 
-- **Panel count:** 50.
-- **Script:** DRAFT.
+- **Panel count:** 50 narrative panels and 50 matching 16-field visual locks; sequence 01–50 verified.
+- **Script:** DRAFT — owner-directed revision applied; publisher review pending.
+- **Script revision QA:** Verified for this revision: panel count/order, all 16 fields in every lock, P26/P29 dialogue, P37/P48 tree-branch continuity, P41/P42 room-direction staging, and retained story boundaries.
+- **PHASE 22 verdict:** SUPERSEDED by the owner-directed revision dated 2026-12-28.
 - **Artwork:** Not started / not verified.
 - **Artwork QC:** Not started.
+- **Lettering QC:** Pending.
 - **Publisher approval:** Pending.
 - **Next chapter:** Chapter 007 — The Broken Moon.
 
@@ -1774,7 +1777,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 ## OWNER-DIRECTED REVISION — 2026-12-28
 **Revision status:** APPLIED TO SCRIPT AND VISUAL LOCKS; chapter remains DRAFT and is pending publisher review. This revision supersedes the earlier PHASE 22 verdict.
 
-- Preserved exactly 50 narrative panels, their order, all unrelated dialogue, and the existing ending.
+- Processed the requested revision in four ordered batches: P01–12, P13–22, P23–36, and P37–50. Preserved exactly 50 narrative panels, their order, all unrelated dialogue, and the existing ending.
 - Corrected P26 and P29 dialogue exactly as directed; synchronized the matching 16-field dialogue locks.
 - P41 directs Akira's question toward Amaya's room. P42 shows the closed bedroom door, with no visible response or answer.
 - P37 establishes the street tree outside the apartment building. P48's obstruction is a swaying branch from that same tree.
