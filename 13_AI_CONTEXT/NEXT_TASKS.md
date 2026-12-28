@@ -1499,9 +1499,9 @@ The following sequence supersedes conflicting historical "immediate next batch" 
 
 1. [x] Complete repository-wide image metadata inventory: 128 image entries found; 125 are metadata-present and three root-level 2-byte PNG entries are invalid stubs. Full manifest: `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md`. No assets were moved, renamed, overwritten, or deleted. Full decoding and visual review of all 125 metadata-present images remain separate pending gates.
 2. [x] Investigate the three known 2-byte legacy root image entries (`Akira date outftt.png`, `Amaya outfit.png`, `Amaya.png`). The canonical Akira identity sheet, seven Akira outfit variants, and Amaya identity sheet exist in organized folders, but no exact approved replacement was found for the Akira date outfit or Amaya outfit PNG. Do not replace any of the three root stubs without an exact verified and approved source. The written outfit specifications remain text authorities, not image sheets.
-3. [ ] Reconcile chapter and artwork status from current chapter files, `ARTWORK_PANEL_TRACKER.md`, and `09_EPISODES/PRODUCTION_APPROVALS.md`; record evidence and correct only proven index errors.
-4. [ ] Continue Chapter 008 staged revision under its publisher brief. Review complete target ranges and all necessary cross-references before each stage; keep DRAFT until full editorial completion and publisher review.
-5. [ ] Build a dependency map for character sheets, outfits, locations, props, and episode locks before proposing any large-scale folder migration.
+3. [x] Reconcile chapter and artwork status from the current chapter tree, `ARTWORK_PANEL_TRACKER.md`, and `09_EPISODES/PRODUCTION_APPROVALS.md`; update the Chapter Status Index and record evidence/limitations in `13_AI_CONTEXT/PRODUCTION_RECONCILIATION_001-084.md`.
+4. [x] Complete Chapter 008 staged script revision (P01–P50) under the publisher brief. All four stages and 50/50 16-field locks are verified; Chapter 008 remains DRAFT pending publisher review, with artwork/lettering/QC/archive/release gates separate.
+5. [ ] Build the asset-to-panel dependency map for character sheets, outfits, locations, props and episode locks before proposing any large-scale folder migration. First pass should inventory current Chapter 001–008 and expand in bounded batches.
 
 Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. Do not infer completion or approval from task order or document existence.
 
@@ -1521,3 +1521,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Confirmed Chapter 008 remains DRAFT; Stage 1 P01–P08 is complete and later stages remain pending.
 - [x] Updated ARTWORK_PANEL_TRACKER.md, PRODUCTION_APPROVALS.md, CHAPTER_STATUS_INDEX.md, and Chapter 001's stale status header. Created PRODUCTION_RECONCILIATION_001-084.md.
 - [ ] Continue Chapter 008 staged revision, then build the asset-to-panel dependency map.
+
+## 2026-12-28 — Chapter 008 staged script revision completed
+- [x] Complete Stage 1 — P01–P08 (apartment kitchen/hallway geography, notebook custody and visible-character discipline).
+- [x] Complete Stage 2 — P09–P22 (school/street route, physically plausible reflection optics and anonymous watcher constraints).
+- [x] Complete Stage 3 — P23–P42 (fixed alley geometry, disappearance-by-absence, unknown voice source and no supernatural explanation).
+- [x] Complete Stage 4 — P43–P50 (apartment conversation, ambiguous exterior silhouette and isolated one-eye ending).
+- [x] Verify 50 source panels, 50 execution entries, 50 matching 16-field locks, exactly 16 fields per lock, sequential IDs 01–50, and zero dialogue/SFX mismatches.
+- [ ] Chapter remains DRAFT pending publisher review. Artwork generation, lettering, final visual QC, binary archival and release approval are separate unfinished gates.
+- [ ] Next: build the asset-to-panel dependency map, beginning with Chapter 001–008 in bounded batches.
