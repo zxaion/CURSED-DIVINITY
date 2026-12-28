@@ -1870,3 +1870,10 @@ Last updated: 2026-12-28
 - Akira identity and seven outfit variant assets exist in organized folders; Amaya identity sheet exists, but no separate Amaya outfit PNG was found. No exact approved replacement for the three broken root files was established.
 - PNG signature/IHDR spot-checks passed for Akira (1536×1024), Aoi Akane (1672×941), and the Veil-labelled image (1672×941). Full decode/visual review of all remaining assets is still pending.
 - No asset was moved, renamed, overwritten, deleted, or promoted to publisher-approved status. Continue with full visual asset review and approval/dependency reconciliation before any replacement or migration.
+
+
+## Veil canon clarification — 2026-12-28
+- `04_CHARACTERS/veil.md` and `04_CHARACTERS/character_index.md` confirm Veil is an OFFICIAL canon character: male tritagonist, rare controlled appearances, and one devastating punch during the final conflict that weakens Astaroth.
+- Veil's identity and all further personal details remain creator-reserved and concealed until the creator authorizes disclosure. Do not infer that the character is unapproved or absent from canon.
+- Separate canon status from asset status: `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png` is a validly stored PNG by header spot-check, but whether this image is the approved Veil model sheet remains unverified. Do not use its filename as proof of visual authority or reveal content.
+- Updated `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md` and `11_VISUAL_BIBLE/REFERENCE_INDEX.md` to reflect this distinction. No story appearance, identity detail, or visual design has been changed.
