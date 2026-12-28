@@ -1,7 +1,7 @@
 # CHAPTER 032 — SIX PATHS: PANEL VISUAL EXECUTION LOCKS
 
 **Status:** Detailed visual lock derived from the active English master. Chapter script remains DRAFT; this document does not grant chapter or artwork approval.
-**Source:** `09_EPISODES/chapter_032_six_paths.md` · SHA `a411f5bb65863a7d75c26fb1fedbf2b819d1a0af`
+**Source:** `09_EPISODES/chapter_032_six_paths.md` · SHA `93bde806233c46a246a238e470efd3619067ccfa`
 **Panel count:** 53 narrative panels, sequential 01–53.
 **Governing style:** Japanese manga visual language for character design, acting, linework and visual storytelling; vertical Webtoon paneling and scroll rhythm only. Premium full-color manga illustration, confident variable-weight linework, painterly anime-film backgrounds. No Korean manhwa style anchor.
 **Character references:** Akira — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority — `04_CHARACTERS/akira_daily_outfit.md`. Soren — `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`. Instructor, intake officer, six demonstrators, attendant, and technicians are unnamed adults; TEXT-LOCK ONLY — REFERENCE NOT AVAILABLE.
