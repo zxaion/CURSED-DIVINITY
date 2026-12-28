@@ -4,12 +4,12 @@
 **Scope:** Every unique narrative panel in Chapters 043–056.
 
 ## Mapping rules
-- Match only visible-character fields. Dialogue-only/off-panel mentions, chapter-end summaries and handoff notes do not trigger sheet attachment.
-- A matched path is a reference candidate, not a claim of full binary decoding or outfit suitability.
-- Akira and Amaya rows include current outfit authorities.
-- Unidentified figures remain anonymous. Veil is excluded from panel attachments.
-- Location cues are extracted from source panel text; no dedicated location sheet is assumed where none is verified.
-- Batch 09 names are matched to their exact repository character files. Similar names do not authorize substitution.
+- Source-panel and matching visual-lock blocks are combined by panel ID. Character references are read only from visible-character fields, not dialogue-only mentions, chapter-end summaries or handoff notes.
+- A matched path is a reference candidate, not proof of full image decode or panel-specific outfit suitability.
+- Akira and Amaya rows include current outfit-authority documents.
+- Unidentified figures remain anonymous. Veil is excluded from all panel attachments.
+- Batch 09 names are matched to exact repository character references; similar names do not authorize substitution.
+- Location cues are text-derived and do not imply a verified environment sheet exists.
 
 ## Panel map
 
