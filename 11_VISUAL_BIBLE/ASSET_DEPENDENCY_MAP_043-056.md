@@ -4,12 +4,13 @@
 **Scope:** Every unique narrative panel in Chapters 043–056.
 
 ## Mapping rules
-- Source-panel and matching visual-lock blocks are combined by panel ID. Character references are read only from visible-character fields, not dialogue-only mentions, chapter-end summaries or handoff notes.
+- Source-panel and matching visual-lock blocks are grouped by panel ID. Character references are matched against visible-character fields; non-visual speaker/dialogue mentions are marked **SPEAKER/MENTION — VISIBILITY CHECK**, not confirmed image attachments.
 - A matched path is a reference candidate, not proof of full image decode or panel-specific outfit suitability.
 - Akira and Amaya rows include current outfit-authority documents.
 - Unidentified figures remain anonymous. Veil is excluded from all panel attachments.
 - Batch 09 names are matched to exact repository character references; similar names do not authorize substitution.
-- Location cues are text-derived and do not imply a verified environment sheet exists.
+- Location cues are text-derived; no dedicated environment sheet is implied.
+- Chapter-end state, audit notes and handoff sections are excluded from panel matching.
 
 ## Panel map
 
@@ -17,806 +18,806 @@
 
 Source: `09_EPISODES/chapter_043_the_perfect_failure.md` · Blob SHA: `52b1464a812b87141e81620cd78dd98249554bad` · Unique panel IDs: **52**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Low-risk calibration station is set on the training floor. Akira remains behind the gallery boundary. |
-| P02 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the station in his sapphire/ivory/ink academy uniform and asymmetric mantle. |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | Board lists low output, automatic shutdown and no entry into active zone. |
-| P04 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira stays at fixed station; Soren confirms escort position and clear exit route. |
-| P05 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien notices Akira and gives a brief formal glance. |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | Three fixed reference marks surround a central alignment cross; a surface marker sits in its etched guide. |
-| P07 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | He indicates anchor, vector and compensation runes in order. |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | Two candidates witness from outside the perimeter; neither touches apparatus. |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | The marker notch is aligned exactly with the etched guide at the start. |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | Three thin sapphire runes appear above the plate and connect into a stable triangle. |
-| P11 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | A pale hand rests beside a sealed transfer folio on a plain surface. No room or location features appear. |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | Two entries on a transfer docket carry the same seal reference. Destination and contents are obscured. |
-| P13 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | violet eyes move between the two references; expression composed and attentive. |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | An unidentified gloved hand places a second sheet beside the folio; no face, uniform or insignia is visible. |
-| P15 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Amaya does not touch the seal or sign. Her fingers rest beside the duplicated entries. |
-| P16 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Only Amaya's lower face and hair edge are visible; the background remains featureless. |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | The same seal reference appears on the primary line and transfer copy. |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | A hand stops above the signature field; the transfer copy is lifted for comparison. |
-| P19 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | She keeps her voice level and does not use a power. |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | A notation is added: duplicate seal reference; confirmation withheld pending reconciliation. Names and destination remain hidden. |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | A neutral HOLD stamp is placed across the transfer instruction; original record stays in folio. |
-| P22 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Transfer copy is placed in a review sleeve. Amaya takes nothing. |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | Her star earring shifts slightly as she turns away; framing remains non-identifying. |
-| P24 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's construct holds steady while instructor watches the indicator panel. |
-| P25 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Three indicators remain within the marked band; Lucien reads each. |
-| P26 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the plate's outer edge rather than the glowing runes. |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | From the gallery angle, the marker notch appears slightly offset from its guide. |
-| P28 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the indicator panel first, then glances at the plate. |
-| P29 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira keeps the report narrow and factual. |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | The marker shifts another fraction as the construct cycles. |
-| P31 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Instructor raises one hand to caution Lucien. |
-| P32 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks again; expression hardens as he sees the offset. |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | Triangle remains geometrically clean but drifts relative to the plate's center cross. |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | Instructor triggers external shutdown from outside the active zone. |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | Runes dim in sequence and vanish. No person is struck; equipment remains intact. |
-| P36 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | He holds his posture, then looks at the plate. |
-| P37 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Instructor points to the marker and requests a post-shutdown check. |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | Technician lifts the surface marker after full shutdown; guide beneath is intact. |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | Underside shows a worn contact edge; no sign of sabotage or supernatural influence. |
-| P40 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | He studies the wear and revises his conclusion. |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | Instructor marks the plate out of service pending replacement and recheck. |
-| P42 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira does not claim to have diagnosed the mechanism. |
-| P43 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien addresses Akira across the floor, without approaching. |
-| P44 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Akira remains in place; transparent barrier line is clear. |
-| P45 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien writes: external reference not verified before activation. He does not blame the technician. |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | Instructor dismisses candidates and keeps station out of service pending maintenance. |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | The transfer docket now reads HOLD — duplicate seal reference; reconciliation required. No identity or destination is visible. |
-| P48 | — | Amaya Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Against a featureless background, Amaya looks tired but composed. No location clue or magic effect. |
-| P49 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Instructor shows Lucien a draft roster for a future supervised assessment; Akira appears in the observer column only. |
-| P50 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien sees Akira's name and looks up sharply. |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | Instructor taps the observer column, clarifying the role. |
-| P52 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Lucien studies the roster, unconvinced. Akira and Soren recede along the approved gallery corridor. |
+| P01 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Low-risk calibration station is set on the training floor. Akira remains behind the gallery boundary. |
+| P02 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the station in his sapphire/ivory/ink academy uniform and asymmetric mantle. |
+| P03 | — | No named character reference detected | Not separately stated | Board lists low output, automatic shutdown and no entry into active zone. |
+| P04 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira stays at fixed station; Soren confirms escort position and clear exit route. |
+| P05 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien notices Akira and gives a brief formal glance. |
+| P06 | — | Lucien Valcrest [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Three fixed reference marks surround a central alignment cross; a surface marker sits in its etched guide. |
+| P07 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | He indicates anchor, vector and compensation runes in order. |
+| P08 | — | No named character reference detected | Not separately stated | Two candidates witness from outside the perimeter; neither touches apparatus. |
+| P09 | — | No named character reference detected | Not separately stated | The marker notch is aligned exactly with the etched guide at the start. |
+| P10 | — | Lucien Valcrest [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Three thin sapphire runes appear above the plate and connect into a stable triangle. |
+| P11 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | A pale hand rests beside a sealed transfer folio on a plain surface. No room or location features appear. |
+| P12 | — | No named character reference detected | Not separately stated | Two entries on a transfer docket carry the same seal reference. Destination and contents are obscured. |
+| P13 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | violet eyes move between the two references; expression composed and attentive. |
+| P14 | — | No named character reference detected | Not separately stated | An unidentified gloved hand places a second sheet beside the folio; no face, uniform or insignia is visible. |
+| P15 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Amaya does not touch the seal or sign. Her fingers rest beside the duplicated entries. |
+| P16 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Only Amaya's lower face and hair edge are visible; the background remains featureless. |
+| P17 | — | Amaya Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | The same seal reference appears on the primary line and transfer copy. |
+| P18 | — | Amaya Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | A hand stops above the signature field; the transfer copy is lifted for comparison. |
+| P19 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | She keeps her voice level and does not use a power. |
+| P20 | — | Amaya Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | A notation is added: duplicate seal reference; confirmation withheld pending reconciliation. Names and destination remain hidden. |
+| P21 | — | No named character reference detected | Not separately stated | A neutral HOLD stamp is placed across the transfer instruction; original record stays in folio. |
+| P22 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Transfer copy is placed in a review sleeve. Amaya takes nothing. |
+| P23 | — | No named character reference detected | Not separately stated | Her star earring shifts slightly as she turns away; framing remains non-identifying. |
+| P24 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's construct holds steady while instructor watches the indicator panel. |
+| P25 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Three indicators remain within the marked band; Lucien reads each. |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the plate's outer edge rather than the glowing runes. |
+| P27 | — | Akira Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | From the gallery angle, the marker notch appears slightly offset from its guide. |
+| P28 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the indicator panel first, then glances at the plate. |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira keeps the report narrow and factual. |
+| P30 | — | No named character reference detected | Not separately stated | The marker shifts another fraction as the construct cycles. |
+| P31 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Instructor raises one hand to caution Lucien. |
+| P32 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks again; expression hardens as he sees the offset. |
+| P33 | — | No named character reference detected | Not separately stated | Triangle remains geometrically clean but drifts relative to the plate's center cross. |
+| P34 | — | No named character reference detected | Not separately stated | Instructor triggers external shutdown from outside the active zone. |
+| P35 | — | No named character reference detected | Not separately stated | Runes dim in sequence and vanish. No person is struck; equipment remains intact. |
+| P36 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | He holds his posture, then looks at the plate. |
+| P37 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Instructor points to the marker and requests a post-shutdown check. |
+| P38 | — | No named character reference detected | Not separately stated | Technician lifts the surface marker after full shutdown; guide beneath is intact. |
+| P39 | — | No named character reference detected | Not separately stated | Underside shows a worn contact edge; no sign of sabotage or supernatural influence. |
+| P40 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | He studies the wear and revises his conclusion. |
+| P41 | — | No named character reference detected | Not separately stated | Instructor marks the plate out of service pending replacement and recheck. |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira does not claim to have diagnosed the mechanism. |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien addresses Akira across the floor, without approaching. |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Akira remains in place; transparent barrier line is clear. |
+| P45 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien writes: external reference not verified before activation. He does not blame the technician. |
+| P46 | — | No named character reference detected | Not separately stated | Instructor dismisses candidates and keeps station out of service pending maintenance. |
+| P47 | — | No named character reference detected | Not separately stated | The transfer docket now reads HOLD — duplicate seal reference; reconciliation required. No identity or destination is visible. |
+| P48 | — | Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Against a featureless background, Amaya looks tired but composed. No location clue or magic effect. |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Instructor shows Lucien a draft roster for a future supervised assessment; Akira appears in the observer column only. |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien sees Akira's name and looks up sharply. |
+| P51 | — | No named character reference detected | Not separately stated | Instructor taps the observer column, clarifying the role. |
+| P52 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Lucien studies the roster, unconvinced. Akira and Soren recede along the approved gallery corridor. |
 
 ### chapter 044 a strange little spirit
 
 Source: `09_EPISODES/chapter_044_a_strange_little_spirit.md` · Blob SHA: `07873f65ed2fe341a1685412f1a5c799ee431078` · Unique panel IDs: **45**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | A supervised storage annex opens onto the candidate common corridor. Shelves are labeled by supply class; a clerk inventories sealed ration crates. |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | The clerk checks a handwritten count against a small stock slate. |
-| P03 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira stands at the designated visitor mark with Soren nearby; his black approved daily outfit is unchanged. |
-| P04 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk looks at Akira's provisional visitor band. |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | A few crumbs trail from the open-count shelf toward a stack of folded packing cloth. |
-| P06 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks down at the trail, then toward the shelf gap. |
-| P07 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk follows the crumbs around stacked supply bins; Akira and Soren remain within the supervised storage lane. |
-| P08 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Behind a stack of folded packing cloth, a tiny floating spirit is chewing from a ration packet, cheeks full. |
-| P09 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko freezes mid-chew, eyes wide, one paper charm stuck to the packet. |
-| P10 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira looks at Miko, then at the crumbs. |
-| P11 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko swallows and straightens in midair, trying to look imposing. |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | The packet is visibly opened; several crumbs rest on the shelf below. |
-| P13 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk reaches for the inventory slate; Soren calmly keeps the exchange within the storage lane. |
-| P14 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira glances at the visitor mark and then back at Miko. |
-| P15 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko puffs up, paper charms orbiting a little faster. |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | The clerk points at the packet. |
-| P17 | — | Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren's expression remains flat. |
-| P18 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The clerk confirms the missing packet and records the loss against the supervised visitor allowance, not Akira's personal account. |
-| P19 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira turns toward the clerk. |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | The clerk checks the visitor account line. |
-| P21 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira looks directly at Miko. |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | The clerk opens a replacement crate and records one packet issued to the visitor account. |
-| P23 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats closer to the replacement packet but stops when the clerk raises a finger. |
-| P24 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira notices the paper charms carry tiny ink marks, unlike the printed supply labels. |
-| P25 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's posture changes, theatrical pride returning. |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | One charm bears a faded angular mark, incomplete and worn. |
-| P27 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the mark with a small diagram visible on an open, unrelated training handout nearby. |
-| P28 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko leans toward the handout but does not touch it. |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | The clerk closes the handout and checks its public training label. |
-| P30 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's eyes narrow with a flash of recognition, then uncertainty. |
-| P31 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira raises an eyebrow. |
-| P32 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns away, charms rotating unevenly. |
-| P33 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren confirms the handout is unrelated to restricted records. |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | The clerk retrieves the replacement packet and places it on the counter behind the visitor mark. |
-| P35 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's gaze locks onto the packet. |
-| P36 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira considers the offer. |
-| P37 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko taps one floating charm with a tiny hand. |
-| P38 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk accepts the arrangement as a supervised visitor consultation, not a private exchange. |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | The unrelated training handout is placed flat on the counter; its diagram shows only a partial angular motif. |
-| P40 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko hovers close, suddenly quiet, eyes tracking one line of the diagram. |
-| P41 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko points without touching; the visible diagram's edge is cut off by the page crop. |
-| P42 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira does not fill in the missing part. |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | The clerk sets a small sealed snack portion beside the replacement packet, clearly separate from the ration stock. |
-| P44 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko stares at the snack with exaggerated reverence. |
-| P45 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns back to the handout and sees a second, smaller mark near the cropped edge. Its expression abruptly stills. |
+| P01 | — | No named character reference detected | Not separately stated | A supervised storage annex opens onto the candidate common corridor. Shelves are labeled by supply class; a clerk inventories sealed ration crates. |
+| P02 | — | No named character reference detected | Not separately stated | The clerk checks a handwritten count against a small stock slate. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira stands at the designated visitor mark with Soren nearby; his black approved daily outfit is unchanged. |
+| P04 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk looks at Akira's provisional visitor band. |
+| P05 | — | No named character reference detected | Not separately stated | A few crumbs trail from the open-count shelf toward a stack of folded packing cloth. |
+| P06 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks down at the trail, then toward the shelf gap. |
+| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk follows the crumbs around stacked supply bins; Akira and Soren remain within the supervised storage lane. |
+| P08 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Behind a stack of folded packing cloth, a tiny floating spirit is chewing from a ration packet, cheeks full. |
+| P09 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko freezes mid-chew, eyes wide, one paper charm stuck to the packet. |
+| P10 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira looks at Miko, then at the crumbs. |
+| P11 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko swallows and straightens in midair, trying to look imposing. |
+| P12 | — | Miko [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | The packet is visibly opened; several crumbs rest on the shelf below. |
+| P13 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk reaches for the inventory slate; Soren calmly keeps the exchange within the storage lane. |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira glances at the visitor mark and then back at Miko. |
+| P15 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko puffs up, paper charms orbiting a little faster. |
+| P16 | — | No named character reference detected | Not separately stated | The clerk points at the packet. |
+| P17 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren's expression remains flat. |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The clerk confirms the missing packet and records the loss against the supervised visitor allowance, not Akira's personal account. |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira turns toward the clerk. |
+| P20 | — | No named character reference detected | Not separately stated | The clerk checks the visitor account line. |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira looks directly at Miko. |
+| P22 | — | No named character reference detected | Not separately stated | The clerk opens a replacement crate and records one packet issued to the visitor account. |
+| P23 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats closer to the replacement packet but stops when the clerk raises a finger. |
+| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira notices the paper charms carry tiny ink marks, unlike the printed supply labels. |
+| P25 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's posture changes, theatrical pride returning. |
+| P26 | — | No named character reference detected | Not separately stated | One charm bears a faded angular mark, incomplete and worn. |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the mark with a small diagram visible on an open, unrelated training handout nearby. |
+| P28 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko leans toward the handout but does not touch it. |
+| P29 | — | No named character reference detected | Not separately stated | The clerk closes the handout and checks its public training label. |
+| P30 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's eyes narrow with a flash of recognition, then uncertainty. |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira raises an eyebrow. |
+| P32 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns away, charms rotating unevenly. |
+| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren confirms the handout is unrelated to restricted records. |
+| P34 | — | No named character reference detected | Not separately stated | The clerk retrieves the replacement packet and places it on the counter behind the visitor mark. |
+| P35 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's gaze locks onto the packet. |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira considers the offer. |
+| P37 | — | Akira Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko taps one floating charm with a tiny hand. |
+| P38 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The clerk accepts the arrangement as a supervised visitor consultation, not a private exchange. |
+| P39 | — | No named character reference detected | Not separately stated | The unrelated training handout is placed flat on the counter; its diagram shows only a partial angular motif. |
+| P40 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko hovers close, suddenly quiet, eyes tracking one line of the diagram. |
+| P41 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko points without touching; the visible diagram's edge is cut off by the page crop. |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira does not fill in the missing part. |
+| P43 | — | No named character reference detected | Not separately stated | The clerk sets a small sealed snack portion beside the replacement packet, clearly separate from the ration stock. |
+| P44 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko stares at the snack with exaggerated reverence. |
+| P45 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns back to the handout and sees a second, smaller mark near the cropped edge. Its expression abruptly stills. |
 
 ### chapter 045 the hungry spirit
 
 Source: `09_EPISODES/chapter_045_the_hungry_spirit.md` · Blob SHA: `c5bf1c738464d2725b60de43a7caa50f14ddddc8` · Unique panel IDs: **49**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | A public archive reading annex is visible beyond a supervised desk. Accessible reference shelves are separated from a clearly marked restricted evidence aisle. |
-| P02 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira arrives with Soren, remaining in the visitor lane; Miko floats near the clerk's shoulder. |
-| P03 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko gestures grandly toward the shelves. |
-| P04 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira glances at Miko's tiny hands. |
-| P05 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko ignores the question and leads them along the public aisle without crossing the boundary. |
-| P06 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko passes a sequence of shelf labels, then stops at a junction with newer numbering. |
-| P07 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | The current aisle number differs from the faded older number on Miko's paper charm. |
-| P08 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns confidently down the wrong aisle. |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | The group reaches a public shelf containing current training manuals, not the old record section. |
-| P10 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko lifts its chin. |
-| P11 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira points to the aisle marker. |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | An accessible index drawer contains several damaged, misfiled paper cards. |
-| P13 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira stops before touching anything and looks to the attendant. |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | The attendant approaches with a registry tablet. |
-| P15 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko points toward the inner restricted aisle, then quickly pulls its hand back. |
-| P16 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | A floor line and a locked mesh partition mark the restricted section. Akira and Miko remain on the public side. |
-| P17 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira steps no closer and nods. |
-| P18 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko looks mildly offended. |
-| P19 | — | Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren confirms the visit's limited scope. |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | The attendant places a damaged index card on the public reading table, still within view. |
-| P21 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | A partial angular symbol resembles the mark on Miko's charm, but one section is torn away. |
-| P22 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the card and charm without touching the card. |
-| P23 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko hovers close, eyes narrowed. |
-| P24 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira keeps the distinction clear. |
-| P25 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko pauses; charms rotate more slowly. |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | The card's lower half is water-stained and torn; no complete title or date survives. |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | The attendant indicates the approved transcription note beside the card. |
-| P28 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes only the visible geometry and the missing portion in his notebook. |
-| P29 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko eyes the snack pouch clipped to the clerk's supply belt. |
-| P30 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | The attendant looks at Miko without amusement. |
-| P31 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns to Akira with a conspiratorial whisper. |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | A tiny secondary mark sits beside the torn symbol, partly obscured by a fold. |
-| P33 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Its playful expression vanishes. The floating charms stop moving. |
-| P34 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira does not leap to a conclusion. |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | The transcription note lists only a partial category heading; the rest is missing. |
-| P36 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira looks from the card to Miko. |
-| P37 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko slowly nods, still unusually quiet. |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | The attendant returns the index card to its protective sleeve and logs the consultation. |
-| P39 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's notes show the two visible angular marks, a torn section, and “meaning unknown.” |
-| P40 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko glances toward the public shelves, then back to Akira. |
-| P41 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes his notebook. |
-| P42 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's eyes widen in mock outrage. |
-| P43 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren reminds Akira the visit is complete and the escort route remains limited. |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | The attendant places a neutral review slip into the public archive tray; no restricted access is granted. |
-| P45 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats beside Akira, glancing back at the sleeve. |
-| P46 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The group leaves the reading annex without crossing the restricted line. |
-| P47 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko pouts, then looks toward the snack portion in its charm pouch. |
-| P48 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira gestures toward the clerk's supervised counter. |
-| P49 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Miko turns back once toward the archive doors. Its charms resume their slow orbit, but its eyes remain serious. |
+| P01 | — | No named character reference detected | Not separately stated | A public archive reading annex is visible beyond a supervised desk. Accessible reference shelves are separated from a clearly marked restricted evidence aisle. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira arrives with Soren, remaining in the visitor lane; Miko floats near the clerk's shoulder. |
+| P03 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko gestures grandly toward the shelves. |
+| P04 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira glances at Miko's tiny hands. |
+| P05 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko ignores the question and leads them along the public aisle without crossing the boundary. |
+| P06 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko passes a sequence of shelf labels, then stops at a junction with newer numbering. |
+| P07 | — | Akira Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | The current aisle number differs from the faded older number on Miko's paper charm. |
+| P08 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns confidently down the wrong aisle. |
+| P09 | — | Akira Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The group reaches a public shelf containing current training manuals, not the old record section. |
+| P10 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko lifts its chin. |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira points to the aisle marker. |
+| P12 | — | No named character reference detected | Not separately stated | An accessible index drawer contains several damaged, misfiled paper cards. |
+| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira stops before touching anything and looks to the attendant. |
+| P14 | — | No named character reference detected | Not separately stated | The attendant approaches with a registry tablet. |
+| P15 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko points toward the inner restricted aisle, then quickly pulls its hand back. |
+| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | A floor line and a locked mesh partition mark the restricted section. Akira and Miko remain on the public side. |
+| P17 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira steps no closer and nods. |
+| P18 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko looks mildly offended. |
+| P19 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren confirms the visit's limited scope. |
+| P20 | — | No named character reference detected | Not separately stated | The attendant places a damaged index card on the public reading table, still within view. |
+| P21 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | A partial angular symbol resembles the mark on Miko's charm, but one section is torn away. |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the card and charm without touching the card. |
+| P23 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko hovers close, eyes narrowed. |
+| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira keeps the distinction clear. |
+| P25 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko pauses; charms rotate more slowly. |
+| P26 | — | No named character reference detected | Not separately stated | The card's lower half is water-stained and torn; no complete title or date survives. |
+| P27 | — | No named character reference detected | Not separately stated | The attendant indicates the approved transcription note beside the card. |
+| P28 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes only the visible geometry and the missing portion in his notebook. |
+| P29 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko eyes the snack pouch clipped to the clerk's supply belt. |
+| P30 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | The attendant looks at Miko without amusement. |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko turns to Akira with a conspiratorial whisper. |
+| P32 | — | Miko [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | A tiny secondary mark sits beside the torn symbol, partly obscured by a fold. |
+| P33 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Its playful expression vanishes. The floating charms stop moving. |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira does not leap to a conclusion. |
+| P35 | — | No named character reference detected | Not separately stated | The transcription note lists only a partial category heading; the rest is missing. |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira looks from the card to Miko. |
+| P37 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko slowly nods, still unusually quiet. |
+| P38 | — | No named character reference detected | Not separately stated | The attendant returns the index card to its protective sleeve and logs the consultation. |
+| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's notes show the two visible angular marks, a torn section, and “meaning unknown.” |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko glances toward the public shelves, then back to Akira. |
+| P41 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes his notebook. |
+| P42 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's eyes widen in mock outrage. |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren reminds Akira the visit is complete and the escort route remains limited. |
+| P44 | — | No named character reference detected | Not separately stated | The attendant places a neutral review slip into the public archive tray; no restricted access is granted. |
+| P45 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats beside Akira, glancing back at the sleeve. |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The group leaves the reading annex without crossing the restricted line. |
+| P47 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko pouts, then looks toward the snack portion in its charm pouch. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira gestures toward the clerk's supervised counter. |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Miko turns back once toward the archive doors. Its charms resume their slow orbit, but its eyes remain serious. |
 
 ### chapter 046 the forbidden scholar
 
 Source: `09_EPISODES/chapter_046_the_forbidden_scholar.md` · Blob SHA: `ca6d756835ab66202bc57bde72aef8ec09c7666c` · Unique panel IDs: **45**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The research suite is divided by a visitor line, observation glass, sealed sample chamber, and staffed monitoring desk. Akira and Soren enter the visitor side. |
-| P02 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren guides Akira along the marked visitor lane. Akira keeps his bag closed and away from the equipment. |
-| P03 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stands at the monitoring desk, reviewing a sealed sample through the glass. Her plum bob and pale-gold eyes establish her silhouette. |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | Ink-stained fingertips adjust a paper record beside a secured glass capsule clipped to her belt; she does not handle the sample. |
-| P05 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine looks toward Akira without inviting him past the line. |
-| P06 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Akira studies the sealed chamber rather than Seraphine's credentials. |
-| P07 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns one page, considering the wording. |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | A small dark residue fragment rests inside a sealed transparent container, surrounded by inactive monitoring markers. |
-| P09 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine displays three separate abstract diagrams: a trace pattern, a bounded entity silhouette, and a site map with scattered contamination marks. |
-| P10 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks from one diagram to the next, following the distinction. |
-| P11 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | A small approving nod, quickly restrained. |
-| P12 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices the sample label has a collection category but no confirmed source field. |
-| P13 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine points to the blank field without touching the glass. |
-| P14 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren watches Akira's reaction, maintaining the escort position. |
-| P15 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats near the visitor-side rail, paper charms rotating slowly as it squints at one term on the public-facing diagram. |
-| P16 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns the display slightly so Miko can see only the public diagram. |
-| P17 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's confident pose deflates; one charm hangs crooked. |
-| P18 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira gives Miko a brief approving glance. |
-| P19 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine closes the diagram view and returns to the sample record. |
-| P20 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's expression turns serious. |
-| P21 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine does not answer immediately; her gaze moves to the sealed chamber. |
-| P22 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Akira listens; Seraphine stands on the staff side, the barrier remains visually dominant. |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | A staff-facing board shows broad stages only: isolate exposure, assess independently, obtain informed consent where possible. |
-| P24 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the phrase “where possible” on the public-facing board. |
-| P25 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine folds her arms, not defensive but deliberate. |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | The chamber remains stable; a small status indicator is steady. |
-| P27 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira gestures toward the three diagrams without crossing the line. |
-| P28 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine writes two competing interpretations in separate columns. |
-| P29 | — | Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks the room boundary marker and then the time display. |
-| P30 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the limit without argument. |
-| P31 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine opens a separate diagnostic summary on her staff monitor, keeping its details turned away from the visitor side. |
-| P32 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's eyes narrow slightly. |
-| P33 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine raises one hand, clarifying before any request is made. |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | A plain form lists purpose, duration, risks, stopping conditions, and the right to decline. No signature is shown. |
-| P35 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the headings from the visitor side, not taking the form. |
-| P36 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine answers without hesitation. |
-| P37 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira considers the offer while Soren remains beside him. |
-| P38 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine nods and marks the request as pending, not approved. |
-| P39 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko leans toward Akira and whispers with exaggerated seriousness. |
-| P40 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Akira looks at Seraphine, then back at Miko. |
-| P41 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine hears them but does not look up from the pending request. |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | A staff monitor receives a field report. Only a district grid and several separated reading marks are visible; source field remains unconfirmed. |
-| P43 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stops writing and reads the report. |
-| P44 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren closes the visitor session on his tablet; Akira watches the report from a distance without approaching. |
-| P45 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stands before the unresolved district grid while the sealed sample remains unchanged behind glass. The visual keeps the specimen and field report separate. |
+| P01 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The research suite is divided by a visitor line, observation glass, sealed sample chamber, and staffed monitoring desk. Akira and Soren enter the visitor side. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren guides Akira along the marked visitor lane. Akira keeps his bag closed and away from the equipment. |
+| P03 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stands at the monitoring desk, reviewing a sealed sample through the glass. Her plum bob and pale-gold eyes establish her silhouette. |
+| P04 | — | Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Ink-stained fingertips adjust a paper record beside a secured glass capsule clipped to her belt; she does not handle the sample. |
+| P05 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine looks toward Akira without inviting him past the line. |
+| P06 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Akira studies the sealed chamber rather than Seraphine's credentials. |
+| P07 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns one page, considering the wording. |
+| P08 | — | No named character reference detected | Not separately stated | A small dark residue fragment rests inside a sealed transparent container, surrounded by inactive monitoring markers. |
+| P09 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine displays three separate abstract diagrams: a trace pattern, a bounded entity silhouette, and a site map with scattered contamination marks. |
+| P10 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks from one diagram to the next, following the distinction. |
+| P11 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | A small approving nod, quickly restrained. |
+| P12 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices the sample label has a collection category but no confirmed source field. |
+| P13 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine points to the blank field without touching the glass. |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren watches Akira's reaction, maintaining the escort position. |
+| P15 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats near the visitor-side rail, paper charms rotating slowly as it squints at one term on the public-facing diagram. |
+| P16 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns the display slightly so Miko can see only the public diagram. |
+| P17 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's confident pose deflates; one charm hangs crooked. |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira gives Miko a brief approving glance. |
+| P19 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine closes the diagram view and returns to the sample record. |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's expression turns serious. |
+| P21 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine does not answer immediately; her gaze moves to the sealed chamber. |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Akira listens; Seraphine stands on the staff side, the barrier remains visually dominant. |
+| P23 | — | Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | A staff-facing board shows broad stages only: isolate exposure, assess independently, obtain informed consent where possible. |
+| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the phrase “where possible” on the public-facing board. |
+| P25 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine folds her arms, not defensive but deliberate. |
+| P26 | — | No named character reference detected | Not separately stated | The chamber remains stable; a small status indicator is steady. |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira gestures toward the three diagrams without crossing the line. |
+| P28 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine writes two competing interpretations in separate columns. |
+| P29 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks the room boundary marker and then the time display. |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the limit without argument. |
+| P31 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine opens a separate diagnostic summary on her staff monitor, keeping its details turned away from the visitor side. |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's eyes narrow slightly. |
+| P33 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine raises one hand, clarifying before any request is made. |
+| P34 | — | Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | A plain form lists purpose, duration, risks, stopping conditions, and the right to decline. No signature is shown. |
+| P35 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the headings from the visitor side, not taking the form. |
+| P36 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine answers without hesitation. |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira considers the offer while Soren remains beside him. |
+| P38 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine nods and marks the request as pending, not approved. |
+| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko leans toward Akira and whispers with exaggerated seriousness. |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Akira looks at Seraphine, then back at Miko. |
+| P41 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine hears them but does not look up from the pending request. |
+| P42 | — | No named character reference detected | Not separately stated | A staff monitor receives a field report. Only a district grid and several separated reading marks are visible; source field remains unconfirmed. |
+| P43 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stops writing and reads the report. |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Soren closes the visitor session on his tablet; Akira watches the report from a distance without approaching. |
+| P45 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stands before the unresolved district grid while the sealed sample remains unchanged behind glass. The visual keeps the specimen and field report separate. |
 
 ### chapter 047 the cursed laboratory
 
 Source: `09_EPISODES/chapter_047_the_cursed_laboratory.md` · Blob SHA: `4580b8db1fae1b83d235aa8a280ddad5ae5ff3ea` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The laboratory is visible beyond reinforced glass. Akira and Soren stand behind the visitor line; Seraphine is on the staff side with two technicians. |
-| P02 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira checks the line at his feet, then the sample chamber beyond the glass. |
-| P03 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats beside the gallery rail, charms rotating lazily. |
-| P04 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren looks toward Miko without changing his stance. |
-| P05 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine briefs the technicians beside the sealed chamber. The residue sample is visible only through its enclosure. |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | A small dark residue fragment rests motionless in a sealed transparent case. |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | Central chamber status, perimeter monitor, and local warning lamp are shown in separate positions. |
-| P08 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the observation record, then gestures for the session to begin. |
-| P09 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira watches the indicators rather than the specimen. |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | The monitoring field's displayed baseline shifts slightly; the sample remains physically still. |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | The central chamber indicator changes to a caution state. |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | The independent perimeter monitor remains stable. |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | The local warning lamp flashes a warning pattern that does not match the central chamber status. |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | One technician pauses rather than reaching for a control. |
-| P15 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine raises a flat hand to stop further interpretation. |
-| P16 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the three visible indicators, eyes moving from central status to perimeter monitor, then local lamp. |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | The local lamp continues its warning pattern while the central and perimeter displays remain in their earlier states. |
-| P18 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira raises one hand slightly to get the technician's attention, staying in place. |
-| P19 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks that Akira has not moved closer, then signals the technician. |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | Technician repeats the observation against the independent status record. |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | The session is formally paused. Staff step back to designated positions; the chamber remains sealed. |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | A staff member selects the pre-established isolation state from the designated console. |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | The isolation door indicator changes to a closed state; the observation glass remains intact. |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | The residue remains motionless; no creature forms, no tendrils or physical attack. |
-| P25 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine watches the stable independent indicators and records the time of the mismatch. |
-| P26 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks from the chamber to the isolated station. |
-| P27 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns toward the gallery, acknowledging the distinction. |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | The event is entered as an indicator discrepancy pending technical review, not as a containment breach. |
-| P29 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko peers at the chamber, then looks away when it realizes nothing is moving. |
-| P30 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira keeps his gaze on the sealed chamber. |
-| P31 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine asks for an independent review of the local warning component; the technician confirms the station remains isolated. |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | One folder is labelled specimen observation; another is labelled monitoring-system discrepancy. |
-| P33 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notes the separation in his visitor notebook, writing only the visible sequence. |
-| P34 | — | Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks the notebook from the visitor side without taking it. |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | The sample chamber remains stable behind the glass while the isolated station is marked for review. |
-| P36 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine faces Akira through the glass. |
-| P37 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the correction. |
-| P38 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine nods once. |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | The sample remains identified only by its existing collection code; no new source is added. |
-| P40 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats closer to Akira but remains on the visitor side. |
-| P41 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine closes the specimen observation file and leaves the instrument discrepancy record open for review. |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | The district report from Chapter 046 receives an updated review status. The grid still contains multiple separated readings and an unconfirmed source field. |
-| P43 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine reads the updated report without linking it to the laboratory sample. |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | Status changes from routine anomaly to supervised investigation. |
-| P45 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira sees the status change from the gallery but cannot read the underlying restricted report. |
-| P46 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns toward him, firm but not dismissive. |
-| P47 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren signals that the observation session is over. Akira closes his notebook. |
-| P48 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira and Soren pass out of the gallery; Miko follows, glancing once at the sealed chamber. |
-| P49 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine places the two separate records into different review queues: specimen observation and district field report. |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | The two records remain side by side but unlinked. The district source field is still blank. |
+| P01 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The laboratory is visible beyond reinforced glass. Akira and Soren stand behind the visitor line; Seraphine is on the staff side with two technicians. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira checks the line at his feet, then the sample chamber beyond the glass. |
+| P03 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats beside the gallery rail, charms rotating lazily. |
+| P04 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren looks toward Miko without changing his stance. |
+| P05 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine briefs the technicians beside the sealed chamber. The residue sample is visible only through its enclosure. |
+| P06 | — | No named character reference detected | Not separately stated | A small dark residue fragment rests motionless in a sealed transparent case. |
+| P07 | — | No named character reference detected | Not separately stated | Central chamber status, perimeter monitor, and local warning lamp are shown in separate positions. |
+| P08 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the observation record, then gestures for the session to begin. |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira watches the indicators rather than the specimen. |
+| P10 | — | No named character reference detected | Not separately stated | The monitoring field's displayed baseline shifts slightly; the sample remains physically still. |
+| P11 | — | No named character reference detected | Not separately stated | The central chamber indicator changes to a caution state. |
+| P12 | — | No named character reference detected | Not separately stated | The independent perimeter monitor remains stable. |
+| P13 | — | No named character reference detected | Not separately stated | The local warning lamp flashes a warning pattern that does not match the central chamber status. |
+| P14 | — | No named character reference detected | Not separately stated | One technician pauses rather than reaching for a control. |
+| P15 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine raises a flat hand to stop further interpretation. |
+| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the three visible indicators, eyes moving from central status to perimeter monitor, then local lamp. |
+| P17 | — | No named character reference detected | Not separately stated | The local lamp continues its warning pattern while the central and perimeter displays remain in their earlier states. |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira raises one hand slightly to get the technician's attention, staying in place. |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks that Akira has not moved closer, then signals the technician. |
+| P20 | — | No named character reference detected | Not separately stated | Technician repeats the observation against the independent status record. |
+| P21 | — | Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The session is formally paused. Staff step back to designated positions; the chamber remains sealed. |
+| P22 | — | No named character reference detected | Not separately stated | A staff member selects the pre-established isolation state from the designated console. |
+| P23 | — | No named character reference detected | Not separately stated | The isolation door indicator changes to a closed state; the observation glass remains intact. |
+| P24 | — | No named character reference detected | Not separately stated | The residue remains motionless; no creature forms, no tendrils or physical attack. |
+| P25 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine watches the stable independent indicators and records the time of the mismatch. |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks from the chamber to the isolated station. |
+| P27 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns toward the gallery, acknowledging the distinction. |
+| P28 | — | No named character reference detected | Not separately stated | The event is entered as an indicator discrepancy pending technical review, not as a containment breach. |
+| P29 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko peers at the chamber, then looks away when it realizes nothing is moving. |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Akira keeps his gaze on the sealed chamber. |
+| P31 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine asks for an independent review of the local warning component; the technician confirms the station remains isolated. |
+| P32 | — | Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | One folder is labelled specimen observation; another is labelled monitoring-system discrepancy. |
+| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notes the separation in his visitor notebook, writing only the visible sequence. |
+| P34 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks the notebook from the visitor side without taking it. |
+| P35 | — | No named character reference detected | Not separately stated | The sample chamber remains stable behind the glass while the isolated station is marked for review. |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine faces Akira through the glass. |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the correction. |
+| P38 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine nods once. |
+| P39 | — | No named character reference detected | Not separately stated | The sample remains identified only by its existing collection code; no new source is added. |
+| P40 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats closer to Akira but remains on the visitor side. |
+| P41 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine closes the specimen observation file and leaves the instrument discrepancy record open for review. |
+| P42 | — | No named character reference detected | Not separately stated | The district report from Chapter 046 receives an updated review status. The grid still contains multiple separated readings and an unconfirmed source field. |
+| P43 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine reads the updated report without linking it to the laboratory sample. |
+| P44 | — | No named character reference detected | Not separately stated | Status changes from routine anomaly to supervised investigation. |
+| P45 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira sees the status change from the gallery but cannot read the underlying restricted report. |
+| P46 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine turns toward him, firm but not dismissive. |
+| P47 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren signals that the observation session is over. Akira closes his notebook. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira and Soren pass out of the gallery; Miko follows, glancing once at the sealed chamber. |
+| P49 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine places the two separate records into different review queues: specimen observation and district field report. |
+| P50 | — | Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The two records remain side by side but unlinked. The district source field is still blank. |
 
 ### chapter 048 field assignment
 
 Source: `09_EPISODES/chapter_048_field_assignment.md` · Blob SHA: `deca95e6c48cf1c61dcc8d800eef312b4c3e56f6` · Unique panel IDs: **52**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | The briefing room is already active. A district map occupies the central table; a wall display shows several separated reading markers. |
-| P02 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren enters with Akira and stops beside the door-side visitor position. |
-| P03 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the map from the edge of the room. |
-| P04 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stands beside the display, pointing to the outer reading marks without touching the map. |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | Several reading marks appear along an irregular route. A narrow surveillance-record strip is blank. |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | The leader faces the assembled group, one hand resting beside the map. |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | The leader taps the outer perimeter. |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | Reina stands with grounded posture, arms relaxed, braided ponytail visible. |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | Reina checks the route and the narrow approach points. |
-| P10 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien adjusts his rune focus while studying the map. |
-| P11 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien indicates a small area on the route map. |
-| P12 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine closes one folder and keeps a separate field notebook open. |
-| P13 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine looks around the group. |
-| P14 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren stands beside Akira, keeping the escort assignment clear. |
-| P15 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the map and then at the leader. |
-| P16 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The leader turns fully toward Akira, keeping the table between them. |
-| P17 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's jaw tightens. |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | The leader does not soften the boundary. |
-| P19 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren watches Akira, not restraining him physically. |
-| P20 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira exhales and looks back at the map. |
-| P21 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine places a blank field log on the visitor-side table. |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | The page shows separate columns for observation, source, confirmation, and unknowns. |
-| P23 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira picks up the notebook from the visitor-side table, not any restricted file. |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | The leader answers immediately. |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | Three simple team signals are displayed: stop, regroup, withdraw. No complex code or hidden markings. |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | Reina demonstrates the hand signal for stop without moving from her position. |
-| P27 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien indicates the retreat marker on the map. |
-| P28 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine marks the boundary of the known reading zone. |
-| P29 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira glances at a blank surveillance strip. |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | Several time blocks are absent from the surveillance timeline. No deletion notice or culprit is shown. |
-| P31 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the gap. |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | The leader closes the map layer showing the missing blocks. |
-| P33 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira turns to the team leader. |
-| P34 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the report summary. |
-| P35 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira takes the answer in, disappointed but not surprised. |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | The leader keeps the discussion focused on the assignment. |
-| P37 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats behind a marked alcove rail, eyeing the map. |
-| P38 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | The leader looks toward Miko but does not invite it to the active team table. |
-| P39 | — | Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's charms bob as it nods. |
-| P40 | — | Kael Veyron → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Not separately stated | At the far edge of the briefing room, Kael Veyron stands briefly near the doorway, watching the district route map. |
-| P41 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Kael Veyron → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Not separately stated | Akira notices Kael but does not leave his position. |
-| P42 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren follows Akira's gaze, then checks the official roster display. |
-| P43 | — | Kael Veyron → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Not separately stated | Kael's gaze rests on the blank surveillance strip for a moment. He then turns and leaves without speaking to the team. |
-| P44 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the route geometry while Reina traces the accessible perimeter with her eyes. |
-| P45 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine clips her specimen capsule securely to her belt and closes the field notebook. |
-| P46 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren hands Akira a plain field log and a simple route board. |
-| P47 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira checks the empty columns in the log. |
-| P48 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Miko → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The team leader stands at the head of the table; Reina, Lucien, Seraphine, Soren, and Akira are placed in their assigned positions. Miko remains in the visitor alcove. |
-| P49 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Reina signals front line; Lucien indicates analysis; Seraphine holds the evidence log; Soren stands beside Akira. |
-| P50 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes his notebook, accepting the assignment. |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | The map zooms toward the abandoned service district. A blank strip remains where several surveillance records should be. |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | The route line ends beside the missing surveillance records. The team is reflected faintly in the map surface. |
+| P01 | — | No named character reference detected | Not separately stated | The briefing room is already active. A district map occupies the central table; a wall display shows several separated reading markers. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren enters with Akira and stops beside the door-side visitor position. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the map from the edge of the room. |
+| P04 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine stands beside the display, pointing to the outer reading marks without touching the map. |
+| P05 | — | No named character reference detected | Not separately stated | Several reading marks appear along an irregular route. A narrow surveillance-record strip is blank. |
+| P06 | — | No named character reference detected | Not separately stated | The leader faces the assembled group, one hand resting beside the map. |
+| P07 | — | No named character reference detected | Not separately stated | The leader taps the outer perimeter. |
+| P08 | — | Reina Ashford [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png` | Not separately stated | Reina stands with grounded posture, arms relaxed, braided ponytail visible. |
+| P09 | — | No named character reference detected | Not separately stated | Reina checks the route and the narrow approach points. |
+| P10 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien adjusts his rune focus while studying the map. |
+| P11 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien indicates a small area on the route map. |
+| P12 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine closes one folder and keeps a separate field notebook open. |
+| P13 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine looks around the group. |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren stands beside Akira, keeping the escort assignment clear. |
+| P15 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the map and then at the leader. |
+| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The leader turns fully toward Akira, keeping the table between them. |
+| P17 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's jaw tightens. |
+| P18 | — | No named character reference detected | Not separately stated | The leader does not soften the boundary. |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren watches Akira, not restraining him physically. |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira exhales and looks back at the map. |
+| P21 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine places a blank field log on the visitor-side table. |
+| P22 | — | No named character reference detected | Not separately stated | The page shows separate columns for observation, source, confirmation, and unknowns. |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira picks up the notebook from the visitor-side table, not any restricted file. |
+| P24 | — | No named character reference detected | Not separately stated | The leader answers immediately. |
+| P25 | — | No named character reference detected | Not separately stated | Three simple team signals are displayed: stop, regroup, withdraw. No complex code or hidden markings. |
+| P26 | — | No named character reference detected | Not separately stated | Reina demonstrates the hand signal for stop without moving from her position. |
+| P27 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien indicates the retreat marker on the map. |
+| P28 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine marks the boundary of the known reading zone. |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira glances at a blank surveillance strip. |
+| P30 | — | Seraphine Noctis [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Several time blocks are absent from the surveillance timeline. No deletion notice or culprit is shown. |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the gap. |
+| P32 | — | No named character reference detected | Not separately stated | The leader closes the map layer showing the missing blocks. |
+| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira turns to the team leader. |
+| P34 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the report summary. |
+| P35 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Amaya Kurogane [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md` | Not separately stated | Akira takes the answer in, disappointed but not surprised. |
+| P36 | — | No named character reference detected | Not separately stated | The leader keeps the discussion focused on the assignment. |
+| P37 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko floats behind a marked alcove rail, eyeing the map. |
+| P38 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | The leader looks toward Miko but does not invite it to the active team table. |
+| P39 | — | Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png` | Not separately stated | Miko's charms bob as it nods. |
+| P40 | — | Kael Veyron [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Not separately stated | At the far edge of the briefing room, Kael Veyron stands briefly near the doorway, watching the district route map. |
+| P41 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Kael Veyron [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Not separately stated | Akira notices Kael but does not leave his position. |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren follows Akira's gaze, then checks the official roster display. |
+| P43 | — | Kael Veyron [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Kael Veyron sheet.png` | Not separately stated | Kael's gaze rests on the blank surveillance strip for a moment. He then turns and leaves without speaking to the team. |
+| P44 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the route geometry while Reina traces the accessible perimeter with her eyes. |
+| P45 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine clips her specimen capsule securely to her belt and closes the field notebook. |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren hands Akira a plain field log and a simple route board. |
+| P47 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira checks the empty columns in the log. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Miko [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Miko.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The team leader stands at the head of the table; Reina, Lucien, Seraphine, Soren, and Akira are placed in their assigned positions. Miko remains in the visitor alcove. |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Reina signals front line; Lucien indicates analysis; Seraphine holds the evidence log; Soren stands beside Akira. |
+| P50 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes his notebook, accepting the assignment. |
+| P51 | — | No named character reference detected | Not separately stated | The map zooms toward the abandoned service district. A blank strip remains where several surveillance records should be. |
+| P52 | — | No named character reference detected | Not separately stated | The route line ends beside the missing surveillance records. The team is reflected faintly in the map surface. |
 
 ### chapter 049 the abandoned district
 
 Source: `09_EPISODES/chapter_049_the_abandoned_district.md` · Blob SHA: `38266746578aa475f7aae7a4af0b3af12a1dbeb4` · Unique panel IDs: **54**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | The unnamed abandoned district sits beneath a pale overcast sky. Quiet streets, shuttered storefronts, maintenance barriers, and an old service road establish the route. |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | The team stops at the south perimeter entry. Reina checks the street ahead while the leader reviews the perimeter markers. |
-| P03 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren indicates the observer boundary painted on the safe side of the route. |
-| P04 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks down at the lane marker, then toward the quiet street. |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | The team advances north along the main street in controlled spacing. Shuttered shops line both sides. |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | A shop shutter is closed, but a narrow clean strip cuts through dust near its lower edge. |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | Reina checks the shutter and adjacent access point without opening either. |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | The leader marks the observation on a handheld route board. |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | A maintenance barrier has been shifted from its old position; two pale wheel tracks cross the dust behind it. |
-| P10 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the shifted barrier and wheel tracks from behind the observer lane. |
-| P11 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien studies a faint residue trace near the curb without stepping over the marked boundary. |
-| P12 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's rune focus emits a small steady geometric marker, projecting a thin outline over the visible trace. |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | The trace appears as several separated patches along the curb, not one continuous pool. |
-| P14 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the trace pattern to a summary from the laboratory record, keeping the two records visibly separate. |
-| P15 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the mapped trace, then at the district route. |
-| P16 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine nods. |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | The team map shows separate readings along the street and east curb, with no single building at the center. |
-| P18 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the positions, tracing the route visually without touching the map. |
-| P19 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira points from the observer lane toward the sequence of access covers. |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | The leader checks the map and asks for a confirmation before changing the route. |
-| P21 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's route notes align with the existing markers along the east curb. |
-| P22 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the pattern and avoids naming a source. |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | Reina checks the first access cover from a safe distance, keeping the team formation intact. |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | Dust around the cover is disturbed in a narrow crescent. The cover itself remains seated. |
-| P25 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the marker's outline from the safe side. |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | The leader gestures for the group to continue along the public route. |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | The team passes two more access covers. Each has a small disturbance in the dust, but neither is open. |
-| P28 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the repeated dust disturbance and keeps the direction marked as uncertain. |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | The street opens onto a small service junction. A maintenance cart track crosses the dust and disappears toward the north passage. |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | Reina signals the team to pause and checks both side streets. |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | The leader receives a perimeter confirmation from the outer watch. The immediate search zone is clear of civilians at this time. |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | The leader acknowledges the report and keeps the team moving. |
-| P33 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira glances at the empty storefronts. |
-| P34 | — | Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren looks toward the wheel tracks. |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | The barrier's old dust outline remains visible beside its current position. A clean rectangle suggests it was moved recently. |
-| P36 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira photographs the barrier from the permitted route using an approved basic field recorder. |
-| P37 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the trace intensity marks along the route. |
-| P38 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's mapping marker becomes slightly brighter near the north bend, still controlled and stable. |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | The leader checks the retreat route before approving the next short advance. |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | The group advances toward the north end of the street. The service conduit route bends beside a low utility structure. |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | A narrow strip of dust has been swept from the lower door edge. A small status light remains on. |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | Reina checks the door from the side, keeping clear of the opening. |
-| P43 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the clean strip and status light separately. |
-| P44 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine looks toward the narrow service conduit line. |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | A distant metallic sound echoes from the underground maintenance passage beyond the utility structure. |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | Reina raises a closed fist to signal stop. The team halts. |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | The leader checks the team and the retreat route. |
-| P48 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira listens from behind the observer boundary, notebook held close. |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | A second metallic sound comes from deeper inside the maintenance passage, followed by silence. |
-| P50 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the passage location with the route readings. |
-| P51 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The leader approaches only to the established safe threshold with Reina ahead and the others held back. |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | A heavy sealed access door stands slightly ajar. The seal strip is split inward, and the gap is dark. No movement is visible. |
-| P53 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira's gaze fixes on the inward-split seal. Soren remains beside him, holding the observer boundary. |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | The team holds position around the partly open door. The black gap fills the upper portion of the vertical frame, while the observer line remains visible below. |
+| P01 | — | No named character reference detected | Not separately stated | The unnamed abandoned district sits beneath a pale overcast sky. Quiet streets, shuttered storefronts, maintenance barriers, and an old service road establish the route. |
+| P02 | — | No named character reference detected | Not separately stated | The team stops at the south perimeter entry. Reina checks the street ahead while the leader reviews the perimeter markers. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren indicates the observer boundary painted on the safe side of the route. |
+| P04 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks down at the lane marker, then toward the quiet street. |
+| P05 | — | No named character reference detected | Not separately stated | The team advances north along the main street in controlled spacing. Shuttered shops line both sides. |
+| P06 | — | No named character reference detected | Not separately stated | A shop shutter is closed, but a narrow clean strip cuts through dust near its lower edge. |
+| P07 | — | No named character reference detected | Not separately stated | Reina checks the shutter and adjacent access point without opening either. |
+| P08 | — | No named character reference detected | Not separately stated | The leader marks the observation on a handheld route board. |
+| P09 | — | No named character reference detected | Not separately stated | A maintenance barrier has been shifted from its old position; two pale wheel tracks cross the dust behind it. |
+| P10 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the shifted barrier and wheel tracks from behind the observer lane. |
+| P11 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien studies a faint residue trace near the curb without stepping over the marked boundary. |
+| P12 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's rune focus emits a small steady geometric marker, projecting a thin outline over the visible trace. |
+| P13 | — | No named character reference detected | Not separately stated | The trace appears as several separated patches along the curb, not one continuous pool. |
+| P14 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the trace pattern to a summary from the laboratory record, keeping the two records visibly separate. |
+| P15 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the mapped trace, then at the district route. |
+| P16 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine nods. |
+| P17 | — | No named character reference detected | Not separately stated | The team map shows separate readings along the street and east curb, with no single building at the center. |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the positions, tracing the route visually without touching the map. |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira points from the observer lane toward the sequence of access covers. |
+| P20 | — | No named character reference detected | Not separately stated | The leader checks the map and asks for a confirmation before changing the route. |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's route notes align with the existing markers along the east curb. |
+| P22 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the pattern and avoids naming a source. |
+| P23 | — | No named character reference detected | Not separately stated | Reina checks the first access cover from a safe distance, keeping the team formation intact. |
+| P24 | — | No named character reference detected | Not separately stated | Dust around the cover is disturbed in a narrow crescent. The cover itself remains seated. |
+| P25 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the marker's outline from the safe side. |
+| P26 | — | No named character reference detected | Not separately stated | The leader gestures for the group to continue along the public route. |
+| P27 | — | No named character reference detected | Not separately stated | The team passes two more access covers. Each has a small disturbance in the dust, but neither is open. |
+| P28 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the repeated dust disturbance and keeps the direction marked as uncertain. |
+| P29 | — | No named character reference detected | Not separately stated | The street opens onto a small service junction. A maintenance cart track crosses the dust and disappears toward the north passage. |
+| P30 | — | No named character reference detected | Not separately stated | Reina signals the team to pause and checks both side streets. |
+| P31 | — | No named character reference detected | Not separately stated | The leader receives a perimeter confirmation from the outer watch. The immediate search zone is clear of civilians at this time. |
+| P32 | — | No named character reference detected | Not separately stated | The leader acknowledges the report and keeps the team moving. |
+| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira glances at the empty storefronts. |
+| P34 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren looks toward the wheel tracks. |
+| P35 | — | No named character reference detected | Not separately stated | The barrier's old dust outline remains visible beside its current position. A clean rectangle suggests it was moved recently. |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira photographs the barrier from the permitted route using an approved basic field recorder. |
+| P37 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the trace intensity marks along the route. |
+| P38 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's mapping marker becomes slightly brighter near the north bend, still controlled and stable. |
+| P39 | — | No named character reference detected | Not separately stated | The leader checks the retreat route before approving the next short advance. |
+| P40 | — | No named character reference detected | Not separately stated | The group advances toward the north end of the street. The service conduit route bends beside a low utility structure. |
+| P41 | — | No named character reference detected | Not separately stated | A narrow strip of dust has been swept from the lower door edge. A small status light remains on. |
+| P42 | — | No named character reference detected | Not separately stated | Reina checks the door from the side, keeping clear of the opening. |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the clean strip and status light separately. |
+| P44 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine looks toward the narrow service conduit line. |
+| P45 | — | No named character reference detected | Not separately stated | A distant metallic sound echoes from the underground maintenance passage beyond the utility structure. |
+| P46 | — | No named character reference detected | Not separately stated | Reina raises a closed fist to signal stop. The team halts. |
+| P47 | — | No named character reference detected | Not separately stated | The leader checks the team and the retreat route. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira listens from behind the observer boundary, notebook held close. |
+| P49 | — | No named character reference detected | Not separately stated | A second metallic sound comes from deeper inside the maintenance passage, followed by silence. |
+| P50 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the passage location with the route readings. |
+| P51 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The leader approaches only to the established safe threshold with Reina ahead and the others held back. |
+| P52 | — | No named character reference detected | Not separately stated | A heavy sealed access door stands slightly ajar. The seal strip is split inward, and the gap is dark. No movement is visible. |
+| P53 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira's gaze fixes on the inward-split seal. Soren remains beside him, holding the observer boundary. |
+| P54 | — | No named character reference detected | Not separately stated | The team holds position around the partly open door. The black gap fills the upper portion of the vertical frame, while the observer line remains visible below. |
 
 ### chapter 050 cursed spirit
 
 Source: `09_EPISODES/chapter_050_cursed_spirit.md` · Blob SHA: `b5d95b9c5654df47984de8db5dad6bfb5d4d1672` · Unique panel IDs: **48**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | Wide vertical establishing shot from behind the team: the ajar maintenance door opens onto a narrow concrete stairwell descending into darkness. The team leader raises a closed fist; everyone freezes. |
-| P02 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Over-shoulder on Soren checking Akira's position behind the marked observer line. Akira's bag remains closed and secured; the wrapped Moonveil Pendant is not shown reacting. |
-| P03 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Low angle on the door's lower hinge: fine dust lies undisturbed outside but a narrow smear runs outward from the stairwell. Seraphine studies it without touching. |
-| P04 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Medium shot: the team leader deploys a small passive marker at the threshold, outside the stairwell. Reina takes the forward position; Lucien waits with one hand ready but inactive. |
-| P05 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Close-up on Seraphine's handheld reader: several uneven bars rise and fall, never stabilizing. |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | View down the stairwell from the upper landing. A faint charcoal haze shifts against the far wall, then withdraws. No full shape is visible. |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | Close-up on Reina's eyes narrowing; she lowers her center of gravity without advancing. |
-| P08 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Medium two-shot: Lucien looks from the stairwell to the marked floor plan. |
-| P09 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira POV from behind the line: the haze leaves a brief dark trace along the wall, then the trace breaks into separate flecks. He records the sequence on his approved device. |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | Close-up on the leader's hand signaling silence. The team listens. From below comes a scrape, then three quick taps. |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | Vertical reveal: a long narrow hand-like silhouette appears around the stairwell corner, fingers briefly touching the wall before withdrawing. Keep anatomy incomplete and partially obscured. No gore. |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | Reina steps half a pace into the landing's safe forward zone, Aura reinforcement appearing as a restrained close-fitting sheen along forearms and shins. |
-| P13 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien angles two fingers toward the lower turn; a thin geometric Arcana plane forms across only the passage width, leaving a clear retreat gap behind the team. |
-| P14 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the reader against the wall residue, keeping distance. |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | Medium shot on the stairwell: the Cursed Spirit emerges in a broken, incomplete silhouette—tall charcoal mass, fractured pale mask partly visible, one narrow crimson slit, one elongated arm. Keep torso and lower body obs |
-| P16 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Close-up on Akira's face as the scale registers; he instinctively leans back but stays behind the line. |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | Wide action composition: the spirit lunges toward the landing; Reina intercepts with a compact forearm guard, redirecting rather than striking through. |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | Detail on Reina's planted boot and controlled Aura reinforcement. Her rear foot stays within the marked safe zone. |
-| P19 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's barrier catches the spirit's trailing mass, bending slightly but holding. The retreat gap remains open. |
-| P20 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine watches the residue stream rather than the creature's mask. |
-| P21 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records a time mark and draws a simple route arrow on his screen, without leaving the observer boundary. |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | The spirit presses against the barrier; its outline separates into several overlapping fragments. Close camera, non-graphic. |
-| P23 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien adjusts one anchor with a small wrist turn. The barrier narrows but remains stable. |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | Reina gives ground by one measured step, keeping the creature facing her and away from the outer corridor. |
-| P25 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Overhead view of the landing: team positions form a controlled shallow arc; Akira is visibly behind the marked line with Soren beside him. The leader signals no advance. |
-| P26 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the pulse timing to the reader display. |
-| P27 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices a dark mark on one floor tile as the spirit passes over it; the mark briefly darkens, then fades. He zooms his recording, not the actual mark. |
-| P28 | — | Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Close-up on Soren, firm and immediate. |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | The spirit recoils from Reina's guard and slides backward down two steps, leaving a thin residue trail. |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | Reina holds position rather than pursuing. |
-| P31 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien maintains the barrier as the creature slips along its edge. The plane's lower corner flickers once. |
-| P32 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader glances to Seraphine. |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | The spirit suddenly strikes the barrier with its elongated arm. The plane fractures into angular light segments, not shattering outward. |
-| P34 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien drops one anchor before the construct destabilizes. The retreat gap remains open. |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | Reina pivots to shield the exposed side while keeping her footing. |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | Wide vertical shot: the entity's incomplete silhouette folds through the gap between barrier and wall, slipping toward a lower service corridor rather than crossing the team's line. |
-| P37 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira tracks the retreat with his eyes but does not move. |
-| P38 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine studies the pulse display; the strongest reading shifts toward the lower passage. |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | The team leader orders a controlled reposition to the upper landing. |
-| P40 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Reina backs out facing the passage, Aura still controlled. Lucien lets the barrier dissolve cleanly rather than leave a residual construct. |
-| P41 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren looks at the screen, then at Akira. |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | At the corridor mouth, the team regroups. The leader confirms all personnel are present; no civilian is visible in the immediate sweep zone. |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | Reina flexes one arm once, testing movement after the block; no injury is shown or declared. |
-| P44 | — | Lucien Valcrest → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien examines the fading geometry in his palm, concerned by the changed contact pattern. |
-| P45 | — | Seraphine Noctis → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine points to the floor plan, marking only the repeated tile location and lower passage. |
-| P46 | — | Akira Kurogane → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's screen still shows the same floor tile marker from the earlier return. He does not connect it to the reader's pulse or assign a cause; he leaves the note as a repeated location only. |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | The leader orders a perimeter hold and requests a second controlled approach plan. |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | Final long shot from the upper landing: below, the fractured mask edge appears for a moment in darkness, angled toward the marked tile. The red slit narrows. Cliffhanger image suggests guarding or returning, not a confir |
+| P01 | — | No named character reference detected | Not separately stated | Wide vertical establishing shot from behind the team: the ajar maintenance door opens onto a narrow concrete stairwell descending into darkness. The team leader raises a closed fist; everyone freezes. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Over-shoulder on Soren checking Akira's position behind the marked observer line. Akira's bag remains closed and secured; the wrapped Moonveil Pendant is not shown reacting. |
+| P03 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Low angle on the door's lower hinge: fine dust lies undisturbed outside but a narrow smear runs outward from the stairwell. Seraphine studies it without touching. |
+| P04 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Medium shot: the team leader deploys a small passive marker at the threshold, outside the stairwell. Reina takes the forward position; Lucien waits with one hand ready but inactive. |
+| P05 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Close-up on Seraphine's handheld reader: several uneven bars rise and fall, never stabilizing. |
+| P06 | — | No named character reference detected | Not separately stated | View down the stairwell from the upper landing. A faint charcoal haze shifts against the far wall, then withdraws. No full shape is visible. |
+| P07 | — | No named character reference detected | Not separately stated | Close-up on Reina's eyes narrowing; she lowers her center of gravity without advancing. |
+| P08 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Medium two-shot: Lucien looks from the stairwell to the marked floor plan. |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira POV from behind the line: the haze leaves a brief dark trace along the wall, then the trace breaks into separate flecks. He records the sequence on his approved device. |
+| P10 | — | No named character reference detected | Not separately stated | Close-up on the leader's hand signaling silence. The team listens. From below comes a scrape, then three quick taps. |
+| P11 | — | No named character reference detected | Not separately stated | Vertical reveal: a long narrow hand-like silhouette appears around the stairwell corner, fingers briefly touching the wall before withdrawing. Keep anatomy incomplete and partially obscured. No gore. |
+| P12 | — | No named character reference detected | Not separately stated | Reina steps half a pace into the landing's safe forward zone, Aura reinforcement appearing as a restrained close-fitting sheen along forearms and shins. |
+| P13 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien angles two fingers toward the lower turn; a thin geometric Arcana plane forms across only the passage width, leaving a clear retreat gap behind the team. |
+| P14 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the reader against the wall residue, keeping distance. |
+| P15 | — | No named character reference detected | Not separately stated | Medium shot on the stairwell: the Cursed Spirit emerges in a broken, incomplete silhouette—tall charcoal mass, fractured pale mask partly visible, one narrow crimson slit, one elongated arm. Keep torso and lower body obs |
+| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [SPEAKER/MENTION — VISIBILITY CHECK] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Close-up on Akira's face as the scale registers; he instinctively leans back but stays behind the line. |
+| P17 | — | No named character reference detected | Not separately stated | Wide action composition: the spirit lunges toward the landing; Reina intercepts with a compact forearm guard, redirecting rather than striking through. |
+| P18 | — | No named character reference detected | Not separately stated | Detail on Reina's planted boot and controlled Aura reinforcement. Her rear foot stays within the marked safe zone. |
+| P19 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's barrier catches the spirit's trailing mass, bending slightly but holding. The retreat gap remains open. |
+| P20 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine watches the residue stream rather than the creature's mask. |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records a time mark and draws a simple route arrow on his screen, without leaving the observer boundary. |
+| P22 | — | No named character reference detected | Not separately stated | The spirit presses against the barrier; its outline separates into several overlapping fragments. Close camera, non-graphic. |
+| P23 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien adjusts one anchor with a small wrist turn. The barrier narrows but remains stable. |
+| P24 | — | No named character reference detected | Not separately stated | Reina gives ground by one measured step, keeping the creature facing her and away from the outer corridor. |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Overhead view of the landing: team positions form a controlled shallow arc; Akira is visibly behind the marked line with Soren beside him. The leader signals no advance. |
+| P26 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the pulse timing to the reader display. |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices a dark mark on one floor tile as the spirit passes over it; the mark briefly darkens, then fades. He zooms his recording, not the actual mark. |
+| P28 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Close-up on Soren, firm and immediate. |
+| P29 | — | No named character reference detected | Not separately stated | The spirit recoils from Reina's guard and slides backward down two steps, leaving a thin residue trail. |
+| P30 | — | No named character reference detected | Not separately stated | Reina holds position rather than pursuing. |
+| P31 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien maintains the barrier as the creature slips along its edge. The plane's lower corner flickers once. |
+| P32 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader glances to Seraphine. |
+| P33 | — | No named character reference detected | Not separately stated | The spirit suddenly strikes the barrier with its elongated arm. The plane fractures into angular light segments, not shattering outward. |
+| P34 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien drops one anchor before the construct destabilizes. The retreat gap remains open. |
+| P35 | — | No named character reference detected | Not separately stated | Reina pivots to shield the exposed side while keeping her footing. |
+| P36 | — | No named character reference detected | Not separately stated | Wide vertical shot: the entity's incomplete silhouette folds through the gap between barrier and wall, slipping toward a lower service corridor rather than crossing the team's line. |
+| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira tracks the retreat with his eyes but does not move. |
+| P38 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine studies the pulse display; the strongest reading shifts toward the lower passage. |
+| P39 | — | No named character reference detected | Not separately stated | The team leader orders a controlled reposition to the upper landing. |
+| P40 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Reina backs out facing the passage, Aura still controlled. Lucien lets the barrier dissolve cleanly rather than leave a residual construct. |
+| P41 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren looks at the screen, then at Akira. |
+| P42 | — | No named character reference detected | Not separately stated | At the corridor mouth, the team regroups. The leader confirms all personnel are present; no civilian is visible in the immediate sweep zone. |
+| P43 | — | No named character reference detected | Not separately stated | Reina flexes one arm once, testing movement after the block; no injury is shown or declared. |
+| P44 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien examines the fading geometry in his palm, concerned by the changed contact pattern. |
+| P45 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine points to the floor plan, marking only the repeated tile location and lower passage. |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's screen still shows the same floor tile marker from the earlier return. He does not connect it to the reader's pulse or assign a cause; he leaves the note as a repeated location only. |
+| P47 | — | No named character reference detected | Not separately stated | The leader orders a perimeter hold and requests a second controlled approach plan. |
+| P48 | — | No named character reference detected | Not separately stated | Final long shot from the upper landing: below, the fractured mask edge appears for a moment in darkness, angled toward the marked tile. The red slit narrows. Cliffhanger image suggests guarding or returning, not a confir |
 
 ### chapter 051 the wrong move
 
 Source: `09_EPISODES/chapter_051_the_wrong_move.md` · Blob SHA: `aa3411fabfc2e5facdc90fd6a7059dd43347ed0a` · Unique panel IDs: **51**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | Wide shot of the upper service corridor: the team has reset behind a concrete corner. The stairwell remains visible at a distance; no one advances. Dialogue: LEADER: “We have one controlled observation window. No improvi |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Close-up on Akira reviewing his three return timestamps. He overlays the floor tile positions from his own notes, not a supernatural interface. Dialogue: AKIRA: “Same tile. Similar interval. It has to be a cycle.” |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren notices the word cycle on Akira's screen. Dialogue: SOREN: “You have three observations, not a rule.” |
+| P04 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira looks toward the stairwell, frustration restrained. Dialogue: AKIRA: “If we wait, it gets another opening.” SOREN: “That is not evidence.” |
+| P05 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine explains while watching her reader. Dialogue: SERAPHINE: “The signal spikes when it returns. That could be a fixed anchor, a relay, or a reaction to the floor. We have not isolated which.” |
+| P06 | — | No named character reference detected | Not separately stated | Reina rolls one shoulder and resets her stance. Dialogue: REINA: “Give me a confirmed position. Not a guess.” |
+| P07 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien sketches a revised narrow barrier on the map, leaving two anchor points marked provisional. Dialogue: LUCIEN: “I can hold one side while we withdraw. I cannot cover a moving gap and the stairwell together.” |
+| P08 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Akira studies the route: if Reina shifts one step left, the apparent return lane would open for Lucien's barrier. His expression tightens. No confirmation sought. |
+| P09 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Over-shoulder on Akira's device: he drafts a message, deletes it, then looks up at the live scene. The timing appears to repeat. SFX: tap. |
+| P10 | — | No named character reference detected | Not separately stated | The entity's fractured silhouette reappears at the lower turn, partially masked by a railing. Its arm touches the wall near the same tile. SFX: scrape. |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira sees the familiar sequence and mistakes it for the start of a stable interval. Dialogue: AKIRA: “Now. Reina, shift left—open the return lane.” |
+| P12 | — | No named character reference detected | Not separately stated | Reina hears the instruction and turns in surprise. Dialogue: REINA: “Who authorized that?” |
+| P13 | — | No named character reference detected | Not separately stated | The team leader starts to raise a stop signal, but the spirit's movement begins before the command is completed. Dialogue: LEADER: “Hold your—” |
+| P14 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Reina shifts half a step left, reacting to Akira's call before she can verify with the leader. The front line opens slightly. |
+| P15 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien sees the unexpected gap and moves one hand to compensate, splitting his attention between barrier anchors. Dialogue: LUCIEN: “That is not the agreed formation!” |
+| P16 | — | No named character reference detected | Not separately stated | The spirit does not follow its prior return path. Its silhouette snaps sideways toward the newly exposed flank. Keep movement readable, no gore. SFX: KSHH. |
+| P17 | — | No named character reference detected | Not separately stated | Reina pivots back and blocks the strike with reinforced forearm and shoulder line. The impact drives her out of her assigned mark. SFX: THOOM. |
+| P18 | — | No named character reference detected | Not separately stated | Close-up on Reina's boot scraping across the concrete as she catches balance. Her Aura flickers but remains controlled. Dialogue: REINA: “I have it—hold position!” |
+| P19 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's left barrier anchor slips from its marked point. The Arcana plane twists and loses a corner. Dialogue: LUCIEN: “Anchor one is gone!” |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Wide shot: the formation is no longer a shallow arc; Reina is displaced, Lucien is compensating, and the leader must cover the exposed corridor. Akira remains behind the observer line. |
+| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's face registers the consequence. Dialogue: AKIRA: “I called the shift. I thought the interval—” |
+| P22 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren cuts him off without leaving the observer boundary. Dialogue: SOREN: “Do not move. Do not add another instruction.” |
+| P23 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | The team leader issues a clear fallback order. Dialogue: LEADER: “All units, fallback to the defensible corridor. Lucien, collapse the unstable plane on my mark.” |
+| P24 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien counts under his breath, trying to maintain one safe edge. Dialogue: LUCIEN: “Three seconds. I need three.” |
+| P25 | — | No named character reference detected | Not separately stated | Reina retreats facing the spirit, keeping it from following the team into the narrowest passage. Dialogue: REINA: “Move behind me. Now.” |
+| P26 | — | No named character reference detected | Not separately stated | The spirit presses toward the opening but does not fully cross the threshold. Its fragmented outline flickers near the same floor mark. SFX: krr. |
+| P27 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine withdraws with the reader held steady, eyes on the pulse sequence rather than the creature. Dialogue: SERAPHINE: “The peak is not synchronized with the movement I expected.” |
+| P28 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien releases the unstable barrier in a controlled collapse; angular planes fold inward and vanish. No explosion. SFX: tnn— |
+| P29 | — | No named character reference detected | Not separately stated | The team reaches the defensible corridor. The leader checks the count and confirms everyone is present. Dialogue: LEADER: “Report injuries and equipment.” |
+| P30 | — | No named character reference detected | Not separately stated | Reina lowers her guard only after the corridor is secured. She is shaken and annoyed, but not gravely injured. Dialogue: REINA: “I blocked it. I lost the mark because I followed an unconfirmed call.” |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks directly at her, no defensive sarcasm. Dialogue: AKIRA: “That call was mine. I had no authority to move you.” |
+| P32 | — | No named character reference detected | Not separately stated | Reina holds his gaze. Dialogue: REINA: “You saw a pattern. You didn't verify what it meant.” |
+| P33 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks his construct notes and points to the missing anchor location. Dialogue: LUCIEN: “The barrier failed where the formation changed. I cannot say the spirit caused the anchor loss by itself.” |
+| P34 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the pulse peaks to the floor mark sequence. Dialogue: SERAPHINE: “The entity's return and the signal peak are related. The direction of cause remains unknown.” |
+| P35 | — | No named character reference detected | Not separately stated | The leader makes the chain of command explicit. Dialogue: LEADER: “Only command changes formation. Observers report; they do not issue floor orders.” |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods and opens his incident log. Dialogue: AKIRA: “I will record the call, the assumption, and the result. No softened wording.” |
+| P37 | — | No named character reference detected | Not separately stated | Close-up of his log: “Three returns observed. Assumed stable interval. No confirmation. Unauthorized route instruction. Formation displaced.” |
+| P38 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren stands beside him, voice low but firm. Dialogue: SOREN: “A correct-looking pattern can still be incomplete.” |
+| P39 | — | No named character reference detected | Not separately stated | Reina sits briefly against the corridor wall to reset her breathing; no visible injury detail. Dialogue: REINA: “Next time, report what you see. Let command decide what it means.” |
+| P40 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien sketches the barrier's lost anchor and the spirit's altered approach. Dialogue: LUCIEN: “Its route changed before the barrier lost the point. I need the timing checked.” |
+| P41 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine identifies a stronger pulse from below, aligned with a fixed section of the floor plan rather than the visible creature. Dialogue: SERAPHINE: “There is a fixed curse anchor. The exact position is still unclear. |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the pulse timestamps with the creature's movements. He notices the signal peaks slightly before the return, not after. Dialogue: AKIRA: “The spike comes first. I had the order backward.” |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The leader asks for certainty. Dialogue: LEADER: “Can you identify the anchor?” AKIRA: “No. Only the order of two visible events.” |
+| P44 | — | No named character reference detected | Not separately stated | The corridor's overhead utility lights dim in a staggered sequence, one fixture after another toward the team. SFX: tik… tik… tik… |
+| P45 | — | No named character reference detected | Not separately stated | Wide vertical shot: the far end of the retreat corridor bends visually by a few degrees; parallel wall seams no longer align. Keep it localized and architectural, not a portal or time effect. |
+| P46 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine's reader rises sharply while the spirit remains out of sight. Dialogue: SERAPHINE: “The anchor is active again.” |
+| P47 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien braces his hand near the wall but does not deploy a new barrier without command. Dialogue: LUCIEN: “I can stabilize a boundary if we know which edge is real.” |
+| P48 | — | No named character reference detected | Not separately stated | Reina returns to the front mark, cautious and disciplined. Dialogue: REINA: “No one changes position without the leader.” |
+| P49 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira watches the floor seams, not the darkness. He keeps his hands still and reports only the observed sequence. Dialogue: AKIRA: “The distortion begins at the third light. It hasn't reached this mark yet.” |
+| P50 | — | No named character reference detected | Not separately stated | The leader signals the team to hold at the corridor's defensible point. Dialogue: LEADER: “Nobody advances. Prepare to move on my signal.” |
+| P51 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Final vertical panel: the third utility light flashes; a thin angular mark appears beneath the floor's surface and the corridor's far wall shifts out of alignment. Akira's eyes widen, but he does not move. Cliffhanger: t |
 
 ### chapter 052 broken formation
 
 Source: `09_EPISODES/chapter_052_broken_formation.md` · Blob SHA: `195147b82d7a015a1b8acd1c4e148132eb581f8f` · Unique panel IDs: **54**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | Direct continuation of Chapter 051. The third utility light flashes and the far wall shifts out of alignment. The team holds at the defensible point. SFX: KLIK—KRR. |
+| P02 | — | No named character reference detected | Not separately stated | Wide vertical shot: the corridor appears to fold into two overlapping perspectives. The physical walls remain intact; their seams simply no longer line up visually. |
+| P03 | — | No named character reference detected | Not separately stated | The leader raises a closed fist. Dialogue: LEADER: “Hold. No one follows the corridor's apparent depth.” |
+| P04 | — | No named character reference detected | Not separately stated | Reina braces at the front mark, facing the distorted passage. Dialogue: REINA: “The left edge is moving. I can hold this opening, not the whole corridor.” |
+| P05 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks at the remaining barrier geometry. One anchor marker is dark and empty. Dialogue: LUCIEN: “I have one stable point. The other is still gone.” |
+| P06 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the reader. The pulse rises before the visible distortion shifts. Dialogue: SERAPHINE: “The signal is leading the movement again.” |
+| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren positions himself between Akira and the active zone. Dialogue: SOREN: “Stay behind the mark. Do not step toward the light.” |
+| P08 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the floor seams and keeps both feet behind the observer line. Dialogue: AKIRA: “The seam moved. The floor under us didn't.” |
+| P09 | — | No named character reference detected | Not separately stated | The leader glances back at him. Dialogue: LEADER: “Record it. No interpretation yet.” |
+| P10 | — | No named character reference detected | Not separately stated | The distortion thickens across the corridor. Reina is still visible, but her outline is split by a wavering vertical band. No teleportation or duplicate body. |
+| P11 | — | No named character reference detected | Not separately stated | Reina tests the passage with a short step and stops when the apparent distance changes. Dialogue: REINA: “The view is lying about the gap.” |
+| P12 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien extends the remaining barrier edge only a short distance. The plane shivers and stops. SFX: TNN. |
+| P13 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Close-up: a hairline fracture travels along the Arcana plane. Dialogue: LUCIEN: “That is the limit. I cannot extend it.” |
+| P14 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader gives a two-part hand signal. Dialogue: LEADER: “Reina, hold the near threshold. Lucien, keep the edge. Seraphine, read the pulse.” |
+| P15 | — | No named character reference detected | Not separately stated | Reina plants her stance, not attacking. She watches the distortion instead of the spirit's last position. |
+| P16 | — | No named character reference detected | Not separately stated | A fragment of the Cursed Spirit appears beyond the warped seam, then vanishes from sight. Its route remains incomplete and unreadable. |
+| P17 | — | No named character reference detected | Not separately stated | SFX from behind the wall: scrape… scrape. Reina does not pursue it. |
+| P18 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks Akira's position without touching the equipment or crossing the line. Dialogue: SOREN: “Still with me?” AKIRA: “Still here.” |
+| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira writes the time of the light flash in his notebook. His hand remains steady; he does not approach the floor mark. |
+| P20 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine rotates her reader toward the floor plan. Three signal peaks cluster around the same fixed section, but the device cannot resolve depth. Dialogue: SERAPHINE: “The strongest return is below this stretch.” |
+| P21 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader asks: “Below the corridor, or behind the wall?” Seraphine answers: “The readings cannot distinguish that yet.” |
+| P22 | — | No named character reference detected | Not separately stated | A low vibration passes through the corridor. Dust trembles from a ceiling joint. No collapse or falling debris. |
+| P23 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien braces the barrier with both hands. Dialogue: LUCIEN: “I can keep this edge for a few seconds. Not while we move.” |
+| P24 | — | No named character reference detected | Not separately stated | Reina calls across the distorted gap. Dialogue: REINA: “I can see the retreat mark. I cannot trust the distance.” |
+| P25 | — | No named character reference detected | Not separately stated | The leader points to a fixed emergency strip bolted along the near wall, a physical reference that does not shift with the perspective distortion. Dialogue: LEADER: “Use the wall strip. One at a time. No one follows the  |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren checks the strip from Akira's side. It is physically continuous and secure. Dialogue: SOREN: “This edge is real.” |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reports without proposing a move. Dialogue: AKIRA: “The strip stays straight. The floor seam changes behind it.” |
+| P28 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The leader acknowledges the observation with a brief nod, then signals the next movement. Akira does not direct anyone. |
+| P29 | — | No named character reference detected | Not separately stated | Reina takes one controlled step toward the near threshold, keeping her hand on the fixed wall strip. The distortion makes the visible gap appear longer. |
+| P30 | — | No named character reference detected | Not separately stated | A narrow shadow crosses the warped seam. Reina holds instead of striking at an uncertain target. Dialogue: REINA: “Not confirmed. I'm holding.” |
+| P31 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's barrier edge flickers. Dialogue: LUCIEN: “I need the signal to settle or this plane goes.” |
+| P32 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine lowers the reader toward the floor. The signal strengthens near a service conduit cover several metres beyond the team's current reach. Dialogue: SERAPHINE: “There is a fixed point beneath the street-side condu |
+| P33 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | She immediately qualifies it. Dialogue: SERAPHINE: “A physical connection is likely. I cannot identify the object or prove it is the anchor itself.” |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira compares the timestamps from the light flash and signal peak. He marks them separately and does not draw a causal arrow. Dialogue: AKIRA: “The signal rises first. The light follows.” |
+| P35 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine looks at his notes. Dialogue: SERAPHINE: “Good. Keep them as two events until we verify the link.” |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The leader orders a controlled reset. Dialogue: LEADER: “Reina, move on my signal. Lucien, release the edge after she clears. Soren, keep Akira behind the mark.” |
+| P37 | — | No named character reference detected | Not separately stated | Reina moves along the fixed wall strip. The apparent corridor length stretches, but her hand remains in contact with the same physical surface. |
+| P38 | — | No named character reference detected | Not separately stated | A distorted section seems to open beside her. She refuses to enter it. Dialogue: REINA: “That opening has no stable edge.” |
+| P39 | — | No named character reference detected | Not separately stated | The Cursed Spirit's partial outline appears near the conduit direction. It does not fully emerge. SFX: KRRK. |
+| P40 | — | No named character reference detected | Not separately stated | Reina turns her guard toward the visible threat, protecting the route without pursuing. Dialogue: REINA: “I see movement. Holding position.” |
+| P41 | — | No named character reference detected | Not separately stated | The leader confirms the next step. Dialogue: LEADER: “Now. Back to the marked point.” |
+| P42 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien collapses the remaining barrier edge in a controlled release. The plane folds away without an explosion. SFX: TNN—. |
+| P43 | — | No named character reference detected | Not separately stated | Reina clears the distorted section and reaches the defensible side. Her stance is intact; the earlier displacement is not erased from the team's record. |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren keeps Akira stationary until the leader confirms the route. Akira's shoulder remains guarded; no new injury is shown. |
+| P45 | — | No named character reference detected | Not separately stated | The team regroups. The corridor is still distorted, but the false perspective has stopped advancing for the moment. |
+| P46 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader checks each member. Dialogue: LEADER: “Reina?” REINA: “Clear.” “Lucien?” LUCIEN: “Barrier down. Anchor still lost.” “Seraphine?” SERAPHINE: “Signal active.” |
+| P47 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine places the reader beside a simplified floor plan. A small mark flashes in the same region as the rising signal, but its exact depth remains uncertain. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira sees the mark flash, then sees the corridor seam bend a moment later. He writes the sequence without naming a cause. |
+| P49 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader asks Seraphine for the next safe step. She answers: “We need a closer reading of the mark and the buried connection. The spirit is still between us and that point.” |
+| P50 | — | No named character reference detected | Not separately stated | A low scrape comes from the conduit direction. The spirit's partial outline appears at the far edge of the warped corridor. |
+| P51 | — | No named character reference detected | Not separately stated | Reina resets her front stance. Dialogue: REINA: “No one breaks formation. Not for a guess.” |
+| P52 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the mark again. Its flash and the corridor distortion now seem linked, but he cannot explain how. His face shows concentration, not a supernatural glow. |
+| P53 | — | No named character reference detected | Not separately stated | The leader orders the team to hold for one more controlled observation. Dialogue: LEADER: “We have one sequence. Watch the mark, not the shadow.” |
+| P54 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Final vertical panel: the floor mark flashes; the buried signal surges; the corridor bends a fraction later. Akira's notebook captures the order as three separate entries. He looks up, unsettled by the consistency but do |
 
 ### chapter 053 null sight
 
 Source: `09_EPISODES/chapter_053_null_sight.md` · Blob SHA: `cc0941b144a6de17f6bd5a0b0f895bacf80f72de` · Unique panel IDs: **56**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P53 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P54 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P55 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P56 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | Direct continuation of Chapter 052. The floor mark flashes again; the buried signal rises; the corridor bends a fraction later. The team remains at the defensible point. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Close-up on Akira's notebook: three separate entries—MARK FLASH, SIGNAL RISE, CORRIDOR SHIFT. No arrow or causal label. |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks from the notebook to the real floor. Dialogue: AKIRA: “It repeats in the same order.” |
+| P04 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren remains beside him. Dialogue: SOREN: “You can report the order. Don't turn it into a command.” |
+| P05 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods. His shoulder remains guarded; he does not shift his position. |
+| P06 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader studies the passage. Dialogue: LEADER: “Seraphine, can you verify the sequence without moving the team?” |
+| P07 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the reader. Dialogue: SERAPHINE: “The signal rise is consistent. I still cannot prove what the mark activates.” |
+| P08 | — | No named character reference detected | Not separately stated | Reina watches the distorted corridor. Dialogue: REINA: “Then we hold until we know what we're looking at.” |
+| P09 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien checks the empty anchor position on his barrier diagram. Dialogue: LUCIEN: “And we do it without the missing support point.” |
+| P10 | — | No named character reference detected | Not separately stated | The Cursed Spirit's partial outline returns near the conduit. Its movement appears to begin after the floor mark flashes. |
+| P11 | — | No named character reference detected | Not separately stated | The leader orders a short observation window. Dialogue: LEADER: “No advance. Watch the mark and report only what changes.” |
+| P12 | — | No named character reference detected | Not separately stated | A pulse passes through the floor. The mark flashes once, faintly, then dims. |
+| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's view tightens around the mark. Background sound becomes muted; the rest of the corridor remains visible but loses emphasis. |
+| P14 | — | No named character reference detected | Not separately stated | He blinks, trying to refocus. The mark leaves a pale afterimage. This is still ordinary vision, not yet NULL SIGHT. |
+| P15 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The reader's display spikes. Seraphine notices the rise. Dialogue: SERAPHINE: “Signal increase—” |
+| P16 | — | No named character reference detected | Not separately stated | Before she finishes, the corridor seam shifts. The Cursed Spirit begins to return along the same incomplete path. |
+| P17 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's breathing catches. The panel composition narrows to the floor mark, the buried conduit line, and the returning shadow. |
+| P18 | — | No named character reference detected | Not separately stated | A brief, silent panel: ordinary surface details fall into negative space. Three pale structural lines appear—one at the trigger mark, one descending toward a hidden point, and one extending toward the corridor effect. |
+| P19 | — | No named character reference detected | Not separately stated | The lines settle into a single readable relation. No words, symbols, names, or additional information appear. |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Close-up on Akira's eye. The pale lines are reflected only as a visual motif; no glowing pupil or permanent eye change. |
+| P21 | — | No named character reference detected | Not separately stated | The perceived relation clarifies for one instant: the mark is the trigger; a buried physical point is the anchor; the spirit's return path and corridor distortion are the linked effects. |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | A second, faint echo of the same relation begins to form, then breaks apart immediately. Akira cannot inspect another layer. |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The perception ends. Ordinary corridor perspective snaps back. Akira grips his notebook but does not step forward. |
+| P24 | — | No named character reference detected | Not separately stated | Sound returns sharply: the reader chirps, the barrier hums, and the spirit scrapes against the passage. SFX: KRR—TIK. |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira staggers half a step within the observer area. Soren steadies him without pulling him across the line. Dialogue: SOREN: “Akira. Stay here.” |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira presses a hand to his temple. His expression shows acute sensory overload. Do not depict injury or graphic detail. |
+| P27 | — | No named character reference detected | Not separately stated | The leader turns toward him but keeps command of the field. Dialogue: LEADER: “What did you see? Only what you can state.” |
+| P28 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira struggles to form the words. Dialogue: AKIRA: “The mark… then something under it. Then the corridor.” |
+| P29 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine steps closer only to the safe edge, keeping her reader in hand. Dialogue: SERAPHINE: “Was that a sequence, or three separate things?” |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira closes his eyes briefly, trying not to force the perception back. Dialogue: AKIRA: “One connection. I think. I can't see it now.” |
+| P31 | — | No named character reference detected | Not separately stated | The leader says: “Do not try again. Describe the first point.” |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira points from behind the line, without approaching. Dialogue: AKIRA: “The floor mark flashes first.” |
+| P33 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the reader timestamp. The signal rise follows the mark flash within the instrument's resolution. Dialogue: SERAPHINE: “That part matches the record.” |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira continues, slowly. Dialogue: AKIRA: “The mark connects downward. There's a fixed point under the conduit.” |
+| P35 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks at the floor plan. Dialogue: LUCIEN: “A buried anchor?” |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira corrects the certainty. Dialogue: AKIRA: “That's what it looked like. I don't know what the object is.” |
+| P37 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the signal position with the conduit map. Dialogue: SERAPHINE: “The location is consistent with the strongest reading. That supports a buried connection, not its identity.” |
+| P38 | — | No named character reference detected | Not separately stated | The leader asks for the effect. Dialogue: LEADER: “What does the connection do?” |
+| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the distorted passage. Dialogue: AKIRA: “The spirit returns along the path. The corridor bends after the mark flashes.” |
+| P40 | — | No named character reference detected | Not separately stated | Reina watches the entity's partial outline reappear. Dialogue: REINA: “That matches what we've seen. It doesn't tell us how to stop it.” |
+| P41 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira tries to focus on the mark again. The ordinary floor remains ordinary; no pale lines return. He looks unsettled. |
+| P42 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren lowers his voice. Dialogue: SOREN: “Don't chase it. You gave us what you could.” |
+| P43 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira's headache intensifies. He lowers the notebook and steadies his breathing. No second perception occurs. |
+| P44 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine asks whether the relation revealed the source. Akira answers: “No. Only the connection here.” |
+| P45 | — | No named character reference detected | Not separately stated | The leader repeats the report in operational terms. Dialogue: LEADER: “Trigger mark. Likely buried anchor. Return path and corridor distortion as effects. Unverified mechanism.” |
+| P46 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine confirms the wording. Dialogue: SERAPHINE: “That's the strongest statement the evidence allows.” |
+| P47 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien marks the likely conduit region on the map but leaves the anchor symbol as provisional. Dialogue: LUCIEN: “I can plan around a location. I cannot build a counter from a guess.” |
+| P48 | — | No named character reference detected | Not separately stated | Reina keeps her guard on the passage. Dialogue: REINA: “Then the plan waits until the leader approves it.” |
+| P49 | — | No named character reference detected | Not separately stated | The Cursed Spirit presses against the warped threshold. The distortion remains active; NULL SIGHT has not weakened it. |
+| P50 | — | No named character reference detected | Not separately stated | The leader signals a controlled hold. Dialogue: LEADER: “No one advances on this information alone. We verify the physical point first.” |
+| P51 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira attempts to recall the pale lines, but remembers only their order. His notebook shows the three observations in plain words. |
+| P52 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren asks: “Can you see it again?” Akira answers: “No.” |
+| P53 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Close-up on Akira's hand lowering the pencil. Dialogue: AKIRA: “I don't know if I can do it again. I don't even know what I did.” |
+| P54 | — | No named character reference detected | Not separately stated | The leader turns back to the field. Dialogue: LEADER: “Then we treat it as one observation, not a tool.” |
+| P55 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Wide shot: Reina holds the front; Lucien remains without the lost anchor; Seraphine monitors the reader; Soren stays beside Akira. The entity and distortion remain active. The team has information, not victory. |
+| P56 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Final vertical panel: the floor mark dims. Akira's notebook remains open to the three-event sequence, while his other hand rests at his temple. The pale structural lines do not return. Cliffhanger: the team has a new lea |
 
 ### chapter 054 one opening
 
 Source: `09_EPISODES/chapter_054_one_opening.md` · Blob SHA: `b8b75f1506016fa00476811ab8647d6289bd3b95` · Unique panel IDs: **50**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Continue from Chapter 053. Akira sits within the observer boundary, one hand at his temple. The corridor still bends beyond the line. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren places a closed water bottle beside Akira's notebook, not in his hand. “You don't have to stand.” |
+| P03 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks toward the floor mark. “I'm not going closer.” |
+| P04 | — | No named character reference detected | Not separately stated | The team leader watches the passage. “Good. We plan from here.” |
+| P05 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine checks the reader. The signal has settled but not disappeared. |
+| P06 | — | No named character reference detected | Not separately stated | “Same region beneath the conduit,” she says. “The reading supports a fixed point. It doesn't tell me what the point is.” |
+| P07 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien studies his barrier diagram. The lost anchor position remains crossed out. |
+| P08 | — | No named character reference detected | Not separately stated | “I can shape one short diversion,” he says. “Not a full enclosure.” |
+| P09 | — | No named character reference detected | Not separately stated | Reina tests the threshold with her eyes, not her feet. “I can draw its attention. I need a retreat call that everyone recognizes.” |
+| P10 | — | No named character reference detected | Not separately stated | The leader answers: “Two short pulses. No improvisation.” |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira opens his notebook. The three recorded observations remain separate: mark flash, signal rise, corridor shift. |
+| P12 | — | No named character reference detected | Not separately stated | He draws a rough diagram from memory: surface mark, a line toward a buried point, and a line toward the corridor effect. |
+| P13 | — | No named character reference detected | Not separately stated | He writes beneath it: “ONE PERCEPTION — NOT VERIFIED.” The handwriting is uneven. |
+| P14 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine examines the sketch from the safe side of the boundary. “This is what you remember seeing?” |
+| P15 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods. “I can't check it again. Don't build the plan around the drawing alone.” |
+| P16 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine points to the conduit region on her reader. “The location is consistent with my measurements. The rest remains a hypothesis.” |
+| P17 | — | No named character reference detected | Not separately stated | The leader studies the floor plan. “Then we use the location, not the theory.” |
+| P18 | — | No named character reference detected | Not separately stated | A low scrape travels through the corridor. The Cursed Spirit's partial shape returns beyond the bend. |
+| P19 | — | No named character reference detected | Not separately stated | Reina shifts into her assigned front position. “It's watching the threshold.” |
+| P20 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien places a small Arcana marker at the edge of his remaining barrier field. Its light is weaker than before. |
+| P21 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | “Once I divert it, the field will hold briefly,” Lucien says. “I cannot promise a second use.” |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader confirms each role: “Reina draws it left. Lucien opens the passage. Seraphine tracks the signal. Soren keeps Akira here.” |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira raises one finger. “The mark dims before the corridor bends back. There may be a gap after the dimming.” |
+| P24 | — | No named character reference detected | Not separately stated | The leader asks: “Observed how many times?” |
+| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | “Not enough to call it a rule,” Akira replies. “It's one timing estimate.” |
+| P26 | — | No named character reference detected | Not separately stated | The leader nods. “We treat it as a possibility. I call the movement.” |
+| P27 | — | No named character reference detected | Not separately stated | Reina checks the retreat signal with the others. Two short pulses. Everyone repeats it. |
+| P28 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine watches the reader. “Signal is rising.” |
+| P29 | — | No named character reference detected | Not separately stated | The floor mark flashes. The spirit shifts toward Reina. |
+| P30 | — | No named character reference detected | Not separately stated | Reina steps laterally along the marked safe strip, keeping the creature's attention away from the conduit. |
+| P31 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien releases the limited barrier edge. A narrow plane redirects the spirit's path without striking it. |
+| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The leader gives the advance signal. The field team moves as one; Akira remains behind the observer line. |
+| P33 | — | No named character reference detected | Not separately stated | The corridor distortion tightens. The wall reference established in Chapter 052 keeps the team oriented. |
+| P34 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine calls the signal's fall. “Mark dimming—now.” |
+| P35 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | The leader authorizes the next step. Reina holds the spirit's attention while Lucien maintains the narrow opening. |
+| P36 | — | No named character reference detected | Not separately stated | The team reaches a recessed service hatch beneath the street-side conduit. |
+| P37 | — | No named character reference detected | Not separately stated | A second pulse runs through the hatch. The corridor bends again, but the opening remains visible. |
+| P38 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien's barrier plane fractures at one edge. He releases it before it destabilizes. |
+| P39 | — | No named character reference detected | Not separately stated | Reina gives the agreed retreat signal when the spirit turns back toward the passage. |
+| P40 | — | No named character reference detected | Not separately stated | The leader orders a controlled withdrawal to the hatch threshold, not a chase. |
+| P41 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine scans the hatch. “The strongest reading is below this casing.” |
+| P42 | — | No named character reference detected | Not separately stated | A maintenance panel is found beneath a layer of old sealant. Its fasteners are physical, not magical. |
+| P43 | — | No named character reference detected | Not separately stated | The leader authorizes a visual inspection only. No one forces the casing. |
+| P44 | — | No named character reference detected | Not separately stated | Through a narrow gap, a compact relay housing can be seen below the hatch. |
+| P45 | — | No named character reference detected | Not separately stated | A thin secondary layer surrounds it. The layer flickers when the floor mark flashes. |
+| P46 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine records the reading. “This is likely the local relay. I cannot identify who made it.” |
+| P47 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien looks at the secondary layer. “My remaining field can't safely break that.” |
+| P48 | — | No named character reference detected | Not separately stated | The Cursed Spirit presses against the corridor's far edge. The distortion persists. |
+| P49 | — | No named character reference detected | Not separately stated | The leader closes the inspection. “We have the location. We do not have access. Fall back to the defensible point.” |
+| P50 | — | No named character reference detected | Not separately stated | Close on the relay housing beneath its protective layer. A second, fainter pulse travels away from it, deeper than the visible casing. **END CHAPTER 054.** |
 
 ### chapter 055 the first counter
 
 Source: `09_EPISODES/chapter_055_the_first_counter.md` · Blob SHA: `06c2731007056b2882f606bf91de124e1fbc7dc2` · Unique panel IDs: **52**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | Continue at the defensible point outside the hatch. The relay's faint pulse continues beneath its secondary layer. |
+| P02 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine compares the reader's live trace with the last recording. “The local signal is feeding the corridor effect.” |
+| P03 | — | No named character reference detected | Not separately stated | She immediately qualifies it: “That describes the function here. It doesn't identify the designer or the source.” |
+| P04 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader asks what can be safely interrupted. Seraphine points to the relay casing, not the deeper pulse. |
+| P05 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien kneels beside the hatch without touching the secondary layer. “I can stabilize one side while the casing is opened.” |
+| P06 | — | No named character reference detected | Not separately stated | He marks a narrow Arcana brace around the hatch frame. The structure is visibly incomplete. |
+| P07 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | “Short duration,” Lucien says. “If the casing shifts, I release it.” |
+| P08 | — | No named character reference detected | Not separately stated | Reina checks the corridor. The Cursed Spirit moves in and out of its partial outline. |
+| P09 | — | No named character reference detected | Not separately stated | “I'll pull it away from the hatch,” Reina says. “I won't cross the containment marks.” |
+| P10 | — | No named character reference detected | Not separately stated | The leader confirms the plan and names the stop condition: if the spirit crosses the inner mark, the team withdraws. |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren remains beside Akira at the observer boundary. Akira's notebook is open to the rough relay sketch. |
+| P12 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices the sketch's drawn latch positions do not match the visible casing. He says nothing yet. |
+| P13 | — | No named character reference detected | Not separately stated | A floor pulse makes the hatch tremble. The secondary layer brightens. |
+| P14 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine records the timing. “The relay is approaching a local overload.” |
+| P15 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader authorizes the attempt. “Reina, draw it out. Lucien, stabilize. Seraphine, call the signal. No one acts beyond the stop condition.” |
+| P16 | — | No named character reference detected | Not separately stated | Reina moves into the marked lane and makes a controlled noise against the metal barrier. |
+| P17 | — | No named character reference detected | Not separately stated | The Cursed Spirit turns toward her. Its outline drags along the distorted corridor. |
+| P18 | — | No named character reference detected | Not separately stated | Reina retreats by measured steps, keeping the creature inside the marked lane. |
+| P19 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien activates the Arcana brace. A narrow geometric frame holds the hatch casing steady. |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader signals the inspection pair forward. Seraphine remains with the reader; Soren stays with Akira. |
+| P21 | — | No named character reference detected | Not separately stated | The casing is opened only as far as the brace allows. The relay housing is now visible. |
+| P22 | — | No named character reference detected | Not separately stated | A mechanical release assembly sits beneath the secondary layer. Its metal parts are worn unevenly. |
+| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the visible assembly from behind the line. He notices one latch sits lower than the others. |
+| P24 | — | No named character reference detected | Not separately stated | He compares it with the vibration pattern in his notes. “The lower latch is already under strain.” |
+| P25 | — | Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren looks at him. “Report it. Don't touch anything.” |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira points without crossing the line. “That one. The casing shifts whenever the pulse peaks.” |
+| P27 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The leader checks the assembly and asks Seraphine whether the release is consistent with the local reading. |
+| P28 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine answers carefully: “It may interrupt this relay's output. I can't guarantee what happens beyond this chamber.” |
+| P29 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | The leader decides: “Akira can operate the exposed mechanical release from this side. Soren stays with him. Stop on my signal.” |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Soren positions a safety tether and confirms Akira's reach remains inside the protected boundary. |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira hesitates, remembering the Chapter 051 mistake. “If the casing moves, I stop.” |
+| P32 | — | No named character reference detected | Not separately stated | The leader replies: “Correct. You do not improvise.” |
+| P33 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | The signal rises. Seraphine calls the peak. Lucien's brace begins to vibrate. |
+| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reaches the release with a hooked maintenance tool supplied by the field technician. He does not enter the chamber. |
+| P35 | — | No named character reference detected | Not separately stated | He applies steady pressure to the lower latch. It resists, then shifts a fraction. |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The casing jerks. Akira stops immediately. |
+| P37 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien reinforces the brace for one controlled moment. “Now. One movement.” |
+| P38 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The leader gives the signal. Akira completes the short mechanical release. |
+| P39 | — | No named character reference detected | Not separately stated | The secondary layer flickers and collapses inward around the relay housing. |
+| P40 | — | No named character reference detected | Not separately stated | A low pulse travels through the corridor, then cuts off. The floor mark goes dark. |
+| P41 | — | No named character reference detected | Not separately stated | The corridor distortion loosens. Perspective returns to normal, though dust and damage remain. |
+| P42 | — | No named character reference detected | Not separately stated | The Cursed Spirit loses its stable return path. Its outline weakens and becomes less coherent, but it remains present. |
+| P43 | — | No named character reference detected | Not separately stated | Reina retreats behind the inner containment mark. She does not pursue the weakening entity. |
+| P44 | — | No named character reference detected | Not separately stated | The leader orders the established containment sequence. The team forms around the remaining entity at the designated boundary. |
+| P45 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine monitors the reader. “Local support has collapsed. The entity is still registering.” |
+| P46 | — | Lucien Valcrest [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Lucien Valcrest sheet.png` | Not separately stated | Lucien releases the Arcana brace before it fails. The lost barrier anchor remains lost. |
+| P47 | — | No named character reference detected | Not separately stated | The containment field closes around the weakened spirit. It is secured, not destroyed. |
+| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira steps back with Soren. His contribution is entered as a mechanical observation and one authorized release action. |
+| P49 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine photographs the relay casing. A thin branching trace remains beneath the sealant, unlike the local curse signature. |
+| P50 | — | No named character reference detected | Not separately stated | She marks it as a separate evidence item and refuses to label it as a maker's mark. “Pattern difference is not an identity.” |
+| P51 | — | No named character reference detected | Not separately stated | The leader orders the relay and casing secured under documented custody. The deeper pulse's destination remains unknown. |
+| P52 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Close on Seraphine's evidence label: **E-13 — RELAY CASING TRACE / SOURCE UNKNOWN.** Behind it, the contained Cursed Spirit remains visible in the sealed field. **END CHAPTER 055.** |
 
 ### chapter 056 something is wrong
 
 Source: `09_EPISODES/chapter_056_something_is_wrong.md` · Blob SHA: `f59d858fc7d7d98b94573fb2c9d16088ed07a04a` · Unique panel IDs: **52**
 
-| Panel | Beat label | Visible character → exact reference / outfit authority | Location | Visible/environment cue |
+| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P02 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P03 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P04 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P05 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P06 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P07 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P08 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P09 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P10 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P11 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P12 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P13 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P14 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P15 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P16 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P17 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P18 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P19 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P20 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P21 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P22 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P23 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P24 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P25 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P26 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P27 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P28 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P29 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P30 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P31 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P32 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P33 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P34 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P35 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P36 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P37 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P38 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P39 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P40 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P41 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P42 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P43 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P44 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P45 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P46 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P47 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P48 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P49 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P50 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P51 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
-| P52 | — | No named visible approved-sheet character detected | Not separately stated | See source panel |
+| P01 | — | No named character reference detected | Not separately stated | The mission team returns to the Eclipse Order's secured medical wing. The field equipment is sealed for inspection. |
+| P02 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira walks beside Soren at an ordinary pace. He looks tired and keeps his notebook closed. |
+| P03 | — | No named character reference detected | Not separately stated | A medical officer asks him to sit before beginning the review. |
+| P04 | — | No named character reference detected | Not separately stated | “First, tell me what you're experiencing now,” the officer says. “Not what you think it means.” |
+| P05 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira describes the lingering sensitivity to light and sound from the Chapter 053 event. He does not claim it has vanished. |
+| P06 | — | No named character reference detected | Not separately stated | The officer records the report and checks his basic responses without making a supernatural assessment. |
+| P07 | — | No named character reference detected | Not separately stated | A separate note is opened for the older shoulder injury. The officer asks whether the mission aggravated it. |
+| P08 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira says he avoided field movement and only performed the authorized release from the protected boundary. |
+| P09 | — | No named character reference detected | Not separately stated | The officer records that no new impact or obvious aggravation was reported during the operation. The injury's diagnosis and clearance remain unresolved. |
+| P10 | — | No named character reference detected | Not separately stated | “Today's review is not a clearance for training,” the officer says. “We'll record what we can establish.” |
+| P11 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira nods. “And the other thing? The sight?” |
+| P12 | — | No named character reference detected | Not separately stated | The officer answers: “That belongs with the research team. I won't pretend a medical check can explain it.” |
+| P13 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | In a separate review room, Seraphine lays out the Chapter 053 field record and the earlier Chapter 034 evaluation sheet. |
+| P14 | — | No named character reference detected | Not separately stated | She places them side by side without merging the files. |
+| P15 | — | No named character reference detected | Not separately stated | A waveform from the field record shows a brief irregular response. The earlier evaluation contains a feature with a partial resemblance. |
+| P16 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine marks the shared feature with a question symbol, not a match label. |
+| P17 | — | No named character reference detected | Not separately stated | A researcher asks whether it corresponds to one of the six Eidolon paths. |
+| P18 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine replies: “It does not map cleanly to any of the six. That is not proof of a seventh.” |
+| P19 | — | No named character reference detected | Not separately stated | She adds: “The recordings were made under different conditions. Similarity is a reason to investigate, not a mechanism.” |
+| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Akira enters with Soren after the medical review. Seraphine closes the sensitive display before explaining what is being discussed. |
+| P21 | — | No named character reference detected | Not separately stated | She tells him the field record and the earlier evaluation share one irregular feature, but the evidence does not explain what caused it. |
+| P22 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks: “Does that mean I can do it again?” |
+| P23 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | “No reliable repeat has been demonstrated,” Seraphine says. “I will not ask you to force it.” |
+| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira studies the two separate records. “Then don't write that I can.” |
+| P25 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine answers: “I won't. The report will say exactly what happened once, and what remains unknown.” |
+| P26 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | A research supervisor proposes a limited, non-invasive observation of the existing recording and Akira's ordinary responses. |
+| P27 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The supervisor explains the purpose, duration as a single short session, what will be recorded, and that Akira can stop it. |
+| P28 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the test requires him to recreate the sight. |
+| P29 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | “No,” Seraphine says. “We are reviewing records and ordinary responses. There is no activation test.” |
+| P30 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Soren Vale [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` | Not separately stated | Akira agrees to that narrow scope only. Soren remains present. |
+| P31 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The observation begins. Akira watches a neutral reference display while the researcher records ordinary responses. |
+| P32 | — | No named character reference detected | Not separately stated | Nothing unusual occurs. The researcher notes that the session does not reproduce the Chapter 053 event. |
+| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether that result will be treated as failure. |
+| P34 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine says: “No. It tells us only that it did not happen here.” |
+| P35 | — | No named character reference detected | Not separately stated | A security officer enters with a sealed request. The field report is to be classified pending risk review. |
+| P36 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The officer cites uncertainty and possible operational exposure, not a confirmed threat from Akira. |
+| P37 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine objects to suppressing the original record. “Restricted access is one thing. Replacing evidence with a label is another.” |
+| P38 | — | No named character reference detected | Not separately stated | The security officer replies that uncontrolled copies could expose the Order's field methods. |
+| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks who will be allowed to read the report. |
+| P40 | — | No named character reference detected | Not separately stated | The officer explains that access will be logged and limited to authorized review. He does not provide a list of names. |
+| P41 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira sets his boundary clearly: “No invasive testing. No claims that I can use something I can't repeat. And don't write a story about me that the record doesn't support.” |
+| P42 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine writes the boundary into the review notes as Akira's stated condition for further voluntary participation. |
+| P43 | — | No named character reference detected | Not separately stated | The supervisor confirms that the original recording will be preserved, with a restricted working copy for review. |
+| P44 | — | No named character reference detected | Not separately stated | The security officer stamps the access classification. The uncertainty field remains visible. |
+| P45 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine signs the research summary: “Single event. Cause undetermined. Repeatability unestablished.” |
+| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira reads the line and asks that the phrase “single event” remain in the final copy. |
+| P47 | — | No named character reference detected | Not separately stated | The officer accepts the wording but says the file's access status is still under review. |
+| P48 | — | No named character reference detected | Not separately stated | A records assistant arrives with a separate request slip. It asks for a second copy of the report. |
+| P49 | — | Seraphine Noctis [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Seraphine Noctis_-Forbidden Scholar.png` | Not separately stated | Seraphine notices that the requesting office is outside the research department. The authorization field is sealed. |
+| P50 | — | No named character reference detected | Not separately stated | She asks the security officer whether the request has been verified. |
+| P51 | — | No named character reference detected | Not separately stated | He takes the slip without answering. “That will be handled through the records office.” |
+| P52 | — | No named character reference detected | Not separately stated | Close on the duplicate-copy request as it enters a locked dispatch tray. The destination office is not shown. **END CHAPTER 056.** |
