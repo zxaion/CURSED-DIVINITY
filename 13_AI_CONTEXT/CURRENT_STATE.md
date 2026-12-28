@@ -1973,3 +1973,11 @@ Last updated: 2026-12-29
 - [ ] Reconcile Chapter 081 Kengo Nishimura vs Shunpei Kanda / Itsuki Arai identity discrepancy before attaching an infiltrator sheet.
 - [ ] Recheck Chapter 008 mapping against the current active source SHA after its later revision.
 - **Status:** Phase 3 is complete as a panel dependency index. Asset verification and canon-resolution gates remain open; no artwork or release approval is implied.
+
+## Phase 4 — Chapter 030–031 visual execution lock rebuild (2026-12-29)
+- [x] Created 50 detailed 16-field panel execution locks for Chapter 030 in `11_VISUAL_BIBLE/CH030_VISUAL_EXECUTION_LOCKS.md`.
+- [x] Created 50 detailed 16-field panel execution locks for Chapter 031 in `11_VISUAL_BIBLE/CH031_VISUAL_EXECUTION_LOCKS.md`.
+- [x] Updated both active chapter scripts' governing visual direction to Japanese manga visual language with vertical Webtoon paneling.
+- [x] Added exact Akira and Soren character-sheet paths plus canonical outfit text authorities; generic unnamed staff remain text-lock only.
+- [ ] Run manual source-by-source QA of all 100 lock entries, especially dialogue/SFX fidelity and inferred composition details.
+- [ ] Artwork generation, lineart/color review, lettering/QC, chapter approval and release remain pending.
