@@ -1,10 +1,11 @@
 # CURRENT STATE
 
-Last updated: 2026-12-26
+Last updated: 2026-12-28
 
 ## Repository
-- GitHub: https://github.com/zxaion/CURSED-DIVINITY
+- GitHub: https://github.com/zxaion/SEVEN-SAGA
 - Default branch observed: main.
+- Production navigation: `00_PROJECT_CONTROL/PROJECT_CHARTER.md`, `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md`, and `11_VISUAL_BIBLE/REFERENCE_INDEX.md`.
 
 ## Documented
 - [x] Core premise and selected creative direction.
