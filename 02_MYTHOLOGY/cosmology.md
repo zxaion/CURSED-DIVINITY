@@ -37,8 +37,11 @@ NULL GENESIS is Akira's bounded anomalous soul-expression, not an eighth Origin,
 - What does Tsukuyomi know about Amaya's bloodline?
 
 
-## Seven Origin transformation connection — open mechanics
-The protagonist's seven-form combat concept references these seven Origins. This does not change the established count or turn NULL GENESIS into an eighth Origin. How a human/protagonist can access Origin-linked states, and whether the forms represent borrowed, resonant, inherited, or rewritten authority, remains OPEN.
+## Akira's transformation roster — separate classification
+
+The Seven Divine Origins remain exactly: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Genesis. Akira's seven named transformation states are a separate character-power roster: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara. The two lists are not required to match one-to-one: Resonara is the seventh transformation in Akira's roster, not a replacement for Genesis in the cosmological Seven Origins.
+
+NULL GENESIS is a further, separate endgame transformation/manifestation associated with the final conflict. It is not an eighth Origin and is not included among Akira's seven-form roster. Its underlying anomalous soul-expression, progression, costs, limits, and counterplay remain governed by the Phase 9 dossier.
 
 ## Creator-approved canon decision — Broken Moon / Celestial Fracture
 
