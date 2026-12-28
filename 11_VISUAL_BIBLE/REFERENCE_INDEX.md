@@ -71,7 +71,7 @@ Approval and file integrity are separate states: the three 2-byte root-level PNG
 - **4,274 unique panel rows** are mapped across active Chapters 001–084. The maps capture character matches labelled VISUAL or SPEAKER/MENTION — VISIBILITY CHECK, exact repository paths, written location cues, and visible/environment cues.
 - Character mapping is text-derived from active panel source and matching visual-lock blocks. Speaker-only or incidental mentions are flagged for visibility confirmation, not treated as confirmed image attachments. It is not a claim that every reference image has been visually inspected or that every image is correct for every panel.
 - Exact binary matches against supplied attachments are confirmed for the organized Akira and Amaya identity sheets.
-- The supplied pendant image is a visual candidate only; its binary SHA does not match either PNG in the misnamed `Enviorment/` directory. One repository image remains a pendant candidate and the second remains unclassified. **No dedicated location/environment sheet has been verified.**
+- The supplied pendant image is a visual candidate only; its binary SHA does not match either PNG in the misnamed `Enviorment/` directory. Both repository images are pendant-like but neither is a verified match to the supplied oval pendant candidate. **No dedicated location/environment sheet has been verified.**
 - The 11 weapon/artifact and eight transformation images remain in a visual verification queue; filenames alone do not establish their canon identity or panel use.
 - Veil's sheet is publisher-approved as a visual reference, but the creator-reserved appearance schedule remains strict: no assignment to Chapters 001–084.
 
