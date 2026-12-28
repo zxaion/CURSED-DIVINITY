@@ -28,7 +28,7 @@ The current repository contains the following distinct character-sheet groups:
 - `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01–BATCH_07/`: 62 numbered main-series character sheets.
 - `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_08/`: 17 supplementary faction/historical character sheets; these do not expand the numbered main-series roster.
 - `New character/`: 10 uploaded Batch 09 main-series character sheets, roster numbers 64–73. The folder's `README.md` maps all ten files to the active names and roles. Treat these as main-series visual references, not as film/adaptation cast.
-- `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png`: one validly stored PNG by metadata/header spot-check, but its identity and approval mapping remain UNASSIGNED. Do not treat its filename alone as confirmation of Veil's approved model sheet.
+- `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png`: one validly stored PNG by metadata/header spot-check. **Veil is already an official canon character**: the male tritagonist whose single final-conflict punch weakens Astaroth. His identity and personal details remain creator-reserved and concealed until the creator authorizes disclosure. This file's applicability as the approved Veil model sheet is still UNVERIFIED; its filename alone does not establish that it matches the official male design.
 - `12_ADAPTATIONS/Adaptation sheet char/`: seven film-only character sheets; keep separate from the 700-chapter main-series roster.
 
 The written main-cast index defines 73 main-series identities: 62 Batch 01–07, ten integrated Batch 09 identities, and Veil. Batch 08's 17 supplementary identities are not counted again in the main-series total.
