@@ -1844,3 +1844,10 @@
 - Confirmed NULL GENESIS is a distinct endgame transformation/manifestation reserved for the final conflict, outside the seven-form roster and not an eighth Origin.
 - Updated cosmology, Eidolon rules, Akira's character dossier, Phase 9 cosmology dossier, transformation-sheet prompts, asset catalog, asset integrity register, dependency map, reference index, Current State, and Next Tasks.
 - Transformation image approval and panel assignment remain separate from this taxonomy clarification.
+
+## 2026-12-29 — Phase 3 panel-level asset dependency mapping
+- Registered six panel dependency volumes covering all 84 active scripts, Chapters 001–084, with 4,274 unique narrative-panel IDs.
+- Added the six-volume coverage table, method, and completion boundaries to 11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP.md.
+- Mapping distinguishes visible-character dependencies from speaker/mention candidates, retains text-derived environment cues, and does not imply binary visual certification or artwork approval.
+- Remaining gates are explicitly tracked: Chapter 008 source-revision recheck; Chapter 081 Kengo/Kanda identity discrepancy; full visual asset decode; outfit-specific verification; weapon/prop mapping; and approved environment references.
+- Phase 3 is complete as a panel dependency index; downstream asset verification and production approval remain separate.
