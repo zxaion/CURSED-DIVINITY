@@ -1,7 +1,7 @@
 # CHAPTER 034 — THE EVALUATION: PANEL VISUAL EXECUTION LOCKS
 
 **Status:** DRAFT visual execution locks; source chapter remains DRAFT. No artwork generation or approval is implied.
-**Source:** `09_EPISODES/chapter_034_the_evaluation.md` · SHA `03fc5cf16f4af491f1026b7b7eba13b48231bd01`
+**Source:** `09_EPISODES/chapter_034_the_evaluation.md` · SHA `c11cfefcdc44a68b6443d22e953effe016802d29`
 **Panel count:** 60 narrative panels, sequentially numbered.
 **Governing style:** Japanese manga visual language for character drawing, acting, expression, linework and visual storytelling; vertical Webtoon paneling and scroll rhythm only. Full-color manga illustration, variable-weight ink linework and expressive face acting. No Korean manhwa style anchor.
 **Background policy:** Selective BG-0 to BG-3. Detailed backgrounds are not the default. Every panel specifies background level, reason, continuity anchor and simplification.
