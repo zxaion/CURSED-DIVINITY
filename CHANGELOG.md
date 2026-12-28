@@ -1794,3 +1794,9 @@
 - Refreshed `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md` and updated `13_AI_CONTEXT/NEXT_TASKS.md` and `13_AI_CONTEXT/CURRENT_STATE.md`.
 - Confirmed Chapter 001 is the only chapter-level completion approval currently recorded; Chapter 002 is publisher-approved at script level only; Chapters 003–084 have no chapter-level completion approval in the current log.
 - No chapter script or artwork binary was modified, moved, replaced, deleted, or newly approved.
+
+
+## 2026-12-29 — Veil reference authority correction
+- Corrected `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md` to reflect the current Visual Reference Index, which explicitly identifies the Veil-labelled PNG as the official publisher-approved Veil character sheet.
+- Retained the technical integrity caveat: the PNG header spot-check passed, but full binary decoding remains pending.
+- No binary asset was changed or replaced.
