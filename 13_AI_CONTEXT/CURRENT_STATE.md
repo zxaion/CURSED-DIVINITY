@@ -1942,7 +1942,7 @@ Last updated: 2026-12-29
 - [x] Verified exact Git blob identity matches between publisher-supplied attachments and organized Akira and Amaya identity sheets.
 - [x] Created `11_VISUAL_BIBLE/ASSET_CATALOG_AND_VERIFICATION_QUEUE.md` and linked all six panel maps from the master dependency map, Visual Reference Index, and Master Index.
 - [x] Corrected stale dependency records: Reina Ashford's active scripted introduction is Chapter 076; the Kengo Nishimura / Shunpei Kanda identity discrepancy remains OPEN and no sheet substitution is authorized.
-- **Mapping boundary:** Character assignments are text-derived from the active panel source. The two legacy files in `Enviorment/` are not treated as verified location sheets; one is a pendant candidate and the other remains unclassified. No dedicated environment/location sheet was verified.
+- **Mapping boundary:** Character assignments are text-derived from the active panel source. Both legacy PNGs in `Enviorment/` are pendant-like images, not verified location sheets; neither matches the supplied oval pendant candidate. No dedicated environment/location sheet was verified.
 - **Technical boundary:** Full binary decode/visual verification of all remaining image assets is not complete. The supplied pendant attachment is not an exact Git blob match to either repository image in the misnamed folder.
 - **Canon boundary:** No Veil appearance is assigned to Chapters 001–084. No artwork was generated, modified, approved, or archived by this mapping pass.
 - **Next:** Continue paired visual rebuild Chapters 030–031 under the 16-field Japanese manga / Webtoon paneling standard after any required visual-reference verification.
