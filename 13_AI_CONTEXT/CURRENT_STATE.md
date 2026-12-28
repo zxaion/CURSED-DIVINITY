@@ -1855,3 +1855,10 @@ Last updated: 2026-12-28
 - **Current total:** Chapters 001–029 contain 1,459 narrative panels with written visual locks (Chapter 001 = 50; Chapters 002–027 = 1,309; Chapters 028–029 = 100).
 - **Not complete:** Artwork generation, verified per-panel reference attachment at generation time, lettering proofread, adjacent-panel visual review, final artwork QC, publisher approval and source-image archival remain separate pending gates. No artwork is claimed generated or approved by this audit.
 - **Next paired visual rebuild:** Chapters 030–031.
+
+
+## 2026-12-28 — Publisher-approved operating system
+- Adopted `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md` as the working procedure for repository intake, source authority, editorial revision, visual locks, artwork evidence, QC, commit discipline, and handoff.
+- Publisher retains final authority for canon overrides, artwork approval, chapter approval, and release authorization.
+- Initial execution order: asset integrity audit without moving/deleting files; resolve the three known 2-byte legacy image entries only after locating valid source binaries; reconcile chapter/artwork status from evidence; continue Chapter 008's staged revision; map dependencies before any large migration.
+- No story canon or chapter content was changed by adopting this protocol.
