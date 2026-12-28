@@ -325,3 +325,10 @@ Phase 3 is complete as a **panel dependency index** for the active 001–084 ran
 - [x] Resolved Soren's approved character-sheet path in both lock files; Akira identity sheet and written daily-outfit authority are referenced.
 - [ ] Panel-by-panel visual QA against source and adjacent chapter continuity; image generation and lineart/color approval remain separate.
 - [ ] Confirm every panel's exact source dialogue/SFX and verify no derived camera/blocking detail introduces unapproved facts.
+
+## Chapter 032 — Six Paths visual execution lock (2026-12-29)
+- [x] Created `11_VISUAL_BIBLE/CH032_VISUAL_EXECUTION_LOCKS.md` with 53 sequential panel entries and all 16 mandatory visual-lock fields.
+- [x] Replaced the Chapter 032 Korean-manhwa-positive visual direction with Japanese manga visual language and vertical Webtoon paneling.
+- [x] Preserved six recognized paths only: Aura, Arcana, Soul, Curse, Divine, Abyssal. Akira remains unassigned, Stage 0 and observation-only.
+- [x] Locked the mundane boundary-strip correction at P25–P27; it is ordinary observation, not supernatural perception.
+- [ ] Chapter script remains DRAFT; perform manual source-to-lock QA and publisher review before artwork generation.
