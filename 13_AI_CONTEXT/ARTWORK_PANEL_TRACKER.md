@@ -22,6 +22,25 @@ Purpose: Track generated artwork separately from episode-script status. A panel 
 
 **Tracker note (2026-12-22):** Panels 1–6 were marked as line-art-created based on the creator's explicit report. This does not imply approval or full-color completion. Panel 01 has a generated image in the current ChatGPT conversation; panel 02–06 GitHub image files were not independently verified during this update.
 
+## Reconciled current status — 2026-12-28
+
+### Chapter 001 — current chapter-level state
+- **Visual generation:** 50/50 panels are recorded in the chapter's Visual Production Closeout as generated in the ChatGPT production conversation.
+- **Visual QC:** Owner/publisher QC is recorded as approved in chat; the closeout specifically states that the final page (Panels 48–50) was approved and that preceding pages/panels were confirmed passed.
+- **Chapter approval:** Chapter-level completion approval is recorded in 09_EPISODES/PRODUCTION_APPROVALS.md on 2026-12-27.
+- **Archive:** Original binary page images are not verified as committed to this repository.
+- **Lettering/layout:** Final Clip Studio Paint lettering/layout remains pending.
+- **Panel-version mapping:** The legacy rows below document selected historical line-art/full-color events, not a complete current 50-panel version ledger. Their old Pending values are superseded as a chapter-level status snapshot by the later 50/50 closeout; they are retained as history and must not be used to reconstruct exact per-panel version lineage.
+
+### Chapter 002 — current 54-panel script
+- The current chapter file records the 54-panel script as publisher-approved on 2026-12-26.
+- A previous production queue records a 50-panel visual pass from 2026-12-25, before the script was revised to 54 panels on 2026-12-26.
+- The old 50-panel artwork is not automatically transferable to the revised 54-panel master. No current 54-panel artwork mapping or approval is recorded in this tracker; treat it as **PENDING / NOT VERIFIED** until the current version's assets are mapped and checked.
+
+### Chapters 003–084
+- No artwork panel rows are currently recorded for these chapters in this tracker.
+- Absence of tracker rows means **NO TRACKER EVIDENCE**, not proof that no images exist outside the repository or conversation history.
+- Do not infer generated, approved, or archived artwork from script presence, prompt completeness, or editorial audit verdicts.
 ## Workflow rule
 For every subsequent panel, update this tracker after generating version 1. Mark approval only after explicit creator approval. Generate version 2 only after approval of the matching line art, then update color status. Never mark a panel complete in GitHub based only on a draft prompt or script.
 
