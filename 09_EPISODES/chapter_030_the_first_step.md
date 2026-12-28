@@ -60,11 +60,8 @@ A separate Amaya search request remains pending with no new status. Akira choose
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime character design and painterly full-color rendering. Prepare clean intentional lineart first, then a composition-matched full-color pass. Lettering remains separate from generated art.
+Premium full-color Japanese manga illustration with vertical Webtoon scroll paneling. Character drawing, facial acting, linework and visual storytelling follow Japanese manga grammar; only panel layout and vertical reading flow follow Webtoon. Use expressive but tonally appropriate manga acting, confident variable-weight linework, polished painterly anime-film environments and neutral practical registry lighting. Prepare clean intentional lineart first, then a composition-matched color pass. Lettering remains separate. No Korean manhwa style anchor.
 
-Continue the restrained administrative registry design from Chapter 029: neutral practical lighting, glass review booth, sealed terminal, understated desk and ordinary staff movement. Do not turn the space into a villain lair or add dramatic red/black lighting, giant holograms or invented readable interface text.
-
-Keep Akira's bag closed and beside him unless a panel explicitly stages it. Maintain screen direction and the same review-booth geometry throughout. Akira's guarded shoulder/side movement must remain visible but not exaggerated. Soren's coat, face and insignia must match his established sheet. Keep five-finger anatomy, clean silhouettes, mobile-readable lettering space and no generated text/watermarks.
 
 ## 4. Panel-by-panel production script
 
