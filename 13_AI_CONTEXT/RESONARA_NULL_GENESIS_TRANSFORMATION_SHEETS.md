@@ -17,11 +17,11 @@ Akira has seven Origin-associated transformations:
 6. Noxaris — Void / Endings and Absence
 7. Resonara — Resonance / Frequency and Harmonic Interaction
 
-**Genesis is not one of the Seven Origins and is not a transformation.** NULL GENESIS is Akira's independent soul anomaly. Its name refers to its interaction with the deeper structural grammar of existence; it is not an eighth Origin, an Eidolon path, or a form that combines the Seven Origins.
+**Genesis remains the seventh Divine Origin.** Akira's seven named transformation states are a separate roster: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara. Resonara is the seventh transformation in Akira's roster, not a replacement for Genesis in cosmology. NULL GENESIS is a separate endgame transformation/manifestation reserved for the final conflict; it is outside the seven-form roster and is not an eighth Origin.
 
 The two designs must never be merged:
 - RESONARA is a defined Origin transformation with a distinct combat costume and resonance-based visual language.
-- NULL GENESIS is an anomaly manifestation that keeps Akira recognizably in his established everyday clothing. It is not a full armor transformation.
+- NULL GENESIS is a distinct endgame transformation/manifestation. The revised NULL AWAKENING / NULL REGALIA design proposal intentionally changes Akira's silhouette and clothing construction; it remains distinct from the seven named forms and is not an Origin armor.
 
 ## 2. Shared Akira identity lock
 
@@ -159,8 +159,8 @@ Before approving either sheet, verify:
 - Akira's face and hair match the approved reference.
 - Eye color remains deep black in both designs.
 - RESONARA has its own transformation costume and harmonic visual language.
-- NULL GENESIS retains the everyday outfit and does not become an armor transformation.
-- No Genesis Origin symbol, Genesis transformation, composite seven-fragment weapon, or combined-Origin visual appears.
+- NULL GENESIS uses the revised NULL AWAKENING / NULL REGALIA manifestation design, which is distinct from the seven named forms and remains pending owner approval.
+- Do not replace Resonara with Genesis in Akira's seven-form roster. Genesis remains a Divine Origin, but not one of Akira's seven named forms. NULL GENESIS must not be depicted as an eighth Origin or a combination of the seven forms.
 - The two visual systems are immediately distinguishable at thumbnail size.
 - Hands have exactly five anatomically correct fingers, including correctly placed thumbs.
 - Front, side, back, and three-quarter views use consistent costume geometry.
@@ -288,7 +288,7 @@ All views must preserve Akira's facial identity, age, body proportions, and reco
 
 ### 6.10 Revised NULL GENESIS image-generation prompt
 
-Create a premium professional full-body transformation-manifestation character reference sheet of Akira Kurogane in **NULL GENESIS — NULL AWAKENING**, using the supplied approved Akira character sheet as the strict identity reference. This is a major visual manifestation of Akira's independent soul anomaly, not an eighth Origin and not a combination of the Seven Origins.
+Create a premium professional full-body transformation-manifestation character reference sheet of Akira Kurogane in **NULL GENESIS — NULL AWAKENING**, using the supplied approved Akira character sheet as the strict identity reference. This is Akira's separate endgame transformation/manifestation for the final conflict, arising from his independent soul anomaly; it is outside his seven-form roster, not an eighth Origin, and not a combination of the Seven Origins.
 
 Preserve Akira's recognizable youthful face, facial proportions, lean-athletic build, and identity. His medium-length layered messy hair remains predominantly jet-black but changes into a sharper, more separated, slightly lifted asymmetric silhouette, with a small number of carefully placed desaturated silver-grey strands in the fringe and inner layers.
 
@@ -308,7 +308,7 @@ Different character identity, different face, older adult face, child proportion
 
 ### 6.12 Power and canon constraints retained
 
-- NULL GENESIS remains an independent soul anomaly, not a Seven Origin transformation.
+- NULL GENESIS is a separate endgame transformation/manifestation arising from Akira's independent soul anomaly; it is outside the seven-form roster and is not a Seven Origin transformation.
 - NULL SIGHT reveals a relation; it does not automatically cancel it.
 - NULL TRACE interacts with only one narrow connection at a time.
 - NULL DOMAIN is small, temporary, and relation-specific.
