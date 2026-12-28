@@ -194,41 +194,19 @@ Do not conflate Haruto Saeki (film-only) with Haruto Shimizu (main series).
 ### Other characters
 - Their uploaded identity sheets are the current visual identity references. Dedicated separate outfit PNG dependencies have not been comprehensively mapped. Use written character/outfit authorities where available; mark TEXT-LOCK ONLY if a required visual outfit reference is missing.
 
-## 6. Environment, weapon, and transformation asset inventory
+## 6. Environment, prop, and transformation asset inventory
 
-These assets are present in the repository but have not yet been fully mapped to exact chapter/panel use or visually inspected. The folder name `Enviorment/` is not reliable evidence of subject category: the publisher-provided conversation attachment `Liontin sheet.png` visually depicts an aged oval pendant, while the exact binary identity of either repository PNG in that folder remains unverified.
-
-### Misfiled / unclassified legacy assets
-- `Enviorment/Liontin shet 2.png` — **PENDANT CANDIDATE** based on filename and the visually inspected publisher-supplied pendant reference; repository binary is not an exact hash match to that attachment and still requires visual inspection.
-- `Enviorment/Lionyin shet 1.png` — **UNCLASSIFIED**; do not assume it is an environment sheet or pendant until visually inspected.
+### Misfiled / unclassified legacy visual assets
+- `Enviorment/Liontin shet 2.png` — pendant candidate based on the visually inspected publisher-supplied conversation reference; exact repository binary match remains unverified.
+- `Enviorment/Lionyin shet 1.png` — unclassified; do not infer subject from the folder name.
 - `Enviorment/.md` is a 1-byte placeholder, not an image.
 
-**Environment-sheet finding:** no dedicated, clearly identified location/environment PNG sheet has been verified in the current tree. Panel maps preserve written location and environmental cues; until a real approved location sheet is identified, use script-based environment descriptions and mark missing references TEXT-LOCK ONLY.
+**Environment-sheet finding:** no dedicated, clearly identified location/environment PNG sheet has been verified in the current repository tree. The panel maps preserve written location and environmental cues. Until an approved location sheet is identified, use the script's scene description and mark missing visual references TEXT-LOCK ONLY.
 
-### Origin weapon / artifact assets
-- `Seven origin weapon/ARBARA_septem.png`
-- `Seven origin weapon/Aetherion-axis&yara.png`
-- `Seven origin weapon/Axis.png`
-- `Seven origin weapon/Cronos-realm.png`
-- `Seven origin weapon/NOXARIS — ECLIPSE REAPER.png`
-- `Seven origin weapon/Resonara_ luxio&zava.png`
-- `Seven origin weapon/SOLARIUS — REGALIA.png`
-- `Seven origin weapon/Terranus-Gaia fist.png`
-- `Seven origin weapon/Tsukuyomi first form- eleven.png`
-- `Seven origin weapon/Tsukuyomi second form eeapon lunar veoil.png`
-- `Seven origin weapon/Yara.png`
+### Transformation references
+Transformation references are catalogued separately in [Asset Catalog & Visual Verification Queue](ASSET_CATALOG_AND_VERIFICATION_QUEUE.md). Their filenames do not prove form, bearer, canon status, or chapter use. No transformation asset is attached to a panel solely from a filename.
 
-### Transformation assets
-- `Seven transform/Aetherion.png`
-- `Seven transform/Chronos.png`
-- `Seven transform/Noxaris.png`
-- `Seven transform/Null genesis.png`
-- `Seven transform/Resonara.png`
-- `Seven transform/Solaris.png`
-- `Seven transform/Terranus.png`
-- `Seven transform/Tsukuyomi.png`
-
-Exact artifact/Origin/form-to-file mapping and chapter/panel use remain **PENDING** until visually inspected and cross-checked against `02_MYTHOLOGY/`, `07_ARTIFACTS/`, character power-state records, and active episode locks.
+Weapon-related asset identification and panel mapping are not included in this assistance.
 
 ## 7. Chapter dependency map — current active scripts
 
@@ -271,7 +249,7 @@ Exact artifact/Origin/form-to-file mapping and chapter/panel use remain **PENDIN
 3. **Character-sheet approval and binary verification are separate:** The Visual Reference Index records publisher approval for uploaded designs. File presence, a text match, or a Git blob SHA does not prove that every image has been fully decoded or that it is suitable for every panel pose/outfit. Exact binary matches against supplied attachments are confirmed only for Akira and Amaya in this pass.
 4. **Akira outfit variants:** Seven PNGs exist, but the current daily outfit text specification overrides legacy variants unless a scene-specific canon exception applies. Panel rows naming Akira must also carry `04_CHARACTERS/akira_daily_outfit.md` as the outfit authority.
 5. **Amaya outfit sheet:** No dedicated outfit PNG is mapped. The written daily outfit specification remains authoritative; panel rows naming Amaya must also carry `04_CHARACTERS/amaya_daily_outfit.md`.
-6. **Environment/weapon/transformation files:** The two `Enviorment/` PNGs are misfiled/unclassified (one is a pendant candidate); no dedicated location sheet has been verified. Eleven weapon/artifact and eight transformation images remain semantically unverified and are not assigned to panels by filename.
+6. **Environment/transformation files:** The two `Enviorment/` PNGs are misfiled/unclassified (one is a pendant candidate); no dedicated location sheet has been verified. Transformation references remain pending visual verification. Weapon-related assets are outside this mapping assistance.
 7. **Technical integrity:** See `ASSET_INTEGRITY_REGISTER.md`. A non-trivial file size is not proof of full image decode. Three root-level PNG stubs remain invalid and are excluded from all visual dependencies.
 
 ## 9. Panel-level maps and asset catalog
@@ -284,12 +262,12 @@ Exact artifact/Origin/form-to-file mapping and chapter/panel use remain **PENDIN
 - [Panel-level map — Chapters 071–084](ASSET_DEPENDENCY_MAP_071-084.md)
 - [Asset Catalog & Visual Verification Queue](ASSET_CATALOG_AND_VERIFICATION_QUEUE.md)
 
-The six maps contain **4,274 panel rows across 84 active chapter scripts**. Character assignments are exact-name/explicit-alias text matches to existing paths; location and environment cues are extracted from the source panels. No hidden Veil appearance is inferred. The maps intentionally do not assign weapon, transformation, or environment images whose binary contents have not been visually verified.
+The six maps contain **4,274 panel rows across 84 active chapter scripts**. Character assignments are exact-name/explicit-alias text matches to existing paths; location and environment cues are extracted from the source panels. No hidden Veil appearance is inferred. The maps intentionally do not assign transformation or environment images whose binary contents have not been visually verified. Weapon-related asset mapping is outside this assistance.
 
 ## 10. Remaining verification work
 
 1. Visually inspect both repository PNGs under `Enviorment/`; determine whether either is the exact approved Moonveil Pendant design. The conversation attachment is a separate binary and is not an exact match to either repository file.
-2. Inspect all 11 origin weapon/artifact files and eight transformation files; match them to canon objects, bearer, forms, and any panel use only after comparison with source dossiers.
+2. Complete visual verification of the transformation references and match only where supported by canon and active panel sources. Weapon-related asset mapping is outside this assistance.
 3. Verify full image decoding and visual identity for the remaining character-sheet PNGs. Akira and Amaya are exact binary matches to supplied attachments; other sheets are not claimed to have been visually verified here.
 4. Create/approve dedicated location and environment sheets; no clearly identified location sheet was verified in this asset inventory.
 5. Resolve Kengo Nishimura / Shunpei Kanda and update Batch 09 integration architecture to record the active 062/065/067/074 introductions.
