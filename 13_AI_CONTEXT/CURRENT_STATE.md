@@ -1885,3 +1885,11 @@ Last updated: 2026-12-28
 - Veil's character sheet is publisher-approved. This does not authorize revealing Veil's identity or creator-reserved personal details in the narrative; the secrecy policy remains in force.
 - Design approval is separate from technical file integrity. The three 2-byte root PNG stubs remain invalid and unusable; their state does not invalidate separate approved character sheets. Full binary decoding of the remaining assets is still a technical verification task, not a design-approval task.
 - Updated `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md` and `11_VISUAL_BIBLE/REFERENCE_INDEX.md` accordingly.
+
+## 2026-12-28 — Chapter and artwork status reconciliation
+- Confirmed 84 active episode-script files (Chapters 001–084) in the current 09_EPISODES/ tree.
+- Chapter 001's creator chapter-level completion approval is recorded on 2026-12-27. The chapter file records 50/50 visuals generated and owner-QC-approved in chat; binary artwork archival and final lettering/layout remain pending. Its stale top status line was corrected.
+- Chapter 002's current 54-panel script was publisher-approved on 2026-12-26. The earlier 50-panel artwork note predates the revision and is not proof of artwork approval for the current version.
+- Chapter 008 remains DRAFT; staged revision P01–P08 is complete, with later ranges pending.
+- The artwork tracker has historical rows only for Chapter 001 Panels 01–06 and 15; no tracker rows exist for Chapters 002–084. No chapter-level completion approvals for Chapters 003–084 appear in the current approval log.
+- See 13_AI_CONTEXT/PRODUCTION_RECONCILIATION_001-084.md for scope, evidence, conflicts and limitations. This was not a line-by-line editorial reread of all 84 scripts.
