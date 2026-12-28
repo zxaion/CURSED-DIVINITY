@@ -18,7 +18,7 @@
 
 - `11_VISUAL_BIBLE/CHARACTER_SHEETS/`: 79 images — 62 numbered main-series identities from Batches 01–07 plus 17 supplementary Batch 08 identities.
 - `New character/`: 10 images — integrated main-series Batch 09 identities, roster numbers 64–73. The matching README identifies these as main-series sheets; they are not part of the 79-image archive count above.
-- `Character sheet/`: 1 image labelled as the Rooftop Watcher / Veil. The binary has a valid PNG header, but its identity/approval mapping remains **UNASSIGNED** in the official reference index. Do not use it as a definitive Veil model sheet until its authority is confirmed.
+- `Character sheet/`: 1 image labelled as the Rooftop Watcher / Veil. **Veil is an OFFICIAL CANON CHARACTER**: the male tritagonist whose single final-conflict punch weakens Astaroth. His identity and further personal details remain creator-reserved and concealed until the creator authorizes disclosure. The binary has a valid PNG header, but whether this particular image is the approved Veil model sheet remains **UNVERIFIED**. Do not infer visual authority from the filename.
 - Main-series roster source states 73 identities: 62 Batch 01–07, 10 Batch 09, and Veil. The 17 Batch 08 sheets are supplementary faction/historical identities and do not expand that 73-character count.
 - `12_ADAPTATIONS/Adaptation sheet char/`: 7 film-only sheets; keep separate from main-series character references.
 
@@ -28,7 +28,7 @@
 |---|---:|---|---|
 | `11_VISUAL_BIBLE/` | 86 | Metadata-present | 79 character sheets + 7 Akira outfit variants. |
 | `New character/` | 10 | Metadata-present | Batch 09 main-series character sheets. |
-| `Character sheet/` | 1 | Metadata-present; Veil is canon; image applicability unverified | Rooftop Watcher 1 — Veil filename; authority not confirmed. |
+| `Character sheet/` | 1 | Metadata-present; Veil is canon; image applicability unverified | Rooftop Watcher 1 — Veil filename; visual applicability unverified. |
 | `Enviorment/` | 2 | Metadata-present | Environment references; folder also contains a 1-byte `.md` stub. |
 | `Seven origin weapon/` | 11 | Metadata-present | Origin weapon/artifact image references. |
 | `Seven transform/` | 8 | Metadata-present | Transformation image references. |
