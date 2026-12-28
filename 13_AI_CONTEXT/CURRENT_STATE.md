@@ -1922,3 +1922,12 @@ Last updated: 2026-12-28
 - The current `11_VISUAL_BIBLE/REFERENCE_INDEX.md` explicitly confirms that `Character sheet/THE ROOFTOP WATCHER 1 — VEIL.png` is Veil's official publisher-approved character sheet. Veil remains an official main-series character with personal details reserved by the creator.
 - Corrected the Asset Integrity Register's earlier UNASSIGNED wording. The file's PNG header spot-check passed; full binary decoding remains pending. This changes the authority/approval mapping, not the technical integrity result.
 - The publisher approval note in the Visual Reference Index confirms that all character sheets uploaded to the repository are official approved designs. Technical integrity and approval remain separate gates.
+
+
+## 2026-12-29 — Initial visual asset dependency map
+- Created `11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP.md` with file-level paths for all 73 main-series identities (62 Batch 01–07, ten Batch 09, and Veil), 17 supplementary Batch 08 character sheets, and seven film-only adaptation sheets.
+- Mapped registered debut windows and recorded current-script evidence for Haruto Shimizu (062), Shirome Akio (065), Daichi Moriyama (067), and Natsuki Kisaragi (074). Exact panel-level visibility/attachment is still pending.
+- Mapped Akira's identity and current daily outfit authority, seven conditional legacy outfit variants, Amaya's identity and text-only daily outfit authority, plus all environment, Origin weapon, and transformation asset paths.
+- Verified all 125 unique PNG paths referenced by the dependency map exist in the current repository tree.
+- The current Visual Reference Index explicitly confirms publisher approval of uploaded character sheets, including Veil. Corrected the Asset Integrity Register accordingly. Full image decoding and visual identification remain separate technical/visual gates.
+- Next: extract exact visible character/prop dependencies from all panel locks in Chapters 001–084 and map environment/weapon/transformation assets to canon and panel usage. No assets were moved or renamed.
