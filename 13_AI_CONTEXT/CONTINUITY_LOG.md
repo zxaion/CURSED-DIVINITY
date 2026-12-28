@@ -1915,9 +1915,9 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 
 ## 2026-12-29 — Panel-level asset dependency mapping completed
 - Created six chapter-range maps for Chapters 001–084, covering 4,274 unique panel rows with sequential panel IDs.
-- Each row links explicitly named visible characters to exact repository sheet paths and includes the panel's location and visible/environment cue.
+- Each row links character matches to exact repository sheet paths and includes the panel's location and visible/environment cue. Matches are labelled VISUAL or SPEAKER/MENTION — VISIBILITY CHECK; dialogue-only references are not confirmed image attachments.
 - Added Akira and Amaya outfit authority paths to their mapped panel references.
-- Added direct mapping for the approved visual-reference usage of the Hollow Wraith in Chapter 024, Seraphine Noctis in Chapter 046, Shirome Akio in Chapter 065, and Natsuki Kisaragi in Chapter 074.
+- Recorded the Chapter 024 obscured-entity visual-reference note without assigning it to a panel; mapped Seraphine Noctis, Shirome Akio and Natsuki Kisaragi with confidence labels where supported by panel source and lock blocks.
 - Compared publisher-supplied image hashes: Akira and Amaya attachments exactly match their organized repository identity sheets. The supplied pendant image is a separate binary and remains a candidate reference, not an exact repository match.
 - Reclassified the two files in the legacy `Enviorment/` folder as unresolved non-location assets: one pendant candidate, one unclassified. No dedicated location/environment sheet was verified.
 - Corrected Reina Ashford's active scripted debut to Chapter 076 in the dependency map. The Kengo Nishimura / Shunpei Kanda discrepancy remains open; no identity merge or sheet substitution was made.
