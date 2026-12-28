@@ -1862,3 +1862,11 @@ Last updated: 2026-12-28
 - Publisher retains final authority for canon overrides, artwork approval, chapter approval, and release authorization.
 - Initial execution order: asset integrity audit without moving/deleting files; resolve the three known 2-byte legacy image entries only after locating valid source binaries; reconcile chapter/artwork status from evidence; continue Chapter 008's staged revision; map dependencies before any large migration.
 - No story canon or chapter content was changed by adopting this protocol.
+
+
+## 2026-12-28 — Asset integrity audit handoff
+- Repository recursive tree audit found 128 image entries: 125 metadata-present and three invalid 2-byte root PNG stubs sharing one Git blob SHA. Complete manifest: `11_VISUAL_BIBLE/ASSET_INTEGRITY_REGISTER.md`.
+- Character-sheet reconciliation: 62 Batch 01–07 main-series sheets, ten Batch 09 main-series sheets in `New character/`, 17 supplementary Batch 08 faction/historical sheets, one Veil-labelled but still-unassigned sheet, and seven separate film-adaptation sheets.
+- Akira identity and seven outfit variant assets exist in organized folders; Amaya identity sheet exists, but no separate Amaya outfit PNG was found. No exact approved replacement for the three broken root files was established.
+- PNG signature/IHDR spot-checks passed for Akira (1536×1024), Aoi Akane (1672×941), and the Veil-labelled image (1672×941). Full decode/visual review of all remaining assets is still pending.
+- No asset was moved, renamed, overwritten, deleted, or promoted to publisher-approved status. Continue with full visual asset review and approval/dependency reconciliation before any replacement or migration.
