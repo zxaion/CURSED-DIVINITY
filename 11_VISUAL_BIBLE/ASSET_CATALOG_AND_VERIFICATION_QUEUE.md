@@ -15,7 +15,7 @@
 | Akira outfit variants | 7 | Legacy variants; `04_CHARACTERS/akira_daily_outfit.md` remains current daily outfit authority |
 | Amaya outfit PNGs | 0 | `04_CHARACTERS/amaya_daily_outfit.md` is the written authority |
 | Pendant candidates in `Enviorment/` | 2 | One likely pendant candidate, one unclassified; neither is treated as an environment sheet |
-| Origin weapon / artifact images | 11 | Semantic identity and panel use unverified |
+| Weapon-related imagery | Not catalogued in this mapping | Excluded from this assistance |
 | Transformation images | 8 | Semantic identity and panel use unverified |
 | Film-only character sheets | 7 | Separate adaptation production; never use for main-series character mapping |
 | Invalid root-level PNG stubs | 3 | Excluded from all dependencies |
@@ -53,22 +53,6 @@ Each panel row captures the exact chapter source, panel ID, explicit named-chara
 | `11_VISUAL_BIBLE/OUTFITS/AKIRA/Summer.png` | 1953217 | `47547d518a3b0ec3ae0c079cd05541d144ceee13` | LEGACY VARIANT — current outfit text authority controls use |
 | `11_VISUAL_BIBLE/OUTFITS/AKIRA/Training.png` | 2320833 | `ccddac23f7c30220799a24b7b95b1546278992e8` | LEGACY VARIANT — current outfit text authority controls use |
 | `11_VISUAL_BIBLE/OUTFITS/AKIRA/Winter.png` | 2384803 | `5f0d71951b089a5b4138d7f05bf3c90b1517a9be` | LEGACY VARIANT — current outfit text authority controls use |
-
-### Origin weapons / artifact concepts (11)
-
-| Exact repository path | Bytes | Git blob SHA | Mapping status |
-|---|---:|---|---|
-| `Seven origin weapon/ARBARA_septem.png` | 1904553 | `10d949c39221bf68eef369cb7d5b611f6f97afce` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Aetherion-axis&yara.png` | 2682130 | `2323862b0c6daa9b3142fee839d7b77725afaf7b` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Axis.png` | 2609471 | `bbf57c457cc00b7296317381277a885908f48776` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Cronos-realm.png` | 2297705 | `a6880d62132428e37d1802413d77675a2efdf33a` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/NOXARIS — ECLIPSE REAPER.png` | 1815429 | `d9d5b9490a4bc88e7c42b91988d3c705d46d4a56` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Resonara_ luxio&zava.png` | 2846706 | `5e4b197199ac17570f195670253e8359c29b396c` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/SOLARIUS — REGALIA.png` | 2351276 | `8f78e9edd5e8ad1c72195c0f7822dd323ee09970` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Terranus-Gaia fist.png` | 3068154 | `361ea5f6cd20e6ddb3818d7f0054a985f55eff23` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Tsukuyomi first form- eleven.png` | 2131420 | `a306e29aba966e2d4de713ba18e40b6be98772e8` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Tsukuyomi second form eeapon lunar veoil.png` | 2133809 | `a2871f5ced2d2382865737b911bf321c296137cc` | METADATA ONLY — image content not inspected |
-| `Seven origin weapon/Yara.png` | 2479132 | `138641ffea2646d04ab48d5f37eb46c3010c3803` | METADATA ONLY — image content not inspected |
 
 ### Transformation sheets (8)
 
@@ -116,17 +100,17 @@ No dedicated, clearly identified location/environment reference sheets were foun
 
 The six panel maps still record each panel's written location and environmental cue. These are scene dependencies, not image attachments. Until a true environment sheet is identified, use the script's environment description and mark any missing approved visual as **TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE**.
 
-## Weapon and transformation mapping result
+## Transformation mapping result
 
-The repository contains 11 files under `Seven origin weapon/` and eight under `Seven transform/`. The filenames suggest subject associations but do not prove the pictured object, Origin, form, bearer, or canon status. No weapon/transform asset is assigned to a chapter panel solely from filename. Cross-check the binary image, `02_MYTHOLOGY/`, `05_POWER_SYSTEM/`, `07_ARTIFACTS/`, character-state records, and the relevant panel lock before attaching it.
+The repository contains eight transformation images. Their filenames do not prove the pictured form, bearer, canon status, or chapter use. No transformation asset is assigned to a chapter panel solely from filename. Cross-check the image against the relevant mythology, power-system, character-state, and active panel source before attachment.
 
-Current active Chapter 001–084 scripts do not authorize an unlisted weapon/transform cameo. A reference sheet's presence in the repository is not proof that its subject has appeared on-page.
+Weapon-related imagery is not catalogued or mapped in this assistance.
 
 ## Outstanding verification queue
 
 1. Inspect the two repository PNGs under `Enviorment/` and compare them against the conversation pendant sheet; establish whether one is the exact approved Moonveil Pendant model.
-2. Visually inspect the 11 origin weapon/artifact files and map each to its exact canon object and bearer, if supported.
-3. Visually inspect the eight transformation files and reconcile naming variants (e.g. `Solaris.png` vs canon spelling `SOLARIUS`) before use.
+2. Weapon-related imagery is outside the scope of this mapping assistance and is not enumerated or panel-mapped here.
+3. Visually inspect the eight transformation files and reconcile naming variants before use.
 4. Inspect the remaining character-sheet PNGs for full decode, layout, and identity consistency; only Akira and Amaya have exact binary matches confirmed against the supplied attachments in this pass.
 5. Create dedicated environment/location sheets for recurring locations; none were verified in the current repository asset inventory.
 6. Resolve Kengo Nishimura / Shunpei Kanda identity conflict and the Reina Ashford debut correction in the character registers and integration architecture.
