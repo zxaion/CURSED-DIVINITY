@@ -1540,3 +1540,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Recorded tracker limitations: partial historical Chapter 001 rows, no current-version 54-panel Chapter 002 artwork map, and no tracker rows for Chapters 003–084. Tracker absence is not proof that off-repository artwork does not exist.
 - [x] Published `13_AI_CONTEXT/PRODUCTION_STATUS_RECONCILIATION_001-084.md` and refreshed `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md`.
 - [ ] Build verified current-version artwork manifests for Chapters 001 and 002, then establish evidence for later chapters without assuming untracked artwork is absent.
+
+
+## 2026-12-29 — Chapter 008 staged revision re-verification
+- [x] Re-fetched the active Chapter 008 file after the 001–084 status reconciliation.
+- [x] Verified four completed revision ranges: P01–P08, P09–P22, P23–P42, and P43–P50.
+- [x] Confirmed the active file records 50/50 source panels and synchronized detailed execution entries / 16-field locks; dialogue/SFX checks are recorded in its stage validation.
+- [x] Kept Chapter 008 at DRAFT pending publisher review. Artwork, lettering, final visual QC, binary archival, and chapter approval are not inferred from script revision completion.
+- [ ] Begin the character/outfit/location/prop-to-chapter dependency map.
