@@ -1755,3 +1755,10 @@
 - Updated `13_AI_CONTEXT/CURRENT_STATE.md` to point to the canonical `zxaion/SEVEN-SAGA` repository and new production navigation indexes.
 - Corrected stale Project Context handoff values to the current 45–70 narrative-panel rule, Saga I title `The Broken Moon`, and canonical repository identity.
 - No plot events, character facts, or power mechanics were changed.
+
+
+## 2026-12-28 — AI editorial and production operating protocol
+- Added `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md` defining repository-first work intake, source authority, editorial workflow, mandatory visual locks, artwork evidence separation, QC gates, asset integrity, commit discipline, prioritization, and handoff.
+- Linked the protocol from the Project Charter, README, and Master Index.
+- Recorded the initial execution queue in `13_AI_CONTEXT/NEXT_TASKS.md` and handoff in `CURRENT_STATE.md`.
+- No story canon, chapter script, artwork approval, or release status was changed by this operating-system setup.
