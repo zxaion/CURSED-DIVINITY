@@ -1586,3 +1586,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] NULL GENESIS is a distinct endgame transformation/manifestation for the final conflict, outside the seven-form roster and not an eighth Origin.
 - [ ] Complete visual/technical verification of the transformation PNGs; do not infer approval from filenames.
 - [ ] Obtain owner approval for the revised NULL AWAKENING / NULL REGALIA design before production use.
+
+## Phase 3 — Panel-Level Asset Dependency Mapping (2026-12-29)
+- [x] Index all 84 active chapter scripts (001–084) at panel-ID level across six mapping volumes.
+- [x] Record 4,274 unique narrative-panel IDs and cross-link the volumes from ASSET_DEPENDENCY_MAP.md.
+- [x] Preserve visible-character vs speaker/mention distinction and keep unidentified figures unassigned.
+- [ ] Verify Chapter 008 mapping against its revised active source SHA.
+- [ ] Resolve Chapter 081 Kengo Nishimura vs Shunpei Kanda / Itsuki Arai identity discrepancy before any sheet assignment.
+- [ ] Complete full visual/technical decode of character and transformation PNGs.
+- [ ] Complete weapon/prop asset identification and panel matching from verified source files.
+- [ ] Create/approve recurring location/environment references; continue text-locking locations until then.
+- [ ] Check outfit-specific dependencies for every non-core character before artwork production.
+- **Next execution phase:** rebuild Chapter 030–031 visual execution locks in a paired pass after the remaining source/identity checks relevant to those chapters; apply Japanese manga visual storytelling with vertical Webtoon panel flow.
