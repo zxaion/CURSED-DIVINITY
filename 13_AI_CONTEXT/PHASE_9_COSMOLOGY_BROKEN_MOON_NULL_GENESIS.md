@@ -24,9 +24,9 @@ The Seven Origins are mutually dependent principles that shape the created world
 - **Aetherion:** distance, spatial relation, dimensional separation, gravity.
 - **Chronos:** sequence, duration, causality, possibility through change.
 - **Noxaris:** endings, dissolution, darkness, passage through absence.
-- **Resonara:** resonance, frequency, harmonic interaction, synchronization, and the way distinct phenomena influence one another through patterned oscillation.
+- **Genesis:** the structural grammar by which the other six principles coexist as a coherent reality.
 
-**Genesis is not one of the Seven Origins.** The term refers to the deeper structural grammar by which relations within created existence remain intelligible; it is not an Origin, a transformation, or a power that Akira can claim. Resonara does not replace that structural layer: it governs resonance and interaction, not the underlying rules of reality. The Seven Origins remain mutually dependent, and no single Origin can freely command the others.
+Genesis is the seventh Divine Origin. It is not a monarch above the other six and cannot freely command their domains. Resonara is not a Divine Origin; it is the seventh named transformation in Akira's separate seven-form combat roster. The Seven Origins and Akira's seven transformations are distinct classifications and are not a one-to-one list.
 
 The six realms are environments and layers of existence, not additional Origins. Eidolon paths are learned or innate expressions available to beings, not miniature Origins.
 
@@ -80,7 +80,7 @@ She does **not** know the complete history of the Celestial Fracture, the true n
 ## 6. NULL GENESIS — source and identity
 NULL GENESIS is Akira's anomalous soul-expression. It is not an eighth Origin, not a seventh Eidolon path, not the Eternal Soul Stone, and not proof that Akira is automatically stronger than the Seven Origins.
 
-Its source is an unresolved negative space within the deeper structural grammar of created existence, referred to in cosmological research as Genesis. Genesis is not an Origin and is not one of Akira's transformations. The anomaly is a rare condition in which a person's soul can perceive a local rule as a defined relation rather than an unquestionable fact. Akira's soul can briefly interrupt one relation when he understands its boundary. He cannot create any rule he wants.
+Its source is an unresolved negative space within the deeper structural grammar of created existence, referred to in cosmological research as Genesis. Genesis is the seventh Divine Origin, but is not one of Akira's seven named transformations. The anomaly is a rare condition in which a person's soul can perceive a local rule as a defined relation rather than an unquestionable fact. Akira's soul can briefly interrupt one relation when he understands its boundary. He cannot create any rule he wants.
 
 NULL describes the ability to expose and interrupt a defined relation. GENESIS describes the structural layer it interacts with. The name does not mean Akira possesses Genesis itself.
 
@@ -128,13 +128,13 @@ Progression is earned through perception, judgment, and control. Raw emotion can
 Stage IV is a distant narrative ceiling, not a promise that Akira reaches it or survives its use. No stage is available at will from the beginning.
 
 ## 8. Relationship to Origin transformations
-Akira's seven Origin-associated transformations remain separate combat states: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara. NULL GENESIS is independent of the Seven Origins. It does not automatically unlock, fuel, combine with, or dominate any Origin transformation.
+Akira's seven named transformations remain separate combat states: Solarius, Tsukuyomi, Terranus, Aetherion, Chronos, Noxaris, and Resonara. NULL GENESIS is a separate endgame transformation/manifestation reserved for the final conflict, outside the seven-form roster. Its anomalous soul-expression remains independent of the Seven Origins. It does not automatically unlock, fuel, combine with, or dominate any of the seven forms.
 
 - SOLARIUS remains targeted for its first awakening within Chapters 70–100.
 - TSUKUYOMI remains targeted for its first awakening within Chapters 150–200.
 - The other five transformations remain deferred beyond the initial 001–200 planning tranche unless later story evidence justifies a revision.
-- Origin transformations express a particular Origin principle; NULL GENESIS contests a narrowly defined relation. Their tactical identities must remain distinct.
-- Resonara is the seventh Origin-associated transformation. Genesis is not a transformation and must not appear in the Seven Origins roster.
+- The seven-form roster is a character-power classification and is not identical to the Seven Divine Origins; Resonara is the seventh named form. NULL GENESIS is a separate endgame transformation/manifestation and contests a narrowly defined relation. Their tactical identities must remain distinct.
+- Genesis remains the seventh Divine Origin. Resonara remains the seventh named transformation in Akira's separate seven-form roster. NULL GENESIS is a distinct final-conflict transformation/manifestation outside that roster.
 
 ## 9. Relationship to the Stone and Nameless Subject
 The Eternal Soul Stone's extra-Origin expressions are governed by 07_ARTIFACTS/eternal_soul_stone_architecture.md. NULL GENESIS is not the Stone's source and cannot duplicate its three expression classes.
