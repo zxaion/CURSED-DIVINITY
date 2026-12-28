@@ -74,3 +74,9 @@ Approval and file integrity are separate states: the three 2-byte root-level PNG
 - The supplied pendant image is a visual candidate only; its binary SHA does not match either PNG in the misnamed `Enviorment/` directory. One repository image remains a pendant candidate and the second remains unclassified. **No dedicated location/environment sheet has been verified.**
 - The 11 weapon/artifact and eight transformation images remain in a visual verification queue; filenames alone do not establish their canon identity or panel use.
 - Veil's sheet is publisher-approved as a visual reference, but the creator-reserved appearance schedule remains strict: no assignment to Chapters 001–084.
+
+## Phase 2 classification update — 2026-12-29
+- Enviorment/Liontin shet 2.png and Enviorment/Lionyin shet 1.png are pendant-like images, not environment sheets. Neither matches the publisher-supplied oval dark-cord pendant candidate; neither is approved as the Moonveil Pendant.
+- No approved location/environment reference sheet has been verified. Use script-defined environment locks and label missing references TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
+- Transformation filenames are candidate labels only. Solaris.png conflicts with the canonical spelling Solarius; Resonara.png conflicts with the canonical Seven-Origin roster; Null genesis.png is a separate anomaly and its revised visual remains a proposal. Do not attach any disputed transformation asset to a panel.
+- Full visual certification of all eight transformation binaries remains pending; no binary was promoted to APPROVED by this pass.
