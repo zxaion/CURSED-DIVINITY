@@ -2,7 +2,7 @@
 
 **Status:** Active production guidance  
 **Applies to:** Main-series chapters, character continuity and visual-production scripts  
-**Repository:** `zxaion/CURSED-DIVINITY`
+**Repository:** `zxaion/SEVEN-SAGA`
 
 ## 1. Main-series chapter limits
 - The main series contains exactly 700 chapters across seven sagas.
@@ -11,20 +11,30 @@
 - A chapter's production notes, end-state summaries and handoff sections are not narrative panels.
 
 ## 2. Authoritative panel format
-Use one panel block per narrative panel, in sequential order. Do not maintain a second duplicate panel sequence or a separate active visual-execution pass.
+Use one source panel block per narrative panel in sequential order. Preserve the exact story beat, dialogue, narration, SFX, character knowledge and canon in this source sequence. Then provide exactly one matching **16-field visual execution lock** for every narrative panel, using the same panel ID. Do not create a second story sequence or competing visual-lock version.
 
-Each panel should contain:
-1. **Camera** — framing, angle, distance and movement when useful.
-2. **Visual** — visible action, setting, character position, expression and props. Write what the reader can see; never put continuity instructions such as “Continue from Chapter…” in this field.
-3. **Dialogue** — exact speaker names for every spoken line. Use an em dash only when there is no dialogue.
-4. **SFX** — sound effect or em dash.
-5. **Image prompt** — panel-specific composition and subject, using approved character/environment references.
-6. **Continuity / execution detail** — only where needed to lock staging, anatomy, props, screen direction, lettering space or a specific production constraint.
+The mandatory 16 fields are defined in `11_VISUAL_BIBLE/panel_visual_execution_standard.md`:
+1. Panel ID / story beat / purpose.
+2. Scroll function / format / aspect ratio.
+3. Location / time / weather.
+4. POV / camera / shot size / height / angle / lens feel / axis / screen direction.
+5. Composition / blocking / foreground-midground-background / screen positions / gaze / negative space / safe crop.
+6. Character identity / face / age range / hair / eyes / proportions / outfit / accessories / footwear / exact approved reference paths.
+7. Pose / action / torso / head / shoulders / limbs / hands / fingers / contact / weight / single captured instant.
+8. Expression / performance / brows / eyelids / pupils / gaze / mouth / jaw / subtext.
+9. Environment / props / materials / positions / continuity anchors.
+10. Lighting / palette / key-fill-rim / temperature / contrast.
+11. Motion / effects / particles / weather / power effects or NONE.
+12. Exact dialogue / narration / SFX / speaker / off-panel source / balloon order; lettering is added separately.
+13. Self-contained image-generation prompt.
+14. Negative prompt / prohibitions.
+15. Continuity handoff from previous and next panel.
+16. QC acceptance criteria.
 
-Avoid generic prompts repeated across panels. The prompt must describe that panel's actual visible action. Do not repeat dialogue in narration or explain a visual that is already self-evident unless the extra line adds story information.
+Every field must be panel-specific. Use NONE or TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE where appropriate; never invent a reference filename or identity.
 
 ## 3. Approved character visual references
-- Character sheets are stored in `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/` through `BATCH_08/`. Use the matching official sheet as the primary visual reference; do not invent alternate faces, proportions, costumes or accessories.
+- Character sheets are stored in `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/` through `BATCH_08/`, with Batch 09 in `New character/` and Veil in its dedicated `Character sheet/` location. Use the matching publisher-approved sheet as the primary identity reference; do not invent alternate faces, proportions, costumes or accessories. Keep film-only sheets separate.
 - Akira's current owner-approved daily outfit is authoritative: predominantly black zip-front hooded jacket, one narrow light stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, and black-white-blue high-top sneakers. No broad white jacket panels, no blue sleeve patch and no low-top shoes.
 - Amaya's eye color is **violet**. Do not describe her eyes as lavender or purple. Her established hair remains silver-lavender; this hair color must not be confused with eye color.
 - Amaya's default outfit remains the approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes and dark-violet star earrings.
@@ -57,3 +67,14 @@ Avoid generic prompts repeated across panels. The prompt must describe that pane
 - Required Camera and Image prompt fields were checked in the repaired scripts. Chapter 050 is 48 panels and defers the signal-sequence discovery to Chapter 052.
 - Amaya's eye color is violet throughout the audited chapter range. The approved Akira outfit and Amaya outfit remain governed by their dedicated character/outfit files.
 - Do not reopen repaired content without a specific continuity reason. Artwork, lettering, visual QC and publisher approval remain separate.
+
+
+## 8. Current visual-production authority — 2026-12-29
+- Illustration language is Japanese manga: expressive manga character acting, visual comedy where tone supports it, variable-weight linework, and polished full-color manga/anime backgrounds. Webtoon governs only vertical panel layout, scroll flow, panel heights, gutters and mobile-first pacing.
+- The 16-field panel standard supersedes older six-field guidance. Older six-field notes are historical source metadata, not the current production specification.
+- Panel-level asset dependency maps cover Chapters 001–084 (4,274 unique panel rows) in six range files linked from `11_VISUAL_BIBLE/ASSET_DEPENDENCY_MAP.md`.
+- Each map row records exact chapter source, panel ID, explicit named-character references, location cue and visible/environment cue. The mapping is text-derived; it does not certify every image binary or create environment sheets that are not present.
+- Use `11_VISUAL_BIBLE/ASSET_CATALOG_AND_VERIFICATION_QUEUE.md` for non-character visual references, pendant-candidate status and remaining technical checks.
+- Do not attach Veil to any panel in Chapters 001–084. Follow the creator-reserved appearance schedule and mystery blueprint.
+- Keep Kengo Nishimura and Shunpei Kanda distinct until the Chapter 081 identity conflict is reconciled. Do not attach Kengo's sheet to Shunpei Kanda.
+- Next paired visual rebuild after the dependency map: Chapters 030–031. Preserve current source narrative and create/verify one complete 16-field lock per panel.
