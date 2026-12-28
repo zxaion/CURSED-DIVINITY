@@ -1598,3 +1598,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Create/approve recurring location/environment references; continue text-locking locations until then.
 - [ ] Check outfit-specific dependencies for every non-core character before artwork production.
 - **Next execution phase:** rebuild Chapter 030–031 visual execution locks in a paired pass after the remaining source/identity checks relevant to those chapters; apply Japanese manga visual storytelling with vertical Webtoon panel flow.
+
+## Phase 4 — Chapter 030–031 visual execution locks (2026-12-29)
+- [x] Produce 50/50 16-field visual execution locks for Chapter 030.
+- [x] Produce 50/50 16-field visual execution locks for Chapter 031.
+- [x] Normalize both chapter-level visual direction blocks to Japanese manga visual language and vertical Webtoon paneling.
+- [ ] Perform a manual 100-panel source-to-lock audit: exact dialogue/SFX, shot, pose, expression, prop continuity, scene geography and adjacent-panel handoffs.
+- [ ] Resolve any visual ambiguity using approved reference sheets and active chapter canon; keep missing environment/staff references text-locked.
+- [ ] Generate artwork one panel at a time only after panel QA; lineart approval precedes matched color; lettering remains separate.
