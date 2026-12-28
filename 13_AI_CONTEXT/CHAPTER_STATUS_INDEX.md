@@ -1,6 +1,6 @@
 # CHAPTER STATUS INDEX — MAIN SERIES
 
-**Last checked:** 2026-12-28 — production evidence reconciliation  
+**Last checked:** 2026-12-29 — production evidence reconciliation refreshed  
 **Scope:** Main-series numbered chapters 001–700.  
 **Important:** This is a repository-presence and evidence index, not an approval register.
 
@@ -40,6 +40,16 @@
 
 ### Scope and evidence limitation
 The current recursive repository tree was checked and confirms 84 active chapter files, Chapters 001–084. Content-level checks were made against the full source for Chapters 001, 002, 008, 029, 030, 040, 060, 061, 070 and 084, and header-level checks for Chapters 003–013. This was a status reconciliation, not a line-by-line editorial re-read of all 84 scripts. For chapter-specific claims beyond the evidence above, consult the active chapter file and latest applicable approval/artwork record.
+## Latest reconciliation report
+
+See [Production Status Reconciliation — Chapters 001–084](PRODUCTION_STATUS_RECONCILIATION_001-084.md), audited 2026-12-29. It records the active-file inventory, chapter-header status categories, declared panel counts, artwork tracker evidence, chapter approval evidence, stale historical labels, and explicit audit limitations.
+
+Key confirmed distinctions:
+- Chapter 001 is the only chapter with a recorded chapter-level completion approval; generated/owner-QC-approved visuals are recorded in chat, while binary archival and final lettering/layout remain pending.
+- Chapter 002 has a publisher-approved 54-panel script only. The prior 50-panel visual pass predates the revision and is not mapped to the current version.
+- Chapters 003–084 have no chapter-level completion approval recorded in the current approval log.
+- Artwork tracker rows exist only for Chapter 001 (historical partial rows) and no current-version artwork mapping for Chapter 002; Chapters 003–084 have no tracker rows. This is not proof that off-repository artwork does not exist.
+
 ## Per-chapter source of truth
 For each chapter, verify in this order:
 1. `09_EPISODES/chapter_NNN_*.md` — current script, panel count, visual locks, prompts, QC, and explicit status.
