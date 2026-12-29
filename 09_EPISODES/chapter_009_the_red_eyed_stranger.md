@@ -714,7 +714,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 01 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P01.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P01. A quiet public pedestrian arcade near closing time. A few shops remain open; Akira walks alone, alert after recent events. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -736,7 +736,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Distant traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Wide vertical establishing shot of a nearly empty contemporary pedestrian arcade at dusk, a few lit storefronts, Akira Kurogane small in the lower third walking alone in his canonical black zip-front hoodie, white T-shirt, black cargo joggers with blue hanging straps, and black-white-blue high-top sneakers. Establish tiled wall on camera-left, shop glass on camera-right, a closed kiosk in the middle distance and the far exit. Only two distant pedestrians. Japanese manga illustration; vertical Webtoon scroll paneling; no lettering. Camera: Establishing wide.. Akira walks alone at an ordinary pace, shoulders slightly guarded; two distant pedestrians only. Visible: Akira only, full figure at a distance. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Canonical outfit: canonical predominantly solid-black zip-front hooded jacket with one narrow light-grey/white stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow cobalt-blue hanging straps, black-white-blue high-top sneakers. Location: Contemporary public pedestrian arcade near closing time; dusk mixed with neutral fluorescent interior light. Visible props: A few lit storefronts, tiled wall, shop glass, closed kiosk in the middle distance, and the far exit. Background BG-3: Opening establishing panel must orient the reader to the arcade route.. Keep the full corridor geometry readable but limit storefront detail to a few lit fronts. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -748,7 +748,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 02 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P02.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P02. Akira checks the time on his phone and puts it away. He is heading toward the bus stop. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -770,7 +770,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “Home. Food. No more investigations today.” Exact SFX/ambience: Footsteps. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium side-tracking view of Akira Kurogane walking through the quiet arcade, checking an unreadable phone screen before putting it away. Canonical black zip-front hoodie, white crew-neck T-shirt and black cargo joggers. Dusk/fluorescent ambience, a restrained storefront cue. Japanese manga illustration; vertical Webtoon paneling; no readable UI or text. Camera: Medium tracking.. Akira checks the time without stopping, lowers the phone, then puts it into his pocket. Preserve the source sequence and ordinary walking pace. Visible: Akira only, medium tracking view. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Visible outfit: canonical predominantly solid-black zip-front hooded jacket with one narrow light-grey/white stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow cobalt-blue hanging straps, black-white-blue high-top sneakers. Location: Inside the same public arcade near closing time; dusk/fluorescent mix. Visible props: One phone visible in Akira's hand for checking the time; screen completely unreadable. Background BG-2: The route is established; only a few arcade landmarks are needed around the phone check.. Retain one or two storefront cues and keep Akira and his hand movement readable. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -782,7 +782,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 03 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P03.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P03. A stranger stands beside a closed kiosk, apparently waiting. Their face is partly obscured by the kiosk's shadow. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -804,7 +804,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Ambient hum. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Long-lens view of an indistinct humanlike stranger standing beside a closed kiosk in a public arcade, wearing neutral dark clothing. The kiosk's natural shadow obscures the face; no distinctive hair, eye, neck or accessory detail is visible. Japanese manga illustration; vertical Webtoon composition; no symbols or text. Camera: Long shot.. The stranger stands still beside the kiosk, head angled toward the walkway; no movement toward Akira. Visible: Only an indistinct humanlike stranger beside the kiosk, in neutral dark clothing; face and eye appearance are not readable. No identifying visual reference is attached. Location: Public arcade, beside a closed kiosk at dusk. Visible props: Closed kiosk and its natural shadow only. Background BG-2: The kiosk is needed to establish the stranger's partial occlusion and position.. Keep the figure small and its face naturally hidden by kiosk shadow; no close identifiers. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -816,7 +816,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 04 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P04.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P04. Akira notices the stranger looking directly at him. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -838,7 +838,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “Of course.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Tight three-quarter close-up of Akira Kurogane, deep-black eyes shifting toward someone outside the frame, subtle weary suspicion, ordinary natural catchlights. Messy layered black hair and approved face. Soft blurred arcade background. Japanese manga visual language; vertical Webtoon panel crop; no supernatural effect or text. Camera: Close-up.. Akira's eyes shift first toward someone off-frame; chin begins a slight turn. Visible: Akira only, tight facial crop. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Only face, black hair and deep-black eyes are visible; do not describe his unseen full outfit. Location: Arcade interior, softly blurred. Visible props: NONE visible. Background BG-1: The beat is carried by Akira's eye-line; the other person remains off-frame.. Crop to Akira's eyes and face with a soft storefront blur. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -850,7 +850,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 05 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P05.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P05. The stranger approaches at an ordinary walking pace, leaving a respectful distance. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -872,7 +872,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “Busy evening?” Exact SFX/ambience: Footsteps. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Eye-level two-shot in a quiet public arcade walkway. Akira Kurogane in his canonical black hoodie outfit continues walking as an unidentified stranger in neutral dark clothing approaches at an ordinary pace and stops at respectful conversational distance. Keep the stranger's face partly in natural shadow and eyes ordinary. Japanese manga illustration; vertical Webtoon layout; no threat pose, weapon or text. Camera: Two-shot.. The stranger approaches at normal walking pace from a rear diagonal and stops at conversational distance; Akira does not invite contact. Visible: Akira and an unidentified stranger. Akira: approved face/black hair/black eyes and canonical predominantly solid-black zip-front hooded jacket with one narrow light-grey/white stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow cobalt-blue hanging straps, black-white-blue high-top sneakers; Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Stranger: neutral dark clothing, face partly shadowed, ordinary eyes only if visible; no identifying traits exposed. Location: Quiet public walkway inside the arcade. Visible props: No hand-held props visible. Background BG-2: The conversational distance and ordinary approach need clear spatial reading.. Keep enough walkway to show respectful distance; omit unrelated storefront detail. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -884,7 +884,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 06 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P06.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P06. Akira gives a noncommittal glance and keeps walking. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -906,7 +906,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Not especially.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium tracking profile of Akira Kurogane continuing past someone outside the crop, giving only a brief noncommittal glance. Canonical black hoodie and white shirt where visible. Arcade storefronts softly blurred in the same left-to-right direction. Japanese manga illustration; vertical Webtoon paneling; no added character or text. Camera: Medium.. Akira gives a brief noncommittal glance and keeps walking, torso angled slightly away. Visible: Akira only in the source framing; do not add the stranger if outside the crop. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Visible outfit: black jacket and white shirt as framed. Location: Public arcade walkway, continuing the established left-to-right movement. Visible props: NONE visible. Background BG-2: The tracking profile continues the established walking route with limited context.. Keep the moving arcade background simplified; prioritize Akira's social avoidance. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -918,7 +918,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 07 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P07.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P07. The stranger turns to walk beside him without asking permission. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -940,7 +940,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “You should listen to your sister.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Tight side two-shot of Akira Kurogane walking beside an unidentified stranger in neutral dark clothing. The stranger is half a step behind, speaking casually with the face partly obscured by angle and shadow. Akira's shoulders tighten slightly. Japanese manga illustration; vertical Webtoon crop; ordinary-looking eyes, no distinctive identifiers, no text. Camera: Close-up.. The stranger turns to walk beside Akira, half a step behind; no physical contact. Visible: Akira and unidentified stranger. Akira: approved face/black hair/black eyes and visible black jacket/white shirt; Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Stranger: neutral dark clothing; face partly hidden by angle/shadow, ordinary eyes only if visible. Location: Arcade walkway, tight side view. Visible props: NONE visible. Background BG-1: Close two-shot prioritizes the stranger's casual interruption and Akira's posture shift.. Crop chest-up; preserve half-step relationship but keep the stranger's face partly obscured. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -952,7 +952,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 08 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P08.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P08. Akira stops. His expression changes from irritation to focused suspicion. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -974,7 +974,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “What did you say?” Exact SFX/ambience: Footsteps stop. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Reaction close-up of Akira Kurogane stopping abruptly mid-step, focused suspicion replacing irritation, alert black eyes and set jaw. Shallow blurred arcade background matching the previous walking axis. Japanese manga facial acting; vertical Webtoon close-up; no power effect or text. Camera: Reaction close-up.. Akira stops mid-step; one shoulder remains slightly forward from walking. Visible: Akira only; Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Visible face, black hair/eyes and a small portion of his canonical black jacket. Location: Same arcade walkway, background shallow-focus. Visible props: NONE visible. Background BG-1: The stop/reaction is carried by Akira's face and body shift.. Use close framing with only a soft arcade cue. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -986,7 +986,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 09 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P09.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P09. The stranger repeats Amaya's earlier warning with the same wording. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1008,7 +1008,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “You must stop following strangers.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Frontal medium two-shot in a quiet arcade. An unidentified stranger in neutral dark clothing calmly says the repeated warning to Akira Kurogane, who watches closely without answering. Keep the stranger's face ordinary and non-distinctive with ordinary eyes; do not reveal an unusual eye appearance or signature features. Japanese manga illustration; vertical Webtoon composition; no text. Camera: Medium two-shot.. The stranger repeats the warning calmly; Akira studies it and does not answer immediately. Visible: Akira and unidentified stranger. Akira approved face/black hair/black eyes and visible canonical outfit; Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Stranger neutral expression, ordinary-looking eyes, dark neutral clothing; no identifying detail. Location: Arcade walkway at dusk. Visible props: NONE visible. Background BG-2: Both speakers' eyelines must remain clear in a repeat-warning exchange.. Keep enough arcade context for both faces and positions; stranger's eyes remain ordinary. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1020,7 +1020,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 10 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P10.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P10. Akira's hand presses the phone through the fabric of his pocket. The phone remains concealed; he does not remove, unlock, or activate it. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1042,7 +1042,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Fabric shift. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Macro insert of Akira's hand pressing the outside fabric of his black cargo-trouser pocket. Show only the hand and fabric compression; no visible device, screen, edge or interface. Japanese manga linework; vertical Webtoon insert; no text. Camera: Insert.. Akira presses the phone through the fabric with his fingertips; keep the phone fully concealed beneath the pocket. Visible: Akira's hand and a small section of black cargo-trouser pocket only; no face, device, or full outfit description. Location: No literal location required in the insert; arcade is already established. Visible props: Visible pocket fabric only; no device is shown. Background BG-1: A hand/pocket insert isolates the concealed-phone pressure and subtle tension.. Crop to the hand and pocket only; the device is not shown. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1054,7 +1054,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 11 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P11.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P11. Akira studies the stranger's face and posture, searching for recognition. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1076,7 +1076,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “You were there?” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Tight close-up of Akira Kurogane studying an unidentified person just off-frame, wary and analytical. Only a blurred dark shoulder may intrude at the frame edge. Approved Akira face and black eyes. Japanese manga close-up; vertical Webtoon crop; no flashback or text. Camera: Close-up.. Akira holds his gaze on the stranger, searching for recognition; no movement beyond a small head/eye focus. Visible: Akira close-up; a partial blurred dark shoulder of the stranger only if that edge is in frame. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Do not add a full stranger description. Location: Arcade walkway, indistinct background. Visible props: NONE visible. Background BG-1: Akira's close reaction is primary; the stranger appears only as a blurred shoulder edge.. Prioritize Akira's face; keep the other figure unidentifiable and secondary. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1088,7 +1088,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 12 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P12.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P12. The stranger gives no direct answer and looks toward the arcade exit. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1110,7 +1110,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “You notice more than most.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium close-up of an unidentified stranger in neutral dark clothing turning slightly toward the arcade exit. Face remains partly shadowed and eye detail is not distinct; no signature hair or accessory reveal. Japanese manga illustration; vertical Webtoon crop; no text. Camera: Medium.. The stranger answers indirectly with a small head turn toward the exit, posture otherwise still. Visible: Unidentified stranger only, medium close-up. Neutral dark clothing and partial face; eyes remain in shadow/ordinary and are not a signature focal point. No full design sheet attached. Location: Arcade near the exit direction. Visible props: NONE visible. Background BG-1: The stranger's indirect reply and glance carry the panel; background can be reduced.. Medium close-up with only a low-detail exit cue; keep eye appearance unidentifiable. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1122,7 +1122,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 13 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P13.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P13. Akira angles toward a brighter, busier section of the arcade. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1144,7 +1144,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “I'm leaving.” Exact SFX/ambience: Shoes on tile. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Wide vertical shot of Akira Kurogane turning toward a brighter, busier arcade section while an unidentified stranger remains nearby at ordinary walking distance. Preserve the kiosk behind them and the exit farther ahead; no new hallway. Japanese manga illustration; vertical Webtoon reveal; no text. Camera: Wide.. Akira turns away decisively and moves toward the brighter public area; stranger remains nearby without contact. Visible: Akira and stranger both visible in the walkway. Akira: approved identity and canonical predominantly solid-black zip-front hooded jacket with one narrow light-grey/white stripe on the upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow cobalt-blue hanging straps, black-white-blue high-top sneakers; Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Stranger: dark neutral clothing, face partly concealed; ordinary eyes only if visible. Location: Same arcade, moving toward a brighter/busier section. Visible props: Storefronts and walkway only. Background BG-3: The new walking direction and public route must be spatially legible.. Show the route opening ahead, not a new hallway or alternate exit. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1156,7 +1156,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 14 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P14.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P14. The stranger matches his pace without appearing to hurry. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1178,7 +1178,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “That would be sensible.” Exact SFX/ambience: Footsteps. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Side-tracking medium-wide shot of Akira Kurogane walking faster through the arcade while an unidentified dark-clothed stranger matches his pace without hurrying. Keep body mechanics ordinary and eye appearance natural. Japanese manga illustration; vertical Webtoon movement panel; no text. Camera: Tracking.. Akira lengthens his stride slightly; the stranger matches pace without hurrying. Visible: Akira and unidentified stranger both visible. Akira's canonical outfit and approved face; Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Stranger in neutral dark clothing with ordinary eyes and no identifying details. Location: Arcade walkway, side-tracking view. Visible props: Floor tiles/storefront blur only. Background BG-2: Side tracking shot preserves matched pace and route direction.. Reduce storefront detail; show two walkers and their matched pace. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1190,7 +1190,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 15 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P15.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P15. Akira glances at a convex security mirror above a shop entrance. The stranger's reflection is visible behind him. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1212,7 +1212,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Low electrical buzz. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close composition of an ordinary convex security mirror mounted above a shop entrance. Akira and an unidentified stranger appear naturally behind him in the curved reflection, with physically plausible relative positions and arcade lighting. Japanese manga illustration; vertical Webtoon insert; no supernatural mirror effect or text. Camera: Close-up.. Akira glances upward; the stranger's reflection appears behind him in a physically plausible position. Visible: Akira and stranger only as natural figures reflected in the mirror; no direct face detail beyond what the reflection physically supports. Akira's canonical silhouette and the stranger's dark ordinary silhouette. Location: Arcade shop entrance where the convex security mirror is mounted. Visible props: One ordinary convex security mirror; no digital screen or extra reflection surface. Background BG-1: The mirror and reflection are the story-bearing focal detail.. Show the mirror surface and enough wall/entrance to orient its mounting; omit other architecture. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1224,7 +1224,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 16 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P16.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P16. In the mirror, the stranger's face seems briefly misaligned with the reflected angle. It could be a trick of perspective. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1258,7 +1258,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 17 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P17.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P17. Akira looks back directly. The stranger's face appears normal again. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1280,7 +1280,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “Angle. Light. Something.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close-up of Akira Kurogane looking back toward the convex mirror, uncertain and thinking through the odd reflection. The mirror is blurred behind his shoulder. Japanese manga illustration; vertical Webtoon close-up; no supernatural effect or text. Camera: Close-up.. Akira looks back directly, head slightly turned; no other movement. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Visible face, black hair and deep-black eyes; stranger is not legible in this close-up. Location: Arcade walkway near the convex mirror. Visible props: Mirror as blurred background cue only. Background BG-1: Akira's rationalizing reaction is the focus.. Keep the mirror as a soft blur only; no full stranger design. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1292,7 +1292,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 18 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P18.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P18. The stranger steps into the path ahead, not touching Akira. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1314,7 +1314,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “Can you see me clearly?” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium frontal shot of an unidentified stranger in neutral dark clothing standing in Akira's path at a short distance, leaving a clear gap and making no contact. Face remains concealed by angle/shadow; no weapon or logo. Japanese manga illustration; vertical Webtoon panel; no text. Camera: Medium.. The stranger steps into Akira's path but leaves a small gap and makes no contact. Visible: Unidentified stranger only in a medium frontal shot; dark neutral clothing, face concealed by angle/shadow, no distinctive features. Location: Arcade walkway ahead of Akira. Visible props: Walkway floor line and storefront edge only. Background BG-2: The path blockage and safe gap between figures must be visible.. Keep only the walkway and one storefront edge; preserve the small gap. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1326,7 +1326,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 19 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P19.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P19. Akira refuses to answer. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1348,7 +1348,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Move.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close-up of Akira Kurogane at eye level, controlled expression and jaw set as he tells someone off-frame to move. Defensive but not a fighting stance; no clenched fists. Japanese manga acting; vertical Webtoon close-up; no text. Camera: Close-up.. Akira holds a defensive but non-combat stance; shoulders visible, fists not clenched. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Visible face, black hair/eyes and upper portion of canonical black jacket. Location: Arcade walkway, background blurred. Visible props: NONE visible. Background BG-1: Akira's refusal is a close reaction/command beat.. Crop to Akira's face and shoulders; remove detailed environment. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1360,7 +1360,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 20 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P20.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P20. The stranger tilts their head. The arcade's fluorescent lights flicker once. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1382,7 +1382,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: TZZT. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Wide vertical shot of Akira and an unidentified stranger beneath a few arcade fluorescent fixtures. The stranger tilts its head as a limited section of lights flickers once. Any visible eyes remain ordinary-looking, with no abnormal iris color. Japanese manga illustration; vertical Webtoon establishing shot; no electrical sparks or text. Camera: Wide.. The stranger tilts its head once; Akira remains still. Visible: Akira and unidentified stranger. Akira's canonical outfit where visible; stranger's face and eyes remain ordinary-looking and partly obscured by angle. Location: Same arcade section with overhead fluorescent fixtures. Visible props: A few ceiling fluorescent fixtures only. Background BG-3: The ceiling-light flicker and two-person spacing need environmental context.. Show only the limited ceiling fixtures and both figures; no ornate environment. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1394,7 +1394,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 21 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P21.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P21. The stranger's eyes appear ordinary for a fraction of a second, then turn a vivid unnatural red. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1416,7 +1416,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** First unnatural red-eye reveal: irises change from ordinary dark to deep crimson with subtle concentric rings; pigment only, no emitted light.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Pulse. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Extreme close-up crop from the stranger's brow to upper cheek: eyes transition from ordinary dark irises to vivid deep crimson with subtle concentric rings. Red is iris pigment only, not emitted light. No full face, no other character, no background. Japanese manga visual emphasis; vertical Webtoon reveal; no text. Camera: Extreme close-up.. Capture the instant the eyes shift from ordinary dark appearance to unnatural red. Visible: The stranger's eyes only; no full face or other body features. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Isolated facial crop; background absent. Visible props: NONE visible. Background BG-0: The first red-eye reveal depends on the isolated eye change, not location.. Crop from brow to upper cheek; no background or other identity markers. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1428,7 +1428,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 22 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P22.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P22. The stranger's facial outline ripples subtly, like a reflection disturbed by a passing vibration. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1450,7 +1450,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** Brief, restrained optical ripple along the human-presenting facial outline; no anatomical transformation.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Rrrm. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium close-up of the stranger's human-presenting face with a momentary subtle optical ripple along the facial outline, like a disturbed reflection. Deep crimson concentric irises remain pigment, not glow. No body horror, extra features, horns or species reveal. Japanese manga illustration; vertical Webtoon crop; no text. Camera: Medium.. The facial outline ripples slightly and settles; no anatomical transformation. Visible: The stranger's partial face only; deep crimson concentric-ring irises and visible facial contour. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Tight facial crop; arcade location need not be shown. Visible props: NONE visible. Background BG-1: The brief facial outline ripple is the focal visual event.. Keep only the partial human-presenting face; no full anatomy or set. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1462,7 +1462,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 23 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P23.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P23. Akira takes one involuntary step back. His breathing catches. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1484,7 +1484,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “What are you?” Exact SFX/ambience: Sharp inhale. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Reaction close-up of Akira Kurogane recoiling one involuntary step, startled but trying to stay composed. Black eyes remain natural; no aura or power cue. Japanese manga facial acting; vertical Webtoon panel; no text. Camera: Reaction.. Akira takes one involuntary step back; breath catches. No supernatural stance or gesture. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, black hair/eyes and visible canonical black jacket. Location: Arcade walkway, shallow focus. Visible props: NONE visible. Background BG-1: Akira's involuntary recoil and reaction should read before action staging.. Close on Akira; one shoulder/upper torso implies the backward step. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1496,7 +1496,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 24 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P24.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P24. The entity crosses the short distance too quickly for Akira to follow. Use a hard motion cut, not teleportation VFX. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1518,7 +1518,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** One short-distance hard motion cut with directional blur only; never teleportation, portal or spatial fold.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: WHOOM. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Dynamic wide side view of an unidentified human-presenting stranger rapidly crossing a short arcade distance toward Akira, directional motion blur only. Establish starting gap and tiled-wall end point. No teleportation portal, spatial fold or duplicate body. Japanese manga action panel; vertical Webtoon action pacing; no text. Camera: Wide action.. One hard motion cut across the short gap; preserve a physically coherent start/end direction. Visible: Akira and the stranger both visible in the action frame. Akira's canonical outfit; the stranger's human-presenting form and dark clothing; red eyes only if the angle shows them. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Same arcade walkway over a short physical distance. Visible props: Walkway tiles and tiled wall at movement endpoint only. Background BG-3: Start/end positions and the short distance must remain spatially clear.. Show the short gap, movement direction and endpoint; no portal effects. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1530,7 +1530,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 25 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P25.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P25. Akira is forced back against a tiled wall. The entity holds him there by the front of his jacket; no injury detail. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1552,7 +1552,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: THUD. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium side-on action frame at tiled-wall height. The stranger grips the front fabric of Akira's canonical black hoodie and pins him against the tiled wall; no throat grip or injury. Keep anatomy and joint angles believable. Japanese manga action acting; vertical Webtoon panel; no blood or text. Camera: Medium action.. Akira is pinned by the front jacket fabric; stranger grips fabric, not throat. No injury detail. Visible: Akira and the stranger in a medium action frame. Akira wears the canonical outfit; the stranger's visible hand grips only jacket fabric. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Arcade tiled wall. Visible props: Tiled wall and Akira's jacket fabric only. Background BG-2: The restraint action needs both bodies, wall contact, and fabric grip readable.. Keep wall plane simple; prioritize visible hands and jacket contact. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1564,7 +1564,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 26 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P26.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P26. Akira tries to pull the stranger's hand away. It does not move. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1586,7 +1586,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Let go.” Exact SFX/ambience: Fabric strain. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close insert of Akira's hand trying to pull the stranger's wrist away from the front of his black jacket. Grip remains firm; no crushing or injury. Five-finger hand anatomy and correct thumb placement. Japanese manga close-up; vertical Webtoon insert; no text. Camera: Close-up.. Akira tries to pull the gripping wrist away; fingers cannot move it. His other arm remains constrained outside the crop. Visible: Akira's hand and the stranger's wrist/hand, with partial jacket fabric only; no faces or full-body character descriptions. Location: Close crop at the tiled wall; setting otherwise absent. Visible props: Akira's jacket fabric and the stranger's wrist/hand only. Background BG-1: Hand/wrist resistance is the focal contact point.. Crop tightly to hands, wrist and fabric; omit room geometry. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1598,7 +1598,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 27 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P27.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P27. The stranger studies Akira's face as if checking for a response. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1620,7 +1620,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “You can perceive the edges.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Over-shoulder view from behind the stranger, with Akira trapped against the tiled wall and the stranger studying his reaction. One red eye may be partially visible; no faction symbol or additional identifying features. Japanese manga acting; vertical Webtoon composition; no text. Camera: Over-shoulder.. Stranger studies Akira's face while maintaining the established restraint; no extra force. Visible: Stranger's shoulder/back foreground and Akira's face against the wall; one red eye only if within crop. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Tiled wall restraint point. Visible props: The existing jacket grip only if visible; no new object. Background BG-2: Over-shoulder relationship and Akira's trapped face must remain legible.. Keep wall as a simple plane and preserve foreground/background separation. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1632,7 +1632,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 28 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P28.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P28. Akira's eyes flick toward a red fire-alarm call point and sprinkler pipe overhead. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1654,7 +1654,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Distant footsteps. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Tight close-up of Akira Kurogane's eyes turning toward a blurred ordinary fire-alarm call point in the direction of his free hand. A sprinkler pipe may appear above if within frame. No glow or supernatural perception. Japanese manga close-up; Webtoon insert; no text. Camera: Close-up.. Akira's eyes flick sideways toward the reachable alarm; no supernatural sensing. Visible: Akira's eyes only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Alarm/pipe may be blurred as visible background elements; no full character description. Location: Arcade tiled-wall area, tight crop. Visible props: Fire-alarm call point and sprinkler pipe only if actually within the crop. Background BG-1: Akira's gaze and nearby emergency fixture are the story-critical details.. Use alarm as a soft directional cue; keep Akira's eyes dominant. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1666,7 +1666,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 29 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P29.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P29. His free hand reaches sideways and strikes the alarm cover with the heel of his palm. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1688,7 +1688,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: K-CHAK. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close side-angle insert of Akira's free palm striking a conventional wall-mounted fire-alarm call point. The hand contact and fixture shape are clear; no readable labels, no phone, no supernatural effect. Japanese manga linework; vertical Webtoon insert; no text. Camera: Insert.. Heel of Akira's free palm strikes the alarm cover while his body remains restrained outside the crop. Visible: Akira's free hand/forearm and the manual fire-alarm call point only; no face. Location: Arcade tiled wall, close insert. Visible props: One ordinary wall-mounted manual fire-alarm call point; no readable label. Background BG-1: The impact point and hand contact carry the beat.. Crop to hand, alarm cover and contact point; no extra room detail. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1700,7 +1700,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 30 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P30.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P30. The alarm activates. People shout and move toward the exits. Sprinklers begin releasing water. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1722,7 +1722,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** Ordinary fire-alarm activation and sprinkler onset; controlled pedestrian evacuation with no crush or injury.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: SFX only Exact SFX/ambience: WEE-OO WEE-OO. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Wide shot from the arcade centerline as the public fire alarm sounds and overhead sprinklers begin releasing water. A few pedestrians move quickly but orderly toward the visible exit. No stampede, collisions, falls or crush. Japanese manga environmental action; vertical Webtoon panel; no readable signage or text. Camera: Wide.. Several pedestrians turn and move toward the exit in an orderly, non-crushing flow. Visible: Ordinary pedestrians only; no named character is added unless actually visible in the source frame. Location: Central public arcade during alarm activation. Visible props: Overhead sprinkler heads releasing water, exit direction, and visible public safety fixtures only. Background BG-3: Alarm activation, sprinkler onset and pedestrian exit direction require full spatial orientation.. Show a few pedestrians, spray and exit; avoid crowd spectacle. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1734,7 +1734,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 31 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P31.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P31. The entity turns its head toward the sudden noise and movement. Its grip loosens. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1756,7 +1756,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** Momentary situational distraction from alarm and water, not pain, fear or a supernatural weakness.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: SHHHH. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium shot of the red-eyed stranger turning toward alarm and sprinkler movement while Akira remains partly in the foreground. Its grip loosens slightly from distraction, not pain or weakness. Japanese manga visual clarity; vertical Webtoon panel; no power effect or text. Camera: Medium action.. The stranger turns its head toward the sound and movement; grip loosens slightly, not because of a magical weakness. Visible: The stranger and a partial portion of Akira only. The stranger's red eyes are established; Akira's clothing fragment is the canonical black jacket. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Arcade tiled-wall area during sprinkler activation. Visible props: Sprinkler spray/alarm direction only if visible; no new object. Background BG-2: The entity's turn and loosening grip must read alongside the alarm disturbance.. Keep Akira partly in foreground and background equipment minimal. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1768,7 +1768,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 32 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P32.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P32. Akira slips sideways out of the loosened grip, stumbling but staying upright. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1790,7 +1790,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** An awkward slip from a loosened grip; no martial-arts counter or supernatural boost.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “—!” Exact SFX/ambience: SPLASH. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close side shot at waist/chest height of Akira Kurogane awkwardly slipping sideways from the stranger's loosened grip, jacket fabric sliding free over a wet tiled floor. He remains upright. No martial-arts counter or supernatural boost. Japanese manga action; vertical Webtoon crop; no text. Camera: Close-up.. Akira twists sideways, slips free, and stumbles one step while staying upright; no trained throw/counter. Visible: Akira and a partial stranger hand/arm at the loosened jacket grip; faces only if actually within crop. Location: Wet tiled wall area. Visible props: Wet floor and jacket fabric only. Background BG-2: Akira's awkward exit from the loosened grip needs waist/chest geography.. Center the action; show only enough wet floor and wall to read the slip. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1802,7 +1802,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 33 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P33.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P33. Akira moves behind a glass display partition as people evacuate. Reflections and water distort the sightline. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1824,7 +1824,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** Ordinary water, glass reflections and moving pedestrians only; no invisibility, clone or disappearance effect.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Running footsteps. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Low tracking view of Akira Kurogane moving behind a glass display partition with a few pedestrians evacuating past. Water and reflections create ordinary visual clutter; Akira stays upright and moves with the flow. Japanese manga action storytelling; vertical Webtoon panel; no text. Camera: Low angle.. Akira moves with the evacuation flow, using the partition and bodies as incidental visual obstruction. Visible: Akira and a few evacuating pedestrians only; the stranger is not in this frame. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Akira's canonical outfit as visible from a low tracking angle. Location: Arcade interior beside the glass display partition. Visible props: Glass display partition, wet reflective floor, moving pedestrian silhouettes. Background BG-3: The partition and moving pedestrians must clarify Akira's escape route.. Use the partition and a few passing silhouettes; keep wet floor reflections restrained. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1836,7 +1836,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 34 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P34.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P34. The stranger's outline is fragmented by reflections, droplets, and overlapping movement. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1858,7 +1858,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** Ordinary water, glass reflections and moving pedestrians only; no invisibility, clone or disappearance effect.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Alarm continues. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Oblique point of view through wet reflective glass: droplets, overlapping ordinary reflections and a fragmented human silhouette of the stranger in the same arcade. No duplicate figures, invisibility or disappearance effect. Japanese manga visual ambiguity; vertical Webtoon panel; no text. Camera: POV through glass.. No added action; the silhouette remains physically in the same arcade, fragmented by reflections. Visible: The stranger's fragmented silhouette only through wet glass; no clear facial detail or eye appearance. Location: View through the arcade's wet reflective glass. Visible props: Wet glass droplets and natural reflections only. Background BG-1: The fragmented silhouette through wet glass is the sole focal event.. Crop glass and silhouette fragments only; no full room or identity reveal. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1870,7 +1870,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 35 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P35.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P35. Akira reaches the arcade exit with several other pedestrians. He looks back once and briefly presses the outside of his pocket to confirm his phone is still there; he does not remove it. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1892,7 +1892,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Alarm fades. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Wide view from near the street-side exit looking inward. Akira Kurogane among several evacuating pedestrians crosses the threshold, looks back once and briefly touches the outside of his trouser pocket. Do not show a phone or device. Japanese manga illustration; vertical Webtoon panel; no text. Camera: Wide.. Akira crosses outward, looks back once and briefly presses the outside of the pocket to confirm the phone is still there; he does not remove it. Visible: Akira and several ordinary pedestrians. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Akira's canonical outfit where visible; no stranger in this frame. Location: At the public arcade exit, moving from wet interior to street. Visible props: Arcade exit threshold, pedestrians, and the outside of Akira's trouser pocket only; no visible device. Background BG-3: The exit crossing, pedestrians and pocket-confirmation gesture need spatial clarity.. Show doorway/threshold and a few pedestrians; pocket-check gesture visible while device remains absent. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1904,7 +1904,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 36 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P36.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P36. The stranger stands motionless in the fully open arcade exit doorway. It makes no attempt to pursue Akira or cross the threshold. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1926,7 +1926,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Sprinkler hiss. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Long shot from the street facing the fully open arcade exit. The stranger stands motionless on the threshold with the wet arcade behind it; no glass barrier, no approach, no chase. Japanese manga visual storytelling; vertical Webtoon panel; no text. Camera: Long shot.. Stranger remains planted at the threshold, body still; no step forward, no pursuit, no departure. Visible: Unidentified stranger alone at the fully open exit doorway. At this distance, show only the human silhouette, visible dark clothing and any hair/eye details that are clearly legible; no other figure. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Open arcade exit threshold, viewed from the street. Visible props: Fully open entrance/doorway and wet interior floor only. Background BG-3: The open exit doorway establishes the stranger's exact fixed position after Akira escapes.. Keep open doorway and stationary placement clear; wet interior behind; no glass barrier. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1938,7 +1938,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 37 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P37.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P37. Outside the arcade, Akira catches his breath and looks back toward the open exit. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1960,7 +1960,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “That was not human.” Exact SFX/ambience: Traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close-up of Akira Kurogane outside under street lighting, shaken and catching his breath while looking toward the open arcade exit. Keep the phone out of frame and inside his pocket. Japanese manga close-up; vertical Webtoon crop; no text. Camera: Close-up.. Akira catches his breath and looks back toward the open exit; hands do not handle an object. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar; no phone. Location: Sidewalk immediately outside the arcade at nightfall. Visible props: No visible prop; phone is outside the frame and remains pocketed. Background BG-1: Akira's reaction outside is the focus; phone remains concealed.. Close on Akira's face/upper torso; phone absent from frame. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -1972,7 +1972,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 38 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P38.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P38. Akira looks toward the fully open exit. The stranger remains stationary in the open doorway, watching him from the threshold; no glass separates them. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2006,7 +2006,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 39 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P39.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P39. The stranger's expression remains unreadable. Its red eyes stay steady. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2028,7 +2028,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Low hum. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Tight non-graphic close-up of the stranger's upper face and deep crimson concentric-ring eyes, steady with no emitted glow. Crop out neck, ear, ornament and background. Japanese manga visual emphasis; vertical Webtoon insert; no text. Camera: Close-up.. No additional movement; the eyes remain steady. Visible: The stranger's upper face and deep crimson eyes only; no neck mark, ear ornament, full figure or Akira. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Isolated facial close-up; background absent. Visible props: NONE visible. Background BG-0: The eye crop carries the beat; no literal environment or added identifiers are needed.. Crop to upper face/eyes only; omit neck, ears, clothing accessories and location. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2040,7 +2040,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 40 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P40.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P40. The stranger speaks calmly from the fully open exit doorway. Its voice carries across the open threshold; it does not shout. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2062,7 +2062,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “You are not the one they came for.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium shot of the stranger speaking calmly from the fully open arcade exit doorway, wet arcade visible behind and open street air beyond. There is no glass barrier between speaker and listener. Japanese manga illustration; vertical Webtoon panel; no text. Camera: Medium.. Stranger speaks calmly from the threshold without shouting, gesturing, or moving forward. Visible: Stranger only in a medium view at the open doorway; visible hair, red eyes and outfit detail only as the framing permits. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Fully open arcade exit, street-facing view. Visible props: Open doorway and wet interior behind; no glass barrier. Background BG-2: The stranger's calm speech and its location at the open threshold must read clearly.. Show the stranger at the threshold with enough street/open-air cue to establish the unobstructed voice path. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2074,7 +2074,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 41 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P41.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P41. Akira's expression tightens as he hears the stranger's words from the open doorway. He treats the encounter as a possible test, not a confirmed explanation. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2096,7 +2096,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Then who?” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Reaction close-up of Akira Kurogane outside the arcade, wary fear and anger held in his face as he listens toward an open doorway off-frame. Stranger remains off-panel; no phone visible. Japanese manga facial acting; vertical Webtoon close-up; no text. Camera: Reaction close-up.. Akira holds his gaze toward the doorway while asking his question; no movement toward it. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, black hair/eyes and visible canonical outfit details; stranger remains off-panel. Location: Street outside the open arcade exit. Visible props: NONE in crop; the voice source is off-panel at the doorway. Background BG-1: Akira's reaction is the focus while the off-panel voice source remains spatially clear.. Close on Akira; do not include the stranger or phone in frame. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2108,7 +2108,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 42 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P42.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P42. The stranger remains standing in the fully open exit doorway and turns only its head and gaze toward the distant residential blocks. It does not move toward Akira. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2130,7 +2130,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Traffic swell. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Wide street-facing composition showing the fully open arcade exit, with the stranger still planted in the threshold and turning only its head toward generic distant residential blocks. It does not approach or pursue. No building or window identity. Japanese manga illustration; vertical Webtoon panel; no text. Camera: Wide.. Stranger stays planted in the open doorway; only head and gaze turn toward distant residential blocks. No pointing or forward step. Visible: Stranger at the doorway only; Akira need not appear. Show visible silver-white hair, dark layered clothing and red eyes only if distinguishable at this view. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Street-facing arcade exit with generic residential blocks beyond. Visible props: Open doorway/threshold, wet floor behind, distant generic buildings only. Background BG-3: The stationary threshold position and distant city direction must remain readable together.. Show doorway, stranger's planted feet/body position, and restrained distant skyline; no identifiable building. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2142,7 +2142,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 43 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P43.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P43. A faint red reflection crosses the stranger's eye as it speaks again. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2164,7 +2164,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger: “The moon-blood is still there.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Extreme close-up of one deep crimson concentric-ring eye with a small ordinary environmental reflection. No other facial features or background. Japanese manga visual emphasis; vertical Webtoon insert; no text. Camera: Close-up.. Eye remains still as the stranger speaks; no additional movement. Visible: One eye of the stranger only, deep crimson concentric iris; no other identity feature. Internal visual reference, only when the detail is actually visible: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. This is not an in-story name or identity reveal. Location: Isolated eye close-up; no literal location. Visible props: NONE visible. Background BG-0: The spoken phrase is paired with an isolated eye crop; no location clue is needed.. Show one eye only with a small natural reflection; no full face or background. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2176,7 +2176,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 44 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P44.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P44. Akira follows the stranger's gaze toward the direction of home. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2198,7 +2198,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Wind. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Akira's subjective view across generic city rooftops toward a distant residential district at dusk, with urban depth but no identifiable building, window or address. Japanese manga city background; vertical Webtoon perspective; no figures or text. Camera: Akira POV.. POV remains stable along the direction the stranger looked; no body shown. Visible: No character visible; subjective POV only. Location: Akira's point of view across city rooftops toward a generic residential district at dusk/night. Visible props: Rooftops and distant building silhouettes only. Background BG-3: The city direction in Akira's POV needs depth, not a specific address.. Use broad urban silhouettes and atmospheric distance; avoid exact window/building cues. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2210,7 +2210,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 45 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P45.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P45. Akira starts to move, then stops. He does not pursue the entity. He reaches into his pocket and removes his phone for the first time since the encounter. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2232,7 +2232,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “Amaya.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Medium street-edge shot of Akira Kurogane stopping himself from pursuing and taking his phone out of his trouser pocket for the first time. The phone is newly in hand; no call interface is shown. Japanese manga illustration; vertical Webtoon panel; no readable screen or text. Camera: Medium.. Akira starts to move, stops, chooses not to pursue, then reaches into his pocket and removes the phone; capture the device newly in hand. Visible: Akira only; canonical outfit and approved face. Phone is now visible in his hand for the first time. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Location: Street edge outside the arcade at nightfall. Visible props: One phone newly removed from Akira's pocket; no readable interface. Background BG-2: Akira's choice not to pursue and first phone removal require body and prop legibility.. Medium framing shows Akira's reach into pocket and phone emerging; street context remains secondary. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2244,7 +2244,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 46 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P46.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P46. The public alarm continues behind him. Akira walks quickly toward the bus stop, keeping to lit streets. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2266,7 +2266,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Alarm distant. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Wide vertical shot of Akira walking briskly along a lit public street toward a distant bus stop, carrying the phone he removed in the previous panel. Wet pavement reflects street lamps naturally; no rain or extra threat. Japanese manga illustration; Webtoon vertical panel; no readable phone UI or text. Camera: Wide.. Akira walks quickly along lit streets; phone remains in hand from P45. Visible: Akira walking with phone in hand; show only the visible components of his canonical outfit. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Location: Lit public street outside the arcade, heading toward the bus stop. Visible props: Phone in Akira's hand, wet pavement reflections, and a distant bus stop. Background BG-3: The public route toward the bus stop and Akira's movement need clear street geography.. Use a few lamps and clear sidewalk direction; keep background generic. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2278,7 +2278,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 47 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P47.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P47. His hand trembles slightly as he opens his phone to call Amaya. Screen content is unreadable. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2300,7 +2300,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Phone tap. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close insert of Akira's hand holding a phone with a slight stress tremor, opening a call interface. The screen is angled away and unreadable; no number, contact name or notification. Japanese manga linework; vertical Webtoon insert; no text. Camera: Close-up.. Hand trembles slightly as Akira opens the call interface to contact Amaya. Visible: Akira's hand and phone only; no face or full outfit. Location: Street at nightfall reduced to soft light blur. Visible props: One phone, screen blurred and angled away. Background BG-1: The phone/hand is the focal prop and tremor is the action.. Tight crop to one hand and phone; display unreadable. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2312,7 +2312,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 48 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P48.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P48. The phone rings in the foreground; the residential skyline remains out of focus behind it. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2334,7 +2334,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Ring… ring…. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Shallow-depth composition with Akira's phone in the foreground and a generic residential skyline out of focus behind it. The phone is ringing and the display is unreadable; no identifiable building or address. Japanese manga illustration; vertical Webtoon panel; no text. Camera: Split focus.. Phone rings; Akira holds it steady while looking toward home direction if arm/body is visible. Visible: Phone in foreground, Akira's hand only if visible; no face required. Location: Street at nightfall with distant generic residential skyline. Visible props: Phone and skyline only. Background BG-2: The ringing phone and distant skyline share focus, linking the call to the homeward direction.. Keep skyline softly out of focus and screen unreadable. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2346,7 +2346,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 49 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P49.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P49. Akira listens. No answer yet. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2368,7 +2368,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Pick up…” Exact SFX/ambience: Ring…. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Tight close-up of Akira Kurogane listening to an unanswered call with the phone at his ear, saying the line quietly. Controlled urgency, street bokeh behind. Japanese manga acting; vertical Webtoon close-up; no text. Camera: Close-up.. Akira listens to the unanswered call and speaks quietly; keep phone at ear and hand placement stable. Visible: Akira's face and phone at ear; approved face, hair and black eyes, canonical outfit collar only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Location: Street outside the arcade at nightfall. Visible props: Phone held to Akira's ear. Background BG-1: Akira's listening expression and phone-at-ear placement are the focal elements.. Tight close-up with phone at ear, background softened. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
@@ -2380,7 +2380,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 50 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P50.  Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P50. Far across the city, an upper apartment window is lit. The stranger's voice carries over the cut, though its source remains visually unconfirmed. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2402,7 +2402,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger (off-panel): “The moon-blood is still there.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Final vertical city shot at nightfall, generic residential blocks with several ordinary windows and one upper apartment window softly illuminated. No person, silhouette or figure is visible; no building or residence is identifiable. Japanese manga visual storytelling; Webtoon vertical cut; no text. Camera: Final wide.. No visible character/action; the off-panel voice carries over the cut. Visible: No character visible; the stranger is off-panel and unlocated. Location: Generic city residential skyline at nightfall; exact building and window identity remain OPEN. Visible props: Ordinary apartment windows only; one upper window illuminated. Background BG-3: The final city/window cut establishes distance while preserving the source's unknown location.. Show a few apartment blocks/windows, but do not identify a residence or show a figure. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
