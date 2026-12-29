@@ -10,3 +10,10 @@ This log records repository-level structural and governance decisions. Story can
 - **Implementation:** Add `00_PROJECT_CONTROL/`; add `13_AI_CONTEXT/CHAPTER_STATUS_INDEX.md`; add `11_VISUAL_BIBLE/REFERENCE_INDEX.md`; link these documents from repository entry points.
 - **Non-goals:** No story rewrite, canon retcon, chapter status promotion, artwork approval, or claim that unverified assets are complete.
 - **Verification requirement:** Fetch each created/updated file after commit and confirm paths, links, and content.
+
+## 2026-12-29 — Owner establishes binding audit-to-canon policy
+- **Decision:** Direct audit briefs submitted by the owner, including findings the owner identifies as Claude/editor-produced, are binding owner instructions for the stated scope.
+- **Execution rule:** Apply specified corrections and DO NOT CHANGE constraints without asking for routine re-confirmation; synchronize source scripts, visual locks, prompts, continuity, QA and approval metadata.
+- **Canon designation:** The owner explicitly designates Chapters 001–009 as CANON / creator-approved audit after completion of the Chapter 009 audit.
+- **Approval boundary:** This status applies to written story/script canon and audit scope. Artwork, lineart, color, lettering/layout, final visual QC, archival, chapter completion and release approval remain separate.
+- **Authority:** Creator / publisher explicit instruction.
