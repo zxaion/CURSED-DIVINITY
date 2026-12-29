@@ -453,10 +453,10 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 37
 - **Camera:** Close-up.
-- **Visual:** Outside the arcade, Akira catches his breath and looks back toward the open exit.
+- **Visual:** Outside the arcade, Akira catches his breath and turns his gaze back over his shoulder.
 - **Dialogue:** Akira (thought): “That was not human.”
 - **SFX:** Traffic
-- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze directed toward the open arcade exit; no phone or device visible.
+- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze angled just off-frame behind him. No second character or prop appears in the crop.
 - **Visual execution detail:**
   - **Camera and composition:** Close-up of Akira outside under street lighting; keep both hands out of frame or relaxed, with no phone visible.
   - **Blocking and acting:** He catches his breath and processes what happened while looking toward the doorway; he does not touch or remove his phone in this panel.
@@ -500,7 +500,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira's expression tightens as he hears the stranger's words. He treats the encounter as a possible test, not a confirmed explanation.
 - **Dialogue:** Akira: “Then who?”
 - **SFX:** —
-- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his expression as he listens toward a speaker outside the crop. No second character is visible.
+- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his face as he listens toward a speaker outside the crop. No second character or prop appears in the crop.
 - **Visual execution detail:**
   - **Camera and composition:** Reaction close-up on Akira, slightly off-center with storefront reflection.
   - **Blocking and acting:** His expression tightens as he asks who they came for; fear and anger coexist. The stranger remains off-panel at the open doorway, and its voice is audible across the open air.
@@ -1946,11 +1946,11 @@ This production layer is subordinate to the main script and does not create stor
 
 4. **POV and camera:** Close-up.. Preserve the source's shot size, angle, screen direction and lens feel; do not introduce an unmotivated axis reversal.
 
-5. **Composition and blocking:** Akira catches his breath and looks back toward the open exit; hands do not handle an object. **Background BG-1:** Akira's reaction outside is the focus; no device is included in the crop. **Environment continuity anchor:** soft streetlight and optionally blurred open doorway behind. **Simplification:** Close on Akira's face/upper torso; add no prop. **Character/background separation:** the visible face, hand, silhouette and story-critical prop remain more legible than the background; reduce background line weight and contrast as needed.
+5. **Composition and blocking:** Crop to Akira's face and upper torso; his gaze angles just off-frame behind him. **Background BG-1:** Akira's reaction outside is the focus. **Environment continuity anchor:** soft streetlight and generic storefront bokeh only. **Simplification:** Keep the background indistinct and include no props. **Character/background separation:** keep Akira's visible face and hair clear against a low-detail background; no hands or props need to appear.
 
 6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar. Do not describe or attach visual identity references for off-panel characters. Do not carry full-body wardrobe, eye details, accessories or dossier traits into a crop that cannot show them.
 
-7. **Pose and action:** Akira catches his breath and looks back toward the open exit; hands do not handle an object.  Capture one instant only. Preserve natural weight, joint angles, contact points and hand use; add no unshown gesture or action.
+7. **Pose and action:** Akira catches his breath and turns his head slightly, directing his gaze just off-frame behind him; both hands remain outside the crop. Capture one instant only. Preserve natural head/neck posture; add no unshown gesture or action.
 
 8. **Expression and performance:** Shaken and processing; breath caught, brows slightly raised, lips minimally parted. Use only facial mechanics visible in the crop. When a face is not visible, do not invent facial acting.
 
@@ -1962,7 +1962,7 @@ This production layer is subordinate to the main script and does not create stor
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “That was not human.” Exact SFX/ambience: Traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
-13. **Image-generation prompt:** Close-up of Akira Kurogane outside under street lighting, shaken and catching his breath while looking toward the open arcade exit. Keep both hands out of frame. Japanese manga close-up; vertical Webtoon crop; no text. Camera: Close-up.. Akira catches his breath and looks back toward the open exit; hands do not handle an object. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar. Location: Sidewalk immediately outside the arcade at nightfall. Visible props: NONE; no prop appears in this crop. Background BG-1: Akira's reaction outside is the focus; no device is included in the crop.. Close on Akira's face/upper torso; phone absent from frame. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
+13. **Image-generation prompt:** Close-up of Akira Kurogane outside under neutral street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Crop to face and upper torso; no hands, second character, doorway, phone or other prop visible. Use approved Akira identity reference for face and hair only: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Background is an indistinct low-detail night street blur with soft storefront bokeh. BG-1. Japanese manga facial acting, full-color manga illustration and confident variable-weight linework; vertical Webtoon close-up crop only; no lettering, text, logo or watermark.
 
 14. **Negative prompt and prohibitions:** No identity/outfit drift; no invented character, object, weapon, insignia, location or supernatural capability. No readable text/UI, lettering, balloons, logos or watermarks. No malformed hands or extra fingers.  No portal, teleportation, magical counter, aura or power activation for Akira. No gore or graphic injury. Do not explain “moon-blood,” identify the stranger, or confirm any watcher connection. No Moonveil Pendant.
 
@@ -2084,9 +2084,9 @@ This production layer is subordinate to the main script and does not create stor
 
 5. **Composition and blocking:** Akira holds his gaze toward a point outside the frame while asking his question; no movement toward it. **Background BG-1:** Akira's reaction is the focus; the sound source stays outside the crop. **Environment continuity anchor:** generic streetlight and soft storefront reflection only. **Simplification:** Close on Akira; do not include the stranger or doorway in frame. **Character/background separation:** the visible face, hand, silhouette and story-critical prop remain more legible than the background; reduce background line weight and contrast as needed.
 
-6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, black hair/eyes and visible canonical outfit details; stranger remains off-panel. Do not describe or attach visual identity references for off-panel characters. Do not carry full-body wardrobe, eye details, accessories or dossier traits into a crop that cannot show them.
+6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Show only the approved face, black hair/eyes and visible canonical outfit details. Do not describe or attach references for off-panel characters.
 
-7. **Pose and action:** Akira holds his gaze toward the doorway while asking his question; no movement toward it.  Capture one instant only. Preserve natural weight, joint angles, contact points and hand use; add no unshown gesture or action.
+7. **Pose and action:** Akira keeps his gaze fixed on a point just outside the frame while asking his question; he does not move toward the sound. Capture one instant only. Preserve natural head/neck posture and a restrained facial reaction; add no unshown gesture.
 
 8. **Expression and performance:** Fear and anger coexist; tightened brows, focused gaze and restrained mouth. Use only facial mechanics visible in the crop. When a face is not visible, do not invent facial acting.
 
@@ -2098,7 +2098,7 @@ This production layer is subordinate to the main script and does not create stor
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Then who?” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
-13. **Image-generation prompt:** Reaction close-up of Akira Kurogane outside the arcade, wary fear and anger held in his face as he listens toward a speaker outside the crop. No second character or device is visible. Japanese manga facial acting; vertical Webtoon close-up; no text. Camera: Reaction close-up.. Akira holds his gaze toward the doorway while asking his question; no movement toward it. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, black hair/eyes and visible canonical outfit details; stranger remains off-panel. Location: Street outside the open arcade exit. Visible props: NONE in crop; the voice source is off-panel at the doorway. Background BG-1: Akira's reaction is the focus while the off-panel voice source remains spatially clear.. Close on Akira; do not include the stranger or phone in frame. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
+13. **Image-generation prompt:** Reaction close-up of Akira Kurogane, wary fear and anger held in his face, listening toward a point outside the frame. Approved Akira face, black hair/eyes and visible canonical upper outfit only; use reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Night street-side light with soft, non-specific storefront reflections; no identifiable landmark. No doorway, second character, phone or other prop visible. BG-1. Japanese manga facial acting, full-color manga illustration and variable-weight linework; vertical Webtoon close-up only; no lettering, text, logo or watermark.
 
 14. **Negative prompt and prohibitions:** No identity/outfit drift; no invented character, object, weapon, insignia, location or supernatural capability. No readable text/UI, lettering, balloons, logos or watermarks. No malformed hands or extra fingers.  No portal, teleportation, magical counter, aura or power activation for Akira. No gore or graphic injury. Do not explain “moon-blood,” identify the stranger, or confirm any watcher connection. No Moonveil Pendant.
 
