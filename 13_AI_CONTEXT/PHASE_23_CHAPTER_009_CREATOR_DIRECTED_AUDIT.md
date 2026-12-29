@@ -85,6 +85,7 @@ Per the owner's explicit instruction after this audit, **Chapters 001–009 are 
 - Re-fetched the current Chapter 009 source after the final crop refinements.
 - Confirmed 50/50 sequential narrative panels, 50/50 panel locks and 800/800 numbered fields.
 - Confirmed no empty fields; Field 1 matches every source Visual beat and Field 12 matches every main-panel dialogue/SFX.
-- Confirmed exactly one dialogue change against the pre-audit baseline (P09); no SFX changes; P50 main panel remains byte-for-byte unchanged.
+- Confirmed exactly one dialogue change against the pre-audit baseline (P09); no SFX changes. P50's story beat, visual composition, dialogue and SFX are unchanged; only the global Japanese-manga/Webtoon style instruction was appended to its image prompt as part of the all-50 prompt normalization.
+- Added the governing Japanese manga drawing/acting and vertical Webtoon panel-layout instruction to all 50 source image prompts, without changing panel actions or content.
 - Confirmed no premature red-eye terms in P01–P20 image prompts or Field 13 prompts.
 - Confirmed P37 and P41 image descriptions are crop-specific; P36–P42 keep the stranger at the open exit doorway without pursuit or glass separation.
