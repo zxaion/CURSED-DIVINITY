@@ -1923,3 +1923,12 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Corrected Reina Ashford's active scripted debut to Chapter 076 in the dependency map. The Kengo Nishimura / Shunpei Kanda discrepancy remains open; no identity merge or sheet substitution was made.
 - Linked all six range maps and the asset catalog from the master dependency map, Visual Reference Index, and Master Index.
 - No artwork generation, image modification, asset movement, rename, deletion, or chapter approval occurred.
+
+## 2026-12-29 — Chapter 009 owner-directed audit
+- P01–P20: stranger's visible eyes remain ordinary; P21 is the first red-eye reveal.
+- P09 exact wording: “You must stop following strangers.” This now matches Chapter 008 P46; no explanation is supplied for how the stranger knows the sentence.
+- Phone continuity: P02 pocketing; P10 pressure through pocket; P35 confirms phone remains pocketed; P45 first removal; P46–P49 carry/phone-call continuity.
+- P36–P42: stranger remains motionless at the fully open arcade exit doorway. Voice carries across open air; no glass pane separates speaker/listener. No pursuit, approach or departure.
+- Panel-specific visual locks now describe only visible characters, locations and props. The name, species, faction, rank and motive of the stranger remain OPEN.
+- Akira remains Stage 0; alarm/sprinkler/reflection/pedestrian escape remains environmental improvisation only. No pendant clue is added; “moon-blood” remains unexplained. Stranger is not shown at the Kurogane residence.
+- Chapters 001–009 carry creator-approved audit canon status from the owner's explicit 2026-12-29 instruction. This status applies to the written story/script scope only; artwork and release approvals remain separate.
