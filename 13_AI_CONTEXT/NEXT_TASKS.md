@@ -1632,3 +1632,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Sync end state, QA, visual execution notes and distinct artwork/lettering/QC/release gates.
 - [x] Record owner audit-to-canon authority and Chapters 001–009 creator-approved audit status.
 - [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, repository archival and publication release remain distinct future gates.
+
+
+## Chapter 010 audit — completed 2026-12-30
+- [x] Read full Chapter 010, adjacent Chapters 009/011, canon, Saga I outline, character dossier, outfit authorities and visual execution standard.
+- [x] Complete owner-directed correction stages P01–12, P13–27, P28–43 and P44–50.
+- [x] Synchronize 50/50 inline 16-field locks (800 fields), all source image prompts, visible-only descriptions, continuity, end state, QA and release gate.
+- [x] Verify 50/50 sequential panels, no empty fields, Field 1 and Field 12 alignment, P28 reveal timing, P33 single pulse and P47 staging.
+- [x] Record Chapter 010 as CANON for written story and synchronized visual specifications; extend creator-approved audit canon range to Chapters 001–010.
+- [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival and publication/release remain separate future gates.
+
+## Next narrative audit
+- Review Chapter 011 — “The First Wound” against the finalized Chapter 010 end state before revising any of its panels. Preserve the distinct parking-structure ambush, non-graphic injury, Akira Stage 0 status and separate residue continuity.
