@@ -71,3 +71,11 @@ The project owner has delegated story creation and execution of the remaining de
 - The observer remains anonymous. Chapter 003 must not require matching or reproducing a silhouette or clothing outline from Chapter 002.
 - This clarification applies to Chapter 003 and its outline/production materials. It does not silently revise pendant events or references in any other chapter; those remain subject to their own established continuity.
 - Chapter 003's script status remains DRAFT pending re-audit and publisher review. The previous PASS audit of the pre-revision text is superseded. Artwork is not generated or approved by this canon update.
+
+## Creator-directed audit authority — 2026-12-29
+
+- A direct audit brief submitted by the project owner is an explicit owner instruction, including when the owner states that the findings were prepared with Claude or another external editor/AI reviewer. Once submitted as a work directive, the audit's specified corrections, preservation constraints, and scope are authoritative; do not downgrade them to PROPOSED or request a second confirmation for the stated changes.
+- Apply the audit to the designated source-of-truth files, synchronize dependent panel locks, continuity records, QA, and approval metadata, and record the result. Do not invent findings beyond the supplied audit or claim that the external reviewer independently approved the repository changes.
+- When the owner explicitly designates a chapter or range as CANON / approved audit, record that status for the written story/script scope. For this instruction, Chapters 001–009 are creator-approved audit canon as of 2026-12-29.
+- A creator-approved audit/canon status is not artwork generation or approval, lineart approval, full-color approval, lettering/layout approval, asset archival, completed chapter approval, or publication/release approval. Those remain separate evidence gates unless the owner explicitly approves them separately.
+- A newer explicit owner audit supersedes earlier assistant-authored drafts, audit verdicts, or approval labels for the same scoped material. Preserve all items the owner marks DO NOT CHANGE and all canon outside the stated scope.
