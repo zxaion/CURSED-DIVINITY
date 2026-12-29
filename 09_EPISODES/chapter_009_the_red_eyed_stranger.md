@@ -1938,7 +1938,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 37 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P37. Outside the arcade, Akira catches his breath and looks back toward the open exit. Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P37. Outside the arcade, Akira catches his breath and turns his gaze back over his shoulder. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2082,7 +2082,7 @@ This production layer is subordinate to the main script and does not create stor
 
 4. **POV and camera:** Reaction close-up.. Preserve the source's shot size, angle, screen direction and lens feel; do not introduce an unmotivated axis reversal.
 
-5. **Composition and blocking:** Akira holds his gaze toward a point outside the frame while asking his question; no movement toward it. **Background BG-1:** Akira's reaction is the focus; the sound source stays outside the crop. **Environment continuity anchor:** generic streetlight and soft storefront reflection only. **Simplification:** Close on Akira; do not include the stranger or doorway in frame. **Character/background separation:** the visible face, hand, silhouette and story-critical prop remain more legible than the background; reduce background line weight and contrast as needed.
+5. **Composition and blocking:** Akira holds his gaze toward a point outside the frame while asking his question; no movement toward it. **Background BG-1:** Akira's reaction is the focus; the sound source stays outside the crop. **Environment continuity anchor:** generic streetlight and soft storefront reflection only. **Simplification:** Close on Akira; do not include the stranger or doorway in frame. **Character/background separation:** keep Akira's face and visible upper silhouette clear against a low-detail background; no hands or props need to appear.
 
 6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Show only the approved face, black hair/eyes and visible canonical outfit details. Do not describe or attach references for off-panel characters.
 
