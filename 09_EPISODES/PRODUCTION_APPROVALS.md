@@ -42,3 +42,12 @@
 - **Scope:** The owner-designated audit canon covers the current written story/script versions. Chapter 009's 50-panel source, 16-field inline visual locks, prompts, continuity, end state, QA and release-gate metadata were synchronized in the 2026-12-29 audit. Chapters 001–008 received status metadata synchronization only in this pass; their narrative content was not rewritten here.
 - **Important distinction:** This entry does not imply artwork exists or has been approved for every chapter. Existing panel-level and Chapter 001 completion entries remain as recorded. Artwork generation, lineart approval, full-color approval, lettering/layout, visual QC, asset archival, chapter completion and publication/release approval remain separate evidence states.
 - **Approval authority:** Creator's explicit instruction, 2026-12-29.
+
+
+## Creator-approved script audit canon — 2026-12-30
+
+- **Chapter range:** 001–010.
+- **Chapter 010:** CANON — creator-approved audit for the written narrative and synchronized visual specifications, based on the owner's direct audit brief dated 2026-12-30.
+- **Verified scope:** 50/50 sequential panels; 50/50 inline visual locks with 16 fields each (800 total); P02/P04 homecoming sequence; P05 sole dialogue change; P28 first red-eye reveal within Chapter 010; single accidental, brief, non-injurious silver pulse at P33; corrected P47 kitchen/door geography; original P50 ending preserved.
+- **Production boundary:** Artwork generation, lineart approval, matched full-color approval, English lettering/layout, final visual QC, repository archival, chapter completion and publication/release approval remain separate pending gates. Chapter 011 remains DRAFT.
+- **Approval authority:** Creator's explicit owner-directed audit instruction, 2026-12-30.
