@@ -1755,7 +1755,7 @@ Each panel has exactly 16 fields. All descriptions are crop-specific; only visib
 - The red-eyed entity remains unidentified and is not retrospectively matched to the Chapter 008 watcher or any earlier visitor. Its “lunar bloodline” language is a claim, not full lore exposition.
 - Akira remains Stage 0 and physically outmatched; the portable sign stand is a momentary barrier, not a weapon technique or repeatable counter.
 - Amaya's silver pulse is brief, involuntary, defensive and costly; it only makes the entity recoil. No stable Stage I technique, healing, domain, threshold manipulation or lasting Lunar Scar is established. Crescent afterimage fades.
-- Japanese manga acting may heighten the siblings' reactions where the beat allows, but the danger sequence remains tense rather than comedic. Webtoon applies to vertical panel flow only.
+- Historical style note superseded by the creator-directed Phase 23 audit: Chapter 010 uses original digital hand-painted anime character acting and rendering; Webtoon applies only to vertical panel flow and scroll pacing.
 - **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
 
 
