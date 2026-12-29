@@ -105,3 +105,11 @@ Backgrounds are not mandatory in every panel. Apply the BG-0 to BG-3 classificat
 - BG-0 no literal environment: expressive pauses, emotional emphasis, gags, or isolated actions where negative space or motivated manga graphic devices serve the beat without losing essential spatial information.
 
 Every panel lock must state its background level, reason, continuity anchor, simplification instruction, and character/background separation. Establish a reusable scene-level environment master and preserve its geometry, anchors, light direction, time, and weather across the scene. Character identity, face, hair, outfit, pose, expression, hands, and action clarity take priority over background ornament. Detailed backgrounds are not the default, and omitted backgrounds are intentional when the panel does not need them.
+
+## 16. Creator-directed audit authority and canon promotion
+
+A direct audit brief from the owner is binding publisher direction. This includes audit findings that the owner says were produced with Claude or another editor/AI reviewer. Apply the requested corrections and explicit DO NOT CHANGE constraints directly, without a second confirmation for routine in-scope changes. The external audit's authorship may be acknowledged as provenance when the owner supplies it, but repository approval authority remains the owner.
+
+After applying an audit, synchronize the episode source, panel-level visual locks, prompts, continuity/state, QA, and relevant approval/status records. Treat the owner's explicit designation of CANON / approved audit as authority for the written story/script scope. As of 2026-12-29, the owner has designated Chapters 001–009 as creator-approved audit canon.
+
+This status must never be conflated with artwork generation, lineart/color approval, lettering/layout, final visual QC, repository archival, chapter completion, or publication/release approval. Keep those gates distinct unless separately approved by the owner.
