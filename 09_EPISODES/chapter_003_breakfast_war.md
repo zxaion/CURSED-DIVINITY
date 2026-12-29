@@ -8,7 +8,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 003  
-**Script status:** DRAFT — owner-directed revision applied 2026-12-26; re-audit, publisher review and artwork QC pending  
+**Script status:** CANON — creator-approved audit status for Chapters 001–009 (2026-12-29); this status supersedes any prior DRAFT label for written story canon/script scope only. Artwork, lettering, visual QC, archival and publication release remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scrolling · Japanese manga illustration with vertical Webtoon paneling illustration  
 **Dialogue and on-art text:** English master  
