@@ -70,7 +70,7 @@ The chapter ends privately with Amaya's hand trembling and a faint crescent-shap
 
 ### PANEL 02
 - **Camera:** Medium interior shot; Akira framed beside the living-room window, with the apartment entry in the depth of frame.
-- **Visual:** Akira waits by the living-room window for the front door to open. His phone rests in one hand; the apartment is still quiet.
+- **Visual:** Akira waits by the living-room window for Amaya to return. His phone rests in one hand; the apartment is still quiet.
 - **Blocking / staging:** Akira stands alone beside the living-room window, facing the apartment entry. No grocery bags are present yet.
 - **Expression / acting:** Akira's face/pose carries restrained worry and defensive tension.
 - **Dialogue:** —
