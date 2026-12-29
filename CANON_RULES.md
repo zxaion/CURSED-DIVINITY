@@ -76,6 +76,14 @@ The project owner has delegated story creation and execution of the remaining de
 
 - A direct audit brief submitted by the project owner is an explicit owner instruction, including when the owner states that the findings were prepared with Claude or another external editor/AI reviewer. Once submitted as a work directive, the audit's specified corrections, preservation constraints, and scope are authoritative; do not downgrade them to PROPOSED or request a second confirmation for the stated changes.
 - Apply the audit to the designated source-of-truth files, synchronize dependent panel locks, continuity records, QA, and approval metadata, and record the result. Do not invent findings beyond the supplied audit or claim that the external reviewer independently approved the repository changes.
-- When the owner explicitly designates a chapter or range as CANON / approved audit, record that status for the written story/script scope. For this instruction, Chapters 001–009 are creator-approved audit canon as of 2026-12-29.
+- When the owner explicitly designates a chapter or range as CANON / approved audit, record that status for the written story/script scope. For this instruction, Chapters 001–010 are creator-approved audit canon as of 2026-12-30.
 - A creator-approved audit/canon status is not artwork generation or approval, lineart approval, full-color approval, lettering/layout approval, asset archival, completed chapter approval, or publication/release approval. Those remain separate evidence gates unless the owner explicitly approves them separately.
 - A newer explicit owner audit supersedes earlier assistant-authored drafts, audit verdicts, or approval labels for the same scoped material. Preserve all items the owner marks DO NOT CHANGE and all canon outside the stated scope.
+
+
+## Chapter 010 — creator-directed audit clarification (2026-12-30)
+
+- The owner's 2026-12-30 audit brief for Chapter 010 is binding and promotes the corrected written script and synchronized visual specifications to CANON.
+- Chapter 010 retains 50 narrative panels. P02/P04 establish the grocery return sequence; P05 is the only dialogue change; P28 is the first visible red-eye reveal in this chapter; the silver pulse is one accidental brief non-injurious event at P33; P47 kitchen blocking is corrected; P50's ending is preserved.
+- Chapter 010's requested illustration direction is original digital hand-painted anime. This is a chapter-specific visual direction; it does not name or imitate any artist, studio or existing title.
+- The approval is for written story/script and synchronized visual specifications only. Artwork, lineart, full color, lettering/layout, final visual QC, archival, chapter completion and publication/release remain separate gates.
