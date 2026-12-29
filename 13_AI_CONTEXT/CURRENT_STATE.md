@@ -2009,3 +2009,15 @@ Last updated: 2026-12-29
 - [x] Synchronized 50/50 inline 16-field visual locks (800 fields), panel prompts, visible-only identity/location/prop descriptions, end state, QA and release gate.
 - [x] Owner explicitly designated Chapters 001–009 as creator-approved audit canon. Chapter files 001–008 received status metadata synchronization only; their narrative content was not rewritten in this pass.
 - [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival and publication/release approval remain separate production tasks.
+
+
+## Chapter 010 — creator-directed audit closeout (2026-12-30)
+- [x] Read Chapter 010, Chapters 009 and 011, CANON_RULES, Saga I outline, character mystery dossier, approved Akira/Amaya outfit files and visual execution standard from the active repository.
+- [x] Preserved 50 sequential narrative panels and the original P50 ending; P05 is the only dialogue change.
+- [x] P02 now shows Akira waiting for Amaya; P04 shows Amaya entering with groceries and placing them on the kitchen counter.
+- [x] P28 is the first visible red-eye reveal in Chapter 010; earlier prompts do not render red eyes.
+- [x] Amaya's pulse is one accidental, very brief, non-injurious event at P33; P38 contains no second pulse; P47 crescent is a fading afterimage.
+- [x] P47 positions Amaya in the dim kitchen with her back to Akira while Akira stays by the apartment door.
+- [x] Synchronized 50/50 inline visual locks (800 fields), panel-specific visible-only character/location/prop descriptions, source image prompts, end state, QA and release gate.
+- [x] Chapter 010 script is CANON for written story and synchronized visual specifications as of 2026-12-30. Chapters 001–010 now carry creator-approved audit canon status.
+- [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival, chapter completion and publication/release remain separate pending gates. Chapter 011 remains DRAFT.
