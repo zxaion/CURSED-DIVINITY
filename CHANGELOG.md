@@ -1875,3 +1875,14 @@
 - [x] Rebuilt Field 6 character presence and approved-reference handling, Field 7 pose/action constraints, Field 8 performance direction, Field 9 environment/prop continuity, Field 11 effects limits, Field 13 self-contained prompts, and Field 15 handoffs from panel-specific source beats.
 - [x] Re-verified both lock files from the repository after update: Chapter 033 = 50/50 panels and 800/800 fields; Chapter 034 = 60/60 panels and 960/960 fields.
 - [ ] Review both DRAFT chapter scripts and locks for publisher approval; artwork, lettering, QC and archival remain separate pending gates.
+
+## 2026-12-29 — Chapter 009 creator-directed audit and Chapters 001–009 canon status
+- Revised Chapter 009 without changing the 50-panel count, sequence, ending, or any dialogue other than P09.
+- P01–P20 preserve ordinary-looking eyes; P21 is the first red-eye reveal. Removed premature eye-color references from early panel prompts/locks.
+- Corrected P09 to the exact Chapter 008 warning: “You must stop following strangers.” Synchronized the continuity lock and QA.
+- Corrected phone continuity: pocketed after P02, hand presses through pocket in P10, pocket check in P35, first removal in P45, phone-in-hand/call continuity through P49.
+- Repositioned the stranger at the fully open arcade exit doorway throughout P36–P42. Removed glass separation from the spoken exchange; stranger does not pursue or approach.
+- Rebuilt all 50 inline visual locks with 16 panel-specific fields each (800 fields); limited visible-character/location/prop descriptions to each panel's actual crop; synchronized prompts, end state, QA and separate release gates.
+- Added the owner's standing audit-to-canon policy to CANON_RULES.md and the editorial production protocol. Direct owner-submitted audit briefs, including those prepared with Claude/another reviewer, are binding instructions; explicit approved-audit status applies to written story/script canon only.
+- Recorded Chapters 001–009 as creator-approved audit canon per the owner's explicit instruction. Chapters 001–008 received status metadata synchronization only; no story content in those chapters was rewritten in this pass.
+- Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival and publication/release approval remain separate and pending where not independently recorded.
