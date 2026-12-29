@@ -1871,5 +1871,7 @@
 - [x] Applied selective background levels BG-0–BG-3, with scene-level environment masters, continuity anchors and character/background separation.
 - [x] Normalized Chapter 033 and 034 visual-direction wording to Japanese manga visual language with vertical Webtoon paneling.
 - [x] Preserved Akira's Stage 0/unclassified status, persistent injury limits, bag/pendant custody, Chapter 033 observer-only boundary, and Chapter 034's three distinct assessment stages.
-- [ ] Manually audit all 110 locks against source for exact dialogue/SFX, panel-specific composition, hand/prop continuity and BG-level appropriateness.
+- [x] Completed detailed source-to-lock field audit for all 110 panels: all 16 fields present (1,760 total), camera and source visual/prompt fields populated, exact dialogue/SFX wording matched, and selective BG levels assigned per panel.
+- [x] Rebuilt Field 6 character presence and approved-reference handling, Field 7 pose/action constraints, Field 8 performance direction, Field 9 environment/prop continuity, Field 11 effects limits, Field 13 self-contained prompts, and Field 15 handoffs from panel-specific source beats.
+- [x] Re-verified both lock files from the repository after update: Chapter 033 = 50/50 panels and 800/800 fields; Chapter 034 = 60/60 panels and 960/960 fields.
 - [ ] Review both DRAFT chapter scripts and locks for publisher approval; artwork, lettering, QC and archival remain separate pending gates.
