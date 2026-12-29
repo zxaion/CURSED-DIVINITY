@@ -73,11 +73,19 @@ For each chapter, verify in this order:
 - **Status boundary:** Chapter 008 remains DRAFT pending publisher review. No artwork generation, lettering, final artwork QC, repository image archival or publisher chapter approval is claimed by this script revision.
 
 ## Creator-approved audit canon scope — 2026-12-29
-- **Chapters:** 001–009.
+- **Chapters:** 001–010.
 - **Written script status:** CANON — creator-approved audit, per explicit owner instruction following the Chapter 009 audit.
 - **Scope boundary:** This is an owner-designated script/story canon and audit status. It does not imply that artwork, lineart, color, lettering/layout, final visual QC, archival, chapter completion or publication/release has been approved for every chapter.
 - **Chapter 009 verification:** 50 narrative panels; 50 inline visual locks; 16 fields each (800); dialogue/SFX matched in Field 12; P01–P20 no abnormal eye appearance; P21 first red-eye reveal; P09 exactly matches Chapter 008 P46; phone continuity P10/P35/P45 corrected; P36–P42 open exit doorway/no pursuit.
 - **Scope note:** Chapters 001–008 received script-status metadata synchronization for this owner designation only in the 2026-12-29 pass; their narrative content was not rewritten in that pass.
 
 ### Supersession clarification — 2026-12-29
-Any earlier DRAFT / pending publisher review labels recorded in historical audit notes for Chapters 001–009 describe their status at the time of those entries. They are superseded for written story/script canon by the creator's explicit 2026-12-29 designation of Chapters 001–009 as CANON / creator-approved audit. This does not retroactively mark artwork, lettering, asset archival, chapter-completion or publication/release gates as approved; those retain their individually recorded evidence states.
+Any earlier DRAFT / pending publisher review labels recorded in historical audit notes for Chapters 001–010 describe their status at the time of those entries. They are superseded for written story/script canon by the creator's explicit creator-audit designations: Chapters 001–009 on 2026-12-29 and Chapter 010 on 2026-12-30. This does not retroactively mark artwork, lettering, asset archival, chapter-completion or publication/release gates as approved; those retain their individually recorded evidence states.
+
+
+## Chapter 010 creator-directed audit closeout — 2026-12-30
+- **Script status:** CANON — creator-approved audit for written story and synchronized visual specifications.
+- **Structure:** 50/50 sequential panels; 50/50 visual locks; 16 fields each (800 total); no empty fields.
+- **Corrections:** P02 Akira waits for Amaya; P04 Amaya enters with groceries and sets them down; P05 is the only dialogue change; P28 is first red-eye reveal within the chapter; P33 single accidental brief pulse without injury; P38 no second pulse; P47 Amaya in dim kitchen with back to Akira and Akira by door; P50 original final beat preserved.
+- **Prompt/lock scope:** panel-specific visible characters, location details and props; original digital hand-painted anime direction; Field 12 synchronized to source dialogue/SFX.
+- **Production boundary:** Artwork, lettering/layout, visual QC, archival, chapter completion and publication/release remain pending. Chapter 011 remains DRAFT.
