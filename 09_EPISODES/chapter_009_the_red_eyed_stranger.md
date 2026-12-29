@@ -60,7 +60,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** A quiet public pedestrian arcade near closing time. A few shops remain open; Akira walks alone, alert after recent events.
 - **Dialogue:** —
 - **SFX:** Distant traffic
-- **Image prompt:** Wide vertical establishing shot of a nearly empty contemporary pedestrian arcade at dusk, a few lit storefronts, cinematic Japanese manga illustration environment.
+- **Image prompt:** Wide vertical establishing shot of a nearly empty contemporary pedestrian arcade at dusk, a few lit storefronts, cinematic Japanese manga illustration environment. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Establishing wide, eye-level, 24–28mm vertical composition; arcade vanishing lines lead to the exit, with Akira small in lower third and sparse storefronts framing him.
   - **Blocking and acting:** Akira walks alone at an ordinary pace, shoulders slightly guarded; two distant pedestrians only, no crowd density.
@@ -71,7 +71,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira checks the time on his phone and puts it away. He is heading toward the bus stop.
 - **Dialogue:** Akira (thought): “Home. Food. No more investigations today.”
 - **SFX:** Footsteps
-- **Image prompt:** Medium tracking shot of Akira in approved revised canonical daily outfit walking through a quiet arcade, phone lowered, restrained expression.
+- **Image prompt:** Medium tracking shot of Akira in approved revised canonical daily outfit walking through a quiet arcade, phone lowered, restrained expression. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium side-tracking shot, waist-up; keep phone and face in same plane.
   - **Blocking and acting:** Akira checks the time without stopping, then lowers and pockets the phone; expression dryly tired, not fearful.
@@ -82,7 +82,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** A stranger stands beside a closed kiosk, apparently waiting. Their face is partly obscured by the kiosk's shadow.
 - **Dialogue:** —
 - **SFX:** Ambient hum
-- **Image prompt:** Long shot of an indistinct humanlike stranger beside a closed kiosk in a public arcade, neutral dark clothing, face obscured by natural shadow.
+- **Image prompt:** Long shot of an indistinct humanlike stranger beside a closed kiosk in a public arcade, neutral dark clothing, face obscured by natural shadow. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Long-lens establishing insert from Akira's direction; kiosk creates partial natural occlusion.
   - **Blocking and acting:** Stranger stands still beside closed kiosk, head angled toward walkway; only human silhouette and dark outfit readable.
@@ -93,7 +93,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira notices the stranger looking directly at him.
 - **Dialogue:** Akira (thought): “Of course.”
 - **SFX:** —
-- **Image prompt:** Close-up of Akira's deep-black eyes shifting toward someone off frame, subtle tension.
+- **Image prompt:** Close-up of Akira's deep-black eyes shifting toward someone off frame, subtle tension. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Tight front 3/4 close-up; stranger remains off-frame beyond Akira's eyeline.
   - **Blocking and acting:** Akira's eyes shift first, then his chin turns a few degrees; suspicion is mild and weary.
@@ -104,7 +104,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger approaches at an ordinary walking pace, leaving a respectful distance.
 - **Dialogue:** Stranger: “Busy evening?”
 - **SFX:** Footsteps
-- **Image prompt:** Two-shot in a quiet public walkway, unidentified stranger approaches Akira calmly, no threatening pose.
+- **Image prompt:** Two-shot in a quiet public walkway, unidentified stranger approaches Akira calmly, no threatening pose. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Eye-level two-shot with clean walking space between them; stranger enters from rear diagonal.
   - **Blocking and acting:** Stranger approaches at normal walking pace and stops at conversational distance; Akira does not invite contact.
@@ -115,7 +115,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira gives a noncommittal glance and keeps walking.
 - **Dialogue:** Akira: “Not especially.”
 - **SFX:** —
-- **Image prompt:** Medium shot of Akira continuing past the stranger, guarded body language.
+- **Image prompt:** Medium shot of Akira continuing past the stranger, guarded body language. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium tracking profile; preserve left-to-right movement direction.
   - **Blocking and acting:** Akira gives a brief noncommittal glance and keeps moving, torso slightly angled away.
@@ -126,7 +126,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger turns to walk beside him without asking permission.
 - **Dialogue:** Stranger: “You should listen to your sister.”
 - **SFX:** —
-- **Image prompt:** Close two-shot of stranger speaking casually beside Akira, face still partly obscured.
+- **Image prompt:** Close two-shot of stranger speaking casually beside Akira, face still partly obscured. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close two-shot from side, chest-up; keep stranger half a step behind Akira.
   - **Blocking and acting:** Stranger turns and walks beside him, speaking calmly; Akira's posture tightens a fraction.
@@ -137,7 +137,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira stops. His expression changes from irritation to focused suspicion.
 - **Dialogue:** Akira: “What did you say?”
 - **SFX:** Footsteps stop
-- **Image prompt:** Close-up of Akira stopping abruptly, alert expression, cinematic shallow depth of field.
+- **Image prompt:** Close-up of Akira stopping abruptly, alert expression, cinematic shallow depth of field. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Reaction close-up on Akira; shallow depth isolates eyes and jaw.
   - **Blocking and acting:** Akira stops mid-step; irritation drains into focused suspicion. One shoulder remains slightly forward from walking.
@@ -148,7 +148,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger repeats Amaya's earlier warning with the same wording.
 - **Dialogue:** Stranger: “You must stop following strangers.”
 - **SFX:** —
-- **Image prompt:** Medium two-shot, stranger calmly repeats a sentence, Akira watches closely.
+- **Image prompt:** Medium two-shot, stranger calmly repeats a sentence, Akira watches closely. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium two-shot, frontal angle; allow clear eyelines.
   - **Blocking and acting:** Stranger repeats the exact warning with a neutral expression. Akira studies him rather than answering immediately.
@@ -159,7 +159,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira's hand presses the phone through the fabric of his pocket. The phone remains concealed; he does not remove, unlock, or activate it.
 - **Dialogue:** —
 - **SFX:** Fabric shift
-- **Image prompt:** Tight insert of Akira's hand pressing against the outside of his trouser pocket, phone concealed beneath the fabric, no screen or device visible.
+- **Image prompt:** Tight insert of Akira's hand pressing against the outside of his trouser pocket, phone concealed beneath the fabric, no screen or device visible. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Macro insert on the outside of Akira's trouser pocket and his hand pressing the phone through the fabric; do not show the device.
   - **Blocking and acting:** His fingers press the phone through the pocket fabric; the device remains fully concealed and inactive.
@@ -170,7 +170,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira studies the stranger's face and posture, searching for recognition.
 - **Dialogue:** Akira: “You were there?”
 - **SFX:** —
-- **Image prompt:** Close-up of Akira studying the stranger, wary and analytical.
+- **Image prompt:** Close-up of Akira studying the stranger, wary and analytical. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Tight close-up on Akira, stranger's shoulder blurred at frame edge.
   - **Blocking and acting:** Akira searches the stranger's face for recognition, brow slightly drawn.
@@ -181,7 +181,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger gives no direct answer and looks toward the arcade exit.
 - **Dialogue:** Stranger: “You notice more than most.”
 - **SFX:** —
-- **Image prompt:** Medium shot of the stranger looking toward the exit, unreadable posture.
+- **Image prompt:** Medium shot of the stranger looking toward the exit, unreadable posture. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium close-up on stranger looking toward exit, camera slightly below eye line.
   - **Blocking and acting:** The stranger answers indirectly with a small head turn, posture unnaturally still but not overtly monstrous.
@@ -192,7 +192,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira angles toward a brighter, busier section of the arcade.
 - **Dialogue:** Akira: “I'm leaving.”
 - **SFX:** Shoes on tile
-- **Image prompt:** Wide shot of Akira moving toward a brighter public area, stranger remaining near him.
+- **Image prompt:** Wide shot of Akira moving toward a brighter public area, stranger remaining near him. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Wide vertical composition with brighter arcade section in upper background; Akira starts toward it.
   - **Blocking and acting:** Akira turns away decisively, keeping a public route and avoiding confrontation.
@@ -203,7 +203,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger matches his pace without appearing to hurry.
 - **Dialogue:** Stranger: “That would be sensible.”
 - **SFX:** Footsteps
-- **Image prompt:** Side tracking shot of Akira walking faster while the stranger keeps pace, ordinary movement.
+- **Image prompt:** Side tracking shot of Akira walking faster while the stranger keeps pace, ordinary movement. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Side tracking shot, medium-wide; matched pace and lens to Panel 13.
   - **Blocking and acting:** Stranger keeps pace without hurrying; Akira's stride length increases slightly.
@@ -214,7 +214,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira glances at a convex security mirror above a shop entrance. The stranger's reflection is visible behind him.
 - **Dialogue:** —
 - **SFX:** Low electrical buzz
-- **Image prompt:** Close-up composition using an ordinary convex security mirror, Akira and stranger reflected naturally.
+- **Image prompt:** Close-up composition using an ordinary convex security mirror, Akira and stranger reflected naturally. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close composition on convex security mirror mounted above shop entrance; show enough wall to orient mirror.
   - **Blocking and acting:** Akira glances upward; both figures appear in the convex surface behind him.
@@ -225,7 +225,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** In the mirror, the stranger's face seems briefly misaligned with the reflected angle. It could be a trick of perspective.
 - **Dialogue:** —
 - **SFX:** —
-- **Image prompt:** Tight shot of a convex mirror reflection with subtle perspective distortion, ambiguous, no supernatural VFX.
+- **Image prompt:** Tight shot of a convex mirror reflection with subtle perspective distortion, ambiguous, no supernatural VFX. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Tight insert on mirror only, mild curvature distortion.
   - **Blocking and acting:** Stranger's reflected facial alignment seems momentarily wrong because of angle and curvature; ambiguity should remain plausible.
@@ -236,7 +236,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira looks back directly. The stranger's face appears normal again.
 - **Dialogue:** Akira (thought): “Angle. Light. Something.”
 - **SFX:** —
-- **Image prompt:** Close-up of Akira looking back, trying to rationalize an ambiguous visual impression.
+- **Image prompt:** Close-up of Akira looking back, trying to rationalize an ambiguous visual impression. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close-up on Akira looking back directly; mirror blurred behind shoulder.
   - **Blocking and acting:** Stranger's face now appears ordinary and still; Akira tries to rationalize what he saw.
@@ -247,7 +247,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger steps into the path ahead, not touching Akira.
 - **Dialogue:** Stranger: “Can you see me clearly?”
 - **SFX:** —
-- **Image prompt:** Medium shot of stranger standing in Akira's path at a distance, unsettling but restrained.
+- **Image prompt:** Medium shot of stranger standing in Akira's path at a distance, unsettling but restrained. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium frontal shot, stranger enters Akira's path but leaves a small gap.
   - **Blocking and acting:** Stranger steps in front of him without touching him; asks the question in an even tone.
@@ -258,7 +258,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira refuses to answer.
 - **Dialogue:** Akira: “Move.”
 - **SFX:** —
-- **Image prompt:** Close-up of Akira's controlled expression, jaw set, no heroic pose.
+- **Image prompt:** Close-up of Akira's controlled expression, jaw set, no heroic pose. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close-up on Akira at eye level, shoulders visible.
   - **Blocking and acting:** Akira refuses to answer, jaw set; his stance is defensive but not a fighting guard.
@@ -269,7 +269,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger tilts their head. The arcade's fluorescent lights flicker once.
 - **Dialogue:** —
 - **SFX:** TZZT
-- **Image prompt:** Wide shot of a few ceiling lights flickering briefly over two figures, realistic public interior.
+- **Image prompt:** Wide shot of a few ceiling lights flickering briefly over two figures, realistic public interior. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Wide shot with overhead fluorescent fixtures and both figures in lower frame.
   - **Blocking and acting:** Stranger tilts head; a limited section of ceiling lights flickers once. Akira remains still.
@@ -280,7 +280,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger's eyes appear ordinary for a fraction of a second, then turn a vivid unnatural red.
 - **Dialogue:** —
 - **SFX:** Pulse
-- **Image prompt:** Extreme close-up of eyes changing to an unnatural deep red, non-graphic, no full face reveal.
+- **Image prompt:** Extreme close-up of eyes changing to an unnatural deep red, non-graphic, no full face reveal. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Extreme close-up of stranger's eyes, crop from brow to upper cheek only.
   - **Blocking and acting:** Eyes shift from apparently ordinary dark appearance to deep crimson irises with subtle concentric rings.
@@ -291,7 +291,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger's facial outline ripples subtly, like a reflection disturbed by a passing vibration.
 - **Dialogue:** —
 - **SFX:** Rrrm
-- **Image prompt:** Medium close-up of a human face with a restrained, momentary optical distortion, no gore, no body horror.
+- **Image prompt:** Medium close-up of a human face with a restrained, momentary optical distortion, no gore, no body horror. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium close-up, three-quarter face; keep distortion subtle and momentary.
   - **Blocking and acting:** Facial outline ripples slightly like a disturbed reflection, then settles. No anatomical transformation.
@@ -302,7 +302,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira takes one involuntary step back. His breathing catches.
 - **Dialogue:** Akira: “What are you?”
 - **SFX:** Sharp inhale
-- **Image prompt:** Close-up of Akira recoiling one step, startled but trying to stay composed.
+- **Image prompt:** Close-up of Akira recoiling one step, startled but trying to stay composed. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Reaction close-up on Akira; camera slightly low but not heroic.
   - **Blocking and acting:** He takes one involuntary step back; breath catches; asks what it is.
@@ -313,7 +313,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The entity crosses the short distance too quickly for Akira to follow. Use a hard motion cut, not teleportation VFX.
 - **Dialogue:** —
 - **SFX:** WHOOM
-- **Image prompt:** Dynamic wide shot with strong motion blur as the stranger rapidly closes distance, no portal or teleportation effects.
+- **Image prompt:** Dynamic wide shot with strong motion blur as the stranger rapidly closes distance, no portal or teleportation effects. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Wide action shot, side view across short distance; establish start and end positions.
   - **Blocking and acting:** Use a single hard motion cut with directional blur as stranger crosses the gap too quickly for Akira to track.
@@ -324,7 +324,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira is forced back against a tiled wall. The entity holds him there by the front of his jacket; no injury detail.
 - **Dialogue:** —
 - **SFX:** THUD
-- **Image prompt:** Medium shot of Akira pinned against a tiled wall by an inhumanly fast stranger gripping jacket fabric, non-graphic.
+- **Image prompt:** Medium shot of Akira pinned against a tiled wall by an inhumanly fast stranger gripping jacket fabric, non-graphic. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium action frame at wall height, side-on composition.
   - **Blocking and acting:** Akira is pinned against tiled wall by the front of his jacket; stranger grips fabric, not throat. Impact is non-graphic.
@@ -335,7 +335,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira tries to pull the stranger's hand away. It does not move.
 - **Dialogue:** Akira: “Let go.”
 - **SFX:** Fabric strain
-- **Image prompt:** Close-up of Akira gripping the stranger's wrist, effort visible, no injury or gore.
+- **Image prompt:** Close-up of Akira gripping the stranger's wrist, effort visible, no injury or gore. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close insert of Akira's hand trying to pull stranger's wrist away; jacket fabric visible.
   - **Blocking and acting:** Akira strains but cannot move the grip; his other arm is constrained by position.
@@ -346,7 +346,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger studies Akira's face as if checking for a response.
 - **Dialogue:** Stranger: “You can perceive the edges.”
 - **SFX:** —
-- **Image prompt:** Over-shoulder shot from behind stranger, Akira trapped against wall, red eyes partially visible.
+- **Image prompt:** Over-shoulder shot from behind stranger, Akira trapped against wall, red eyes partially visible. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Over-shoulder from behind stranger; Akira's face and one crimson eye visible.
   - **Blocking and acting:** Stranger studies Akira's reaction with clinical curiosity, not rage.
@@ -357,7 +357,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira's eyes flick toward a red fire-alarm call point and sprinkler pipe overhead.
 - **Dialogue:** —
 - **SFX:** Distant footsteps
-- **Image prompt:** Close-up of Akira's eyes shifting toward an ordinary fire alarm and sprinkler fixtures.
+- **Image prompt:** Close-up of Akira's eyes shifting toward an ordinary fire alarm and sprinkler fixtures. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Tight close-up on Akira's eyes, with alarm call point and sprinkler pipe blurred in direction of gaze.
   - **Blocking and acting:** His eyes flick sideways to the fire-alarm call point; a quick practical calculation replaces panic.
@@ -368,7 +368,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** His free hand reaches sideways and strikes the alarm cover with the heel of his palm.
 - **Dialogue:** —
 - **SFX:** K-CHAK
-- **Image prompt:** Close-up of hand striking a wall-mounted fire alarm call point, realistic public safety fixture.
+- **Image prompt:** Close-up of hand striking a wall-mounted fire alarm call point, realistic public safety fixture. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Insert, close side angle; wall-mounted manual fire-alarm call point clearly identifiable by shape, no readable labels.
   - **Blocking and acting:** Akira strikes the alarm cover with heel of free palm while still held by jacket.
@@ -379,7 +379,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The alarm activates. People shout and move toward the exits. Sprinklers begin releasing water.
 - **Dialogue:** SFX only
 - **SFX:** WEE-OO WEE-OO
-- **Image prompt:** Wide shot of public arcade alarm activation, sprinklers starting, people moving toward exits, no panic crush.
+- **Image prompt:** Wide shot of public arcade alarm activation, sprinklers starting, people moving toward exits, no panic crush. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Wide shot from arcade centerline, exit visible; keep pedestrians sparse but plausible.
   - **Blocking and acting:** Alarm activates; several pedestrians turn and move toward exit; sprinkler heads begin releasing water.
@@ -390,7 +390,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The entity turns its head toward the sudden noise and movement. Its grip loosens.
 - **Dialogue:** —
 - **SFX:** SHHHH
-- **Image prompt:** Medium shot of red-eyed entity momentarily distracted by alarm and sprinkler spray.
+- **Image prompt:** Medium shot of red-eyed entity momentarily distracted by alarm and sprinkler spray. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium shot on entity, Akira partly foreground.
   - **Blocking and acting:** Entity turns its head toward alarm and movement; grip loosens slightly, not because of a magical weakness.
@@ -401,7 +401,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira slips sideways out of the loosened grip, stumbling but staying upright.
 - **Dialogue:** Akira: “—!”
 - **SFX:** SPLASH
-- **Image prompt:** Close shot of Akira slipping free from the stranger's loosened grip, wet tiled floor, controlled action.
+- **Image prompt:** Close shot of Akira slipping free from the stranger's loosened grip, wet tiled floor, controlled action. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close side shot at waist/chest height; show jacket fabric slipping free.
   - **Blocking and acting:** Akira twists sideways out of loosened grip and stumbles one step, remaining upright.
@@ -412,7 +412,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira moves behind a glass display partition as people evacuate. Reflections and water distort the sightline.
 - **Dialogue:** —
 - **SFX:** Running footsteps
-- **Image prompt:** Low-angle shot of Akira using a glass display partition and moving crowd as ordinary visual cover.
+- **Image prompt:** Low-angle shot of Akira using a glass display partition and moving crowd as ordinary visual cover. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Low tracking shot behind Akira moving toward glass display partition as pedestrians evacuate.
   - **Blocking and acting:** Akira moves with the flow, using partition and bodies as incidental visual obstruction.
@@ -423,7 +423,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger's outline is fragmented by reflections, droplets, and overlapping movement.
 - **Dialogue:** —
 - **SFX:** Alarm continues
-- **Image prompt:** View through wet reflective glass, stranger's outline fragmented by ordinary reflections and water, ambiguous.
+- **Image prompt:** View through wet reflective glass, stranger's outline fragmented by ordinary reflections and water, ambiguous. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** POV through glass at oblique angle; droplets and reflections in foreground.
   - **Blocking and acting:** Stranger's silhouette breaks into partial reflections and occluded fragments, but remains physically in same arcade.
@@ -434,7 +434,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira reaches the arcade exit with several other pedestrians. He looks back once and briefly presses the outside of his pocket to confirm his phone is still there; he does not remove it.
 - **Dialogue:** —
 - **SFX:** Alarm fades
-- **Image prompt:** Wide shot of Akira reaching the open public exit among evacuating pedestrians, looking back while one hand briefly checks the outside of his trouser pocket; no phone visible.
+- **Image prompt:** Wide shot of Akira reaching the open public exit among evacuating pedestrians, looking back while one hand briefly checks the outside of his trouser pocket; no phone visible. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Wide shot from near exit looking inward; Akira among several people crossing threshold.
   - **Blocking and acting:** Akira crosses the threshold, looks back once, and briefly touches the outside of the pocket containing his phone. He does not take it out.
@@ -445,7 +445,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger stands motionless in the fully open arcade exit doorway. It makes no attempt to pursue Akira or cross the threshold.
 - **Dialogue:** —
 - **SFX:** Sprinkler hiss
-- **Image prompt:** Long shot from the street toward the fully open arcade exit doorway; the stranger stands still in the doorway, wet arcade visible behind it, no chase and no movement toward the camera.
+- **Image prompt:** Long shot from the street toward the fully open arcade exit doorway; the stranger stands still in the doorway, wet arcade visible behind it, no chase and no movement toward the camera. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Long shot from the street facing the open exit; the doorway is fully open with no glass barrier between the stranger and the outside.
   - **Blocking and acting:** The stranger remains planted at the doorway threshold, body still and gaze toward Akira. It does not step forward, leave the doorway, or pursue.
@@ -456,7 +456,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Outside the arcade, Akira catches his breath and turns his gaze back over his shoulder.
 - **Dialogue:** Akira (thought): “That was not human.”
 - **SFX:** Traffic
-- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Keep the crop on his face and upper torso, with a low-detail background.
+- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Keep the crop on his face and upper torso, with a low-detail background. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close-up of Akira outside under street lighting; keep both hands out of frame or relaxed, with no phone visible.
   - **Blocking and acting:** He catches his breath and processes what happened while looking toward the doorway; he does not touch or remove his phone in this panel.
@@ -467,7 +467,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira looks toward the fully open exit. The stranger remains stationary in the open doorway, watching him from the threshold; no glass separates them.
 - **Dialogue:** —
 - **SFX:** —
-- **Image prompt:** Medium shot from the street toward the fully open arcade exit: Akira stands outside in the foreground and the stranger remains motionless in the open doorway behind him, with no glass barrier between them.
+- **Image prompt:** Medium shot from the street toward the fully open arcade exit: Akira stands outside in the foreground and the stranger remains motionless in the open doorway behind him, with no glass barrier between them. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium shot from outside, using the open doorway as the frame; Akira is outside in the foreground and the stranger is at the threshold inside.
   - **Blocking and acting:** Akira looks directly toward the open doorway; the stranger stays at the same threshold position and watches without moving toward him.
@@ -478,7 +478,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger's expression remains unreadable. Its red eyes stay steady.
 - **Dialogue:** —
 - **SFX:** Low hum
-- **Image prompt:** Tight close-up of the stranger's upper face and deep crimson eyes, restrained and non-graphic, with no emitted glow; no neck marking, ear ornament, or full-body reveal.
+- **Image prompt:** Tight close-up of the stranger's upper face and deep crimson eyes, restrained and non-graphic, with no emitted glow; no neck marking, ear ornament, or full-body reveal. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Tight close-up on one or both visible eyes and upper face only; the red concentric iris rings remain steady.
   - **Blocking and acting:** Expression unreadable; eyes remain deep crimson without glow or beam. No additional identifying details are visible in this crop.
@@ -489,7 +489,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger speaks calmly from the fully open exit doorway. Its voice carries across the open threshold; it does not shout.
 - **Dialogue:** Stranger: “You are not the one they came for.”
 - **SFX:** —
-- **Image prompt:** Medium shot of the stranger speaking calmly from the fully open arcade exit doorway, wet interior behind it and open air beyond, no glass between speaker and listener.
+- **Image prompt:** Medium shot of the stranger speaking calmly from the fully open arcade exit doorway, wet interior behind it and open air beyond, no glass between speaker and listener. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium shot from the street facing the open exit doorway; stranger framed by the doorway, Akira may be omitted if outside the crop.
   - **Blocking and acting:** Stranger speaks in a calm, ordinary voice from the open doorway; no shouting, threatening gesture, or movement toward Akira.
@@ -500,7 +500,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira's expression tightens as he hears the stranger's words. He treats the encounter as a possible test, not a confirmed explanation.
 - **Dialogue:** Akira: “Then who?”
 - **SFX:** —
-- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his face as he listens toward a point outside the crop. Keep Akira alone in frame against a low-detail background.
+- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his face as he listens toward a point outside the crop. Keep Akira alone in frame against a low-detail background. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Reaction close-up on Akira, slightly off-center with storefront reflection.
   - **Blocking and acting:** His expression tightens as he asks who they came for; fear and anger coexist. The stranger remains off-panel at the open doorway, and its voice is audible across the open air.
@@ -511,7 +511,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The stranger remains standing in the fully open exit doorway and turns only its head and gaze toward the distant residential blocks. It does not move toward Akira.
 - **Dialogue:** —
 - **SFX:** Traffic swell
-- **Image prompt:** Wide shot from the street showing the fully open arcade exit doorway; the stranger remains planted in the threshold and turns its head toward generic distant residential blocks beyond the street, no pointing or pursuit.
+- **Image prompt:** Wide shot from the street showing the fully open arcade exit doorway; the stranger remains planted in the threshold and turns its head toward generic distant residential blocks beyond the street, no pointing or pursuit. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Wide composition from the street with the fully open exit doorway visible; the stranger is in profile at the threshold, generic residential blocks distant beyond.
   - **Blocking and acting:** The stranger's feet and body remain planted at the open threshold; only its head and gaze turn toward the distant residential district. No pointing, approach, or pursuit.
@@ -522,7 +522,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** A faint red reflection crosses the stranger's eye as it speaks again.
 - **Dialogue:** Stranger: “The moon-blood is still there.”
 - **SFX:** —
-- **Image prompt:** Extreme close-up of a red eye with a small reflected light, no text.
+- **Image prompt:** Extreme close-up of a red eye with a small reflected light, no text. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Extreme close-up on one eye with small ordinary environmental reflection.
   - **Blocking and acting:** A faint red reflection crosses the eye as the stranger speaks about moon-blood.
@@ -533,7 +533,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira follows the stranger's gaze toward the direction of home.
 - **Dialogue:** —
 - **SFX:** Wind
-- **Image prompt:** POV shot across city rooftops toward a residential district at dusk, cinematic urban depth.
+- **Image prompt:** POV shot across city rooftops toward a residential district at dusk, cinematic urban depth. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Akira POV toward city rooftops and residential district; avoid a specific building identification.
   - **Blocking and acting:** Akira follows the stranger's gaze toward the general direction of home.
@@ -544,7 +544,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira starts to move, then stops. He does not pursue the entity. He reaches into his pocket and removes his phone for the first time since the encounter.
 - **Dialogue:** Akira (thought): “Amaya.”
 - **SFX:** —
-- **Image prompt:** Medium shot of Akira at the street edge, stopping himself from pursuing the stranger and withdrawing his phone from his trouser pocket for the first time; concerned expression, no power-up.
+- **Image prompt:** Medium shot of Akira at the street edge, stopping himself from pursuing the stranger and withdrawing his phone from his trouser pocket for the first time; concerned expression, no power-up. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Medium shot of Akira at street edge; arcade glow behind him.
   - **Blocking and acting:** He begins to move, stops, and thinks of Amaya. Only now does he reach into his pocket and take out his phone; he does not pursue the entity.
@@ -555,7 +555,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The public alarm continues behind him. Akira walks quickly toward the bus stop, keeping to lit streets.
 - **Dialogue:** —
 - **SFX:** Alarm distant
-- **Image prompt:** Wide vertical shot of Akira walking briskly along a lit public street, wet pavement reflections.
+- **Image prompt:** Wide vertical shot of Akira walking briskly along a lit public street, wet pavement reflections. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Wide vertical street shot with lit pedestrian route and bus stop farther ahead.
   - **Blocking and acting:** Akira walks quickly toward the bus stop, staying in lit public space, with the phone he removed in Panel 45 carried in one hand; the alarm remains distant behind him.
@@ -566,7 +566,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** His hand trembles slightly as he opens his phone to call Amaya. Screen content is unreadable.
 - **Dialogue:** —
 - **SFX:** Phone tap
-- **Image prompt:** Close-up of Akira's hand holding phone, subtle tremor, screen blurred and unreadable.
+- **Image prompt:** Close-up of Akira's hand holding phone, subtle tremor, screen blurred and unreadable. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Close insert of phone and Akira's slightly trembling hand; screen angled away.
   - **Blocking and acting:** He opens call interface to contact Amaya; fingers show small stress tremor.
@@ -577,7 +577,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** The phone rings in the foreground; the residential skyline remains out of focus behind it.
 - **Dialogue:** —
 - **SFX:** Ring… ring…
-- **Image prompt:** Cinematic shallow-depth shot of a phone call in foreground and distant apartment skyline, no readable UI.
+- **Image prompt:** Cinematic shallow-depth shot of a phone call in foreground and distant apartment skyline, no readable UI. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Split-focus composition: phone in foreground, residential skyline blurred behind.
   - **Blocking and acting:** Call rings; Akira holds phone steady while looking toward home direction.
@@ -588,7 +588,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira listens. No answer yet.
 - **Dialogue:** Akira: “Pick up…”
 - **SFX:** Ring…
-- **Image prompt:** Close-up of Akira listening to unanswered call, controlled urgency.
+- **Image prompt:** Close-up of Akira listening to unanswered call, controlled urgency. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Tight close-up on Akira listening, phone at ear; street bokeh behind.
   - **Blocking and acting:** No answer yet; he says the scripted line quietly, urgency restrained.
@@ -599,7 +599,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Far across the city, an upper apartment window is lit. The stranger's voice carries over the cut, though its source remains visually unconfirmed.
 - **Dialogue:** Stranger (off-panel): “The moon-blood is still there.”
 - **SFX:** —
-- **Image prompt:** Final vertical cinematic city nightfall shot, one illuminated apartment window among many, ominous restrained atmosphere, no figure reveal.
+- **Image prompt:** Final vertical cinematic city nightfall shot, one illuminated apartment window among many, ominous restrained atmosphere, no figure reveal. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
   - **Camera and composition:** Final wide vertical city composition at nightfall; several residential windows, one upper window illuminated.
   - **Blocking and acting:** The stranger's off-panel voice carries over the cut; no figure or source is visible in the final image.
