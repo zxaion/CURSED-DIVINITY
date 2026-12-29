@@ -34,3 +34,11 @@
 - **Chapter 002:** The current 54-panel script is explicitly marked publisher-approved in the chapter file on 2026-12-26. This is a **script approval**, not a chapter-level artwork/release approval. A prior 50-panel visual-production note predates the approved 54-panel revision; no blanket artwork approval is carried forward to the current version.
 - **Chapters 003–084:** No chapter-level completion approvals are recorded for these chapters in this log as of this reconciliation. This is a statement about this approval log only; it does not claim that no informal review or off-repository artwork exists.
 - **Rule:** Script approval, chapter-level completion approval, panel artwork approval, lettering/layout, and repository archival remain separate evidence states. An editorial audit PASS is not publisher approval.
+
+## Creator-approved script audit canon — 2026-12-29
+
+- **Chapter range:** 001–009.
+- **Status:** CANON — creator-approved audit for the written chapter scripts and their synchronized story/visual specifications, recorded from the owner's explicit instruction after the Chapter 009 audit.
+- **Scope:** The owner-designated audit canon covers the current written story/script versions. Chapter 009's 50-panel source, 16-field inline visual locks, prompts, continuity, end state, QA and release-gate metadata were synchronized in the 2026-12-29 audit. Chapters 001–008 received status metadata synchronization only in this pass; their narrative content was not rewritten here.
+- **Important distinction:** This entry does not imply artwork exists or has been approved for every chapter. Existing panel-level and Chapter 001 completion entries remain as recorded. Artwork generation, lineart approval, full-color approval, lettering/layout, visual QC, asset archival, chapter completion and publication/release approval remain separate evidence states.
+- **Approval authority:** Creator's explicit instruction, 2026-12-29.
