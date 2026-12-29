@@ -1932,3 +1932,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Panel-specific visual locks now describe only visible characters, locations and props. The name, species, faction, rank and motive of the stranger remain OPEN.
 - Akira remains Stage 0; alarm/sprinkler/reflection/pedestrian escape remains environmental improvisation only. No pendant clue is added; “moon-blood” remains unexplained. Stranger is not shown at the Kurogane residence.
 - Chapters 001–009 carry creator-approved audit canon status from the owner's explicit 2026-12-29 instruction. This status applies to the written story/script scope only; artwork and release approvals remain separate.
+
+
+## 2026-12-30 — Chapter 010 creator-directed audit
+- P02 Akira waits for Amaya to return; P04 Amaya enters with groceries and sets them on the kitchen counter.
+- P05 is the only changed dialogue line and reports the red eyes, the stranger's claim that Akira was not the intended target, and its mention of “moon-blood.” The meaning remains unexplained.
+- Chapter 010's first visible red-eye reveal is P28. Earlier panel image prompts/Field 13 prompts do not render the red-eye state.
+- Amaya's silver expression occurs once: a brief accidental pulse at P33, causing no physical injury. P38 has no second pulse; P47's crescent is a fading afterimage.
+- P47: Amaya has moved to the dim kitchen and faces away from Akira; Akira remains beside the apartment door. P50's original final beat is preserved.
+- Akira remains Stage 0 and is physically outmatched. The sign stand is only an improvised barrier. Moonveil Pendant remains inactive and absent. No gore or new lore explanation.
+- All 50 panel locks contain 16 fields (800 total); image prompts and visual-lock descriptions are restricted to visible characters, locations and props. Chapter-specific art direction is original digital hand-painted anime.
+- Chapters 001–010 carry creator-approved audit canon status for written story/script scope only; artwork and release approvals remain separate.
