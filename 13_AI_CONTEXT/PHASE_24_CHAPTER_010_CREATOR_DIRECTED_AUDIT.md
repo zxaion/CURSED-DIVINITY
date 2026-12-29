@@ -64,5 +64,5 @@ Per the owner's standing instruction, a direct audit brief submitted by the owne
 
 This does not certify unseen artwork. Artwork generation, lineart approval, matched full-color approval, English lettering/layout, final visual QC, repository archival, chapter completion and publication/release remain separate pending gates. Chapter 011 remains DRAFT.
 
-**Final Chapter 010 source blob SHA:** `3f62b6385c6cb6034c3536175da6f93114574f46`  
+**Final Chapter 010 source blob SHA:** `abaa1b28f8327b2113f1a54d74ae1bd0bb3b0a42`  
 **Primary source:** `09_EPISODES/chapter_010_dont_touch_my_sister.md`
