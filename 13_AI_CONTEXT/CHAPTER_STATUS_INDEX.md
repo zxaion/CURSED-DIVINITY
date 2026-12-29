@@ -71,3 +71,10 @@ For each chapter, verify in this order:
 - **Dialogue/SFX check:** Field 12 was compared against the source dialogue and SFX for all 50 panels; zero mismatches found.
 - **Continuity fixes:** apartment kitchen/hallway geography, notebook custody, single-pane P14 reflection, school/street route, fixed alley/dead-end geometry, disappearance-by-absence, unknown off-panel voice source, visible-character-only descriptions, apartment conversation and anonymous P49/P50 ending.
 - **Status boundary:** Chapter 008 remains DRAFT pending publisher review. No artwork generation, lettering, final artwork QC, repository image archival or publisher chapter approval is claimed by this script revision.
+
+## Creator-approved audit canon scope — 2026-12-29
+- **Chapters:** 001–009.
+- **Written script status:** CANON — creator-approved audit, per explicit owner instruction following the Chapter 009 audit.
+- **Scope boundary:** This is an owner-designated script/story canon and audit status. It does not imply that artwork, lineart, color, lettering/layout, final visual QC, archival, chapter completion or publication/release has been approved for every chapter.
+- **Chapter 009 verification:** 50 narrative panels; 50 inline visual locks; 16 fields each (800); dialogue/SFX matched in Field 12; P01–P20 no abnormal eye appearance; P21 first red-eye reveal; P09 exactly matches Chapter 008 P46; phone continuity P10/P35/P45 corrected; P36–P42 open exit doorway/no pursuit.
+- **Scope note:** Chapters 001–008 received script-status metadata synchronization for this owner designation only in the 2026-12-29 pass; their narrative content was not rewritten in that pass.
