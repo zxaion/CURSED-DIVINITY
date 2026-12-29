@@ -8,7 +8,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 002  
-**Script status:** APPROVED — publisher-approved 54-panel script (2026-12-26); narrative structure and dialogue locked for production; lettering and artwork QC remain separate  
+**Script status:** APPROVED — publisher-approved 54-panel script (2026-12-26) and creator-approved audit canon status for the 001–009 range (2026-12-29); narrative structure and dialogue locked for production; lettering and artwork QC remain separate.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 54 panels · vertical scrolling · Japanese manga illustration with vertical Webtoon paneling illustration · lineart-first / matching full-color workflow  
 **Dialogue and on-art text:** English only  
