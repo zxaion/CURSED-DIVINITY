@@ -456,7 +456,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Outside the arcade, Akira catches his breath and turns his gaze back over his shoulder.
 - **Dialogue:** Akira (thought): “That was not human.”
 - **SFX:** Traffic
-- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze angled just off-frame behind him. No second character or prop appears in the crop.
+- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Keep the crop on his face and upper torso, with a low-detail background.
 - **Visual execution detail:**
   - **Camera and composition:** Close-up of Akira outside under street lighting; keep both hands out of frame or relaxed, with no phone visible.
   - **Blocking and acting:** He catches his breath and processes what happened while looking toward the doorway; he does not touch or remove his phone in this panel.
@@ -500,7 +500,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Akira's expression tightens as he hears the stranger's words. He treats the encounter as a possible test, not a confirmed explanation.
 - **Dialogue:** Akira: “Then who?”
 - **SFX:** —
-- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his face as he listens toward a speaker outside the crop. No second character or prop appears in the crop.
+- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his face as he listens toward a point outside the crop. Keep Akira alone in frame against a low-detail background.
 - **Visual execution detail:**
   - **Camera and composition:** Reaction close-up on Akira, slightly off-center with storefront reflection.
   - **Blocking and acting:** His expression tightens as he asks who they came for; fear and anger coexist. The stranger remains off-panel at the open doorway, and its voice is audible across the open air.
@@ -1962,7 +1962,7 @@ This production layer is subordinate to the main script and does not create stor
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “That was not human.” Exact SFX/ambience: Traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
-13. **Image-generation prompt:** Close-up of Akira Kurogane outside under neutral street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Crop to face and upper torso; no hands, second character, doorway, phone or other prop visible. Use approved Akira identity reference for face and hair only: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Background is an indistinct low-detail night street blur with soft storefront bokeh. BG-1. Japanese manga facial acting, full-color manga illustration and confident variable-weight linework; vertical Webtoon close-up crop only; no lettering, text, logo or watermark.
+13. **Image-generation prompt:** Close-up of Akira Kurogane outside under neutral street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Crop to face and upper torso. Use approved Akira identity reference for face and hair only: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Background is an indistinct low-detail night street blur with soft storefront bokeh. BG-1. Japanese manga facial acting, full-color manga illustration and confident variable-weight linework; vertical Webtoon close-up crop only; no lettering, text, logo or watermark.
 
 14. **Negative prompt and prohibitions:** No identity/outfit drift; no invented character, object, weapon, insignia, location or supernatural capability. No readable text/UI, lettering, balloons, logos or watermarks. No malformed hands or extra fingers.  No portal, teleportation, magical counter, aura or power activation for Akira. No gore or graphic injury. Do not explain “moon-blood,” identify the stranger, or confirm any watcher connection. No Moonveil Pendant.
 
@@ -2098,7 +2098,7 @@ This production layer is subordinate to the main script and does not create stor
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Then who?” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
-13. **Image-generation prompt:** Reaction close-up of Akira Kurogane, wary fear and anger held in his face, listening toward a point outside the frame. Approved Akira face, black hair/eyes and visible canonical upper outfit only; use reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Night street-side light with soft, non-specific storefront reflections; no identifiable landmark. No doorway, second character, phone or other prop visible. BG-1. Japanese manga facial acting, full-color manga illustration and variable-weight linework; vertical Webtoon close-up only; no lettering, text, logo or watermark.
+13. **Image-generation prompt:** Reaction close-up of Akira Kurogane, wary fear and anger held in his face, listening toward a point outside the frame. Approved Akira face, black hair/eyes and visible canonical upper outfit only; use reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Night street-side light with soft, non-specific storefront reflections; no identifiable landmark. Keep Akira alone in frame with a low-detail background. BG-1. Japanese manga facial acting, full-color manga illustration and variable-weight linework; vertical Webtoon close-up only; no lettering, text, logo or watermark.
 
 14. **Negative prompt and prohibitions:** No identity/outfit drift; no invented character, object, weapon, insignia, location or supernatural capability. No readable text/UI, lettering, balloons, logos or watermarks. No malformed hands or extra fingers.  No portal, teleportation, magical counter, aura or power activation for Akira. No gore or graphic injury. Do not explain “moon-blood,” identify the stranger, or confirm any watcher connection. No Moonveil Pendant.
 
