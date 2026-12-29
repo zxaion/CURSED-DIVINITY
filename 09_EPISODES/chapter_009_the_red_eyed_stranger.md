@@ -497,10 +497,10 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 41
 - **Camera:** Reaction close-up.
-- **Visual:** Akira's expression tightens as he hears the stranger's words from the open doorway. He treats the encounter as a possible test, not a confirmed explanation.
+- **Visual:** Akira's expression tightens as he hears the stranger's words. He treats the encounter as a possible test, not a confirmed explanation.
 - **Dialogue:** Akira: “Then who?”
 - **SFX:** —
-- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his expression, listening toward the open exit doorway; the stranger remains off-panel.
+- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his expression as he listens toward a speaker outside the crop. No second character is visible.
 - **Visual execution detail:**
   - **Camera and composition:** Reaction close-up on Akira, slightly off-center with storefront reflection.
   - **Blocking and acting:** His expression tightens as he asks who they came for; fear and anger coexist. The stranger remains off-panel at the open doorway, and its voice is audible across the open air.
