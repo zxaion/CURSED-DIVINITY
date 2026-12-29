@@ -608,82 +608,92 @@ Akira survives through a desperate environmental choice, not a new power or comb
 ## 5. End state
 
 - Akira has confirmed that at least one hostile entity can approach him in public and overpower him physically.
-- He escaped through environmental improvisation, not an awakened ability.
-- The entity has stated that Akira is not its intended target and that “the moon-blood” remains at his home.
+- He escapes through environmental improvisation, not an awakened ability or repeatable combat tactic.
+- The entity has stated that Akira is not its intended target and that “the moon-blood” remains at his home. These remain the entity's unverified claims; the phrase is not explained.
 - Akira's immediate priority shifts from investigating the watcher to warning Amaya.
-- The entity remains unidentified and has not been shown entering the Kurogane residence.
+- The stranger remains unidentified; its name, species, faction, rank, and motive remain OPEN. The Chapter 008 watcher connection remains unconfirmed.
+- The stranger does not pursue Akira. It remains standing at the fully open arcade exit doorway throughout Panels 36–42 and speaks across the open threshold. It is not shown entering, approaching, or appearing at the Kurogane residence.
+- The phone is pocketed after P02, pressed through the pocket fabric in P10, checked while still in the pocket in P35, and first removed in P45. It remains in Akira's hand through the call sequence in Panels 46–49.
+- Moonveil Pendant remains absent from this chapter; no pendant clue, activation, lunar mechanism, or residue connection is introduced.
+- The final P50 voice remains visually unlocated over the city cut; no figure is shown at the illuminated apartment window.
 
 ## 6. Continuity and production QA
 
-- [x] 50 numbered panels present.
-- [x] English master dialogue only.
-- [x] Chapter follows the Chapter 009 detailed outline.
-- [x] Akira remains Stage 0 and physically outmatched.
-- [x] No new power, transformation, or supernatural countermeasure granted to Akira.
-- [x] Entity identity and information source remain unresolved.
-- [x] Amaya's bloodline is referenced only through the entity's unverified phrase “moon-blood.”
-- [x] No pendant function or lunar mechanics revealed.
-- [ ] Panel-by-panel visual review.
-- [ ] Lettering and vertical-scroll pacing review.
-- [ ] Publisher approval.
-
-**Release gate:** DRAFT — not approved for artwork production or publication. Artwork has not been generated or QC-approved.
+- [x] Exactly 50 narrative panels remain sequentially numbered 01–50; no panel added, removed, or reordered.
+- [x] P01–P20 keep the stranger's visible eyes ordinary; no abnormal eye color or signature eye feature is revealed before P21.
+- [x] P21 is the first unnatural red-eye reveal; later red iris details remain pigment, not emitted light.
+- [x] P09 exactly repeats Amaya's Chapter 008 warning: “You must stop following strangers.”
+- [x] P10 shows Akira pressing the phone through the pocket fabric; the device stays concealed and inactive.
+- [x] P35 shows Akira confirming the phone is still inside his pocket; he does not remove it.
+- [x] P45 is the first time Akira removes the phone; P46–P49 preserve phone-in-hand/call continuity.
+- [x] P36–P42 keep the stranger at the fully open exit doorway; no glass barrier separates the speaker from Akira.
+- [x] The stranger does not pursue Akira, leave the doorway, or move toward him during P36–P42.
+- [x] Visible character, location, and prop details in each panel are limited to what the composition actually shows.
+- [x] Stranger's name, species, faction, rank, motive, and link to the Chapter 008 watcher remain unresolved.
+- [x] Akira remains Stage 0 and physically outmatched; his escape relies only on the ordinary alarm/sprinkler/reflection/pedestrian improvisation already scripted.
+- [x] “You are not the one they came for” and “The moon-blood is still there” remain unverified claims; “moon-blood” is not explained.
+- [x] Moonveil Pendant is not shown or mentioned as an active clue; no pendant mechanism or residue link is added.
+- [x] No lasting injury, gore, graphic injury detail, or new combat ability is introduced.
+- [x] Final P50 remains the same city/window composition with the stranger's voice off-panel and visually unlocated; no figure appears at the residence.
+- [x] Chapter 008 watcher identity remains unconfirmed; no merge with Chapter 004 visitor, Chapter 015 Envoy, or other mysteries.
+- [ ] Artwork generation and lineart-first approval.
+- [ ] Composition-matched full-color artwork approval.
+- [ ] English lettering and vertical-scroll pacing proofread.
+- [ ] Adjacent-panel visual continuity and final visual QC.
+- [ ] Repository artwork archival verification.
+- [ ] Publication release approval.
 
 ## Integrated visual execution notes
 
-This production layer preserves every existing panel beat, dialogue line, and SFX. It adds camera, blocking, acting, environmental, identity, and generation controls.
+This production layer is subordinate to the main script and does not create story events. Details in each panel's character, location, prop, and image-prompt fields must be limited to what is actually visible in that panel.
 
 ### Global identity, location, and continuity locks
-- Akira must match the approved identity reference and wear revised canonical daily outfit for this sequence. His responses remain reactive and physically ordinary; no combat competence is implied.
-- The Red-Eyed Stranger follows the canonical internal visual dossier: slim balanced male-presenting human form; silver-white medium messy layered hair with tapered locks and uneven fringe; pale cool-toned skin; refined narrow face; deep crimson concentric-ring irises; small restrained crimson neck marking partly concealed by collar; asymmetrical black high-neck layered outfit with narrow muted-crimson accent; dark fitted trousers; understated footwear; one small crimson ear ornament.
-- The dossier fixes the production design, not story species, faction, personal name, rank, or motive. Do not add horns, wings, halo, armor, weapon, large tattoo, faction insignia, or generic monster anatomy.
-- The Chapter 008 final eye crop does not by itself establish that the Chapter 008 watcher and this Chapter 009 entity are the same individual. Do not confirm or deny the connection.
-- Do not equate the stranger with the Chapter 004 visitor, Chapter 015 Envoy, Chapter 002 phone observer, or other silhouettes without a later authoritative reveal.
-- Keep the stranger's first appearance partially obscured. Through Panel 20, any visible eyes appear ordinary and no signature eye color is exposed. Panel 21 is the first unnatural red-eye reveal. Reveal only the silver-white hair and other dossier traits when they are actually visible in the specific panel.
-- The stranger's repeated sentence, “Stop following strangers,” and references to “the moon-blood” are claims/information whose source is unknown. Do not explain how it knows Amaya's words or infer an organization.
-- Arcade geography stays fixed: closed kiosk near initial approach; tiled wall used at restraint; shop glass and one convex security mirror; fire-alarm call point within Akira's reach; overhead sprinklers; single clear exit to street. Preserve screen direction and walking route.
-- Mirror and glass reflections must obey physical curvature, angles, and light. The apparent misalignment in Panel 16 remains ambiguous, not a confirmed supernatural effect.
-- The movement in Panel 24 is a hard motion cut over a short distance, not teleportation. No portal, spatial fold, afterimage duplicate, or named ability.
-- Akira's escape is an improvised environmental reaction. The alarm is not a repeatable tactic or established weakness. The entity does not pursue after Akira reaches the exit; it remains at the fully open exit doorway through Panels 36–42, speaking across open air without a glass barrier.
-- Phone continuity is fixed: P02 pockets the phone; P10 presses it through the pocket fabric; P35 confirms it remains in the pocket without removal; P36–P44 it stays pocketed; P45 is the first removal; P46–P49 maintain phone-in-hand/call continuity.
-- Sprinkler activation is plausible and limited; show orderly evacuation, not mass panic, stampede, or injuries. Water and reflections only disrupt the sightline; do not establish a specific weakness.
-- Akira remains Stage 0: no NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, or controlled supernatural ability. No pendant activation or confirmed residue connection.
-- No new lasting injury. Damp clothing and momentary impact/stress only; do not add bruises, blood, or medical consequences.
-- Final voice in Panel 50 is off-panel and visually unlocated. Do not show the stranger at the apartment, entering the building, or observing Amaya directly.
-- Anatomy: five fingers per hand, correct thumb placement, natural shoulder/wrist mechanics, believable grip on jacket and phone.
-- Character sheets use Japanese anime design language; finished panels use the project's approved painterly anime/manga panel direction. Generate lineart first, then a matching color pass with identical camera, crop, pose, blocking, lighting, and props.
-- No baked-in dialogue, captions, readable signage, phone UI, logos, or watermark.
+- **Akira:** use the approved identity sheet and `04_CHARACTERS/akira_daily_outfit.md` wherever he is visible. Phone state: pocketed after P02; hand presses it through the pocket in P10; P35 checks it while still concealed; first removed in P45; P46–P48 held in hand; P49 held to ear.
+- **The unidentified stranger:** keep its story-facing identity unresolved. Through P20, any visible eyes look ordinary and no signature eye appearance is exposed. P21 is the first unnatural red-eye reveal. After P21, show dossier traits only when the actual crop makes those details visible. The internal design sheet is a visual reference, not in-story identification.
+- **Character separation:** do not merge the stranger with the Chapter 008 watcher, Chapter 004 visitor, Chapter 015 Envoy, phone observer, or any other unidentified figure without a later creator-approved reveal.
+- **Arcade master geometry:** one continuous public pedestrian arcade; tiled wall on camera-left, shop glass camera-right, closed kiosk in the middle distance, one convex security mirror above a shop entrance, one manual fire-alarm call point, overhead sprinkler heads/pipes, and one public exit. Preserve this orientation and the short walking route from kiosk to exit.
+- **Exit doorway sequence (P36–P42):** the exit is fully open. The stranger remains planted at the threshold, with the wet arcade interior behind it and open air toward Akira. No glass pane separates the speaker from Akira.
+- **Street/city views:** outside the arcade use generic lit public streets and a distant residential skyline. Do not identify an exact building, address, window ownership, or route to the Kurogane residence.
+- **Reflection/action rules:** mirror and glass reflections obey ordinary optics. P16 remains ambiguous perspective distortion. P24 is a short-distance hard motion cut, never teleportation, portal, spatial fold, or named ability.
+- **Escape rule:** ordinary alarm, sprinkler spray, reflections, and pedestrian movement create only a temporary sightline interruption. This is not a repeatable tactic or confirmed weakness. The stranger does not pursue.
+- **Mystery/prop exclusions:** no Moonveil Pendant, pendant activation, residue connection, explanation of “moon-blood,” or visual proof of the stranger's name/species/faction/motive.
+- **P50:** keep the stranger visually absent and unlocated; the off-panel voice carries over the cut to a generic city window. No figure is visible at, inside, or entering the residence.
+- **Lettering:** do not bake dialogue, captions, signage, phone UI, SFX lettering, logos, or watermark into artwork. Add English lettering separately.
 
 ## 8. Generation and acceptance checklist
 
-- [ ] Exactly 50 panels, sequential 01–50; original dialogue and SFX remain unchanged.
-- [ ] Akira's approved identity and revised canonical daily outfit remain consistent.
-- [ ] Red-Eyed Stranger matches the canonical dossier without revealing species, faction, name, rank, or motive.
-- [ ] Chapter 008 watcher connection remains unconfirmed; no identity merge with other mystery characters.
-- [ ] Stranger's silver-white hair, concentric crimson irises, neck marking, ear ornament, and asymmetrical black outfit remain consistent where visible.
-- [ ] Mirror and glass reflections are physically plausible; Panel 16 stays ambiguous.
-- [ ] Fast movement reads as one hard motion cut, not teleportation or a named ability.
-- [ ] Akira's escape is environmental improvisation, not a new ability or reliable combat tactic.
-- [ ] Fire alarm, sprinkler system, and pedestrian evacuation are plausible and non-chaotic.
-- [ ] Entity does not pursue Akira after the exit.
-- [ ] “Moon-blood” remains an unexplained phrase and a claim by the entity.
-- [ ] Akira remains Stage 0; pendant remains inactive; no residue link is established.
-- [ ] No lasting injury, gore, graphic violence, or extra anatomy.
-- [ ] Lineart and full-color pass preserve identical composition and character design.
-- [ ] Lettering, artwork QC, and publisher approval remain separate gates.
+- [x] Exactly 50 panels, sequential 01–50; panel order and ending are unchanged.
+- [x] P01–P20 show ordinary-looking eyes; P21 is the first unnatural red-eye appearance.
+- [x] P09 uses the exact Chapter 008 sentence: “You must stop following strangers.”
+- [x] Phone is concealed in Akira's pocket at P10 and P35; P45 is the first removal.
+- [x] P36–P42 keep the stranger motionless at the fully open exit doorway, with no glass barrier between the speaker and Akira.
+- [x] Stranger does not pursue, approach, or leave the threshold in P36–P42.
+- [x] Field 6 and image prompts describe only characters visible in the specific panel; cropped views do not inherit full-body descriptions.
+- [x] Field 9 and image prompts list only visible props and environmental elements; hidden objects and off-panel locations are omitted.
+- [x] Akira's approved identity and canonical outfit remain consistent where visible.
+- [x] Stranger design remains consistent with the internal dossier only after details become visible; story identity remains unknown.
+- [x] Arcade geometry, convex mirror, alarm, sprinkler, wet glass, exit, and street orientation remain continuous.
+- [x] Akira remains Stage 0, physically outmatched, and escapes through environmental improvisation only.
+- [x] Moonveil Pendant does not appear; “moon-blood” remains an unexplained claim.
+- [x] Entity's voice and final P50 cut do not show the stranger at the home or identify the lit window.
+- [ ] Generate lineart panel-by-panel using approved references attached only to panels where the subject is visible.
+- [ ] Approve lineart composition, identity, anatomy, pose, hands, props, and continuity.
+- [ ] Produce composition-matched color passes.
+- [ ] Complete English lettering, vertical scroll/layout, final visual QC, and publisher release gates separately.
 
 ## 9. Release gate
 
-- **Panel count:** 50.
-- **Script:** DRAFT — detailed visual execution pass added.
-- **Artwork:** Not started / not verified.
-- **Artwork QC:** Not started.
-- **Publisher approval:** Pending.
-
-
----
-
-
+- **Narrative panels:** 50 (sequential 01–50; unchanged).
+- **Script / audit:** CANON — creator-approved Chapter 009 audit revision, dated 2026-12-29. Main script, end state, QA, and 16-field locks are synchronized.
+- **Visual specifications:** 50/50 panels with 16 fields per panel; panel-specific visibility, BG level, exact lettering text, prompt, and continuity controls recorded.
+- **Artwork generation:** Not started / not verified.
+- **Lineart approval:** Pending.
+- **Full-color approval:** Pending.
+- **Lettering and layout:** Pending.
+- **Final visual QC:** Pending.
+- **Repository artwork archival:** Pending.
+- **Publisher publication/release approval:** Pending.
+- **Approval scope:** The creator's audit approval establishes the written script and its story constraints as CANON. It does not constitute artwork approval, completed chapter approval, asset archival, or permission to publish.
 
 ## 8A. MANDATORY 16-FIELD PANEL VISUAL LOCKS — 009 (50/50)
 
