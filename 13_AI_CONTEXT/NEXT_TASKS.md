@@ -1623,3 +1623,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Perform manual source-to-lock QA across all 110 panels, especially exact dialogue/SFX, camera, character acting, prop custody, injury continuity and background level.
 - [ ] Obtain publisher review of the DRAFT scripts/locks before artwork generation.
 - [ ] Next narrative batch after this QA: Chapter 035, preserving the provisional evaluation outcome and the three separate pending requests.
+
+## Chapter 009 audit — completed 2026-12-29
+- [x] Complete source review of Chapter 008/009/010, canon, Saga I outline, character dossier/outfit, visual standard and Phase 22 context.
+- [x] Complete staged correction scope P01–10, P11–20, P21–34, P35–50 without changing the 50-panel sequence or ending.
+- [x] Rebuild and verify 50 panel-specific 16-field locks (800 fields), with exact dialogue/SFX and visible-only details.
+- [x] Sync P09 continuity quote and QA; sync P10/P35/P45 phone state; sync P36–P42 open-doorway/non-pursuit staging.
+- [x] Sync end state, QA, visual execution notes and distinct artwork/lettering/QC/release gates.
+- [x] Record owner audit-to-canon authority and Chapters 001–009 creator-approved audit status.
+- [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, repository archival and publication release remain distinct future gates.
