@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 009  
-**Script status:** DRAFT — assistant-authored under delegated creative authority; pending publisher review  
+**Script status:** CANON — creator-approved audit revision (2026-12-29). This approval covers the narrative script and synchronized visual specifications only; artwork, lettering, archival, and publication release remain separate production gates.  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** quiet public pedestrian arcade / arcade exit / city street  
@@ -25,12 +25,12 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 - The entity is hostile and supernatural, but its name, species, faction, rank, and motive remain OPEN.
 - Do not confirm it is the same watcher, rooftop silhouette, Chapter 002 phone observer, or Chapter 004 visitor.
-- The repeated sentence is “Stop following strangers.” It is information the entity should not plausibly know from direct observation; do not explain the source.
+- The repeated sentence is “You must stop following strangers.” It reproduces Amaya’s exact warning from Chapter 008. The entity’s source of this information remains unknown; do not explain it.
 - The entity's red eyes and brief facial distortion are the only overt visual anomalies. No gore, body horror, transformation sequence, or full creature reveal.
 - Its movement is exceptionally fast but depicted as a hard motion cut, not teleportation. No portal, spatial fold, or named ability.
 - Akira is physically outmatched. He escapes only because an ordinary fire alarm and sprinkler activation distract the entity and disrupt its sightline amid ordinary reflections and pedestrian movement.
 - The alarm activation is an improvised emergency response, not a repeatable combat technique. Do not present it as a reliable weakness.
-- The entity does not pursue Akira after he escapes.
+- The entity does not pursue Akira after he escapes. In Panels 36–42 it remains standing at the fully open arcade exit doorway; it does not step toward Akira or leave the threshold. The open doorway, not a pane of glass, separates the speaker from Akira during the exchange, allowing the calm voice to carry naturally.
 - “You are not the one they came for” and “The moon-blood is still there” are the entity's claims, not objective exposition. Do not explain “moon-blood.”
 - Akira remains Stage 0. No NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, or controlled supernatural ability.
 - No pendant activation, Moonveil Pendant revelation, Lunar Authority demonstration, or confirmed link to the Chapter 005 residue.
@@ -43,7 +43,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 **Akira:** approved identity and revised canonical daily outfit. Keep his movement reactive and imperfect; he is frightened but observant.
 
-**Entity:** humanlike silhouette in neutral dark clothing. Avoid faction insignia, distinctive accessories, or a definitive species design. Red eyes are deep crimson, not laser beams.
+**Entity:** humanlike silhouette in neutral dark clothing during the approach. Through Panel 20 its eyes look ordinary whenever visible; do not introduce an abnormal iris color or signature eye detail early. The first unnatural red iris appearance is Panel 21. Later red eyes are deep crimson iris pigment, not emitted light. Keep name, species, faction, rank, and motive unresolved.
 
 **Location:** contemporary public pedestrian arcade with tiled walls, shop glass, ordinary convex security mirror, fire-alarm call point, and sprinkler fixtures. Keep public-safety equipment plausible.
 
@@ -86,7 +86,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual execution detail:**
   - **Camera and composition:** Long-lens establishing insert from Akira's direction; kiosk creates partial natural occlusion.
   - **Blocking and acting:** Stranger stands still beside closed kiosk, head angled toward walkway; only human silhouette and dark outfit readable.
-  - **Continuity and QC:** Do not expose silver-white hair, crimson eyes, neck mark, or ear ornament yet. Keep distance and face obscured.
+  - **Continuity and QC:** Keep the face naturally obscured by the kiosk shadow. Do not reveal distinctive hair, eye, neck, or accessory features at this distance.
 
 ### PANEL 04
 - **Camera:** Close-up.
@@ -146,24 +146,24 @@ Akira survives through a desperate environmental choice, not a new power or comb
 ### PANEL 09
 - **Camera:** Medium two-shot.
 - **Visual:** The stranger repeats Amaya's earlier warning with the same wording.
-- **Dialogue:** Stranger: “Stop following strangers.”
+- **Dialogue:** Stranger: “You must stop following strangers.”
 - **SFX:** —
 - **Image prompt:** Medium two-shot, stranger calmly repeats a sentence, Akira watches closely.
 - **Visual execution detail:**
   - **Camera and composition:** Medium two-shot, frontal angle; allow clear eyelines.
   - **Blocking and acting:** Stranger repeats the exact warning with a neutral expression. Akira studies him rather than answering immediately.
-  - **Continuity and QC:** Dialogue must be exact: “Stop following strangers.” Do not add quotation attribution or explanatory caption.
+  - **Continuity and QC:** Dialogue must exactly match Amaya’s warning in Chapter 008: “You must stop following strangers.” Do not add quotation attribution or explanatory caption.
 
 ### PANEL 10
 - **Camera:** Insert.
-- **Visual:** Akira's fingers tighten around his phone. He does not unlock it.
+- **Visual:** Akira's hand presses the phone through the fabric of his pocket. The phone remains concealed; he does not remove, unlock, or activate it.
 - **Dialogue:** —
 - **SFX:** Fabric shift
-- **Image prompt:** Close-up of Akira's hand holding a phone at his side, no readable screen.
+- **Image prompt:** Tight insert of Akira's hand pressing against the outside of his trouser pocket, phone concealed beneath the fabric, no screen or device visible.
 - **Visual execution detail:**
-  - **Camera and composition:** Macro insert on phone and Akira's hand at thigh level.
-  - **Blocking and acting:** His fingers tighten around phone, but thumb does not unlock or activate it.
-  - **Continuity and QC:** Five fingers, correct thumb placement, believable grip; phone display stays dark or edge-on.
+  - **Camera and composition:** Macro insert on the outside of Akira's trouser pocket and his hand pressing the phone through the fabric; do not show the device.
+  - **Blocking and acting:** His fingers press the phone through the pocket fabric; the device remains fully concealed and inactive.
+  - **Continuity and QC:** Five-finger anatomy and natural fabric compression; no phone edge, screen, glow, or interface.
 
 ### PANEL 11
 - **Camera:** Close-up.
@@ -431,91 +431,91 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 35
 - **Camera:** Wide.
-- **Visual:** Akira reaches the arcade exit with several other pedestrians. He looks back once.
+- **Visual:** Akira reaches the arcade exit with several other pedestrians. He looks back once and briefly presses the outside of his pocket to confirm his phone is still there; he does not remove it.
 - **Dialogue:** —
 - **SFX:** Alarm fades
-- **Image prompt:** Wide shot of Akira reaching a public exit among evacuating pedestrians, looking back.
+- **Image prompt:** Wide shot of Akira reaching the open public exit among evacuating pedestrians, looking back while one hand briefly checks the outside of his trouser pocket; no phone visible.
 - **Visual execution detail:**
   - **Camera and composition:** Wide shot from near exit looking inward; Akira among several people crossing threshold.
-  - **Blocking and acting:** Akira reaches the exit and looks back once while continuing outward.
-  - **Continuity and QC:** Keep the same exit and arcade orientation. Avoid crowd crush and avoid losing Akira's phone.
+  - **Blocking and acting:** Akira crosses the threshold, looks back once, and briefly touches the outside of the pocket containing his phone. He does not take it out.
+  - **Continuity and QC:** Keep the same exit and arcade orientation. Show the phone remaining concealed in the pocket; no device appears in either hand. Avoid crowd crush.
 
 ### PANEL 36
 - **Camera:** Long shot.
-- **Visual:** The stranger stands still in the wet arcade. It makes no attempt to pursue.
+- **Visual:** The stranger stands motionless in the fully open arcade exit doorway. It makes no attempt to pursue Akira or cross the threshold.
 - **Dialogue:** —
 - **SFX:** Sprinkler hiss
-- **Image prompt:** Long shot of red-eyed stranger motionless in the now-clearing arcade, no chase.
+- **Image prompt:** Long shot from the street toward the fully open arcade exit doorway; the stranger stands still in the doorway, wet arcade visible behind it, no chase and no movement toward the camera.
 - **Visual execution detail:**
-  - **Camera and composition:** Long shot from outside through entrance glass; entity stationary in the wet interior.
-  - **Blocking and acting:** Entity stands still and does not pursue; body relaxed, gaze directed toward Akira.
-  - **Continuity and QC:** This non-pursuit is a deliberate beat, but motive remains unknown. Do not add other figures.
+  - **Camera and composition:** Long shot from the street facing the open exit; the doorway is fully open with no glass barrier between the stranger and the outside.
+  - **Blocking and acting:** The stranger remains planted at the doorway threshold, body still and gaze toward Akira. It does not step forward, leave the doorway, or pursue.
+  - **Continuity and QC:** Preserve the deliberate non-pursuit. Do not add a second figure, a closing door, or an intervening glass pane.
 
 ### PANEL 37
 - **Camera:** Close-up.
-- **Visual:** Akira catches his breath outside and checks that his phone is still in his hand.
+- **Visual:** Outside the arcade, Akira catches his breath and looks back toward the open exit. His phone remains inside his pocket.
 - **Dialogue:** Akira (thought): “That was not human.”
 - **SFX:** Traffic
-- **Image prompt:** Close-up of Akira outside under street lighting, shaken, phone still in hand.
+- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze directed toward the open arcade exit; no phone or device visible.
 - **Visual execution detail:**
-  - **Camera and composition:** Close-up of Akira outside under street lighting, phone visible in hand.
-  - **Blocking and acting:** He catches breath, checks phone, and processes what happened; no lasting injury shown.
-  - **Continuity and QC:** Clothing damp only where sprinkler spray reached; no bruises or wounds.
+  - **Camera and composition:** Close-up of Akira outside under street lighting; keep both hands out of frame or relaxed, with no phone visible.
+  - **Blocking and acting:** He catches his breath and processes what happened while looking toward the doorway; he does not touch or remove his phone in this panel.
+  - **Continuity and QC:** Clothing is damp only where sprinkler spray reached; phone remains pocketed; no bruises, wounds, or graphic injury.
 
 ### PANEL 38
 - **Camera:** Medium.
-- **Visual:** He looks through the glass. The stranger is still visible, watching him.
+- **Visual:** Akira looks toward the fully open exit. The stranger remains stationary in the open doorway, watching him from the threshold; no glass separates them.
 - **Dialogue:** —
 - **SFX:** —
-- **Image prompt:** Medium shot through storefront glass, stranger visible in the background, Akira foreground outside.
+- **Image prompt:** Medium shot from the street toward the fully open arcade exit: Akira stands outside in the foreground and the stranger remains motionless in the open doorway behind him, with no glass barrier between them.
 - **Visual execution detail:**
-  - **Camera and composition:** Medium shot through glass with Akira foreground outside and entity deeper inside.
-  - **Blocking and acting:** Akira looks through the glass; stranger remains visible in the same position, watching him.
-  - **Continuity and QC:** Reflections should overlay naturally without hiding the entity entirely. Preserve spatial continuity.
+  - **Camera and composition:** Medium shot from outside, using the open doorway as the frame; Akira is outside in the foreground and the stranger is at the threshold inside.
+  - **Blocking and acting:** Akira looks directly toward the open doorway; the stranger stays at the same threshold position and watches without moving toward him.
+  - **Continuity and QC:** Do not place a glass pane, closed door, or other barrier between them. Keep the doorway fully open and spatial continuity clear.
 
 ### PANEL 39
 - **Camera:** Close-up.
-- **Visual:** The stranger's expression is unreadable. Its red eyes remain steady.
+- **Visual:** The stranger's expression remains unreadable. Its red eyes stay steady as it remains at the open exit threshold.
 - **Dialogue:** —
 - **SFX:** Low hum
-- **Image prompt:** Close-up of the stranger's red eyes in the dim arcade, restrained and non-graphic.
+- **Image prompt:** Tight close-up of the stranger's upper face and deep crimson eyes, restrained and non-graphic, with no emitted glow; no neck marking, ear ornament, or full-body reveal.
 - **Visual execution detail:**
-  - **Camera and composition:** Tight close-up on stranger's eyes and upper face; red iris rings steady.
-  - **Blocking and acting:** Expression unreadable; eyes remain crimson without glow or beam.
+  - **Camera and composition:** Tight close-up on one or both visible eyes and upper face only; the red concentric iris rings remain steady.
+  - **Blocking and acting:** Expression unreadable; eyes remain deep crimson without glow or beam. No additional identifying details are visible in this crop.
   - **Continuity and QC:** Do not reveal neck mark or ear ornament in this crop; avoid a full creature reveal.
 
 ### PANEL 40
 - **Camera:** Medium.
-- **Visual:** The stranger speaks through the glass; the words are not shouted.
+- **Visual:** The stranger speaks calmly from the fully open exit doorway. Its voice carries across the open threshold; it does not shout.
 - **Dialogue:** Stranger: “You are not the one they came for.”
 - **SFX:** —
-- **Image prompt:** Medium shot of stranger speaking calmly from inside the arcade, glass between them.
+- **Image prompt:** Medium shot of the stranger speaking calmly from the fully open arcade exit doorway, wet interior behind it and open air beyond, no glass between speaker and listener.
 - **Visual execution detail:**
-  - **Camera and composition:** Medium shot through glass, stranger framed by shop interior; Akira outside at edge of composition.
-  - **Blocking and acting:** Stranger speaks calmly through the glass, no shouting or threatening gesture.
-  - **Continuity and QC:** Dialogue exact. Keep the glass as physical separation and maintain eye-line.
+  - **Camera and composition:** Medium shot from the street facing the open exit doorway; stranger framed by the doorway, Akira may be omitted if outside the crop.
+  - **Blocking and acting:** Stranger speaks in a calm, ordinary voice from the open doorway; no shouting, threatening gesture, or movement toward Akira.
+  - **Continuity and QC:** Dialogue exact. The open doorway is the only spatial separation; there is no glass barrier. Maintain a clear voice line to the street.
 
 ### PANEL 41
 - **Camera:** Reaction close-up.
-- **Visual:** Akira's expression tightens. He realizes the encounter was a test, not an attempted abduction.
+- **Visual:** Akira's expression tightens as he hears the stranger's words from the open doorway. He treats the encounter as a possible test, not a confirmed explanation.
 - **Dialogue:** Akira: “Then who?”
 - **SFX:** —
-- **Image prompt:** Close-up of Akira's wary face, restrained fear and anger.
+- **Image prompt:** Reaction close-up of Akira outside the arcade, wary fear and anger held in his expression, listening toward the open exit doorway; the stranger remains off-panel.
 - **Visual execution detail:**
   - **Camera and composition:** Reaction close-up on Akira, slightly off-center with storefront reflection.
-  - **Blocking and acting:** His expression tightens as he asks who they came for; fear and anger coexist.
+  - **Blocking and acting:** His expression tightens as he asks who they came for; fear and anger coexist. The stranger remains off-panel at the open doorway, and its voice is audible across the open air.
   - **Continuity and QC:** Do not turn this into a certainty that the encounter was only a test; keep it as Akira's inference.
 
 ### PANEL 42
 - **Camera:** Wide.
-- **Visual:** The stranger looks away from Akira, toward the distant residential blocks.
+- **Visual:** The stranger remains standing in the fully open exit doorway and turns only its head and gaze toward the distant residential blocks. It does not move toward Akira.
 - **Dialogue:** —
 - **SFX:** Traffic swell
-- **Image prompt:** Wide shot of stranger turning toward distant apartment buildings beyond the arcade.
+- **Image prompt:** Wide shot from the street showing the fully open arcade exit doorway; the stranger remains planted in the threshold and turns its head toward generic distant residential blocks beyond the street, no pointing or pursuit.
 - **Visual execution detail:**
-  - **Camera and composition:** Wide composition from behind stranger or profile; residential blocks visible beyond arcade exit.
-  - **Blocking and acting:** Stranger turns gaze toward distant residential district, not directly pointing or gesturing.
-  - **Continuity and QC:** No supernatural beam or tracking effect. Buildings remain generic and unidentifiable.
+  - **Camera and composition:** Wide composition from the street with the fully open exit doorway visible; the stranger is in profile at the threshold, generic residential blocks distant beyond.
+  - **Blocking and acting:** The stranger's feet and body remain planted at the open threshold; only its head and gaze turn toward the distant residential district. No pointing, approach, or pursuit.
+  - **Continuity and QC:** No supernatural beam, tracking effect, or visible route. Buildings remain generic and unidentifiable; the stranger does not leave the doorway.
 
 ### PANEL 43
 - **Camera:** Close-up.
@@ -541,14 +541,14 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 45
 - **Camera:** Medium.
-- **Visual:** Akira starts to move, then stops. He does not pursue the entity.
+- **Visual:** Akira starts to move, then stops. He does not pursue the entity. He reaches into his pocket and removes his phone for the first time since the encounter.
 - **Dialogue:** Akira (thought): “Amaya.”
 - **SFX:** —
-- **Image prompt:** Medium shot of Akira frozen for a beat, looking toward home, decisive concern.
+- **Image prompt:** Medium shot of Akira at the street edge, stopping himself from pursuing the stranger and withdrawing his phone from his trouser pocket for the first time; concerned expression, no power-up.
 - **Visual execution detail:**
   - **Camera and composition:** Medium shot of Akira at street edge; arcade glow behind him.
-  - **Blocking and acting:** He begins to move, stops briefly, and thinks of Amaya; he chooses not to pursue the entity.
-  - **Continuity and QC:** No sudden power-up, clenched heroic pose, or direct confrontation.
+  - **Blocking and acting:** He begins to move, stops, and thinks of Amaya. Only now does he reach into his pocket and take out his phone; he does not pursue the entity.
+  - **Continuity and QC:** This is the first phone removal in the chapter. Do not show a call interface yet. No sudden power-up, clenched heroic pose, or direct confrontation.
 
 ### PANEL 46
 - **Camera:** Wide.
@@ -558,8 +558,8 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Image prompt:** Wide vertical shot of Akira walking briskly along a lit public street, wet pavement reflections.
 - **Visual execution detail:**
   - **Camera and composition:** Wide vertical street shot with lit pedestrian route and bus stop farther ahead.
-  - **Blocking and acting:** Akira walks quickly toward bus stop, staying in lit public space; alarm remains distant behind him.
-  - **Continuity and QC:** Wet pavement reflects street lamps naturally; no rain, no additional threat.
+  - **Blocking and acting:** Akira walks quickly toward the bus stop, staying in lit public space, with the phone he removed in Panel 45 carried in one hand; the alarm remains distant behind him.
+  - **Continuity and QC:** Maintain phone-in-hand continuity from P45; wet pavement reflects street lamps naturally; no rain or additional threat.
 
 ### PANEL 47
 - **Camera:** Close-up.
@@ -639,12 +639,13 @@ This production layer preserves every existing panel beat, dialogue line, and SF
 - The dossier fixes the production design, not story species, faction, personal name, rank, or motive. Do not add horns, wings, halo, armor, weapon, large tattoo, faction insignia, or generic monster anatomy.
 - The Chapter 008 final eye crop does not by itself establish that the Chapter 008 watcher and this Chapter 009 entity are the same individual. Do not confirm or deny the connection.
 - Do not equate the stranger with the Chapter 004 visitor, Chapter 015 Envoy, Chapter 002 phone observer, or other silhouettes without a later authoritative reveal.
-- Keep the stranger's first appearance partially obscured. Reveal silver-white hair and full human-presenting design gradually as the Chapter 009 scene progresses; the eyes become clearly crimson in Panel 21.
+- Keep the stranger's first appearance partially obscured. Through Panel 20, any visible eyes appear ordinary and no signature eye color is exposed. Panel 21 is the first unnatural red-eye reveal. Reveal only the silver-white hair and other dossier traits when they are actually visible in the specific panel.
 - The stranger's repeated sentence, “Stop following strangers,” and references to “the moon-blood” are claims/information whose source is unknown. Do not explain how it knows Amaya's words or infer an organization.
 - Arcade geography stays fixed: closed kiosk near initial approach; tiled wall used at restraint; shop glass and one convex security mirror; fire-alarm call point within Akira's reach; overhead sprinklers; single clear exit to street. Preserve screen direction and walking route.
 - Mirror and glass reflections must obey physical curvature, angles, and light. The apparent misalignment in Panel 16 remains ambiguous, not a confirmed supernatural effect.
 - The movement in Panel 24 is a hard motion cut over a short distance, not teleportation. No portal, spatial fold, afterimage duplicate, or named ability.
-- Akira's escape is an improvised environmental reaction. The alarm is not a repeatable tactic or established weakness. The entity does not pursue after Akira reaches the exit.
+- Akira's escape is an improvised environmental reaction. The alarm is not a repeatable tactic or established weakness. The entity does not pursue after Akira reaches the exit; it remains at the fully open exit doorway through Panels 36–42, speaking across open air without a glass barrier.
+- Phone continuity is fixed: P02 pockets the phone; P10 presses it through the pocket fabric; P35 confirms it remains in the pocket without removal; P36–P44 it stays pocketed; P45 is the first removal; P46–P49 maintain phone-in-hand/call continuity.
 - Sprinkler activation is plausible and limited; show orderly evacuation, not mass panic, stampede, or injuries. Water and reflections only disrupt the sightline; do not establish a specific weakness.
 - Akira remains Stage 0: no NULL SIGHT, NULL TRACE, NULL GENESIS, Eidolon path, Origin transformation, aura, or controlled supernatural ability. No pendant activation or confirmed residue connection.
 - No new lasting injury. Damp clothing and momentary impact/stress only; do not add bruises, blood, or medical consequences.
