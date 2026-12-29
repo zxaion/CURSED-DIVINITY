@@ -2439,3 +2439,32 @@ This production layer is subordinate to the main script and does not create stor
 - “You are not the one they came for” and “the moon-blood is still there” remain claims by the entity, not verified exposition. Do not identify it as the Chapter 008 watcher, rooftop silhouette or Chapter 004 visitor.
 - Japanese manga linework and expressive acting govern; panel flow is vertical Webtoon only. Suspense should use cut timing, close reaction inserts and negative-space pauses, not repeated identical close-ups.
 - **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
+
+## PHASE 23 — CREATOR-DIRECTED AUDIT (2026-12-29)
+
+**Verdict:** COMPLETE — owner-directed revisions integrated into the current written script and all 50 inline visual locks.  
+**Canon status:** CANON — creator-approved audit for written story/script scope, per explicit creator instruction.  
+**Panel structure:** 50 narrative panels, same order and ending; no panels added, removed or reordered.
+
+### Staged revision record
+- **P01–P10:** ordinary-looking eyes retained; early stranger identity details withheld; P09 now exactly repeats Chapter 008's line, “You must stop following strangers.”; P10 shows Akira pressing the phone through the pocket fabric without revealing or removing it.
+- **P11–P20:** ordinary-looking eyes continue; no abnormal eye color or signature eye detail is introduced before P21.
+- **P21–P34:** P21 remains the first unnatural red-eye reveal; the later facial distortion and short-distance movement remain limited and do not create a named ability or teleportation.
+- **P35–P50:** P35 confirms the phone remains pocketed; P36–P42 keep the stranger motionless at the fully open exit doorway with no glass barrier, approach or pursuit; P45 is the first phone removal; P46–P49 preserve phone-in-hand/call continuity; P50's city/window ending and off-panel voice remain unchanged.
+
+### Synchronized production material
+- 50/50 inline panel visual locks, each with 16 fields (800 fields total).
+- Field 1, Field 6, Field 9, Field 12, Field 13 and Field 15 are panel-specific and aligned to visible composition, exact source text, and prop/scene continuity.
+- P01–P20 main image prompts and Field 13 prompts contain no premature “crimson” eye reference.
+- End state, continuity locks, integrated visual-execution notes, generation checklist, QA and release gate have been synchronized.
+- Field 12 dialogue/SFX was checked against the main panel source for all 50 panels.
+
+### Preserved canon and non-changes
+- No dialogue changed except P09.
+- Stranger's name, species, faction, rank, motive and connection to the Chapter 008 watcher remain OPEN.
+- Akira remains Stage 0 and escapes only through ordinary environmental improvisation; no power or combat skill is used.
+- Stranger does not pursue Akira and is not shown at the Kurogane residence.
+- Moonveil Pendant remains absent. “Moon-blood” remains unexplained and unverified.
+
+### Production gates
+This creator-approved audit status applies to the written script and synchronized specifications only. Artwork generation, lineart approval, matched full-color approval, English lettering/layout, final visual QC, repository artwork archival, chapter completion and publication/release approval remain separate gates and are not certified by this audit.
