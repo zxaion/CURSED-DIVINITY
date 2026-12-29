@@ -1,6 +1,6 @@
 # CHAPTER STATUS INDEX — MAIN SERIES
 
-**Last checked:** 2026-12-29 — production evidence reconciliation refreshed  
+**Last checked:** 2026-12-30 — Chapter 010 creator-directed audit status synchronized  
 **Scope:** Main-series numbered chapters 001–700.  
 **Important:** This is a repository-presence and evidence index, not an approval register.
 
