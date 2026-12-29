@@ -812,7 +812,7 @@ Each panel has exactly 16 fields. All descriptions are crop-specific; only visib
 
 ### PANEL 02 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 010-02. Akira waits by the living-room window for the front door to open. His phone rests in one hand; the apartment is still quiet. Purpose: preserve this visible beat without adding a new action or explanation.
+1. **Panel ID and story beat:** 010-02. Akira waits by the living-room window for Amaya to return. His phone rests in one hand; the apartment is still quiet. Purpose: establish Akira waiting for Amaya's return without adding another visible character.
 2. **Scroll function and format:** Standard 4:5 vertical panel; BG-2. Use vertical Webtoon scroll spacing only; vary panel height to support the beat. Illustration style: original digital hand-painted anime.
 3. **Location and time:** Kurogane apartment living room beside the window, night; entry visible in depth. Keep only the location elements inside this crop.
 4. **POV and camera:** Medium interior shot; Akira framed beside the living-room window, with the apartment entry in the depth of frame. Maintain the established scene axis and screen direction; use natural perspective appropriate to the shot.
