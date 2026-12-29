@@ -1946,27 +1946,27 @@ This production layer is subordinate to the main script and does not create stor
 
 4. **POV and camera:** Close-up.. Preserve the source's shot size, angle, screen direction and lens feel; do not introduce an unmotivated axis reversal.
 
-5. **Composition and blocking:** Akira catches his breath and looks back toward the open exit; hands do not handle an object. **Background BG-1:** Akira's reaction outside is the focus; phone remains concealed. **Environment continuity anchor:** soft streetlight and optionally blurred open doorway behind. **Simplification:** Close on Akira's face/upper torso; phone absent from frame. **Character/background separation:** the visible face, hand, silhouette and story-critical prop remain more legible than the background; reduce background line weight and contrast as needed.
+5. **Composition and blocking:** Akira catches his breath and looks back toward the open exit; hands do not handle an object. **Background BG-1:** Akira's reaction outside is the focus; no device is included in the crop. **Environment continuity anchor:** soft streetlight and optionally blurred open doorway behind. **Simplification:** Close on Akira's face/upper torso; phone absent from frame. **Character/background separation:** the visible face, hand, silhouette and story-critical prop remain more legible than the background; reduce background line weight and contrast as needed.
 
-6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar; no phone. Do not describe or attach visual identity references for off-panel characters. Do not carry full-body wardrobe, eye details, accessories or dossier traits into a crop that cannot show them.
+6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar. Do not describe or attach visual identity references for off-panel characters. Do not carry full-body wardrobe, eye details, accessories or dossier traits into a crop that cannot show them.
 
 7. **Pose and action:** Akira catches his breath and looks back toward the open exit; hands do not handle an object.  Capture one instant only. Preserve natural weight, joint angles, contact points and hand use; add no unshown gesture or action.
 
 8. **Expression and performance:** Shaken and processing; breath caught, brows slightly raised, lips minimally parted. Use only facial mechanics visible in the crop. When a face is not visible, do not invent facial acting.
 
-9. **Environment and props:** No visible prop; phone is outside the frame and remains pocketed. Preserve material, position and state only for the items visible in this frame. Do not render concealed or off-panel objects as visible.
+9. **Environment and props:** NONE visible. Add no prop or object to this close-up.
 
 10. **Lighting and palette:** Ordinary street lighting on Akira; arcade light remains soft in the background. Maintain exposure and color temperature continuity with adjacent panels in the same scene. No unmotivated rim light, glow, or color cast.
 
-11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
+11. **Motion and effects:** No added visual effects; ordinary street ambience only.
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “That was not human.” Exact SFX/ambience: Traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
-13. **Image-generation prompt:** Close-up of Akira Kurogane outside under street lighting, shaken and catching his breath while looking toward the open arcade exit. Keep the phone out of frame and inside his pocket. Japanese manga close-up; vertical Webtoon crop; no text. Camera: Close-up.. Akira catches his breath and looks back toward the open exit; hands do not handle an object. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar; no phone. Location: Sidewalk immediately outside the arcade at nightfall. Visible props: No visible prop; phone is outside the frame and remains pocketed. Background BG-1: Akira's reaction outside is the focus; phone remains concealed.. Close on Akira's face/upper torso; phone absent from frame. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
+13. **Image-generation prompt:** Close-up of Akira Kurogane outside under street lighting, shaken and catching his breath while looking toward the open arcade exit. Keep both hands out of frame. Japanese manga close-up; vertical Webtoon crop; no text. Camera: Close-up.. Akira catches his breath and looks back toward the open exit; hands do not handle an object. Visible: Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar; no phone. Location: Sidewalk immediately outside the arcade at nightfall. Visible props: No visible prop; phone is outside the frame and remains pocketed. Background BG-1: Akira's reaction outside is the focus; phone remains concealed.. Close on Akira's face/upper torso; phone absent from frame. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
 14. **Negative prompt and prohibitions:** No identity/outfit drift; no invented character, object, weapon, insignia, location or supernatural capability. No readable text/UI, lettering, balloons, logos or watermarks. No malformed hands or extra fingers.  No portal, teleportation, magical counter, aura or power activation for Akira. No gore or graphic injury. Do not explain “moon-blood,” identify the stranger, or confirm any watcher connection. No Moonveil Pendant.
 
-15. **Continuity handoff:** The doorway remains fully open and the stranger remains planted at the threshold; no glass barrier or forward movement is introduced.
+15. **Continuity handoff:** The doorway remains fully open and the stranger remains planted at the threshold; no glass barrier or forward movement is introduced. Akira's phone remains pocketed and is not removed before P45.
 
 16. **QC acceptance criteria:** (1) Camera and visible composition match the source; (2) only on-panel characters, locations and props are described; (3) anatomy, hand contact and gaze are physically correct; (4) background level is justified; (5) exact dialogue/SFX is preserved and absent from artwork; (6) continuity and mystery limits pass.
 
@@ -2026,7 +2026,7 @@ This production layer is subordinate to the main script and does not create stor
 
 10. **Lighting and palette:** Soft close-up light with no emitted eye glow. Maintain exposure and color temperature continuity with adjacent panels in the same scene. No unmotivated rim light, glow, or color cast.
 
-11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
+11. **Motion and effects:** No added visual effects; the eyes remain still with no glow or beam.
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: — Exact SFX/ambience: Low hum. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
@@ -2094,7 +2094,7 @@ This production layer is subordinate to the main script and does not create stor
 
 10. **Lighting and palette:** Street light with subtle arcade illumination in the eye direction. Maintain exposure and color temperature continuity with adjacent panels in the same scene. No unmotivated rim light, glow, or color cast.
 
-11. **Motion and effects:** No approach or pursuit. The stranger remains planted at the fully open doorway threshold.
+11. **Motion and effects:** No added visual effects; Akira remains in place for the reaction close-up.
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Then who?” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
