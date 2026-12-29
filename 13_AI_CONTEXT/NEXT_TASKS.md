@@ -1,6 +1,6 @@
 # NEXT TASKS
 
-Last updated: 2026-12-29
+Last updated: 2026-12-30
 
 ## Operating mode — publisher / delegated creative production
 The owner delegated story creation and all remaining development phases to the assistant. Do not block routine creative decisions on owner approval. Execute the documented creative mandate, promote coherent authored decisions to CANON under delegated authority, and synchronize every affected source and handoff document. The owner retains publisher-level decisions and the right to revise canon.
