@@ -78,3 +78,6 @@ For each chapter, verify in this order:
 - **Scope boundary:** This is an owner-designated script/story canon and audit status. It does not imply that artwork, lineart, color, lettering/layout, final visual QC, archival, chapter completion or publication/release has been approved for every chapter.
 - **Chapter 009 verification:** 50 narrative panels; 50 inline visual locks; 16 fields each (800); dialogue/SFX matched in Field 12; P01–P20 no abnormal eye appearance; P21 first red-eye reveal; P09 exactly matches Chapter 008 P46; phone continuity P10/P35/P45 corrected; P36–P42 open exit doorway/no pursuit.
 - **Scope note:** Chapters 001–008 received script-status metadata synchronization for this owner designation only in the 2026-12-29 pass; their narrative content was not rewritten in that pass.
+
+### Supersession clarification — 2026-12-29
+Any earlier DRAFT / pending publisher review labels recorded in historical audit notes for Chapters 001–009 describe their status at the time of those entries. They are superseded for written story/script canon by the creator's explicit 2026-12-29 designation of Chapters 001–009 as CANON / creator-approved audit. This does not retroactively mark artwork, lettering, asset archival, chapter-completion or publication/release gates as approved; those retain their individually recorded evidence states.
