@@ -4,7 +4,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 010  
-**Script status:** DRAFT — assistant-authored under delegated creative authority; pending publisher review  
+**Script status:** CANON — creator-approved audit revision (2026-12-30). This approval covers the written narrative and synchronized visual specifications only; artwork and publication gates remain separate.  
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Kurogane apartment / apartment entrance / street outside  
@@ -1757,3 +1757,31 @@ Each panel has exactly 16 fields. All descriptions are crop-specific; only visib
 - Amaya's silver pulse is brief, involuntary, defensive and costly; it only makes the entity recoil. No stable Stage I technique, healing, domain, threshold manipulation or lasting Lunar Scar is established. Crescent afterimage fades.
 - Japanese manga acting may heighten the siblings' reactions where the beat allows, but the danger sequence remains tense rather than comedic. Webtoon applies to vertical panel flow only.
 - **Production status:** Artwork, lettering, visual QC and publisher approval remain separate gates.
+
+
+## PHASE 23 — CREATOR-DIRECTED AUDIT (2026-12-30)
+
+**Status:** COMPLETE — owner-directed audit integrated into the written script and panel production specifications.
+**Scope:** P01–P50; source panel details, 16-field locks, image prompts, end state, continuity, QA and release-gate metadata.
+
+### Four-stage implementation
+- **P01–P12:** corrected the homecoming sequence, waiting beat, grocery arrival, P05 report, and visible-only prompt scope.
+- **P13–P27:** kept the stranger's eyes ordinary or visually unreadable; removed off-crop character references from prompts and refined the approach/defense blocking.
+- **P28–P43:** P28 is the first visible red-eye reveal in this chapter; Akira remains physically outmatched; the sign stand is only an improvised barrier; the silver pulse is restricted to one accidental brief expression.
+- **P44–P50:** restored the apartment interior, corrected P47 kitchen/door geography, preserved the original final emotional beat at P50, and kept the crescent as a fading afterimage.
+
+### Verified synchronization
+- 50/50 sequential narrative panels retained.
+- 50/50 inline visual locks retained, exactly 16 fields each (800 total).
+- Field 1 follows the current panel visual; Field 12 follows exact dialogue and SFX; Fields 3, 5, 6, 7, 8, 9, 11, 13 and 15 are synchronized to the current crop and visible content.
+- P05 is the only dialogue line changed; all other dialogue remains unchanged.
+- P02 establishes Akira waiting for Amaya; P04 shows Amaya entering with groceries and setting them down.
+- P28 is the first red-eye reveal in Chapter 010. Earlier panel prompts do not render the red-eye state.
+- The silver pulse occurs once at P33, briefly and accidentally, with no physical injury. P38 contains no second pulse; P47's crescent is residual afterimage only.
+- P47 shows Amaya in the dim kitchen with her back to Akira; Akira remains beside the apartment door.
+- All source image prompts and Field 13 prompts use original digital hand-painted anime illustration and vertical Webtoon panel composition. No artist, studio or existing title is named.
+- Character, location and prop descriptions are limited to what is visible in each panel crop. The stranger's identity, species, faction, motive and the meaning of “lunar bloodline” remain unresolved.
+- Akira remains Stage 0 and physically defeated; Moonveil Pendant remains inactive and absent; no gore is added.
+
+### Canon and production boundary
+The owner's direct audit brief is binding. Chapter 010 is CANON for written story and synchronized visual specifications as of 2026-12-30. Artwork generation, lineart approval, matched full-color approval, lettering/layout, final visual QC, repository archival, chapter completion and publication/release approval remain separate pending gates.
