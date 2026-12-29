@@ -57,7 +57,7 @@ Chapter 008 P46 uses Amaya's exact warning: **“You must stop following strange
 - **Dialogue/SFX:** Field 12 was aligned with the main source panel for all 50 panels.
 - **Early-eye prompt scan:** no “crimson” reference in P01–P20 main image prompts or Field 13 prompts.
 - **P09:** exact Chapter 008 quote matched in the main script and Field 12; continuity and QA also carry the exact text.
-- **P37/P39:** close-crop visuals no longer carry an unshown phone/threshold as visible image content.
+- **P37/P41:** close-up source visuals and Fields 5–13 now contain only Akira and the visible crop; phone, doorway, stranger and other off-crop items are not rendered. P37 no longer shows or mentions a pocket/device in its image prompt; P41 keeps the speaker/doorway off-panel.
 - **Release-gate boundary:** artwork generation, lineart, color, lettering/layout, visual QC, archival, completed chapter approval and publication release remain separate.
 
 ## 6. Creator-directed audit authority
@@ -79,3 +79,12 @@ Per the owner's explicit instruction after this audit, **Chapters 001–009 are 
 **Source-before-audit SHA:** `788feba0069579393adecb7e8e562dc1e5a8ddce`  
 **Post-audit Chapter 009 source:** `09_EPISODES/chapter_009_the_red_eyed_stranger.md`  
 **Note:** this report records the completed written audit and does not certify unseen artwork.
+
+
+## Final post-edit verification — 2026-12-29
+- Re-fetched the current Chapter 009 source after the final crop refinements.
+- Confirmed 50/50 sequential narrative panels, 50/50 panel locks and 800/800 numbered fields.
+- Confirmed no empty fields; Field 1 matches every source Visual beat and Field 12 matches every main-panel dialogue/SFX.
+- Confirmed exactly one dialogue change against the pre-audit baseline (P09); no SFX changes; P50 main panel remains byte-for-byte unchanged.
+- Confirmed no premature red-eye terms in P01–P20 image prompts or Field 13 prompts.
+- Confirmed P37 and P41 image descriptions are crop-specific; P36–P42 keep the stranger at the open exit doorway without pursuit or glass separation.
