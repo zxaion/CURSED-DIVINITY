@@ -1998,3 +1998,14 @@ Last updated: 2026-12-29
 - [x] Preserved Akira's Stage 0/unclassified status, persistent injury limits, bag/pendant custody, Chapter 033 observer-only boundary, and Chapter 034's three distinct assessment stages.
 - [ ] Manually audit all 110 locks against source for exact dialogue/SFX, panel-specific composition, hand/prop continuity and BG-level appropriateness.
 - [ ] Review both DRAFT chapter scripts and locks for publisher approval; artwork, lettering, QC and archival remain separate pending gates.
+
+## Chapter 009 — creator-directed audit closeout (2026-12-29)
+- [x] Read complete active Chapter 008, Chapter 009, Chapter 010, CANON_RULES, Saga I outline, Red-Eyed Stranger dossier, Akira outfit authority, visual execution standard, PHASE 22, and relevant approval/continuity records.
+- [x] Preserve exactly 50 narrative panels, panel order, ending, and all dialogue except P09.
+- [x] Corrected P01–P20 eye staging and P21 first red-eye reveal.
+- [x] Matched P09 exactly to Chapter 008: “You must stop following strangers.”
+- [x] Corrected phone placement at P10/P35/P45 and carried state through P49.
+- [x] Corrected P36–P42 to keep the stranger at the fully open exit doorway, speaking across open air without glass and without pursuit.
+- [x] Synchronized 50/50 inline 16-field visual locks (800 fields), panel prompts, visible-only identity/location/prop descriptions, end state, QA and release gate.
+- [x] Owner explicitly designated Chapters 001–009 as creator-approved audit canon. Chapter files 001–008 received status metadata synchronization only; their narrative content was not rewritten in this pass.
+- [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival and publication/release approval remain separate production tasks.
