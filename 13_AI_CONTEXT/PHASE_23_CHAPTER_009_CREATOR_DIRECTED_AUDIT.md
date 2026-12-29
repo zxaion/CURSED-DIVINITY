@@ -89,3 +89,4 @@ Per the owner's explicit instruction after this audit, **Chapters 001–009 are 
 - Added the governing Japanese manga drawing/acting and vertical Webtoon panel-layout instruction to all 50 source image prompts, without changing panel actions or content.
 - Confirmed no premature red-eye terms in P01–P20 image prompts or Field 13 prompts.
 - Confirmed P37 and P41 image descriptions are crop-specific; P36–P42 keep the stranger at the open exit doorway without pursuit or glass separation.
+- Removed the stranger's hidden internal asset filename from all 24 references embedded in Fields 6/13; locks now reference the approved internal visual asset generically without exposing any story-hidden name.
