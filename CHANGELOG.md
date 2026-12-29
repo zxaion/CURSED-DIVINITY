@@ -1888,3 +1888,14 @@
 - Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival and publication/release approval remain separate and pending where not independently recorded.
 - Final prompt pass: added Japanese manga drawing/acting and vertical Webtoon-only panel-layout direction to all 50 Chapter 009 source image prompts; panel actions, sequence and ending were not changed by this style normalization.
 - Final verification after prompt normalization: 50/50 sequential panels, 50/50 visual locks, 800/800 fields, no empty fields, Field 1/12 source alignment, one dialogue change (P09), no SFX changes, no premature red-eye terms in P01–P20 prompts, and P50 story beat/dialogue/SFX preserved.
+
+
+## 2026-12-30 — Chapter 010 creator-directed audit and canon status
+- Revised Chapter 010 under the owner's four-stage audit brief without changing the 50-panel sequence or original P50 ending.
+- P02 shows Akira waiting for Amaya's return; P04 shows Amaya entering with grocery bags and setting them on the kitchen counter.
+- P05 is the only dialogue change: “It had red eyes. It said I'm not the one they came for. It mentioned moon-blood.”
+- P28 is the first visible red-eye reveal in Chapter 010; P01–P27 prompts do not render the red-eye state.
+- Corrected P47: Amaya stands in the dim kitchen with her back to Akira; Akira remains by the apartment door.
+- Limited Amaya's silver expression to one accidental, very brief, non-injurious pulse at P33; removed any second pulse from P38 and treated P47's crescent as a fading afterimage.
+- Synchronized all 50 panel locks with 16 fields each (800 total), exact dialogue/SFX, panel-specific visible character/location/prop descriptions, original digital hand-painted anime prompts, end state, QA and release gate.
+- Recorded Chapters 001–010 as creator-approved audit canon for written story and synchronized visual specifications. Chapter 011 remains DRAFT; artwork and publication gates remain separate.
