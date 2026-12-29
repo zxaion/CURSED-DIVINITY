@@ -453,7 +453,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 37
 - **Camera:** Close-up.
-- **Visual:** Outside the arcade, Akira catches his breath and looks back toward the open exit. His phone remains inside his pocket.
+- **Visual:** Outside the arcade, Akira catches his breath and looks back toward the open exit.
 - **Dialogue:** Akira (thought): “That was not human.”
 - **SFX:** Traffic
 - **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze directed toward the open arcade exit; no phone or device visible.
@@ -475,7 +475,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 39
 - **Camera:** Close-up.
-- **Visual:** The stranger's expression remains unreadable. Its red eyes stay steady as it remains at the open exit threshold.
+- **Visual:** The stranger's expression remains unreadable. Its red eyes stay steady.
 - **Dialogue:** —
 - **SFX:** Low hum
 - **Image prompt:** Tight close-up of the stranger's upper face and deep crimson eyes, restrained and non-graphic, with no emitted glow; no neck marking, ear ornament, or full-body reveal.
