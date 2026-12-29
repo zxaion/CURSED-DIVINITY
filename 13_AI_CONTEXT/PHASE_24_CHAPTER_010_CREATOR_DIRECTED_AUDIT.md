@@ -43,7 +43,7 @@ The outline confirms Chapter 010's central function: Akira intervenes despite be
 9. **Ending:** P50 retains the original final emotional beat and thought. No new cliffhanger or lore explanation is added.
 10. **Art direction:** all 50 source image prompts and Field 13 prompts use original digital hand-painted anime illustration and vertical Webtoon scroll composition. No artist, studio or existing title is named.
 
-SFX-only adjustments were made where the previous sound cue conflicted with the new staging: P02 no longer has grocery-bag rustle before Amaya arrives; P47/P48 do not imply a second pulse.
+SFX-only adjustments were made where the previous sound cue conflicted with the new staging: P02 no longer has grocery-bag rustle before Amaya arrives; P47 no longer has a pulse sound cue because its crescent is only a fading afterimage.
 
 ## 4. Structural and synchronization verification
 
@@ -64,5 +64,5 @@ Per the owner's standing instruction, a direct audit brief submitted by the owne
 
 This does not certify unseen artwork. Artwork generation, lineart approval, matched full-color approval, English lettering/layout, final visual QC, repository archival, chapter completion and publication/release remain separate pending gates. Chapter 011 remains DRAFT.
 
-**Final Chapter 010 source blob SHA:** `b984f91b7a2c13017720f83fc5e38349c044b624`  
+**Final Chapter 010 source blob SHA:** `55dc620f9f3e811f222688d371d6ad386a5340b6`  
 **Primary source:** `09_EPISODES/chapter_010_dont_touch_my_sister.md`
