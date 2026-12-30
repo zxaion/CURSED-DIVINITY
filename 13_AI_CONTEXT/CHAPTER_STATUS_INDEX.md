@@ -89,3 +89,9 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Corrections:** P02 Akira waits for Amaya; P04 Amaya enters with groceries and sets them down; P05 is the only dialogue change; P28 is first red-eye reveal within the chapter; P33 single accidental brief pulse without injury; P38 no second pulse; P47 Amaya in dim kitchen with back to Akira and Akira by door; P50 original final beat preserved.
 - **Prompt/lock scope:** panel-specific visible characters, location details and props; original digital hand-painted anime direction; Field 12 synchronized to source dialogue/SFX.
 - **Production boundary:** Artwork, lettering/layout, visual QC, archival, chapter completion and publication/release remain pending. Chapter 011 remains DRAFT.
+
+## Chapter 035 — The Decision (2026-12-30)
+- **Script:** DRAFT — 58 sequential narrative panels; revised English master remains pending owner/publisher approval.
+- **Visual locks:** 58/58 panels with 16 fields each (928 total); source SHA synchronized; exact camera, dialogue, SFX and image-prompt text checks returned zero mismatches.
+- **Story status:** Akira has provisional supervised observer status only; Soren's independent restricted-registry access is suspended pending review; the three information processes remain separate.
+- **Artwork / lettering / QC / archival / chapter completion / release:** No approval or completion is claimed by this revision.
