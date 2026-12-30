@@ -95,3 +95,15 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Visual locks:** 58/58 panels with 16 fields each (928 total); source SHA synchronized; exact camera, dialogue, SFX and image-prompt text checks returned zero mismatches.
 - **Story status:** Akira has provisional supervised observer status only; Soren's independent restricted-registry access is suspended pending review; the three information processes remain separate.
 - **Artwork / lettering / QC / archival / chapter completion / release:** No approval or completion is claimed by this revision.
+
+
+## Chapter 036 — The First Measure (2026-12-30)
+- **Script:** DRAFT — 54 sequential narrative panels; revised dialogue and reduced repetition; observer-only and injury constraints preserved.
+- **Visual locks:** 54/54 panels with 16 fields each (864 total); source SHA synchronized; exact camera, dialogue, SFX and image-prompt checks pass.
+- **Production:** Akira and Soren approved identity references mapped; Candidate A–D and instructor are text-lock-only where no approved sheet exists. Artwork, lettering, final visual QC, archival and chapter/release approval remain pending.
+
+## Chapter 037 — The Common Table (2026-12-30)
+- **Script:** DRAFT — 48 sequential narrative panels; candidate motives differentiated through action and interruptions; four candidates remain unnamed.
+- **Visual locks:** 48/48 panels with 16 fields each (768 total); source SHA synchronized; exact camera, dialogue, SFX and image-prompt checks pass.
+- **Continuity:** One public introductory Eidolon class with Soren present is separate from Chapter 038's supervised public-service handover observation.
+- **Production:** Akira and Soren approved identity references mapped; Candidate A–D remain text-lock-only where no approved sheet exists. Artwork, lettering, final visual QC, archival and chapter/release approval remain pending.
