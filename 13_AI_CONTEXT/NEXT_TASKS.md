@@ -1646,6 +1646,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Review Chapter 011 — “The First Wound” against the finalized Chapter 010 end state before revising any of its panels. Preserve the distinct parking-structure ambush, non-graphic injury, Akira Stage 0 status and separate residue continuity.
 ## Chapter 035 — The Decision (2026-12-30)
 - [x] Revise the 58-panel English master: dialogue rhythm, Akira's objective, Soren's considered sponsorship and visible personal cost.
+- [x] Mark the cuff-straightening / silent-reaction beat as USULAN pending owner confirmation.
 - [x] Correct the Saga I title and Japanese manga / vertical Webtoon visual direction.
 - [x] Create 58/58 panel-specific visual execution locks with all 16 required fields (928 total).
 - [x] Reconcile the Saga I detailed outline and Character State Ledger.
