@@ -1,7 +1,7 @@
 # CHAPTER 037 — THE COMMON TABLE
 
 **Project:** SEVEN SAGA  
-**Saga:** I — The Awakening  
+**Saga:** I — The Broken Moon  
 **Block:** II — The Hidden World (Chapters 031–060)  
 **Status:** DRAFT — revised English-master production script  
 **Narrative panel count:** 48 (within the owner-approved 45–70 range)  
@@ -70,8 +70,8 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 02
 - **Camera:** Medium tracking shot from the entrance.
-- **Visual:** Soren stops at the public-area marker. Akira remains on the permitted side and keeps his closed bag with him.
-- **Dialogue:** Soren: “This room is within your visitor access. The corridor beyond it isn't.”
+- **Visual:** Soren pauses at the public-area marker and points once toward the common room. Akira stays beside him, bag closed.
+- **Dialogue:** Soren: “This room's public. The corridor beyond it isn't.”
 - **SFX:** Footsteps stop.
 - **Image prompt:** Soren quietly indicating a public-area boundary to Akira in a clean academy common room, exact established outfits.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
@@ -86,8 +86,8 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 04
 - **Camera:** Medium shot on Soren.
-- **Visual:** Soren checks the visitor schedule on a plain staff card, then puts it away.
-- **Dialogue:** Soren: “It is a visitor area. I am still responsible for where you go.”
+- **Visual:** Soren slips the plain staff card back into his coat. He takes a seat with a clear view of the entrance rather than standing over Akira.
+- **Dialogue:** Soren: “I'll stay where I can see you.”
 - **SFX:** Card slides into pocket.
 - **Image prompt:** Soren Vale with a plain staff card in a common room, understated practical acting, no readable data.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
@@ -102,7 +102,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 06
 - **Camera:** Medium on Candidate C.
-- **Visual:** Candidate C notices Akira standing apart near the entrance and shifts a spare chair out from the table.
+- **Visual:** Candidate C notices Akira waiting near the entrance and nudges a spare chair out with one foot. Candidate A glances up while finishing the glove tape; the others keep to their own tasks.
 - **Dialogue:** Candidate C: “There's a seat here, if you're waiting.”
 - **SFX:** Chair scrape.
 - **Image prompt:** Open, curious unnamed candidate offering a chair at a shared table, warm but low-key common-room beat.
@@ -174,39 +174,39 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 15
 - **Camera:** Insert on Candidate A's hands.
-- **Visual:** Candidate A finishes securing the glove tape and places the glove beside a used roll of tape.
-- **Dialogue:** Candidate A: “I stay because I want to be useful when someone needs help.”
+- **Visual:** Candidate A presses down the last strip of tape, tests the glove seam with a thumb, then sets it beside the empty tape roll.
+- **Dialogue:** Candidate A: “If someone's in trouble, I want to be useful.”
 - **SFX:** Tape roll set down.
 - **Image prompt:** Hands finishing a simple equipment repair, practical motivation shown through action, no combat.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 16
 - **Camera:** Medium on Candidate A.
-- **Visual:** Candidate A gives a small shrug, not presenting the answer as a boast.
-- **Dialogue:** Candidate A: “Being able to keep someone safe is enough of a reason.”
+- **Visual:** Candidate A gives a small shrug and reaches for the cup. The answer is casual, not a speech prepared for Akira.
+- **Dialogue:** Candidate A: “That's enough reason for me.”
 - **SFX:** —
 - **Image prompt:** Candidate A speaking plainly at academy table, grounded and unshowy.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 17
 - **Camera:** Insert on Candidate B's component case.
-- **Visual:** Candidate B aligns two small pieces and checks their fit, then closes the case.
-- **Dialogue:** Candidate B: “I like making things that work the same way twice.”
+- **Visual:** Candidate B clicks the component case shut, then opens it again to correct one piece that has shifted out of line.
+- **Dialogue:** Candidate B: “I'd rather make something that works twice.”
 - **SFX:** Case click.
 - **Image prompt:** Close-up of a candidate aligning harmless small training components in a case, technical but non-magical.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 18
 - **Camera:** Medium on Candidate B.
-- **Visual:** Candidate B looks up briefly, thoughtful and reserved.
-- **Dialogue:** Candidate B: “A reliable tool helps more people than a perfect demonstration.”
+- **Visual:** Candidate B turns the piece once between two fingers before fitting it into its slot. Candidate A watches the small adjustment.
+- **Dialogue:** Candidate A: “You'd rebuild the whole thing over one loose piece.” Candidate B: “If it keeps slipping, yes.”
 - **SFX:** —
 - **Image prompt:** Candidate B explaining a practical interest in a common room, calm technical personality.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 19
 - **Camera:** Close-up on Candidate C and leaflet.
-- **Visual:** The public leaflet shows a simple illustration of a small spirit silhouette beside a book icon; no text is readable.
+- **Visual:** Candidate C folds the public leaflet across the illustration and leaves it beside the cup instead of holding it up for the table.
 - **Dialogue:** Candidate C: “I want to understand spirits before people decide what they are.”
 - **SFX:** Paper rustle.
 - **Image prompt:** Candidate C holding a generic public introductory course leaflet with simple spirit illustration, no legible text.
@@ -214,7 +214,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 20
 - **Camera:** Medium on Candidate C.
-- **Visual:** Candidate C folds the leaflet once and puts it beside the cup.
+- **Visual:** Candidate C taps the folded leaflet once, then looks toward the room rather than at Akira.
 - **Dialogue:** Candidate C: “Most people only look when something goes wrong.”
 - **SFX:** —
 - **Image prompt:** Candidate C thoughtful expression beside folded leaflet, everyday academy environment.
@@ -222,16 +222,16 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 21
 - **Camera:** Medium on Candidate D.
-- **Visual:** Candidate D looks down at the cup before speaking, revealing a more personal seriousness beneath the skeptical tone.
-- **Dialogue:** Candidate D: “I don't want to be the person everyone has to carry.”
+- **Visual:** Candidate D rotates the cup slowly against the saucer. Their eyes remain on the table until the others fall quiet.
+- **Dialogue:** Candidate D: “I don't want to be the one everyone has to carry.”
 - **SFX:** Cup rotates softly.
 - **Image prompt:** Candidate D speaking quietly, defensive edge softened, no dramatic backstory.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 22
 - **Camera:** Close-up on Akira.
-- **Visual:** Akira listens without turning the answers into a competition. His gaze moves from one candidate to the next.
-- **Dialogue:** Akira: “So nobody joined for the same reason.”
+- **Visual:** Akira looks from the glove, to the component case, to the folded leaflet, then to Candidate D's untouched cup. He does not turn their answers into a contest.
+- **Dialogue:** Akira: “You all picked different problems.”
 - **SFX:** —
 - **Image prompt:** Akira listening thoughtfully to four candidates, layered character expressions, cinematic manhwa.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
@@ -350,15 +350,15 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 37
 - **Camera:** Medium on Soren.
-- **Visual:** Soren checks the posted notice, then gives a limited answer.
-- **Dialogue:** Soren: “One public session, with me present. It changes none of your restrictions.”
+- **Visual:** Soren checks the public noticeboard, then looks back to Akira. The class card is posted in the open common area; no restricted schedule or staff record is consulted.
+- **Dialogue:** Soren: “One public introductory class. I'll be there. Nothing else changes.”
 - **SFX:** —
 - **Image prompt:** Soren confirming one limited public lecture visit, professional tone, public noticeboard behind.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 38
 - **Camera:** Close-up on Akira.
-- **Visual:** Akira nods, accepting the limitation without trying to bargain for more.
+- **Visual:** Akira glances at the course card once more, then gives a single nod. He does not ask for access beyond the class.
 - **Dialogue:** Akira: “One class is better than guessing at the vocabulary.”
 - **SFX:** —
 - **Image prompt:** Akira acknowledging a limited introductory lesson, slight resolve.
@@ -414,8 +414,8 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 45
 - **Camera:** Medium two-shot, Akira and Soren.
-- **Visual:** Soren gestures toward the corridor. The public lecture card remains visible in the background.
-- **Dialogue:** Soren: “We can register you for that one session.” Akira: “I'll be there.”
+- **Visual:** Soren gestures toward the corridor. The public course card remains on the noticeboard behind them; the candidates have already returned to their separate routines.
+- **Dialogue:** Soren: “I'll register you for the class.” Akira: “I'll take the seat.”
 - **SFX:** Footsteps begin.
 - **Image prompt:** Soren and Akira preparing to leave the common room, public course card in background.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
@@ -430,16 +430,16 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 47
 - **Camera:** Final close-up on Akira.
-- **Visual:** Akira glances once toward the open doorway. He has not found Amaya, but he is no longer treating every person here as an obstacle.
-- **Dialogue:** Akira (thought): “I still have to find her. I don't have to do it by standing alone.”
+- **Visual:** Akira glances once toward the open doorway. He has not found Amaya; for the first time here, he has allowed other people to share the room without treating them as obstacles.
+- **Dialogue:** Akira (thought): “I still have to find her. I don't have to do it alone.”
 - **SFX:** Quiet room tone.
 - **Image prompt:** Restrained final close-up of Akira looking back toward an ordinary academy common room, thoughtful resolve, premium anime manhwa.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 48
 - **Camera:** Vertical closing composition, medium-wide from the corridor looking back through the common-room doorway.
-- **Visual:** The public course notice remains on the wall. Akira and Soren continue down the corridor; the four candidates have returned to their separate routines. No one waves or makes a promise. The room feels ordinary rather than transformed by one conversation.
-- **Dialogue:** Soren: “You have a session to attend. Nothing more is guaranteed.” Akira: “I know. I'll start there.”
+- **Visual:** The four candidates have returned to their separate routines. Akira and Soren continue down the corridor; the common room remains ordinary behind them. The public class card is still visible, but no one waves or promises friendship.
+- **Dialogue:** Soren: “It's one class.” Akira: “I'll take one.”
 - **SFX:** Footsteps fade into the corridor ambience.
 - **Image prompt:** Premium anime manhwa vertical closing shot looking from a quiet academy corridor into a warm common room, Akira Kurogane and Soren Vale walking away in the foreground, four unnamed candidates independently returning to their tasks, generic public lecture card visible, restrained emotional tone, no readable extra text.
 - **Continuity:** Akira remains a provisional escorted observer. No friendship, rank, path, training access, power or Amaya information is gained. Preserve Akira's latest approved outfit and Soren's established design.
