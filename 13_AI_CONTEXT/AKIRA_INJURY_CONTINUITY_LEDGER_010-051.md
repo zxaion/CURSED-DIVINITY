@@ -8,7 +8,7 @@
 | Chapter | Established event | Continuity consequence |
 |---|---|---|
 | 010 | Akira is physically overpowered by the hostile entity. | Minor soreness/bruising is present by the next morning; do not inflate this into the later persistent injury. |
-| 011 | Amaya treats the minor soreness/bruising from Chapter 010. Later in the chapter, a different hostile presence ambushes Akira in the parking structure. During his escape, he catches a handrail, slips, and sustains a cut. | A new injury is established. Exact severity and recovery interval are intentionally undefined. The injury is separate from the earlier bruising. |
+| 011 | Amaya treats the Chapter 010 bruise on Akira's RIGHT shoulder. In the parking structure, the unknown hostile presence knocks him into a parked car, affecting the LEFT shoulder and LEFT side. A separate cut is sustained on the RIGHT palm; Amaya wraps it with a handkerchief. | The impact and palm cut are distinct from the earlier right-shoulder bruise. Exact severity and recovery interval remain undefined. |
 | 011 ending | A small drop of Akira's blood contacts the dark site trace near the apartment entrance; the trace silently disappears. | This event is evidence, not a confirmed ability. It does not establish healing, immunity, or nullification. |
 | 014–019 | The injury continues to limit Akira's movement during the intruder encounter and extraction. | Guarded movement and reduced speed persist. Chapter 019's backlash/fall is an additional physical event, but no separate diagnosis or confirmed new injury is established. |
 | 023 | Akira continues to protect the injured side and move carefully during the encounter with Soren. | No recovery or medical clearance occurs. Soren's perception test is not an injury event. |

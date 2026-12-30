@@ -87,3 +87,11 @@ The project owner has delegated story creation and execution of the remaining de
 - Chapter 010 retains 50 narrative panels. P02/P04 establish the grocery return sequence; P05 is the only dialogue change; P28 is the first visible red-eye reveal in this chapter; the silver pulse is one accidental brief non-injurious event at P33; P47 kitchen blocking is corrected; P50's ending is preserved.
 - Chapter 010's requested illustration direction is original digital hand-painted anime. This is a chapter-specific visual direction; it does not name or imitate any artist, studio or existing title.
 - The approval is for written story/script and synchronized visual specifications only. Artwork, lineart, full color, lettering/layout, final visual QC, archival, chapter completion and publication/release remain separate gates.
+
+
+## Chapter 011 — creator-directed canon revision (2026-12-30)
+- Chapter 011 is CANON for its 54-panel written narrative and synchronized 16-field visual specifications under the creator's direct revision instruction.
+- Akira remains Stage 0; the parking-structure hostile presence remains unidentified; the Moonveil Pendant does not appear; the residue disappears silently without light or sound; no gore is depicted.
+- Injury sides: Chapter 010 bruise on RIGHT shoulder; Chapter 011 impact on LEFT shoulder and LEFT side; cut on RIGHT palm. This explicit owner lock supersedes neutral-side wording in Chapters 012 and 024, neither of which establishes a conflicting side.
+- Chapter 011 illustration direction: original digital hand-painted anime. This chapter-specific direction does not change other chapters' visual style locks.
+- Approval covers written narrative and synchronized visual specifications only; artwork and release gates remain separate.

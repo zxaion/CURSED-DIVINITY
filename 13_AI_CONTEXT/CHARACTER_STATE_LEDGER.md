@@ -377,3 +377,11 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Daichi Moriyama:** Confirms roster and accessible supply accountability; restricted response equipment remains unopened.
 - **Shirome Akio:** Separates confirmed headcount/status from assumptions about Nao's location.
 - **Open causal questions:** The ceiling-support fault, sealed-door behavior, copied-key audit, and Kanda's alleged intermediary remain unconnected absent evidence.
+
+
+## Chapter 011 — Akira injury state (creator-directed, 2026-12-30)
+- Chapter 010 bruise/soreness: RIGHT shoulder.
+- Chapter 011 parking impact: LEFT shoulder and LEFT side; no diagnosis assigned.
+- Chapter 011 cut: RIGHT palm, wrapped by Amaya with a handkerchief.
+- Akira remains Stage 0. The parking attacker remains unidentified. The Moonveil Pendant does not appear or participate.
+- Residue disappearance after one small drop remains unexplained; no ability, control, immunity or nullification is established.

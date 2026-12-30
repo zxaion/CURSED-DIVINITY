@@ -51,3 +51,11 @@
 - **Verified scope:** 50/50 sequential panels; 50/50 inline visual locks with 16 fields each (800 total); P02/P04 homecoming sequence; P05 sole dialogue change; P28 first red-eye reveal within Chapter 010; single accidental, brief, non-injurious silver pulse at P33; corrected P47 kitchen/door geography; original P50 ending preserved.
 - **Production boundary:** Artwork generation, lineart approval, matched full-color approval, English lettering/layout, final visual QC, repository archival, chapter completion and publication/release approval remain separate pending gates. Chapter 011 remains DRAFT.
 - **Approval authority:** Creator's explicit owner-directed audit instruction, 2026-12-30.
+
+
+## Chapter 011 — creator-directed final revision (2026-12-30)
+- **Chapter status:** CANON — creator-directed final revision for the written narrative and synchronized visual specifications.
+- **Verified scope:** 54 sequential panels (01–54) and 54 synchronized 16-field visual locks (864 fields); phone demonstration replaces notification; Akira's failed imitation and right-shoulder pain; updated route dialogue; Amaya turns for her coat after Akira has left; trace followed to pillar with pencil case and loose paper removed; failed defensive attempt and non-graphic impact into parked car; safe vehicle crossing interrupts the unknown attacker's approach; revised P44 dialogue; Amaya wraps the right palm; handkerchief shifts and one drop falls before silent residue disappearance.
+- **Injury lock:** Chapter 010 bruise = RIGHT shoulder; Chapter 011 impact = LEFT shoulder and LEFT side; cut = RIGHT palm. Chapter 012 and 024 contain no contradictory side assignment.
+- **Production boundary:** Artwork generation, lineart, color, lettering/layout, final visual QC, archival and publication release remain separate pending gates.
+- **Approval authority:** Creator's explicit instruction, 2026-12-30.
