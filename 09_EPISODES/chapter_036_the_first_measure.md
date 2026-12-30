@@ -1,7 +1,7 @@
 # CHAPTER 036 — THE FIRST MEASURE
 
 **Project:** SEVEN SAGA  
-**Saga:** I — The Awakening  
+**Saga:** I — The Broken Moon  
 **Block:** II — The Hidden World (Chapters 031–060)  
 **Status:** DRAFT — English-master production script authored under delegated creative development  
 **Narrative panel count:** 54 (within the owner-approved 45–70 range)  
@@ -55,7 +55,7 @@ The chapter ends with Akira recording a precise learning question and accepting 
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime-style character design and painterly full-color environments. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
+Japanese manga character drawing and visual storytelling, with expressive manga acting, confident variable-weight linework, and painterly full-color environments. Use vertical Webtoon panel layout and scroll pacing only; do not use Korean manhwa as the governing visual style. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
 
 The training floor must read as a supervised working facility, not a tournament stage. Use clear geography: gallery foreground, boundary stripe, Candidate A's lane, padded target and instructor's safety station. Keep Akira behind the boundary in every panel. Candidate A's movement should be readable through sequential poses and consistent screen direction; avoid exaggerated speed lines or oversized Aura.
 
@@ -69,24 +69,24 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 
 ### PANEL 01
 - **Camera:** Vertical wide shot, continuation from the Chapter 035 supervised common corridor.
-- **Visual:** Soren leads Akira toward the familiar observation gallery beside the candidate floor. The training lanes are visible through the open interior partition.
-- **Dialogue / narration:** Soren: “Stay with me. Same limits as yesterday.”
+- **Visual:** Soren leads Akira along the same supervised corridor from Chapter 035. The open partition ahead reveals the familiar observation gallery; Soren does not stop to repeat the visitor rules.
+- **Dialogue / narration:** Soren: “Gallery's open. This way.”
 - **SFX:** Distant padded impacts.
 - **Image prompt:** Akira in canonical black zip hoodie outfit walking beside Soren through an underground facility corridor toward a practical training floor, premium anime manhwa.
 - **Visual execution:** Establish direction of travel and preserve Akira's closed bag.
 
 ### PANEL 02
 - **Camera:** Medium shot at the gallery entrance.
-- **Visual:** Soren presents his escort credential to the staff station. A staff member checks the assignment without fanfare.
-- **Dialogue / narration:** Staff: “Observer access confirmed. Gallery only.”
+- **Visual:** At the gallery entrance, Soren presents his escort credential. The staff member checks the assignment and gives Akira a brief look before returning the credential.
+- **Dialogue / narration:** Staff: “Escort logged. Gallery access only.”
 - **SFX:** BEEP.
 - **Image prompt:** Practical access checkpoint at a training gallery, Soren presenting a credential, Akira waiting beside him.
 - **Visual execution:** Do not show readable interface text or invent a new insignia.
 
 ### PANEL 03
 - **Camera:** Medium two-shot from inside the gallery.
-- **Visual:** Soren gestures to the observation boundary. Akira steps to the permitted side and sets his closed bag beside the wall.
-- **Dialogue / narration:** Soren: “You can watch. You cannot join.”
+- **Visual:** From inside the gallery, Soren indicates the painted boundary with two fingers. Akira stops on the permitted side and places his closed bag beside the wall.
+- **Dialogue / narration:** Soren: “That's your boundary.”
 - **SFX:** Soft bag contact.
 - **Image prompt:** Soren indicating a clear observation boundary while Akira stands behind it with a closed black bag.
 - **Visual execution:** Akira does not cross the stripe.
@@ -373,15 +373,15 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 
 ### PANEL 39
 - **Camera:** Medium two-shot with Soren.
-- **Visual:** Soren keeps his gaze on the training floor.
-- **Dialogue / narration:** Soren: “Not safely. Not today.”
+- **Visual:** Soren keeps his eyes on the lane. He does not look at Akira's shoulder or speculate about recovery.
+- **Dialogue / narration:** Soren: “You haven't been cleared to test it.”
 - **SFX:** —
 - **Image prompt:** Soren giving a restrained safety reminder beside Akira, training floor behind.
 - **Visual execution:** Soren does not diagnose or predict recovery.
 
 ### PANEL 40
 - **Camera:** Close-up on Akira's face.
-- **Visual:** Akira's expression hardens for a moment at the word “safely.”
+- **Visual:** Akira's jaw tightens. He looks back toward Candidate A's reset position, then lets the tension leave his mouth.
 - **Dialogue / narration:** Akira: “I know.”
 - **SFX:** —
 - **Image prompt:** Akira accepting a restriction with visible frustration held in check, cinematic close-up.
@@ -389,24 +389,24 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 
 ### PANEL 41
 - **Camera:** Medium on the instructor approaching the gallery boundary.
-- **Visual:** The instructor addresses Akira from the training-floor side, keeping the boundary intact.
-- **Dialogue / narration:** Instructor: “You followed the sequence. That does not authorize a trial.”
+- **Visual:** The instructor approaches the gallery boundary but remains on the training-floor side. Their gaze drops briefly to Akira's open notebook, then returns to him.
+- **Dialogue / narration:** Instructor: “You can study the sequence from there. Leave the trial to the lane.”
 - **SFX:** Footsteps stop.
 - **Image prompt:** Adult instructor speaking across an observation boundary to Akira, calm professional manner.
 - **Visual execution:** Keep the instructor's authority procedural, not antagonistic.
 
 ### PANEL 42
 - **Camera:** Medium on Akira.
-- **Visual:** Akira closes the notebook.
-- **Dialogue / narration:** Akira: “I wasn't going to try it.”
+- **Visual:** Akira keeps the notebook open at waist height, then lowers it without stepping forward. His eyes stay on the marked lane.
+- **Dialogue / narration:** Akira: “I wasn't.”
 - **SFX:** Notebook close.
 - **Image prompt:** Akira closing a small notebook, composed expression, behind a clear boundary.
 - **Visual execution:** He does not reach toward the lane or target.
 
 ### PANEL 43
 - **Camera:** Medium on the instructor.
-- **Visual:** The instructor looks at the notes, then back at Akira.
-- **Dialogue / narration:** Instructor: “Good. Remember the reset as part of the sequence.”
+- **Visual:** The instructor gives a short nod and turns back toward the padded station. Candidate A begins the equipment reset; the instructor does not inspect or take Akira's notes.
+- **Dialogue / narration:** Instructor: “Then keep the reset in your notes.”
 - **SFX:** —
 - **Image prompt:** Instructor acknowledging careful observation, practical training floor background.
 - **Visual execution:** No promise of admission to training.
@@ -493,8 +493,8 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 
 ### PANEL 54
 - **Camera:** Vertical medium-wide closing shot from the corridor end.
-- **Visual:** Akira and Soren continue down the supervised corridor. Behind them, the training floor carries on without them. Akira's notebook is closed in his hand; his bag remains shut.
-- **Dialogue / narration:** Akira (thought): “First, learn what I can prove.”
+- **Visual:** Akira and Soren continue down the supervised corridor. Akira holds his notebook closed in one hand; his bag remains shut at his side. Behind them, the candidate floor carries on without ceremony.
+- **Dialogue / narration:** Akira (thought): “Foot. Distance. Reset. That's what I've got.”
 - **SFX:** Footsteps fade beneath distant training sounds.
 - **Image prompt:** Cinematic vertical corridor shot of Akira and Soren walking away from a practical underground training floor, Akira holding a closed notebook and black bag, restrained reflective mood, premium anime manhwa.
 - **Visual execution:** No cliffhanger figure, power flare, pendant reveal or new mystery insert. End on a concrete shift in Akira's approach: observation and evidence before imitation.
