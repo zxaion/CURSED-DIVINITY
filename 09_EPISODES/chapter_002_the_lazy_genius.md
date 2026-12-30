@@ -937,7 +937,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira walks with head slightly lowered, shoulders relaxed, natural measured stride.
 8. **Expression / performance:** Neutral, routine, slightly tired; gaze at entrance.
 9. **Environment / props:** Ordinary school gate, modest facade, pavement, a few generic students; no readable crest or sign.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft clear morning daylight, neutral concrete, muted school colors, warm edge light.
 11. **Motion / effects:** Pedestrian movement only; no effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Distant student chatter.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -957,7 +957,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Walks steadily; one hand inside jacket pocket, other arm swings naturally; chin slightly lowered.
 8. **Expression / performance:** Half-lidded eyes, relaxed brows and closed mouth; fatigue, not sadness.
 9. **Environment / props:** Classroom doors, ordinary ceiling lights, generic students; no distinct signs.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft window daylight and neutral interior fill.
 11. **Motion / effects:** Subtle walking only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “A perfectly ordinary day. That would be nice.”. SFX/ambience: Footsteps and hallway ambience.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -977,7 +977,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira enters/sits toward side of room; unnamed students take seats naturally without facing camera.
 8. **Expression / performance:** Background students neutral; no alarm yet.
 9. **Environment / props:** Rectangular display board with paper/card face, two side supports and one rear brace; table edge and front-right door fixed.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Daylight from left windows, neutral soft shadows.
 11. **Motion / effects:** Ordinary student movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Chairs shifting, bags set down.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -997,7 +997,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** NONE.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** Rear support connection is partly occluded by the stand angle; only a barely perceptible uneven seating is visible. Do not emphasize a gap. Board has not begun falling.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, soft shadow beneath brace; no spotlight.
 11. **Motion / effects:** Static detail.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: A faint wooden creak.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1017,7 +1017,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Classmate supports paper stack with both hands; Akira turns head toward papers but keeps torso angled toward exit.
 8. **Expression / performance:** Classmate hopeful; Akira politely neutral, already inclined to decline.
 9. **Environment / props:** Generic event sheets with unreadable print, classroom desks.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning daylight.
 11. **Motion / effects:** Small head turn and paper presentation.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Classmate: “Akira, can you help us set up after class?”. SFX/ambience: Paper shuffle.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1037,7 +1037,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Head angles toward papers; eyes glance briefly at them then toward exit; shoulders remain angled away.
 8. **Expression / performance:** Neutral mouth with slight dry set; no smirk.
 9. **Environment / props:** Soft classroom blur; no new prop.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft classroom near the door daylight, clear hair strands and irises.
 11. **Motion / effects:** Tiny eye/head movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I have plans.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1057,7 +1057,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Classmate loosens grip on papers; Akira's shoulder stays still in foreground.
 8. **Expression / performance:** Classmate mildly skeptical but friendly, not angry.
 9. **Environment / props:** Same paper stack and desk background.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral morning daylight.
 11. **Motion / effects:** Small paper-angle shift.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Classmate: “You always have plans.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1077,7 +1077,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Raises one shoulder slightly and turns torso toward classroom near the door; gives restrained side glance back.
 8. **Expression / performance:** One brow subtly raised, mouth barely curves; dry humor only.
 9. **Environment / props:** Soft classroom background.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft classroom near the door daylight.
 11. **Motion / effects:** Small shoulder turn only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Consistency is important.”. SFX/ambience: Soft fabric movement.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1097,7 +1097,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** One student reaches marker; another holds door at edge; everyone remains clear of stand.
 8. **Expression / performance:** Ordinary focus; no one anticipates accident.
 9. **Environment / props:** Tilted board, unsecured rear brace, marker, open door toward corridor.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Same left-window morning light.
 11. **Motion / effects:** Door begins normal closing arc; no fast motion.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Door hinge.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1117,7 +1117,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Student's hand has just released the door edge and is moving clear; door begins normal closing arc under its closer. Board remains upright.
 8. **Expression / performance:** Ordinary action, no alarm or anticipation.
 9. **Environment / props:** Same classroom door, hinge/closer, display table and handmade board. Rear support remains unsecured; no one touches it.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning daylight from classroom windows; neutral palette consistent with P09.
 11. **Motion / effects:** Small ordinary door movement only; no impact yet.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Soft hinge creak.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1137,7 +1137,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Board rotates as rear brace slips; papers lift; students remain outside fall path.
 8. **Expression / performance:** Surprise begins, not panic.
 9. **Environment / props:** Same board, brace, table, door and loose papers; no new damage.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Directional blur limited to loose paper and modest board motion.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: THUMP—CLATTER!. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1157,7 +1157,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Student 1 points from frame-right; accused holds marker still; others keep distance.
 8. **Expression / performance:** Surprise/confusion; accuser emphatic, accused startled; no panic.
 9. **Environment / props:** Board on floor, rear brace visible, papers scattered consistently, marker in accused's hand.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Small gestures only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Student 1: “You knocked it over!”. SFX/ambience: Classroom chatter rises.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1177,7 +1177,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Student holds marker close to torso; shoulders slightly raised; head turned toward accuser.
 8. **Expression / performance:** Brows raised/inward, mouth open mid-denial; defensive not aggressive.
 9. **Environment / props:** Blurred fallen board and classroom detail.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight; no melodramatic shadow.
 11. **Motion / effects:** Small speaking movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Accused student: “I didn't touch it.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1197,7 +1197,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Accuser extends index finger; remaining fingers curl naturally, thumb correctly placed, wrist aligned.
 8. **Expression / performance:** Frustrated and too quick to conclude, not cruel.
 9. **Environment / props:** Fallen board and papers soft background; marker stays in accused's hand.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Small pointing gesture.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Student 1: “You were standing right next to it.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1217,7 +1217,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Teacher steps into room with one hand near door edge; students pause and turn. No one handles board.
 8. **Expression / performance:** Teacher's brows lift with immediate concern; mouth open mid-question; students attentive and unsettled, not panicked.
 9. **Environment / props:** Same doorway, fallen board and desks; marker remains with accused student unless later changed.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral morning daylight; consistent classroom fill.
 11. **Motion / effects:** Ordinary entry step and head turns only; no effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Teacher: “What happened? Is anyone hurt?”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1237,7 +1237,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Front foot points into corridor; head turns back; torso remains toward exit.
 8. **Expression / performance:** Eyes sharpen slightly, mouth relaxed; undecided, not heroic.
 9. **Environment / props:** Doorframe, blurred students and fallen board background.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft daylight, even exposure.
 11. **Motion / effects:** Small head turn.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “Not my problem.”. SFX/ambience: Hallway ambience fades slightly.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1257,7 +1257,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Head almost still; pupils shift across room.
 8. **Expression / performance:** Focused, calm; brow tightens subtly; no supernatural intensity.
 9. **Environment / props:** Only soft reflected classroom shapes; no UI/arrows.
-   **Background treatment:** BG-00; BG-0 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, natural eye highlights.
 11. **Motion / effects:** Tiny pupil shift only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1277,7 +1277,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** One hand holds marker between thumb/index/middle fingers; wrist aligned; no contact with board.
 8. **Expression / performance:** No face visible.
 9. **Environment / props:** Marker, table edge, floor and board base match earlier orientation.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Static evidence frame.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1297,7 +1297,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** NONE.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** Straight support tab partly inserted but not fully seated in intact slot; tab is straight, slot edges are intact and not torn; no dust outline or debris.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, natural floor shadow.
 11. **Motion / effects:** Static detail.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1317,7 +1317,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** One knee bent, opposite foot planted, torso inclines; hands stay away from board/brace; visible hand relaxed.
 8. **Expression / performance:** Focused, not theatrical; eyes track the gap, lips closed.
 9. **Environment / props:** Fallen stand, brace and papers; same table orientation.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft neutral daylight.
 11. **Motion / effects:** Small controlled crouch.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Did anyone check the support?”. SFX/ambience: Shoe scuff.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1337,7 +1337,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Head angles toward Akira, shoulders slightly forward; hands out of crop.
 8. **Expression / performance:** Brows tense, jaw slightly set; irritated but not cruel.
 9. **Environment / props:** Blurred board/table retain location context.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Small speaking movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Student 1: “What does that have to do with anything?”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1357,7 +1357,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira points with right index finger from safe distance; other fingers relaxed; hand does not cover brace.
 8. **Expression / performance:** Calm and explanatory; eyes shift between brace and door; no triumph.
 9. **Environment / props:** Same stand/brace, classroom door/table; accused marker hand soft background.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, no clue spotlight.
 11. **Motion / effects:** One restrained pointing gesture.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “The tab isn't bent, and the slot isn't torn. It wasn't locked in. The door moved, and the board shifted.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1377,7 +1377,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira shifts gaze briefly toward teacher; accused shoulders begin lowering, marker still in hand.
 8. **Expression / performance:** Akira matter-of-fact; accused slightly reassured; no victory grin.
 9. **Environment / props:** Fallen board and papers; no one touches marker/stand.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Minimal head turn.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Being nearby isn't proof.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1397,7 +1397,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** NONE.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** Ordinary door closer and hinge; no exposed or damaged mechanism.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, subtle metal highlights.
 11. **Motion / effects:** Door moves toward closed under normal closer pull.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: K-THUNK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1417,7 +1417,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira gives concise instruction with open hand at chest; helper stabilizes side support; teacher monitors. Brace is seated before test.
 8. **Expression / performance:** Akira focused, helper attentive, teacher calm and authoritative.
 9. **Environment / props:** Same board/table/rear brace/door and paper debris; no equipment added.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Controlled lift and stabilization.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Let's secure it first. Then test the door.”. SFX/ambience: Wood and cardboard shifting.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1437,7 +1437,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Door completes normal close; students stand still at safe distance; Akira observes without touching stand.
 8. **Expression / performance:** Attentive and calm; no premature celebration.
 9. **Environment / props:** Same board with brace visibly seated, same table, paper debris consistent.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, steady exposure.
 11. **Motion / effects:** Door closes normally; board stays upright.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Teacher: “All right. That's enough.”. SFX/ambience: THUNK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1457,7 +1457,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Accused lowers shoulders and marker hand; Akira stands casually with arms relaxed.
 8. **Expression / performance:** Accused grateful; Akira tiny mouth-corner lift; accuser looks away, embarrassed.
 9. **Environment / props:** Marker, upright stand and seated brace remain consistent.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, calm.
 11. **Motion / effects:** Small shoulder relaxation.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Accused student: “Thanks.”. SFX/ambience: A small exhale.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1477,7 +1477,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira maintains pace; classmate takes a natural catch-up step, papers held securely.
 8. **Expression / performance:** Classmate teasing lightly; Akira neutral and forward-looking.
 9. **Environment / props:** Same corridor doors and paper stack from P05.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Late-morning neutral daylight, slightly brighter than earlier.
 11. **Motion / effects:** Natural walking only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Classmate: “You know, you could've helped with the setup.”. SFX/ambience: Footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1497,7 +1497,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Both keep pace; Akira turns head slightly toward classmate, classmate holds papers at mid-torso.
 8. **Expression / performance:** Akira sincere but understated; classmate amused and perceptive.
 9. **Environment / props:** Same paper stack and corridor; no extra props.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral late-morning light.
 11. **Motion / effects:** Walking rhythm only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I just stopped someone from being blamed for something they didn't do.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1517,7 +1517,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Eyes drift away briefly, one brow lifts minimally; head stays aligned with walk.
 8. **Expression / performance:** Defensive humor, neutral mouth, no hostility.
 9. **Environment / props:** Canonical jacket collar/hood seam; blue trouser accent may peek low in frame.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft hallway daylight.
 11. **Motion / effects:** Tiny eye/head shift.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I care about accurate information.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1537,7 +1537,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Classmate extends aligned paper stack; Akira begins turning toward it.
 8. **Expression / performance:** Hopeful but not pleading; Akira neutral and considering.
 9. **Environment / props:** Same stack and paper color as P05.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral corridor daylight.
 11. **Motion / effects:** Small arm extension.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Classmate: “So, after class?”. SFX/ambience: Paper rustle.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1557,7 +1557,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira pinches only one page with right thumb/index; classmate supports remaining stack with both hands.
 8. **Expression / performance:** Faces not visible; transaction neutral.
 9. **Environment / props:** One sheet, remaining stack, abstract unreadable print.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral corridor daylight.
 11. **Motion / effects:** Single sheet slides free only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I'll look at the schedule.”. SFX/ambience: Paper flick.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1577,7 +1577,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Head lifts slightly, shoulders loosen; hands hold reduced stack.
 8. **Expression / performance:** Small surprised smile, eyebrows lifted, not exaggerated.
 9. **Environment / props:** Same stack with one page missing.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Tiny reaction only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Classmate: “That's not a no.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1597,7 +1597,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Small shrug; relaxed jaw; eyes steady toward classmate off-right; hands out of frame.
 8. **Expression / performance:** Dry neutral expression, no broad grin.
 9. **Environment / props:** Canonical jacket and hallway blur.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** One slight shoulder lift.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Don't get used to it.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1617,7 +1617,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Seated at desk, torso slightly forward, one hand holds paper and other rests near desk edge.
 8. **Expression / performance:** Thoughtful and mildly reluctant, not excited.
 9. **Environment / props:** Single accepted schedule sheet; board repaired and brace seated.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm lower-angle late-afternoon window light, distinct from morning.
 11. **Motion / effects:** Still contemplation.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Distant school bell.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1637,7 +1637,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Right index finger rests lightly beside block, thumb partly visible at frame edge.
 8. **Expression / performance:** Face not visible; quiet deliberation.
 9. **Environment / props:** Schedule print abstract/unreadable; no exact timetable in artwork.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm window light diagonally across paper/hand.
 11. **Motion / effects:** Static insert.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “One hour. Maybe.”. SFX/ambience: Paper tap.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1657,7 +1657,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Folds sheet once and slides it into bag's main compartment; one hand holds bag opening, other guides paper.
 8. **Expression / performance:** Unhurried, private; face turned away.
 9. **Environment / props:** Same schedule sheet and plain shoulder bag; no added object.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm late-afternoon window light.
 11. **Motion / effects:** One clear packing action.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Zip.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1677,7 +1677,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** NONE featured.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** Same simple facade design language, no exact address or new architecture.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm windows against cool early-evening sky.
 11. **Motion / effects:** Distant traffic/pedestrians only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Distant traffic and neighborhood ambience.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1697,7 +1697,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira places bag beside wall; Amaya sorts a few household items at a low surface.
 8. **Expression / performance:** Amaya's gaze lifts in greeting; Akira tired but casual.
 9. **Environment / props:** Bag, entrance, short corridor, small group of household items; no pendant visible.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm practical interior light mixed with cool evening fill.
 11. **Motion / effects:** One arrival step and bag placement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You're home late.”. SFX/ambience: Door latch, bag set down.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1717,7 +1717,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira bends and places his pair neatly beside entrance; show one sneaker already placed and the other just set down; neutral socks if visible.
 8. **Expression / performance:** Akira deadpan; Amaya mildly amused.
 9. **Environment / props:** Pair of canonical black-white-blue high-tops, bag beside wall, plain entrance floor.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm interior practical light; cool evening fill.
 11. **Motion / effects:** Small shoe placement only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “And did it succeed?”. SFX/ambience: Shoes placed neatly.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1737,7 +1737,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Right hand retrieves folded sheet; other hand steadies bag rim. No rummaging through multiple objects.
 8. **Expression / performance:** Only hands/torso in frame; no new reaction.
 9. **Environment / props:** Same bag from P39; one folded schedule, folded once. Shoes remain in same neat pair beside entrance.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm ordinary early-evening apartment practical light; consistent with P40.
 11. **Motion / effects:** Small hand and paper movement only; no effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Soft fabric and paper rustle.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1757,7 +1757,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira holds single folded sheet low; Amaya's pupils move to it before head turns.
 8. **Expression / performance:** Curious, brows slightly raised; not suspicious.
 9. **Environment / props:** Same folded sheet from P37; no readable writing.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm practical key and cool window fill along hair edge.
 11. **Motion / effects:** Small eye movement only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You took something home.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1777,7 +1777,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira places paper with right hand; Amaya listens, hands relaxed.
 8. **Expression / performance:** Akira matter-of-fact, not seeking praise; Amaya attentive and relaxed.
 9. **Environment / props:** Same single folded sheet, table, modest apartment; no extra documents.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm practical interior and fading evening window fill.
 11. **Motion / effects:** One paper placement only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Someone was being blamed for a mistake. I checked.”. SFX/ambience: Paper placed on table.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1797,7 +1797,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Head turns slightly toward kitchen, chin level, shoulders relaxed.
 8. **Expression / performance:** Tiny mouth-corner movement; eyes avoid direct contact; controlled vulnerability.
 9. **Environment / props:** Black jacket collar and white T-shirt visible; paper may blur low in frame.
-   **Background treatment:** BG-00; BG-0 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm practical key, cool evening fill.
 11. **Motion / effects:** Slight eye/head shift.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I did. For about ten seconds.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1817,7 +1817,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Head slightly inclined; shoulders relaxed; hands outside crop.
 8. **Expression / performance:** Eyes soften, brows neutral, mouth gently knowing, no broad smile.
 9. **Environment / props:** Lavender cardigan, black high-neck, silver-lavender hair, violet eyes, star earring.
-   **Background treatment:** BG-00; BG-0 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm key with cool far-hair fill; not supernatural.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You always notice when someone is being cornered. You just pretend it isn't your problem.”. SFX/ambience: Quiet room tone.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1837,7 +1837,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira's gaze settles on cloth corner. His hands remain away from drawer and object.
 8. **Expression / performance:** Quiet curiosity; no alarm, fear or supernatural recognition.
 9. **Environment / props:** Familiar drawer slightly open; one dark cloth corner visible. No visible metal, pendant outline, engraving, symbol or glow.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Ordinary warm apartment light with soft natural shadow; no special highlight.
 11. **Motion / effects:** Static detail; no particles or effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1857,7 +1857,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira looks toward the drawer; Amaya closes it with one controlled hand movement. Akira's hands remain away from the drawer.
 8. **Expression / performance:** Akira quietly curious; Amaya is composed and briefly guarded while answering.
 9. **Environment / props:** The dark cloth corner was visible in P46; Amaya closes the drawer now. The pendant remains fully wrapped, hidden and in her custody.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm interior with cool evening ambient fill.
 11. **Motion / effects:** Small shared eyeline shift only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “What's wrapped in that cloth?”. SFX/ambience: Chair movement.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1877,7 +1877,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Hand rests lightly with relaxed fingers; drawer remains fully closed; head toward Akira.
 8. **Expression / performance:** Guarded but not frightened; steady eyes and calm mouth.
 9. **Environment / props:** Fully closed drawer, lavender sleeve, silver-lavender hair and violet eyes.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm practical key, cool soft fill; no highlight from unseen object.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Where did it come from?”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1897,7 +1897,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Akira angles head toward Amaya; she shifts gaze toward kitchen after answer; neither stands or opens drawer.
 8. **Expression / performance:** Akira brows tighten slightly; Amaya composed and gently redirecting.
 9. **Environment / props:** Folded schedule remains on table, drawer shut, pendant hidden.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm practical light and cool evening shadows.
 11. **Motion / effects:** Small gaze shift only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “That's all?”. SFX/ambience: Soft movement from the kitchen.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1917,7 +1917,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** NONE.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** Same facade/window geometry as P38; ordinary street lamps.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Cool evening ambient and one warm window; no noir exaggeration.
 11. **Motion / effects:** Faint distant traffic only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Distant traffic.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1937,7 +1937,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Two figures stand/sit naturally in ordinary conversation; exact gestures kept indistinct.
 8. **Expression / performance:** No readable expression; calm domestic silhouettes.
 9. **Environment / props:** Window glass and curtain edge only if already in frame; warm room light; no drawer/pendant detail.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm interior rectangle against cool exterior, ordinary faint glass reflection.
 11. **Motion / effects:** No movement emphasized.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1957,7 +1957,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Only anonymous hand/shoulder crop; no gender, face, costume detail or precise location.
 8. **Expression / performance:** No expression readable.
 9. **Environment / props:** Photo contains Akira and Amaya together in neutral unspecified context; no date, landmark or additional person.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Small neutral pool of light on paper, soft dark surroundings.
 11. **Motion / effects:** Static photo hold.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Paper movement.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1977,7 +1977,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** Anonymous hand grips pen with thumb/index/middle in natural alignment.
 8. **Expression / performance:** No face visible.
 9. **Environment / props:** Same photo as P52, ordinary red pen; no other marks.
-   **Background treatment:** BG-00; BG-0 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral light on paper; red ink matte, not luminous.
 11. **Motion / effects:** Single pen-contact instant.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: SCRITCH.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1997,7 +1997,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 7. **Pose / action:** One hand at paper margin; rest of observer outside frame.
 8. **Expression / performance:** No expression visible.
 9. **Environment / props:** Same printed photo and red circle; no new annotation/device.
-   **Background treatment:** BG-00; BG-0 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Restrained directional light across paper, dark soft background, no horror contrast.
 11. **Motion / effects:** Static final hold.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Silence.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
