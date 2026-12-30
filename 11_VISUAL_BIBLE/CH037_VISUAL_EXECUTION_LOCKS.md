@@ -1580,7 +1580,7 @@
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Final close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
-5. **Composition and blocking:** Table centered; Candidate A/B hold the left half, Candidate C/D the right half; Akira approaches from the doorway and later occupies the spare chair; Soren remains near the doorway. Camera framing: Final close-up on Akira. Keep Akira, Soren, Candidate C separated by clear depth and gaze direction. BG-0 background treatment: remove literal background detail and preserve one subtle location cue. Reserve balloon-safe space away from faces, hands and key props.
+5. **Composition and blocking:** BG-0 — no literal environment. Akira's face fills the foreground, turned slightly back toward the shared table; keep his eyes and relaxed jaw clear. Candidate C's hand and the folded leaflet stack sit as a small, soft-focus cue near the doorway edge. The rest of the room falls into warm-grey negative space. No other candidate face is visible. Reserve clean space around Akira's face for lettering.
 
 6. **Character identity and appearance:** Akira Kurogane — approved identity reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; canonical outfit authority `04_CHARACTERS/akira_daily_outfit.md`. Candidate C's hand only — unnamed Soul-path trainee, practical attire; no face or additional identifying details. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
