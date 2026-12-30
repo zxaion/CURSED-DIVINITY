@@ -1957,6 +1957,6 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 036 retains its 54-panel observation-led comparison: Akira identifies foot placement, distance, contact and reset through ordinary sight but does not imitate the movement or gain a path/power.
 - Chapter 037's candidate motives are now carried through equipment repair, component handling, a public leaflet and a skeptical interruption rather than a sequential introduction speech.
 - Chapter 037 P47–P48 now close silently: Akira glances back as Candidate C returns the public leaflet, then the corridor/common-room composition settles; no friendship declaration, moralizing thought or repeated closing dialogue is added.
-- The one public introductory Eidolon class with Soren present is separate from Chapter 038's supervised public-service handover observation.
+- Soren permits one public introductory Eidolon class with him present and will complete registration; it is separate from Chapter 038's supervised public-service handover observation.
 - Both scripts remain DRAFT. Created 54 and 48 panel-specific 16-field visual locks (1,632 total fields); source hashes and exact camera/dialogue/SFX/image-prompt checks are synchronized. Candidate sheets not found remain text-lock-only.
 - Akira's observer status, Stage 0 classification, unresolved injury, bag/pendant custody, three separate Amaya-information processes, and Soren's restricted-registry suspension remain unchanged. No artwork or chapter approval is claimed.
