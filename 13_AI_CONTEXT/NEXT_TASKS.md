@@ -1649,6 +1649,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Correct the Saga I title and Japanese manga / vertical Webtoon visual direction.
 - [x] Create 58/58 panel-specific visual execution locks with all 16 required fields (928 total).
 - [x] Reconcile the Saga I detailed outline and Character State Ledger.
-- [ ] Perform manual source-to-lock QA: exact dialogue/SFX, visible character references, camera/composition, pose/hands, props, background level and adjacent-panel continuity.
+- [x] Verify 58/58 panels and 928/928 fields; zero missing/empty fields and zero mismatches in camera, dialogue, SFX or source image prompts; review visible-character scope and BG assignments.
+- [ ] Owner/publisher review of pose, hand anatomy, composition, prop continuity and final visual-lock decisions remains pending.
 - [ ] Review the revised script and locks for publisher approval. No artwork generation before script/lock review.
 - **Next narrative chapter:** Chapter 036 — The First Measure. Preserve observer-only status, no physical training by Akira, unresolved injury, Soren's restricted-registry access suspension, and all three separate information-request states.
