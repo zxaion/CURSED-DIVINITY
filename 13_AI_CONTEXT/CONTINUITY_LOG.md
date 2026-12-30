@@ -1950,3 +1950,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Corrected access reader continuity: P05 muted green confirmation; P55 muted amber restriction state.
 - Preserved the three separate information tracks: Chapter 028 Amaya search pending; Chapter 030 metadata-only comparison queued but not performed; Chapter 031 narrow information request pending.
 - Created 58 detailed 16-field visual locks (928 fields) and reconciled the Saga I outline. Script remains DRAFT; artwork and approval gates remain separate.
+
+
+## 2026-12-30 — Chapter 036–037 revision
+- Chapter 036's opening access dialogue is compressed; the gallery boundary remains explicit, and the repeated P39–P43 safety explanation is replaced by a shorter exchange that keeps Akira behind the boundary.
+- Chapter 036 retains its 54-panel observation-led comparison: Akira identifies foot placement, distance, contact and reset through ordinary sight but does not imitate the movement or gain a path/power.
+- Chapter 037's candidate motives are now carried through equipment repair, component handling, a public leaflet and a skeptical interruption rather than a sequential introduction speech.
+- Chapter 037 P47 now ends on a silent social beat: Akira glances back as Candidate C returns the public leaflet; no friendship declaration or moralizing thought is added.
+- The one public introductory Eidolon class with Soren present is separate from Chapter 038's supervised public-service handover observation.
+- Both scripts remain DRAFT. Created 54 and 48 panel-specific 16-field visual locks (1,632 total fields); source hashes and exact camera/dialogue/SFX/image-prompt checks are synchronized. Candidate sheets not found remain text-lock-only.
+- Akira's observer status, Stage 0 classification, unresolved injury, bag/pendant custody, three separate Amaya-information processes, and Soren's restricted-registry suspension remain unchanged. No artwork or chapter approval is claimed.
