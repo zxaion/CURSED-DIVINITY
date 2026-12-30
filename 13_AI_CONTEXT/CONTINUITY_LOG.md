@@ -1943,3 +1943,10 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains Stage 0 and is physically outmatched. The sign stand is only an improvised barrier. Moonveil Pendant remains inactive and absent. No gore or new lore explanation.
 - All 50 panel locks contain 16 fields (800 total); image prompts and visual-lock descriptions are restricted to visible characters, locations and props. Chapter-specific art direction is original digital hand-painted anime.
 - Chapters 001–010 carry creator-approved audit canon status for written story/script scope only; artwork and release approvals remain separate.
+## 2026-12-30 — Chapter 035 revision
+- Revised dialogue and performance beats without changing the 58-panel sequence or the chapter's core institutional decision.
+- Akira remains observer-only and unclassified; no physical training, path response or power activation is added.
+- Soren's sponsor choice remains consequential: independent restricted-registry access is suspended pending review. Added a restrained cuff-straightening gesture before he signs as a visual sign that the decision is deliberate rather than impulsive.
+- Corrected access reader continuity: P05 muted green confirmation; P55 muted amber restriction state.
+- Preserved the three separate information tracks: Chapter 028 Amaya search pending; Chapter 030 metadata-only comparison queued but not performed; Chapter 031 narrow information request pending.
+- Created 58 detailed 16-field visual locks (928 fields) and reconciled the Saga I outline. Script remains DRAFT; artwork and approval gates remain separate.
