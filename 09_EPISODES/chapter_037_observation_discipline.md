@@ -103,9 +103,9 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 ### PANEL 06
 - **Camera:** Medium on Candidate C.
 - **Visual:** Candidate C notices Akira waiting near the entrance and nudges a spare chair out with one foot. Candidate A glances up while finishing the glove tape; the others keep to their own tasks.
-- **Dialogue:** Candidate C: “There's a seat here, if you're waiting.”
+- **Dialogue:** Candidate A: “There's a seat here, if you're waiting.”
 - **SFX:** Chair scrape.
-- **Image prompt:** Open, curious unnamed candidate offering a chair at a shared table, warm but low-key common-room beat.
+- **Image prompt:** Confident unnamed Aura trainee offering a chair at a shared table, warm but low-key common-room beat.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 07
