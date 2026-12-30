@@ -824,6 +824,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** A busy neighborhood crossing during an ordinary part of the day. Pedestrians wait at the curb; traffic moves at a normal pace. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Crosswalk zebra markings, near curb, far curb, pedestrian signal, ordinary traffic, and a moderate group of pedestrians only. No apartment, notebook, phone close-up, sink, or residue.
+   **Background treatment:** BG-3; Crossing establishing shot; establish curbs, signal and traffic lanes. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -832,6 +833,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Shiomori neighborhood pedestrian crossing, late afternoon; exterior roadway and curb. Tall establishing shot, slightly elevated. A busy neighborhood crossing during an ordinary part of the day. Pedestrians wait at the curb; traffic moves at a normal pace. Visible props and environment only: Crosswalk zebra markings, near curb, far curb, pedestrian signal, ordinary traffic, and a moderate group of pedestrians only. No apartment, notebook, phone close-up, sink, or residue. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Crossing establishing shot; establish curbs, signal and traffic lanes. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -850,6 +852,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira walks with his bag over one shoulder, one hand in his pocket. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira and his single shoulder bag; sidewalk edge and softly defocused street frontage only. No apartment interior or home props.
+   **Background treatment:** BG-2; Walking medium shot needs sidewalk and pedestrian context, softly rendered. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -857,6 +860,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “If I miss this light, I'm taking the longer route.”. SFX/ambience: Footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Sidewalk immediately beside the neighborhood crossing, late afternoon; exterior. Medium tracking shot. Akira walks with his bag over one shoulder, one hand in his pocket. Akira Kurogane must match the approved sheet and canonical daily outfit: solid-black zip-front hooded jacket, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers, layered deep-black hair and deep-black eyes. Visible props and environment only: Akira and his single shoulder bag; sidewalk edge and softly defocused street frontage only. No apartment interior or home props. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Walking medium shot needs sidewalk and pedestrian context, softly rendered. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -875,6 +879,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The signal changes to the walk symbol. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** No face/expression in frame.
 9. **Environment / props / continuity anchors:** One pedestrian signal housing and its pole; only enough blurred sky/building tone to frame it. No people, apartment, notebook, phone, or residue.
+   **Background treatment:** BG-1; Signal insert; pole and a small sky/building cue only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -882,6 +887,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: BEEP.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Pedestrian signal at the neighborhood crossing, late afternoon; exterior insert. Close-up on pedestrian signal. The signal changes to the walk symbol. Visible props and environment only: One pedestrian signal housing and its pole; only enough blurred sky/building tone to frame it. No people, apartment, notebook, phone, or residue. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-1: Signal insert; pole and a small sky/building cue only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -900,6 +906,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** People begin crossing in both directions. Akira joins the flow. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira among crossing pedestrians, zebra markings, curb edges, and ordinary traffic. No apartment or home props.
+   **Background treatment:** BG-3; Crosswalk crowd movement needs both curbs and crossing geometry. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -907,6 +914,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Footsteps and traffic.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; exterior roadway. Wide shot from across the road. People begin crossing in both directions. Akira joins the flow. Akira Kurogane must match the approved sheet and canonical daily outfit: solid-black zip-front hooded jacket, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers, layered deep-black hair and deep-black eyes. Visible props and environment only: Akira among crossing pedestrians, zebra markings, curb edges, and ordinary traffic. No apartment or home props. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Crosswalk crowd movement needs both curbs and crossing geometry. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -925,6 +933,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira moves at an unhurried pace, glancing toward the opposite curb. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira in side profile, crosswalk surface, and nearby commuters in soft background. No apartment or home props.
+   **Background treatment:** BG-2; Side-tracking view needs crosswalk surface and nearby commuters. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -932,6 +941,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Shoes on pavement.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; exterior roadway. Medium side profile. Akira moves at an unhurried pace, glancing toward the opposite curb. Akira Kurogane must match the approved sheet and canonical daily outfit: solid-black zip-front hooded jacket, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers, layered deep-black hair and deep-black eyes. Visible props and environment only: Akira in side profile, crosswalk surface, and nearby commuters in soft background. No apartment or home props. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Side-tracking view needs crosswalk surface and nearby commuters. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -950,6 +960,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Ahead, a commuter carrying a paper bag steps onto the far half of the crossing. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** The ordinary adult commuter and one plain paper bag carried in one hand; crossing stripes and indistinct crossing crowd behind. No phone, crack, apartment, or residue.
+   **Background treatment:** BG-2; Akira POV must locate the commuter within the far half of crossing. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -957,6 +968,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Crowd ambience.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Far half of the neighborhood pedestrian crossing, late afternoon; exterior roadway. Akira POV, medium-long. Ahead, a commuter carrying a paper bag steps onto the far half of the crossing. Visible props and environment only: The ordinary adult commuter and one plain paper bag carried in one hand; crossing stripes and indistinct crossing crowd behind. No phone, crack, apartment, or residue. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Akira POV must locate the commuter within the far half of crossing. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -975,6 +987,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** A small patch of air near the commuter's shoulder bends subtly, as if heat were rising from cold pavement. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** The same ordinary commuter's shoulder and clothing, the paper bag only if it falls within the crop, and a small background patch of crossing environment used to make the subtle refraction legible. No additional effect or object.
+   **Background treatment:** BG-1; Distortion insert; commuter shoulder and minimal street tone only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -982,6 +995,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Ambient sound slightly muffled.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; tight view around the commuter's shoulder. Tight insert around the commuter's outline. A small patch of air near the commuter's shoulder bends subtly, as if heat were rising from cold pavement. Visible props and environment only: The same ordinary commuter's shoulder and clothing, the paper bag only if it falls within the crop, and a small background patch of crossing environment used to make the subtle refraction legible. No additional effect or object. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-1: Distortion insert; commuter shoulder and minimal street tone only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -1000,6 +1014,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira slows, brows drawing together. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's face only, with the crossing reduced to a soft, non-descriptive background. No other character, paper bag, phone, apartment, or residue in frame.
+   **Background treatment:** BG-0; Akira reaction close-up; isolate expression. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1007,6 +1022,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “...What?”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; close-up on Akira. Close-up on Akira. Akira slows, brows drawing together. Akira Kurogane must match the approved sheet and canonical daily outfit: solid-black zip-front hooded jacket, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers, layered deep-black hair and deep-black eyes. Visible props and environment only: Akira's face only, with the crossing reduced to a soft, non-descriptive background. No other character, paper bag, phone, apartment, or residue in frame. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-0: Akira reaction close-up; isolate expression. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -1025,6 +1041,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The patch of air seems to ripple once, then nearly disappears among moving people. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Partial silhouettes of passing commuters, the same paper-bag commuter partly obscured, and the faint localized refraction. No apartment or home props.
+   **Background treatment:** BG-2; Long-lens commuter view needs partial crowd silhouettes and street depth. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1032,6 +1049,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Traffic briefly dulls.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; compressed view through moving pedestrians. Akira POV, long lens. The patch of air seems to ripple once, then nearly disappears among moving people. Visible props and environment only: Partial silhouettes of passing commuters, the same paper-bag commuter partly obscured, and the faint localized refraction. No apartment or home props. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Long-lens commuter view needs partial crowd silhouettes and street depth. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve only the established crossing geography and the visible props in this panel; the sequence remains in late afternoon.
 
@@ -1050,6 +1068,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The commuter looks over their shoulder, unaware of the distortion. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** The same commuter turning slightly while carrying the single plain paper bag, with only crossing context in the background. No apartment, phone, or residue.
+   **Background treatment:** BG-2; Commuter turn needs enough pedestrian context to preserve identity. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1057,6 +1076,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Commuter: “Sorry—coming through.”. SFX/ambience: Bag rustle.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; exterior medium three-quarter view. Medium shot, three-quarter. The commuter looks over their shoulder, unaware of the distortion. Visible props and environment only: The same commuter turning slightly while carrying the single plain paper bag, with only crossing context in the background. No apartment, phone, or residue. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage/UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Commuter turn needs enough pedestrian context to preserve identity. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P11 cuts to the foot of this same paper-bag commuter; preserve the commuter's identity, crossing direction, and late-afternoon light.
 
@@ -1077,6 +1097,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** One shoe and lower leg belonging to the same ordinary commuter who was carrying the plain paper bag in Panels 06 and 10; painted crosswalk lines only. The bag and Akira are outside this tight crop.
+   **Background treatment:** BG-1; Foot/step insert; shoe and crossing surface only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1084,6 +1105,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: SKK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; tight ground-level insert on the same commuter's foot. Sudden tight shot on the commuter's feet. One foot of the same commuter identified in Panels 06 and 10 by the plain paper bag stops abruptly as if meeting resistance that is not visible. Visible props and environment only: One shoe and lower leg belonging to the same ordinary commuter who was carrying the plain paper bag in Panels 06 and 10; painted crosswalk lines only. The bag and Akira are outside this tight crop. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-1: Foot/step insert; shoe and crossing surface only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P12 follows the same paper-bag commuter as the foot shown here; keep the commuter's identity and crossing direction consistent.
 
@@ -1103,6 +1125,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The commuter is knocked sideways and drops the paper bag. Nearby pedestrians recoil. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** The same commuter falling sideways, the single plain paper bag dropping beside them, and a few nearby pedestrians recoiling. No additional debris or injury detail.
+   **Background treatment:** BG-3; Impact and bystander recoil require readable crosswalk positions. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1110,6 +1133,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Pedestrian: “Whoa!”. SFX/ambience: THUD. RUSTLE.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; exterior roadway. Medium-wide. The commuter is knocked sideways and drops the paper bag. Nearby pedestrians recoil. Visible props and environment only: The same commuter falling sideways, the single plain paper bag dropping beside them, and a few nearby pedestrians recoiling. No additional debris or injury detail. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Impact and bystander recoil require readable crosswalk positions. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1131,6 +1155,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 8. **Expression / performance:** Akira: brows tighten, eyes focus toward the fallen commuter, and the mouth parts slightly in an immediate concerned reaction; this expression change belongs to Akira, not the pedestrian.
 
 9. **Environment / props / continuity anchors:** Akira's face only, with a softly blurred street-crossing background. No paper bag, phone, crack, apartment, or residue in this close-up.
+   **Background treatment:** BG-0; Akira face close-up; isolate urgent reaction. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1138,6 +1163,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Hey!”. SFX/ambience: Footstep burst.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; close-up on Akira. Close-up on Akira's face. Akira's expression changes instantly from confusion to immediate concern. He moves before thinking. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira's face only, with a softly blurred street-crossing background. No paper bag, phone, crack, apartment, or residue in this close-up. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-0: Akira face close-up; isolate urgent reaction. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1157,6 +1183,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira cuts through the gap between two startled pedestrians. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira moving through a clear gap between exactly two startled pedestrians; crosswalk surface and their lower bodies only. No home props or supernatural effect.
+   **Background treatment:** BG-2; Low tracking action needs crossing plane and two pedestrian silhouettes. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1164,6 +1191,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: SHFF.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; low tracking view through the crowd. Low tracking shot. Akira cuts through the gap between two startled pedestrians. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira moving through a clear gap between exactly two startled pedestrians; crosswalk surface and their lower bodies only. No home props or supernatural effect. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Low tracking action needs crossing plane and two pedestrian silhouettes. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1182,6 +1210,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira reaches the fallen commuter and offers an arm. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira offering one arm to the conscious commuter; the commuter's neutral clothing and the crosswalk surface. Do not add a first-aid kit, phone, or visible injury.
+   **Background treatment:** BG-2; Ground-level assist needs curb/crossing relationship and both figures. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1189,6 +1218,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Can you move?”. SFX/ambience: Traffic brakes in the distance.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; ground-level beside the fallen commuter. Medium close-up at ground level. Akira reaches the fallen commuter and offers an arm. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira offering one arm to the conscious commuter; the commuter's neutral clothing and the crosswalk surface. Do not add a first-aid kit, phone, or visible injury. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Ground-level assist needs curb/crossing relationship and both figures. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1207,6 +1237,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Behind them, the air distortion gathers again near the crossing surface. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira and the fallen commuter in the foreground, empty crossing pavement behind them, and one faint localized air refraction near the pavement. No visible source, entity, weapon, or projectile.
+   **Background treatment:** BG-2; Over-shoulder view needs Akira, commuter and empty pavement behind. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1214,6 +1245,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Low pressure-like hum.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; roadway surface behind Akira and the commuter. Over-the-shoulder from behind Akira. Behind them, the air distortion gathers again near the crossing surface. Visible props and environment only: Akira and the fallen commuter in the foreground, empty crossing pavement behind them, and one faint localized air refraction near the pavement. No visible source, entity, weapon, or projectile. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Over-shoulder view needs Akira, commuter and empty pavement behind. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1232,6 +1264,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** He catches the distortion at the edge of his vision. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's eye, eyebrow, and a small portion of his face only. No other character or object needs to be visible; no glow or symbol.
+   **Background treatment:** BG-0; Eye insert; no literal environment. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1239,6 +1272,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “Move.”. SFX/ambience: HUM cuts.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing, late afternoon; extreme close-up on Akira's eye. Extreme close-up on Akira's eye. He catches the distortion at the edge of his vision. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira's eye, eyebrow, and a small portion of his face only. No other character or object needs to be visible; no glow or symbol. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-0: Eye insert; no literal environment. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1257,6 +1291,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira pulls the commuter toward the curb, away from the distortion. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira pulling the conscious commuter toward the established curb; both figures, their feet, crosswalk markings, and the curb as the destination. No visible attacker or extra object.
+   **Background treatment:** BG-3; Diagonal rescue action needs curb, crossing and movement direction clear. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1264,6 +1299,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Now!”. SFX/ambience: WHOOSH.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood pedestrian crossing moving toward the near curb, late afternoon; exterior action view. Wide diagonal action shot. Akira pulls the commuter toward the curb, away from the distortion. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira pulling the conscious commuter toward the established curb; both figures, their feet, crosswalk markings, and the curb as the destination. No visible attacker or extra object. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Diagonal rescue action needs curb, crossing and movement direction clear. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1282,6 +1318,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** A second invisible impact strikes the now-empty spot. The pavement cracks in a short jagged line. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** Only the short fresh crack in the now-empty asphalt and a small dust disturbance. No people, paper bag, vehicle impact, embedded object, or projectile.
+   **Background treatment:** BG-3; Pavement crack impact requires road surface and nearby crossing geometry. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1289,6 +1326,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Bystanders: “What was that?!”. SFX/ambience: KRAK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Empty section of neighborhood crossing pavement, late afternoon; low wide insert. Low wide shot on the crossing. A second invisible impact strikes the now-empty spot. The pavement cracks in a short jagged line. Visible props and environment only: Only the short fresh crack in the now-empty asphalt and a small dust disturbance. No people, paper bag, vehicle impact, embedded object, or projectile. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Pavement crack impact requires road surface and nearby crossing geometry. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1307,6 +1345,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira and the commuter are at the curb. Both look back at the cracked pavement. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** Akira and the conscious, shaken commuter safely at the curb, both looking back toward the small crack in the crossing pavement. No home or indoor props.
+   **Background treatment:** BG-2; Reaction at curb needs curb edge and cracked crossing visible. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1314,6 +1353,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Commuter: “That would've hit me...”. SFX/ambience: Crowd murmurs.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Near curb beside the neighborhood crossing, late afternoon; vertical reaction view. Tall reaction composition. Akira and the commuter are at the curb. Both look back at the cracked pavement. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira and the conscious, shaken commuter safely at the curb, both looking back toward the small crack in the crossing pavement. No home or indoor props. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Reaction at curb needs curb edge and cracked crossing visible. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1332,6 +1372,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** A cyclist brakes nearby and points toward the road. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** One ordinary cyclist with a single correctly formed bicycle, braking at a safe distance and looking toward the damaged pavement. No additional vehicle collision.
+   **Background treatment:** BG-2; Cyclist/bystander interaction needs street context, simplified. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1339,6 +1380,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Cyclist: “Did a car clip the curb?”. SFX/ambience: SQUEAK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Edge of the neighborhood crossing, late afternoon; street-level medium view. Medium shot, street level. A cyclist brakes nearby and points toward the road. Visible props and environment only: One ordinary cyclist with a single correctly formed bicycle, braking at a safe distance and looking toward the damaged pavement. No additional vehicle collision. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Cyclist/bystander interaction needs street context, simplified. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the established crossing axis, late-afternoon light, and only the local props visible in this panel.
 
@@ -1357,6 +1399,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Bystanders gather at a distance. One looks for a vehicle; another checks the pedestrian. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** A small group of bystanders at a respectful distance, the cracked pavement visible in the scene, and ordinary street context only. No visible supernatural source or attacker.
+   **Background treatment:** BG-3; Bystander group and attendant/commuter context require readable road space. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light.
 
@@ -1364,6 +1407,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Bystander 1: “Maybe something fell from a truck.”. SFX/ambience: Overlapping murmurs.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood crossing, late afternoon; wide view from the pedestrian area. Wide shot. Bystanders gather at a distance. One looks for a vehicle; another checks the pedestrian. Visible props and environment only: A small group of bystanders at a respectful distance, the cracked pavement visible in the scene, and ordinary street context only. No visible supernatural source or attacker. Late-afternoon natural daylight, soft directional sky fill, neutral urban palette; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No visible attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Bystander group and attendant/commuter context require readable road space. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P23 stays at the same crossing after the bystanders react; the commuter remains conscious and the paper bag remains on the ground near the fall location.
 
@@ -1382,6 +1426,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The commuter tests their footing and confirms they can stand. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** The conscious commuter testing their footing and standing with Akira nearby; the single returned-to-view paper bag remains on the ground within the same small area if included in the frame. No indoor props.
+   **Background treatment:** BG-2; Standing commuter needs curb and Akira proximity, background simplified. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1389,6 +1434,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Commuter: “I'm okay. I think.”. SFX/ambience: Clothing rustle.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Near curb beside the neighborhood crossing, late afternoon; medium close-up. Medium close-up on commuter. The commuter tests their footing and confirms they can stand. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: The conscious commuter testing their footing and standing with Akira nearby; the single returned-to-view paper bag remains on the ground within the same small area if included in the frame. No indoor props. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Standing commuter needs curb and Akira proximity, background simplified. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1407,6 +1453,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira lets go once the commuter is steady. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira releasing support after the commuter is steady; the commuter only. No bag, phone, notebook, or apartment unless actually within the frame.
+   **Background treatment:** BG-2; Release action needs two figures and curb as spatial anchors. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1414,6 +1461,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Take a minute before walking.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Near curb beside the neighborhood crossing, late afternoon; medium view on Akira and commuter. Medium shot on Akira. Akira lets go once the commuter is steady. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira releasing support after the commuter is steady; the commuter only. No bag, phone, notebook, or apartment unless actually within the frame. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Release action needs two figures and curb as spatial anchors. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1432,6 +1480,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The crack is small but fresh. No object is embedded in it. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** No face/expression in frame.
 9. **Environment / props / continuity anchors:** One narrow fresh crack in ordinary asphalt only; no embedded object, residue, glass, metal, or other debris.
+   **Background treatment:** BG-1; Crack insert; asphalt texture and crack only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1439,6 +1488,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Distant traffic.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood crossing asphalt, late afternoon; close-up insert on the crack. Close-up on road surface. The crack is small but fresh. No object is embedded in it. Visible props and environment only: One narrow fresh crack in ordinary asphalt only; no embedded object, residue, glass, metal, or other debris. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-1: Crack insert; asphalt texture and crack only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1457,6 +1507,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** A bystander holds up a phone, showing a recording to another person. The screen is too small and blurred to read. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** One bystander holding one generic smartphone toward another civilian; blurred crossing context only. No readable phone interface, notebook, or apartment.
+   **Background treatment:** BG-2; Phone recording shown between two bystanders; simplified street background. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1464,6 +1515,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Bystander: “I was recording the crossing.”. SFX/ambience: Phone tap.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Pedestrian area beside the neighborhood crossing, late afternoon; shoulder-height medium view. Medium shot, shoulder height. A bystander holds up a phone, showing a recording to another person. The screen is too small and blurred to read. Visible props and environment only: One bystander holding one generic smartphone toward another civilian; blurred crossing context only. No readable phone interface, notebook, or apartment. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Phone recording shown between two bystanders; simplified street background. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1482,6 +1534,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The recording shows normal traffic and pedestrians. The moment of the fall is obscured by a passing person; the pavement crack appears without a visible cause. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** Only the generic phone screen and its inconclusive crossing footage: ordinary pedestrians/traffic, the fall obscured by a passerby, and the crack appearing without a visible cause. No legible interface or external props.
+   **Background treatment:** BG-0; Phone-screen insert; isolate inconclusive footage and device. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1489,6 +1542,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Bystander (off): “It doesn't show what happened.”. SFX/ambience: Digital tap.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Smartphone screen insert showing the crossing recording; late afternoon recording context. Insert, phone screen. The recording shows normal traffic and pedestrians. The moment of the fall is obscured by a passing person; the pavement crack appears without a visible cause. Visible props and environment only: Only the generic phone screen and its inconclusive crossing footage: ordinary pedestrians/traffic, the fall obscured by a passerby, and the crack appearing without a visible cause. No legible interface or external props. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-0: Phone-screen insert; isolate inconclusive footage and device. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1507,6 +1561,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** Akira watches the screen carefully, then looks toward the actual crossing. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's face and gaze, the bystander's smartphone at the edge of frame, and a softly blurred crossing background. No home props.
+   **Background treatment:** BG-2; Akira and phone need crossing context at frame edge. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1514,6 +1569,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Can you send me a copy?”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Beside the neighborhood crossing, late afternoon; close-up on Akira watching a phone. Close-up on Akira. Akira watches the screen carefully, then looks toward the actual crossing. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira's face and gaze, the bystander's smartphone at the edge of frame, and a softly blurred crossing background. No home props. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Akira and phone need crossing context at frame edge. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1532,6 +1588,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The bystander hesitates, then shakes their head. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** Akira and one bystander holding the same generic smartphone; the bystander's hesitant expression. No extra phone, no readable UI, no apartment.
+   **Background treatment:** BG-2; Two-shot needs bystander and phone, with road blurred behind. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1539,6 +1596,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Bystander: “It's blurry. I don't think it'll help.”. SFX/ambience: Phone lock click.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Beside the neighborhood crossing, late afternoon; medium two-shot. Medium two-shot. The bystander hesitates, then shakes their head. Visible props and environment only: Akira and one bystander holding the same generic smartphone; the bystander's hesitant expression. No extra phone, no readable UI, no apartment. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-2: Two-shot needs bystander and phone, with road blurred behind. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1559,6 +1617,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. Commuter is startled but conscious and non-graphically unharmed; no injury detail. Bystanders show brief surprise/concern, not panic or stampede. 
 9. **Environment / props / continuity anchors:** One generic attendant, the same conscious commuter, the single dropped plain paper bag being picked up and returned, and bystanders being directed away from the crossing. Keep the action and bag clearly visible; no extra public-safety equipment.
+   **Background treatment:** BG-3; Attendant returns bag and clears crossing; preserve crossing layout. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1566,6 +1625,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Attendant: “Please keep the crossing clear.”. SFX/ambience: Whistle, distant traffic.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood crossing near the curb, late afternoon; wide slightly elevated view. Wide shot, slightly elevated. A generic traffic attendant approaches, picks up the commuter's dropped paper bag from the ground, and returns it to the commuter while asking people to clear the crossing. Do not make this person a recurring character. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: One generic attendant, the same conscious commuter, the single dropped plain paper bag being picked up and returned, and bystanders being directed away from the crossing. Keep the action and bag clearly visible; no extra public-safety equipment. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Attendant returns bag and clears crossing; preserve crossing layout. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** The attendant has returned the same paper bag to the commuter; P31 shifts to Akira inspecting the crack from the sidewalk edge without entering the roadway.
 
@@ -1587,6 +1647,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Curb edge, sidewalk surface, the short crack in asphalt immediately beside the curb, and Akira's RIGHT hand. Akira remains on the sidewalk; only the tips of his right index and middle fingers touch the crack edge. No roadway-lane positioning, phone, paper bag, or home props.
+   **Background treatment:** BG-1; Curbside crack inspection; curb edge and asphalt only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1594,6 +1655,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Light fingertip contact.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Sidewalk edge at the curb beside the neighborhood crossing, late afternoon; close-up at pavement level. Close-up on Akira's hand near the pavement. The short crack lies immediately beside the curb. Akira stays at the sidewalk edge, crouches without stepping into the roadway, and reaches down with his RIGHT hand to touch the curb-side edge of the damaged asphalt using the tips of his right index and middle fingers. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Curb edge, sidewalk surface, the short crack in asphalt immediately beside the curb, and Akira's RIGHT hand. Akira remains on the sidewalk; only the tips of his right index and middle fingers touch the crack edge. No roadway-lane positioning, phone, paper bag, or home props. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-1: Curbside crack inspection; curb edge and asphalt only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P32 isolates the same RIGHT index and middle fingertips that touched the curb-side crack; the trace is tiny and matte.
 
@@ -1615,6 +1677,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Only the tips of Akira's right index and middle fingers and one tiny matte charcoal-dark residue trace on those exact fingertips. No left hand, road, curb, bag, or other props in frame.
+   **Background treatment:** BG-0; Fingertip residue insert; isolate hand against neutral tone. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1622,6 +1685,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “Dirt?”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Extreme macro of Akira's RIGHT hand, late afternoon at the crossing; background fully defocused. Extreme close-up on fingertips. A tiny matte charcoal-dark trace clings to the tips of Akira's RIGHT index and middle fingers, the same two fingertips that touched the damaged surface. It is easy to mistake for ordinary dust. Akira's RIGHT hand only; anatomically correct right index and middle fingers, with the thumb on the correct side. Visible props and environment only: Only the tips of Akira's right index and middle fingers and one tiny matte charcoal-dark residue trace on those exact fingertips. No left hand, road, curb, bag, or other props in frame. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-0: Fingertip residue insert; isolate hand against neutral tone. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P33 shows the same tiny trace on the tips of the RIGHT index and middle fingers; do not change hands or fingers.
 
@@ -1643,6 +1707,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's right index and middle fingers rubbing together once, with the same tiny matte charcoal-dark trace on their tips. No other hand, paper bag, phone, road furniture, or indoor props.
+   **Background treatment:** BG-1; Finger-rub insert; hand and soft clothing/sidewalk cue only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1650,6 +1715,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: FRT.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Tight close-up of Akira's RIGHT hand at the crossing, late afternoon; background defocused. Medium shot. Akira rubs the tips of his RIGHT index and middle fingers together once. The trace does not smear like ordinary dust. Akira's RIGHT hand only; anatomically correct right index and middle fingers, with the thumb on the correct side. Visible props and environment only: Akira's right index and middle fingers rubbing together once, with the same tiny matte charcoal-dark trace on their tips. No other hand, paper bag, phone, road furniture, or indoor props. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-1: Finger-rub insert; hand and soft clothing/sidewalk cue only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P34 returns to the crossing; residue remains on the same right-hand fingertips and Akira stays at the curb.
 
@@ -1669,6 +1735,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 7. **Pose / action:** The crossing returns to normal. People move on. Akira remains by the curb, looking at his hand. Capture only this instant; specify the visible hand/foot contact exactly as described, with natural weight distribution and no ambiguous multi-action.
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** The ordinary crossing and pedestrians/traffic resuming their routine; Akira remains at the curb looking at his RIGHT hand. No apartment building, notebook, sink, or home props.
+   **Background treatment:** BG-3; Long shot re-establishes ordinary crossing returning to routine. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light.
 
@@ -1676,6 +1743,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Traffic ambience returns.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood crossing, late afternoon; long shot from across the street. Long shot from across the street. The crossing returns to normal. People move on. Akira remains by the curb, looking at his hand. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: The ordinary crossing and pedestrians/traffic resuming their routine; Akira remains at the curb looking at his RIGHT hand. No apartment building, notebook, sink, or home props. Late-afternoon natural daylight with soft neutral street bounce; no dramatic colored rim light. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, weapon, aura, glyph, or new power effect.”
 
+   **Prompt enforcement:** Render at BG-3: Long shot re-establishes ordinary crossing returning to routine. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon crossing axis and only the local props visible in this panel.
 
@@ -1696,6 +1764,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira walking alone with his shoulder bag on the same shoulder; sidewalk and ordinary neighborhood frontage only. No crossing crack, crossing signal, commuter, apartment interior, or home furniture.
+   **Background treatment:** BG-2; Walking home needs sidewalk depth and neighborhood cues. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural exterior light, soft neutral sky fill, ordinary neighborhood colors.
 
@@ -1706,6 +1775,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-2: Walking home needs sidewalk depth and neighborhood cues. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P36 isolates the same RIGHT hand; keep the residue on the tips of the right index and middle fingers. The route remains an ordinary late-afternoon sidewalk.
 
@@ -1727,6 +1797,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand only, with the tiny charcoal-dark trace still on the tips of his right index and middle fingers. Background is a softly blurred sidewalk; no apartment or crossing props.
+   **Background treatment:** BG-0; Hand insert; isolate residue on fingertips. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural exterior light, soft neutral sky fill, ordinary neighborhood colors.
 
@@ -1737,6 +1808,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-0: Hand insert; isolate residue on fingertips. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
@@ -1758,6 +1830,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** The apartment building facade, its ordinary entrance and immediate approach path, Akira approaching with his shoulder bag. No interior furniture, sink, notebook, phone, or pedestrian-crossing details.
+   **Background treatment:** BG-3; Apartment exterior re-establishes destination and transition. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Late-afternoon natural exterior light, soft neutral sky fill, ordinary neighborhood colors.
 
@@ -1768,6 +1841,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-3: Apartment exterior re-establishes destination and transition. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P38 cuts from the exterior building entrance to the apartment entry interior; do not carry street or crossing scenery into the interior.
 
@@ -1789,6 +1863,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Apartment entry door, the immediate interior floor/entry area, and Akira setting down his shoulder bag. No exterior street, crossing, pedestrian signal, notebook, or sink.
+   **Background treatment:** BG-2; Entry interior needs door/floor/bag relationship, simplified. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -1799,6 +1874,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-2: Entry interior needs door/floor/bag relationship, simplified. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P39 moves to the bathroom sink; keep all exterior street and crossing props out of the apartment interior.
 
@@ -1820,6 +1896,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** One ordinary sink, running water, Akira's hands with focus on his RIGHT index and middle fingertips, and only the small dark trace on those two right-hand fingertips. No road, curb, paper bag, notebook, or phone.
+   **Background treatment:** BG-1; Sink/water insert; basin and water only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -1830,6 +1907,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-1: Sink/water insert; basin and water only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
@@ -1851,6 +1929,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Damp skin on Akira's RIGHT hand, especially the tips of the right index and middle fingers where the same tiny trace is now smaller. Sink/water may be softly present at the edge only. No street or other room props.
+   **Background treatment:** BG-0; Extreme hand insert; isolate the shrinking trace. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -1861,6 +1940,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-0: Extreme hand insert; isolate the shrinking trace. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
@@ -1882,6 +1962,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira, the bathroom mirror, and one towel as he dries his hands and checks his reflection. The trace remains only on the RIGHT index and middle fingertips if visible; no road, crossing, or kitchen table.
+   **Background treatment:** BG-2; Bathroom mirror action needs mirror and doorway geometry. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -1892,6 +1973,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-2: Bathroom mirror action needs mirror and doorway geometry. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
@@ -1913,6 +1995,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand turned toward the light; the nearly invisible trace remains on the tips of the right index and middle fingers. No sink clutter, notebook, phone, road, or curb.
+   **Background treatment:** BG-0; Hand against neutral background; no literal room. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -1923,6 +2006,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-0: Hand against neutral background; no literal room. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
@@ -1944,6 +2028,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira seated at the kitchen table, one ordinary notebook and one pencil; the page contains only illegible observational marks. If his right hand is visible, the nearly invisible residue remains confined to the tips of the right index and middle fingers. No bathroom sink, road, crossing, or paper bag.
+   **Background treatment:** BG-2; Notebook scene needs table and kitchen context. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -1954,6 +2039,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-2: Notebook scene needs table and kitchen context. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
@@ -1975,6 +2061,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand beside the open notebook, right palm turning upward; no visible residue. Notebook marks remain illegible. No bathroom, road, curb, or paper bag.
+   **Background treatment:** BG-1; Palm/notebook close-up; tabletop and paper only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -1985,6 +2072,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-1: Palm/notebook close-up; tabletop and paper only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P45 reintroduces one tiny matte fleck at the base of the RIGHT index finger; no cause or meaning is established.
 
@@ -2006,6 +2094,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand resting on the tabletop; one tiny matte charcoal-dark fleck reappearing at the base of the right index finger. No notebook text, road, sink, or other objects unless visible at the frame edge.
+   **Background treatment:** BG-1; Hand fleck insert; tabletop cue only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -2016,6 +2105,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-1: Hand fleck insert; tabletop cue only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P46 follows the same fleck along the side of the RIGHT index finger toward its knuckle; right hand remains still.
 
@@ -2037,6 +2127,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Only the side of Akira's RIGHT index finger, its knuckle direction, intact skin, and the tiny matte charcoal fleck moving upward against gravity. No other hand, room geography, or unrelated prop.
+   **Background treatment:** BG-0; Macro finger insert; isolate movement and skin, no room. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -2047,6 +2138,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-0: Macro finger insert; isolate movement and skin, no room. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P47 widens to include Akira's face and the same raised RIGHT hand; fleck remains tiny.
 
@@ -2069,6 +2161,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 8. **Expression / performance:** Akira: eyes widen slightly, brows lift and draw inward, jaw still; startled stillness rather than panic. His gaze is fixed on his RIGHT index finger.
 
 9. **Environment / props / continuity anchors:** Akira's face and his raised RIGHT hand; his gaze fixed on the tiny fleck moving along the right index finger. Background limited to a soft indoor blur.
+   **Background treatment:** BG-1; Face and raised hand; soft tonal room cue only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -2079,6 +2172,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-1: Face and raised hand; soft tonal room cue only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P48 isolates the RIGHT index-finger knuckle where the fleck disappears beneath intact skin.
 
@@ -2100,6 +2194,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** The intact skin near the knuckle of Akira's RIGHT index finger and the tiny matte fleck disappearing beneath it. No blood, wound, swelling, other hand, or unrelated props.
+   **Background treatment:** BG-0; Skin insert; isolate intact skin and tiny fleck. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -2110,6 +2205,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-0: Skin insert; isolate intact skin and tiny fleck. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P49 shows Akira checking the normal-looking RIGHT hand; no visible mark remains.
 
@@ -2131,6 +2227,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira inspecting his normal-looking RIGHT hand, the open notebook on the table, and only the immediate kitchen-table setting. No visible residue, bathroom sink, road, or crossing.
+   **Background treatment:** BG-2; Medium inspection needs hand, notebook and apartment context. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -2141,6 +2238,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-2: Medium inspection needs hand, notebook and apartment context. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** P50 ends on the RIGHT hand beside the notebook and dark phone; no residue remains visible.
 
@@ -2162,6 +2260,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 8. **Expression / performance:** Akira's ordinary human reaction progresses from routine attention to confusion, urgency, concern, and finally focused disbelief; no power activation or glowing eyes. 
 9. **Environment / props / continuity anchors:** Akira's RIGHT hand beside the open notebook with illegible notes; one dark smartphone screen nearby faintly reflecting part of Akira's face. No visible residue, road, crossing, or bathroom props.
+   **Background treatment:** BG-1; Final hand/notebook/phone reflection; tabletop and phone only. Preserve only the spatial anchors needed for this beat; omit or soften all incidental environment.
 
 10. **Lighting / palette:** Warm-neutral late-afternoon indoor light, soft window fill and realistic skin/material values; no dramatic colored rim light.
 
@@ -2172,6 +2271,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 
 
 
+   **Prompt enforcement:** Render at BG-1: Final hand/notebook/phone reflection; tabletop and phone only. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No photorealism, 3D game render, chibi, face/hair/eye drift, outfit drift, malformed anatomy, extra/missing fingers, duplicated people/props, impossible perspective, readable generated text, speech balloons, logos, watermark, invented symbols, unapproved clues, dramatic glow or effects. Do not show gore, injury detail, projectile, visible attacker, power activation, named ability, or confirmation of the distortion's source.
 15. **Continuity handoff:** Preserve the late-afternoon time, exact right-hand residue continuity, and only the local setting/props visible in this panel.
 
