@@ -87,7 +87,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 ### PANEL 04
 - **Camera:** Medium shot on Soren.
 - **Visual:** Soren slips the plain staff card back into his coat. He takes a seat with a clear view of the entrance rather than standing over Akira.
-- **Dialogue:** Soren: “I'll stay where I can see you.”
+- **Dialogue:** Soren: “The chairs don't wander.”
 - **SFX:** Card slides into pocket.
 - **Image prompt:** Soren Vale with a plain staff card in a common room, understated practical acting, no readable data.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
