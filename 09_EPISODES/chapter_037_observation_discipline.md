@@ -50,7 +50,7 @@ The ending leaves Akira with a modest choice: remain isolated, or accept that le
 
 ## 3. Visual and production direction
 
-Use premium anime-stylized Korean manhwa composition with Japanese anime character identity and painterly full-color environments. The common room should feel lived-in but orderly: shared tables, mismatched chairs, a water station, a public schedule board and ordinary academy notices. Keep the design consistent across panels.
+Use Japanese manga visual storytelling, expressive manga character acting, confident variable-weight linework and painterly full-color environments. Use vertical Webtoon panel layout and scroll rhythm only. The common room should feel lived-in but orderly: shared tables, mismatched chairs, a water station, a public schedule board and ordinary academy notices. Keep the design consistent across panels.
 
 Establish the room's geography early: entrance and corridor at the rear-left, shared table in the center, counter and water station to the right, public noticeboard along the far wall. Akira begins near the entrance with Soren. The candidates occupy one side of the central table. Preserve screen direction when Akira joins them.
 
@@ -65,7 +65,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - **Visual:** The supervised common room is active after the candidate session. Shared tables, a water station and a public noticeboard define the space. Soren enters with Akira; the candidate floor is visible through the corridor behind them.
 - **Dialogue:** —
 - **SFX:** Room tone; cups and chairs.
-- **Image prompt:** Wide premium anime manhwa view of a calm academy common room, shared tables, public noticeboard, water station, Soren and Akira entering, no readable text.
+- **Image prompt:** Wide Japanese manga illustration of a calm academy common room, shared tables, public noticeboard, water station, Soren and Akira entering, no readable text.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 02
@@ -81,7 +81,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - **Visual:** Akira surveys the tables. Most seats are occupied by candidates in small groups; he does not approach them yet.
 - **Dialogue:** Akira: “You make hospitality sound like a perimeter.”
 - **SFX:** —
-- **Image prompt:** Close-up of Akira Kurogane looking across a busy but calm common room, dry expression, premium anime manhwa.
+- **Image prompt:** Close-up of Akira Kurogane looking across a busy but calm common room, dry expression, Japanese manga illustration.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 04
@@ -433,7 +433,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - **Visual:** Akira glances once toward the open doorway. He has not found Amaya; for the first time here, he has allowed other people to share the room without treating them as obstacles.
 - **Dialogue:** Akira (thought): “I still have to find her. I don't have to do it alone.”
 - **SFX:** Quiet room tone.
-- **Image prompt:** Restrained final close-up of Akira looking back toward an ordinary academy common room, thoughtful resolve, premium anime manhwa.
+- **Image prompt:** Restrained final close-up of Akira looking back toward an ordinary academy common room, thoughtful resolve, Japanese manga illustration.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 48
@@ -441,7 +441,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - **Visual:** The four candidates have returned to their separate routines. Akira and Soren continue down the corridor; the common room remains ordinary behind them. The public class card is still visible, but no one waves or promises friendship.
 - **Dialogue:** Soren: “It's one class.” Akira: “I'll take one.”
 - **SFX:** Footsteps fade into the corridor ambience.
-- **Image prompt:** Premium anime manhwa vertical closing shot looking from a quiet academy corridor into a warm common room, Akira Kurogane and Soren Vale walking away in the foreground, four unnamed candidates independently returning to their tasks, generic public lecture card visible, restrained emotional tone, no readable extra text.
+- **Image prompt:** Japanese manga illustration vertical closing shot looking from a quiet academy corridor into a warm common room, Akira Kurogane and Soren Vale walking away in the foreground, four unnamed candidates independently returning to their tasks, generic public lecture card visible, restrained emotional tone, no readable extra text.
 - **Continuity:** Akira remains a provisional escorted observer. No friendship, rank, path, training access, power or Amaya information is gained. Preserve Akira's latest approved outfit and Soren's established design.
 
 ## 5. Chapter-end state and Chapter 038 handoff
