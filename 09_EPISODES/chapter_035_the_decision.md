@@ -510,7 +510,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 53
 - **Camera:** Close-up on Soren's hand signing the undertaking.
 - **Visual:** Soren signs a plain form. His credential rests beside it.
-- **Dialogue / narration:** Soren: “I made the proposal. I'll carry the cost.”
+- **Dialogue / narration:** Soren: “I made the proposal. I'll stand by it.”
 - **SFX:** Pen strokes.
 - **Image prompt:** Close-up of Soren's hand signing a formal sponsor undertaking beside a plain dark access credential, no readable text or signature detail.
 - **Visual execution:** Do not invent a name signature, rank or ID number.
@@ -550,7 +550,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 58
 - **Camera:** Vertical wide shot down the marked corridor toward the public concourse.
 - **Visual:** Soren walks beside Akira, not ahead. Akira follows the marked route with the closed bag in his custody. The review chamber door closes behind them; the registry desk remains visible in the middle distance.
-- **Dialogue / narration:** Soren: “For now, observation is the only door they've opened.”
+- **Dialogue / narration:** Soren: “Come on. The common area is this way.”
 - **SFX:** Door latch; footsteps.
 - **Image prompt:** Vertical Japanese manga-style corridor composition, Akira in his exact canonical black zip-front hoodie outfit carrying a closed bag, Soren walking beside him, modest administrative wing and marked route toward the public concourse. Keep the corridor simplified beyond the door, credential and two figures; expressive restrained acting, confident linework, no text.
 - **Visual execution:** End on a limited but tangible change: Akira has a conditional route forward, Soren has paid a procedural cost, and one evidence request has entered a narrow audit queue. No Amaya location, Astaroth lead, mystery watcher or power reveal.
