@@ -859,7 +859,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** NONE.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** One nearly empty bread bag with a single heel inside, flat shopping list, ordinary counter/cabinets and partial dining table.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Early morning window light from established side, soft warm practical fill.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Refrigerator hum.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -879,7 +879,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** One foot crosses threshold, shoulders relaxed, head tilts slightly toward bread bag; arms hang naturally.
 8. **Expression / performance:** Sleepy but observant, neutral mouth and half-lidded eyes.
 9. **Environment / props:** Same bread bag and list on counter, same kitchen; no new food.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light on Akira's face, warm practical fill.
 11. **Motion / effects:** One natural step.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “We have bread.”. SFX/ambience: Soft footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -899,7 +899,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Right hand lightly lifts/holds bag edge without tearing; thumb and fingers pinch plastic naturally.
 8. **Expression / performance:** Face not visible; comic timing supplied by the tiny portion.
 9. **Environment / props:** One bread heel only, same transparent bread bag, same counter/list edge.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft window light with gentle plastic highlights.
 11. **Motion / effects:** Subtle bag crinkle only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Technically.”. SFX/ambience: CRINKLE.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -919,7 +919,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya advances carefully with one plate in each hand, wrists level; Akira turns head toward her.
 8. **Expression / performance:** Amaya calm and practical; Akira mildly wary.
 9. **Environment / props:** Exactly two plates, one bread bag and counter; no unexplained doorway.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light, warm domestic fill.
 11. **Motion / effects:** One measured step only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “That's yours.”. SFX/ambience: Ceramic clink.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -939,7 +939,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Head angles from bread toward Amaya; shoulders relaxed; hands outside crop.
 8. **Expression / performance:** One brow slightly lifted, mouth barely open; dry disbelief, not a grimace.
 9. **Environment / props:** Black jacket collar, white T-shirt, soft kitchen background.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm soft morning light, clear deep-black irises.
 11. **Motion / effects:** Tiny eye/head movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “You have a generous definition of breakfast.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -959,7 +959,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** She lowers a plate to counter; fingers release naturally after contact; shoulders relaxed.
 8. **Expression / performance:** Matter-of-fact, gentle; brows neutral, no smug smile.
 9. **Environment / props:** Exactly two plates now at counter/table boundary; bread remains minimal.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning daylight with warm interior fill.
 11. **Motion / effects:** Plate touches counter, then hand relaxes.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You said you weren't hungry yesterday.”. SFX/ambience: TAP.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -979,7 +979,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Akira's hand reaches but stops before bowl; Amaya's hands guide bowl into middle without overlapping his arm.
 8. **Expression / performance:** Akira slightly intent; Amaya composed with subtle teasing eyes.
 9. **Environment / props:** One small bowl with modest fruit count, plates and bread heel unchanged.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning window light, gentle plate/bowl shadows.
 11. **Motion / effects:** Bowl slides a short distance only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “Eat something useful.”. SFX/ambience: SHK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -999,7 +999,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Right fingertips nudge fruit into a neat pattern; left hand remains outside frame; no food lifted high.
 8. **Expression / performance:** Face not visible.
 9. **Environment / props:** One plate, one bread portion, modest fruit count; bowl nearby but not duplicated.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light from window, gentle plate shadow.
 11. **Motion / effects:** Small fingertip placement only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Small plate scrape.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1019,7 +1019,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Head steady, chin subtly lowered; no visible hand action.
 8. **Expression / performance:** Knowing, unimpressed but affectionate; no glow or stern glare.
 9. **Environment / props:** Soft kitchen blur; violet eyes and earring/hair edge anchor identity.
-   **Background treatment:** BG-00; BG-0 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Natural morning light, clear iris detail.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “That doesn't create more food.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1039,7 +1039,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Right hand carefully moves one fruit piece while left hand steadies plate at rim; torso leans forward slightly.
 8. **Expression / performance:** Deadpan, eyes focus on food, brows neutral; takes the arrangement seriously.
 9. **Environment / props:** Same plate/bread/fruit count established in P08; small bowl nearby.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light, warm neutral palette.
 11. **Motion / effects:** One fruit piece repositioned.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “It creates the impression of abundance.”. SFX/ambience: TAP.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1059,7 +1059,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya makes one clean cut through remaining bread; knife stays on counter/plate surface, fingers curled safely away; places one portion on Akira's plate.
 8. **Expression / performance:** Calmly decisive; Akira watches from frame edge with attentive deadpan.
 9. **Environment / props:** Remaining bread divided into two fair portions; knife and plate; no extra loaf.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning window light and kitchen fill.
 11. **Motion / effects:** One clean cutting action only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “Then let's improve the actual abundance.”. SFX/ambience: KNIFE TAP.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1079,7 +1079,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Head inclines slightly to plate; shoulders relaxed; hands out of crop.
 8. **Expression / performance:** Brief downward glance, almost imperceptible acceptance; dry expression remains.
 9. **Environment / props:** Plate with fair bread portion, no additional food.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light across face, no hard shadow.
 11. **Motion / effects:** Minimal eye movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “A devastating counterargument.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1099,7 +1099,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya checks household list with one hand; Akira slips toward bathroom in background without running or touching her.
 8. **Expression / performance:** Amaya matter-of-fact; Akira quietly opportunistic.
 9. **Environment / props:** Refrigerator on kitchen wall, one household list, closed bathroom door; compact apartment dimensions.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Same morning window light, warm kitchen fill.
 11. **Motion / effects:** Akira takes one quick ordinary step; Amaya turns slightly.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “Bathroom's mine first.”. SFX/ambience: Magnet click.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1119,7 +1119,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Weight on back foot, shoulders loose; hand rests on handle but does not turn it; feet stable.
 8. **Expression / performance:** Calm argumentative confidence; not angry.
 9. **Environment / props:** Closed bathroom door, simple handle and short hallway.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft natural interior daylight.
 11. **Motion / effects:** No door movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I was here first.”. SFX/ambience: Door handle click.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1139,7 +1139,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Head steady, shoulders composed, no big gesture.
 8. **Expression / performance:** One eyebrow raised, eyes steady, lips neutral; dry sibling teasing.
 9. **Environment / props:** Lavender cardigan and black high-neck top, corridor/kitchen blurred behind.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm morning light with natural hair highlights.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You walked past it twice.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1159,7 +1159,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Pauses upright; slight head tilt only; hands relaxed, not making grand gesture.
 8. **Expression / performance:** Mock-serious calm; brows level, mouth straight, eyes evaluate Amaya.
 9. **Environment / props:** Same black jacket collar and bathroom handle; no new prop.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft even morning light.
 11. **Motion / effects:** Still beat.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Those were reconnaissance passes.”. SFX/ambience: Silence.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1179,7 +1179,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya passes without pushing/touching Akira and closes door with one hand; Akira remains still, hands by sides.
 8. **Expression / performance:** Amaya matter-of-fact; Akira blankly surprised but not distressed.
 9. **Environment / props:** Same bathroom door/handle and narrow corridor.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm natural interior daylight.
 11. **Motion / effects:** Door swings shut normally; no slam.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “Denied.”. SFX/ambience: CLICK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1199,7 +1199,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Natural one-hand grip; thumb placed along phone edge, other fingers supporting back; correct hand anatomy.
 8. **Expression / performance:** Face not visible; thought conveyed in lettering only.
 9. **Environment / props:** Same phone and canonical black sleeve; closed bathroom door blurred behind.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft daylight reflection; avoid glare over whole display.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “A procedural failure.”. SFX/ambience: Phone tap.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1219,7 +1219,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Slight forward lean, elbows near table edge; one hand holds list, other sorts/pivots paper.
 8. **Expression / performance:** Focused and methodical, not dramatic.
 9. **Environment / props:** One sheet grocery list and pencil; no extra paperwork.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Morning light, warm domestic fill.
 11. **Motion / effects:** Small paper rearrangement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “We need groceries.”. SFX/ambience: Paper shuffle.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1239,7 +1239,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** No person visible; Akira may be implied as list owner, but no hand required.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** Same sheet, doodle positions stable for P21–23.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning window light; gentle paper shadow.
 11. **Motion / effects:** Static insert.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Pencil tap.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1259,7 +1259,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Akira gestures minimally toward list with one hand; Amaya looks down at additions.
 8. **Expression / performance:** Akira straight-faced; Amaya restrained disbelief, not angry.
 9. **Environment / props:** Same grocery list with doodles, pencil, table; no additional papers.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light, warm fill.
 11. **Motion / effects:** Small hand gesture only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “Those aren't essentials.”. SFX/ambience: Paper slide.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1279,7 +1279,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Natural pencil grip with thumb/index/middle fingers; pencil crosses out other snack marks, not the final one.
 8. **Expression / performance:** Face not visible; decisive practical gesture.
 9. **Environment / props:** Same grocery list/pencil; doodle layout stays fixed.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light, paper texture illustrated not photorealistic.
 11. **Motion / effects:** One pencil stroke only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “One.”. SFX/ambience: SCRITCH.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1299,7 +1299,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Eyes lower toward the list; shoulders relaxed; no large gesture.
 8. **Expression / performance:** Mock solemnity, restrained acceptance; no exaggerated pout.
 9. **Environment / props:** Same list with one remaining snack mark.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm soft daylight.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “A narrow victory.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1319,7 +1319,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Akira holds his spoon near the bowl and continues eating. Amaya's hand has just placed one plain envelope and one folded note beside the grocery list; her other arm remains relaxed. The school bag stays closed on the chair.
 8. **Expression / performance:** Akira is calm and absorbed in breakfast, unaware of the papers. Amaya's expression is composed and discreet, with no staged or sentimental gesture.
 9. **Environment / props:** One bowl and spoon, grocery list, one envelope, one folded note, one closed school bag on the adjacent chair, table and counter. Papers remain separate from the bag.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft natural morning window light with warm interior fill; consistent with P19–23.
 11. **Motion / effects:** A single small hand movement completing the placement; no effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Spoon against bowl.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1339,7 +1339,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Akira leans slightly toward table; eyes move first before head turns; hands not yet opening envelope.
 8. **Expression / performance:** Curious, cautious; no alarm or suspicion.
 9. **Environment / props:** Plain unmarked envelope, folded note, same grocery list; no cash shown.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning daylight and warm interior fill.
 11. **Motion / effects:** Small eye/head movement only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “What's this?”. SFX/ambience: Paper touch.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1359,7 +1359,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Continues putting away one plate as she speaks; one hand supports plate, other guides it into rack.
 8. **Expression / performance:** Ordinary caring tone, gaze not fixed on Akira or money.
 9. **Environment / props:** Dish rack, one plate, same envelope/note on nearby table.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft warm morning key with window fill.
 11. **Motion / effects:** One plate placement only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “For anything you need at school.”. SFX/ambience: Ceramic clink.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1379,7 +1379,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Akira holds envelope edges naturally with both hands or one supporting hand, not extracting cash; fingers distinct.
 8. **Expression / performance:** No face; deliberate restrained reveal.
 9. **Environment / props:** Plain envelope, folded cash, separate folded note, grocery list edge.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light; paper texture stylized, not photorealistic.
 11. **Motion / effects:** Envelope opens slightly only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Paper rustle.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1399,7 +1399,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** He closes envelope carefully, holding it low; no throwing, pushing or dramatic movement.
 8. **Expression / performance:** Humor drains; eyes lower, jaw tightens slightly, shoulders remain controlled; no tears.
 9. **Environment / props:** Same envelope and folded note; grocery list nearby.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm interior key, soft window fill; no hard shadow.
 11. **Motion / effects:** Small closing motion only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I can manage.”. SFX/ambience: Soft paper fold.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1419,7 +1419,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya sets container down with one hand, other relaxed; fingers release after base contacts tabletop.
 8. **Expression / performance:** Calm “I know” tone, no pity; Akira listens.
 9. **Environment / props:** Same closed envelope, folded note, grocery list, single practical food container.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm morning interior light.
 11. **Motion / effects:** One container placement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “I know.”. SFX/ambience: Container set down.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1439,7 +1439,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Head level, shoulders relaxed, gaze meets Akira briefly.
 8. **Expression / performance:** Gentle firmness, direct but not patronizing; small calm mouth movement.
 9. **Environment / props:** Star earring, cardigan and black high-neck top; container/envelope out of focus below.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm key with soft window fill; natural eye color.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You don't have to turn every bit of help into a debt.”. SFX/ambience: Quiet room tone.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1459,7 +1459,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Head turns toward window, gaze away from envelope/Amaya; jaw relaxed but set.
 8. **Expression / performance:** Controlled discomfort, brows subtly drawn; no tears or melodrama.
 9. **Environment / props:** Same envelope, note, grocery list; kitchen window softly visible.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm daylight across profile with cool soft shadow.
 11. **Motion / effects:** Tiny gaze shift only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I don't like being a burden.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1479,7 +1479,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Both sit naturally; hands rest near own place settings, not reaching for each other.
 8. **Expression / performance:** Amaya sincere and direct; Akira listens without interrupting, gaze held.
 9. **Environment / props:** Envelope, note, grocery list and container remain on table.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light with restrained warmth.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You're my brother. That's not a bill.”. SFX/ambience: Chair creak.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1499,7 +1499,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Right palm/fingertips slide envelope halfway across table then stop; fingers relaxed, thumb aligned.
 8. **Expression / performance:** No face; hesitant action conveys reluctance.
 9. **Environment / props:** Same plain envelope, folded note separate, grocery list edge.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm soft light and table shadows.
 11. **Motion / effects:** Short paper slide only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Paper slide.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1519,7 +1519,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** One index finger nudges envelope back toward Akira; other fingers rest naturally; no forceful push.
 8. **Expression / performance:** Calm and lightly practical; gaze remains on Akira.
 9. **Environment / props:** Same envelope, folded note, list and food container.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm morning light.
 11. **Motion / effects:** Small finger nudge only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “Take it. You can buy the groceries next time.”. SFX/ambience: TAP.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1539,7 +1539,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Akira guides the envelope into the bag's main compartment with one hand and steadies the opening with the other if visible. Freeze as he finishes inserting it; the bag remains on the chair.
 8. **Expression / performance:** Dry humor returns; expression is understated and less guarded.
 9. **Environment / props:** Same school bag from P24, same envelope, grocery list on the table. No wallet, receipt, or extra cash.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm natural morning daylight, continuous with P24–34.
 11. **Motion / effects:** One insertion followed by the zipper closing; no motion effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I'll keep the receipt.”. SFX/ambience: ZIP.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1559,7 +1559,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya extends the same closed container; Akira receives with both hands or one supporting hand; show a single clear handoff. The school bag remains closed and stationary on the chair.
 8. **Expression / performance:** Both share faint brief smiles; sibling affection stays grounded.
 9. **Environment / props:** Same container from P29, envelope inside Akira's closed school bag on the chair beside him, grocery list and table.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft warm morning light.
 11. **Motion / effects:** Small hand-to-hand transfer only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “I expected nothing less.”. SFX/ambience: Container lid click.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1579,7 +1579,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** No character needs to be visible; bag belongs to Amaya.
 8. **Expression / performance:** NONE.
 9. **Environment / props:** Amaya's ordinary handbag, closed and already prepared; Akira's separate school bag closed on the dining chair; no contents exposed.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Morning light slightly later/brighter than opening scenes.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Clock tick.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1599,7 +1599,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya checks only ordinary bag contents briefly; Akira remains in kitchen opening, does not approach or take Amaya's handbag; his own closed school bag remains on the dining chair.
 8. **Expression / performance:** Akira casual but attentive; Amaya composed and focused.
 9. **Environment / props:** Amaya's handbag is being checked; Akira's closed school bag remains on the dining chair in the kitchen background. No item close-up or new clue.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Morning daylight slightly brighter, consistent with P37.
 11. **Motion / effects:** Small bag check only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Going somewhere?”. SFX/ambience: Bag clasp.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1619,7 +1619,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** She pauses briefly before answering, posture upright and composed.
 8. **Expression / performance:** Eyes steady but slightly guarded; no visible fear; lips form short line.
 9. **Environment / props:** Silver-lavender hair, violet eyes, star earrings, lavender cardigan, black high-neck top; bag strap.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning window light, natural hair highlights, no supernatural rim.
 11. **Motion / effects:** Small pause only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “I have something to take care of.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1639,7 +1639,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Akira stays inside by kitchen opening, body still, gaze fixed on her expression; hands relaxed.
 8. **Expression / performance:** Concerned and attentive; no sarcastic smile.
 9. **Environment / props:** Amaya strap/shoulder foreground; Akira's own closed school bag remains on the dining chair behind him, not in his hands.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light and neutral interior fill.
 11. **Motion / effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Should I come with you?”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1659,7 +1659,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Hand rests on handle with natural five-finger grip; no turning/opening motion yet.
 8. **Expression / performance:** Face partial, composed and firm.
 9. **Environment / props:** Same simple entrance handle, canonical lavender cardigan cuff.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning daylight from interior side.
 11. **Motion / effects:** NONE; door remains still.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “No. Not today.”. SFX/ambience: Handle movement.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1679,7 +1679,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Both face each other, neither blocks the other's path; Amaya holds bag strap, Akira lightly rests against doorway.
 8. **Expression / performance:** Akira dry and curious; Amaya lightly amused but careful; no broad laugh.
 9. **Environment / props:** Same closed door and Amaya's handbag; Akira's closed school bag remains on the dining chair in the kitchen background.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light, gentle interior warmth.
 11. **Motion / effects:** Minimal head/eye movement.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “That's suspiciously vague.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1699,7 +1699,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Adjusts strap once with one hand; other arm relaxed; torso angled toward door.
 8. **Expression / performance:** Soft controlled reassurance; small genuine look, not an ominous smile.
 9. **Environment / props:** Same handbag strap, silver-lavender hair, violet eyes and star earrings; Akira's closed school bag remains on the dining chair off-frame.
-   **Background treatment:** BG-01; BG-1 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light on face; natural cool hair shadows.
 11. **Motion / effects:** Single strap adjustment.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “I'll be back.”. SFX/ambience: Strap shift.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1719,7 +1719,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya's foot moves beyond threshold, bag on same shoulder; Akira remains inside with casual posture, calls after her.
 8. **Expression / performance:** Akira ordinary sibling tone; Amaya replies off-panel, unhurried.
 9. **Environment / props:** Same plain door, short hall and Amaya's handbag; Akira's closed school bag remains on the dining chair inside; no watcher visible from inside.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Natural morning light from hallway, warm interior fill.
 11. **Motion / effects:** Door in normal closing motion only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Don't forget the groceries.”. SFX/ambience: CLICK.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1739,7 +1739,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Walks at ordinary pace, arms relaxed, handbag on the same side/shoulder established in P44.
 8. **Expression / performance:** Neutral and unaware, gaze toward her destination; no glance toward camera.
 9. **Environment / props:** Same residence facade and Amaya's handbag; no necklace, pendant, or object beneath her clothing is visible.
-   **Background treatment:** BG-03; BG-3 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-3; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Morning daylight consistent with P37–44.
 11. **Motion / effects:** Natural walking only.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Distant traffic, footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1759,7 +1759,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya walks at an ordinary pace. The observer remains partly concealed and does not approach.
 8. **Expression / performance:** Amaya is unaware and looks toward her destination. The observer's expression and intention cannot be seen.
 9. **Environment / props:** Same ordinary road, building edge and sidewalk established in P45. The observer is only an indistinct, partially occluded presence; do not add identifying visual details.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral morning daylight, ordinary city colors; no noir treatment.
 11. **Motion / effects:** Amaya walking; observer stationary; no effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Traffic passing.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1779,7 +1779,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Watcher raises phone with a natural one-hand grip, keeping distance; Amaya continues walking unaware.
 8. **Expression / performance:** No face/identity for watcher; Amaya neutral and unaware.
 9. **Environment / props:** Plain phone with screen turned away or unreadable; same street and Amaya bag.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Ordinary daylight reflections, no colored glow.
 11. **Motion / effects:** Phone lifts once and steadies.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Soft phone vibration.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1799,7 +1799,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** One hand holds phone steadily; thumb at side, other fingers support back, five natural fingers if visible.
 8. **Expression / performance:** No face visible; no emotion or readable operator.
 9. **Environment / props:** Same generic phone, no brand; screen contains only one abstract line/bar with no labels/icons/symbols or result.
-   **Background treatment:** BG-00; BG-0 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Ordinary daylight reflection; no colored light spilling onto hand.
 11. **Motion / effects:** Indicator appears/pauses; no animated projection in room.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: BIP.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1819,7 +1819,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** Amaya walks naturally with her head facing her destination and hands relaxed; no object is carried other than her established handbag.
 8. **Expression / performance:** Neutral and unaware; no glance toward camera or observer.
 9. **Environment / props:** Ordinary sidewalk and street background; canonical outfit and handbag only.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning daylight, natural street colors.
 11. **Motion / effects:** Ordinary walking only; no supernatural effects.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: Footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
@@ -1839,7 +1839,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
 7. **Pose / action:** The observer holds the phone steady and directs it at Amaya. Amaya continues walking, unaware; no one approaches.
 8. **Expression / performance:** Amaya's distant body language is neutral. The observer's expression is not visible.
 9. **Environment / props:** Same phone with one abstract line/bar, same sidewalk and Amaya's handbag. The Moonveil Pendant remains at home and is not visible or involved.
-   **Background treatment:** BG-02; BG-2 Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
+   **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Ordinary daylight, restrained contrast; no ominous color cast or glow.
 11. **Motion / effects:** The abstract indicator pauses; no result or data appears.
 12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX/ambience: BIP… silence.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
