@@ -130,43 +130,43 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 **Ending:** Akira asks to be shown where he is allowed to stand. He and Soren leave along the marked route toward the public concourse. No Amaya location, new clue, power reveal or mystery watcher appears.
 
-## CHAPTER 036 — THE WEAKEST CANDIDATE
+## CHAPTER 036 — THE FIRST MEASURE
 
-**Purpose:** Make Akira's physical and technical limitations visible in a fair comparison.
+**Purpose:** Give Akira a fair, non-combat comparison with an awakened trainee while preserving his observer-only status and unresolved injury.
 
-**Conflict:** During a basic candidate exercise, Akira cannot match the speed, reinforcement, or reaction time of awakened trainees.
+**Conflict:** Akira can identify the visible order of a controlled Aura exercise, but understanding foot placement and timing does not give him the conditioning, trained technique or medical clearance to reproduce it.
 
-**Character development:** He stops pretending that clever observations alone will protect him. He accepts that he must build fundamentals.
-
-**Key scenes:**
-- Candidates complete a simple obstacle and response course.
-- Akira misjudges the speed of an Aura-enhanced trainee and loses the first exchange.
-- He attempts to compensate with prediction but is caught by a feint.
-- The instructor explains that reading an opponent is useless if the body cannot respond in time.
-- Akira notices a repeated footwork error in one trainee but cannot exploit it physically.
-- A candidate offers unsolicited advice; Akira initially rejects it, then asks one specific follow-up question.
-- The board places him at the bottom of the provisional group, with the result marked as a baseline rather than a permanent rank.
-
-**Cliffhanger:** Akira signs up for the earliest available fundamentals session.
-
-## CHAPTER 037 — THE FIRST TRAINING
-
-**Purpose:** Begin Akira's physical and tactical training without granting supernatural shortcuts.
-
-**Conflict:** Akira's first session focuses on balance, footwork, falling safely, and defensive positioning. He wants to move on to weapon training, but the instructor refuses.
-
-**Character development:** He learns that discipline is repetitive and often unglamorous. His motivation is tested by small failures rather than one dramatic defeat.
+**Character development:** Frustration briefly tempts him to measure himself against the trainee. He chooses to keep observing and records the specific sequence instead of attempting it.
 
 **Key scenes:**
-- Warm-up and movement screening reveal uneven conditioning and inefficient habits.
-- The instructor demonstrates stance, distance management, and safe disengagement.
-- Akira repeatedly steps too far forward when trying to counter.
-- A paired drill exposes his habit of staring at an opponent's hands instead of reading the whole body.
-- He asks to use a katana; the instructor explains that weapon training comes after safe movement and supervised fundamentals.
-- Akira records three corrections in a small notebook.
-- A quiet end beat shows him practicing one footwork sequence alone after the session.
+- Soren escorts Akira to the familiar candidate-floor gallery; the access check is brief and the boundary is visually clear.
+- Candidate A performs a low-impact sequence against a padded target: set the foot, transfer weight, make controlled contact, release and reset.
+- Akira identifies the order of the movement through ordinary observation and notices the floor markers.
+- Candidate D makes one dismissive remark; Akira answers without escalating.
+- Candidate A briefly acknowledges Akira's observation across the boundary, without creating a friendship or rivalry.
+- The instructor reinforces the distinction between studying a sequence and being cleared to attempt it.
+- Akira records foot placement, distance and reset as the limits of what he has actually learned.
 
-**Cliffhanger:** The instructor adds a new rule to Akira's training card: “No weapon until control is consistent.”
+**Ending:** Akira leaves with Soren, still Stage 0 and unclassified, with no physical practice or new access. His learning objective is specific observation, not imitation.
+
+## CHAPTER 037 — THE COMMON TABLE
+
+**Purpose:** Give Akira his first ordinary social contact with the candidates without granting status, friendship or field access.
+
+**Conflict:** Akira wants to join a shared table but remains a supervised visitor. Candidate D questions why he is there and what he expects the institution to do for him.
+
+**Character development:** Akira states plainly that he is trying to find Amaya and expects the academy to teach him what he does not know. He allows others to share the room without treating them as obstacles.
+
+**Key scenes:**
+- Soren establishes the public common-room boundary with one concise reminder and remains nearby rather than policing Akira through repeated dialogue.
+- Candidate C offers Akira a seat; Candidate D remains skeptical.
+- Akira answers that he is looking for his sister without giving private details or implying that the candidates know anything about her.
+- The candidates reveal distinct motives through their actions and interruptions: Candidate A wants to be useful, Candidate B values reliable tools, Candidate C wants to understand spirits before judging them, and Candidate D fears becoming a burden.
+- A small joke about the common-room kettle lets the group relax without turning the scene into an instant friendship.
+- Candidate D warns Akira not to mistake a seat for field standing; Akira accepts the boundary.
+- Soren agrees to register Akira for one public introductory Eidolon class with Soren present. This is separate from the later supervised public-service handover observation in Chapter 038.
+
+**Ending:** Akira leaves with one limited class to attend, not a new rank, path, training privilege or promise of friendship. Amaya remains missing and his search remains the central objective.
 
 ## CHAPTER 038 — THE PAIN OF WEAKNESS
 
