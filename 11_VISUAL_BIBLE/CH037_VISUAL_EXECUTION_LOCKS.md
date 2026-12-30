@@ -1,7 +1,7 @@
 # CHAPTER 037 — THE COMMON TABLE — VISUAL EXECUTION LOCKS
 
 **Status:** DRAFT — detailed panel locks authored under delegated creative development; publisher review pending.  
-**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `a6b3f66734978f727cc006a51d5ccdabcc94723e`  
+**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `294826a3ee37fde545a04e2f2cb7cbf4b9ec48b1`  
 **Panel count:** 48 narrative panels · **Required fields:** 16 per panel · **Total fields:** 768  
 **Visual authority:** Japanese manga drawing, expression, linework and storytelling; vertical Webtoon panel layout and scroll rhythm only.  
 **Generation gate:** one panel at a time; no artwork, lineart, color, lettering or final QC is claimed by this text lock.
@@ -1628,7 +1628,7 @@
 
 11. **Motion and effects:** NONE unless a small physical motion is explicitly described in the source panel. Physical motion only as described in the source; no decorative speedlines, particles, glow or blur. SFX are lettering/audio notes, not visual text.
 
-12. **Dialogue / narration / SFX:** Dialogue/narration (lettering added later, exact wording): Soren: “It's one class.” Akira: “I'll take one.”. SFX / ambience: Footsteps fade into the corridor ambience. Speaker order follows the source; off-panel speaker is identified in the source line. Do not render any lettering, balloon, caption, sign or readable UI in the artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX / ambience: Footsteps fade into the corridor ambience. No lettering in the generated image.
 
 13. **Image-generation prompt:** Japanese manga illustration vertical closing shot looking from a quiet academy corridor into a warm common room, Akira Kurogane and Soren Vale walking away in the foreground, four unnamed candidates independently returning to their tasks, generic public lecture card visible, restrained emotional tone, no readable extra text. Japanese manga visual storytelling, expressive and individually designed faces, confident variable-weight linework, full-color painterly anime illustration, vertical Webtoon panel layout only. No text in the generated art. Preserve exact visible identity and costume references listed in Field 6. Match the source camera and single action, preserve the described props and environment anchors, and leave clean negative space for later English lettering. No text, logos, watermark or speech balloons.
 
