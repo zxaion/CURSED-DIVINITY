@@ -1,7 +1,7 @@
 # CHAPTER 037 — THE COMMON TABLE — VISUAL EXECUTION LOCKS
 
 **Status:** DRAFT — detailed panel locks authored under delegated creative development; publisher review pending.  
-**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `d5e180a53d76dba6c49bd121be59cf242b18f6c9`  
+**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `7dd233fc6e32db1be77cdc2bf04f29280367d355`  
 **Panel count:** 48 narrative panels · **Required fields:** 16 per panel · **Total fields:** 768  
 **Visual authority:** Japanese manga drawing, expression, linework and storytelling; vertical Webtoon panel layout and scroll rhythm only.  
 **Generation gate:** one panel at a time; no artwork, lineart, color, lettering or final QC is claimed by this text lock.
@@ -132,7 +132,7 @@
 
 11. **Motion and effects:** NONE unless a small physical motion is explicitly described in the source panel. Physical motion only as described in the source; no decorative speedlines, particles, glow or blur. SFX are lettering/audio notes, not visual text.
 
-12. **Dialogue / narration / SFX:** Dialogue/narration (lettering added later, exact wording): Soren: “I'll stay where I can see you.”. SFX / ambience: Card slides into pocket. Speaker order follows the source; off-panel speaker is identified in the source line. Do not render any lettering, balloon, caption, sign or readable UI in the artwork.
+12. **Dialogue / narration / SFX:** Soren: “The chairs don't wander.” SFX / ambience: Card slides into pocket. Add English lettering later; do not render text in the artwork.
 
 13. **Image-generation prompt:** Soren Vale with a plain staff card in a common room, understated practical acting, no readable data. Japanese manga visual storytelling, expressive and individually designed faces, confident variable-weight linework, full-color painterly anime illustration, vertical Webtoon panel layout only. No text in the generated art. Preserve exact visible identity and costume references listed in Field 6. Match the source camera and single action, preserve the described props and environment anchors, and leave clean negative space for later English lettering. No text, logos, watermark or speech balloons.
 
