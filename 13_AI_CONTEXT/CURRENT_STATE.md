@@ -2023,6 +2023,7 @@ Last updated: 2026-12-30
 - [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival, chapter completion and publication/release remain separate pending gates. Chapter 011 remains DRAFT.
 ## Chapter 035 — The Decision (2026-12-30)
 - [x] Revised the 58-panel English master for clearer character motivation, tighter procedural dialogue, Soren's deliberate sponsor choice and Akira's restrained reaction.
+- [x] The cuff-straightening / silent-reaction beat is explicitly marked USULAN and remains subject to owner confirmation.
 - [x] Corrected Saga I metadata to The Broken Moon and normalized chapter visual direction to Japanese manga drawing/storytelling with vertical Webtoon panel layout only.
 - [x] Clarified access-reader continuity: muted green confirmation at P05; muted amber restriction state at P55.
 - [x] Created 11_VISUAL_BIBLE/CH035_VISUAL_EXECUTION_LOCKS.md with 58 sequential panel entries and 16 fields each (928 fields).
