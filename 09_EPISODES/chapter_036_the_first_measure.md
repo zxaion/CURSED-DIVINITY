@@ -72,7 +72,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 - **Visual:** Soren leads Akira along the same supervised corridor from Chapter 035. The open partition ahead reveals the familiar observation gallery; Soren does not stop to repeat the visitor rules.
 - **Dialogue / narration:** Soren: “Gallery's open. This way.”
 - **SFX:** Distant padded impacts.
-- **Image prompt:** Akira in canonical black zip hoodie outfit walking beside Soren through an underground facility corridor toward a practical training floor, premium anime manhwa.
+- **Image prompt:** Akira in canonical black zip hoodie outfit walking beside Soren through an underground facility corridor toward a practical training floor, Japanese manga illustration with vertical Webtoon panel layout.
 - **Visual execution:** Establish direction of travel and preserve Akira's closed bag.
 
 ### PANEL 02
@@ -496,7 +496,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 - **Visual:** Akira and Soren continue down the supervised corridor. Akira holds his notebook closed in one hand; his bag remains shut at his side. Behind them, the candidate floor carries on without ceremony.
 - **Dialogue / narration:** Akira (thought): “Foot. Distance. Reset. That's what I've got.”
 - **SFX:** Footsteps fade beneath distant training sounds.
-- **Image prompt:** Cinematic vertical corridor shot of Akira and Soren walking away from a practical underground training floor, Akira holding a closed notebook and black bag, restrained reflective mood, premium anime manhwa.
+- **Image prompt:** Cinematic vertical corridor shot of Akira and Soren walking away from a practical underground training floor, Akira holding a closed notebook and black bag, restrained reflective mood, Japanese manga illustration with vertical Webtoon panel layout.
 - **Visual execution:** No cliffhanger figure, power flare, pendant reveal or new mystery insert. End on a concrete shift in Akira's approach: observation and evidence before imitation.
 
 ## 5. Chapter-end state and Chapter 037 handoff
