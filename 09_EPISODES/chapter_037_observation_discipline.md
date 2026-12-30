@@ -433,7 +433,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - **Visual:** Akira glances back toward the table. Candidate C slides the leaflet into the public stack; Akira watches for a beat, then turns to follow Soren. His shoulders ease slightly, but he does not smile for the room.
 - **Dialogue:** —
 - **SFX:** Quiet room tone.
-- **Image prompt:** Restrained final close-up of Akira looking back toward an ordinary academy common room, thoughtful resolve, Japanese manga illustration.
+- **Image prompt:** Restrained close-up of Akira glancing back toward the ordinary academy common room; Candidate C's hand slides a public leaflet into the shared stack in soft background, thoughtful but understated Japanese manga illustration.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
 
 ### PANEL 48
