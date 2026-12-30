@@ -510,7 +510,7 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 - Akira remains Stage 0, unclassified, with no path, power or supernatural perception.
 - Amaya remains missing and off-page. The three existing information processes retain their prior separate statuses.
 - Moonveil Pendant remains wrapped, passive, concealed inside Akira's closed bag and in his custody.
-- Chapter 037 should develop a non-physical fundamental such as observation discipline, evidence logging or procedural literacy while physical practice remains on hold. A measurable improvement can be accuracy or consistency of recorded observations, not bodily performance. Do not imply Eidolon awakening.
+- Chapter 037 moves to a social, non-physical beat in the supervised common room. Akira remains an observer; no physical practice, assessment or Eidolon awakening is implied.
 
 ## 6. Production and continuity QA
 
