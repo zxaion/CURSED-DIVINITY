@@ -7,7 +7,7 @@
 **Chapter range:** 031–060  
 **Language master:** English  
 **Production target:** 45–70 narrative panels per episode  
-**Visual direction:** Premium anime-stylized Korean WEBTOON, following the approved Visual Bible and character references.
+**Visual direction:** Japanese manga drawing, acting, expression, linework and visual storytelling; vertical Webtoon panel layout and scroll rhythm only, following the approved Visual Bible and character references.
 
 ## 1. Block purpose
 
@@ -110,24 +110,25 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 **Cliffhanger:** A sealed diagnostic copy is automatically routed to a restricted research desk.
 
-## CHAPTER 035 — NO CLASSIFICATION
+## CHAPTER 035 — THE DECISION
 
-**Purpose:** Confirm that Akira does not fit the standard six-path classification.
+**Purpose:** Convert Chapter 034's incomplete, multi-axis evaluation into a concrete but narrow institutional decision without granting Akira candidate, operative, training or field status.
 
-**Conflict:** The assessment committee disagrees over whether Akira should remain a candidate, be treated as a civilian witness, or be placed under observation.
+**Conflict:** The operations representative recommends removing Akira from the operational wing because he has no registered path response and no medical clearance for physical training. Soren argues for a supervised observer arrangement that can be monitored and stopped at clear boundaries.
 
-**Character development:** Akira recognizes that being unusual does not make him valuable or safe. He insists on being judged by what he can actually do.
+**Character development:** Akira states that he wants to understand the world and continue searching for Amaya without inventing conclusions. When Soren accepts a personal access restriction to sponsor him, Akira's concern appears in a brief silence rather than a sentimental speech. Soren's small, practiced cuff-straightening gesture before signing shows that he has considered the cost.
 
 **Key scenes:**
-- A restrained review meeting examines the incomplete diagnostic.
-- One official argues that an unclassified person should not enter field training.
-- Another notes that Akira was directly exposed to an active supernatural incident and may hold relevant evidence.
-- The hunter argues for basic supervised instruction, not unrestricted field deployment.
-- Akira is invited to state his objective. He says he wants to find Amaya, not become a weapon.
-- The committee approves a provisional candidate status with strict supervision and no independent missions.
-- The irregular diagnostic is stored separately from ordinary path records.
+- Akira and Soren enter a modest review chamber; the panel distinguishes access review from Akira's family investigation.
+- The panel considers only what Chapter 034 actually tested: movement tolerance, focus task and path-response observation.
+- The operations representative argues against field-candidate status and recommends removing Akira from the operational wing.
+- Akira explains that he wants supervised observation and a way to search for Amaya without guessing.
+- Soren proposes provisional supervised observer status limited to designated common areas and introductory observation sessions, with no field work, drills, restricted records or unsupervised exposure.
+- Soren accepts sponsorship and suspension of his independent restricted-registry access pending review. The credential restriction is visibly applied at the registry desk.
+- Akira receives provisional supervised observer status only. Physical fundamentals remain on hold until written medical clearance; no training begins.
+- The three information processes remain distinct: the Chapter 028 Amaya search stays pending; the Chapter 030 provenance comparison enters a metadata-only queue without a result; the Chapter 031 narrow information request stays pending.
 
-**Cliffhanger:** A research annotation appears on the restricted copy: “No recognized path signature. Re-test under controlled conditions.”
+**Ending:** Akira asks to be shown where he is allowed to stand. He and Soren leave along the marked route toward the public concourse. No Amaya location, new clue, power reveal or mystery watcher appears.
 
 ## CHAPTER 036 — THE WEAKEST CANDIDATE
 
@@ -716,7 +717,7 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 | Chapter range | Panel target | Rhythm |
 |---|---:|---|
-| 031–035 | 45–55 | Institutional discovery, controlled demonstrations, assessment tension |
+| 031–035 | 45–60 | Institutional discovery, controlled demonstrations, assessment tension |
 | 036–038 | 40–50 | Physical training, repeated failure, character-focused beats |
 | 039–043 | 45–55 | Supporting-cast introductions and interpersonal friction |
 | 044–047 | 45–55 | Spirit comedy, archive mystery, research ethics |
@@ -732,7 +733,7 @@ The visual high point of this block is Chapter 053's brief NULL SIGHT perception
 Before each chapter is promoted from outline to script, add:
 - POV and scene locations;
 - relative chronology and any parallel-thread synchronization;
-- 40–60 numbered panels with a justified scene allocation;
+- 45–70 numbered panels with a justified scene allocation;
 - dialogue, narration, SFX, and lettering notes;
 - camera distance, angle, screen direction, and vertical-scroll reveal;
 - exact character expressions, movement, and action choreography;
