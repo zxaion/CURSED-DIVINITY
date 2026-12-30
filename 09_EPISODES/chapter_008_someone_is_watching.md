@@ -897,18 +897,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 01 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-01. Akira reviews the sightings at home. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Standard-height vertical establishing panel, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Standard-height vertical establishing panel, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-3:** Establish kitchen table, chair and hallway relationship. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Kitchen interior, camera at kitchen entrance; table centered and hallway doorway visible behind it.
 4. **POV and camera:** Objective wide shot from kitchen entrance, eye level, normal-lens perspective.
-5. **Composition and blocking:** Eye-level wide vertical panel, standard height; establish domestic space before tighter inserts.
+5. **Composition and blocking:** Eye-level wide vertical panel, standard height; establish domestic space before tighter inserts. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira only; approved Akira sheet and canonical black zip hoodie, white T-shirt, black cargo joggers with blue straps, black-white-blue high-tops.
 7. **Pose and action:** Seated, torso inclined toward notebook, shoulders relaxed, hands near page; feet grounded.
 8. **Expression and performance:** Focused and thoughtful; brows gently drawn, eyes lowered, mouth neutral.
-9. **Environment and props:** Kitchen table, chair, open notebook and pencil only. No pendant or extra fixture.
+9. **Environment and props:** Kitchen table, chair, open notebook and pencil only. No pendant or extra fixture. **Background rendering:** BG-3. Establish kitchen table, chair and hallway relationship. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Soft late-afternoon side light; warm neutral bounce; direction persists through P06.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** None. SFX: Clock tick.
-13. **Image-generation prompt:** No Amaya, watcher, pendant, jewelry box, extra furniture or text. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No Amaya, watcher, pendant, jewelry box, extra furniture or text. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Akira sits alone at the kitchen table; open notebook and pencil visible; hallway doorway in background; canonical outfit; no readable writing.
 15. **Continuity handoff:** Notebook begins open on table; preserve table and hallway geography through P06.
 16. **QC acceptance criteria:** Akira identity/outfit correct; notebook on kitchen table; doorway visible; no unapproved props.
@@ -916,18 +920,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 02 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-02. Akira compares three recorded locations. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Short top-down insert, approximately 1:1. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Short top-down insert, approximately 1:1. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-1:** Notebook insert needs only page and tabletop. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same kitchen table and page orientation as P01.
 4. **POV and camera:** Objective overhead insert, camera perpendicular to tabletop.
-5. **Composition and blocking:** Short top-down insert, approximately 1:1; notebook parallel to table edge.
+5. **Composition and blocking:** Short top-down insert, approximately 1:1; notebook parallel to table edge. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Only Akira's hand/forearm visible; no face, hair, eyes or full outfit.
 7. **Pose and action:** Writing hand steadies page; pencil poised above sketches; natural wrist and five fingers.
 8. **Expression and performance:** Face not visible.
-9. **Environment and props:** Same notebook and pencil; exactly three sketches, no other props.
+9. **Environment and props:** Same notebook and pencil; exactly three sketches, no other props. **Background rendering:** BG-1. Notebook insert needs only page and tabletop. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Soft warm kitchen daylight; no glare on paper.
 11. **Motion and effects:** Small pencil movement only.
 12. **Dialogue / narration / SFX:** Akira (thought): “Three sightings. Different places.” SFX: Pencil scratch.
-13. **Image-generation prompt:** No fourth sketch, map, readable name/address, pendant, jewelry box, face or extra hand. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No fourth sketch, map, readable name/address, pendant, jewelry box, face or extra hand. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Top-down notebook on same kitchen table, exactly three rough location sketches and Akira's hand holding pencil, notes unreadable.
 15. **Continuity handoff:** Same page as P01; P03 will circle these same three sketches.
 16. **QC acceptance criteria:** Exactly three sketches; correct page orientation; hand only; illegible writing; no extra objects.
@@ -935,18 +943,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 03 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-03. Akira circles the locations and notes Amaya's proximity. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Compact macro insert, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Compact macro insert, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-1:** Macro writing detail needs only paper surface. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same kitchen table, same notebook page, continuous moment.
 4. **POV and camera:** Objective macro close-up at shallow angle to paper.
-5. **Composition and blocking:** Compact macro insert, approximately 4:5.
+5. **Composition and blocking:** Compact macro insert, approximately 4:5. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Only Akira's writing hand/forearm visible; no face or full character description.
 7. **Pose and action:** Pencil tip completes circles around three sketches; question mark placed beside unreadable name reference.
 8. **Expression and performance:** Face not visible; deliberate hand movement only.
-9. **Environment and props:** Same notebook and pencil; three circled sketches and one question mark only.
+9. **Environment and props:** Same notebook and pencil; three circled sketches and one question mark only. **Background rendering:** BG-1. Macro writing detail needs only paper surface. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Consistent warm side light; paper texture visible.
 11. **Motion and effects:** One pencil stroke only.
 12. **Dialogue / narration / SFX:** Akira (thought): “And every time, Amaya was nearby.” SFX: Pencil tap.
-13. **Image-generation prompt:** No fourth sketch, legible name, pendant, supernatural overlay or extra fingers. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No fourth sketch, legible name, pendant, supernatural overlay or extra fingers. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Macro view of Akira's hand completing three circles around existing sketches and adding one question mark beside unreadable writing, same page.
 15. **Continuity handoff:** Preserve P02 marks and page orientation; notebook remains on table.
 16. **QC acceptance criteria:** Three sketches circled once; question mark only; no readable text; hand anatomy correct.
@@ -954,18 +966,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 04 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-04. Akira questions his own conclusion. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Standard close-up, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Standard close-up, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-1:** Face-led reaction; retain a soft kitchen cue only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Kitchen table, Akira remains seated; late afternoon.
 4. **POV and camera:** Objective three-quarter close-up at seated eye level.
-5. **Composition and blocking:** Tight three-quarter close-up at seated eye level; notebook blurred below.
+5. **Composition and blocking:** Tight three-quarter close-up at seated eye level; notebook blurred below. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira only; approved face, black layered hair and black eyes; canonical daily outfit only where visible.
 7. **Pose and action:** He leans back slightly; shoulders ease away from table; hands remain low.
 8. **Expression and performance:** One brow tightens then relaxes; eyes lift from page; measured doubt, not fear.
-9. **Environment and props:** Notebook stays open on kitchen table; chair and kitchen only.
+9. **Environment and props:** Notebook stays open on kitchen table; chair and kitchen only. **Background rendering:** BG-1. Face-led reaction; retain a soft kitchen cue only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Soft side light, natural catchlights; no horror shadow.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Akira (thought): “Coincidence is still possible.” SFX: Chair creak.
-13. **Image-generation prompt:** No supernatural eyes, added props, extra character or readable writing. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No supernatural eyes, added props, extra character or readable writing. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Japanese manga close-up of Akira leaning back at kitchen table, thoughtful uncertain brow, notebook blurred at lower edge, soft afternoon apartment light.
 15. **Continuity handoff:** Notebook stays open; Akira remains seated; Amaya enters doorway next.
 16. **QC acceptance criteria:** Identity correct; seated continuity; notebook on table; expression reads uncertainty.
@@ -973,18 +989,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 05 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-05. Amaya notices the notebook while passing with laundry. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Standard medium vertical panel, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Standard medium vertical panel, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-2:** Doorway crossing and laundry require kitchen-to-hall orientation. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Kitchen doorway viewed from inside kitchen; hallway recedes behind Amaya.
 4. **POV and camera:** Objective medium shot from inside kitchen toward doorway.
-5. **Composition and blocking:** Medium shot, Amaya crossing laterally through doorway; notebook remains visible at edge.
+5. **Composition and blocking:** Medium shot, Amaya crossing laterally through doorway; notebook remains visible at edge. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Amaya only; approved sheet, silver-lavender hair, violet eyes, star earrings, lavender cardigan, black turtleneck, black pleated skirt, dark tights. Do not describe Akira unless visible.
 7. **Pose and action:** Both forearms support folded laundry; head turns briefly toward notebook while step continues.
 8. **Expression and performance:** Brief observant glance, slight brow lift, relaxed mouth; not suspicious.
-9. **Environment and props:** Folded laundry and notebook on kitchen table only; no pendant visible.
+9. **Environment and props:** Folded laundry and notebook on kitchen table only; no pendant visible. **Background rendering:** BG-2. Doorway crossing and laundry require kitchen-to-hall orientation. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Warm kitchen light, hallway naturally dimmer.
 11. **Motion and effects:** Ordinary walking and slight fabric movement only.
 12. **Dialogue / narration / SFX:** Amaya: “You're still at it?” SFX: Fabric rustle.
-13. **Image-generation prompt:** No Akira face/body if outside crop; no pendant, jewelry box, extra prop or glow. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No Akira face/body if outside crop; no pendant, jewelry box, extra prop or glow. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Amaya alone passing the kitchen doorway with folded laundry, glancing toward the notebook; canonical appearance and outfit; kitchen-to-hall geometry; no text.
 15. **Continuity handoff:** Notebook remains on table; Amaya carries laundry into hallway.
 16. **QC acceptance criteria:** Only Amaya visible; correct outfit; laundry supported naturally; notebook stays on table.
@@ -992,18 +1012,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 06 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-06. The siblings exchange brief kitchen banter. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Standard medium two-shot, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Standard medium two-shot, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-2:** Two-shot needs table and doorway axis. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Kitchen two-shot; Akira frame-left seated, Amaya frame-right at doorway.
 4. **POV and camera:** Objective eye-level medium two-shot from kitchen long side.
-5. **Composition and blocking:** Eye-level medium two-shot; preserve P05 axis and eyelines.
+5. **Composition and blocking:** Eye-level medium two-shot; preserve P05 axis and eyelines. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Both visible. Akira: approved sheet and canonical black jacket, white T-shirt, black cargo joggers/blue straps, high-tops. Amaya: approved sheet and lavender cardigan, black turtleneck, pleated skirt, tights, star earrings.
 7. **Pose and action:** Akira closes notebook halfway with one hand; Amaya continues a small step with laundry supported in both arms.
 8. **Expression and performance:** Akira matter-of-fact, slightly defensive brow; Amaya dry tease via slight brow lift and knowing mouth shape; no broad gag.
-9. **Environment and props:** Notebook, kitchen table, folded laundry only.
+9. **Environment and props:** Notebook, kitchen table, folded laundry only. **Background rendering:** BG-2. Two-shot needs table and doorway axis. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Soft consistent afternoon light; faces readable.
 11. **Motion and effects:** Small notebook-cover movement and Amaya's step only.
 12. **Dialogue / narration / SFX:** Akira: “Just organizing what I saw.” Amaya: “Try organizing your schoolwork too.” SFX: Notebook closes.
-13. **Image-generation prompt:** No pendant, jewelry box, extra characters/props, exaggerated chibi insert or wardrobe changes. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No pendant, jewelry box, extra characters/props, exaggerated chibi insert or wardrobe changes. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Japanese manga medium two-shot, Akira seated frame-left closing notebook halfway, Amaya frame-right at doorway holding laundry, approved identities/outfits, understated sibling banter.
 15. **Continuity handoff:** Notebook remains halfway closed on kitchen table; Amaya continues down hall; Akira stays seated.
 16. **QC acceptance criteria:** Both identities/outfits correct; positions/eyelines stable; notebook on table; laundry remains with Amaya.
@@ -1011,18 +1035,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 07 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-07. Amaya gives Akira a concerned look in the hallway. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Compact close-up, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Compact close-up, approximately 4:5. Vary the scroll rhythm from the adjacent shot; no repetitive grid. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-1:** Profile reaction needs doorway edge, not a full hall. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Apartment hallway immediately beyond kitchen doorway; late afternoon.
 4. **POV and camera:** Objective side-profile close-up from hallway side.
-5. **Composition and blocking:** Compact close-up side profile from hallway side; kitchen doorway behind Amaya.
+5. **Composition and blocking:** Compact close-up side profile from hallway side; kitchen doorway behind Amaya. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Amaya only; approved sheet and canonical daily outfit. Akira is off-panel and must not be described.
 7. **Pose and action:** Head turns back slightly toward kitchen while torso/feet remain oriented down hall; arms support folded laundry.
 8. **Expression and performance:** Brief concern: brows draw inward, eyelids soften, lips closed; controlled, no tears.
-9. **Environment and props:** Folded laundry, hallway wall and kitchen doorway only; no pendant or storage object.
+9. **Environment and props:** Folded laundry, hallway wall and kitchen doorway only; no pendant or storage object. **Background rendering:** BG-1. Profile reaction needs doorway edge, not a full hall. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Kitchen warmer behind her, hallway neutral; soft ambient light.
 11. **Motion and effects:** Slight hair and fabric movement from continuing walk.
 12. **Dialogue / narration / SFX:** None. SFX: Footsteps recede.
-13. **Image-generation prompt:** No Akira in frame, pendant, storage drawer, extra household props, glow or exaggerated reaction. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No Akira in frame, pendant, storage drawer, extra household props, glow or exaggerated reaction. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Amaya alone in apartment hallway, side profile, brief concerned glance back toward kitchen while carrying folded laundry, canonical appearance/outfit, no pendant.
 15. **Continuity handoff:** Amaya continues down hallway; Akira remains near kitchen table; notebook still on table at this beat.
 16. **QC acceptance criteria:** Only Amaya visible; hallway direction matches P05; laundry retained; no pendant.
@@ -1030,18 +1058,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 08 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-08. Akira stores the notebook in his own desk drawer. Purpose: establish exact domestic geography and preserve the quiet investigative beat.
-2. **Scroll function and format:** Short horizontal-feeling insert within vertical scroll, approximately 3:2. Use a compact pause before the exterior school-day cut. Webtoon governs layout only; illustration language is Japanese manga.
+2. **Scroll function and format:** Short horizontal-feeling insert within vertical scroll, approximately 3:2. Use a compact pause before the exterior school-day cut. Webtoon governs layout only; illustration language is Japanese manga. **Background BG-1:** Desk drawer insert needs desk surface and drawer front only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Apartment hallway at Akira's own writing desk along the hallway wall.
 4. **POV and camera:** Objective tight insert at desk height, slight three-quarter angle.
-5. **Composition and blocking:** Short close insert, approximately 3:2, desk-height three-quarter angle; drawer and desk top clearly visible.
+5. **Composition and blocking:** Short close insert, approximately 3:2, desk-height three-quarter angle; drawer and desk top clearly visible. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Only Akira's hand and small sleeve/forearm portion visible; no face, hair, eyes or full-body description.
 7. **Pose and action:** One hand guides closed notebook into open desk drawer; fingers contact notebook edge naturally.
 8. **Expression and performance:** Face not visible; deliberate hand movement only.
-9. **Environment and props:** Akira's writing desk, ordinary drawer and notebook only. Moonveil Pendant, jewelry box and pendant-storage drawer are absent.
+9. **Environment and props:** Akira's writing desk, ordinary drawer and notebook only. Moonveil Pendant, jewelry box and pendant-storage drawer are absent. **Background rendering:** BG-1. Desk drawer insert needs desk surface and drawer front only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Consistent afternoon apartment ambient light; desk and drawer interior readable.
 11. **Motion and effects:** One ordinary sliding motion; no effects.
 12. **Dialogue / narration / SFX:** Akira (thought): “I'll watch first.” SFX: Drawer slides.
-13. **Image-generation prompt:** No bedside table, pendant-storage drawer, jewelry box, pendant, extra object, readable writing, extra hand or face. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text.
+13. **Image-generation prompt:** No bedside table, pendant-storage drawer, jewelry box, pendant, extra object, readable writing, extra hand or face. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, painterly anime background detail, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** Akira's hand places closed notebook in the ordinary drawer of his own writing desk in the apartment hallway; desk surface and drawer front unmistakable; no pendant or jewelry box.
 15. **Continuity handoff:** Notebook leaves kitchen table and is stored in Akira's writing-desk drawer; it remains there through the rest of the home sequence.
 16. **QC acceptance criteria:** Clearly a writing-desk drawer; only hand/forearm visible; notebook enters drawer; pendant absent; dialogue/SFX exact.
@@ -1049,18 +1081,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 09 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-09. Establish the next school-day exit and the ordinary school-to-street transition.
-2. **Scroll function and format:** Tall establishing frame, approximately 2:3; quiet environmental opener.
+2. **Scroll function and format:** Tall establishing frame, approximately 2:3; quiet environmental opener. **Background BG-3:** Establish school gate, exit path and dispersing students. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Exterior school gate and adjoining sidewalk at the end of the following school day; late-afternoon daylight; exact date and city unspecified.
 4. **POV and camera:** Objective wide shot from across the street at eye level, mild wide-angle perspective without distortion.
-5. **Composition and blocking:** Gate and exit path in middle distance; small student groups disperse naturally at varied depths; clear route toward the street for P10; no one singled out.
+5. **Composition and blocking:** Gate and exit path in middle distance; small student groups disperse naturally at varied depths; clear route toward the street for P10; no one singled out. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Anonymous background students only, in non-distinct school clothing. No named recurring character or identity sheet is required.
 7. **Pose and action:** Students walk out in small groups with natural stride and ordinary bags; no running, pointing or reacting to danger.
 8. **Expression and performance:** Faces are small and non-distinct; no featured emotional performance.
-9. **Environment and props:** School gate, exterior wall, sidewalk, curb and background student bags only; no readable signage or logos.
+9. **Environment and props:** School gate, exterior wall, sidewalk, curb and background student bags only; no readable signage or logos. **Background rendering:** BG-3. Establish school gate, exit path and dispersing students. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Neutral late-afternoon daylight, soft shadows, ordinary concrete and painted surfaces; maintain light continuity into P10.
 11. **Motion and effects:** Ordinary walking and background traffic only; no weather or supernatural effects.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX/ambience: Student chatter. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga establishing shot of a modern school gate at day's end, small anonymous groups of students leaving, clear gate-to-sidewalk geography, late-afternoon natural light, no readable school name or logo. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga establishing shot of a modern school gate at day's end, small anonymous groups of students leaving, clear gate-to-sidewalk geography, late-afternoon natural light, no readable school name or logo. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No featured Akira, Amaya, watcher, named student, uniform insignia, phone, pendant, notebook, readable text or magic. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P10 exits this same gate. Keep school frontage, sidewalk, road width, storefront direction and light level consistent; do not establish a specific school or city.
 16. **QC acceptance criteria:** Gate and exit path read clearly; student groups are naturally spaced; no named figure or readable signage; exposure matches P10.
@@ -1068,18 +1104,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 10 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-10. Akira exits alone and notices the familiar distant figure across the street.
-2. **Scroll function and format:** Standard vertical medium panel, approximately 4:5.
+2. **Scroll function and format:** Standard vertical medium panel, approximately 4:5. **Background BG-3:** Show school gate, road separation and far-side storefront. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Outside the same school gate, end of the following school day; late afternoon.
 4. **POV and camera:** Objective medium shot at pedestrian eye level, three-quarter view from just beyond the gate; natural 50mm perspective.
-5. **Composition and blocking:** Akira near foreground adjusting bag strap; far-side storefront behind the road; watcher small and separate across the street.
+5. **Composition and blocking:** Akira near foreground adjusting bag strap; far-side storefront behind the road; watcher small and separate across the street. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira Kurogane, approved face, layered black hair, deep-black eyes, lean-athletic proportions, canonical black zip hoodie, white T-shirt, black cargo joggers with blue straps and black-white-blue high-tops. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher: anonymous distant adult-sized human silhouette in plain dark neutral clothing. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Akira steps out and adjusts one bag strap; watcher stands still across the street, no gesture or approach.
 8. **Expression and performance:** Akira outwardly neutral with only slight awareness in his gaze; watcher face unreadable.
-9. **Environment and props:** School gate, sidewalk, roadway, far-side storefront and Akira's school bag only; no phone or notebook.
+9. **Environment and props:** School gate, sidewalk, roadway, far-side storefront and Akira's school bag only; no phone or notebook. **Background rendering:** BG-3. Show school gate, road separation and far-side storefront. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Natural late-afternoon light; ordinary storefront reflection and soft road shadows.
 11. **Motion and effects:** One exit step, small strap adjustment and normal traffic; no unusual movement.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Traffic. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Akira Kurogane exits a modern school alone, adjusting his school-bag strap; across the road a small adult-sized anonymous dark-neutral human figure stands near a plain storefront, face hidden by distance and angle; exact canonical Akira look; contemporary neighborhood, full-color Japanese manga. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Akira Kurogane exits a modern school alone, adjusting his school-bag strap; across the road a small adult-sized anonymous dark-neutral human figure stands near a plain storefront, face hidden by distance and angle; exact canonical Akira look; contemporary neighborhood, full-color Japanese manga. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher face, insignia, weapon, signature accessory, hooded-villain cliché, glowing eyes, aura, teleportation, double figure, extra character or readable text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains on the near sidewalk; watcher remains on the far sidewalk near the storefront. P11 switches to Akira's POV down the same street.
 16. **QC acceptance criteria:** Akira identity and outfit match; bag strap is physically held; road divides them; watcher remains featureless and small; no new clue.
@@ -1087,18 +1127,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 11 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-11. The watcher turns away and begins walking down the shopping street; Akira notes the movement.
-2. **Scroll function and format:** Tall long-lens POV, approximately 2:3.
+2. **Scroll function and format:** Tall long-lens POV, approximately 2:3. **Background BG-2:** Retain shopping-street depth and the watcher's route. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Shopping street extending from the school route; late afternoon.
 4. **POV and camera:** Akira POV at eye level with natural telephoto compression, steady frame.
-5. **Composition and blocking:** Watcher small in middle distance, turning away along far sidewalk; storefronts form natural depth lines; pedestrians stay secondary.
+5. **Composition and blocking:** Watcher small in middle distance, turning away along far sidewalk; storefronts form natural depth lines; pedestrians stay secondary. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Watcher only; Akira is off-panel POV. Anonymous adult-sized human figure in plain dark neutral clothing; no face or identifying feature. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Watcher completes an ordinary turn and begins a normal walking stride; no sudden burst of speed.
 8. **Expression and performance:** Face unreadable; no expression can be inferred.
-9. **Environment and props:** Storefronts, far sidewalk and a few generic pedestrians; no device, alley or new prop.
+9. **Environment and props:** Storefronts, far sidewalk and a few generic pedestrians; no device, alley or new prop. **Background rendering:** BG-2. Retain shopping-street depth and the watcher's route. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Late-afternoon light matching P10; subdued atmospheric depth, no theatrical backlight.
 11. **Motion and effects:** Ordinary walking only; no supernatural movement or speed effect.
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “There.” SFX: NONE. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Akira POV long-lens view down a shopping street; one distant anonymous adult-sized figure in dark neutral clothing turns away and walks along the far sidewalk, compressed storefront perspective and ordinary pedestrians, Japanese manga illustration, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Akira POV long-lens view down a shopping street; one distant anonymous adult-sized figure in dark neutral clothing turns away and walks along the far sidewalk, compressed storefront perspective and ordinary pedestrians, Japanese manga illustration, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No Akira in frame, no face, insignia, weapon, distinctive accessory, extra watcher, speed lines, portal, aura or teleportation. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher now walks down far sidewalk; Akira remains behind near the school-side curb. P12 shows Akira waiting before following.
 16. **QC acceptance criteria:** POV reads as Akira's; watcher remains distant and anonymous; ordinary walking stride; street direction consistent with P10.
@@ -1106,18 +1150,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 12 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-12. Akira waits for pedestrians to pass before following at a cautious distance.
-2. **Scroll function and format:** Compact 4:5 close-up.
+2. **Scroll function and format:** Compact 4:5 close-up. **Background BG-1:** Face-led waiting beat; pedestrians remain soft shapes. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Near-side sidewalk and curb on the same shopping-street route; late afternoon.
 4. **POV and camera:** Objective front three-quarter close-up at Akira's eye level; natural 50mm portrait perspective.
-5. **Composition and blocking:** Akira foreground; a few pedestrians pass laterally in soft focus behind him; his gaze travels toward the far sidewalk.
+5. **Composition and blocking:** Akira foreground; a few pedestrians pass laterally in soft focus behind him; his gaze travels toward the far sidewalk. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira only as featured character; approved identity and canonical outfit. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md.
 7. **Pose and action:** Akira pauses at the curb without stepping into the road; one hand near the bag strap, shoulders relaxed, eyes tracking the distant figure.
 8. **Expression and performance:** Controlled caution: slightly narrowed eyelids, focused pupils, gently drawn brow, closed mouth; no panic.
-9. **Environment and props:** Sidewalk edge, soft indistinct pedestrian shapes and school bag only.
+9. **Environment and props:** Sidewalk edge, soft indistinct pedestrian shapes and school bag only. **Background rendering:** BG-1. Face-led waiting beat; pedestrians remain soft shapes. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Soft daylight and natural skin highlights; no horror shadow.
 11. **Motion and effects:** Background pedestrians and light traffic only; no tactical movement or special effect.
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “Don't get too close.” SFX: Footsteps and traffic. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga close-up of Akira waiting by a sidewalk curb as pedestrians pass in soft focus, deep-black eyes tracking across the street, restrained cautious expression, canonical black hoodie and bag strap, late-afternoon urban light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga close-up of Akira waiting by a sidewalk curb as pedestrians pass in soft focus, deep-black eyes tracking across the street, restrained cautious expression, canonical black hoodie and bag strap, late-afternoon urban light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher close-up, Amaya, phone, notebook, pendant, tactical hand signal, running, combat pose, supernatural eye effect or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira stays on near sidewalk until pedestrians clear; bag remains with him. P13 widens to show both sidewalks.
 16. **QC acceptance criteria:** Akira identity/outfit correct; remains at curb; pedestrian faces indistinct; expression reads caution; exact thought and ambience retained.
@@ -1125,18 +1173,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 13 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-13. Akira follows on the opposite side of the street, keeping traffic and pedestrians between them.
-2. **Scroll function and format:** Wide vertical tracking panel, approximately 2:3.
+2. **Scroll function and format:** Wide vertical tracking panel, approximately 2:3. **Background BG-3:** Street tracking needs both sidewalks, road and separation. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same shopping street from school; late afternoon.
 4. **POV and camera:** Objective pedestrian-height tracking angle slightly behind Akira; natural 35mm lens feel.
-5. **Composition and blocking:** Akira on near sidewalk, watcher on far sidewalk in same direction; road and intermittent traffic/pedestrians clearly divide them.
+5. **Composition and blocking:** Akira on near sidewalk, watcher on far sidewalk in same direction; road and intermittent traffic/pedestrians clearly divide them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira in canonical daily outfit and carrying school bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains small, anonymous and unreferenced beyond the written anchor. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Both walk at ordinary pace; Akira keeps distance; no one runs.
 8. **Expression and performance:** Akira attentive with slight brow tension; watcher unreadable at distance.
-9. **Environment and props:** Two sidewalks, road, storefronts, small amount of traffic and generic pedestrians; no extra story prop.
+9. **Environment and props:** Two sidewalks, road, storefronts, small amount of traffic and generic pedestrians; no extra story prop. **Background rendering:** BG-3. Street tracking needs both sidewalks, road and separation. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Natural late-afternoon daylight and ordinary storefront reflections.
 11. **Motion and effects:** Normal walking and traffic only; no dramatic motion blur or supernatural effects.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: City ambience. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Wide Japanese manga street view mapping two sidewalks: Akira walks on the near side in his canonical black hoodie outfit and bag; one small anonymous dark-neutral figure walks on the far sidewalk in the same direction, road traffic and pedestrians separate them, painterly city background, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Wide Japanese manga street view mapping two sidewalks: Akira walks on the near side in his canonical black hoodie outfit and bag; one small anonymous dark-neutral figure walks on the far sidewalk in the same direction, road traffic and pedestrians separate them, painterly city background, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No chase, running, early crossing, duplicate watcher, face detail, insignia, magic, aura, portal or teleportation. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Maintain near-side Akira/far-side watcher positions and shared screen direction. P14 moves close to a storefront pane beside Akira.
 16. **QC acceptance criteria:** Road clearly separates them; both move in same direction; Akira/bag correct; watcher small and anonymous; street geometry coherent.
@@ -1144,18 +1196,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 14 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-14. A single shop-window reflection places Akira in the foreground and the watcher far behind him.
-2. **Scroll function and format:** Compact 4:5 reflective insert.
+2. **Scroll function and format:** Compact 4:5 reflective insert. **Background BG-1:** Single glass pane and ordinary reflections only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** One storefront pane on the shopping-street route; late afternoon.
 4. **POV and camera:** Close oblique view along glass at shallow angle; natural 50mm feel, not straight-on mirror view.
-5. **Composition and blocking:** One continuous reflected pane: Akira's reflection is nearest/largest foreground; watcher is a much smaller reflected figure far behind in same pane; real bodies excluded by crop.
+5. **Composition and blocking:** One continuous reflected pane: Akira's reflection is nearest/largest foreground; watcher is a much smaller reflected figure far behind in same pane; real bodies excluded by crop. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Reflections only: Akira's approved face/outfit and one anonymous watcher silhouette. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher: Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Both reflected figures continue along the sidewalk in one shared instant; no gesture or extra action.
 8. **Expression and performance:** Akira reflected expression remains composed and observant; watcher has no readable face.
-9. **Environment and props:** Single storefront glass, subtle tint and ordinary reflections; no second pane or additional prop.
+9. **Environment and props:** Single storefront glass, subtle tint and ordinary reflections; no second pane or additional prop. **Background rendering:** BG-1. Single glass pane and ordinary reflections only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Normal late-afternoon reflections and soft street glare; no luminous highlight.
 11. **Motion and effects:** Only ordinary reflected street movement; no distortion or double exposure.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Passing car. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Japanese manga close-up of one storefront window at a shallow oblique angle; in its single natural reflection Akira is nearest and largest in foreground while one small anonymous dark-neutral human figure appears far behind in the same pane; physically plausible reflection geometry, no real bodies duplicated outside the glass, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga close-up of one storefront window at a shallow oblique angle; in its single natural reflection Akira is nearest and largest in foreground while one small anonymous dark-neutral human figure appears far behind in the same pane; physically plausible reflection geometry, no real bodies duplicated outside the glass, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No second physical watcher, doubled Akira, second reflection, mirror portal, supernatural distortion, glow, identity clue, extra reflected person or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P15 moves to Akira's profile and keeps the same glass pane as a narrow frame-edge reflection.
 16. **QC acceptance criteria:** Exactly one reflection of each figure; Akira foreground, watcher far behind; realistic scale and plane; no duplicate body.
@@ -1163,18 +1219,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 15 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-15. Akira checks the distant figure through the reflection without turning his head.
-2. **Scroll function and format:** Standard medium close-up, approximately 4:5.
+2. **Scroll function and format:** Standard medium close-up, approximately 4:5. **Background BG-1:** Glass reflection is focal; retain one pane and soft storefront cue. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same storefront pane and sidewalk as P14; late afternoon.
 4. **POV and camera:** Objective side-profile medium close-up at Akira's eye level; natural 50mm perspective.
-5. **Composition and blocking:** Akira profile dominates; narrow strip of glass at frame edge retains faint small watcher reflection far behind.
+5. **Composition and blocking:** Akira profile dominates; narrow strip of glass at frame edge retains faint small watcher reflection far behind. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira clearly visible in approved canonical outfit. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher is only a small reflected silhouette; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Akira continues walking; head and shoulders stay forward; only eyes shift toward the glass.
 8. **Expression and performance:** Subtle eye movement, slightly tightened upper lids and restrained brow; no fear caricature.
-9. **Environment and props:** Same glass pane, sidewalk light and storefront background; no phone, pendant or notebook.
+9. **Environment and props:** Same glass pane, sidewalk light and storefront background; no phone, pendant or notebook. **Background rendering:** BG-1. Glass reflection is focal; retain one pane and soft storefront cue. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Match P14 reflection brightness and late-afternoon color; natural catchlights only.
 11. **Motion and effects:** Ordinary walking and eye shift; no supernatural perception.
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “Still there.” SFX: NONE. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga medium close-up of Akira in side profile beside the same storefront window, head forward while deep-black eyes shift toward a narrow strip of glass reflecting a small anonymous figure far behind, canonical outfit, natural late-afternoon light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga medium close-up of Akira in side profile beside the same storefront window, head forward while deep-black eyes shift toward a narrow strip of glass reflecting a small anonymous figure far behind, canonical outfit, natural late-afternoon light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No head turn, glowing/red eye, vision overlay, duplicate watcher, identity cue, phone, pendant or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira continues along sidewalk; glass pane remains alongside him. P16 widens to the bus shelter farther down the route.
 16. **QC acceptance criteria:** Head remains forward; eye shift is readable; reflection matches P14; Akira identity/outfit correct; no anomaly.
@@ -1182,18 +1242,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 16 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-16. The watcher passes behind a bus shelter while Akira makes a small adjustment to keep the sightline.
-2. **Scroll function and format:** Tall long shot, approximately 2:3.
+2. **Scroll function and format:** Tall long shot, approximately 2:3. **Background BG-3:** Bus shelter, curb and roadway establish occlusion geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same shopping street, beside a standard roadside bus shelter; late afternoon to early dusk.
 4. **POV and camera:** Objective long shot at pedestrian height from a side angle; natural 35mm feel.
-5. **Composition and blocking:** Shelter fills foreground/midground; watcher passes behind and is partly occluded; Akira remains farther back on opposite sidewalk.
+5. **Composition and blocking:** Shelter fills foreground/midground; watcher passes behind and is partly occluded; Akira remains farther back on opposite sidewalk. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira small in canonical outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains anonymous, adult-sized, dark neutral clothing; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Watcher walks behind shelter; Akira makes one small lateral step to preserve the view.
 8. **Expression and performance:** Faces too distant for detail; attention conveyed by Akira's orientation.
-9. **Environment and props:** Glass-and-metal bus shelter, curb, far sidewalk, roadway and storefront continuation; no readable timetable.
+9. **Environment and props:** Glass-and-metal bus shelter, curb, far sidewalk, roadway and storefront continuation; no readable timetable. **Background rendering:** BG-3. Bus shelter, curb and roadway establish occlusion geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Natural light cooling slightly toward dusk; shelter reflections stay subtle.
 11. **Motion and effects:** Ordinary walking and one small repositioning step only.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Bus brakes. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Japanese manga long shot of a standard glass-and-metal bus shelter; a distant anonymous dark-clothed figure passes behind it and becomes partly occluded, Akira remains farther back on the opposite sidewalk and takes one small step, realistic shelter geometry, dusk street light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga long shot of a standard glass-and-metal bus shelter; a distant anonymous dark-clothed figure passes behind it and becomes partly occluded, Akira remains farther back on the opposite sidewalk and takes one small step, realistic shelter geometry, dusk street light, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No bus interior, driver close-up, extra watcher, face, insignia, weapon, aura, teleportation, readable signage or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Keep shelter frame/glass divisions for P17; watcher temporarily occluded; Akira remains at distance.
 16. **QC acceptance criteria:** Shelter geometry matches P17; watcher occlusion is physical; Akira remains opposite; one ordinary adjustment; no displacement.
@@ -1201,18 +1265,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 17 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-17. The watcher's faint reflection appears at the far end of the bus-shelter glass.
-2. **Scroll function and format:** Compact 4:5 insert.
+2. **Scroll function and format:** Compact 4:5 insert. **Background BG-1:** One glass pane and metal divisions only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same bus shelter glass panel from P16; early dusk.
 4. **POV and camera:** Tight close-up on one glass pane at shallow angle; natural 50mm feel.
-5. **Composition and blocking:** Single faint reflected silhouette near far end of pane, partly washed by ordinary street glare; actual figure not duplicated.
+5. **Composition and blocking:** Single faint reflected silhouette near far end of pane, partly washed by ordinary street glare; actual figure not duplicated. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Watcher reflection only; Akira off-panel. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Reflection static in captured instant; no new body movement shown.
 8. **Expression and performance:** No facial expression visible.
-9. **Environment and props:** One glass pane and its metal divisions; no timetable, poster or other object.
+9. **Environment and props:** One glass pane and its metal divisions; no timetable, poster or other object. **Background rendering:** BG-1. One glass pane and metal divisions only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Reflection remains dimmer than real environment; glare ordinary, not luminous.
 11. **Motion and effects:** Light wind/street ambience only; glass itself still.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Wind against glass. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Japanese manga insert of one bus-shelter glass panel with a single faint reflection of an anonymous adult-sized figure in dark neutral clothing near the far end, partly interrupted by normal street glare, no actual figure duplicated, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga insert of one bus-shelter glass panel with a single faint reflection of an anonymous adult-sized figure in dark neutral clothing near the far end, partly interrupted by normal street glare, no actual figure duplicated, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No ghostly glow, double figure, second reflection, face, eyes, insignia, magic, poster text or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Maintain same shelter divisions from P16. P18 returns to Akira POV across the crossing.
 16. **QC acceptance criteria:** One faint reflection; ordinary glare; no face; frame matches P16; no duplicate real body.
@@ -1220,18 +1288,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 18 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-18. The watcher enters a side street beyond the shelter; Akira recognizes the deliberate turn.
-2. **Scroll function and format:** Tall POV establishing panel, approximately 2:3.
+2. **Scroll function and format:** Tall POV establishing panel, approximately 2:3. **Background BG-3:** Side-street mouth and shelter establish the route. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Pedestrian crossing and side-street mouth beyond the bus shelter; early dusk.
 4. **POV and camera:** Akira POV from near curb at eye level, natural slight telephoto compression.
-5. **Composition and blocking:** Foreground curb/crosswalk leads through shelter to visible side-street mouth; watcher small, entering the side street by a plausible route.
+5. **Composition and blocking:** Foreground curb/crosswalk leads through shelter to visible side-street mouth; watcher small, entering the side street by a plausible route. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Watcher only; Akira off-panel POV. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Watcher mid-stride entering the side street; body direction consistent with previous movement.
 8. **Expression and performance:** Face unreadable; no emotion inferred.
-9. **Environment and props:** Bus shelter, curb, crosswalk markings, pedestrian signal and side-street entrance; no route overlay or hidden gate.
+9. **Environment and props:** Bus shelter, curb, crosswalk markings, pedestrian signal and side-street entrance; no route overlay or hidden gate. **Background rendering:** BG-3. Side-street mouth and shelter establish the route. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Early dusk, cool shadows but sufficient ambient visibility.
 11. **Motion and effects:** Ordinary walking and signal only; no spatial distortion.
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “That turn wasn't random.” SFX: Signal beep. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Akira POV across the pedestrian crossing toward a side-street entrance beyond a glass bus shelter; one small anonymous dark-neutral human figure enters by an ordinary walkable path; show curb, crossing and signal post, Japanese manga full-color, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Akira POV across the pedestrian crossing toward a side-street entrance beyond a glass bus shelter; one small anonymous dark-neutral human figure enters by an ordinary walkable path; show curb, crossing and signal post, Japanese manga full-color, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No teleportation, portal, impossible street layout, face, identity clue, glow, route map or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher is now entering side street; Akira remains near curb. P19 shows him crossing with ordinary pedestrians.
 16. **QC acceptance criteria:** Crossing connects physically to side street; watcher route plausible; POV belongs to Akira; no supernatural effect.
@@ -1239,18 +1311,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 19 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-19. Akira crosses with pedestrians and glimpses the watcher farther ahead through the moving crowd.
-2. **Scroll function and format:** Wide crossing panel, approximately 2:3.
+2. **Scroll function and format:** Wide crossing panel, approximately 2:3. **Background BG-3:** Crosswalk, curb and pedestrian flow establish crossing direction. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same pedestrian crossing and side-street junction; early dusk.
 4. **POV and camera:** Objective pedestrian-height wide shot from slight diagonal angle; natural 35mm lens feel.
-5. **Composition and blocking:** Akira crosses in a small group; crosswalk lines lead to far side; watcher remains small and is glimpsed between passing people farther ahead.
+5. **Composition and blocking:** Akira crosses in a small group; crosswalk lines lead to far side; watcher remains small and is glimpsed between passing people farther ahead. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira in canonical daily outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains distant dark-neutral silhouette; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity. Other pedestrians generic and non-distinct.
 7. **Pose and action:** Akira walks at group pace, gaze ahead; watcher continues along route; no running.
 8. **Expression and performance:** Akira focused/guarded, slight brow knit; pedestrians neutral; watcher face unreadable.
-9. **Environment and props:** Crosswalk, curb, signal and generic pedestrian group; no other story prop.
+9. **Environment and props:** Crosswalk, curb, signal and generic pedestrian group; no other story prop. **Background rendering:** BG-3. Crosswalk, curb and pedestrian flow establish crossing direction. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Early dusk, clear separation between foreground crowd and distant watcher.
 11. **Motion and effects:** Normal pedestrian flow and traffic only.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Pedestrian signal. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Japanese manga wide crossing shot at pedestrian height; Akira Kurogane crosses with a small group while one distant anonymous dark-clothed figure is briefly visible between moving bodies farther ahead; believable crosswalk scale, traffic lanes and pedestrian spacing, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga wide crossing shot at pedestrian height; Akira Kurogane crosses with a small group while one distant anonymous dark-clothed figure is briefly visible between moving bodies farther ahead; believable crosswalk scale, traffic lanes and pedestrian spacing, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No running, chase, collision, unsafe vehicle proximity, duplicate watcher, identity details, powers, aura or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira reaches far-side corner; watcher remains farther along next street. P20 uses a parked vehicle reflection from that corner.
 16. **QC acceptance criteria:** Akira/bag correct; crossing believable; pedestrians spaced naturally; watcher brief and anonymous; no chase.
@@ -1258,18 +1334,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 20 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-20. Akira sees the watcher farther ahead only in a parked vehicle's side-window reflection.
-2. **Scroll function and format:** Medium street-corner panel, approximately 4:5.
+2. **Scroll function and format:** Medium street-corner panel, approximately 4:5. **Background BG-2:** Parked vehicle and side-window reflection need street-corner context. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Next street corner and parked-vehicle frontage on adjoining street; early dusk.
 4. **POV and camera:** Objective medium shot from near corner, slightly behind/three-quarter to Akira; natural 50mm feel.
-5. **Composition and blocking:** Akira near foreground; parked vehicle farther down street; watcher appears only as a small reflection in side window; actual watcher outside crop.
+5. **Composition and blocking:** Akira near foreground; parked vehicle farther down street; watcher appears only as a small reflection in side window; actual watcher outside crop. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira in approved outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher reflection only, adult-sized and dark neutral; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Akira reaches corner and looks toward the vehicle window; reflected figure is static at the captured instant.
 8. **Expression and performance:** Akira's eyes widen slightly, brow tightens and mouth parts minimally; confusion, not terror.
-9. **Environment and props:** Parked vehicle, side window, curb and adjoining street; no driver or visible open door.
+9. **Environment and props:** Parked vehicle, side window, curb and adjoining street; no driver or visible open door. **Background rendering:** BG-2. Parked vehicle and side-window reflection need street-corner context. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Early dusk, muted but legible reflection aligned with surrounding light.
 11. **Motion and effects:** Ordinary traffic only; no shown displacement or special effect.
 12. **Dialogue / narration / SFX:** Dialogue: Akira (thought): “How did it get ahead?” SFX: Car door closes in distance. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Japanese manga medium shot at urban corner: Akira in near foreground looks toward a parked vehicle farther down the adjoining street; one small anonymous dark-neutral figure appears only in the vehicle side-window reflection, vehicle angle and reflection physically plausible, no driver or second body, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga medium shot at urban corner: Akira in near foreground looks toward a parked vehicle farther down the adjoining street; one small anonymous dark-neutral figure appears only in the vehicle side-window reflection, vehicle angle and reflection physically plausible, no driver or second body, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No actual watcher in frame, driver, open car door, duplicate figure, impossible reflection, teleportation, portal, aura, identity clue or readable license plate. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira's attention turns back toward the crossing; remains at corner. P21 isolates his uncertainty.
 16. **QC acceptance criteria:** Only one watcher reflection; vehicle plane believable; Akira's reaction readable; no supernatural event shown.
@@ -1277,18 +1357,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 21 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-21. Akira's confidence falters as he glances back toward the crossing.
-2. **Scroll function and format:** Compact extreme close-up, approximately 5:4.
+2. **Scroll function and format:** Compact extreme close-up, approximately 5:4. **Background BG-0:** Isolated eye reaction; no literal setting. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 3. **Location and time:** Same street corner, early dusk; background reduced to city bokeh.
 4. **POV and camera:** Objective extreme close-up at eye level, slight three-quarter angle; natural macro portrait compression.
-5. **Composition and blocking:** Frame eyes, brows and upper cheek; gaze points back toward crossing; no watcher or prop in crop.
+5. **Composition and blocking:** Frame eyes, brows and upper cheek; gaze points back toward crossing; no watcher or prop in crop. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 6. **Character identity and appearance:** Akira only; approved face, deep-black eyes and black fringe. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md.
 7. **Pose and action:** Eyes lead a slight head turn back toward the crossing; capture the instant confidence falters.
 8. **Expression and performance:** Slight brow crease/lift, upper eyelids tighten and pupils shift backward; no panic caricature.
-9. **Environment and props:** Soft out-of-focus urban lights only; no new clue or prop.
+9. **Environment and props:** Soft out-of-focus urban lights only; no new clue or prop. **Background rendering:** BG-0. Isolated eye reaction; no literal setting. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 10. **Lighting and palette:** Natural dusk catchlights; no coloured eye glow.
 11. **Motion and effects:** Subtle eye/head movement and softened ambience only.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Ambient sound softens. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Japanese manga extreme close-up of Akira's deep-black eyes and brow as confidence falters and his gaze shifts back toward the pedestrian crossing, subtle eyelid tension, natural catchlights, layered black fringe, soft dusk city bokeh, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga extreme close-up of Akira's deep-black eyes and brow as confidence falters and his gaze shifts back toward the pedestrian crossing, subtle eyelid tension, natural catchlights, layered black fringe, soft dusk city bokeh, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-0; Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No red pupil, glowing iris, supernatural vision, aura, tear effect, new mark, watcher reflection or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains at the corner but turns attention toward crossing. P22 returns to long street view of watcher at alley mouth.
 16. **QC acceptance criteria:** Deep-black eyes stay ordinary; gaze direction clear; crop contains only Akira; expression reads uncertainty; no new power.
@@ -1296,18 +1380,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 22 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-22. The watcher pauses at a narrow alley mouth and seems to face Akira's direction; the route remains unexplained.
-2. **Scroll function and format:** Tall long shot, approximately 2:3.
+2. **Scroll function and format:** Tall long shot, approximately 2:3. **Background BG-3:** Alley mouth and wall planes establish the watcher's position. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Adjoining street and narrow alley entrance, early dusk; endpoint and route remain unknown.
 4. **POV and camera:** Objective long shot down street at pedestrian height, natural 70mm lens feel.
-5. **Composition and blocking:** Watcher small against storefronts and wall planes at the alley mouth; body angled toward Akira's direction; alley opening remains visible and ordinary.
+5. **Composition and blocking:** Watcher small against storefronts and wall planes at the alley mouth; body angled toward Akira's direction; alley opening remains visible and ordinary. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Watcher only, adult-sized anonymous human silhouette in plain dark neutral outerwear, face hidden by distance/angle/shadow. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Watcher pauses with one foot settled and torso subtly angled toward Akira; arms relaxed, no gesture.
 8. **Expression and performance:** Face unreadable; no emotion or intent can be inferred.
-9. **Environment and props:** Street pavement, storefront edge, wall and alley mouth only; no gate, device, weapon or faction marker.
+9. **Environment and props:** Street pavement, storefront edge, wall and alley mouth only; no gate, device, weapon or faction marker. **Background rendering:** BG-3. Alley mouth and wall planes establish the watcher's position. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Early dusk, slightly cooler shadows with sufficient ambient exposure; no villain spotlight.
 11. **Motion and effects:** Minimal pause, wind and ordinary street ambience; no effects.
 12. **Dialogue / narration / SFX:** Dialogue NONE; narration NONE; SFX: Wind. Lettering remains post-production; do not render text inside artwork.
-13. **Image-generation prompt:** Japanese manga long shot down an ordinary city street at early dusk; a small adult-sized anonymous human silhouette in plain dark neutral outerwear pauses at the mouth of a narrow alley, body angled toward unseen Akira, face concealed by distance and shadow, alley remains ordinary and unexplained, painterly anime background, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga long shot down an ordinary city street at early dusk; a small adult-sized anonymous human silhouette in plain dark neutral outerwear pauses at the mouth of a narrow alley, body angled toward unseen Akira, face concealed by distance and shadow, alley remains ordinary and unexplained, painterly anime background, no text. Premium full-color Japanese manga illustration, expressive but scene-appropriate manga acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No face, red eye, weapon, insignia, hooded-villain cliché, portal, impossible alley, teleportation, glow, named identity, faction, lettering or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher stays at alley mouth. P23 cuts back to Akira slowing and checking the alley and side streets; do not explain the endpoint.
 16. **QC acceptance criteria:** Watcher remains small and anonymous; alley geometry ordinary; body angle suggests attention but proves no motive; no new clue.
@@ -1315,18 +1403,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 23 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-23. Akira slows at the street corner and checks the alley and side streets, realizing he may have been noticed.
-2. **Scroll function and format:** Standard vertical medium panel, approximately 4:5; a brief pause before he follows further.
+2. **Scroll function and format:** Standard vertical medium panel, approximately 4:5; a brief pause before he follows further. **Background BG-2:** Corner and two possible routes need simplified street geometry. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Street corner adjoining the narrow alley entrance, early dusk; Akira remains outside the alley.
 4. **POV and camera:** Objective medium three-quarter shot at pedestrian eye level, natural 50mm lens feel; preserve P22 screen direction.
-5. **Composition and blocking:** Akira foreground at the corner; alley mouth and side-street branch readable behind him. Show both possible routes without making either physically impossible.
+5. **Composition and blocking:** Akira foreground at the corner; alley mouth and side-street branch readable behind him. Show both possible routes without making either physically impossible. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Akira slows his walking pace and turns head/eyes to check both the alley and adjoining street. School bag remains on the same shoulder; hands stay relaxed.
 8. **Expression and performance:** Growing concern through slight brow tension, focused eye movement and a lightly tense closed mouth; no panic or combat readiness.
-9. **Environment and props:** Ordinary storefront corner, pavement, alley opening and side-street junction only. No new fixture, weapon or device.
+9. **Environment and props:** Ordinary storefront corner, pavement, alley opening and side-street junction only. No new fixture, weapon or device. **Background rendering:** BG-2. Corner and two possible routes need simplified street geometry. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Early-dusk ambient light and ordinary storefront shadows; maintain enough exposure to map both routes.
 11. **Motion and effects:** Small deceleration and eye/head scan only; no speed lines or supernatural effect.
 12. **Dialogue / narration / SFX:** Akira (thought): “It knows I'm following.” | SFX: Footsteps slow. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga medium three-quarter view of Akira slowing at an ordinary city corner, scanning a narrow alley and adjoining street with quiet concern, canonical black zip hoodie and school bag, late-dusk urban setting, no combat pose. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga medium three-quarter view of Akira slowing at an ordinary city corner, scanning a narrow alley and adjoining street with quiet concern, canonical black zip hoodie and school bag, late-dusk urban setting, no combat pose. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No clenched fists, weapon, combat stance, special vision, aura, watcher face, identity clue, extra character or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains at the street corner until P24; the alley mouth stays in the same screen position. His bag remains with him.
 16. **QC acceptance criteria:** Akira identity/outfit match; both routes are legible; he remains outside the alley; no new prop or ability is shown.
@@ -1334,18 +1426,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 24 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-24. The anonymous watcher walks into the alley without looking back; Akira observes from the entrance.
-2. **Scroll function and format:** Tall over-shoulder vertical panel, approximately 2:3.
+2. **Scroll function and format:** Tall over-shoulder vertical panel, approximately 2:3. **Background BG-3:** Alley depth and distance between Akira and watcher must read. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same street corner and alley mouth, early dusk; no time jump.
 4. **POV and camera:** Over Akira's shoulder toward the alley, eye-level, natural 50mm perspective.
-5. **Composition and blocking:** Akira's near shoulder/head edge anchors foreground; watcher small and farther inside the passage, back turned. Keep visible distance between them.
+5. **Composition and blocking:** Akira's near shoulder/head edge anchors foreground; watcher small and farther inside the passage, back turned. Keep visible distance between them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira partly visible in foreground; Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. Watcher visible at distance: Watcher: adult-sized anonymous human figure in plain dark neutral clothing; face entirely unidentifiable by distance and angle. Visual anchor limited to Chapter 001 Panel 31. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Watcher walks inward at ordinary pace without turning back. Akira holds position and does not follow yet.
 8. **Expression and performance:** Akira's attention fixed on the figure; watcher face unseen.
-9. **Environment and props:** Alley mouth, pavement, plain walls and depth of passage. No portal or open threshold.
+9. **Environment and props:** Alley mouth, pavement, plain walls and depth of passage. No portal or open threshold. **Background rendering:** BG-3. Alley depth and distance between Akira and watcher must read. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Natural dusk light from the street, fading toward alley interior.
 11. **Motion and effects:** Ordinary walking only; no supernatural transition.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Footsteps fade. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga over-Akira's-shoulder view into a narrow ordinary city alley; a small anonymous adult-sized dark-neutral figure walks inward with back to camera, while Akira's shoulder is a soft foreground anchor, realistic distance and perspective. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga over-Akira's-shoulder view into a narrow ordinary city alley; a small anonymous adult-sized dark-neutral figure walks inward with back to camera, while Akira's shoulder is a soft foreground anchor, realistic distance and perspective. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher face, insignia, weapon, special accessory, portal, glow, teleportation, extra person or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher continues inward; Akira remains at the mouth. P25 cuts to Akira's hand on his bag strap.
 16. **QC acceptance criteria:** Both figures' distance reads clearly; watcher back remains turned; no identity detail; Akira stays outside.
@@ -1353,18 +1449,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 25 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-25. Akira briefly tightens his grip on the school-bag strap, then lets go; he chooses to observe rather than approach.
-2. **Scroll function and format:** Compact hand insert, approximately 4:5.
+2. **Scroll function and format:** Compact hand insert, approximately 4:5. **Background BG-0:** Hand and bag strap only; no environmental reconstruction. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 3. **Location and time:** At the alley mouth, early dusk; same continuous moment as P24.
 4. **POV and camera:** Objective close-up at hand height, slight side angle, natural 70mm feel.
-5. **Composition and blocking:** Hand and strap fill frame; include sleeve edge and strap anchor. Do not show face or unrelated body parts.
+5. **Composition and blocking:** Hand and strap fill frame; include sleeve edge and strap anchor. Do not show face or unrelated body parts. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 6. **Character identity and appearance:** Akira's hand/forearm only; canonical black sleeve where visible. No face, hair or full-character description.
 7. **Pose and action:** Capture instant of brief strap tension; five fingers and thumb placed naturally. Do not depict tighten-and-release as a multi-action composite.
 8. **Expression and performance:** Face not visible; emotion carried by grip alone.
-9. **Environment and props:** School-bag strap and attached bag edge only; no phone, notebook or pendant.
+9. **Environment and props:** School-bag strap and attached bag edge only; no phone, notebook or pendant. **Background rendering:** BG-0. Hand and bag strap only; no environmental reconstruction. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 10. **Lighting and palette:** Ordinary dusk light; clear fabric weave and hand form.
 11. **Motion and effects:** One small grip action; no effects.
 12. **Dialogue / narration / SFX:** Akira (thought): “Just look. Don't approach.” | SFX: Fabric creak. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga close insert of Akira's hand briefly tightening around a school-bag strap, canonical black sleeve and visible strap anchor, natural five-finger anatomy, ordinary street light. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga close insert of Akira's hand briefly tightening around a school-bag strap, canonical black sleeve and visible strap anchor, natural five-finger anatomy, ordinary street light. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-0; Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No extra fingers, twisted wrist, detached strap, additional prop, face, magic or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Bag remains on same shoulder and is carried into the alley in P26; no item is dropped or transferred.
 16. **QC acceptance criteria:** Five fingers and thumb placement natural; strap tension plausible; no second hand or extra prop.
@@ -1372,18 +1472,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 26 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-26. Akira steps into the narrow alley; the physical route and dead-end landmarks are established.
-2. **Scroll function and format:** Tall wide environmental panel, approximately 2:3.
+2. **Scroll function and format:** Tall wide environmental panel, approximately 2:3. **Background BG-3:** Establish alley length, fixed fixtures and dead-end landmarks. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Just inside the alley entrance, early dusk; continuous from P24–P25.
 4. **POV and camera:** Objective wide shot from just inside entrance, eye-level, natural 28–35mm feel without fisheye.
-5. **Composition and blocking:** Strong converging wall lines lead toward the far end. Akira enters near lower foreground/center; pipe runs, one utility cabinet and closed metal service gate are readable.
+5. **Composition and blocking:** Strong converging wall lines lead toward the far end. Akira enters near lower foreground/center; pipe runs, one utility cabinet and closed metal service gate are readable. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira only, entering in canonical outfit with school bag. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** One cautious step into passage, torso slightly inclined, gaze toward far end; no stealth crouch or weapon.
 8. **Expression and performance:** Focused caution; shoulders slightly held, eyes forward.
-9. **Environment and props:** Narrow masonry alley, fixed pipe runs, one utility cabinet near far end, continuous terminal wall with closed metal service gate. One entrance only; no side door, roof opening or hidden gap.
+9. **Environment and props:** Narrow masonry alley, fixed pipe runs, one utility cabinet near far end, continuous terminal wall with closed metal service gate. One entrance only; no side door, roof opening or hidden gap. **Background rendering:** BG-3. Establish alley length, fixed fixtures and dead-end landmarks. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Street light falls from entrance and diminishes naturally toward far end; muted urban dusk palette.
 11. **Motion and effects:** Ordinary footstep and distant street activity; no unusual effect.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Distant traffic becomes muffled. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga wide vertical view into a narrow realistic city service alley: Akira cautiously steps inside, fixed pipe runs and one utility cabinet lead toward a closed metal service gate set into a continuous far wall, natural dusk light from entrance. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga wide vertical view into a narrow realistic city service alley: Akira cautiously steps inside, fixed pipe runs and one utility cabinet lead toward a closed metal service gate set into a continuous far wall, natural dusk light from entrance. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No portal, hidden side passage, roof opening, extra gate, fantasy architecture, watcher close-up, readable signage, aura or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Lock exact pipe, cabinet, gate, wall and single-entrance geometry for P27–P42; Akira enters with bag still on same shoulder.
 16. **QC acceptance criteria:** Alley width/depth believable; all fixtures fixed; only one entrance; gate closed; Akira's entry and bag position correct.
@@ -1391,18 +1495,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 27 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-27. Akira walks several steps into the alley and calls out once without aggression.
-2. **Scroll function and format:** Rear tracking vertical panel, approximately 2:3.
+2. **Scroll function and format:** Rear tracking vertical panel, approximately 2:3. **Background BG-2:** Keep wall convergence and fixed fixtures as simplified route cues. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Inside same service alley, a short time after P26; dusk.
 4. **POV and camera:** Rear tracking shot at Akira's shoulder height, natural 35mm perspective.
-5. **Composition and blocking:** Akira centered near/midground with walls converging ahead; cabinet and gate remain faintly visible in distance.
+5. **Composition and blocking:** Akira centered near/midground with walls converging ahead; cabinet and gate remain faintly visible in distance. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira only from behind; canonical hoodie silhouette and bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Several measured walking steps, eyes toward far end; mouth open only enough to call “Hey.” No crouch or tactical posture.
 8. **Expression and performance:** Shoulders slightly tense; face mostly not visible.
-9. **Environment and props:** Same continuous walls, fixed pipes, utility cabinet and closed service gate. No new object or side exit.
+9. **Environment and props:** Same continuous walls, fixed pipes, utility cabinet and closed service gate. No new object or side exit. **Background rendering:** BG-2. Keep wall convergence and fixed fixtures as simplified route cues. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Dusk ambient light fades gradually down passage; preserve P26 light direction.
 11. **Motion and effects:** Ordinary steps and natural alley echo; no speed lines or effects.
 12. **Dialogue / narration / SFX:** Akira: “Hey.” | SFX: Footsteps echo. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga rear tracking view of Akira walking carefully down the same narrow service alley, school bag on same shoulder, fixed pipes and utility cabinet ahead, natural urban perspective. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga rear tracking view of Akira walking carefully down the same narrow service alley, school bag on same shoulder, fixed pipes and utility cabinet ahead, natural urban perspective. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No stealth crouch, combat stance, weapon, extra character, aura, portal, changed alley layout or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira advances several steps toward cabinet and far wall. P28 shows watcher ahead near fixed cabinet.
 16. **QC acceptance criteria:** Bag remains on same shoulder; stride natural; alley features fixed; no new exit.
@@ -1410,18 +1518,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 28 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-28. The watcher is briefly visible near the far wall, partly hidden by the fixed utility cabinet.
-2. **Scroll function and format:** Tall long shot down the alley, approximately 2:3.
+2. **Scroll function and format:** Tall long shot down the alley, approximately 2:3. **Background BG-3:** Show far wall, cabinet and gate to preserve disappearance geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same alley, far end near utility cabinet and closed gate, dusk.
 4. **POV and camera:** Objective long shot from Akira's approximate position; natural telephoto feel, no axis reversal.
-5. **Composition and blocking:** Watcher small near far wall and partly occluded by cabinet. Continuous masonry wall and shut gate remain visible behind/adjacent; no gap behind cabinet.
+5. **Composition and blocking:** Watcher small near far wall and partly occluded by cabinet. Continuous masonry wall and shut gate remain visible behind/adjacent; no gap behind cabinet. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Watcher only; Akira is off-panel POV. Watcher: adult-sized anonymous human figure in plain dark neutral clothing; face entirely unidentifiable by distance and angle. Visual anchor limited to Chapter 001 Panel 31. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
 7. **Pose and action:** Figure pauses or settles near cabinet; stance ordinary, no magical gesture or abrupt movement.
 8. **Expression and performance:** No facial expression or eye detail visible.
-9. **Environment and props:** Same fixed pipe runs, cabinet, continuous wall and closed gate from P26. Cabinet is an obstacle, not a doorway.
+9. **Environment and props:** Same fixed pipe runs, cabinet, continuous wall and closed gate from P26. Cabinet is an obstacle, not a doorway. **Background rendering:** BG-3. Show far wall, cabinet and gate to preserve disappearance geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Natural dusk shadow; enough contrast to read silhouette without spotlight.
 11. **Motion and effects:** Faint shoe scuff only; no special effect.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: A faint shoe scuff. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga long view down the established narrow alley; one small anonymous adult-sized figure in plain dark neutral clothing stands partly occluded beside the fixed utility cabinet near the continuous far wall and closed gate, no identifiable face. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga long view down the established narrow alley; one small anonymous adult-sized figure in plain dark neutral clothing stands partly occluded beside the fixed utility cabinet near the continuous far wall and closed gate, no identifiable face. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No visible side passage, gap, door, portal, aura, weapon, distinctive accessory, second figure or face detail. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Maintain watcher position by cabinet and unchanged wall/gate geometry for P29–P30; P29 introduces only a passing vehicle's light from entrance.
 16. **QC acceptance criteria:** Watcher appears briefly; cabinet/wall geometry agrees with P26; no plausible exit is shown; identity remains hidden.
@@ -1429,18 +1541,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 29 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-29. A passing vehicle briefly changes the alley light as Akira blinks; the physical space does not change.
-2. **Scroll function and format:** Tall static POV/long shot, approximately 2:3.
+2. **Scroll function and format:** Tall static POV/long shot, approximately 2:3. **Background BG-2:** Same alley geometry; only headlight sweep changes illumination. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Inside same alley, looking from Akira's position toward far end and entrance, dusk.
 4. **POV and camera:** Akira POV from mid-alley, stable camera and lens matching view used in P30.
-5. **Composition and blocking:** Same wall lines, cabinet and closed gate. Headlight sweep changes illumination/shadow only; vehicle remains off-screen outside entrance.
+5. **Composition and blocking:** Same wall lines, cabinet and closed gate. Headlight sweep changes illumination/shadow only; vehicle remains off-screen outside entrance. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** No character visible; camera is Akira's POV. Do not show watcher or Akira's face.
 7. **Pose and action:** Akira blinks off-panel; hold one instant during the headlight sweep.
 8. **Expression and performance:** No face visible; no expression displayed.
-9. **Environment and props:** Same fixed alley, pipework, cabinet, continuous far wall and shut gate; no new prop.
+9. **Environment and props:** Same fixed alley, pipework, cabinet, continuous far wall and shut gate; no new prop. **Background rendering:** BG-2. Same alley geometry; only headlight sweep changes illumination. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** One plausible headlight sweep from street entrance across wall/pavement; brief moving shadow, then light begins to settle.
 11. **Motion and effects:** Light and shadow movement only; no flash burst, smoke or supernatural effect.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: WHOOSH. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Akira POV down the same narrow alley as a passing vehicle outside the entrance briefly sweeps headlights across fixed pipes, utility cabinet and closed gate; realistic urban light change, no car inside alley. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Akira POV down the same narrow alley as a passing vehicle outside the entrance briefly sweeps headlights across fixed pipes, utility cabinet and closed gate; realistic urban light change, no car inside alley. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No vehicle entering alley, driver, watcher face, blur disappearance, smoke, portal, aura, spatial distortion or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P30 must match this exact camera position, lens feel, crop and fixed architecture after headlights pass.
 16. **QC acceptance criteria:** Headlight direction plausible; car remains outside; landmarks unchanged; no person or effect is created by light.
@@ -1448,18 +1564,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 30 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-30. After the passing light settles, the watcher is absent while far wall, gate and cabinet remain unchanged.
-2. **Scroll function and format:** Matched long shot, approximately 2:3; same composition as P28/P29.
+2. **Scroll function and format:** Matched long shot, approximately 2:3; same composition as P28/P29. **Background BG-3:** Matched empty view requires gate, cabinet and pipes to remain fixed. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same mid-alley viewpoint toward far end, dusk.
 4. **POV and camera:** Objective/POV long shot locked to P28/P29 camera, lens and crop; no axis change.
-5. **Composition and blocking:** Position occupied by watcher in P28 is now empty. Cabinet, continuous wall, closed gate and pipework are identical in position and scale.
+5. **Composition and blocking:** Position occupied by watcher in P28 is now empty. Cabinet, continuous wall, closed gate and pipework are identical in position and scale. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** No character visible. Watcher is absent; do not show Akira or any other figure.
 7. **Pose and action:** No visible disappearance action; only absence in the matched frame.
 8. **Expression and performance:** No face or expression shown.
-9. **Environment and props:** Same utility cabinet, locked gate, pipe runs and uninterrupted masonry wall. No open door, gap or altered fixture.
+9. **Environment and props:** Same utility cabinet, locked gate, pipe runs and uninterrupted masonry wall. No open door, gap or altered fixture. **Background rendering:** BG-3. Matched empty view requires gate, cabinet and pipes to remain fixed. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Return to ordinary dusk illumination after vehicle passes; only temporary sweep is gone.
 11. **Motion and effects:** No particles, blur, smoke, energy, portal or distortion. Silence only.
 12. **Dialogue / narration / SFX:** Akira: “What?” | SFX: Silence. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Matched Japanese manga long shot of same narrow alley after passing headlights fade; watcher simply absent while fixed utility cabinet, continuous far wall, pipe runs and closed locked gate remain unchanged, no explanation or effect. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Matched Japanese manga long shot of same narrow alley after passing headlights fade; watcher simply absent while fixed utility cabinet, continuous far wall, pipe runs and closed locked gate remain unchanged, no explanation or effect. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No open gate, new doorway, hidden passage, fade effect, ghost trace, portal, blur, extra person, supernatural light or readable text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher absent by omission only; Akira remains inside alley. P31 shows him checking fixtures without touching them.
 16. **QC acceptance criteria:** Camera/crop and fixtures match P28/P29; watcher absent; gate/wall/cabinet unchanged; no method shown.
@@ -1467,18 +1587,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 31 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-31. Akira searches the cabinet and alley sides visually, without touching or opening anything.
-2. **Scroll function and format:** Medium vertical panel, approximately 4:5.
+2. **Scroll function and format:** Medium vertical panel, approximately 4:5. **Background BG-2:** Akira's search needs cabinet and wall relationships. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Same alley, mid-passage toward cabinet/far wall; dusk.
 4. **POV and camera:** Objective medium shot at eye level, natural 50mm feel.
-5. **Composition and blocking:** Akira foreground/midground, looking from fixed cabinet to side walls; hands visibly away from cabinet and gate.
+5. **Composition and blocking:** Akira foreground/midground, looking from fixed cabinet to side walls; hands visibly away from cabinet and gate. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira only; approved identity, canonical outfit and school bag. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Head/eyes scan left and right; arms stay at sides or lightly manage bag strap without contacting fixtures.
 8. **Expression and performance:** Puzzled and wary; brows drawn, eyes searching, jaw lightly set; no panic.
-9. **Environment and props:** Same cabinet, pipework, continuous masonry and closed gate. No side passage or moved fixture.
+9. **Environment and props:** Same cabinet, pipework, continuous masonry and closed gate. No side passage or moved fixture. **Background rendering:** BG-2. Akira's search needs cabinet and wall relationships. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Natural dusk light consistent with P30.
 11. **Motion and effects:** Small head/eye movements only; no magical investigation effect.
 12. **Dialogue / narration / SFX:** Akira (thought): “There isn't anywhere to go.” | SFX: Distant drip. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga medium shot of Akira visually checking an ordinary alley utility cabinet and continuous side walls without touching anything, locked gate visible in depth, puzzled wary expression, canonical outfit. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga medium shot of Akira visually checking an ordinary alley utility cabinet and continuous side walls without touching anything, locked gate visible in depth, puzzled wary expression, canonical outfit. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No touching/opening cabinet, climbing, forcing gate, new hatch, hidden door, watcher, aura, special vision or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira moves closer to terminal end by looking around, then proceeds to gate in P32. Fixtures remain fixed.
 16. **QC acceptance criteria:** Akira remains non-invasive; hands do not touch fixtures; continuous wall/gate visible; no hidden exit.
@@ -1486,18 +1610,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 32 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-32. Akira reaches the alley's far end and confirms the wall and service gate are closed.
-2. **Scroll function and format:** Rear wide shot, approximately 2:3.
+2. **Scroll function and format:** Rear wide shot, approximately 2:3. **Background BG-3:** Dead-end wall, gate and approach distance must be unmistakable. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Terminal end of same narrow alley, dusk.
 4. **POV and camera:** Objective rear shot at pedestrian height, natural 35mm perspective.
-5. **Composition and blocking:** Akira stops short of terminal wall; closed locked metal gate and continuous masonry fill upper/middle frame, making dead-end geometry undeniable.
+5. **Composition and blocking:** Akira stops short of terminal wall; closed locked metal gate and continuous masonry fill upper/middle frame, making dead-end geometry undeniable. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira only from behind, canonical outfit and same bag. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Final ordinary steps and stop just short of wall; arms relaxed, no reaching or climbing.
 8. **Expression and performance:** Face not visible; body language puzzled and cautious.
-9. **Environment and props:** Same continuous masonry, service gate, intact lock, utility cabinet and fixed pipes; no side door or roof access.
+9. **Environment and props:** Same continuous masonry, service gate, intact lock, utility cabinet and fixed pipes; no side door or roof access. **Background rendering:** BG-3. Dead-end wall, gate and approach distance must be unmistakable. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Ordinary dusk light reaches end of alley; no supernatural lighting.
 11. **Motion and effects:** Footsteps stop; no other movement.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Footsteps stop. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga rear wide view of Akira at end of same narrow alley, stopping before continuous masonry wall and closed locked metal service gate, fixed pipes and utility cabinet in place, canonical outfit. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga rear wide view of Akira at end of same narrow alley, stopping before continuous masonry wall and closed locked metal service gate, fixed pipes and utility cabinet in place, canonical outfit. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No open passage, door gap, roof access, ladder, watcher, portal, forced entry or changed fixture. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P33 moves to macro lock detail. Keep gate, latch, lock and masonry seam unchanged.
 16. **QC acceptance criteria:** Dead-end wall visibly continuous; gate closed and locked; Akira stops before contact; bag/costume stable.
@@ -1505,18 +1633,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 33 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-33. An intact lock and latch confirm that the service gate has not been opened or forced.
-2. **Scroll function and format:** Compact macro insert, approximately 4:5.
+2. **Scroll function and format:** Compact macro insert, approximately 4:5. **Background BG-1:** Lock and latch insert needs gate edge and masonry seam only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** At terminal metal service gate in same alley, dusk.
 4. **POV and camera:** Objective macro close-up at latch height; natural close-focus perspective.
-5. **Composition and blocking:** Frame intact lock, latch and surrounding masonry seam; enough gate edge to anchor location. No hand in frame.
+5. **Composition and blocking:** Frame intact lock, latch and surrounding masonry seam; enough gate edge to anchor location. No hand in frame. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** No character visible; no hands or body parts.
 7. **Pose and action:** No action; lock and latch remain fixed.
 8. **Expression and performance:** No face visible.
-9. **Environment and props:** Same closed gate/lock as P32; ordinary metal wear, intact latch, continuous masonry; no new mechanism.
+9. **Environment and props:** Same closed gate/lock as P32; ordinary metal wear, intact latch, continuous masonry; no new mechanism. **Background rendering:** BG-1. Lock and latch insert needs gate edge and masonry seam only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Dusk side light reveals ordinary metal texture.
 11. **Motion and effects:** Tiny wind-driven metal vibration only; no opening motion.
 12. **Dialogue / narration / SFX:** Akira (thought): “It couldn't have passed through here.” | SFX: Tiny metal rattle from wind. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga macro close-up of intact lock and latch on a closed metal service gate set in continuous masonry, ordinary weathered metal, no forced entry or text. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga macro close-up of intact lock and latch on a closed metal service gate set in continuous masonry, ordinary weathered metal, no forced entry or text. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No broken lock, force scratches, open latch, key, hand, hidden door, portal or unusual effect. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Gate remains closed; P34 returns to Akira near terminal wall, turning away from lock.
 16. **QC acceptance criteria:** Lock/latch visibly intact; masonry seam continuous; no hand or opening; no new feature.
@@ -1524,18 +1656,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 34 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-34. Akira slowly turns from the locked gate, unable to explain where the watcher went.
-2. **Scroll function and format:** Medium close-up, approximately 4:5.
+2. **Scroll function and format:** Medium close-up, approximately 4:5. **Background BG-1:** Reaction close-up; retain a narrow wall/gate cue. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Near terminal wall and locked gate at far end of alley, dusk.
 4. **POV and camera:** Objective three-quarter close-up at Akira's eye level, natural 50mm feel.
-5. **Composition and blocking:** Akira turns away from gate; a sliver of wall/gate edge anchors his position near far end.
+5. **Composition and blocking:** Akira turns away from gate; a sliver of wall/gate edge anchors his position near far end. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira only; approved face, black layered hair, deep-black eyes and canonical daily outfit. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Slow head and shoulder turn away from gate; eyes move back down empty passage; arms relaxed.
 8. **Expression and performance:** Confusion rather than panic: drawn brows, searching gaze, lightly set jaw.
-9. **Environment and props:** Same gate, continuous wall and alley depth; no newly revealed object or exit.
+9. **Environment and props:** Same gate, continuous wall and alley depth; no newly revealed object or exit. **Background rendering:** BG-1. Reaction close-up; retain a narrow wall/gate cue. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Soft dusk side light from entrance; natural face highlights.
 11. **Motion and effects:** Slow ordinary turn only; no effects.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Ambient city noise drops away. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga three-quarter close-up of Akira slowly turning away from intact locked service gate, searching empty alley with confused guarded expression, canonical appearance, subtle dusk light. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga three-quarter close-up of Akira slowly turning away from intact locked service gate, searching empty alley with confused guarded expression, canonical appearance, subtle dusk light. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No panic, supernatural glow, watcher, ghost image, hidden exit, weapon, power aura or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains near far end. P35 widens to show still alley as unexplained cold sensation passes.
 16. **QC acceptance criteria:** Identity/outfit correct; gate/wall edge anchors location; expression confused, not terrified; no new clue.
@@ -1543,18 +1679,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 35 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-35. A faint cold sensation passes through the alley; Akira stiffens, but nothing visible changes.
-2. **Scroll function and format:** Tall atmospheric panel, approximately 2:3.
+2. **Scroll function and format:** Tall atmospheric panel, approximately 2:3. **Background BG-2:** Atmospheric alley axis and fixed landmarks remain faintly readable. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Same empty service alley, Akira near far end, dusk.
 4. **POV and camera:** Objective long shot along alley axis, eye-level, natural 35mm perspective.
-5. **Composition and blocking:** Akira isolated near lower center; long negative space along walls; fixed pipes, cabinet and closed gate remain subtly readable.
+5. **Composition and blocking:** Akira isolated near lower center; long negative space along walls; fixed pipes, cabinet and closed gate remain subtly readable. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira only, small figure in canonical outfit; no other person or source visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Posture stiffens slightly through neck/shoulder tension; no exaggerated shiver.
 8. **Expression and performance:** Subtle alertness and searching eyes; no fear caricature.
-9. **Environment and props:** Same unchanged walls, pipes, cabinet, gate and single entrance; no cold source visible.
+9. **Environment and props:** Same unchanged walls, pipes, cabinet, gate and single entrance; no cold source visible. **Background rendering:** BG-2. Atmospheric alley axis and fixed landmarks remain faintly readable. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Neutral dusk palette with ordinary cool shadows only; no unnatural color wash.
 11. **Motion and effects:** Stillness and brief low hush; no physical cold effect.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Low, brief hush. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga tall vertical shot of Akira alone in unchanged narrow alley, small near lower center, posture subtly stiffening from unexplained chill, ordinary dusk atmosphere and long negative space, no frost, mist, breath plume, energy or visible source. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga tall vertical shot of Akira alone in unchanged narrow alley, small near lower center, posture subtly stiffening from unexplained chill, ordinary dusk atmosphere and long negative space, no frost, mist, breath plume, energy or visible source. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No ice, frost, breath vapor, mist, aura, glow, portal, visible source, extra person or supernatural VFX. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains in same far-end area. P36 cuts to his hand flexing once; alley remains unchanged.
 16. **QC acceptance criteria:** Cold conveyed only through restrained posture; environment unchanged; no VFX or source.
@@ -1562,18 +1702,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 36 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-36. Akira's fingers flex once in response to the unexplained cold sensation.
-2. **Scroll function and format:** Compact close insert, approximately 4:5.
+2. **Scroll function and format:** Compact close insert, approximately 4:5. **Background BG-0:** Isolated hand response; no literal environment. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 3. **Location and time:** Same alley at dusk; Akira near far end and still carrying his bag.
 4. **POV and camera:** Objective close-up at hand height, natural 70mm macro feel.
-5. **Composition and blocking:** Show one hand and wrist beside bag strap; include sleeve and small strap section; face/full body excluded.
+5. **Composition and blocking:** Show one hand and wrist beside bag strap; include sleeve and small strap section; face/full body excluded. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 6. **Character identity and appearance:** Akira's hand/forearm only; no face or full appearance description; canonical black sleeve where visible.
 7. **Pose and action:** Fingers flex once in one natural hand pose; no before-and-after composite.
 8. **Expression and performance:** Face not visible; reaction carried only by fingers.
-9. **Environment and props:** School-bag strap and sleeve only; no new object; bag remains on same shoulder.
+9. **Environment and props:** School-bag strap and sleeve only; no new object; bag remains on same shoulder. **Background rendering:** BG-0. Isolated hand response; no literal environment. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 10. **Lighting and palette:** Ordinary dusk light and natural skin tone; no discoloration or cold sheen.
 11. **Motion and effects:** One small finger flex only; no frost or motion effect.
 12. **Dialogue / narration / SFX:** Akira (thought): “Cold?” | SFX: NONE. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga close insert of Akira's hand and wrist beside school-bag strap, fingers flexing once in response to unexplained chill, natural five-finger anatomy, canonical black sleeve, ordinary dusk light. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga close insert of Akira's hand and wrist beside school-bag strap, fingers flexing once in response to unexplained chill, natural five-finger anatomy, canonical black sleeve, ordinary dusk light. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-0; Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No extra fingers, skin discoloration, frost, vapor, injury, magic, extra hand or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Bag remains with Akira; P37 returns to an over-shoulder view of empty alley behind him.
 16. **QC acceptance criteria:** Hand anatomy correct; one flex only; bag strap stable; no cold effect depicted.
@@ -1581,18 +1725,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 37 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-37. Akira looks down the alley behind him; the passage and distant entrance are empty.
-2. **Scroll function and format:** Tall over-shoulder panel, approximately 2:3.
+2. **Scroll function and format:** Tall over-shoulder panel, approximately 2:3. **Background BG-3:** Empty passage and distant entrance establish the return sightline. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same alley, Akira near far end looking back toward entrance, dusk.
 4. **POV and camera:** Objective over-the-shoulder view from behind Akira at shoulder height, natural 35mm perspective.
-5. **Composition and blocking:** Akira's shoulder/head edge anchors foreground; long empty passage leads to distant entrance, no person or silhouette anywhere in depth.
+5. **Composition and blocking:** Akira's shoulder/head edge anchors foreground; long empty passage leads to distant entrance, no person or silhouette anywhere in depth. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira partly visible from behind only; approved outfit silhouette. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** He looks back down passage and holds still; no one else appears.
 8. **Expression and performance:** Face mostly hidden; alert stillness only.
-9. **Environment and props:** Same wall, pipes, cabinet, locked gate and single entrance; corridor entirely vacant.
+9. **Environment and props:** Same wall, pipes, cabinet, locked gate and single entrance; corridor entirely vacant. **Background rendering:** BG-3. Empty passage and distant entrance establish the return sightline. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Ordinary dusk light fades naturally toward entrance; no unusual shadow.
 11. **Motion and effects:** Stillness only.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Silence. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga over-the-shoulder view from behind Akira down unchanged narrow alley toward distant entrance; passage completely empty, no second person or shadow, realistic urban dusk. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga over-the-shoulder view from behind Akira down unchanged narrow alley toward distant entrance; passage completely empty, no second person or shadow, realistic urban dusk. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher, shadow-person, reflection, hidden figure, portal, mist, frost, sound-wave graphic or extra exit. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** This empty view precedes unexplained voice. P38 cuts tight to Akira's ear/profile; no speaker is revealed.
 16. **QC acceptance criteria:** Passage empty and readable; Akira only as partial foreground anchor; fixed alley geometry preserved.
@@ -1600,18 +1748,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 38 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-38. Akira hears his name spoken quietly from directly behind him; the speaker remains off-panel and unidentified.
-2. **Scroll function and format:** Compact tight profile close-up, approximately 5:4.
+2. **Scroll function and format:** Compact tight profile close-up, approximately 5:4. **Background BG-1:** Profile/ear close-up; keep alley only as a soft blur. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same alley at dusk; no location shift.
 4. **POV and camera:** Objective close-up around Akira's ear, cheek and eye, slight side angle; shallow depth of field.
-5. **Composition and blocking:** Akira's ear/profile in foreground; alley background blurred. No reflected or silhouetted figure.
+5. **Composition and blocking:** Akira's ear/profile in foreground; alley background blurred. No reflected or silhouetted figure. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira only, approved facial identity and black hair/eye design. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. No speaker is visible.
 7. **Pose and action:** One involuntary pause as he registers the quiet call; he has not turned yet.
 8. **Expression and performance:** Small eye shift and brief stillness; alert but restrained.
-9. **Environment and props:** Same alley blurred in background; no new object or person.
+9. **Environment and props:** Same alley blurred in background; no new object or person. **Background rendering:** BG-1. Profile/ear close-up; keep alley only as a soft blur. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Natural dusk side light; ordinary highlights, no supernatural rim light.
 11. **Motion and effects:** No visible waveform, particles or sound effect graphic; voice remains off-panel.
 12. **Dialogue / narration / SFX:** Voice (off-panel, quiet): “Akira.” | SFX: NONE. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga tight side-profile close-up of Akira's ear, cheek and eye as he pauses after hearing his name from behind, alley heavily defocused, no visible speaker or reflection. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga tight side-profile close-up of Akira's ear, cheek and eye as he pauses after hearing his name from behind, alley heavily defocused, no visible speaker or reflection. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No second person, mouth, silhouette, shadow-person, reflection, sound wave, voice-source clue, aura, portal, eye glow, identity reveal or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Voice remains unexplained. P39 cuts to Akira turning sharply toward empty space; do not show who spoke.
 16. **QC acceptance criteria:** Akira profile matches approved sheet; no speaker appears; no sound-wave graphic; source remains unresolved.
@@ -1619,18 +1771,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 39 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-39. Akira turns sharply toward the space behind him and finds it empty.
-2. **Scroll function and format:** Dynamic medium panel, approximately 4:5.
+2. **Scroll function and format:** Dynamic medium panel, approximately 4:5. **Background BG-2:** Turning action needs enough wall and pipe geometry to show the empty space. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Same alley at dusk, no time jump.
 4. **POV and camera:** Objective medium shot from Akira's turning side, natural 35–50mm perspective; maintain established axis.
-5. **Composition and blocking:** Akira foreground completing one sharp turn; the space he faces is visibly vacant. Wall and pipe lines remain stable.
+5. **Composition and blocking:** Akira foreground completing one sharp turn; the space he faces is visibly vacant. Wall and pipe lines remain stable. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira only; approved identity and canonical outfit. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. No second figure.
 7. **Pose and action:** Head and shoulders rotate quickly as one coherent instant; torso follows naturally; hands empty, no weapon drawn.
 8. **Expression and performance:** Startled alertness: eyes wider, brow raised and mouth briefly open as he calls out; no exaggerated horror.
-9. **Environment and props:** Same alley walls and fixtures; no second figure, shadow or reflection.
+9. **Environment and props:** Same alley walls and fixtures; no second figure, shadow or reflection. **Background rendering:** BG-2. Turning action needs enough wall and pipe geometry to show the empty space. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Dusk lighting unchanged; no dramatic flash.
 11. **Motion and effects:** Ordinary quick body turn only; no supernatural smear or speed effect.
 12. **Dialogue / narration / SFX:** Akira: “Who's there?” | SFX: SHK. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga dynamic medium shot of Akira turning sharply in an empty alley, natural shoulder/head rotation, startled but controlled expression, same fixed pipe/wall geometry, no other person or supernatural effect. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga dynamic medium shot of Akira turning sharply in an empty alley, natural shoulder/head rotation, startled but controlled expression, same fixed pipe/wall geometry, no other person or supernatural effect. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher, hidden figure, duplicate body, supernatural smear, portal, aura, weapon, glowing eyes, gore or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira faces previously empty space. P40 holds on his POV of the same empty alley.
 16. **QC acceptance criteria:** Turn anatomy coherent; faced area visibly empty; outfit/identity correct; no visual answer or effect.
@@ -1638,18 +1794,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 40 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-40. Akira sees only the empty alley, closed gate, utility pipes and distant entrance; nothing moves.
-2. **Scroll function and format:** Tall static POV hold, approximately 2:3.
+2. **Scroll function and format:** Tall static POV hold, approximately 2:3. **Background BG-3:** Static POV must retain the full alley, gate and entrance geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Same alley at dusk; viewpoint belongs to Akira.
 4. **POV and camera:** Akira POV at eye level, stable long shot down passage; natural 35mm feel.
-5. **Composition and blocking:** Locked service gate at far end, fixed utility pipes, utility cabinet and entrance all visible. No person or silhouette anywhere.
+5. **Composition and blocking:** Locked service gate at far end, fixed utility pipes, utility cabinet and entrance all visible. No person or silhouette anywhere. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** No character visible; Akira is off-panel POV. No character reference is required.
 7. **Pose and action:** No action; static empty-space hold.
 8. **Expression and performance:** No face visible.
-9. **Environment and props:** All fixtures exactly as established: locked gate, cabinet, pipes, continuous wall and one entrance.
+9. **Environment and props:** All fixtures exactly as established: locked gate, cabinet, pipes, continuous wall and one entrance. **Background rendering:** BG-3. Static POV must retain the full alley, gate and entrance geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Ordinary dusk light; neutral contrast and no new shadow movement.
 11. **Motion and effects:** Nothing moves.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: One distant car passes. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Akira POV of completely empty narrow urban alley with same closed locked gate, fixed utility pipes, utility cabinet, continuous wall and distant entrance, no one present, quiet dusk city atmosphere. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Akira POV of completely empty narrow urban alley with same closed locked gate, fixed utility pipes, utility cabinet, continuous wall and distant entrance, no one present, quiet dusk city atmosphere. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No hidden figure, reflection, shadow-person, open gate, extra exit, movement, portal, aura, voice-source clue or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P41 returns to Akira close-up, still near terminal end; P42 then exits through established entrance.
 16. **QC acceptance criteria:** Landmarks fixed; empty passage; no hidden person or visual explanation.
@@ -1657,18 +1817,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 41 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-41. Akira tries to steady his breathing, unsettled that the unseen voice used his name.
-2. **Scroll function and format:** Standard close-up, approximately 4:5.
+2. **Scroll function and format:** Standard close-up, approximately 4:5. **Background BG-1:** Face-led reaction; blurred alley geometry only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same alley at dusk, Akira near terminal end.
 4. **POV and camera:** Objective close-up at eye level with slight side light from street entrance; natural 50mm feel.
-5. **Composition and blocking:** Akira face and upper shoulders fill frame; soft empty-alley background, no person or inserted prop.
+5. **Composition and blocking:** Akira face and upper shoulders fill frame; soft empty-alley background, no person or inserted prop. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira only; approved facial identity, black layered hair, deep-black eyes and canonical hoodie where visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** He stays still and tries to steady his breathing; shoulders settle slightly; hands out of frame.
 8. **Expression and performance:** Unsettled but composed: alert eyes, tight brow, jaw lightly set; no panic.
-9. **Environment and props:** Blurred pipe/wall geometry from same alley; no new clue, injury or item.
+9. **Environment and props:** Blurred pipe/wall geometry from same alley; no new clue, injury or item. **Background rendering:** BG-1. Face-led reaction; blurred alley geometry only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Soft side light from entrance, ordinary dusk exposure and natural catchlights.
 11. **Motion and effects:** Subtle breathing only; no vapor or cold effect.
 12. **Dialogue / narration / SFX:** Akira (thought): “It knows my name.” | SFX: Quiet breath. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Japanese manga close-up of Akira in the same empty alley, trying to steady his breathing after hearing his name, alert unsettled eyes and controlled expression, natural dusk side light, canonical appearance. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga close-up of Akira in the same empty alley, trying to steady his breathing after hearing his name, alert unsettled eyes and controlled expression, natural dusk side light, canonical appearance. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No injury, panic caricature, supernatural power, voice source, aura, frost, breath plume, extra character or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains near far end and decides to leave. P42 shows him exiting briskly with bag on same shoulder.
 16. **QC acceptance criteria:** Akira identity correct; expression shows controlled unease; no source or power; no new injury or prop.
@@ -1676,18 +1840,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 42 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-42. Akira leaves the alley at a brisk walk, looks back once, then turns onto the main street.
-2. **Scroll function and format:** Tall exterior wide panel, approximately 2:3.
+2. **Scroll function and format:** Tall exterior wide panel, approximately 2:3. **Background BG-1:** Alley exit and main-street turn require route continuity. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Alley mouth opening onto main street at dusk, immediately after P41.
 4. **POV and camera:** Objective wide shot from across street facing alley entrance; natural 35mm perspective.
-5. **Composition and blocking:** Akira exits from inside alley onto foreground sidewalk, glancing back once over shoulder, then turning along main street. Alley behind him appears empty.
+5. **Composition and blocking:** Akira exits from inside alley onto foreground sidewalk, glancing back once over shoulder, then turning along main street. Alley behind him appears empty. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira only; approved face and canonical outfit, school bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. No watcher visible.
 7. **Pose and action:** One brisk walking step as head turns back once; body continues toward main street. Do not show multiple sequential positions.
 8. **Expression and performance:** Uneasy and alert; brows slightly knit, glance back once, no exaggerated fear.
-9. **Environment and props:** Same single alley entrance, ordinary street frontage and sidewalk; no second figure or extra exit.
+9. **Environment and props:** Same single alley entrance, ordinary street frontage and sidewalk; no second figure or extra exit. **Background rendering:** BG-1. Alley exit and main-street turn require route continuity. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Dusk ambient street light returns; ordinary urban palette.
 11. **Motion and effects:** Brisk walking, normal traffic and footsteps only; no pursuit effect.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Footsteps return to city ambience. Lettering remains post-production; no text is rendered inside artwork.
-13. **Image-generation prompt:** Full-color Japanese manga wide exterior shot from across street: Akira exits narrow ordinary alley at a brisk walk, glances back once toward empty entrance, then turns onto main sidewalk, school bag on same shoulder, dusk city light, no follower. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga wide exterior shot from across street: Akira exits narrow ordinary alley at a brisk walk, glances back once toward empty entrance, then turns onto main sidewalk, school bag on same shoulder, dusk city light, no follower. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher, second silhouette, hidden exit, portal, aura, chase, supernatural effect, changed outfit or readable signage. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Alley remains empty behind Akira. P43 occurs later that evening inside apartment; do not imply immediate travel cut.
 16. **QC acceptance criteria:** Akira and bag continuity correct; single glance back; one physical exit; no watcher visible; city ambience returns.
@@ -1695,18 +1863,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 43 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-43. Later that evening, Akira enters the apartment. Amaya notices that he is unsettled.
-2. **Scroll function and format:** Standard vertical medium interior panel, approximately 4:5.
+2. **Scroll function and format:** Standard vertical medium interior panel, approximately 4:5. **Background BG-3:** Apartment entrance and living-room depth establish the return home. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Kurogane apartment entrance and living room, later that evening.
 4. **POV and camera:** Objective medium shot from near the hallway looking into the living room; eye-level 35–50mm perspective.
-5. **Composition and blocking:** Akira enters in the near foreground at the threshold; Amaya sits or stands in the living-room midground and turns toward him. Keep the entry door and living-room depth readable without inventing a detailed floorplan.
+5. **Composition and blocking:** Akira enters in the near foreground at the threshold; Amaya sits or stands in the living-room midground and turns toward him. Keep the entry door and living-room depth readable without inventing a detailed floorplan. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** Akira and Amaya both visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
 7. **Pose and action:** Akira completes one step inside with school bag still on his shoulder; Amaya looks up from the living-room area. The door closes behind him as an off-frame or frame-edge action.
 8. **Expression and performance:** Akira looks distracted and unsettled but composed. Amaya notices immediately; brows lift slightly and her attention fixes on him.
-9. **Environment and props:** Apartment entrance, living-room threshold and only the minimum visible furnishings needed to establish the space. Notebook remains in Akira's hallway desk drawer and is not visible.
+9. **Environment and props:** Apartment entrance, living-room threshold and only the minimum visible furnishings needed to establish the space. Notebook remains in Akira's hallway desk drawer and is not visible. **Background rendering:** BG-3. Apartment entrance and living-room depth establish the return home. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Warm ordinary evening interior light; hallway/doorway exposure remains consistent through P44–P48.
 11. **Motion and effects:** One entering step and small head turn from Amaya; no supernatural effects.
 12. **Dialogue / narration / SFX:** Amaya: “What's wrong?” | SFX: Door closes. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Full-color Japanese manga medium interior shot from near an apartment hallway: Akira enters with his school bag, visibly unsettled but composed, while Amaya looks up from the living room. Preserve their approved faces and canonical daily outfits, warm evening light, natural sibling acting, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga medium interior shot from near an apartment hallway: Akira enters with his school bag, visibly unsettled but composed, while Amaya looks up from the living room. Preserve their approved faces and canonical daily outfits, warm evening light, natural sibling acting, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher, third person, pendant, notebook, jewelry box, lore vision, glow, crying, exaggerated fear, changed outfits or readable text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira enters the living area with the bag still on his shoulder. P44 keeps both in the same positions and shows him setting the bag down.
 16. **QC acceptance criteria:** Both character identities and outfits match approved references; Amaya's eyeline meets Akira; door/room geography is coherent; no unapproved prop or third person.
@@ -1714,18 +1886,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 44 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-44. Akira puts his school bag on the floor but remains standing; the siblings begin a direct conversation.
-2. **Scroll function and format:** Eye-level two-shot, approximately 4:5 vertical.
+2. **Scroll function and format:** Eye-level two-shot, approximately 4:5 vertical. **Background BG-2:** Two-shot needs threshold, floor and sibling positions. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Same apartment living room and entrance, continuous from P43, evening.
 4. **POV and camera:** Objective eye-level two-shot, natural 50mm perspective; preserve P43 screen axis.
-5. **Composition and blocking:** Akira stands frame-left or near the entrance; Amaya faces him from the living-room side. Leave clear floor space between them and show the bag landing beside Akira.
+5. **Composition and blocking:** Akira stands frame-left or near the entrance; Amaya faces him from the living-room side. Leave clear floor space between them and show the bag landing beside Akira. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira and Amaya both visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
 7. **Pose and action:** Akira lowers the school bag to the floor and remains standing, shoulders slightly guarded. Amaya faces him without moving into his personal space.
 8. **Expression and performance:** Akira is direct but not aggressive. Amaya asks why with a calm, attentive expression; neither shouts.
-9. **Environment and props:** Same living-room threshold and floor area; school bag now rests beside Akira and stays there through P48. Notebook remains stored away and unseen.
+9. **Environment and props:** Same living-room threshold and floor area; school bag now rests beside Akira and stays there through P48. Notebook remains stored away and unseen. **Background rendering:** BG-2. Two-shot needs threshold, floor and sibling positions. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Same warm evening light and exposure as P43.
 11. **Motion and effects:** One completed bag placement; no sitting, pointing or physical confrontation.
 12. **Dialogue / narration / SFX:** Akira: “I followed someone today.” Amaya: “Why?” | SFX: Bag touches floor. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Japanese manga eye-level two-shot of Akira standing in the apartment living room after placing his school bag on the floor, facing Amaya. Keep their canonical approved appearances, clear floor space between them, restrained serious sibling conversation, warm evening lighting, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga eye-level two-shot of Akira standing in the apartment living room after placing his school bag on the floor, facing Amaya. Keep their canonical approved appearances, clear floor space between them, restrained serious sibling conversation, warm evening lighting, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No sitting, hug, grabbing, pointing, shouting, third character, visible pendant, notebook, glow, tears or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Bag remains on floor beside Akira for P45–P48 even when cropped out. Camera axis and character positions persist into the reverse close-ups.
 16. **QC acceptance criteria:** Dialogue speaker order matches; bag is visibly on floor; Akira stays standing; both identities/outfits and eyelines are correct.
@@ -1733,18 +1909,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 45 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-45. Akira recounts the encounter plainly and without claiming to know how the watcher disappeared.
-2. **Scroll function and format:** Compact close-up on Akira, approximately 4:5.
+2. **Scroll function and format:** Compact close-up on Akira, approximately 4:5. **Background BG-2:** Face-led account; soft interior cue only. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Same living room, continuous conversation, evening.
 4. **POV and camera:** Objective close-up at Akira's eye level, slight three-quarter angle; natural portrait perspective.
-5. **Composition and blocking:** Akira's face and upper shoulders fill the frame. Amaya is off-frame; do not include her shoulder unless deliberately needed as a narrow axis anchor.
+5. **Composition and blocking:** Akira's face and upper shoulders fill the frame. Amaya is off-frame; do not include her shoulder unless deliberately needed as a narrow axis anchor. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Akira speaks while holding his gaze toward Amaya off-frame; hands and bag remain outside the crop.
 8. **Expression and performance:** Focused and factual, brows lightly drawn, mouth articulating the line; no embellishment, anger or theatrical fear.
-9. **Environment and props:** Softly blurred apartment interior only; bag remains off-frame on the floor, notebook stays in its drawer.
+9. **Environment and props:** Softly blurred apartment interior only; bag remains off-frame on the floor, notebook stays in its drawer. **Background rendering:** BG-2. Face-led account; soft interior cue only. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Consistent warm evening key light with natural eye catchlights.
 11. **Motion and effects:** Subtle speaking movement only; no flashback insert or visualized memory.
 12. **Dialogue / narration / SFX:** Akira: “The person from the rooftops. It disappeared at the end of a locked alley.” | SFX: NONE. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Full-color Japanese manga close-up of Akira Kurogane speaking plainly during a serious conversation at home, controlled focused expression, approved black hair and deep-black eyes, canonical black hoodie and white T-shirt where visible, warm living-room light, no flashback, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga close-up of Akira Kurogane speaking plainly during a serious conversation at home, controlled focused expression, approved black hair and deep-black eyes, canonical black hoodie and white T-shirt where visible, warm living-room light, no flashback, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No watcher shown, rooftop flashback, alley insert, invented explanation, supernatural effect, pendant, notebook, Amaya in frame, extra character or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains standing; bag remains on floor beside him. P46 cuts to Amaya's response from the reverse angle.
 16. **QC acceptance criteria:** Only Akira is visually described; exact dialogue retained; expression factual and controlled; no visual explanation is added.
@@ -1752,18 +1932,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 46 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-46. Amaya's expression hardens with genuine fear as she tells Akira to stop following strangers.
-2. **Scroll function and format:** Compact close-up on Amaya, approximately 4:5.
+2. **Scroll function and format:** Compact close-up on Amaya, approximately 4:5. **Background BG-1:** Amaya's reaction carries the beat; soft living-room cue only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same apartment living room, continuous reverse angle, evening.
 4. **POV and camera:** Objective close-up on Amaya at eye level, slight three-quarter angle; natural 50mm feel.
-5. **Composition and blocking:** Amaya's face and upper torso in frame, with restrained negative space around her. Akira is off-frame.
+5. **Composition and blocking:** Amaya's face and upper torso in frame, with restrained negative space around her. Akira is off-frame. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Amaya only. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
 7. **Pose and action:** Amaya holds her position and speaks firmly; shoulders steady, hands outside the crop unless naturally visible.
 8. **Expression and performance:** Her expression hardens with genuine fear beneath a controlled exterior: brows draw in, eyelids narrow slightly, jaw firms. No tears or theatrical panic.
-9. **Environment and props:** Softly blurred living-room interior only. No pendant, crescent mark or lore object is shown.
+9. **Environment and props:** Softly blurred living-room interior only. No pendant, crescent mark or lore object is shown. **Background rendering:** BG-1. Amaya's reaction carries the beat; soft living-room cue only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Warm evening light; maintain the same side/direction of illumination from P43–P45.
 11. **Motion and effects:** Subtle speech movement only; no glow or symbolic effect.
 12. **Dialogue / narration / SFX:** Amaya: “You must stop following strangers.” | SFX: NONE. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Japanese manga close-up of Amaya Kurogane delivering a firm warning, genuine fear held beneath a composed expression, approved long silver-lavender hair, violet eyes and star earrings, canonical lavender cardigan and black turtleneck, warm apartment evening light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga close-up of Amaya Kurogane delivering a firm warning, genuine fear held beneath a composed expression, approved long silver-lavender hair, violet eyes and star earrings, canonical lavender cardigan and black turtleneck, warm apartment evening light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No tears, glow, crescent mark, pendant reveal, lore flashback, shouting, chibi expression, extra person or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Amaya remains in her established living-room position. P47 returns to a two-shot with Akira frame-left and Amaya frame-right.
 16. **QC acceptance criteria:** Only Amaya is described; approved identity and outfit match; fear is restrained but readable; no lore is disclosed.
@@ -1771,18 +1955,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 47 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-47. Akira challenges her repeated warning; Amaya answers from protective urgency rather than anger.
-2. **Scroll function and format:** Medium two-shot, slightly tighter than P44, approximately 4:5.
+2. **Scroll function and format:** Medium two-shot, slightly tighter than P44, approximately 4:5. **Background BG-2:** Two-shot requires established positions and bag location. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 3. **Location and time:** Same apartment living room, continuous conversation, evening.
 4. **POV and camera:** Objective medium two-shot at eye level, same screen axis as P44.
-5. **Composition and blocking:** Keep Akira and Amaya in their established positions; bag remains on floor beside Akira and may appear at the lower edge. Maintain clear eyelines and space between them.
+5. **Composition and blocking:** Keep Akira and Amaya in their established positions; bag remains on floor beside Akira and may appear at the lower edge. Maintain clear eyelines and space between them. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 6. **Character identity and appearance:** Akira and Amaya both visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
 7. **Pose and action:** Akira turns toward Amaya with a restrained frustrated posture; Amaya answers without stepping forward or reaching for him.
 8. **Expression and performance:** Akira's frustration is controlled, brows drawn and mouth firm. Amaya shows protective urgency, not anger; her jaw and eyes remain steady.
-9. **Environment and props:** Same living-room background and bag location; no notebook, pendant or additional prop.
+9. **Environment and props:** Same living-room background and bag location; no notebook, pendant or additional prop. **Background rendering:** BG-2. Two-shot requires established positions and bag location. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
+
 10. **Lighting and palette:** Consistent warm evening interior lighting; no dramatic palette shift.
 11. **Motion and effects:** Natural speaking gestures only, no physical confrontation or reconciliation touch.
 12. **Dialogue / narration / SFX:** Akira: “You keep telling me to stop. You never tell me why.” Amaya: “Because I can't make you understand by putting you in more danger.” | SFX: Quiet room tone. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Full-color Japanese manga medium two-shot of Akira and Amaya in a tense but caring sibling conversation at home. Keep Akira restrained and frustrated, Amaya protective and urgent rather than angry, approved appearances and canonical outfits, bag on floor beside Akira, same room axis, warm evening light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Full-color Japanese manga medium two-shot of Akira and Amaya in a tense but caring sibling conversation at home. Keep Akira restrained and frustrated, Amaya protective and urgent rather than angry, approved appearances and canonical outfits, bag on floor beside Akira, same room axis, warm evening light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No shouting, physical confrontation, grabbing, pointing, embrace, reconciliation gesture, tears, lore flashback, pendant, extra character or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Both remain in established positions; bag stays beside Akira. P48 isolates Akira looking away; the disagreement is not resolved.
 16. **QC acceptance criteria:** Exact dialogue order and wording preserved; character positions/eyelines stable; no physical confrontation; both outfits match.
@@ -1790,18 +1978,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 48 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-48. Akira looks away and recognizes that Amaya is afraid rather than simply trying to control him.
-2. **Scroll function and format:** Compact close-up on Akira, approximately 4:5.
+2. **Scroll function and format:** Compact close-up on Akira, approximately 4:5. **Background BG-1:** Close-up reaction; soft living-room tone only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 3. **Location and time:** Same living room, continuous conversation, evening.
 4. **POV and camera:** Objective close-up at Akira's eye level, slight side angle; natural portrait perspective.
-5. **Composition and blocking:** Akira's face and upper shoulders fill the frame as he looks away from Amaya off-frame. Keep the background soft; do not show Amaya as a separate visible figure.
+5. **Composition and blocking:** Akira's face and upper shoulders fill the frame as he looks away from Amaya off-frame. Keep the background soft; do not show Amaya as a separate visible figure. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 6. **Character identity and appearance:** Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose and action:** Akira turns his gaze away and lets his shoulders ease slightly; hands and bag remain outside the crop.
 8. **Expression and performance:** His expression softens in recognition without becoming a smile; thoughtful eyes, less rigid brow, unresolved concern.
-9. **Environment and props:** Soft living-room background; school bag remains on floor beside him but is outside crop; notebook remains stored in hallway desk drawer.
+9. **Environment and props:** Soft living-room background; school bag remains on floor beside him but is outside crop; notebook remains stored in hallway desk drawer. **Background rendering:** BG-1. Close-up reaction; soft living-room tone only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
+
 10. **Lighting and palette:** Same warm evening key light and natural catchlights.
 11. **Motion and effects:** Small eye/head turn only; no montage or sudden emotional closure.
 12. **Dialogue / narration / SFX:** Akira (thought): “She's scared.” | SFX: Clock tick. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Japanese manga close-up of Akira looking away during a serious conversation, recognizing the fear behind Amaya's warning; thoughtful softened expression without a smile, approved face and canonical outfit, warm evening apartment light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Japanese manga close-up of Akira looking away during a serious conversation, recognizing the fear behind Amaya's warning; thoughtful softened expression without a smile, approved face and canonical outfit, warm evening apartment light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No smile, tears, full reconciliation, Amaya visibly in frame, pendant, notebook, memory flashback, supernatural effect or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** The conversation remains unresolved. P49 cuts to an exterior nighttime building view with no direct continuity confirmation about the dark window.
 16. **QC acceptance criteria:** Akira only; thought/SFX preserved; expression softens subtly without closing the conflict; no extra character or lore reveal.
@@ -1809,18 +2001,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 49 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-49. A distant humanlike shape is barely discernible behind one dark upper-floor window across the street from the apartment; its identity remains impossible to determine.
-2. **Scroll function and format:** Tall exterior establishing shot, approximately 2:3 vertical; quiet ominous hold before the final insert.
+2. **Scroll function and format:** Tall exterior establishing shot, approximately 2:3 vertical; quiet ominous hold before the final insert. **Background BG-3:** Exterior façade and single dark upper window establish distance. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 3. **Location and time:** Exterior view across the street toward an ordinary apartment façade at night. Do not identify a specific floor/window as the Kurogane apartment.
 4. **POV and camera:** Objective long shot from across the street, natural 70–85mm lens compression; static camera.
-5. **Composition and blocking:** Apartment façade fills the frame with several ordinary windows; exactly one upper-floor window is dark and contains a barely discernible humanlike shape behind glass. Keep the shape very small and indistinct.
+5. **Composition and blocking:** Apartment façade fills the frame with several ordinary windows; exactly one upper-floor window is dark and contains a barely discernible humanlike shape behind glass. Keep the shape very small and indistinct. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 6. **Character identity and appearance:** No identifiable character. One distant humanlike silhouette-like shape only; no approved character reference, face, outfit, age, gender, identity or relationship can be assigned.
 7. **Pose and action:** The shape appears stationary behind the glass; no gesture or movement is readable.
 8. **Expression and performance:** No facial expression is visible or inferable.
-9. **Environment and props:** Ordinary apartment façade, night sky and street frontage. Do not show people at street level, readable address, signage or a distinct apartment number.
+9. **Environment and props:** Ordinary apartment façade, night sky and street frontage. Do not show people at street level, readable address, signage or a distinct apartment number. **Background rendering:** BG-3. Exterior façade and single dark upper window establish distance. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
+
 10. **Lighting and palette:** Night ambient light with a single dark window; surrounding windows remain ordinary and subdued. No spotlight or glow from the shape.
 11. **Motion and effects:** Static hold; night ambience only.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Night ambience. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Distant nighttime Japanese manga exterior of an ordinary apartment building across a street, one dark upper-floor window with a barely discernible humanlike shape behind the glass, shape too small and shadowed to identify, restrained urban night atmosphere, no readable address or text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Distant nighttime Japanese manga exterior of an ordinary apartment building across a street, one dark upper-floor window with a barely discernible humanlike shape behind the glass, shape too small and shadowed to identify, restrained urban night atmosphere, no readable address or text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No recognizable face, hair, clothing, insignia, weapon, eye color, distinct pose, visible room interior, apartment identification, watcher confirmation, duplicate figure, glowing eyes or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P50 cuts immediately to an isolated eye in unlocated darkness. Do not prove that the P49 shape and P50 eye are the same individual or that the building is the siblings' window.
 16. **QC acceptance criteria:** One dark upper-floor window only contains an indistinct shape; no identifiable character or window ownership; no relation to earlier silhouettes is established.
@@ -1828,18 +2024,22 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 ### PANEL 50 — 16-FIELD VISUAL LOCK
 
 1. **Panel ID and story beat:** 008-50. A single anonymous eye opens just enough for its pupil to contract briefly into an unnatural sharp red shape; cut immediately without a full face reveal.
-2. **Scroll function and format:** Extreme close-up ending insert, approximately 5:4; immediate hard cut after the reveal.
+2. **Scroll function and format:** Extreme close-up ending insert, approximately 5:4; immediate hard cut after the reveal. **Background BG-0:** Isolated eye reveal; no location clue or background architecture. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 3. **Location and time:** Unspecified deep shadow; exact location, time and relation to P49 remain unconfirmed.
 4. **POV and camera:** Objective extreme macro close-up level with one eye, shallow depth of field; crop tightly to exclude full facial structure.
-5. **Composition and blocking:** Exactly one eye occupies the focal area, with only minimal surrounding skin and darkness. Exclude nose bridge, full brow line, ear, hair silhouette, neck and background landmarks.
+5. **Composition and blocking:** Exactly one eye occupies the focal area, with only minimal surrounding skin and darkness. Exclude nose bridge, full brow line, ear, hair silhouette, neck and background landmarks. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 6. **Character identity and appearance:** One isolated anonymous eye only. No full character identity, name, gender, age, species, faction or character-sheet reference is assigned.
 7. **Pose and action:** The eye opens just enough for the pupil to contract once into the sharp red shape; capture the instant the anomaly is visible, not a sequence.
 8. **Expression and performance:** No broader facial expression can be inferred; only the isolated eye is shown.
-9. **Environment and props:** Deep unlocated darkness with no props, architecture, insignia or spatial clue.
+9. **Environment and props:** Deep unlocated darkness with no props, architecture, insignia or spatial clue. **Background rendering:** BG-0. Isolated eye reveal; no location clue or background architecture. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
+
 10. **Lighting and palette:** Minimal low-key light grazes the eye. Red is localized inside the pupil and does not emit light into surrounding surfaces.
 11. **Motion and effects:** One brief pupil contraction only; no aura, glow beam, particles, distortion or motion trail.
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: TIK. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Premium full-color Japanese manga extreme close-up of one anonymous humanlike eye opening slightly in deep shadow, pupil briefly contracting into an unnatural sharp red shape, tight crop excludes full face and identifying features, non-graphic, restrained low-key lighting, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering.
+13. **Image-generation prompt:** Premium full-color Japanese manga extreme close-up of one anonymous humanlike eye opening slightly in deep shadow, pupil briefly contracting into an unnatural sharp red shape, tight crop excludes full face and identifying features, non-graphic, restrained low-key lighting, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and painterly anime background detail; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-0; Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+
 14. **Negative prompt / prohibitions:** No full face, second eye, nose bridge, hair, ear, neck mark, character sheet, horns, creature anatomy, faction symbol, laser glow, aura, gore, text, balloon or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** This is the final panel and only red-pupil anomaly in Chapter 008. Do not retrofit red pupils to P01–P49 or confirm a link to P49, Chapter 009 or any earlier silhouette.
 16. **QC acceptance criteria:** Exactly one eye; identity remains concealed; red shape is brief and localized to pupil; no emitted light or extra effect; TIK remains post-lettering; hard cut immediately after reveal.
