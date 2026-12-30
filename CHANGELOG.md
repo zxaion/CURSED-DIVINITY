@@ -1916,3 +1916,11 @@
 - Reconciled the Saga I outline; clarified that Soren will register Akira for one permitted public introductory Eidolon class, separate from Chapter 038's public-service handover observation.
 - Created detailed 16-field locks for 54 Chapter 036 panels (864 fields) and 48 Chapter 037 panels (768 fields). Source SHA and exact camera/dialogue/SFX/image-prompt checks are synchronized.
 - Both scripts and lock sets remain DRAFT pending publisher review. No artwork, lettering, final visual QC, archival, chapter approval or release approval is claimed.
+
+
+## 2026-12-31 — Chapters 002–010 selective background rendering audit
+- Added `11_VISUAL_BIBLE/CH002-010_SELECTIVE_BACKGROUND_MASTER_AUDIT.md`, consolidating BG-0/BG-1/BG-2/BG-3 assignments for all 457 panels across Chapters 002–010.
+- Updated Chapter 006 and Chapter 007 inline visual locks to state selective background levels consistently in Fields 2, 5, 9 and 13; corrected Chapter 006 P41 to BG-1.
+- Updated all 50 Chapter 008 visual locks with panel-specific BG levels and enforcement in Fields 2, 5, 9 and 13; replaced generic background-detail language so BG-0/BG-1 instructions cannot be overridden by the prompt.
+- Existing Chapter 002–005 audit maps and Chapter 009–010 background locks were retained and indexed; no narrative, dialogue, action, pose, canon or approval status was changed.
+- This is a written visual-specification audit only. Artwork rendering, visual QC and publisher approval remain separate gates.
