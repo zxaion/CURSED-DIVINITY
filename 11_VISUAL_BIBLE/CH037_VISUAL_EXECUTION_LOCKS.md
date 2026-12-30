@@ -1594,9 +1594,9 @@
 
 11. **Motion and effects:** One subtle head turn and a small hand movement sliding the leaflet. NONE for supernatural effects, aura, particles, speedlines or symbolic overlays.
 
-12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX / ambience: quiet room tone. No lettering in the generated image.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX / ambience: Quiet room tone. No lettering in the generated image.
 
-13. **Image-generation prompt:** Restrained close-up of Akira Kurogane glancing back toward an ordinary supervised academy common room, messy layered deep-black hair, deep-black eyes, canonical solid-black zip-front hoodie, white T-shirt and black cargo joggers; Candidate C's hand slides a folded public leaflet into a shared stack in soft background. Akira's jaw has eased slightly but he does not smile. Warm-neutral practical light, Japanese manga visual storytelling, expressive face acting, confident variable-weight linework, full-color painterly anime illustration, vertical Webtoon panel layout only. No text, logo, watermark or speech balloon.
+13. **Image-generation prompt:** Restrained close-up of Akira glancing back toward the ordinary academy common room; Candidate C's hand slides a public leaflet into the shared stack in soft background, thoughtful but understated Japanese manga illustration. Akira Kurogane has messy layered deep-black hair, deep-black eyes, canonical solid-black zip-front hoodie, white T-shirt and black cargo joggers; his jaw has eased slightly but he does not smile. Warm-neutral practical light, Japanese manga visual storytelling, expressive face acting, confident variable-weight linework, full-color painterly anime illustration, vertical Webtoon panel layout only. No text, logo, watermark or speech balloon.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, invented age/name/rank/path, extra accessories, extra insignia, extra weapons, altered props, extra fingers, fused fingers, broken joints, inconsistent hand use, incorrect screen direction, accidental power activation, unapproved Aura effects, readable text, pseudo-writing, logos, watermark, speech balloons, or extra foreground characters. No physical training, field access, friendship declaration, new identity, new path, power display, restricted records or Amaya clue.
 
