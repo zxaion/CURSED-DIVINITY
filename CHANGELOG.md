@@ -1907,3 +1907,12 @@
 - Created 11_VISUAL_BIBLE/CH035_VISUAL_EXECUTION_LOCKS.md with 58 sequential panel locks and 16 fields each (928 total).
 - Reconciled the Chapter 035 detailed outline and recorded the character-state/continuity update.
 - Chapter 035 remains DRAFT. Manual source-to-lock QA, publisher review, artwork, lettering, visual QC, archival and release approval remain separate pending gates.
+
+
+## 2026-12-30 — Chapters 036–037 revision and visual locks
+- Revised Chapter 036's opening access exchange and P39–P43 boundary dialogue to remove repeated procedural explanation while preserving the controlled observation sequence and Akira's inability to reproduce it.
+- Revised Chapter 037's candidate conversation so motives emerge through small actions, interruptions and distinct voices; removed the explanatory thought at P47 and replaced it with a silent visual beat.
+- Corrected Saga I metadata and normalized both chapters to Japanese manga drawing/storytelling with vertical Webtoon panel layout only.
+- Reconciled the Saga I outline; clarified that the one public introductory Eidolon class is separate from Chapter 038's public-service handover observation.
+- Created detailed 16-field locks for 54 Chapter 036 panels (864 fields) and 48 Chapter 037 panels (768 fields). Source SHA and exact camera/dialogue/SFX/image-prompt checks are synchronized.
+- Both scripts and lock sets remain DRAFT pending publisher review. No artwork, lettering, final visual QC, archival, chapter approval or release approval is claimed.
