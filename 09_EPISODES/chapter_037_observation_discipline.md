@@ -182,8 +182,8 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 16
 - **Camera:** Medium on Candidate A.
-- **Visual:** Candidate A gives a small shrug and reaches for the cup. The answer is casual, not a speech prepared for Akira.
-- **Dialogue:** Candidate A: “That's enough reason for me.”
+- **Visual:** Candidate A gives a small shrug and reaches for the cup. The patched glove remains beside the empty tape roll; no one treats the answer as a speech.
+- **Dialogue:** —
 - **SFX:** —
 - **Image prompt:** Candidate A speaking plainly at academy table, grounded and unshowy.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
@@ -214,8 +214,8 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 20
 - **Camera:** Medium on Candidate C.
-- **Visual:** Candidate C taps the folded leaflet once, then looks toward the room rather than at Akira.
-- **Dialogue:** Candidate C: “Most people only look when something goes wrong.”
+- **Visual:** Candidate D gives a short sideways glance at the folded leaflet. Candidate C leaves it beside the cup, unbothered.
+- **Dialogue:** Candidate D: “You make it sound noble.” Candidate C: “I didn't say it was.”
 - **SFX:** —
 - **Image prompt:** Candidate C thoughtful expression beside folded leaflet, everyday academy environment.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
