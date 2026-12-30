@@ -449,7 +449,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. No power, path, rank, field role, physical practice or medical clearance is gained.
 - Akira attends one ordinary communal conversation. Candidate A, B, C and D reveal different motivations, but remain unnamed background-level candidates; no friendship, mentorship or rivalry is established.
 - Candidate D's skepticism remains, now expressed as a clear boundary about field participation rather than an escalating personal conflict.
-- Akira is approved for one public introductory Eidolon studies class with Soren present. This grants no restricted-record access, training-lane access or status change.
+- Akira is permitted to attend one public introductory Eidolon studies class with Soren present; Soren will complete the registration. This grants no restricted-record access, training-lane access or status change.
 - The public-service handover observation in Chapter 038 is a separate supervised common-area exercise, not the introductory Eidolon class; the two sessions must not be merged.
 - Akira's motivation remains finding Amaya. The social beat does not resolve or lessen the urgency of that search.
 - Amaya remains missing and off-page. The three information processes remain separate and unchanged.
