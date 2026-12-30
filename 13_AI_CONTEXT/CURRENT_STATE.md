@@ -2030,3 +2030,14 @@ Last updated: 2026-12-30
 - [x] Reconciled the Chapter 035 outline and appended the character-state checkpoint.
 - [x] Textual source-to-lock verification: 58/58 panels, 928/928 fields, no empty fields, and zero mismatches for camera, dialogue, SFX or source image prompts; approved character-reference scope and BG levels checked.
 - [ ] Owner/publisher review remains pending. Artwork, lineart/color, lettering, visual QC, archival, chapter completion and release approval are not claimed. Chapter 035 remains DRAFT.
+
+
+## Chapter 036–037 — revision and visual-lock closeout (2026-12-30)
+- [x] Revised Chapter 036 dialogue/scene rhythm while preserving 54 narrative panels and the observer-only, Stage 0, injury and access constraints.
+- [x] Revised Chapter 037 candidate interaction to reveal motives through actions and interruptions; retained 48 narrative panels and the unnamed candidate cohort.
+- [x] Reconciled the Saga I detailed outline with the active Chapter 036–037 scripts and clarified that Chapter 038's public-service handover observation is separate from the one public introductory Eidolon class.
+- [x] Created 54/54 Chapter 036 visual locks (864 fields) and 48/48 Chapter 037 visual locks (768 fields).
+- [x] Source-to-lock checks: zero missing/empty fields; exact camera, dialogue, SFX and image-prompt checks pass after final synchronization.
+- [x] Approved identity references used for Akira and Soren; unnamed candidates and instructor remain TEXT-LOCK ONLY where no approved sheet exists.
+- [ ] Publisher review of visual blocking, pose, hand anatomy and panel-to-panel continuity remains pending. No artwork, lettering, final visual QC, archival or chapter approval is claimed.
+- **Next narrative chapter:** Chapter 038 — The Stopping Point. Preserve the separate public-service handover exercise, the expired orientation window, Akira's observer-only status and the unresolved injury.
