@@ -55,7 +55,7 @@ The chapter ends with Akira recording a precise learning question and accepting 
 
 ## 3. Visual and production direction
 
-Japanese manga character drawing and visual storytelling, with expressive manga acting, confident variable-weight linework, and painterly full-color environments. Use vertical Webtoon panel layout and scroll pacing only; do not use Korean manhwa as the governing visual style. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
+Japanese manga character drawing and visual storytelling, with expressive manga acting, confident variable-weight linework, and painterly full-color environments. Use vertical Webtoon panel layout and scroll pacing only; keep the governing visual grammar Japanese manga; Webtoon influence is limited to panel layout and vertical scroll pacing. Prepare intentional clean lineart first, then a composition-matched full-color pass. Lettering remains separate.
 
 The training floor must read as a supervised working facility, not a tournament stage. Use clear geography: gallery foreground, boundary stripe, Candidate A's lane, padded target and instructor's safety station. Keep Akira behind the boundary in every panel. Candidate A's movement should be readable through sequential poses and consistent screen direction; avoid exaggerated speed lines or oversized Aura.
 
