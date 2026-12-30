@@ -1,7 +1,7 @@
 # CHAPTER 035 — THE DECISION
 
 **Project:** SEVEN SAGA  
-**Saga:** I — The Awakening  
+**Saga:** I — The Broken Moon  
 **Block:** II — The Hidden World (Chapters 031–060)  
 **Status:** DRAFT — English-master production script authored under delegated creative development  
 **Narrative panel count:** 58 (within the owner-approved 45–70 range)  
@@ -75,7 +75,7 @@ The Chapter 028 Amaya search remains pending with no verified result. The Chapte
 
 ## 3. Visual and production direction
 
-Premium anime-stylized Korean manhwa composition with Japanese anime-style character design and painterly full-color environments. Use confident intentional lineart and composition-matched full-color finish. Lettering and SFX remain separate from generated art.
+Japanese manga drawing and visual storytelling: expressive manga face acting, deliberate panel-to-panel performance, confident variable-weight linework, and full-color anime illustration with painterly environments. Webtoon governs only vertical panel layout, scrolling rhythm, gutters and reveal timing. Do not use Korean manhwa as a visual-style anchor. Background detail is selective: prioritize character identity, face, hair, outfit, pose, expression, hands and action clarity; use detailed environments only when spatial orientation or plot-relevant architecture requires them. Lettering and SFX remain separate from generated art.
 
 Administrative wing visual language: matte charcoal, muted stone-grey and warm neutral surfaces; restrained amber indicator lights; clear glass; practical paper forms and access readers. Avoid sinister red lighting, gothic courtroom imagery, holographic theatrics or overly futuristic interfaces.
 
@@ -93,7 +93,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 
 ### PANEL 01
 - **Camera:** Vertical wide shot down the administrative corridor, continuing Chapter 034's final direction.
-- **Visual:** Akira and Soren approach the review chamber. Akira carries his closed bag; his pace is measured. The door ahead is plain and institutional.
+- **Visual:** Akira and Soren approach the review chamber. Akira carries his closed bag; his pace is measured. The corridor is established with a simple door frame, access reader and floor line, not a fully detailed facility vista. The door ahead is plain and institutional.
 - **Dialogue / narration:** —
 - **SFX:** Footsteps.
 - **Image prompt:** Akira in canonical black zip-front hooded jacket, white crew-neck shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers walking beside Soren Vale down a restrained underground administrative corridor, closed bag in Akira's hand.
@@ -125,15 +125,15 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 
 ### PANEL 05
 - **Camera:** Insert, access reader and door.
-- **Visual:** Soren presents his credential. The reader gives a neutral confirmation and the door unlocks.
+- **Visual:** Soren presents his credential. The reader gives a soft green confirmation and the door unlocks.
 - **Dialogue / narration:** —
 - **SFX:** Beep. Click.
-- **Image prompt:** Close-up of a plain access credential presented to a practical door reader, small neutral indicator, no readable text.
+- **Image prompt:** Close-up of a plain dark access credential presented to a practical door reader, one small muted green confirmation light, no readable text.
 - **Visual execution:** No invented ID or clearance label.
 
 ### PANEL 06
 - **Camera:** Wide interior establishing shot.
-- **Visual:** The review chamber contains a central table, three panel seats, two visitor seats, a sealed document tray and a wall display with abstract shapes.
+- **Visual:** The review chamber contains a central table, three panel seats, two visitor seats, a sealed document tray and a wall display with abstract shapes. Establish only the room geometry needed to preserve seating and screen direction.
 - **Dialogue / narration:** Chair: “Come in. Take the two seats opposite us.”
 - **SFX:** Door closes softly.
 - **Image prompt:** Modest underground institutional review chamber, three panel seats on one side, two visitor seats opposite, central table and sealed document tray, restrained practical design.
@@ -173,8 +173,8 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 
 ### PANEL 11
 - **Camera:** Insert, summary sheet.
-- **Visual:** Three abstract sections are visible: physical findings, focus task, response observation. No readable words.
-- **Dialogue / narration:** Operations representative (off): “The evaluation gives us three relevant findings.”
+- **Visual:** Three compact sections are visible on the summary sheet: movement tolerance, focus task, and path-response observation. Keep all text unreadable; each section is distinguished only by a simple icon or line grouping.
+- **Dialogue / narration:** Operations representative (off): “The report only covers what the evaluation actually tested.”
 - **SFX:** Paper slide.
 - **Image prompt:** Close-up of a plain assessment summary with three distinct abstract sections and check marks, no readable text.
 - **Visual execution:** This summarizes prior results; do not repeat the full test exposition.
@@ -182,7 +182,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 12
 - **Camera:** Medium on operations representative.
 - **Visual:** The representative gestures to the first section.
-- **Dialogue / narration:** Operations representative: “His movement tolerance is limited, and he has no clearance for physical training.”
+- **Dialogue / narration:** Operations representative: “His shoulder remains uncleared for physical training. We can't treat that as a minor detail.”
 - **SFX:** —
 - **Image prompt:** Professional operations representative indicating a document section, neutral practical clothing, composed expression.
 - **Visual execution:** No medical diagnosis. This is an access/safety summary.
@@ -190,7 +190,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 13
 - **Camera:** Medium on the evaluation instructor.
 - **Visual:** The instructor adds a concise clarification from the Chapter 034 observation.
-- **Dialogue / narration:** Instructor: “He completed low-load tasks with care. He was not evaluated for combat readiness.”
+- **Dialogue / narration:** Instructor: “He completed the low-load tasks. We didn't assess combat readiness.”
 - **SFX:** —
 - **Image prompt:** Evaluation instructor seated at the review table, concise professional explanation, plain room.
 - **Visual execution:** Do not invent performance metrics or new tests.
@@ -214,7 +214,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 16
 - **Camera:** Three-quarter wide shot across the table.
 - **Visual:** The operations representative folds their hands and looks toward the chair.
-- **Dialogue / narration:** Operations representative: “He is not a field candidate. He should not remain inside the operational wing.”
+- **Dialogue / narration:** Operations representative: “He isn't a field candidate. I recommend moving him out of the operational wing.”
 - **SFX:** —
 - **Image prompt:** Operations representative presenting a firm recommendation across the review table, Akira and Soren in opposite foreground.
 - **Visual execution:** The argument is grounded in current evidence and access risk.
@@ -230,7 +230,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 18
 - **Camera:** Medium on operations representative.
 - **Visual:** The representative answers without hostility.
-- **Dialogue / narration:** Operations representative: “Then explain what you expect to do here without training, clearance or a registered path.”
+- **Dialogue / narration:** Operations representative: “Then what would you do here? No training, no clearance, no registered path.”
 - **SFX:** —
 - **Image prompt:** Operations representative asking a direct procedural question, serious but not antagonistic.
 - **Visual execution:** This is a fair challenge. No sneer or theatrical threat.
@@ -238,7 +238,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 19
 - **Camera:** Medium close-up on Akira.
 - **Visual:** Akira takes a moment before answering.
-- **Dialogue / narration:** Akira: “Learn what I'm dealing with. Understand the records. Find a way to search for Amaya that doesn't depend on guessing.”
+- **Dialogue / narration:** Akira: “Watch. Learn how this place works. Keep searching for Amaya without making things up.”
 - **SFX:** Quiet room tone.
 - **Image prompt:** Akira speaking earnestly in review chamber, restrained urgency, closed bag beside chair.
 - **Visual execution:** He asks for observation and verified information, not special treatment.
@@ -262,7 +262,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 22
 - **Camera:** Medium two-shot Soren and Akira.
 - **Visual:** Soren keeps his gaze on the panel, not on Akira.
-- **Dialogue / narration:** Soren: “Supervised observer status. Common areas only. No field work, no live drills, no restricted records, and no unsupervised exposure.”
+- **Dialogue / narration:** Soren: “Supervised observer status. Common areas and introductory sessions. No field work, drills, restricted records or unsupervised exposure.”
 - **SFX:** —
 - **Image prompt:** Soren presenting a carefully bounded observer arrangement across the table, Akira beside him listening.
 - **Visual execution:** These are proposed terms, not yet approved.
@@ -293,7 +293,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 
 ### PANEL 26
 - **Camera:** Close-up on Soren's credential resting beside his hand.
-- **Visual:** Soren looks down at his access credential for a brief beat.
+- **Visual:** Soren glances at the credential, then straightens the edge of his coat cuff with his free hand. The gesture is small and practiced; he has considered the cost.
 - **Dialogue / narration:** —
 - **SFX:** Credential taps table.
 - **Image prompt:** Close-up of a plain dark access credential on a review table beside Soren's hand, no readable number or text.
@@ -302,7 +302,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 27
 - **Camera:** Medium close-up on Soren.
 - **Visual:** Soren looks back to the panel.
-- **Dialogue / narration:** Soren: “I will sponsor the arrangement and accept the review conditions.”
+- **Dialogue / narration:** Soren: “I'll sponsor the arrangement. Put the conditions on me.”
 - **SFX:** —
 - **Image prompt:** Soren making a deliberate formal commitment in the review chamber, composed expression.
 - **Visual execution:** No sentimental glance at Akira.
@@ -334,7 +334,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 31
 - **Camera:** Medium close-up on Soren.
 - **Visual:** Soren answers directly.
-- **Dialogue / narration:** Soren: “Yes. Denying every form of observation does not make the existing risk easier to manage.”
+- **Dialogue / narration:** Soren: “Yes. A supervised observer can be stopped at the boundary. A blanket denial gives us nothing to manage.”
 - **SFX:** —
 - **Image prompt:** Soren making a measured argument, clear eye contact with chair, no theatrical gesture.
 - **Visual execution:** He argues for a controlled option, not for Akira's exceptional status.
@@ -350,7 +350,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 33
 - **Camera:** Medium on Akira.
 - **Visual:** Akira answers before Soren can.
-- **Dialogue / narration:** Akira: “Then record what I did. Don't turn a warning into permission.”
+- **Dialogue / narration:** Akira: “Then write down what I do. Don't turn a warning into permission.”
 - **SFX:** —
 - **Image prompt:** Akira speaking plainly and firmly across review table, controlled posture, canonical outfit.
 - **Visual execution:** He accepts accountability without promising perfect behavior.
@@ -398,7 +398,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 39
 - **Camera:** Medium on records representative.
 - **Visual:** The records representative opens a separate procedural sheet.
-- **Dialogue / narration:** Records representative: “Three requests. Three separate review tracks.”
+- **Dialogue / narration:** Records representative: “There are three requests on file.”
 - **SFX:** Paper slide.
 - **Image prompt:** Records representative placing three separate plain request sheets on the table, no readable fields or IDs.
 - **Visual execution:** The three documents must be visually distinct and not merge into one file.
@@ -406,7 +406,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 40
 - **Camera:** Overhead insert of three sheets.
 - **Visual:** The first sheet is placed apart from the other two; the second and third remain separately aligned.
-- **Dialogue / narration:** Records representative (off): “The search, the provenance comparison, and the narrow information request are not interchangeable.”
+- **Dialogue / narration:** Records representative (off): “Each has a different scope. None can stand in for another.”
 - **SFX:** Three soft paper taps.
 - **Image prompt:** Overhead view of three distinct plain administrative request folders arranged separately on a table, no readable text.
 - **Visual execution:** Preserve this visual separation in subsequent panels.
@@ -430,7 +430,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 43
 - **Camera:** Medium on records representative, second sheet.
 - **Visual:** The representative moves to the second sheet, the provenance request.
-- **Dialogue / narration:** Records representative: “The comparison request from Chapter 030 is approved for a metadata-only audit queue.”
+- **Dialogue / narration:** Records representative: “The Chapter 030 comparison is approved for a metadata-only queue.”
 - **SFX:** Paper slide.
 - **Image prompt:** Records representative indicating second separate request sheet, a small neutral approval mark visible without readable text.
 - **Visual execution:** This is the chapter's concrete procedural advancement. No audit result exists yet.
@@ -446,7 +446,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 45
 - **Camera:** Medium on Akira.
 - **Visual:** Akira leans forward slightly, careful of his persistent injury.
-- **Dialogue / narration:** Akira: “Does that tell us where the record came from?”
+- **Dialogue / narration:** Akira: “Could it tell us where the record came from?”
 - **SFX:** Chair creak.
 - **Image prompt:** Akira asking a precise follow-up, controlled forward lean, canonical outfit.
 - **Visual execution:** Keep his movement modest and injury-aware.
@@ -486,14 +486,14 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 50
 - **Camera:** Close-up on Akira.
 - **Visual:** Akira studies the three separate sheets, recognizing that only one has moved.
-- **Dialogue / narration:** Akira: “One moved. Two didn't.”
+- **Dialogue / narration:** Akira: “One moved. The other two are still waiting.”
 - **SFX:** —
 - **Image prompt:** Akira looking down at three separate request sheets, sober analytical expression.
 - **Visual execution:** This is a concise emotional and procedural summary.
 
 ### PANEL 51
 - **Camera:** Medium on chair.
-- **Visual:** The chair closes the main review folder.
+- **Visual:** The chair closes the main review folder and slides the approved observer schedule request toward the clerk.
 - **Dialogue / narration:** Chair: “Your observer access begins when the escort schedule is registered. Until then, remain in the designated public concourse.”
 - **SFX:** Folder closes.
 - **Image prompt:** Review chair closing the decision folder, Akira and Soren listening, no readable document text.
@@ -501,7 +501,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 
 ### PANEL 52
 - **Camera:** Medium two-shot of Akira and Soren standing.
-- **Visual:** Akira rises carefully. Soren remains seated for a moment to sign the sponsor undertaking.
+- **Visual:** Akira rises carefully, then stops beside his chair instead of leaving. Soren remains seated to sign the sponsor undertaking. Akira watches Soren straighten his coat cuff before taking the pen; he says nothing for a beat.
 - **Dialogue / narration:** Akira: “You didn't have to put your access on the line.”
 - **SFX:** Chair movement.
 - **Image prompt:** Akira standing carefully beside table while Soren prepares to sign a sponsor document, restrained emotional exchange.
@@ -510,7 +510,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 53
 - **Camera:** Close-up on Soren's hand signing the undertaking.
 - **Visual:** Soren signs a plain form. His credential rests beside it.
-- **Dialogue / narration:** Soren: “I made the proposal. I accept its conditions.”
+- **Dialogue / narration:** Soren: “I made the proposal. I'll carry the cost.”
 - **SFX:** Pen strokes.
 - **Image prompt:** Close-up of Soren's hand signing a formal sponsor undertaking beside a plain dark access credential, no readable text or signature detail.
 - **Visual execution:** Do not invent a name signature, rank or ID number.
@@ -525,7 +525,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 
 ### PANEL 55
 - **Camera:** Insert close-up on access reader.
-- **Visual:** Soren presents the credential again. The reader gives a muted amber indicator rather than the earlier neutral green.
+- **Visual:** Soren presents the credential again. The reader gives a muted amber indicator, clearly changing from the green confirmation in Panel 05.
 - **Dialogue / narration:** —
 - **SFX:** Beep.
 - **Image prompt:** Close-up of a practical access reader showing a muted amber status indicator beside Soren's credential, no text.
@@ -534,7 +534,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 56
 - **Camera:** Medium close-up on Soren.
 - **Visual:** Soren retrieves the credential. He studies the amber indicator for a beat, then pockets it.
-- **Dialogue / narration:** Soren: “I accept the restriction.”
+- **Dialogue / narration:** —
 - **SFX:** Credential slides into pocket.
 - **Image prompt:** Soren Vale calmly pocketing his access credential after a restriction, slight tension in expression, established outfit.
 - **Visual execution:** Show consequence without implying regret or hidden agenda.
@@ -542,7 +542,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 57
 - **Camera:** Medium two-shot in the corridor.
 - **Visual:** Akira and Soren stand outside the registry desk. Akira looks toward the public concourse route.
-- **Dialogue / narration:** Akira: “So I'm allowed to observe, not train, and one record is finally being checked.”
+- **Dialogue / narration:** Akira: “Show me where I'm allowed to stand.”
 - **SFX:** Distant concourse ambience.
 - **Image prompt:** Akira and Soren in administrative corridor after review, subdued practical environment, Akira carrying closed bag.
 - **Visual execution:** Keep all conditions clear; no training activity in the background.
@@ -552,7 +552,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 - **Visual:** Soren walks beside Akira, not ahead. Akira follows the marked route with the closed bag in his custody. The review chamber door closes behind them; the registry desk remains visible in the middle distance.
 - **Dialogue / narration:** Soren: “For now, observation is the only door they've opened.”
 - **SFX:** Door latch; footsteps.
-- **Image prompt:** Vertical cinematic corridor composition, Akira in exact canonical black zip hoodie outfit carrying a closed bag, Soren beside him, modest administrative wing and public concourse route ahead, premium anime manhwa.
+- **Image prompt:** Vertical Japanese manga-style corridor composition, Akira in his exact canonical black zip-front hoodie outfit carrying a closed bag, Soren walking beside him, modest administrative wing and marked route toward the public concourse. Keep the corridor simplified beyond the door, credential and two figures; expressive restrained acting, confident linework, no text.
 - **Visual execution:** End on a limited but tangible change: Akira has a conditional route forward, Soren has paid a procedural cost, and one evidence request has entered a narrow audit queue. No Amaya location, Astaroth lead, mystery watcher or power reveal.
 
 ## 5. Chapter-end state
