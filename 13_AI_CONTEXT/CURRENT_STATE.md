@@ -2027,4 +2027,5 @@ Last updated: 2026-12-30
 - [x] Clarified access-reader continuity: muted green confirmation at P05; muted amber restriction state at P55.
 - [x] Created 11_VISUAL_BIBLE/CH035_VISUAL_EXECUTION_LOCKS.md with 58 sequential panel entries and 16 fields each (928 fields).
 - [x] Reconciled the Chapter 035 outline and appended the character-state checkpoint.
-- [ ] Manual source-to-lock QA and publisher review remain pending. Chapter 035 remains DRAFT; artwork, lineart/color, lettering, visual QC, archival, chapter completion and release approval are not claimed.
+- [x] Textual source-to-lock verification: 58/58 panels, 928/928 fields, no empty fields, and zero mismatches for camera, dialogue, SFX or source image prompts; approved character-reference scope and BG levels checked.
+- [ ] Owner/publisher review remains pending. Artwork, lineart/color, lettering, visual QC, archival, chapter completion and release approval are not claimed. Chapter 035 remains DRAFT.
