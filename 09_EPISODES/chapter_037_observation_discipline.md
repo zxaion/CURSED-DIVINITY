@@ -439,7 +439,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 ### PANEL 48
 - **Camera:** Vertical closing composition, medium-wide from the corridor looking back through the common-room doorway.
 - **Visual:** The four candidates have returned to their separate routines. Akira and Soren continue down the corridor; the common room remains ordinary behind them. The public class card is still visible, but no one waves or promises friendship.
-- **Dialogue:** Soren: “It's one class.” Akira: “I'll take one.”
+- **Dialogue:** —
 - **SFX:** Footsteps fade into the corridor ambience.
 - **Image prompt:** Japanese manga illustration vertical closing shot looking from a quiet academy corridor into a warm common room, Akira Kurogane and Soren Vale walking away in the foreground, four unnamed candidates independently returning to their tasks, generic public lecture card visible, restrained emotional tone, no readable extra text.
 - **Continuity:** Akira remains a provisional escorted observer. No friendship, rank, path, training access, power or Amaya information is gained. Preserve Akira's latest approved outfit and Soren's established design.
