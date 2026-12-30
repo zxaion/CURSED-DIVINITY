@@ -246,7 +246,7 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 24
 - **Camera:** Medium on Candidate A.
-- **Visual:** Candidate A notices Akira has not taken the seat and nudges the chair outward with one foot.
+- **Visual:** Candidate A notices Akira still hasn't sat and taps the chair's back once with two fingers, then returns his attention to the glove.
 - **Dialogue:** Candidate A: “You can sit before the chair gets offended.”
 - **SFX:** Chair scrape.
 - **Image prompt:** Candidate A casually inviting Akira to sit, light humor at the shared table.
