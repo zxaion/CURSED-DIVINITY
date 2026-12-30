@@ -1911,7 +1911,7 @@
 
 ## 2026-12-30 — Chapters 036–037 revision and visual locks
 - Revised Chapter 036's opening access exchange and P39–P43 boundary dialogue to remove repeated procedural explanation while preserving the controlled observation sequence and Akira's inability to reproduce it.
-- Revised Chapter 037's candidate conversation so motives emerge through small actions, interruptions and distinct voices; removed the explanatory thought at P47 and replaced it with a silent visual beat.
+- Revised Chapter 037's candidate conversation so motives emerge through small actions, interruptions and distinct voices; removed the explanatory thought at P47 and the repeated closing exchange at P48, replacing both with a silent visual close.
 - Corrected Saga I metadata and normalized both chapters to Japanese manga drawing/storytelling with vertical Webtoon panel layout only.
 - Reconciled the Saga I outline; clarified that the one public introductory Eidolon class is separate from Chapter 038's public-service handover observation.
 - Created detailed 16-field locks for 54 Chapter 036 panels (864 fields) and 48 Chapter 037 panels (768 fields). Source SHA and exact camera/dialogue/SFX/image-prompt checks are synchronized.
