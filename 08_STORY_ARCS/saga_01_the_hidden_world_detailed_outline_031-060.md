@@ -159,7 +159,7 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 **Key scenes:**
 - Soren establishes the public common-room boundary with one concise reminder and remains nearby rather than policing Akira through repeated dialogue.
-- Candidate C offers Akira a seat; Candidate D remains skeptical.
+- Candidate A offers Akira a seat first; Candidate C quietly makes room, while Candidate D remains skeptical.
 - Akira answers that he is looking for his sister without giving private details or implying that the candidates know anything about her.
 - The candidates reveal distinct motives through their actions and interruptions: Candidate A wants to be useful, Candidate B values reliable tools, Candidate C wants to understand spirits before judging them, and Candidate D fears becoming a burden.
 - A small joke about the common-room kettle lets the group relax without turning the scene into an instant friendship.
