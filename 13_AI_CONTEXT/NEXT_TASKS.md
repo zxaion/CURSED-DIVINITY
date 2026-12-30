@@ -1663,3 +1663,10 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Create and synchronize 54/54 and 48/48 16-field visual locks (1,632 fields total); exact camera/dialogue/SFX/image-prompt checks pass.
 - [ ] Publisher review of detailed visual blocking, anatomy, props and panel continuity remains pending; no artwork generation before review.
 - **Next narrative chapter:** Chapter 038 — The Stopping Point. Preserve its distinct supervised public-service handover exercise and expired orientation window.
+
+
+## Selective background audit — Chapters 002–010 (2026-12-31)
+- [x] Publish consolidated panel-by-panel BG assignment for 457 panels in `11_VISUAL_BIBLE/CH002-010_SELECTIVE_BACKGROUND_MASTER_AUDIT.md`.
+- [x] Add explicit background level/enforcement to Chapter 007 and Chapter 008 locks; normalize Chapter 006 Field 2/5/13 and correct P41 to BG-1.
+- [x] Preserve existing panel-specific BG instructions in Chapters 002–005 and 009–010; no story, dialogue, action, pose or canon edits.
+- [ ] During artwork generation, verify each rendered panel follows its assigned ceiling; do not fill BG-0/BG-1 panels with full environments and do not over-render BG-3 panels.
