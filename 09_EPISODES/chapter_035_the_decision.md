@@ -382,7 +382,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 37
 - **Camera:** Medium close-up on chair.
 - **Visual:** The chair continues with the permitted scope.
-- **Dialogue / narration:** Chair: “Designated common areas and introductory observation sessions are permitted with an assigned escort. Physical fundamentals remain on hold until written medical clearance.”
+- **Dialogue / narration:** Chair: “Common areas and introductory observations are allowed with an escort. Physical fundamentals wait for written medical clearance.”
 - **SFX:** —
 - **Image prompt:** Chair specifying supervised common-area observation and medical clearance condition, professional atmosphere.
 - **Visual execution:** No training begins in this chapter. Observer status is not membership.
