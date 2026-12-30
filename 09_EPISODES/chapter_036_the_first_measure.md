@@ -539,3 +539,13 @@ No generated readable text, logos, watermark or dialogue. Correct anatomy, five-
 **Continuity gate:** The observer boundary, Soren's registry restriction, injury, Amaya's off-page status, three separate information processes, and passive pendant custody remain unchanged.  
 **Batch 09 integration:** Daichi Moriyama and other future cast members are not needed in this first observation chapter; retain their later planned entrances.  
 **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
+
+
+## 7. Visual-lock synchronization — 2026-12-30
+
+- [x] Created `11_VISUAL_BIBLE/CH036_VISUAL_EXECUTION_LOCKS.md` with 54 sequential panel entries and 16 fields each (864 fields).
+- [x] Source SHA synchronized after the final script edit.
+- [x] Exact camera, dialogue, SFX and image-prompt comparison: zero mismatches.
+- [x] Akira and Soren use approved identity references; Candidate A–D and the unnamed instructor remain TEXT-LOCK ONLY where no approved sheet is available.
+- [x] Selective background levels BG-0–BG-3 assigned; Akira remains behind the gallery boundary in every panel.
+- [ ] Publisher review of pose, hand anatomy, exact spatial blocking and visual locks remains pending. No artwork, lettering or final visual approval is claimed.
