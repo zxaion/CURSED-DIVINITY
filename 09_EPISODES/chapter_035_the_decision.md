@@ -406,7 +406,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 40
 - **Camera:** Overhead insert of three sheets.
 - **Visual:** The first sheet is placed apart from the other two; the second and third remain separately aligned.
-- **Dialogue / narration:** Records representative (off): “Each has a different scope. None can stand in for another.”
+- **Dialogue / narration:** Records representative (off): “Each has its own scope.”
 - **SFX:** Three soft paper taps.
 - **Image prompt:** Overhead view of three distinct plain administrative request folders arranged separately on a table, no readable text.
 - **Visual execution:** Preserve this visual separation in subsequent panels.
@@ -454,7 +454,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 ### PANEL 46
 - **Camera:** Medium on records representative.
 - **Visual:** The representative answers with clear limits.
-- **Dialogue / narration:** Records representative: “It may show whether the two extracts share a verified administrative chain. It will not disclose protected source content or a person's location.”
+- **Dialogue / narration:** Records representative: “It may show whether the extracts share an administrative chain. It won't reveal protected content or anyone's location.”
 - **SFX:** —
 - **Image prompt:** Records representative explaining the narrow audit limits, calm professional demeanor.
 - **Visual execution:** Do not imply the result is likely to be useful or that a chain is already confirmed.
