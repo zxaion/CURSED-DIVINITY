@@ -1,7 +1,7 @@
 # CHAPTER 036 — THE FIRST MEASURE — VISUAL EXECUTION LOCKS
 
 **Status:** DRAFT — detailed panel locks authored under delegated creative development; publisher review pending.  
-**Source:** `09_EPISODES/chapter_036_the_first_measure.md` · SHA `9d20567e7d0aa6853dd0835e1d63d33ffcae338b`  
+**Source:** `09_EPISODES/chapter_036_the_first_measure.md` · SHA `61365058269be4387c98ec3b92288e1bc2fb5100`  
 **Panel count:** 54 narrative panels · **Required fields:** 16 per panel · **Total fields:** 864  
 **Visual authority:** Japanese manga drawing, expression, linework and storytelling; vertical Webtoon panel layout and scroll rhythm only.  
 **Generation gate:** one panel at a time; no artwork, lineart, color, lettering or final QC is claimed by this text lock.
