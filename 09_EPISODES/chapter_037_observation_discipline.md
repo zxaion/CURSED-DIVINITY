@@ -484,3 +484,13 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 **Continuity gate:** Akira remains escorted and non-participatory in physical training; injury and observer status persist. The chapter does not resolve the Amaya search or expose restricted records.  
 **Batch 09 integration:** Do not assign the unnamed peers to Batch 09 identities; planned character debuts remain intact.  
 **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
+
+
+## 7. Visual-lock synchronization — 2026-12-30
+
+- [x] Created `11_VISUAL_BIBLE/CH037_VISUAL_EXECUTION_LOCKS.md` with 48 sequential panel entries and 16 fields each (768 fields).
+- [x] Source SHA synchronized after the final script edit.
+- [x] Exact camera, dialogue, SFX and image-prompt comparison: zero mismatches.
+- [x] Akira and Soren use approved identity references; Candidate A–D remain TEXT-LOCK ONLY where no approved sheet is available.
+- [x] Selective background levels BG-0–BG-3 assigned; the public introductory Eidolon class remains separate from Chapter 038's public-service handover observation.
+- [ ] Publisher review of pose, hand anatomy, exact spatial blocking and visual locks remains pending. No artwork, lettering or final visual approval is claimed.
