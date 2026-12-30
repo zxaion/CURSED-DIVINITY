@@ -1,7 +1,7 @@
 # CHAPTER 035 — THE DECISION: PANEL VISUAL EXECUTION LOCKS
 
 **Status:** DETAILED DRAFT — owner review pending.
-**Source:** `09_EPISODES/chapter_035_the_decision.md` · SHA `4f314c5c538dd326c1a893c50a938ee4d9d549cd`
+**Source:** `09_EPISODES/chapter_035_the_decision.md` · SHA `6c6fff31d72f902ec244a96a1abc1bbcab155a0a`
 **Narrative panel count:** 58; sequential 01–58.
 **Visual standard:** Japanese manga drawing, acting, expression, linework and visual storytelling. Vertical Webtoon panel layout, scroll rhythm, gutters and reveal timing only. Full-color manga illustration with confident variable-weight linework and painterly environments.
 **Background policy:** Selective BG-0–BG-3. BG-3 is reserved for spatial establishment; close-ups and inserts use cropped cues or negative space. Character identity, face, hair, outfit, pose, expression, hands and action clarity take priority.
@@ -989,7 +989,7 @@
 
 ### CH035-P52
 
-1. **Panel ID / story beat / purpose:** Akira rises carefully, then stops beside his chair instead of leaving. Soren remains seated to sign the sponsor undertaking. Akira watches Soren straighten his coat cuff before taking the pen; he says nothing for a beat.
+1. **Panel ID / story beat / purpose:** Akira rises carefully, then stops beside his chair instead of leaving. Soren remains seated to sign the sponsor undertaking. USULAN — Akira watches Soren straighten his coat cuff before taking the pen; he says nothing for a beat.
 2. **Scroll function / format:** Portrait narrative panel; keep speaker, listener and relevant prop readable on a mobile screen. Vary panel height to match the beat, not a fixed template.
 3. **Location / time / weather:** Eclipse Order review chamber at the visitor-side table and exit. Keep the same table, three panel seats, two visitor seats and sealed tray; the credential and sponsor undertaking are the only focal props. Exact clock time, date and weather are not established; do not invent time-of-day cues.
 4. **POV / camera:** Medium two-shot of Akira and Soren standing. Maintain the review-room axis and screen direction; corridor shots follow the marked route. No unmotivated axis reversal.
