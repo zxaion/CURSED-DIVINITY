@@ -789,7 +789,7 @@ The block remains titled **The Hidden World** as a block subtitle, not as a comp
 | 034 — The Evaluation | Multi-axis assessment | Conflicting/incomplete results create a decision about what can responsibly be claimed. |
 | 035 — The Decision | Personal choice / conditional agreement | Akira chooses the provisional route and accepts its costs; avoid repeating the intake explanation. |
 | 036 — The First Measure | Practical observation challenge | Akira's interpretation is tested against a changing physical demonstration. |
-| 037 — Observation Discipline | Correction / evidence logging | The key movement is revising an interpretation and documenting uncertainty, not repeating the prior demonstration. |
+| 037 — The Common Table | Academy social development | Candidate motives surface through everyday actions; Akira joins a table without gaining friendship, rank or status. |
 | 038 — The Stopping Point | Public-service handover / role boundary | Akira recognizes the limit, stops, and accepts the expired orientation window as a consequence. |
 | 039 — The Silent Observer | Parallel mystery / controlled witnessing | Kael's independent thread changes what the reader suspects without making him Akira's mentor. |
 | 040 — The Crimson Fist | Character demonstration / contrast | Reina's values and controlled capability are shown through a choice, not a catalogue of techniques. |
