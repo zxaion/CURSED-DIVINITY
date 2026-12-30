@@ -116,7 +116,7 @@ The block must not turn Akira into a competent hunter overnight. His progress is
 
 **Conflict:** The operations representative recommends removing Akira from the operational wing because he has no registered path response and no medical clearance for physical training. Soren argues for a supervised observer arrangement that can be monitored and stopped at clear boundaries.
 
-**Character development:** Akira states that he wants to understand the world and continue searching for Amaya without inventing conclusions. When Soren accepts a personal access restriction to sponsor him, Akira's concern appears in a brief silence rather than a sentimental speech. Soren's small, practiced cuff-straightening gesture before signing shows that he has considered the cost.
+**Character development:** Akira states that he wants to understand the world and continue searching for Amaya without inventing conclusions. When Soren accepts a personal access restriction to sponsor him, Akira's concern appears in a brief silence rather than a sentimental speech. USULAN — Soren's small, practiced cuff-straightening gesture before signing shows that he has considered the cost; retain only if the owner approves the beat.
 
 **Key scenes:**
 - Akira and Soren enter a modest review chamber; the panel distinguishes access review from Akira's family investigation.
