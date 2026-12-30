@@ -8,7 +8,8 @@
 **Chronology:** Direct continuation from Chapter 034; no unsupported elapsed time is stated.  
 **Primary location:** Eclipse Order administrative review wing — records corridor, decision chamber and adjacent registry desk  
 **Characters:** Akira Kurogane; Soren Vale; review chair; operations representative; records representative; evaluation instructor; registry clerk  
-**Story function:** Convert Chapter 034's provisional evaluation into a concrete institutional decision. Soren openly challenges a blanket denial and accepts a tangible restriction on his own access to sponsor a narrow supervised arrangement. The Chapter 030 provenance-comparison request advances to a metadata-only audit queue, while the Amaya search and Chapter 031 narrow information request remain separately pending.
+**Story function:** Convert Chapter 034's provisional evaluation into a concrete institutional decision. Soren openly challenges a blanket denial and accepts a tangible restriction on his own access to sponsor a narrow supervised arrangement. The Chapter 030 provenance-comparison request advances to a metadata-only audit queue, while the Amaya search and Chapter 031 narrow information request remain separately pending.  
+**USULAN — minor performance beat pending owner confirmation:** Before signing, Soren straightens his coat cuff; Akira notices and stays quiet for a beat.
 
 ## 1. Chapter intent
 
