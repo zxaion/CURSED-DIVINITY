@@ -293,7 +293,7 @@ No generated readable text, dialogue, labels, logos or watermark. Keep screens a
 
 ### PANEL 26
 - **Camera:** Close-up on Soren's credential resting beside his hand.
-- **Visual:** Soren glances at the credential, then straightens the edge of his coat cuff with his free hand. The gesture is small and practiced; he has considered the cost.
+- **Visual:** Soren studies the credential, his thumb resting against its edge. He does not speak yet.
 - **Dialogue / narration:** —
 - **SFX:** Credential taps table.
 - **Image prompt:** Close-up of a plain dark access credential on a review table beside Soren's hand, no readable number or text.
