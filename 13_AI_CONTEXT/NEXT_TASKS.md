@@ -1653,4 +1653,13 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Verify 58/58 panels and 928/928 fields; zero missing/empty fields and zero mismatches in camera, dialogue, SFX or source image prompts; review visible-character scope and BG assignments.
 - [ ] Owner/publisher review of pose, hand anatomy, composition, prop continuity and final visual-lock decisions remains pending.
 - [ ] Review the revised script and locks for publisher approval. No artwork generation before script/lock review.
-- **Next narrative chapter:** Chapter 036 — The First Measure. Preserve observer-only status, no physical training by Akira, unresolved injury, Soren's restricted-registry access suspension, and all three separate information-request states.
+- **Next narrative chapter:** Chapter 038 — The Stopping Point. Preserve observer-only status, no physical training by Akira, unresolved injury, Soren's restricted-registry access suspension, and all three separate information-request states.
+
+
+## Chapter 036–037 closeout — 2026-12-30
+- [x] Revise Chapter 036's dialogue rhythm and boundary reminders; retain 54 panels and all injury/observer constraints.
+- [x] Revise Chapter 037's candidate conversation and silent P47 beat; retain 48 panels and unnamed cohort.
+- [x] Reconcile the Saga I detailed outline and Chapter 038 handoff.
+- [x] Create and synchronize 54/54 and 48/48 16-field visual locks (1,632 fields total); exact camera/dialogue/SFX/image-prompt checks pass.
+- [ ] Publisher review of detailed visual blocking, anatomy, props and panel continuity remains pending; no artwork generation before review.
+- **Next narrative chapter:** Chapter 038 — The Stopping Point. Preserve its distinct supervised public-service handover exercise and expired orientation window.
