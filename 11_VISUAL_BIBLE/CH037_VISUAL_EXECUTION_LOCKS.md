@@ -1,7 +1,7 @@
 # CHAPTER 037 — THE COMMON TABLE — VISUAL EXECUTION LOCKS
 
 **Status:** DRAFT — detailed panel locks authored under delegated creative development; publisher review pending.  
-**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `3a8b61f4c259d6a82d3f03c2cad8139cc137f62d`  
+**Source:** `09_EPISODES/chapter_037_observation_discipline.md` · SHA `d5e180a53d76dba6c49bd121be59cf242b18f6c9`  
 **Panel count:** 48 narrative panels · **Required fields:** 16 per panel · **Total fields:** 768  
 **Visual authority:** Japanese manga drawing, expression, linework and storytelling; vertical Webtoon panel layout and scroll rhythm only.  
 **Generation gate:** one panel at a time; no artwork, lineart, color, lettering or final QC is claimed by this text lock.
@@ -790,7 +790,7 @@
 
 ### CH037-P24
 
-1. **Panel ID and story beat:** CH037-P24. Candidate A notices Akira has not taken the seat and nudges the chair outward with one foot. Purpose: build a small shared joke and ordinary table rhythm.
+1. **Panel ID and story beat:** CH037-P24. Candidate A notices Akira still hasn't sat and taps the chair's back once with two fingers, then returns his attention to the glove. Purpose: give Akira a second, low-pressure invitation after the earlier offer.
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
@@ -802,11 +802,11 @@
 
 6. **Character identity and appearance:** Akira Kurogane: messy layered deep-black hair, deep-black eyes, established youthful face and lean-athletic proportions; canonical predominantly solid-black zip-front hooded jacket with one narrow light stripe across upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow cobalt-blue hanging straps, black-white-blue high-top sneakers. Approved identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. Candidate A: unnamed confident Aura-path trainee previously introduced in Chapter 033; practical training attire, restrained close-body Aura only when the source panel shows it. No name, rank, signature technique, added accessory or invented facial design. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 
-7. **Pose and action:** One frozen instant only: Candidate A notices Akira has not taken the seat and nudges the chair outward with one foot. Keep the body orientation, hand use, foot placement, contact point and weight distribution consistent with that exact action. Do not depict the preceding setup and following reset together.
+7. **Pose and action:** Candidate A remains seated or half-turned toward the table, lifting one hand to tap the chair back with two fingers; the chair does not move. Akira remains standing beside the open space, deciding whether to sit. Capture the brief tap, not the later act of sitting.
 
 8. **Expression and performance:** Brows lift subtly; eyes track the specific person or object; mouth remains neutral or slightly parted. Avoid exaggerated surprise. The performance must remain individually readable and must not be flattened into a generic neutral expression.
 
-9. **Environment and props:** central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. In this panel, the visible objects are limited to those named in the source beat and prompt: Candidate A notices Akira has not taken the seat and nudges the chair outward with one foot. Source image cue: Candidate A casually inviting Akira to sit, light humor at the shared table. Do not add any other chapter prop or move an object between hands/surfaces without a source instruction.
+9. **Environment and props:** Central shared table, spare chair already positioned in the open space, Candidate A's retaped practice glove nearby. Candidate A taps the chair back without moving it; do not add another chair scrape or shift the chair position.
 
 10. **Lighting and palette:** warm-neutral practical common-room lighting, soft amber highlights, muted wood and fabric tones, neutral corridor spill. Use soft overhead practical key light with restrained ambient fill; no unmotivated rim light or color shift. Keep the same light direction and temperature across adjacent panels in this continuous interior scene.
 
@@ -814,13 +814,13 @@
 
 12. **Dialogue / narration / SFX:** Dialogue/narration (lettering added later, exact wording): Candidate A: “You can sit before the chair gets offended.”. SFX / ambience: Chair scrape. Speaker order follows the source; off-panel speaker is identified in the source line. Do not render any lettering, balloon, caption, sign or readable UI in the artwork.
 
-13. **Image-generation prompt:** Candidate A casually inviting Akira to sit, light humor at the shared table. Japanese manga visual storytelling, expressive and individually designed faces, confident variable-weight linework, full-color painterly anime illustration, vertical Webtoon panel layout only. No text in the generated art. Preserve exact visible identity and costume references listed in Field 6. Match the source camera and single action, preserve the described props and environment anchors, and leave clean negative space for later English lettering. No text, logos, watermark or speech balloons.
+13. **Image-generation prompt:** Candidate A, an unnamed confident Aura-path trainee in practical training attire, gives the back of a spare chair two light taps with two fingers while Akira Kurogane stands beside the open seat. Candidate A's retaped practice glove rests on the table; Akira's expression is hesitant but softening. Japanese manga visual storytelling, expressive manga acting, confident variable-weight linework, full-color painterly anime illustration, warm-neutral common-room lighting, vertical Webtoon panel layout only. No text or speech balloons. Source image prompt (verbatim): Candidate A casually inviting Akira to sit, light humor at the shared table.
 
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, invented age/name/rank/path, extra accessories, extra insignia, extra weapons, altered props, extra fingers, fused fingers, broken joints, inconsistent hand use, incorrect screen direction, accidental power activation, unapproved Aura effects, readable text, pseudo-writing, logos, watermark, speech balloons, or extra foreground characters. No physical training, field access, friendship declaration, new identity, new path, power display, restricted records or Amaya clue.
 
 15. **Continuity handoff:** Before: P23 — The group settles into a brief silence. The common room continues around them; no one treats the conversation as a formal introduction. After: P25 — Akira allows a small, reluctant smile and takes the seat without moving the chair noisily. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A. (2) Single action reads as: Candidate A notices Akira has not taken the seat and nudges the chair outward with one foot. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** The chair remains in its already-open position; Candidate A taps the chair back with two fingers; Akira has not sat yet; the practice glove remains on the table; no second chair movement or chair-scrape effect is depicted; all character designs remain text-lock-only except Akira's approved reference.
 
 ### CH037-P25
 
