@@ -2021,3 +2021,10 @@ Last updated: 2026-12-30
 - [x] Synchronized 50/50 inline visual locks (800 fields), panel-specific visible-only character/location/prop descriptions, source image prompts, end state, QA and release gate.
 - [x] Chapter 010 script is CANON for written story and synchronized visual specifications as of 2026-12-30. Chapters 001–010 now carry creator-approved audit canon status.
 - [ ] Artwork generation, lineart/color approval, lettering/layout, final visual QC, archival, chapter completion and publication/release remain separate pending gates. Chapter 011 remains DRAFT.
+## Chapter 035 — The Decision (2026-12-30)
+- [x] Revised the 58-panel English master for clearer character motivation, tighter procedural dialogue, Soren's deliberate sponsor choice and Akira's restrained reaction.
+- [x] Corrected Saga I metadata to The Broken Moon and normalized chapter visual direction to Japanese manga drawing/storytelling with vertical Webtoon panel layout only.
+- [x] Clarified access-reader continuity: muted green confirmation at P05; muted amber restriction state at P55.
+- [x] Created 11_VISUAL_BIBLE/CH035_VISUAL_EXECUTION_LOCKS.md with 58 sequential panel entries and 16 fields each (928 fields).
+- [x] Reconciled the Chapter 035 outline and appended the character-state checkpoint.
+- [ ] Manual source-to-lock QA and publisher review remain pending. Chapter 035 remains DRAFT; artwork, lineart/color, lettering, visual QC, archival, chapter completion and release approval are not claimed.
