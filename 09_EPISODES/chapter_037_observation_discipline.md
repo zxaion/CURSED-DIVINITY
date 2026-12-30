@@ -430,8 +430,8 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ### PANEL 47
 - **Camera:** Final close-up on Akira.
-- **Visual:** Akira glances once toward the open doorway. He has not found Amaya; for the first time here, he has allowed other people to share the room without treating them as obstacles.
-- **Dialogue:** Akira (thought): “I still have to find her. I don't have to do it alone.”
+- **Visual:** Akira glances back toward the table. Candidate C slides the leaflet into the public stack; Akira watches for a beat, then turns to follow Soren. His shoulders ease slightly, but he does not smile for the room.
+- **Dialogue:** —
 - **SFX:** Quiet room tone.
 - **Image prompt:** Restrained final close-up of Akira looking back toward an ordinary academy common room, thoughtful resolve, Japanese manga illustration.
 - **Continuity:** Keep all characters in the public common-room area; Akira remains an escorted provisional observer, and all candidate identities remain unnamed.
@@ -449,7 +449,8 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. No power, path, rank, field role, physical practice or medical clearance is gained.
 - Akira attends one ordinary communal conversation. Candidate A, B, C and D reveal different motivations, but remain unnamed background-level candidates; no friendship, mentorship or rivalry is established.
 - Candidate D's skepticism remains, now expressed as a clear boundary about field participation rather than an escalating personal conflict.
-- Akira is approved for one public introductory Eidolon studies session with Soren present. This grants no restricted-record access, training-lane access or status change.
+- Akira is approved for one public introductory Eidolon studies class with Soren present. This grants no restricted-record access, training-lane access or status change.
+- The public-service handover observation in Chapter 038 is a separate supervised common-area exercise, not the introductory Eidolon class; the two sessions must not be merged.
 - Akira's motivation remains finding Amaya. The social beat does not resolve or lessen the urgency of that search.
 - Amaya remains missing and off-page. The three information processes remain separate and unchanged.
 - Moonveil Pendant remains wrapped, passive, concealed inside Akira's closed bag and in his custody.
@@ -476,10 +477,10 @@ Akira's injury is not a visual motif. Do not repeat the same guarded posture in 
 
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
-**Chapter:** 037 — Observation Discipline  
+**Chapter:** 037 — The Common Table  
 **Audit verdict:** PASS — no story rewrite required.  
 **Structural verification:** 48 numbered panels; sequential 01–48; 96 camera/image-prompt fields counted.  
-**Finding:** The common-room chapter provides a social and emotional counterpoint to the preceding evaluation and observation material. Four candidates remain unnamed, and their motivations are differentiated without creating an unplanned supporting-cast dump.  
+**Finding:** The common-room chapter provides a social and emotional counterpoint to the preceding evaluation and observation material. The four candidate motives are now carried by distinct actions and interruptions rather than a sequential roll call. Four candidates remain unnamed, and their motivations are differentiated without creating an unplanned supporting-cast dump.  
 **Continuity gate:** Akira remains escorted and non-participatory in physical training; injury and observer status persist. The chapter does not resolve the Amaya search or expose restricted records.  
 **Batch 09 integration:** Do not assign the unnamed peers to Batch 09 identities; planned character debuts remain intact.  
 **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
