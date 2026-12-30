@@ -1901,7 +1901,7 @@
 - Recorded Chapters 001–010 as creator-approved audit canon for written story and synchronized visual specifications. Chapter 011 remains DRAFT; artwork and publication gates remain separate.
 ## 2026-12-30 — Chapter 035: The Decision
 - Revised the 58-panel English master for more natural dialogue, clearer motivation and less repetitive procedural exposition; panel count/order and the core decision remain intact.
-- Added Akira's restrained reaction to Soren's sponsorship and Soren's small cuff-straightening gesture before signing, showing the choice is considered rather than impulsive.
+- Added a restrained cuff-straightening / silent-reaction beat before signing, explicitly marked USULAN pending owner confirmation.
 - Corrected P05/P55 access-reader continuity: green confirmation before the review; muted amber restriction after Soren's independent restricted-registry access is suspended.
 - Normalized Saga I metadata and visual direction to Japanese manga drawing/storytelling with vertical Webtoon panel layout only.
 - Created 11_VISUAL_BIBLE/CH035_VISUAL_EXECUTION_LOCKS.md with 58 sequential panel locks and 16 fields each (928 total).
