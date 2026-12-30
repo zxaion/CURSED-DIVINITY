@@ -2041,3 +2041,12 @@ Last updated: 2026-12-30
 - [x] Approved identity references used for Akira and Soren; unnamed candidates and instructor remain TEXT-LOCK ONLY where no approved sheet exists.
 - [ ] Publisher review of visual blocking, pose, hand anatomy and panel-to-panel continuity remains pending. No artwork, lettering, final visual QC, archival or chapter approval is claimed.
 - **Next narrative chapter:** Chapter 038 — The Stopping Point. Preserve the separate public-service handover exercise, the expired orientation window, Akira's observer-only status and the unresolved injury.
+
+
+## Chapters 002–010 — selective background rendering audit (2026-12-31)
+- [x] Consolidated the panel-level BG assignment for all 457 narrative panels across Chapters 002–010 in `11_VISUAL_BIBLE/CH002-010_SELECTIVE_BACKGROUND_MASTER_AUDIT.md`.
+- [x] Reaffirmed BG-0 through BG-3 as a rendering ceiling: BG-0 no literal environment; BG-1 minimal cue; BG-2 simplified continuity anchors; BG-3 selective spatial detail only.
+- [x] Added explicit BG levels and enforcement language to all 50 Chapter 008 visual locks in Fields 2, 5, 9 and 13.
+- [x] Added explicit BG levels and enforcement language to all 50 Chapter 007 visual locks; made Chapter 006 levels explicit in Fields 2, 5 and 13 and corrected P41 to BG-1.
+- [x] Existing Chapter 002–005 background audits and Chapter 009–010 lock assignments were consolidated in the master index; no narrative/dialogue/canon changes were made.
+- [ ] Final artwork-stage validation remains pending; the audit verifies written background instructions, not rendered artwork.
