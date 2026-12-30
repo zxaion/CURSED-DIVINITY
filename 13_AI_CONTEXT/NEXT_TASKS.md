@@ -1658,7 +1658,7 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 ## Chapter 036–037 closeout — 2026-12-30
 - [x] Revise Chapter 036's dialogue rhythm and boundary reminders; retain 54 panels and all injury/observer constraints.
-- [x] Revise Chapter 037's candidate conversation and silent P47 beat; retain 48 panels and unnamed cohort.
+- [x] Revise Chapter 037's candidate conversation and silent P47–P48 close; retain 48 panels and unnamed cohort.
 - [x] Reconcile the Saga I detailed outline and Chapter 038 handoff.
 - [x] Create and synchronize 54/54 and 48/48 16-field visual locks (1,632 fields total); exact camera/dialogue/SFX/image-prompt checks pass.
 - [ ] Publisher review of detailed visual blocking, anatomy, props and panel continuity remains pending; no artwork generation before review.
