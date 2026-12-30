@@ -12,7 +12,7 @@
 
 2. **Scroll function and format:** tall vertical panel, approximate 9:16 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised corridor / observation-gallery entrance; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised corridor / observation-gallery entrance; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Vertical wide shot, continuation from the Chapter 035 supervised common corridor. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -46,7 +46,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised corridor / observation-gallery entrance; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised corridor / observation-gallery entrance; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium shot at the gallery entrance. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -72,7 +72,7 @@
 
 15. **Continuity handoff:** Before: P01 — Soren leads Akira along the same supervised corridor from Chapter 035. The open partition ahead reveals the familiar observation gallery; Soren does not stop to repeat the visitor rules. After: P03 — From inside the gallery, Soren indicates the painted boundary with two fingers. Akira stops on the permitted side and places his closed bag beside the wall. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot at the gallery entrance. (2) Single action reads as: At the gallery entrance, Soren presents his escort credential. The staff member checks the assignment and gives Akira a brief look before returning the credential. (3) Visible cast is exactly Akira, Soren, Staff, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot at the gallery entrance. (2) Single action reads as: At the gallery entrance, Soren presents his escort credential. The staff member checks the assignment and gives Akira a brief look before returning the credential. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P03
 
@@ -80,7 +80,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised corridor / observation-gallery entrance; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised corridor / observation-gallery entrance; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium two-shot from inside the gallery. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -106,7 +106,7 @@
 
 15. **Continuity handoff:** Before: P02 — At the gallery entrance, Soren presents his escort credential. The staff member checks the assignment and gives Akira a brief look before returning the credential. After: P04 — Candidate A works in a marked lane with a padded target. Other trainees practice quietly in the background. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot from inside the gallery. (2) Single action reads as: From inside the gallery, Soren indicates the painted boundary with two fingers. Akira stops on the permitted side and places his closed bag beside the wall. (3) Visible cast is exactly Akira, Soren, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot from inside the gallery. (2) Single action reads as: From inside the gallery, Soren indicates the painted boundary with two fingers. Akira stops on the permitted side and places his closed bag beside the wall. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P04
 
@@ -114,7 +114,7 @@
 
 2. **Scroll function and format:** tall vertical panel, approximate 9:16 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide establishing shot across the training floor. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -140,7 +140,7 @@
 
 15. **Continuity handoff:** Before: P03 — From inside the gallery, Soren indicates the painted boundary with two fingers. Akira stops on the permitted side and places his closed bag beside the wall. After: P05 — His gaze follows Candidate A's feet rather than the faint Aura effect. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide establishing shot across the training floor. (2) Single action reads as: Candidate A works in a marked lane with a padded target. Other trainees practice quietly in the background. (3) Visible cast is exactly Akira, Soren, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-3 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide establishing shot across the training floor. (2) Single action reads as: Candidate A works in a marked lane with a padded target. Other trainees practice quietly in the background. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-3 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P05
 
@@ -148,7 +148,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira's eyes. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -174,7 +174,7 @@
 
 15. **Continuity handoff:** Before: P04 — Candidate A works in a marked lane with a padded target. Other trainees practice quietly in the background. After: P06 — Candidate A stands beside the first floor marker, knees relaxed, shoulders level, hands loose. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's eyes. (2) Single action reads as: His gaze follows Candidate A's feet rather than the faint Aura effect. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's eyes. (2) Single action reads as: His gaze follows Candidate A's feet rather than the faint Aura effect. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P06
 
@@ -182,7 +182,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium full-body shot on Candidate A. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -208,7 +208,7 @@
 
 15. **Continuity handoff:** Before: P05 — His gaze follows Candidate A's feet rather than the faint Aura effect. After: P07 — Candidate A places the lead foot precisely on the marker without crossing the stance. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium full-body shot on Candidate A. (2) Single action reads as: Candidate A stands beside the first floor marker, knees relaxed, shoulders level, hands loose. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium full-body shot on Candidate A. (2) Single action reads as: Candidate A stands beside the first floor marker, knees relaxed, shoulders level, hands loose. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P07
 
@@ -216,7 +216,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Low three-quarter angle on Candidate A's lower body. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -242,7 +242,7 @@
 
 15. **Continuity handoff:** Before: P06 — Candidate A stands beside the first floor marker, knees relaxed, shoulders level, hands loose. After: P08 — Candidate A transfers weight through the stance, keeping the torso controlled. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Low three-quarter angle on Candidate A's lower body. (2) Single action reads as: Candidate A places the lead foot precisely on the marker without crossing the stance. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Low three-quarter angle on Candidate A's lower body. (2) Single action reads as: Candidate A places the lead foot precisely on the marker without crossing the stance. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P08
 
@@ -250,7 +250,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Side medium shot. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -276,7 +276,7 @@
 
 15. **Continuity handoff:** Before: P07 — Candidate A places the lead foot precisely on the marker without crossing the stance. After: P09 — Candidate A makes a short controlled contact with the padded surface. The target compresses slightly and remains fixed. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Side medium shot. (2) Single action reads as: Candidate A transfers weight through the stance, keeping the torso controlled. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Side medium shot. (2) Single action reads as: Candidate A transfers weight through the stance, keeping the torso controlled. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P09
 
@@ -284,7 +284,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium shot facing the padded target. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -310,7 +310,7 @@
 
 15. **Continuity handoff:** Before: P08 — Candidate A transfers weight through the stance, keeping the torso controlled. After: P10 — The arm remains slightly flexed rather than rigidly locked; the shoulder does not wrench forward. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot facing the padded target. (2) Single action reads as: Candidate A makes a short controlled contact with the padded surface. The target compresses slightly and remains fixed. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot facing the padded target. (2) Single action reads as: Candidate A makes a short controlled contact with the padded surface. The target compresses slightly and remains fixed. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P10
 
@@ -318,7 +318,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Tight insert on Candidate A's arm and shoulder line. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -344,7 +344,7 @@
 
 15. **Continuity handoff:** Before: P09 — Candidate A makes a short controlled contact with the padded surface. The target compresses slightly and remains fixed. After: P11 — Candidate A releases contact, returns to neutral and resets both feet before repeating. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Tight insert on Candidate A's arm and shoulder line. (2) Single action reads as: The arm remains slightly flexed rather than rigidly locked; the shoulder does not wrench forward. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Tight insert on Candidate A's arm and shoulder line. (2) Single action reads as: The arm remains slightly flexed rather than rigidly locked; the shoulder does not wrench forward. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P11
 
@@ -352,7 +352,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium side view. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -378,7 +378,7 @@
 
 15. **Continuity handoff:** Before: P10 — The arm remains slightly flexed rather than rigidly locked; the shoulder does not wrench forward. After: P12 — Akira's expression shifts from general attention to specific concentration. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium side view. (2) Single action reads as: Candidate A releases contact, returns to neutral and resets both feet before repeating. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium side view. (2) Single action reads as: Candidate A releases contact, returns to neutral and resets both feet before repeating. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P12
 
@@ -386,7 +386,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira's face. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -412,7 +412,7 @@
 
 15. **Continuity handoff:** Before: P11 — Candidate A releases contact, returns to neutral and resets both feet before repeating. After: P13 — Candidate A repeats the same sequence. The foot lands before the padded contact. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's face. (2) Single action reads as: Akira's expression shifts from general attention to specific concentration. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's face. (2) Single action reads as: Akira's expression shifts from general attention to specific concentration. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P13
 
@@ -420,7 +420,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Over-the-shoulder from behind Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -454,7 +454,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Insert on the floor markers. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -480,7 +480,7 @@
 
 15. **Continuity handoff:** Before: P13 — Candidate A repeats the same sequence. The foot lands before the padded contact. After: P15 — He studies the spacing between the markers and the trainee's stance. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Insert on the floor markers. (2) Single action reads as: The first marker aligns with Candidate A's lead foot; the second marks the controlled reset position. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Insert on the floor markers. (2) Single action reads as: The first marker aligns with Candidate A's lead foot; the second marks the controlled reset position. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P15
 
@@ -488,7 +488,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -514,7 +514,7 @@
 
 15. **Continuity handoff:** Before: P14 — The first marker aligns with Candidate A's lead foot; the second marks the controlled reset position. After: P16 — Soren glances toward Akira, then back to the lane. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: He studies the spacing between the markers and the trainee's stance. (3) Visible cast is exactly Akira, Soren, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: He studies the spacing between the markers and the trainee's stance. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P16
 
@@ -522,7 +522,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -548,7 +548,7 @@
 
 15. **Continuity handoff:** Before: P15 — He studies the spacing between the markers and the trainee's stance. After: P17 — Akira indicates the floor markers with his eyes, not his injured arm. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren glances toward Akira, then back to the lane. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren glances toward Akira, then back to the lane. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P17
 
@@ -556,7 +556,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium two-shot. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -590,7 +590,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -616,7 +616,7 @@
 
 15. **Continuity handoff:** Before: P17 — Akira indicates the floor markers with his eyes, not his injured arm. After: P19 — Candidate A completes a third repetition at the same measured pace. The instructor watches foot placement and reset. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Soren. (2) Single action reads as: Soren gives a small nod but does not praise beyond the evidence. (3) Visible cast is exactly Akira, Soren, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Soren. (2) Single action reads as: Soren gives a small nod but does not praise beyond the evidence. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P19
 
@@ -624,7 +624,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide shot of Candidate A's lane. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -650,7 +650,7 @@
 
 15. **Continuity handoff:** Before: P18 — Soren gives a small nod but does not praise beyond the evidence. After: P20 — Candidate A releases the close-body Aura and steps away from the target, breathing evenly. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot of Candidate A's lane. (2) Single action reads as: Candidate A completes a third repetition at the same measured pace. The instructor watches foot placement and reset. (3) Visible cast is exactly Akira, Soren, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot of Candidate A's lane. (2) Single action reads as: Candidate A completes a third repetition at the same measured pace. The instructor watches foot placement and reset. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P20
 
@@ -658,7 +658,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium shot on Candidate A. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -684,7 +684,7 @@
 
 15. **Continuity handoff:** Before: P19 — Candidate A completes a third repetition at the same measured pace. The instructor watches foot placement and reset. After: P21 — The instructor checks the target mount and signals the lane is clear. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot on Candidate A. (2) Single action reads as: Candidate A releases the close-body Aura and steps away from the target, breathing evenly. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot on Candidate A. (2) Single action reads as: Candidate A releases the close-body Aura and steps away from the target, breathing evenly. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P21
 
@@ -692,7 +692,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on the instructor. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -718,7 +718,7 @@
 
 15. **Continuity handoff:** Before: P20 — Candidate A releases the close-body Aura and steps away from the target, breathing evenly. After: P22 — His fingers tighten briefly on the strap as he considers the movement. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor. (2) Single action reads as: The instructor checks the target mount and signals the lane is clear. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor. (2) Single action reads as: The instructor checks the target mount and signals the lane is clear. (3) Visible cast is exactly object-only frame, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P22
 
@@ -726,7 +726,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira's hand near his bag strap. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -760,7 +760,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Akira's shoulder line and face. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -794,7 +794,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Tight close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -820,7 +820,7 @@
 
 15. **Continuity handoff:** Before: P23 — He shifts his posture carefully, then stops before the movement becomes uncomfortable. After: P25 — Candidate D notices Akira's focus and turns toward the observation boundary. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Tight close-up on Akira. (2) Single action reads as: Frustration appears briefly in his jaw and eyes. He looks back to the lane rather than attempting the movement. (3) Visible cast is exactly Akira, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Tight close-up on Akira. (2) Single action reads as: Frustration appears briefly in his jaw and eyes. He looks back to the lane rather than attempting the movement. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P25
 
@@ -828,7 +828,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide shot from the lane toward the gallery. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -854,7 +854,7 @@
 
 15. **Continuity handoff:** Before: P24 — Frustration appears briefly in his jaw and eyes. He looks back to the lane rather than attempting the movement. After: P26 — Akira looks at Candidate D without leaving the boundary. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot from the lane toward the gallery. (2) Single action reads as: Candidate D notices Akira's focus and turns toward the observation boundary. (3) Visible cast is exactly Akira, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot from the lane toward the gallery. (2) Single action reads as: Candidate D notices Akira's focus and turns toward the observation boundary. (3) Visible cast is exactly Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P26
 
@@ -862,7 +862,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -888,7 +888,7 @@
 
 15. **Continuity handoff:** Before: P25 — Candidate D notices Akira's focus and turns toward the observation boundary. After: P27 — Candidate D gives a dismissive half-shrug and turns back toward the lane. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Akira. (2) Single action reads as: Akira looks at Candidate D without leaving the boundary. (3) Visible cast is exactly Akira, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Akira. (2) Single action reads as: Akira looks at Candidate D without leaving the boundary. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P27
 
@@ -896,7 +896,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate D. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -922,7 +922,7 @@
 
 15. **Continuity handoff:** Before: P26 — Akira looks at Candidate D without leaving the boundary. After: P28 — Candidate A looks briefly toward Akira, curious rather than hostile. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D gives a dismissive half-shrug and turns back toward the lane. (3) Visible cast is exactly Akira, Candidate A, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D gives a dismissive half-shrug and turns back toward the lane. (3) Visible cast is exactly Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P28
 
@@ -930,7 +930,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate A, three-quarter view. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -956,7 +956,7 @@
 
 15. **Continuity handoff:** Before: P27 — Candidate D gives a dismissive half-shrug and turns back toward the lane. After: P29 — Akira answers from the gallery; Candidate A remains inside the lane. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A, three-quarter view. (2) Single action reads as: Candidate A looks briefly toward Akira, curious rather than hostile. (3) Visible cast is exactly Akira, Candidate A, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A, three-quarter view. (2) Single action reads as: Candidate A looks briefly toward Akira, curious rather than hostile. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P29
 
@@ -964,7 +964,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium two-shot through the boundary line. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -998,7 +998,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate A. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1024,7 +1024,7 @@
 
 15. **Continuity handoff:** Before: P29 — Akira answers from the gallery; Candidate A remains inside the lane. After: P31 — Akira processes the correction, eyes returning to the markers. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A. (2) Single action reads as: Candidate A nods toward the floor markers. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A. (2) Single action reads as: Candidate A nods toward the floor markers. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P31
 
@@ -1032,7 +1032,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1058,7 +1058,7 @@
 
 15. **Continuity handoff:** Before: P30 — Candidate A nods toward the floor markers. After: P32 — The instructor gently ends the exchange and redirects Candidate A to reset the equipment. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira processes the correction, eyes returning to the markers. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira processes the correction, eyes returning to the markers. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P32
 
@@ -1066,7 +1066,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on the instructor stepping between lanes. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1092,7 +1092,7 @@
 
 15. **Continuity handoff:** Before: P31 — Akira processes the correction, eyes returning to the markers. After: P33 — Candidate A checks the mount and returns the floor marker to its place. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor stepping between lanes. (2) Single action reads as: The instructor gently ends the exchange and redirects Candidate A to reset the equipment. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor stepping between lanes. (2) Single action reads as: The instructor gently ends the exchange and redirects Candidate A to reset the equipment. (3) Visible cast is exactly object-only frame, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P33
 
@@ -1100,7 +1100,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide shot of Candidate A resetting the padded target. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1126,7 +1126,7 @@
 
 15. **Continuity handoff:** Before: P32 — The instructor gently ends the exchange and redirects Candidate A to reset the equipment. After: P34 — Akira watches the reset and notices that Candidate A checks the equipment before stepping away. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot of Candidate A resetting the padded target. (2) Single action reads as: Candidate A checks the mount and returns the floor marker to its place. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot of Candidate A resetting the padded target. (2) Single action reads as: Candidate A checks the mount and returns the floor marker to its place. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P34
 
@@ -1134,7 +1134,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1160,7 +1160,7 @@
 
 15. **Continuity handoff:** Before: P33 — Candidate A checks the mount and returns the floor marker to its place. After: P35 — Soren answers without turning the moment into a lecture. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: Akira watches the reset and notices that Candidate A checks the equipment before stepping away. (3) Visible cast is exactly Akira, Soren, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: Akira watches the reset and notices that Candidate A checks the equipment before stepping away. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P35
 
@@ -1168,7 +1168,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1194,7 +1194,7 @@
 
 15. **Continuity handoff:** Before: P34 — Akira watches the reset and notices that Candidate A checks the equipment before stepping away. After: P36 — Candidate B begins a separate quiet Arcana alignment exercise in the background while Candidate C observes a small training signature. Candidate A remains at the reset station. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren answers without turning the moment into a lecture. (3) Visible cast is exactly Akira, Soren, Candidate A, Candidate B, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren answers without turning the moment into a lecture. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P36
 
@@ -1202,7 +1202,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide shot across the floor. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1228,7 +1228,7 @@
 
 15. **Continuity handoff:** Before: P35 — Soren answers without turning the moment into a lecture. After: P37 — Akira writes a short observation: foot placement, distance, reset. The page contains only abstract marks or unreadable handwriting. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot across the floor. (2) Single action reads as: Candidate B begins a separate quiet Arcana alignment exercise in the background while Candidate C observes a small training signature. Candidate A remains at the reset station. (3) Visible cast is exactly Akira, Soren, Candidate A, Candidate B, Candidate C, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot across the floor. (2) Single action reads as: Candidate B begins a separate quiet Arcana alignment exercise in the background while Candidate C observes a small training signature. Candidate A remains at the reset station. (3) Visible cast is exactly Candidate A, Candidate B, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P37
 
@@ -1236,7 +1236,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira's small notebook or note page. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1262,7 +1262,7 @@
 
 15. **Continuity handoff:** Before: P36 — Candidate B begins a separate quiet Arcana alignment exercise in the background while Candidate C observes a small training signature. Candidate A remains at the reset station. After: P38 — He pauses, considering whether he could reproduce the sequence. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's small notebook or note page. (2) Single action reads as: Akira writes a short observation: foot placement, distance, reset. The page contains only abstract marks or unreadable handwriting. (3) Visible cast is exactly Akira, Candidate A, Candidate B, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's small notebook or note page. (2) Single action reads as: Akira writes a short observation: foot placement, distance, reset. The page contains only abstract marks or unreadable handwriting. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P38
 
@@ -1270,7 +1270,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1296,7 +1296,7 @@
 
 15. **Continuity handoff:** Before: P37 — Akira writes a short observation: foot placement, distance, reset. The page contains only abstract marks or unreadable handwriting. After: P39 — Soren keeps his eyes on the lane. He does not look at Akira's shoulder or speculate about recovery. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: He pauses, considering whether he could reproduce the sequence. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: He pauses, considering whether he could reproduce the sequence. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P39
 
@@ -1304,7 +1304,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium two-shot with Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1330,7 +1330,7 @@
 
 15. **Continuity handoff:** Before: P38 — He pauses, considering whether he could reproduce the sequence. After: P40 — Akira's jaw tightens. He looks back toward Candidate A's reset position, then lets the tension leave his mouth. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot with Soren. (2) Single action reads as: Soren keeps his eyes on the lane. He does not look at Akira's shoulder or speculate about recovery. (3) Visible cast is exactly Akira, Soren, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot with Soren. (2) Single action reads as: Soren keeps his eyes on the lane. He does not look at Akira's shoulder or speculate about recovery. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P40
 
@@ -1338,7 +1338,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira's face. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1364,7 +1364,7 @@
 
 15. **Continuity handoff:** Before: P39 — Soren keeps his eyes on the lane. He does not look at Akira's shoulder or speculate about recovery. After: P41 — The instructor approaches the gallery boundary but remains on the training-floor side. Their gaze drops briefly to Akira's open notebook, then returns to him. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's face. (2) Single action reads as: Akira's jaw tightens. He looks back toward Candidate A's reset position, then lets the tension leave his mouth. (3) Visible cast is exactly Akira, Soren, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's face. (2) Single action reads as: Akira's jaw tightens. He looks back toward Candidate A's reset position, then lets the tension leave his mouth. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P41
 
@@ -1372,7 +1372,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on the instructor approaching the gallery boundary. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1398,7 +1398,7 @@
 
 15. **Continuity handoff:** Before: P40 — Akira's jaw tightens. He looks back toward Candidate A's reset position, then lets the tension leave his mouth. After: P42 — Akira keeps the notebook open at waist height, then lowers it without stepping forward. His eyes stay on the marked lane. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor approaching the gallery boundary. (2) Single action reads as: The instructor approaches the gallery boundary but remains on the training-floor side. Their gaze drops briefly to Akira's open notebook, then returns to him. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor approaching the gallery boundary. (2) Single action reads as: The instructor approaches the gallery boundary but remains on the training-floor side. Their gaze drops briefly to Akira's open notebook, then returns to him. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P42
 
@@ -1406,7 +1406,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1432,7 +1432,7 @@
 
 15. **Continuity handoff:** Before: P41 — The instructor approaches the gallery boundary but remains on the training-floor side. Their gaze drops briefly to Akira's open notebook, then returns to him. After: P43 — The instructor gives a short nod and turns back toward the padded station. Candidate A begins the equipment reset; the instructor does not inspect or take Akira's notes. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Akira. (2) Single action reads as: Akira keeps the notebook open at waist height, then lowers it without stepping forward. His eyes stay on the marked lane. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Akira. (2) Single action reads as: Akira keeps the notebook open at waist height, then lowers it without stepping forward. His eyes stay on the marked lane. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P43
 
@@ -1440,7 +1440,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on the instructor. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1466,7 +1466,7 @@
 
 15. **Continuity handoff:** Before: P42 — Akira keeps the notebook open at waist height, then lowers it without stepping forward. His eyes stay on the marked lane. After: P44 — The page shows three simple bullet-like marks and a small diagram of two floor markers, with no readable words. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor. (2) Single action reads as: The instructor gives a short nod and turns back toward the padded station. Candidate A begins the equipment reset; the instructor does not inspect or take Akira's notes. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on the instructor. (2) Single action reads as: The instructor gives a short nod and turns back toward the padded station. Candidate A begins the equipment reset; the instructor does not inspect or take Akira's notes. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P44
 
@@ -1474,7 +1474,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira's notebook in his hand. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1500,7 +1500,7 @@
 
 15. **Continuity handoff:** Before: P43 — The instructor gives a short nod and turns back toward the padded station. Candidate A begins the equipment reset; the instructor does not inspect or take Akira's notes. After: P45 — The instructor calls the next controlled station rotation. Candidate A moves to the side only after resetting the lane. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's notebook in his hand. (2) Single action reads as: The page shows three simple bullet-like marks and a small diagram of two floor markers, with no readable words. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's notebook in his hand. (2) Single action reads as: The page shows three simple bullet-like marks and a small diagram of two floor markers, with no readable words. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P45
 
@@ -1508,7 +1508,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide shot from behind the gallery. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1534,7 +1534,7 @@
 
 15. **Continuity handoff:** Before: P44 — The page shows three simple bullet-like marks and a small diagram of two floor markers, with no readable words. After: P46 — Candidate A gives Akira a brief nod. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot from behind the gallery. (2) Single action reads as: The instructor calls the next controlled station rotation. Candidate A moves to the side only after resetting the lane. (3) Visible cast is exactly Akira, Candidate A, Instructor, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot from behind the gallery. (2) Single action reads as: The instructor calls the next controlled station rotation. Candidate A moves to the side only after resetting the lane. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P46
 
@@ -1542,7 +1542,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Candidate A passing near the gallery, still separated by the boundary. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1568,7 +1568,7 @@
 
 15. **Continuity handoff:** Before: P45 — The instructor calls the next controlled station rotation. Candidate A moves to the side only after resetting the lane. After: P47 — Akira returns the nod, expression neutral. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Candidate A passing near the gallery, still separated by the boundary. (2) Single action reads as: Candidate A gives Akira a brief nod. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Candidate A passing near the gallery, still separated by the boundary. (2) Single action reads as: Candidate A gives Akira a brief nod. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P47
 
@@ -1576,7 +1576,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** candidate training floor viewed from the adjoining observation gallery; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1602,7 +1602,7 @@
 
 15. **Continuity handoff:** Before: P46 — Candidate A gives Akira a brief nod. After: P48 — Soren checks the time on a plain wrist device, then gestures toward the exit corridor. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira returns the nod, expression neutral. (3) Visible cast is exactly Akira, Soren, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira returns the nod, expression neutral. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P48
 
@@ -1610,7 +1610,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium shot of Soren and Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1644,7 +1644,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium shot at the gallery exit. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1670,7 +1670,7 @@
 
 15. **Continuity handoff:** Before: P48 — Soren checks the time on a plain wrist device, then gestures toward the exit corridor. After: P50 — Soren and Akira leave the training floor together. The candidate activity remains visible behind them. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot at the gallery exit. (2) Single action reads as: Akira picks up his closed bag carefully, avoiding an abrupt shoulder movement. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot at the gallery exit. (2) Single action reads as: Akira picks up his closed bag carefully, avoiding an abrupt shoulder movement. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P50
 
@@ -1678,7 +1678,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Tracking two-shot in the corridor. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1712,7 +1712,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Akira in profile. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1738,7 +1738,7 @@
 
 15. **Continuity handoff:** Before: P50 — Soren and Akira leave the training floor together. The candidate activity remains visible behind them. After: P52 — Soren looks ahead, not at Akira. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira in profile. (2) Single action reads as: Akira holds his notebook in one hand and keeps the bag close without swinging it. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira in profile. (2) Single action reads as: Akira holds his notebook in one hand and keeps the bag close without swinging it. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P52
 
@@ -1746,7 +1746,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1772,7 +1772,7 @@
 
 15. **Continuity handoff:** Before: P51 — Akira holds his notebook in one hand and keeps the bag close without swinging it. After: P53 — Akira adds one final diagram: foot marker, target, reset position. He underlines the reset point. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren looks ahead, not at Akira. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren looks ahead, not at Akira. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P53
 
@@ -1780,7 +1780,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira's notebook. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1806,7 +1806,7 @@
 
 15. **Continuity handoff:** Before: P52 — Soren looks ahead, not at Akira. After: P54 — Akira and Soren continue down the supervised corridor. Akira holds his notebook closed in one hand; his bag remains shut at his side. Behind them, the candidate floor carries on without ceremony. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's notebook. (2) Single action reads as: Akira adds one final diagram: foot marker, target, reset position. He underlines the reset point. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira's notebook. (2) Single action reads as: Akira adds one final diagram: foot marker, target, reset position. He underlines the reset point. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: painted observation boundary, marked lanes, padded target, two floor markers, equipment racks, safety-control station, gallery partition. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH036-P54
 
@@ -1814,7 +1814,7 @@
 
 2. **Scroll function and format:** tall vertical panel, approximate 9:16 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** designated exit corridor beside the candidate floor; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same candidate-floor/gallery geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Vertical medium-wide closing shot from the corridor end. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
