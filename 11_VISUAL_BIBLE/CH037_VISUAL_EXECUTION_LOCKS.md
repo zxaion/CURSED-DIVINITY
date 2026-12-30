@@ -12,7 +12,7 @@
 
 2. **Scroll function and format:** tall vertical panel, approximate 9:16 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide establishing shot, eye-level. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -46,7 +46,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium tracking shot from the entrance. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -80,7 +80,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -106,7 +106,7 @@
 
 15. **Continuity handoff:** Before: P02 — Soren pauses at the public-area marker and points once toward the common room. Akira stays beside him, bag closed. After: P04 — Soren slips the plain staff card back into his coat. He takes a seat with a clear view of the entrance rather than standing over Akira. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira surveys the tables. Most seats are occupied by candidates in small groups; he does not approach them yet. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira surveys the tables. Most seats are occupied by candidates in small groups; he does not approach them yet. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P04
 
@@ -114,7 +114,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium shot on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -140,7 +140,7 @@
 
 15. **Continuity handoff:** Before: P03 — Akira surveys the tables. Most seats are occupied by candidates in small groups; he does not approach them yet. After: P05 — Candidate A is retaping a practice glove. Candidate B checks a small component case. Candidate C reads a public course leaflet. Candidate D eats quietly with one ear on the room. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot on Soren. (2) Single action reads as: Soren slips the plain staff card back into his coat. He takes a seat with a clear view of the entrance rather than standing over Akira. (3) Visible cast is exactly Akira, Soren, Candidate A, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot on Soren. (2) Single action reads as: Soren slips the plain staff card back into his coat. He takes a seat with a clear view of the entrance rather than standing over Akira. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P05
 
@@ -148,7 +148,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide shot across the central table. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -174,7 +174,7 @@
 
 15. **Continuity handoff:** Before: P04 — Soren slips the plain staff card back into his coat. He takes a seat with a clear view of the entrance rather than standing over Akira. After: P06 — Candidate C notices Akira waiting near the entrance and nudges a spare chair out with one foot. Candidate A glances up while finishing the glove tape; the others keep to their own tasks. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot across the central table. (2) Single action reads as: Candidate A is retaping a practice glove. Candidate B checks a small component case. Candidate C reads a public course leaflet. Candidate D eats quietly with one ear on the room. (3) Visible cast is exactly Akira, Soren, Candidate A, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot across the central table. (2) Single action reads as: Candidate A is retaping a practice glove. Candidate B checks a small component case. Candidate C reads a public course leaflet. Candidate D eats quietly with one ear on the room. (3) Visible cast is exactly Candidate A, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P06
 
@@ -182,7 +182,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate C. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -208,7 +208,7 @@
 
 15. **Continuity handoff:** Before: P05 — Candidate A is retaping a practice glove. Candidate B checks a small component case. Candidate C reads a public course leaflet. Candidate D eats quietly with one ear on the room. After: P07 — Akira glances at Soren before answering. He does not assume the invitation changes his visitor status. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C notices Akira waiting near the entrance and nudges a spare chair out with one foot. Candidate A glances up while finishing the glove tape; the others keep to their own tasks. (3) Visible cast is exactly Akira, Soren, Candidate A, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C notices Akira waiting near the entrance and nudges a spare chair out with one foot. Candidate A glances up while finishing the glove tape; the others keep to their own tasks. (3) Visible cast is exactly Akira, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P07
 
@@ -216,7 +216,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -242,7 +242,7 @@
 
 15. **Continuity handoff:** Before: P06 — Candidate C notices Akira waiting near the entrance and nudges a spare chair out with one foot. Candidate A glances up while finishing the glove tape; the others keep to their own tasks. After: P08 — Soren checks the public visitor marker and gives a brief nod. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: Akira glances at Soren before answering. He does not assume the invitation changes his visitor status. (3) Visible cast is exactly Akira, Soren, Candidate A, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: Akira glances at Soren before answering. He does not assume the invitation changes his visitor status. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P08
 
@@ -250,7 +250,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -276,7 +276,7 @@
 
 15. **Continuity handoff:** Before: P07 — Akira glances at Soren before answering. He does not assume the invitation changes his visitor status. After: P09 — Candidate C moves the spare chair into the open space without making a ceremony of it. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren checks the public visitor marker and gives a brief nod. (3) Visible cast is exactly Akira, Soren, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren checks the public visitor marker and gives a brief nod. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P09
 
@@ -284,7 +284,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Two-shot, Akira and Candidate C. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -310,7 +310,7 @@
 
 15. **Continuity handoff:** Before: P08 — Soren checks the public visitor marker and gives a brief nod. After: P10 — Candidate D looks up from the cup, skeptical rather than openly hostile. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Two-shot, Akira and Candidate C. (2) Single action reads as: Candidate C moves the spare chair into the open space without making a ceremony of it. (3) Visible cast is exactly Akira, Soren, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Two-shot, Akira and Candidate C. (2) Single action reads as: Candidate C moves the spare chair into the open space without making a ceremony of it. (3) Visible cast is exactly Akira, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P10
 
@@ -318,7 +318,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Candidate D. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -344,7 +344,7 @@
 
 15. **Continuity handoff:** Before: P09 — Candidate C moves the spare chair into the open space without making a ceremony of it. After: P11 — Akira remains standing beside the chair. Candidate A finishes retaping the glove and looks over. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Candidate D. (2) Single action reads as: Candidate D looks up from the cup, skeptical rather than openly hostile. (3) Visible cast is exactly Akira, Candidate A, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Candidate D. (2) Single action reads as: Candidate D looks up from the cup, skeptical rather than openly hostile. (3) Visible cast is exactly Akira, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P11
 
@@ -352,7 +352,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium two-shot across table. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -378,7 +378,7 @@
 
 15. **Continuity handoff:** Before: P10 — Candidate D looks up from the cup, skeptical rather than openly hostile. After: P12 — Candidate D sets the cup down and gestures toward the empty visitor marker beside Akira. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot across table. (2) Single action reads as: Akira remains standing beside the chair. Candidate A finishes retaping the glove and looks over. (3) Visible cast is exactly Akira, Candidate A, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot across table. (2) Single action reads as: Akira remains standing beside the chair. Candidate A finishes retaping the glove and looks over. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P12
 
@@ -386,7 +386,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate D. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -412,7 +412,7 @@
 
 15. **Continuity handoff:** Before: P11 — Akira remains standing beside the chair. Candidate A finishes retaping the glove and looks over. After: P13 — Akira looks back at Candidate D. The humor leaves his face, but his voice stays even. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D sets the cup down and gestures toward the empty visitor marker beside Akira. (3) Visible cast is exactly Akira, Candidate A, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D sets the cup down and gestures toward the empty visitor marker beside Akira. (3) Visible cast is exactly Akira, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P13
 
@@ -420,7 +420,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -446,7 +446,7 @@
 
 15. **Continuity handoff:** Before: P12 — Candidate D sets the cup down and gestures toward the empty visitor marker beside Akira. After: P14 — Candidate C's expression changes from casual interest to sympathy, but does not ask for details. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira looks back at Candidate D. The humor leaves his face, but his voice stays even. (3) Visible cast is exactly Akira, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira looks back at Candidate D. The humor leaves his face, but his voice stays even. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P14
 
@@ -454,7 +454,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate C. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -480,7 +480,7 @@
 
 15. **Continuity handoff:** Before: P13 — Akira looks back at Candidate D. The humor leaves his face, but his voice stays even. After: P15 — Candidate A presses down the last strip of tape, tests the glove seam with a thumb, then sets it beside the empty tape roll. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C's expression changes from casual interest to sympathy, but does not ask for details. (3) Visible cast is exactly Akira, Candidate A, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C's expression changes from casual interest to sympathy, but does not ask for details. (3) Visible cast is exactly Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P15
 
@@ -488,7 +488,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Insert on Candidate A's hands. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -514,7 +514,7 @@
 
 15. **Continuity handoff:** Before: P14 — Candidate C's expression changes from casual interest to sympathy, but does not ask for details. After: P16 — Candidate A gives a small shrug and reaches for the cup. The patched glove remains beside the empty tape roll; no one treats the answer as a speech. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Insert on Candidate A's hands. (2) Single action reads as: Candidate A presses down the last strip of tape, tests the glove seam with a thumb, then sets it beside the empty tape roll. (3) Visible cast is exactly Akira, Candidate A, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Insert on Candidate A's hands. (2) Single action reads as: Candidate A presses down the last strip of tape, tests the glove seam with a thumb, then sets it beside the empty tape roll. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P16
 
@@ -522,7 +522,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate A. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -548,7 +548,7 @@
 
 15. **Continuity handoff:** Before: P15 — Candidate A presses down the last strip of tape, tests the glove seam with a thumb, then sets it beside the empty tape roll. After: P17 — Candidate B clicks the component case shut, then opens it again to correct one piece that has shifted out of line. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A. (2) Single action reads as: Candidate A gives a small shrug and reaches for the cup. The patched glove remains beside the empty tape roll; no one treats the answer as a speech. (3) Visible cast is exactly Akira, Candidate A, Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A. (2) Single action reads as: Candidate A gives a small shrug and reaches for the cup. The patched glove remains beside the empty tape roll; no one treats the answer as a speech. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P17
 
@@ -556,7 +556,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Insert on Candidate B's component case. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -582,7 +582,7 @@
 
 15. **Continuity handoff:** Before: P16 — Candidate A gives a small shrug and reaches for the cup. The patched glove remains beside the empty tape roll; no one treats the answer as a speech. After: P18 — Candidate B turns the piece once between two fingers before fitting it into its slot. Candidate A watches the small adjustment. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Insert on Candidate B's component case. (2) Single action reads as: Candidate B clicks the component case shut, then opens it again to correct one piece that has shifted out of line. (3) Visible cast is exactly Akira, Candidate A, Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Insert on Candidate B's component case. (2) Single action reads as: Candidate B clicks the component case shut, then opens it again to correct one piece that has shifted out of line. (3) Visible cast is exactly Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P18
 
@@ -590,7 +590,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate B. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -616,7 +616,7 @@
 
 15. **Continuity handoff:** Before: P17 — Candidate B clicks the component case shut, then opens it again to correct one piece that has shifted out of line. After: P19 — Candidate C folds the public leaflet across the illustration and leaves it beside the cup instead of holding it up for the table. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate B. (2) Single action reads as: Candidate B turns the piece once between two fingers before fitting it into its slot. Candidate A watches the small adjustment. (3) Visible cast is exactly Akira, Candidate A, Candidate B, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate B. (2) Single action reads as: Candidate B turns the piece once between two fingers before fitting it into its slot. Candidate A watches the small adjustment. (3) Visible cast is exactly Candidate A, Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P19
 
@@ -624,7 +624,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Candidate C and leaflet. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -650,7 +650,7 @@
 
 15. **Continuity handoff:** Before: P18 — Candidate B turns the piece once between two fingers before fitting it into its slot. Candidate A watches the small adjustment. After: P20 — Candidate D gives a short sideways glance at the folded leaflet. Candidate C leaves it beside the cup, unbothered. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Candidate C and leaflet. (2) Single action reads as: Candidate C folds the public leaflet across the illustration and leaves it beside the cup instead of holding it up for the table. (3) Visible cast is exactly Akira, Candidate A, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Candidate C and leaflet. (2) Single action reads as: Candidate C folds the public leaflet across the illustration and leaves it beside the cup instead of holding it up for the table. (3) Visible cast is exactly Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P20
 
@@ -658,7 +658,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate C. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -684,7 +684,7 @@
 
 15. **Continuity handoff:** Before: P19 — Candidate C folds the public leaflet across the illustration and leaves it beside the cup instead of holding it up for the table. After: P21 — Candidate D rotates the cup slowly against the saucer. Their eyes remain on the table until the others fall quiet. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate D gives a short sideways glance at the folded leaflet. Candidate C leaves it beside the cup, unbothered. (3) Visible cast is exactly Akira, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate D gives a short sideways glance at the folded leaflet. Candidate C leaves it beside the cup, unbothered. (3) Visible cast is exactly Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P21
 
@@ -692,7 +692,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate D. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -718,7 +718,7 @@
 
 15. **Continuity handoff:** Before: P20 — Candidate D gives a short sideways glance at the folded leaflet. Candidate C leaves it beside the cup, unbothered. After: P22 — Akira looks from the glove, to the component case, to the folded leaflet, then to Candidate D's untouched cup. He does not turn their answers into a contest. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D rotates the cup slowly against the saucer. Their eyes remain on the table until the others fall quiet. (3) Visible cast is exactly Akira, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D rotates the cup slowly against the saucer. Their eyes remain on the table until the others fall quiet. (3) Visible cast is exactly Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P22
 
@@ -726,7 +726,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -760,7 +760,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide table composition. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -794,7 +794,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate A. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -828,7 +828,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -854,7 +854,7 @@
 
 15. **Continuity handoff:** Before: P24 — Candidate A notices Akira has not taken the seat and nudges the chair outward with one foot. After: P26 — A spare cup is placed at Akira's side. The others keep their own belongings in their own spaces. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira allows a small, reluctant smile and takes the seat without moving the chair noisily. (3) Visible cast is exactly Akira, Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira allows a small, reluctant smile and takes the seat without moving the chair noisily. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P26
 
@@ -862,7 +862,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Insert on the tabletop. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -896,7 +896,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -922,7 +922,7 @@
 
 15. **Continuity handoff:** Before: P26 — A spare cup is placed at Akira's side. The others keep their own belongings in their own spaces. After: P28 — Candidate C gestures toward the water station with the leaflet. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: Akira looks into the cup, then toward Candidate C. (3) Visible cast is exactly Akira, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium close-up on Akira. (2) Single action reads as: Akira looks into the cup, then toward Candidate C. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P28
 
@@ -930,7 +930,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate C. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -956,7 +956,7 @@
 
 15. **Continuity handoff:** Before: P27 — Akira looks into the cup, then toward Candidate C. After: P29 — Candidate B almost smiles but returns to the component case. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C gestures toward the water station with the leaflet. (3) Visible cast is exactly Akira, Candidate B, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C gestures toward the water station with the leaflet. (3) Visible cast is exactly Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P29
 
@@ -964,7 +964,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Reaction shot on Candidate B. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -990,7 +990,7 @@
 
 15. **Continuity handoff:** Before: P28 — Candidate C gestures toward the water station with the leaflet. After: P30 — Candidate D finally looks directly at Akira rather than at his visitor marker. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Reaction shot on Candidate B. (2) Single action reads as: Candidate B almost smiles but returns to the component case. (3) Visible cast is exactly Akira, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Reaction shot on Candidate B. (2) Single action reads as: Candidate B almost smiles but returns to the component case. (3) Visible cast is exactly Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P30
 
@@ -998,7 +998,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate D. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1024,7 +1024,7 @@
 
 15. **Continuity handoff:** Before: P29 — Candidate B almost smiles but returns to the component case. After: P31 — Akira does not pretend the academy can promise an outcome. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D finally looks directly at Akira rather than at his visitor marker. (3) Visible cast is exactly Akira, Candidate B, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D finally looks directly at Akira rather than at his visitor marker. (3) Visible cast is exactly Akira, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P31
 
@@ -1032,7 +1032,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1058,7 +1058,7 @@
 
 15. **Continuity handoff:** Before: P30 — Candidate D finally looks directly at Akira rather than at his visitor marker. After: P32 — Soren listens from the permitted nearby seat, not interrupting or answering for Akira. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira does not pretend the academy can promise an outcome. (3) Visible cast is exactly Akira, Soren, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira does not pretend the academy can promise an outcome. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P32
 
@@ -1066,7 +1066,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1092,7 +1092,7 @@
 
 15. **Continuity handoff:** Before: P31 — Akira does not pretend the academy can promise an outcome. After: P33 — Candidate D considers the answer and gives a small, reluctant nod. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren listens from the permitted nearby seat, not interrupting or answering for Akira. (3) Visible cast is exactly Akira, Soren, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Soren. (2) Single action reads as: Soren listens from the permitted nearby seat, not interrupting or answering for Akira. (3) Visible cast is exactly Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P33
 
@@ -1100,7 +1100,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate D. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1126,7 +1126,7 @@
 
 15. **Continuity handoff:** Before: P32 — Soren listens from the permitted nearby seat, not interrupting or answering for Akira. After: P34 — A simple public course card reads only “INTRODUCTORY EIDOLON STUDIES” with six small neutral icons. No roster or restricted information is present. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D considers the answer and gives a small, reluctant nod. (3) Visible cast is exactly Akira, Soren, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D considers the answer and gives a small, reluctant nod. (3) Visible cast is exactly Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P34
 
@@ -1134,7 +1134,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Insert on the public noticeboard. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1160,7 +1160,7 @@
 
 15. **Continuity handoff:** Before: P33 — Candidate D considers the answer and gives a small, reluctant nod. After: P35 — Candidate B notices Akira looking at the course card through the open doorway. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Insert on the public noticeboard. (2) Single action reads as: A simple public course card reads only “INTRODUCTORY EIDOLON STUDIES” with six small neutral icons. No roster or restricted information is present. (3) Visible cast is exactly Akira, Candidate B, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Insert on the public noticeboard. (2) Single action reads as: A simple public course card reads only “INTRODUCTORY EIDOLON STUDIES” with six small neutral icons. No roster or restricted information is present. (3) Visible cast is exactly object-only frame, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P35
 
@@ -1168,7 +1168,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium shot on Candidate B. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1194,7 +1194,7 @@
 
 15. **Continuity handoff:** Before: P34 — A simple public course card reads only “INTRODUCTORY EIDOLON STUDIES” with six small neutral icons. No roster or restricted information is present. After: P36 — Akira looks back at Soren, considering whether it falls within his permitted access. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot on Candidate B. (2) Single action reads as: Candidate B notices Akira looking at the course card through the open doorway. (3) Visible cast is exactly Akira, Soren, Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium shot on Candidate B. (2) Single action reads as: Candidate B notices Akira looking at the course card through the open doorway. (3) Visible cast is exactly Akira, Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P36
 
@@ -1202,7 +1202,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1228,7 +1228,7 @@
 
 15. **Continuity handoff:** Before: P35 — Candidate B notices Akira looking at the course card through the open doorway. After: P37 — Soren checks the public noticeboard, then looks back to Akira. The class card is posted in the open common area; no restricted schedule or staff record is consulted. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira looks back at Soren, considering whether it falls within his permitted access. (3) Visible cast is exactly Akira, Soren, Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira looks back at Soren, considering whether it falls within his permitted access. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P37
 
@@ -1236,7 +1236,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1270,7 +1270,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1296,7 +1296,7 @@
 
 15. **Continuity handoff:** Before: P37 — Soren checks the public noticeboard, then looks back to Akira. The class card is posted in the open common area; no restricted schedule or staff record is consulted. After: P39 — The candidates return to their own small tasks. The conversation is over naturally, without a promise to meet again. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira glances at the course card once more, then gives a single nod. He does not ask for access beyond the class. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira glances at the course card once more, then gives a single nod. He does not ask for access beyond the class. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P39
 
@@ -1304,7 +1304,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide shot of the room. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1330,7 +1330,7 @@
 
 15. **Continuity handoff:** Before: P38 — Akira glances at the course card once more, then gives a single nod. He does not ask for access beyond the class. After: P40 — Candidate C folds the leaflet and slides it back into a shared public stack. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot of the room. (2) Single action reads as: The candidates return to their own small tasks. The conversation is over naturally, without a promise to meet again. (3) Visible cast is exactly Akira, Candidate A, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Wide shot of the room. (2) Single action reads as: The candidates return to their own small tasks. The conversation is over naturally, without a promise to meet again. (3) Visible cast is exactly Candidate A, Candidate B, Candidate C, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P40
 
@@ -1338,7 +1338,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate C. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1364,7 +1364,7 @@
 
 15. **Continuity handoff:** Before: P39 — The candidates return to their own small tasks. The conversation is over naturally, without a promise to meet again. After: P41 — Candidate A picks up the retaped glove and checks the seam once before putting it away. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C folds the leaflet and slides it back into a shared public stack. (3) Visible cast is exactly Akira, Candidate A, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate C. (2) Single action reads as: Candidate C folds the leaflet and slides it back into a shared public stack. (3) Visible cast is exactly Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P41
 
@@ -1372,7 +1372,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate A. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1398,7 +1398,7 @@
 
 15. **Continuity handoff:** Before: P40 — Candidate C folds the leaflet and slides it back into a shared public stack. After: P42 — Candidate B closes the component case and stands to return it to the public storage shelf. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A. (2) Single action reads as: Candidate A picks up the retaped glove and checks the seam once before putting it away. (3) Visible cast is exactly Akira, Candidate A, Candidate B, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate A. (2) Single action reads as: Candidate A picks up the retaped glove and checks the seam once before putting it away. (3) Visible cast is exactly Candidate A, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P42
 
@@ -1406,7 +1406,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate B. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1432,7 +1432,7 @@
 
 15. **Continuity handoff:** Before: P41 — Candidate A picks up the retaped glove and checks the seam once before putting it away. After: P43 — Candidate D rises with the cup and pauses beside the table. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate B. (2) Single action reads as: Candidate B closes the component case and stands to return it to the public storage shelf. (3) Visible cast is exactly Akira, Candidate A, Candidate B, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate B. (2) Single action reads as: Candidate B closes the component case and stands to return it to the public storage shelf. (3) Visible cast is exactly Candidate B, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P43
 
@@ -1440,7 +1440,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium on Candidate D. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1466,7 +1466,7 @@
 
 15. **Continuity handoff:** Before: P42 — Candidate B closes the component case and stands to return it to the public storage shelf. After: P44 — Akira watches Candidate D leave, then gives a small nod. He understands the warning without taking it as a personal challenge. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D rises with the cup and pauses beside the table. (3) Visible cast is exactly Akira, Candidate B, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium on Candidate D. (2) Single action reads as: Candidate D rises with the cup and pauses beside the table. (3) Visible cast is exactly Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P44
 
@@ -1474,7 +1474,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1500,7 +1500,7 @@
 
 15. **Continuity handoff:** Before: P43 — Candidate D rises with the cup and pauses beside the table. After: P45 — Soren gestures toward the corridor. The public course card remains on the noticeboard behind them; the candidates have already returned to their separate routines. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira watches Candidate D leave, then gives a small nod. He understands the warning without taking it as a personal challenge. (3) Visible cast is exactly Akira, Soren, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Close-up on Akira. (2) Single action reads as: Akira watches Candidate D leave, then gives a small nod. He understands the warning without taking it as a personal challenge. (3) Visible cast is exactly Akira, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-1 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P45
 
@@ -1508,7 +1508,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** supervised public common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Medium two-shot, Akira and Soren. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1534,7 +1534,7 @@
 
 15. **Continuity handoff:** Before: P44 — Akira watches Candidate D leave, then gives a small nod. He understands the warning without taking it as a personal challenge. After: P46 — Akira and Soren leave through the public corridor. The common room remains visible behind them, active and ordinary. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot, Akira and Soren. (2) Single action reads as: Soren gestures toward the corridor. The public course card remains on the noticeboard behind them; the candidates have already returned to their separate routines. (3) Visible cast is exactly Akira, Soren, Candidate D, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Medium two-shot, Akira and Soren. (2) Single action reads as: Soren gestures toward the corridor. The public course card remains on the noticeboard behind them; the candidates have already returned to their separate routines. (3) Visible cast is exactly Akira, Soren, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-2 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P46
 
@@ -1542,7 +1542,7 @@
 
 2. **Scroll function and format:** standard vertical panel, approximate 3:4 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** public corridor looking back into the supervised common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** public corridor looking back into the supervised common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Wide corridor shot. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1576,7 +1576,7 @@
 
 2. **Scroll function and format:** short vertical panel, approximate 4:5 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** public corridor looking back into the supervised common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** public corridor looking back into the supervised common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Final close-up on Akira. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
@@ -1602,7 +1602,7 @@
 
 15. **Continuity handoff:** Before: P46 — Akira and Soren leave through the public corridor. The common room remains visible behind them, active and ordinary. After: P48 — The four candidates have returned to their separate routines. Akira and Soren continue down the corridor; the common room remains ordinary behind them. The public class card is still visible, but no one waves or promises friendship. Preserve the established scene axis, character costume, prop custody, injury restraint and access status.
 
-16. **QC acceptance criteria:** (1) Camera and crop match: Final close-up on Akira. (2) Single action reads as: Akira glances back toward the table. Candidate C slides the leaflet into the public stack; Akira watches for a beat, then turns to follow Soren. His shoulders ease slightly, but he does not smile for the room. (3) Visible cast is exactly Akira, Soren, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
+16. **QC acceptance criteria:** (1) Camera and crop match: Final close-up on Akira. (2) Single action reads as: Akira glances back toward the table. Candidate C slides the leaflet into the public stack; Akira watches for a beat, then turns to follow Soren. His shoulders ease slightly, but he does not smile for the room. (3) Visible cast is exactly Akira, Candidate C, with approved references or explicit text-lock-only status. (4) Scene anchors and props match: central shared table, mismatched chairs, water station on room-right, public noticeboard on far wall, public course card, corridor doorway. (5) No unapproved text, extra props, power effect, injury detail or access change. (6) Preserve the BG-0 background treatment and mobile-readable silhouette separation.
 
 ### CH037-P48
 
@@ -1610,7 +1610,7 @@
 
 2. **Scroll function and format:** tall vertical panel, approximate 9:16 canvas. Use the source shot as the visual rhythm; preserve a readable pause before the next panel and do not merge this instant with the next action.
 
-3. **Location and time:** public corridor looking back into the supervised common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same facility/common-room geography.
+3. **Location and time:** public corridor looking back into the supervised common room; interior. Continuous visit, exact clock time OPEN; weather NONE. Maintain the same common-room/corridor geography.
 
 4. **POV and camera:** Objective camera unless the source explicitly indicates an over-shoulder or character-facing view. Vertical closing composition, medium-wide from the corridor looking back through the common-room doorway. Maintain the established camera axis and screen direction; no reverse-angle jump that relocates the characters.
 
