@@ -2034,7 +2034,7 @@ Last updated: 2026-12-30
 
 ## Chapter 036–037 — revision and visual-lock closeout (2026-12-30)
 - [x] Revised Chapter 036 dialogue/scene rhythm while preserving 54 narrative panels and the observer-only, Stage 0, injury and access constraints.
-- [x] Revised Chapter 037 candidate interaction to reveal motives through actions and interruptions; retained 48 narrative panels and the unnamed candidate cohort.
+- [x] Revised Chapter 037 candidate interaction to reveal motives through actions and interruptions; retained 48 narrative panels and the unnamed candidate cohort. P47–P48 now close silently without a moralizing thought or repeated dialogue.
 - [x] Reconciled the Saga I detailed outline with the active Chapter 036–037 scripts and clarified that Chapter 038's public-service handover observation is separate from the one public introductory Eidolon class.
 - [x] Created 54/54 Chapter 036 visual locks (864 fields) and 48/48 Chapter 037 visual locks (768 fields).
 - [x] Source-to-lock checks: zero missing/empty fields; exact camera, dialogue, SFX and image-prompt checks pass after final synchronization.
