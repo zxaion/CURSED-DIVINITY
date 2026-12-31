@@ -115,7 +115,7 @@ Akira glances at her maps. “You study routes?”
 “Not the loudest job,” Akira says.
 
 ### Panel 32
-“That's the point,” Maren replies. “A route matters before anyone notices it's missing.”
+“That's the point,” Maren replies. “If that route closes, I want to know before we're standing in front of it.”
 
 ### Panel 33
 A knock sounds. The residence attendant enters with a maintenance slip and checks the window latch.
@@ -139,7 +139,7 @@ The attendant checks the door plate, then corrects the slip. “You're right. Th
 Maren looks at Akira. “You read the small print.”
 
 ### Panel 40
-“I've learned that small mistakes become large detours.”
+“I don't like following a number I haven't checked.”
 
 ### Panel 41
 The attendant leaves with the corrected slip. Maren writes the repair request number in her notebook.
