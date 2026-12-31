@@ -165,4 +165,4 @@ She slips the original into the lining of her approved cardigan.
 - Akira remains under medical observation; the left-forearm injury and blunt impact trauma are not resolved.
 - A brief amber/gold light and heat trace appear, but no ability, source or transformation is identified.
 - The event is not attributed to NULL GENESIS, an Eidolon path, the Eternal Soul Stone or any named Origin.
-- Amaya preserves her original drawing and refuses to overstate the partial copy. The unseen voice remains unidentified; no location or recipient is revealed.
+- Amaya preserves her original drawing and refuses to overstate the partial copy. No additional speaker appears; no location or recipient is revealed.
