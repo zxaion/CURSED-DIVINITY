@@ -1,4 +1,4 @@
-# PRODUCTION STATUS RECONCILIATION — CHAPTERS 001–084
+# PRODUCTION STATUS RECONCILIATION — CHAPTERS 001–091 (original audit plus appended updates)
 
 **Audit date:** 2026-12-29  
 **Repository:** `zxaion/SEVEN-SAGA`  
@@ -133,3 +133,12 @@ The active Chapter 008 file was re-fetched and checked after the staged revision
 - Nine separate 16-field visual-lock files cover 454/454 panels (7,264 fields). The per-panel character visibility matrix contains 454 rows. Source SHAs, sequential IDs, exact field count and Field 6/13 character-sheet references were verified.
 - No artwork approval, lettering completion, final visual QC, binary archival or chapter-level completion approval is added. The existing artwork evidence summary for Chapters 003–084 remains unchanged.
 - This update does not convert the entire 001–084 range into a fully re-audited production manifest; only Chapters 074–082 received the described panel/lock verification in this pass.
+
+## Chapters 083–091 written-script and visual-lock update — 2027-01-01
+
+- The active script range now extends through Chapter 091. Chapters 085–091 were created as new English-master scripts; Chapters 083–084 were revised and promoted to assistant-authored CANON under delegated authority.
+- Chapters 083–091 contain 45 narrative panels each (405 total). Nine separate 16-field visual-lock files cover 405/405 panels (6,480 fields).
+- `CH083-091_CHARACTER_VISIBILITY_MATRIX.md` contains 405 rows and exact character-sheet paths for visible recurring cast.
+- The Chapter 085 injury, Chapter 086 Amaya intercut, and Chapter 088–091 SOLARIUS progression are recorded in the character state and continuity ledgers.
+- This is a written-script and visual-specification update only. No artwork approval, lettering completion, final visual QC, binary archival, chapter completion or publication/release approval is added.
+- The earlier title/range of this reconciliation document describes the original audit scope; this appended update extends the active script evidence through Chapter 091 but does not imply a full re-audit of all Chapters 001–091.
