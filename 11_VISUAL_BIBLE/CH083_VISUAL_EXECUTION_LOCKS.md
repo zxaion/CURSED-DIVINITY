@@ -10,8 +10,9 @@
 2. **Scroll function and format:** Tall establishing, 4:5. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Wide establishing eye-level shot; define doors, barriers and stable landmarks.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-3**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-3**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The east-wing shutters descend across the corridor. Red emergency light breaks across the polished floor.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -28,8 +29,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Inside Lecture Hall E-3, students turn toward the heavy internal door as its lock engages.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -46,8 +48,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Nao Fujita's empty place remains visible on the attendance display.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -64,8 +67,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A student pulls the door handle once. It doesn't move.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -82,8 +86,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The door strip changes from amber to red.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -100,8 +105,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Another student raises a phone. The screen shows no network connection.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -118,8 +124,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Maren Whitlock in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Maren Whitlock in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+
 7. **Pose and action:** Maren Whitlock unfolds the printed evacuation map beside the entrance.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -136,8 +143,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Daichi Moriyama in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Daichi Moriyama: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Daichi Moriyama.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Daichi Moriyama in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Daichi Moriyama: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Daichi Moriyama.png`.
+
 7. **Pose and action:** Daichi Moriyama checks the public supply shelf without touching the sealed response cabinet.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -154,8 +162,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A student backs into a desk.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -172,8 +181,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Haruto Shimizu in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Haruto Shimizu .png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
+
 7. **Pose and action:** Haruto Shimizu moves beside the student, leaving the aisle clear.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -190,8 +200,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Shirome Akio in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** Shirome Akio: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Shirome akio.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Shirome Akio in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** Shirome Akio: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Shirome akio.png`.
+
 7. **Pose and action:** Shirome Akio studies the map.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -208,8 +219,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The ceiling speaker crackles.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -226,8 +238,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A student points through the interior glass at a narrow service corridor.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -244,8 +257,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Maren Whitlock in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Maren Whitlock in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+
 7. **Pose and action:** Maren checks the corridor marker against the map.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -262,8 +276,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Daichi Moriyama in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Daichi Moriyama: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Daichi Moriyama.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Daichi Moriyama in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Daichi Moriyama: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Daichi Moriyama.png`.
+
 7. **Pose and action:** Daichi notices a loose floor-level panel cover. He keeps his hands away.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -280,8 +295,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The lights flicker. A few students flinch; one grips the back of a chair.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -298,8 +314,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A low mechanical thud rolls through the wall.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -316,8 +333,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Dust slips from a ceiling seam. The room goes quiet.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -334,8 +352,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Haruto Shimizu in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Haruto Shimizu .png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
+
 7. **Pose and action:** Haruto looks up, then gestures toward the center aisle.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -352,8 +371,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Students move unevenly. A backpack is left in the aisle.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -370,8 +390,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Maren Whitlock in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Maren Whitlock in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+
 7. **Pose and action:** Maren points at it.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -388,8 +409,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The owner retrieves the bag. The aisle clears.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -406,8 +428,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A student looks toward Nao's empty place.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -424,8 +447,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Nobody answers. The empty chair remains in view.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -442,8 +466,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Shirome Akio in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** Shirome Akio: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Shirome akio.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Shirome Akio in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** Shirome Akio: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Shirome akio.png`.
+
 7. **Pose and action:** Shirome checks the public emergency board on her tablet.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -460,8 +485,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Lecture Hall E-3 / east-wing corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Close on the board: Nao's status has not changed.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Lecture Hall E-3 / east-wing corridor; only objects named in the beat, fixed positions preserved.
@@ -478,8 +504,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Outside the sealed zone, Elowen Calder addresses two campus marshals.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -496,8 +523,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A marshal checks the local panel.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -514,8 +542,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen studies the maintenance schematic.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -532,8 +561,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Yuto Takamine in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Yuto Takamine: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Yuto Takamine in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Yuto Takamine: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`.
+
 7. **Pose and action:** In the command room, Yuto Takamine listens to the report.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -550,8 +580,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The E-3 speaker clicks again.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -568,8 +599,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A student edges toward the entrance.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -586,8 +618,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Haruto Shimizu in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Haruto Shimizu .png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
+
 7. **Pose and action:** Haruto holds out an open hand, stopping the student without touching them.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -604,8 +637,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Maren Whitlock / Daichi Moriyama in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`. Daichi Moriyama: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Daichi Moriyama.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Maren Whitlock / Daichi Moriyama in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`. Daichi Moriyama: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Daichi Moriyama.png`.
+
 7. **Pose and action:** The class forms two uneven rows. Maren reads the names; Daichi checks the room list.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -622,8 +656,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Daichi Moriyama in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Daichi Moriyama: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Daichi Moriyama.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Daichi Moriyama in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Daichi Moriyama: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Daichi Moriyama.png`.
+
 7. **Pose and action:** Daichi looks up from the list.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -640,8 +675,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Shirome Akio in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Shirome Akio: exact approved appearance and clothing as depicted in the referenced character sheet; reference `New character/Shirome akio.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Shirome Akio in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Shirome Akio: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Shirome akio.png`.
+
 7. **Pose and action:** Shirome lowers her tablet.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -658,8 +694,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A harder vibration rattles the ceiling fixtures.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -676,8 +713,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A ceiling tile shifts but stays supported. Students step away from that row.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -694,8 +732,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Maren Whitlock in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Maren Whitlock in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
+
 7. **Pose and action:** Maren points to the open center area.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -712,8 +751,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Outside, a marshal stretches a temporary barrier across the corridor.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -730,8 +770,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen receives the headcount.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -748,8 +789,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Yuto Takamine in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Yuto Takamine: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Yuto Takamine in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Yuto Takamine: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`.
+
 7. **Pose and action:** Yuto studies the east-wing schematic. One route remains marked UNVERIFIED.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -766,8 +808,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A technician speaks beside the isolated local release panel.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -784,8 +827,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Inside E-3, students wait in the cleared center area. A few keep looking at Nao's empty chair.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
@@ -802,8 +846,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing response corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The red status strip remains unchanged: SEALED.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing response corridor; only objects named in the beat, fixed positions preserved.
