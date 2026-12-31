@@ -29,7 +29,7 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 - Reina participates physically because she is already an active candidate in a supervised controlled exercise. Do not infer a new rank, special title, named technique, family history or faction.
 - The moving target is a harmless wheeled training sled with a soft capture marker, controlled by an instructor from a protected station. It is not an autonomous creature, weapon or dangerous machine.
 - Soren remains Akira's assigned escort within existing scope. His restricted-registry access suspension remains active.
-- Chapter 038's expired orientation slot still requires rescheduling.
+- No replacement orientation session is scheduled after Chapter 038. Any future session requires a separate request and approval.
 - Amaya remains missing and off-page. This chapter introduces no new evidence, location, condition, captor, ally or message recipient. Her first independent, verifiable, non-location-specific consequence remains due by Chapter 043.
 - The three request processes remain distinct and unchanged: Chapter 028 Amaya search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow verified-information request pending review.
 - Moonveil Pendant remains wrapped, passive, concealed inside Akira's closed bag and in his custody.
@@ -38,7 +38,7 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 
 ## Visual and production direction
 
-- Korean manhwa composition and cinematic painterly full-color rendering; strong clean lineart under color.
+- Japanese manga composition and cinematic painterly full-color rendering; strong clean lineart under color.
 - Hall geography: training floor occupies the center; the moving target follows a taped oval route; the capture marker is mounted on the target; two safe candidate lanes are marked; observation gallery is behind a waist-high transparent barrier on the near side. Akira remains at the same fixed gallery station for all exercise panels.
 - Reina begins at the near-left candidate lane with a cleared partner at the far-right lane. Keep their screen direction consistent.
 - A small fixed monitor at Akira's station displays only a simplified route diagram and marker status. It is not a restricted system and contains no personal or classified data.
@@ -57,7 +57,7 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 **Visual:** The candidate training hall is reset for a controlled team exercise. A taped oval route crosses the central floor; a small wheeled target sled carries a bright soft capture marker.  
 **Dialogue:** Instructor: “Today's objective is retrieval, not speed.”  
 **SFX:** *WHIRR* from the target motor during a safety test.  
-**Image prompt:** Premium cinematic Korean manhwa training hall, taped oval course, small harmless wheeled training sled with soft colored capture marker, supervised candidates and instructor, full color, precise lineart, no watermark.
+**Image prompt:** Premium cinematic Japanese manga training hall, taped oval course, small harmless wheeled training sled with soft colored capture marker, supervised candidates and instructor, full color, precise lineart, no watermark.
 
 ### Panel 02
 **Camera:** Medium tracking shot from gallery entrance.  
