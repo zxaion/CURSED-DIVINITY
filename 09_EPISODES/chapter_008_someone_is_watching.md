@@ -1977,7 +1977,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 ### PANEL 48 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 008-48. Akira looks away and recognizes that Amaya is afraid rather than simply trying to control him.
+1. **Panel ID and story beat:** 008-48. Akira's mouth opens, then shuts. He looks away and lets the question drop; the disagreement remains unresolved.
 2. **Scroll function and format:** Compact close-up on Akira, approximately 4:5. **Background BG-1:** Close-up reaction; soft living-room tone only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 3. **Location and time:** Same living room, continuous conversation, evening.
@@ -1985,14 +1985,14 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira's face and upper shoulders fill the frame as he looks away from Amaya off-frame. Keep the background soft; do not show Amaya as a separate visible figure. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose and action:** Akira turns his gaze away and lets his shoulders ease slightly; hands and bag remain outside the crop.
-8. **Expression and performance:** His expression softens in recognition without becoming a smile; thoughtful eyes, less rigid brow, unresolved concern.
+7. **Pose and action:** Akira's mouth opens as if to answer, then closes. He lowers his gaze and lets the question drop; hands and bag remain outside the crop.
+8. **Expression and performance:** His eyes shift away; the jaw loosens, but his lips stay pressed together. He does not smile or concede.
 9. **Environment and props:** Soft living-room background; school bag remains on floor beside him but is outside crop; notebook remains stored in hallway desk drawer. **Background rendering:** BG-1. Close-up reaction; soft living-room tone only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 10. **Lighting and palette:** Same warm evening key light and natural catchlights.
 11. **Motion and effects:** Small eye/head turn only; no montage or sudden emotional closure.
 12. **Dialogue / narration / SFX:** NONE | SFX: Clock tick. Lettering remains post-production; do not render text inside the artwork.
-13. **Image-generation prompt:** Japanese manga close-up of Akira looking away during a serious conversation, recognizing the fear behind Amaya's warning; thoughtful softened expression without a smile, approved face and canonical outfit, warm evening apartment light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
+13. **Image-generation prompt:** Japanese manga close-up of Akira during a serious conversation; his mouth has just closed after almost answering, gaze lowered, jaw slightly loosened but lips pressed together, conflict left unresolved, approved face and canonical outfit, warm evening apartment light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
 14. **Negative prompt / prohibitions:** No smile, tears, full reconciliation, Amaya visibly in frame, pendant, notebook, memory flashback, supernatural effect or lettering. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** The conversation remains unresolved. P49 cuts to an exterior nighttime building view with no direct continuity confirmation about the dark window.
