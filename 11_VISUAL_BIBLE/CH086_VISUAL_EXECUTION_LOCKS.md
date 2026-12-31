@@ -11,8 +11,9 @@
 2. **Scroll function and format:** Tall establishing, 4:5. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-3**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-3**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A monitor beside Akira's bed gives a short, uneven tone.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -29,8 +30,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira lies awake in a plain patient gown, left forearm secured. His right hand rests open on the sheet.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -47,8 +49,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A nurse adjusts the monitor lead.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -65,8 +68,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira gives a small nod.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -83,8 +87,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The nurse checks his right fingers as he tries to move them.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -101,8 +106,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira looks toward the bandage on his left arm.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -119,8 +125,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen stands in the doorway.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -137,8 +144,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira closes his eyes for a moment.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -155,8 +163,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen pulls a chair closer but doesn't sit.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -173,8 +182,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** AKIRA: I saw someone trapped.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -191,8 +201,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** ELOWEN: You saw a door. You didn't know what was holding the ceiling up.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -209,8 +220,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira looks away.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -227,8 +239,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** AKIRA: I know.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -245,8 +258,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen's expression tightens.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -263,8 +277,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira's fingers twitch against the sheet.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -281,8 +296,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The monitor temperature trace rises by a small amount, then settles.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -299,8 +315,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The nurse checks the sensor.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -317,8 +334,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** As the nurse lifts the lead, a faint gold glimmer passes beneath Akira's collarbone.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -335,8 +353,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The nurse pauses.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -353,8 +372,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen turns back.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -371,8 +391,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The glimmer is gone. Akira looks at the ceiling.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -389,8 +410,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A second trace appears on the monitor: a brief heat spike without a matching movement.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -407,8 +429,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The nurse checks the sensor against the other monitor.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -425,8 +448,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen steps closer, careful not to touch Akira.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -443,8 +467,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The nurse checks him.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -461,8 +486,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira's breath catches. A dim amber line flickers once beneath the skin at his sternum.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -479,8 +505,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The light fades before anyone can approach it.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -497,8 +524,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira tries to lift his right hand. The tremor worsens; he lowers it.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -515,8 +543,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** AKIRA: It feels hot.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -533,8 +562,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The nurse checks the room temperature and the monitor leads.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -551,8 +581,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** NURSE: The room hasn't changed. Keep still.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -569,8 +600,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen calls the attending physician and reports only what she saw.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -587,8 +619,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A physician arrives and checks the monitor history.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -605,8 +638,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira stares at his own chest.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -623,8 +657,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The physician looks at him.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -641,8 +676,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The lights remain steady. No further glow appears.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -659,8 +695,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen moves the chair back.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -677,8 +714,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira gives no answer.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -695,8 +733,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The physician orders continued observation and leaves the room.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -713,8 +752,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The nurse dims the bedside lamp.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -731,8 +771,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira's eyelids grow heavy. His right hand remains open on the sheet.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -749,8 +790,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Unidentified interior — Amaya parallel thread; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Amaya Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Amaya Kurogane: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes and dark-violet star earrings; show only cropped visible layers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Amaya Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Amaya Kurogane: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+
 7. **Pose and action:** In an unidentified room, Amaya studies the original drawing she kept after sending the partial copy in Chapter 074.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Unidentified interior — Amaya parallel thread; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -767,8 +809,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Unidentified interior — Amaya parallel thread; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** An unseen voice speaks from beyond the frame.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Unidentified interior — Amaya parallel thread; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -785,8 +828,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Unidentified interior — Amaya parallel thread; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Amaya Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Amaya Kurogane: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes and dark-violet star earrings; show only cropped visible layers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Amaya Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Amaya Kurogane: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+
 7. **Pose and action:** Amaya folds the drawing once.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Unidentified interior — Amaya parallel thread; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -803,8 +847,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Unidentified interior — Amaya parallel thread; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Amaya Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Amaya Kurogane: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes, dark-violet star earrings; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
+
 7. **Pose and action:** She slips the original into the lining of her approved cardigan.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Unidentified interior — Amaya parallel thread; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
