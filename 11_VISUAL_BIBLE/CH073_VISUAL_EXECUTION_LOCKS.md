@@ -1,7 +1,7 @@
 # CHAPTER 073 — THE UNSTABLE TRACE — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_073_the_unstable_trace.md` — SHA `83e9fb38be8cb3c7c5bbdfac98be23d9718263f4`  
+**Source master:** `09_EPISODES/chapter_073_the_unstable_trace.md` — SHA `d30c3e16dc8e2e7d6d9ad9d7cfa448f15d864ad8`  
 **Coverage:** 48 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
