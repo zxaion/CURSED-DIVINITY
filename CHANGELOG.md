@@ -1965,3 +1965,11 @@
 - Rebuilt `PANEL_ASSET_DEPENDENCIES_001-010.md` with updated source SHAs and corrected panel ranges. Updated the broader dependency map with a supersession notice.
 - Chapter 002 P01–P02 remain unchanged. No story/dialogue canon was altered.
 - Added `11_VISUAL_BIBLE/CH002-010_CHARACTER_VISIBILITY_MATRIX.md` with all 457 panel-level visible-cast assignments and exact sheet attachments.
+
+## 2027-01-01 — Chapters 065–073 written canon and visual execution closeout
+- Promoted Chapters 066–073 to assistant-authored CANON under delegated story-development authority; Chapter 065 was already marked CANON.
+- Added five non-identifying Amaya agency panels (P51–P55) to Chapter 065 after preserving the original 50 academy panels and their ranking outcome. She shares only two visible guide marks and their offset while retaining the original sketch; the room and unseen voice remain unidentified, and all evidence threads remain separate.
+- Created nine 16-field visual-lock documents for Chapters 065–073: 453/453 panels, 7,248 fields. Source SHA, panel numbering, Field 6 and Field 13, character-sheet paths and selective BG-0–BG-3 choices were verified.
+- Corrected visible-character assignments where a character's first panel appearance was described before their spoken introduction, and removed assignments based solely on references to names in score sheets, notes or records.
+- Added voice cards for academy characters appearing across this batch.
+- Updated Phase 20 panel count and closeout references for Chapter 065. Artwork, lettering, final visual QC, archival and publisher/release approval remain separate pending gates.
