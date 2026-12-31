@@ -12,7 +12,7 @@ Turn Akira's incomplete pattern recognition into a concrete team consequence wit
 - **Primary location:** the unnamed abandoned service district, specifically the underground maintenance stairwell and connected upper service corridor.
 - **Screen geography:** stairwell/active zone remains screen-left or deep background; the team’s retreat corridor remains screen-right/foreground. Preserve this axis unless a deliberate overhead shot clarifies the layout.
 - **Team roles:** the unnamed authorized team leader commands; Reina holds the front line; Lucien provides limited Arcana barrier support; Seraphine observes curse signatures and research boundaries; Soren directly escorts Akira; Akira records evidence from behind the marked observer line.
-- **Visual language:** cinematic Korean manhwa panel staging with Japanese-anime character identity, strong clean lineart and full-color painterly finish. Keep action readable, anatomy coherent, hands correct, no gore, no text baked into artwork.
+- **Visual language:** Japanese manga character drawing and acting with vertical Webtoon scroll paneling, variable-weight ink linework and full-color painterly anime-film backgrounds. Keep action readable, anatomy coherent, hands correct, no gore, no text baked into artwork.
 
 ## Canon and production locks
 - Akira remains a provisional supervised observer/evidence recorder, not a field candidate, combatant, Eclipse Order member, or tactical authority. He stays behind the marked line under Soren's direct escort. He may speak an observation; only the team leader may change formation.
