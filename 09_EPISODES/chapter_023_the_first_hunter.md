@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
 **Chapter:** 023  
-**Status:** DRAFT — English master  
+**Status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 50 vertical panels  
 **Primary location:** Disused transit spur and sealed service corridor  
 **Characters:** Akira Kurogane; the unidentified hunter (revealed as Soren Vale); distant hostile presence  
