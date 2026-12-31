@@ -14,6 +14,7 @@
 - **Amaya parallel scene:** Anonymous administrative surface only. No room geometry, architecture, route, captor, other person's face or identifying landmark may appear.
 
 ## Character reference map
+- **Amaya:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` — Long flowing silver-lavender hair, violet eyes, dark-violet star earrings; preserve her approved face and proportions. Only hair, eyes, earrings and hand are visible in this anonymous scene; do not invent clothing beyond the crop.
 - **Akira:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` — Deep-black layered hair and deep-black eyes; lean-athletic; black zip-front hooded jacket, narrow upper-back stripe only, white crew-neck T-shirt, black cargo joggers with blue hanging straps, black-white-blue high-tops.
 - **Soren:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png` — Short ash-brown hair, muted grey-green eyes, dark practical long coat, small eclipse-ring insignia crossed by one narrow silver line near inner lapel.
 - **Reina:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png` — Use exact approved face, hair, eyes, proportions and forest-green/copper/bronze training attire.
@@ -1669,7 +1670,7 @@
 
 5. **Composition and blocking:** In an anonymous administrative space, the review sleeve from Chapter 043 rests on a bare surface. Amaya's hand stops beside it; the sleeve remains closed. **Background level:** BG-1. **Reason:** The face, hand or prop carries the beat; one cropped cue is sufficient. **Environment continuity anchor:** Use the previously established scene master; show only the necessary crop or none. **Simplification:** retain only the details needed for spatial clarity; soften or omit all other architecture. **Character/background separation:** dominant character linework, restrained background contrast, clean lettering-safe negative space.
 
-6. **Character identity and appearance:** No named recurring character is explicitly visible; unnamed people remain text-lock only. Preserve canonical face, hair, eye color, proportions, outfit layers, accessories and footwear. Amaya's violet eyes and silver-lavender hair remain distinct; no outfit is inferred beyond what is visible.
+6. **Character identity and appearance:** Amaya Kurogane, exact approved identity reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; long flowing silver-lavender hair, violet eyes, dark-violet star earrings, approved face and proportions. Show only the cropped features described in the source; clothing is not visible or not established. No second person's face is shown.
 
 7. **Pose and action:** In an anonymous administrative space, the review sleeve from Chapter 043 rests on a bare surface. Amaya's hand stops beside it; the sleeve remains closed. Capture one instant. Specify hand, finger, limb and contact placement only where the source establishes them; otherwise keep neutral. No multi-action composite.
 
@@ -1703,7 +1704,7 @@
 
 5. **Composition and blocking:** Amaya tilts the closed sleeve. Two punched alignment holes do not line up with the faint guide marks beneath them. She studies the offset without opening the sleeve. **Background level:** BG-1. **Reason:** The face, hand or prop carries the beat; one cropped cue is sufficient. **Environment continuity anchor:** Use the previously established scene master; show only the necessary crop or none. **Simplification:** retain only the details needed for spatial clarity; soften or omit all other architecture. **Character/background separation:** dominant character linework, restrained background contrast, clean lettering-safe negative space.
 
-6. **Character identity and appearance:** No named recurring character is explicitly visible; unnamed people remain text-lock only. Preserve canonical face, hair, eye color, proportions, outfit layers, accessories and footwear. Amaya's violet eyes and silver-lavender hair remain distinct; no outfit is inferred beyond what is visible.
+6. **Character identity and appearance:** Amaya Kurogane, exact approved identity reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; long flowing silver-lavender hair, violet eyes, dark-violet star earrings, approved face and proportions. Show only the cropped features described in the source; clothing is not visible or not established. No second person's face is shown.
 
 7. **Pose and action:** Amaya tilts the closed sleeve. Two punched alignment holes do not line up with the faint guide marks beneath them. She studies the offset without opening the sleeve. Capture one instant. Specify hand, finger, limb and contact placement only where the source establishes them; otherwise keep neutral. No multi-action composite.
 
@@ -1737,7 +1738,7 @@
 
 5. **Composition and blocking:** An unnamed voice speaks from outside the crop. Amaya keeps her eyes on the sleeve and takes a separate blank scrap. **Background level:** BG-1. **Reason:** The face, hand or prop carries the beat; one cropped cue is sufficient. **Environment continuity anchor:** Use the previously established scene master; show only the necessary crop or none. **Simplification:** retain only the details needed for spatial clarity; soften or omit all other architecture. **Character/background separation:** dominant character linework, restrained background contrast, clean lettering-safe negative space.
 
-6. **Character identity and appearance:** No named recurring character is explicitly visible; unnamed people remain text-lock only. Preserve canonical face, hair, eye color, proportions, outfit layers, accessories and footwear. Amaya's violet eyes and silver-lavender hair remain distinct; no outfit is inferred beyond what is visible.
+6. **Character identity and appearance:** Amaya Kurogane, exact approved identity reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; long flowing silver-lavender hair, violet eyes, dark-violet star earrings, approved face and proportions. Show only the cropped features described in the source; clothing is not visible or not established. No second person's face is shown.
 
 7. **Pose and action:** An unnamed voice speaks from outside the crop. Amaya keeps her eyes on the sleeve and takes a separate blank scrap. Capture one instant. Specify hand, finger, limb and contact placement only where the source establishes them; otherwise keep neutral. No multi-action composite.
 
@@ -1771,7 +1772,7 @@
 
 5. **Composition and blocking:** She leaves the sleeve unsigned, then sketches the offset between the two holes on the scrap and folds it into her palm. The review sleeve stays closed. **Background level:** BG-1. **Reason:** The face, hand or prop carries the beat; one cropped cue is sufficient. **Environment continuity anchor:** Use the previously established scene master; show only the necessary crop or none. **Simplification:** retain only the details needed for spatial clarity; soften or omit all other architecture. **Character/background separation:** dominant character linework, restrained background contrast, clean lettering-safe negative space.
 
-6. **Character identity and appearance:** No named recurring character is explicitly visible; unnamed people remain text-lock only. Preserve canonical face, hair, eye color, proportions, outfit layers, accessories and footwear. Amaya's violet eyes and silver-lavender hair remain distinct; no outfit is inferred beyond what is visible.
+6. **Character identity and appearance:** Amaya Kurogane, exact approved identity reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; long flowing silver-lavender hair, violet eyes, dark-violet star earrings, approved face and proportions. Show only the cropped features described in the source; clothing is not visible or not established. No second person's face is shown.
 
 7. **Pose and action:** She leaves the sleeve unsigned, then sketches the offset between the two holes on the scrap and folds it into her palm. The review sleeve stays closed. Capture one instant. Specify hand, finger, limb and contact placement only where the source establishes them; otherwise keep neutral. No multi-action composite.
 
