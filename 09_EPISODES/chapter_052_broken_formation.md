@@ -1,7 +1,7 @@
 # CHAPTER 052 — BROKEN FORMATION
 
 **Saga:** I — The Broken Moon  
-**Script status:** English-master production script — development draft  
+**Script status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panel count:** 54  
 **Continuity source:** Chapters 049–051; Saga I detailed outline, Chapters 031–060; Akira injury ledger; Saga I evidence separation register; character-state ledger.
 
