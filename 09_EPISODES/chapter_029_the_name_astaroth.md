@@ -2,7 +2,7 @@
 
 **Project:** SEVEN SAGA  
 **Saga:** I — The Awakening / The Broken Moon  
-**Status:** DRAFT — English master, newly authored from the Saga I roadmap, Chapter 028 handoff and integrated Astaroth canon under delegated creative authority  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates.
 **Target:** 50 vertical WEBTOON panels  
 **Chronology:** Direct continuation from Chapter 028; exact date and elapsed time remain OPEN.  
 **Primary location:** Eclipse Order administrative registry and secure review booth  
