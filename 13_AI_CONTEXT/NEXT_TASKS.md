@@ -1670,3 +1670,18 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Add explicit background level/enforcement to Chapter 007 and Chapter 008 locks; normalize Chapter 006 Field 2/5/13 and correct P41 to BG-1.
 - [x] Preserve existing panel-specific BG instructions in Chapters 002–005 and 009–010; no story, dialogue, action, pose or canon edits.
 - [ ] During artwork generation, verify each rendered panel follows its assigned ceiling; do not fill BG-0/BG-1 panels with full environments and do not over-render BG-3 panels.
+
+
+## Chapters 038–046 closeout — 2026-12-31
+- [x] Audit Chapters 038–046 against the active canon rules, continuation guide, state ledger, adjacent chapters 037/047, character references and panel standard.
+- [x] Mark English-master script status as assistant-authored CANON under delegated creative authority; production/artwork approval remains separate.
+- [x] Revise selected dialogue and remove moralizing thought captions while preserving the core story beats.
+- [x] Correct Chapter 040 narrative panel-count metadata to 49 (actual sequence 01–49).
+- [x] Preserve Chapter 038 orientation consequence: session window expired; no replacement appointment is scheduled.
+- [x] Preserve Amaya's Chapter 041 review deferral separately from the Chapter 043 transfer HOLD.
+- [x] Create voice cards for Akira, Amaya, Soren, Kael, Reina, Lucien, Miko, Seraphine and recurring unnamed roles.
+- [x] Create 16-field visual locks for 450/450 panels across Chapters 038–046; field 1 and field 16 counts match each script, source SHAs synchronized.
+- [x] Add panel-specific BG-0–BG-3 selections, reasons and scene continuity anchors; map known approved character sheets and mark unavailable refs TEXT-LOCK ONLY.
+- [x] Update Production Approvals, Character State Ledger, Continuity Log and Current State with the batch checkpoint.
+- [ ] Publisher review of script/visual locks, artwork generation, lineart/color approval, English lettering, final visual QC and asset archival remain separate pending gates.
+- **Next narrative batch:** Chapters 047–055. Start with a full Chapter 047 audit; its adjacent read/limited handoff edit in the previous batch is not a chapter-level audit approval.
