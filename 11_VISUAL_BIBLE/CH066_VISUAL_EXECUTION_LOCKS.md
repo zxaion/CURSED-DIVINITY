@@ -1,7 +1,7 @@
 # CHAPTER 066 — THE SIX DISCIPLINES — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_066_the_six_disciplines.md` — SHA `2a557bdbe0e4a2eeb7e255e72a092f57a0d11acb`  
+**Source master:** `09_EPISODES/chapter_066_the_six_disciplines.md` — SHA `07d2454822d5807b11f8c1238a4fa238c4c11e30`  
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
