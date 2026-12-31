@@ -2189,6 +2189,6 @@ Last updated: 2026-12-30
 - All nine chapters contain 45 narrative panels each (405 total) and have matching 16-field visual execution locks.
 - Akira remains medically restricted after the Chapter 085 serious left-forearm injury and blunt impact trauma. Existing right-hand fine-motor impairment and NULL TRACE strain remain active.
 - First SOLARIUS awakening occurs in Chapter 088 as incomplete Classic Radiance. Chapter 091's Radiant Edge is one supervised non-contact observation, not a repeatable combat technique.
-- Amaya's Chapter 086 independent action preserves her original drawing; unseen voice remains unidentified.
+- Amaya's Chapter 086 independent action preserves her original drawing; Amaya's Chapter 086 line is self-directed; no additional speaker or identity clue appears.
 - Nao Fujita remains unaccounted for; no abduction or injury is confirmed.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
