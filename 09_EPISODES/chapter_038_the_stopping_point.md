@@ -2,7 +2,7 @@
 
 **Series:** SEVEN SAGA  
 **Saga / Block:** Saga I — The Hidden World  
-**Script status:** English-master production draft  
+**Script status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panel count:** 48  
 **Continuity position:** Immediately follows Chapter 037 — The Common Table  
 **Primary function:** Test Akira's judgment under competing demands and his ability to recognize when he must stop, withdraw from a task, and ask an authorized person for help.  
@@ -291,7 +291,7 @@ His recovery is measured by what he does after correction: he stops, states what
 ### PANEL 31
 - **Camera:** Close-up on Soren.
 - **Visual:** Soren keeps his voice level.
-- **Dialogue / narration:** Soren: “You delayed because you didn't want to interrupt. That's still a decision.”
+- **Dialogue / narration:** Soren: “You waited until the window was gone.”
 - **SFX:** —
 - **Image prompt:** Restrained close-up of Soren delivering a practical observation.
 - **Visual execution:** No dramatic authority pose.
@@ -307,7 +307,7 @@ His recovery is measured by what he does after correction: he stops, states what
 ### PANEL 33
 - **Camera:** Medium two-shot.
 - **Visual:** Soren stands beside him, leaving space rather than crowding him.
-- **Dialogue / narration:** Soren: “Useful doesn't mean authorized.”
+- **Dialogue / narration:** Soren: “You wanted to help. You started making their calls.”
 - **SFX:** —
 - **Image prompt:** Akira and Soren in a quiet exchange beside the public concourse.
 - **Visual execution:** Keep the exchange concise and grounded.
@@ -323,7 +323,7 @@ His recovery is measured by what he does after correction: he stops, states what
 ### PANEL 35
 - **Camera:** Medium shot on supervisor.
 - **Visual:** The supervisor approaches with the clipboard and explains the outcome.
-- **Dialogue / narration:** Supervisor: “Your observation window is over. The orientation window has ended. Any future session would need a new request and approval.”
+- **Dialogue / narration:** Supervisor: “This session is over. We won't open another slot from today's run. A new visit needs a new request.”
 - **SFX:** Clipboard close.
 - **Image prompt:** Supervisor calmly informing Akira that the short orientation window has ended.
 - **Visual execution:** Practical consequence, not punitive humiliation.
@@ -363,7 +363,7 @@ His recovery is measured by what he does after correction: he stops, states what
 ### PANEL 40
 - **Camera:** Medium close-up on supervisor.
 - **Visual:** The supervisor answers.
-- **Dialogue / narration:** Supervisor: “Yes. Then wait for someone authorized to decide what it means.”
+- **Dialogue / narration:** Supervisor: “Yes. Staff decide what it means.”
 - **SFX:** —
 - **Image prompt:** Supervisor explaining the boundary between observation and authority.
 - **Visual execution:** No additional rule beyond this local procedure.
@@ -395,7 +395,7 @@ His recovery is measured by what he does after correction: he stops, states what
 ### PANEL 44
 - **Camera:** Medium two-shot.
 - **Visual:** Soren answers without softening the consequence.
-- **Dialogue / narration:** Soren: “You lost this slot. Not the chance to learn.”
+- **Dialogue / narration:** Soren: “You lost today's slot. That's on you.”
 - **SFX:** —
 - **Image prompt:** Soren speaking calmly while walking beside Akira, grounded institutional atmosphere.
 - **Visual execution:** Avoid framing Soren as guaranteeing future access.
@@ -403,7 +403,7 @@ His recovery is measured by what he does after correction: he stops, states what
 ### PANEL 45
 - **Camera:** Close-up on Akira.
 - **Visual:** Akira looks ahead rather than at Soren.
-- **Dialogue / narration:** Akira: “Next time, I stop before I start deciding for someone else.”
+- **Dialogue / narration:** Akira: “Next time, I'll report what I saw.”
 - **SFX:** —
 - **Image prompt:** Akira making a quiet commitment, thoughtful rather than triumphant.
 - **Visual execution:** The line is a personal intention, not proof he will never err again.
@@ -426,10 +426,10 @@ His recovery is measured by what he does after correction: he stops, states what
 
 ### PANEL 48
 - **Camera:** Vertical closing close-up on Akira's face, then notebook edge in foreground.
-- **Visual:** His expression remains serious, but no longer defensive. He understands that stopping is an action, not a failure.
-- **Dialogue / narration:** Akira (thought): “Knowing when not to act is part of learning how to act.”
+- **Visual:** Akira's eyes move from the counter to his notebook. He closes it without adding another conclusion.
+- **Dialogue / narration:** —
 - **SFX:** —
-- **Image prompt:** Restrained close-up of Akira with a thoughtful, composed expression, notebook edge in foreground, premium anime manhwa rendering.
+- **Image prompt:** Close-up of Akira closing his notebook, eyes still on the distant counter, background reduced to a soft concourse cue; Japanese manga visual language, full-color manga illustration, no text.
 - **Visual execution:** End on character judgment, not a power tease, mystery clue, or Amaya insert.
 
 ## 5. Chapter-end state and Chapter 039 handoff
