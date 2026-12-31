@@ -32,7 +32,7 @@ The ending is a conditional agreement to repeat the observation under stricter c
 - Reina is introduced through controlled Aura reinforcement and martial footwork. Aura remains a trained, bounded reinforcement discipline, not a glowing aura explosion. No named technique, rank, school, family history, or unexplained special ability is added.
 - Reina's bluntness is demonstrated through decisions and safety standards, not treated as proof that she is cruel or secretly malicious.
 - Soren's independent restricted-registry access suspension remains active. His escort role is unchanged.
-- Chapter 038's orientation slot still requires rescheduling; this chapter does not silently restore it.
+- No replacement orientation session is scheduled after Chapter 038. Any future session requires a separate request and approval.
 - Amaya remains missing and off-page. No location, condition, captor, ally, message recipient, or new clue is revealed here. Her first independent, verifiable, non-location-specific consequence remains due by Chapter 043.
 - The three existing request processes remain separate and unchanged: Chapter 028 Amaya search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow verified-information request pending review.
 - Moonveil Pendant remains wrapped, passive, concealed inside Akira's closed bag and in his custody.
@@ -41,7 +41,7 @@ The ending is a conditional agreement to repeat the observation under stricter c
 
 ## Visual and production direction
 
-- Finished panels: Korean manhwa composition and cinematic painterly rendering, with character identity matching the established anime-style reference sheets.
+- Finished panels: Japanese manga composition and cinematic painterly rendering, with character identity matching the established anime-style reference sheets.
 - Maintain strong, clean lineart under full color; no sketch-only or monochrome-only final panel.
 - Training hall geography: a broad rectangular room; demonstration mat centered; marked safety perimeter; equipment rack along the far wall; observation gallery behind a waist-high transparent barrier on the near side. Akira remains behind that barrier for the full chapter.
 - Screen direction: Reina begins on the left side of the mat and her demonstration partner on the right. Preserve left/right continuity during the three demonstrations. Akira's observation position remains near-right foreground in gallery shots.
@@ -59,7 +59,7 @@ The ending is a conditional agreement to repeat the observation under stricter c
 **Visual:** The candidate training hall is active but orderly. Several small groups work at marked stations under instructors. The observation gallery and transparent boundary occupy the near side.  
 **Dialogue:** None.  
 **SFX:** Distant padded impacts and low room ambience: *THUMP… THUMP…*  
-**Image prompt:** Premium cinematic Korean manhwa panel, wide rectangular indoor training hall, multiple supervised candidate stations, clear floor markings, transparent observation barrier in foreground, controlled institutional atmosphere, painterly full color, strong precise lineart, no text, no watermark.
+**Image prompt:** Premium cinematic Japanese manga panel, wide rectangular indoor training hall, multiple supervised candidate stations, clear floor markings, transparent observation barrier in foreground, controlled institutional atmosphere, painterly full color, strong precise lineart, no text, no watermark.
 
 ### Panel 02
 **Camera:** Medium tracking shot from behind Akira and Soren entering the gallery.  
@@ -290,7 +290,7 @@ The ending is a conditional agreement to repeat the observation under stricter c
 **Visual:** Akira's attention moves from the floor marker to Reina's posture. Reina acknowledges that the shoulder cue in her first pass was a mistake and that she corrected it; Akira stays behind the gallery barrier.
 **Dialogue:** Akira: “So the shoulder cue was a correction, not the opening.” Reina: “Yes. I got that part wrong on the first pass.”
 **SFX:** None.
-**Image prompt:** Akira thoughtful behind the gallery barrier and Reina on the mat side acknowledging a technical correction, clear spatial separation, accurate approved outfit and established Reina design, premium anime manhwa.
+**Image prompt:** Akira thoughtful behind the gallery barrier and Reina on the mat side acknowledging a technical correction, clear spatial separation, accurate approved outfit and established Reina design, premium Japanese manga.
 
 ### Panel 35
 **Camera:** Two-shot of instructor and Reina.  
