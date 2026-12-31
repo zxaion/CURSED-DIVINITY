@@ -10,8 +10,9 @@
 2. **Scroll function and format:** Tall establishing, 4:5. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Wide establishing eye-level shot; define doors, barriers and stable landmarks.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-3**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-3**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The service partition shudders. A ceiling brace slips out of its housing.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -28,8 +29,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Inside E-3, a row of ceiling tiles drops unevenly. Students recoil.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -46,8 +48,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The speaker cuts out mid-announcement.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -64,8 +67,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** Outside the sealed zone, a marshal raises one hand.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -82,8 +86,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira hears the impact from the public waiting area. His eyes snap toward the corridor.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -100,8 +105,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A student stumbles out from a side classroom, separated from the group.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -118,8 +124,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The marshal catches the student's shoulder before they run toward the shutter.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -136,8 +143,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira sees a narrow service door standing ajar beyond the barrier. A second student is visible through its glass, unable to reach the main group.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -154,8 +162,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira steps forward.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -172,8 +181,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira looks at the student behind the glass. The student pounds once on the pane.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -190,8 +200,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** AKIRA: They're on the wrong side of the partition.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -208,8 +219,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** MARSHAL: The service corridor isn't cleared. Wait for the team.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -226,8 +238,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira glances at the ceiling seam. A support bracket bends.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -244,8 +257,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The student behind the glass points at the door handle. It won't turn.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -262,8 +276,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira takes one step across the temporary boundary.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -280,8 +295,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The marshal reaches for him but misses.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -298,8 +314,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira enters the service corridor. He keeps one hand against the wall to steady himself.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -316,8 +333,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** A strip of ceiling panel drops behind him. He flinches but continues toward the trapped student.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -334,8 +352,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The student is crouched beside the jammed door.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -352,8 +371,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira tries the handle. His right fingers shake and slip.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -370,8 +390,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** He switches to his left hand and pulls. The latch gives a fraction.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -388,8 +409,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A deep crack travels above them.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -406,8 +428,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira looks up. The support brace is coming loose.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -424,8 +447,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** He shoves the student through the opening.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -442,8 +466,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The student stumbles out into the safer corridor. A marshal pulls them clear.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -460,8 +485,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira turns to follow.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -478,8 +504,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The brace drops across the narrow passage. Akira raises his left forearm to shield his head.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -496,8 +523,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The impact knocks him against the partition. His left arm is trapped beneath the fallen section.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -514,8 +542,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The corridor fills with dust. Akira's vision blurs.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -532,8 +561,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The marshal calls from beyond the debris.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -550,8 +580,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira tries to answer. Only a breath comes out.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -568,8 +599,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The rescued student is held back by staff.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -586,8 +618,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane / Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane / Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen arrives and sees Akira beyond the collapsed brace.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -604,8 +637,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** A technician checks the load from the safe side.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -622,8 +656,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira's left hand moves once, then goes still.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -640,8 +675,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The rescue team stabilizes the remaining brace with a mechanical support.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -658,8 +694,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Two responders reach Akira only after the passage is secured.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -676,8 +713,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy east-wing service corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** One responder supports his head while the other frees his left arm.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Arcane Academy east-wing service corridor; only objects named in the beat, fixed positions preserved.
@@ -694,8 +732,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Medical transfer corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira is placed on a stretcher. His face is pale; his left arm is secured.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Medical transfer corridor; only objects named in the beat, fixed positions preserved.
@@ -712,8 +751,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Medical transfer corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane / Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen walks beside the stretcher.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Medical transfer corridor; only objects named in the beat, fixed positions preserved.
@@ -730,8 +770,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Medical transfer corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira tries to look back toward the service door.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Medical transfer corridor; only objects named in the beat, fixed positions preserved.
@@ -748,8 +789,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Medical transfer corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The rescued student stands behind the barrier, shaken but upright.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Medical transfer corridor; only objects named in the beat, fixed positions preserved.
@@ -766,8 +808,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Medical transfer corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The marshal looks at Elowen.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Medical transfer corridor; only objects named in the beat, fixed positions preserved.
@@ -784,8 +827,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Medical transfer corridor; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
-5. **Composition and blocking:** Foreground: source-named prop; midground: Akira Kurogane / Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
-6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue hanging straps and black-white-blue high-top sneakers; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane / Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
+6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen doesn't look away from Akira.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Medical transfer corridor; only objects named in the beat, fixed positions preserved.
@@ -802,8 +846,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Medical transfer corridor; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
-5. **Composition and blocking:** Foreground: source-named prop/structure; no named recurring character visible; background: one stable location cue. No added figure or silhouette. Background level: **BG-1**; omit unnecessary architecture.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous roles remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
+
 7. **Pose and action:** The medical doors close behind the stretcher. The corridor remains sealed.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
 9. **Environment and props:** Medical transfer corridor; only objects named in the beat, fixed positions preserved.
