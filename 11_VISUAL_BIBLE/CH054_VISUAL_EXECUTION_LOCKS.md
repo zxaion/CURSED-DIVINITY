@@ -1,7 +1,7 @@
 # CHAPTER 054 — ONE OPENING — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under the creator's delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_054_one_opening.md` — SHA `b8b75f1506016fa00476811ab8647d6289bd3b95`
+**Source master:** `09_EPISODES/chapter_054_one_opening.md` — SHA `d8f5ad0e414471aad40c303105d23e75c1442731`
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting and variable-weight ink lines; full-color manga illustration with polished painterly anime-film backgrounds. Webtoon controls scroll rhythm only.
 **Primary location(s):** See the chapter's exact panel location.
