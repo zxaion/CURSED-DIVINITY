@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panels:** 58 (Panels 01–58, sequential)  
 **Primary location:** Eclipse Order candidate training hall, observation gallery and adjacent common corridor  
 **POV:** Akira Kurogane, with limited Reina Ashford reaction beats  
@@ -438,12 +438,12 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 **Visual:** A review copy rests on a featureless pale surface. Two seal impressions appear identical, but the lower edge of the second is partly hidden by the paper fold. No heading, location, date, name or destination is visible.
 **Dialogue:** —
 **SFX:** Paper placed down.
-**Image prompt:** Restrained anime manhwa insert of a plain unmarked review copy with two similar seal impressions, one partly obscured by a paper fold, featureless neutral surface, no readable text or identifying details.
+**Image prompt:** Restrained Japanese manga insert of a plain unmarked review copy with two similar seal impressions, one partly obscured by a paper fold, featureless neutral surface, no readable text or identifying details.
 
 ### Panel 56
 **Camera:** Tight close-up on Amaya's violet eyes and the paper edge.
 **Visual:** Amaya compares the two impressions without touching the document. Her expression becomes attentive, not alarmed.
-**Dialogue:** Amaya (thought): “Those marks are too similar to accept at a glance.”
+**Dialogue:** —
 **SFX:** Quiet paper movement.
 **Image prompt:** Close-up of Amaya Kurogane with silver-lavender hair and violet eyes studying a cropped paper with two similar seal marks, neutral featureless background, no location clues.
 
@@ -452,12 +452,12 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 **Visual:** An unseen speaker slides a pen toward the signature line. Amaya does not take it; she turns the page slightly toward the light to inspect the fold.
 **Dialogue:** Voice (off): “Sign the copy.” Amaya: “I need the original before I can verify it.”
 **SFX:** Pen rolls a short distance and stops.
-**Image prompt:** Minimalist anime manhwa detail of an unsigned review document and pen beside Amaya's steady hand, paper turned toward a neutral light source, no visible room or other person.
+**Image prompt:** Minimalist Japanese manga detail of an unsigned review document and pen beside Amaya's steady hand, paper turned toward a neutral light source, no visible room or other person.
 
 ### Panel 58
 **Camera:** Insert close-up on the blank signature line.
 **Visual:** The copy is withdrawn. A small neutral notation appears: “ORIGINAL REQUESTED — REVIEW DEFERRED.” Amaya's signature line remains empty.
-**Dialogue:** Amaya (thought): “Not until I can compare them.”
+**Dialogue:** —
 **SFX:** Paper slides away.
 **Image prompt:** Close-up of an unsigned review copy with a small neutral original-requested review-deferred notation, blank signature line, featureless background, no names or destination.
 
@@ -469,7 +469,7 @@ They repeat a simplified exercise. This time Akira reports the observation, wait
 - The simplified repeat succeeds after both change their communication behavior.
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. He does not enter the floor or perform physical activity; no medical clearance or supernatural ability is gained.
 - Soren's escort scope and restricted-registry access suspension remain unchanged.
-- Chapter 038's orientation slot remains to be rescheduled.
+- No replacement orientation session is scheduled after Chapter 038. Any future session requires a new request and approval.
 - Amaya remains missing. The non-identifying review-copy scene shows her refusing to sign without the original; the review is deferred. No location, captor identity, route or document destination is disclosed.
 - The three request processes and Moonveil Pendant custody remain unchanged.
 - Kael's independent thread and the unidentified sealed-case trace remain unresolved.
