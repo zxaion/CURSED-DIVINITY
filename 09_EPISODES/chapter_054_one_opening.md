@@ -1,7 +1,7 @@
 # CHAPTER 054 — ONE OPENING
 
 **Saga:** I — The Broken Moon  
-**Script status:** English-master production script — development draft  
+**Script status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panel count:** 50  
 **Continuity source:** Chapters 051–053; Saga I detailed outline 031–060; character-state, injury and evidence ledgers.
 
