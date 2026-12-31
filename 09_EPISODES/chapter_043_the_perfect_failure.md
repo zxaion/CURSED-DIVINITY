@@ -27,7 +27,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 - Amaya refuses to confirm a duplicated seal reference, asks for reconciliation and causes the transfer instruction to be placed on HOLD. The transfer copy is retained for review; no theft, escape or rescue occurs.
 - The administrative hold is the first explicit transfer-level HOLD consequence of Amaya's independent decision. It does not establish packet contents or destination.
 - The temporary withdrawal of Amaya's supervised access to the folio is the direct cost of her choice. Do not depict physical punishment or graphic harm.
-- Soren's escort scope and restricted-registry access suspension remain unchanged; Chapter 038's orientation slot still needs rescheduling.
+- Soren's escort scope and restricted-registry access suspension remain unchanged; No replacement orientation session is scheduled after Chapter 038. Any future session requires a separate request and approval.
 - Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. This new Amaya-side hold is not a result from any Akira-side request.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody; it does not communicate, locate or trigger Amaya's action.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected to the calibration or Amaya's transfer docket.
@@ -416,7 +416,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 - Amaya makes an independent procedural decision: she refuses to confirm a duplicated seal reference, causing the transfer instruction to be held for reconciliation. The transfer copy remains in a review sleeve; its contents, destination and associated people remain unknown.
 - The temporary withdrawal of Amaya's supervised access to the folio is the cost of the decision. Her location, captors, allies and the recipient of her Chapter 017 message remain unrevealed. No escape or direct communication with Akira occurs.
 - The Amaya-side HOLD is a separate parallel-thread consequence, not a result of the three pending Akira-side requests.
-- Soren's escort scope and access suspension remain unchanged; Chapter 038's orientation slot still needs rescheduling.
+- Soren's escort scope and access suspension remain unchanged; No replacement orientation session is scheduled after Chapter 038. Any future session requires a separate request and approval.
 - The three request processes remain distinct and unchanged; Moonveil Pendant remains wrapped, passive and in Akira's custody.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected.
 
