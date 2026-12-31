@@ -1,7 +1,7 @@
 # CHAPTER 071 — THE COST OF FAILURE — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_071_the_cost_of_failure.md` — SHA `987ff0123d00672add48a9ac585d58e7850523f4`  
+**Source master:** `09_EPISODES/chapter_071_the_cost_of_failure.md` — SHA `e072905ab7c0eb2f0725f9684373882c8bbcec0f`  
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
