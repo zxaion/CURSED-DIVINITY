@@ -100,3 +100,12 @@ Chapters 071–073 now have dedicated 16-field camera/composition/image-prompt l
 - Verified source SHA synchronization, sequential panel IDs, exactly 16 numbered fields per panel, populated identity/prompt fields, and Field 6/Field 13 sheet-path matching.
 - The three chapters' written canon status is assistant-authored under delegated story-development authority; this does not imply artwork, lettering, publisher approval or chapter completion.
 - Chapter 072 remains a single involuntary NULL TRACE event with the independent secondary anchor intact. Chapter 073 preserves the unresolved immediate cost and no-repeat restriction.
+
+## 7. Follow-up audit and visual execution — Chapters 074–080 (2027-01-01)
+
+- Chapter 074 was extended to 54 panels with a four-panel Amaya intercut. Natsuki's debut and Counterstep limitations remain intact. The Amaya beat sends only a partial copy while retaining the original; location, voice, recipient and destination remain unknown.
+- Chapter 076's false Reina Ashford Saga II debut wording was corrected. Chapter 040 is her first on-page appearance; Chapter 076 continues her established role.
+- Chapters 075–079 preserve the non-contact tactical bracket, the Chapter 077 storage failure, Shirome's narrow win and Akira's provisional paper-only planning framework. Dialogue revisions remove several over-explanatory or aphoristic lines.
+- Chapter 080's intruder remains unidentified; the copied key and forged credential remain distinct access failures. No target or Amaya connection is confirmed.
+- Created 16-field visual locks for Chapters 074–080: 354/354 panels (54 + 50 × 6), with source SHA synchronization, sequential IDs, all 16 fields, Field 6/13 exact sheet paths and selective BG levels.
+- This visual update does not imply artwork, lettering, final rendered-panel QC, archival, chapter completion or publisher/release approval.
