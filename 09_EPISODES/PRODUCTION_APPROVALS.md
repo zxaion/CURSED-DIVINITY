@@ -27,3 +27,11 @@
 - **Visual revision scope:** P26 installed-brace-only composition; P39 pre-existing slightly open drawer during Amaya's tidying; P43 schedule placed before Akira sits; P46 dark-cloth-corner insert; P47 sibling reaction/dialogue two-shot without a repeated drawer image; exact unnamed school-role appearance locks; anonymous watcher right bare hand/plain black sleeve; consistent property registry and single-style prompts.
 - **Unchanged:** 54 panels, original story order, exact dialogue/SFX, pendant concealment, anonymous observer and all existing approval boundaries.
 - **Separate gates:** Artwork generation/approval, lineart, color, lettering/layout, final visual QC, asset archival, chapter completion and publication/release are not implied by this written specification update.
+
+## Chapters 065–073 — written canon and visual specification record (2027-01-01)
+
+- **Written script status:** Chapters 065–073 are assistant-authored CANON under the creator's delegated story-development authority. Chapter 065 contains 55 narrative panels after the five-panel Amaya intercut; Chapters 066–072 contain 50 panels each; Chapter 073 contains 48 panels.
+- **Visual specification status:** Nine separate 16-field visual-lock files were created for 453/453 narrative panels. Character-sheet references are specified per visible panel, with crop-specific restrictions and selective BG-0–BG-3 backgrounds.
+- **Scope of Chapter 065 addition:** P51–P55 advance Amaya's independent sketch thread only. The room, unseen voice, source, captor, recipient, route and location remain unidentified. No other evidence thread is linked.
+- **Artwork approval:** NONE ADDED by this record. This entry is not creator approval of artwork or publisher approval of the chapters.
+- **Separate pending gates:** Artwork generation/approval, lineart/color QC, lettering/layout, final visual QC, binary asset archival, chapter completion and publication/release remain separate.
