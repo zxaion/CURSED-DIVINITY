@@ -26,10 +26,10 @@ Themes: family, freedom, destiny, revenge, ethics of creation, sacrifice, identi
 
 ## Format targets
 - Vertical-scrolling WEBTOON.
-- 40–60 panels per episode as a target.
+- Exactly 700 numbered main-series chapters across seven sagas.
+- Every main chapter contains 45–70 narrative panels inclusive; choose the count for pacing rather than forcing a fixed target.
 - English and Indonesian editions share one canon.
-- Seven planned sagas.
-- Current planning range: approximately 245–310 episodes, not a rigid requirement.
+- Side stories, bonus chapters, spin-offs and film companion material are separately identified and excluded from the 700 main chapters.
 
 ## Inspiration boundary
 Use only broad genre-level inspiration from supernatural battle, dark fantasy, martial-arts adventure, monster hunting, academy, dungeon, and expansive worldbuilding. Setting, lore, terminology, characters, plot, and visual identity must remain original. Do not copy distinctive scenes, designs, dialogue, powers, or arcs from existing franchises.
