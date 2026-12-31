@@ -141,15 +141,15 @@ The 200-chapter tranche now maps directly to three of the seven major sagas: Sag
 | 080 | The Intruder | An unidentified Black Seraphim infiltrator breaches the records annex; Akira reports a verifiable schedule discrepancy, while academy security handles the response. |
 | 081 | The False Student | The infiltrator's identity is exposed. |
 | 082 | Emergency Bell | The academy enters emergency lockdown. |
-| 083 | The Sealed Hall | Students are trapped in a restricted area. |
-| 084 | Protect Them | Akira chooses to protect his classmates. |
-| 085 | The Price of Strength | Akira sustains a serious injury. |
-| 086 | The Failing Light | An unfamiliar energy begins emerging from him. |
-| 087 | The First Origin | Akira sees a solar symbol within his consciousness. |
-| 088 | SOLARIUS | First awakening of the basic solar transformation. |
-| 089 | The Golden Awakening | Akira struggles to control Classic Radiance. |
-| 090 | Unfamiliar Power | SOLARIUS nearly overwhelms him. |
-| 091 | The Solar Strike | Akira uses Radiant Edge. |
+| 083 | The Sealed Hall | E-3 remains sealed during a localized structural fault; Nao stays unaccounted for and students maintain order without attempting a bypass. |
+| 084 | Protect Them | Akira prevents a misleading route summary from directing students toward staff-only access, while remaining behind his medical boundary. |
+| 085 | The Price of Strength | Akira crosses an uncleared service boundary to reach a trapped student and sustains a serious left-forearm injury plus blunt impact trauma; the rescue does not validate the unsafe choice. |
+| 086 | The Failing Light | Brief amber/gold light and heat traces appear under observation; Amaya separately preserves her original drawing and refuses to overstate the partial copy. |
+| 087 | The First Origin | Akira sees an unexplained solar symbol in a dreamlike internal perception; no voice, entity or explanation appears. |
+| 088 | SOLARIUS | First unstable Classic Radiance awakening: body-close amber/gold output, rapid heat rise and fatigue; no in-world classification or mastery. |
+| 089 | The Golden Awakening | Classic Radiance appears around Akira's wrist during one supervised observation; he cannot regulate intensity and the team ends the attempt. |
+| 090 | Unfamiliar Power | An involuntary flare nearly overwhelms Akira; attention shift and environmental cooling help it subside, but neither is proven as a universal counter. |
+| 091 | The Solar Strike | In one seated, non-contact medical observation, Akira produces a sub-second, approximately one-metre Radiant Edge that cuts a pre-scored ceramic strip; repeat use is not authorized. |
 | 092 | The Burning Limit | Overheating becomes a serious risk. |
 | 093 | The First Victory | Akira defeats the enemy with help from his team. |
 | 094 | The Aftermath | Akira must recover from the battle. |
