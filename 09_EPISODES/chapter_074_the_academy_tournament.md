@@ -2,8 +2,8 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Academy Tournament  
-**Status:** Drafted under delegated creative authority  
-**Narrative panel count:** 50  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
+**Narrative panel count:** 54  
 **Continuity position:** Follows Chapter 073; introduces Natsuki Kisaragi at her approved debut window.  
 **Primary focus:** A new close-range specialist enters the academy's orbit while the tournament exposes different definitions of skill, discipline, and risk.
 
@@ -22,13 +22,13 @@ Students gather around the posted brackets. Some compare opponents; others study
 Haruto Shimizu scans the crowd and notices that students are discussing the tournament as if it were a public ranking of every skill.
 
 ### Panel 04
-Shirome Akio reads the bracket sheet. “A tournament measures performance under these rules. It does not measure every kind of ability.”
+Shirome Akio reads the bracket sheet. “It measures what happens inside these rules.”
 
 ### Panel 05
 Hiroki Arisawa points out that the audience will remember winners more readily than qualification notes.
 
 ### Panel 06
-Shirome replies that popularity and assessment are separate records.
+Shirome doesn't look up. “Let them cheer. The bracket still has rules.”
 
 ### Panel 07
 Daichi Moriyama checks the equipment return station. He has arranged clear labels for training gear, water, and damaged-item reporting.
@@ -160,9 +160,22 @@ After the bout, Natsuki passes the administrative corridor and asks the clerk wh
 She notices Akira's closed review-room door but does not enter or presume to know his situation. Her name is added to the next-round bracket.
 
 ### Panel 50
-The tournament continues without Akira. Across the academy, Natsuki prepares for another match while Akira waits for a review that has not yet given him permission to act. **END CHAPTER 074.**
+A split composition holds the two separate spaces: Akira sits behind the closed review-room door; Natsuki checks her next-round bracket in the arena corridor. Their names remain on different divisions.
+
+### Panel 51
+In the same visually unidentifiable room from Amaya's earlier scenes, Amaya lays the partial drawing from Chapter 065 beside the folded original sketch. An unmarked document sleeve waits at the far edge of the table. Only her hands and the edge of her cardigan enter the crop.
+
+### Panel 52
+An unseen voice asks, “They requested a complete copy.” Amaya slides the partial drawing toward the sleeve but keeps the original beneath her other hand. “This is what I can send.”
+
+### Panel 53
+The sleeve has a blank signature field. Amaya looks at it for a moment, then seals the partial drawing inside without signing. The original sketch remains folded under her palm.
+
+### Panel 54
+She pushes the sealed sleeve through a narrow return slot and withdraws her hand. The recipient and destination remain outside the frame; Amaya keeps the original. **END CHAPTER 074.**
 
 ## End-state and QA
+- Chapter 074 contains 54 sequential narrative panels after the four-panel Amaya intercut; the original tournament sequence P01–P50 remains intact except for the revised split-composition ending at P50.
 - Natsuki Kisaragi debuts at her approved Chapter 074 placement as a 24-year-old independent close-range specialist.
 - Her visual design follows the approved sheet: short layered silver-blue hair, turquoise eyes, white-and-charcoal practical combat coat, reinforced shoulder/forearm panels, gloves, flexible trousers and durable boots.
 - Counterstep is a learned timing-and-footwork method, not a supernatural ability, speed enhancement, guaranteed dodge, or automatic win. It is shown failing against a feint and boundary misread before contributing to a later positional score.
@@ -172,9 +185,10 @@ The tournament continues without Akira. Across the academy, Natsuki prepares for
 - Akira's NULL TRACE strain and fine-motor impairment remain unresolved; no exact recovery interval or second activation is introduced. The Ch011/024 shoulder injury and Ch053 sensory-overload record remain separate.
 - The tournament's results are limited to its own rules and divisions; no universal power ranking is inferred.
 - Existing cast roles remain distinct: Shirome handles structured analysis, Haruto reads social dynamics, Hiroki tracks status, Daichi manages equipment accountability, Maren supports navigation/observation, and Elowen maintains safety restrictions.
-- No Amaya location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
+- Amaya's P51–P54 beat advances her independent thread by releasing only a partial copy while retaining the original and refusing to certify what she cannot verify. The room, voice, recipient and destination remain unidentified. No location reveal, SOLARIUS, NULL DOMAIN, GENESIS NULL, or Veil appearance.
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
 
 
 ## Phase 20 re-audit — Chapter 074
+**Verdict: REVISED — assistant-authored CANON.** Natsuki's Counterstep remains learned and fallible; Akira remains outside active demonstrations. The four-panel Amaya intercut advances her choice without revealing location, recipient or destination.
 **Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Natsuki debuts in her approved window; Counterstep is learned and fallible. Akira remains excluded from physical tournament and active demonstrations. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
