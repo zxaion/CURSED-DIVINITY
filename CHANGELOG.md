@@ -1990,7 +1990,7 @@
 - Revised Chapters 083–084 and promoted their written scripts to assistant-authored CANON under delegated authority.
 - Created Chapters 085–091 as 45-panel English-master scripts, continuing the Arcane Academy emergency and the first SOLARIUS awakening.
 - Chapter 085: Akira crosses an uncleared service boundary to rescue a trapped student and sustains a serious left-forearm injury plus blunt impact trauma. His unsafe choice has lasting consequences.
-- Chapter 086: unexplained amber/gold light and heat traces appear under medical observation; Amaya preserves the original drawing after sending a partial copy. The unseen voice remains anonymous.
+- Chapter 086: unexplained amber/gold light and heat traces appear under medical observation; Amaya preserves the original drawing after sending a partial copy. Amaya's line is self-directed; no additional speaker appears.
 - Chapter 087: Akira sees an unexplained solar symbol in an internal/dreamlike perception; no entity or voice appears.
 - Chapter 088: first unstable SOLARIUS awakening as incomplete Classic Radiance. Chapter 089 records difficulty controlling it; Chapter 090 records an involuntary flare; Chapter 091 records one supervised non-contact Radiant Edge observation.
 - Defined first-awakening SOLARIUS limits in `05_POWER_SYSTEM/eidolon_system.md` and synchronized Akira's character dossier.
