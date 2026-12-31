@@ -903,7 +903,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective wide shot from kitchen entrance, eye level, normal-lens perspective.
 5. **Composition and blocking:** Eye-level wide vertical panel, standard height; establish domestic space before tighter inserts. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
-6. **Character identity and appearance:** Akira only; approved Akira sheet and canonical black zip hoodie, white T-shirt, black cargo joggers with blue straps, black-white-blue high-tops.
+6. **Character identity and appearance:** Akira only; approved Akira sheet and canonical black zip hoodie, white T-shirt, black cargo joggers with blue straps, black-white-blue high-tops. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Seated, torso inclined toward notebook, shoulders relaxed, hands near page; feet grounded.
 8. **Expression and performance:** Focused and thoughtful; brows gently drawn, eyes lowered, mouth neutral.
 9. **Environment and props:** Kitchen table, chair, open notebook and pencil only. No pendant or extra fixture. **Background rendering:** BG-3. Establish kitchen table, chair and hallway relationship. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -913,6 +914,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** None. SFX: Clock tick.
 13. **Image-generation prompt:** No Amaya, watcher, pendant, jewelry box, extra furniture or text. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, background rendering strictly limited to the assigned BG level, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
+   **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. These references apply only to characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** Akira sits alone at the kitchen table; open notebook and pencil visible; hallway doorway in background; canonical outfit; no readable writing.
 15. **Continuity handoff:** Notebook begins open on table; preserve table and hallway geography through P06.
 16. **QC acceptance criteria:** Akira identity/outfit correct; notebook on kitchen table; doorway visible; no unapproved props.
@@ -926,7 +928,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective overhead insert, camera perpendicular to tabletop.
 5. **Composition and blocking:** Short top-down insert, approximately 1:1; notebook parallel to table edge. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
-6. **Character identity and appearance:** Only Akira's hand/forearm visible; no face, hair, eyes or full outfit.
+6. **Character identity and appearance:** Only Akira's hand/forearm visible; no face, hair, eyes or full outfit. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Writing hand steadies page; pencil poised above sketches; natural wrist and five fingers.
 8. **Expression and performance:** Face not visible.
 9. **Environment and props:** Same notebook and pencil; exactly three sketches, no other props. **Background rendering:** BG-1. Notebook insert needs only page and tabletop. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -936,6 +939,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Akira (thought): “Three sightings. Different places.” SFX: Pencil scratch.
 13. **Image-generation prompt:** No fourth sketch, map, readable name/address, pendant, jewelry box, face or extra hand. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, background rendering strictly limited to the assigned BG level, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
+   **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. These references apply only to characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** Top-down notebook on same kitchen table, exactly three rough location sketches and Akira's hand holding pencil, notes unreadable.
 15. **Continuity handoff:** Same page as P01; P03 will circle these same three sketches.
 16. **QC acceptance criteria:** Exactly three sketches; correct page orientation; hand only; illegible writing; no extra objects.
@@ -949,7 +953,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective macro close-up at shallow angle to paper.
 5. **Composition and blocking:** Compact macro insert, approximately 4:5. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
-6. **Character identity and appearance:** Only Akira's writing hand/forearm visible; no face or full character description.
+6. **Character identity and appearance:** Only Akira's writing hand/forearm visible; no face or full character description. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Pencil tip completes circles around three sketches; question mark placed beside unreadable name reference.
 8. **Expression and performance:** Face not visible; deliberate hand movement only.
 9. **Environment and props:** Same notebook and pencil; three circled sketches and one question mark only. **Background rendering:** BG-1. Macro writing detail needs only paper surface. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -972,7 +977,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective three-quarter close-up at seated eye level.
 5. **Composition and blocking:** Tight three-quarter close-up at seated eye level; notebook blurred below. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
-6. **Character identity and appearance:** Akira only; approved face, black layered hair and black eyes; canonical daily outfit only where visible.
+6. **Character identity and appearance:** Akira only; approved face, black layered hair and black eyes; canonical daily outfit only where visible. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** He leans back slightly; shoulders ease away from table; hands remain low.
 8. **Expression and performance:** One brow tightens then relaxes; eyes lift from page; measured doubt, not fear.
 9. **Environment and props:** Notebook stays open on kitchen table; chair and kitchen only. **Background rendering:** BG-1. Face-led reaction; retain a soft kitchen cue only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -995,7 +1001,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective medium shot from inside kitchen toward doorway.
 5. **Composition and blocking:** Medium shot, Amaya crossing laterally through doorway; notebook remains visible at edge. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
-6. **Character identity and appearance:** Amaya only; approved sheet, silver-lavender hair, violet eyes, star earrings, lavender cardigan, black turtleneck, black pleated skirt, dark tights. Do not describe Akira unless visible.
+6. **Character identity and appearance:** Amaya only; approved sheet, silver-lavender hair, violet eyes, star earrings, lavender cardigan, black turtleneck, black pleated skirt, dark tights. Do not describe Akira unless visible. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; outfit authority: `04_CHARACTERS/amaya_daily_outfit.md`.
+
 7. **Pose and action:** Both forearms support folded laundry; head turns briefly toward notebook while step continues.
 8. **Expression and performance:** Brief observant glance, slight brow lift, relaxed mouth; not suspicious.
 9. **Environment and props:** Folded laundry and notebook on kitchen table only; no pendant visible. **Background rendering:** BG-2. Doorway crossing and laundry require kitchen-to-hall orientation. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1019,6 +1026,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Eye-level medium two-shot; preserve P05 axis and eyelines. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Both visible. Akira: approved sheet and canonical black jacket, white T-shirt, black cargo joggers/blue straps, high-tops. Amaya: approved sheet and lavender cardigan, black turtleneck, pleated skirt, tights, star earrings.
+
 7. **Pose and action:** Akira closes notebook halfway with one hand; Amaya continues a small step with laundry supported in both arms.
 8. **Expression and performance:** Akira matter-of-fact, slightly defensive brow; Amaya dry tease via slight brow lift and knowing mouth shape; no broad gag.
 9. **Environment and props:** Notebook, kitchen table, folded laundry only. **Background rendering:** BG-2. Two-shot needs table and doorway axis. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1041,7 +1049,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective side-profile close-up from hallway side.
 5. **Composition and blocking:** Compact close-up side profile from hallway side; kitchen doorway behind Amaya. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
-6. **Character identity and appearance:** Amaya only; approved sheet and canonical daily outfit. Akira is off-panel and must not be described.
+6. **Character identity and appearance:** Amaya only; approved sheet and canonical daily outfit. Akira is off-panel and must not be described. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; outfit authority: `04_CHARACTERS/amaya_daily_outfit.md`.
+
 7. **Pose and action:** Head turns back slightly toward kitchen while torso/feet remain oriented down hall; arms support folded laundry.
 8. **Expression and performance:** Brief concern: brows draw inward, eyelids soften, lips closed; controlled, no tears.
 9. **Environment and props:** Folded laundry, hallway wall and kitchen doorway only; no pendant or storage object. **Background rendering:** BG-1. Profile reaction needs doorway edge, not a full hall. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1051,6 +1060,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** None. SFX: Footsteps recede.
 13. **Image-generation prompt:** No Akira in frame, pendant, storage drawer, extra household props, glow or exaggerated reaction. Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration, expressive but scene-appropriate acting, confident variable-weight ink linework, background rendering strictly limited to the assigned BG level, exact camera/prop continuity, single captured instant, no embedded text. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
+   **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. These references apply only to characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** Amaya alone in apartment hallway, side profile, brief concerned glance back toward kitchen while carrying folded laundry, canonical appearance/outfit, no pendant.
 15. **Continuity handoff:** Amaya continues down hallway; Akira remains near kitchen table; notebook still on table at this beat.
 16. **QC acceptance criteria:** Only Amaya visible; hallway direction matches P05; laundry retained; no pendant.
@@ -1064,7 +1074,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective tight insert at desk height, slight three-quarter angle.
 5. **Composition and blocking:** Short close insert, approximately 3:2, desk-height three-quarter angle; drawer and desk top clearly visible. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
-6. **Character identity and appearance:** Only Akira's hand and small sleeve/forearm portion visible; no face, hair, eyes or full-body description.
+6. **Character identity and appearance:** Only Akira's hand and small sleeve/forearm portion visible; no face, hair, eyes or full-body description. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** One hand guides closed notebook into open desk drawer; fingers contact notebook edge naturally.
 8. **Expression and performance:** Face not visible; deliberate hand movement only.
 9. **Environment and props:** Akira's writing desk, ordinary drawer and notebook only. Moonveil Pendant, jewelry box and pendant-storage drawer are absent. **Background rendering:** BG-1. Desk drawer insert needs desk surface and drawer front only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1088,6 +1099,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Gate and exit path in middle distance; small student groups disperse naturally at varied depths; clear route toward the street for P10; no one singled out. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Anonymous background students only, in non-distinct school clothing. No named recurring character or identity sheet is required.
+
 7. **Pose and action:** Students walk out in small groups with natural stride and ordinary bags; no running, pointing or reacting to danger.
 8. **Expression and performance:** Faces are small and non-distinct; no featured emotional performance.
 9. **Environment and props:** School gate, exterior wall, sidewalk, curb and background student bags only; no readable signage or logos. **Background rendering:** BG-3. Establish school gate, exit path and dispersing students. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1111,6 +1123,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira near foreground adjusting bag strap; far-side storefront behind the road; watcher small and separate across the street. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira Kurogane, approved face, layered black hair, deep-black eyes, lean-athletic proportions, canonical black zip hoodie, white T-shirt, black cargo joggers with blue straps and black-white-blue high-tops. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher: anonymous distant adult-sized human silhouette in plain dark neutral clothing. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Akira steps out and adjusts one bag strap; watcher stands still across the street, no gesture or approach.
 8. **Expression and performance:** Akira outwardly neutral with only slight awareness in his gaze; watcher face unreadable.
 9. **Environment and props:** School gate, sidewalk, roadway, far-side storefront and Akira's school bag only; no phone or notebook. **Background rendering:** BG-3. Show school gate, road separation and far-side storefront. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1134,6 +1147,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Watcher small in middle distance, turning away along far sidewalk; storefronts form natural depth lines; pedestrians stay secondary. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Watcher only; Akira is off-panel POV. Anonymous adult-sized human figure in plain dark neutral clothing; no face or identifying feature. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Watcher completes an ordinary turn and begins a normal walking stride; no sudden burst of speed.
 8. **Expression and performance:** Face unreadable; no expression can be inferred.
 9. **Environment and props:** Storefronts, far sidewalk and a few generic pedestrians; no device, alley or new prop. **Background rendering:** BG-2. Retain shopping-street depth and the watcher's route. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1157,6 +1171,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira foreground; a few pedestrians pass laterally in soft focus behind him; his gaze travels toward the far sidewalk. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Akira only as featured character; approved identity and canonical outfit. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md.
+
 7. **Pose and action:** Akira pauses at the curb without stepping into the road; one hand near the bag strap, shoulders relaxed, eyes tracking the distant figure.
 8. **Expression and performance:** Controlled caution: slightly narrowed eyelids, focused pupils, gently drawn brow, closed mouth; no panic.
 9. **Environment and props:** Sidewalk edge, soft indistinct pedestrian shapes and school bag only. **Background rendering:** BG-1. Face-led waiting beat; pedestrians remain soft shapes. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1180,6 +1195,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira on near sidewalk, watcher on far sidewalk in same direction; road and intermittent traffic/pedestrians clearly divide them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira in canonical daily outfit and carrying school bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains small, anonymous and unreferenced beyond the written anchor. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Both walk at ordinary pace; Akira keeps distance; no one runs.
 8. **Expression and performance:** Akira attentive with slight brow tension; watcher unreadable at distance.
 9. **Environment and props:** Two sidewalks, road, storefronts, small amount of traffic and generic pedestrians; no extra story prop. **Background rendering:** BG-3. Street tracking needs both sidewalks, road and separation. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1203,6 +1219,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** One continuous reflected pane: Akira's reflection is nearest/largest foreground; watcher is a much smaller reflected figure far behind in same pane; real bodies excluded by crop. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Reflections only: Akira's approved face/outfit and one anonymous watcher silhouette. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher: Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Both reflected figures continue along the sidewalk in one shared instant; no gesture or extra action.
 8. **Expression and performance:** Akira reflected expression remains composed and observant; watcher has no readable face.
 9. **Environment and props:** Single storefront glass, subtle tint and ordinary reflections; no second pane or additional prop. **Background rendering:** BG-1. Single glass pane and ordinary reflections only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1226,6 +1243,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira profile dominates; narrow strip of glass at frame edge retains faint small watcher reflection far behind. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Akira clearly visible in approved canonical outfit. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher is only a small reflected silhouette; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Akira continues walking; head and shoulders stay forward; only eyes shift toward the glass.
 8. **Expression and performance:** Subtle eye movement, slightly tightened upper lids and restrained brow; no fear caricature.
 9. **Environment and props:** Same glass pane, sidewalk light and storefront background; no phone, pendant or notebook. **Background rendering:** BG-1. Glass reflection is focal; retain one pane and soft storefront cue. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1249,6 +1267,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Shelter fills foreground/midground; watcher passes behind and is partly occluded; Akira remains farther back on opposite sidewalk. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira small in canonical outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains anonymous, adult-sized, dark neutral clothing; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Watcher walks behind shelter; Akira makes one small lateral step to preserve the view.
 8. **Expression and performance:** Faces too distant for detail; attention conveyed by Akira's orientation.
 9. **Environment and props:** Glass-and-metal bus shelter, curb, far sidewalk, roadway and storefront continuation; no readable timetable. **Background rendering:** BG-3. Bus shelter, curb and roadway establish occlusion geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1272,6 +1291,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Single faint reflected silhouette near far end of pane, partly washed by ordinary street glare; actual figure not duplicated. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Watcher reflection only; Akira off-panel. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Reflection static in captured instant; no new body movement shown.
 8. **Expression and performance:** No facial expression visible.
 9. **Environment and props:** One glass pane and its metal divisions; no timetable, poster or other object. **Background rendering:** BG-1. One glass pane and metal divisions only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1295,6 +1315,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Foreground curb/crosswalk leads through shelter to visible side-street mouth; watcher small, entering the side street by a plausible route. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Watcher only; Akira off-panel POV. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Watcher mid-stride entering the side street; body direction consistent with previous movement.
 8. **Expression and performance:** Face unreadable; no emotion inferred.
 9. **Environment and props:** Bus shelter, curb, crosswalk markings, pedestrian signal and side-street entrance; no route overlay or hidden gate. **Background rendering:** BG-3. Side-street mouth and shelter establish the route. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1318,6 +1339,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira crosses in a small group; crosswalk lines lead to far side; watcher remains small and is glimpsed between passing people farther ahead. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira in canonical daily outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher remains distant dark-neutral silhouette; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity. Other pedestrians generic and non-distinct.
+
 7. **Pose and action:** Akira walks at group pace, gaze ahead; watcher continues along route; no running.
 8. **Expression and performance:** Akira focused/guarded, slight brow knit; pedestrians neutral; watcher face unreadable.
 9. **Environment and props:** Crosswalk, curb, signal and generic pedestrian group; no other story prop. **Background rendering:** BG-3. Crosswalk, curb and pedestrian flow establish crossing direction. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1341,6 +1363,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira near foreground; parked vehicle farther down street; watcher appears only as a small reflection in side window; actual watcher outside crop. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira in approved outfit with bag. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md. Watcher reflection only, adult-sized and dark neutral; Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Akira reaches corner and looks toward the vehicle window; reflected figure is static at the captured instant.
 8. **Expression and performance:** Akira's eyes widen slightly, brow tightens and mouth parts minimally; confusion, not terror.
 9. **Environment and props:** Parked vehicle, side window, curb and adjoining street; no driver or visible open door. **Background rendering:** BG-2. Parked vehicle and side-window reflection need street-corner context. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1364,6 +1387,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Frame eyes, brows and upper cheek; gaze points back toward crossing; no watcher or prop in crop. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
 
 6. **Character identity and appearance:** Akira only; approved face, deep-black eyes and black fringe. Approved identity reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; canonical outfit authority: 04_CHARACTERS/akira_daily_outfit.md.
+
 7. **Pose and action:** Eyes lead a slight head turn back toward the crossing; capture the instant confidence falters.
 8. **Expression and performance:** Slight brow crease/lift, upper eyelids tighten and pupils shift backward; no panic caricature.
 9. **Environment and props:** Soft out-of-focus urban lights only; no new clue or prop. **Background rendering:** BG-0. Isolated eye reaction; no literal setting. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
@@ -1387,6 +1411,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Watcher small against storefronts and wall planes at the alley mouth; body angled toward Akira's direction; alley opening remains visible and ordinary. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Watcher only, adult-sized anonymous human silhouette in plain dark neutral outerwear, face hidden by distance/angle/shadow. Watcher visual anchor: Chapter 001 Panel 31 only—adult-sized, ordinary dark neutral clothing, face unidentifiable. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Watcher pauses with one foot settled and torso subtly angled toward Akira; arms relaxed, no gesture.
 8. **Expression and performance:** Face unreadable; no emotion or intent can be inferred.
 9. **Environment and props:** Street pavement, storefront edge, wall and alley mouth only; no gate, device, weapon or faction marker. **Background rendering:** BG-3. Alley mouth and wall planes establish the watcher's position. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1410,6 +1435,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira foreground at the corner; alley mouth and side-street branch readable behind him. Show both possible routes without making either physically impossible. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Akira slows his walking pace and turns head/eyes to check both the alley and adjoining street. School bag remains on the same shoulder; hands stay relaxed.
 8. **Expression and performance:** Growing concern through slight brow tension, focused eye movement and a lightly tense closed mouth; no panic or combat readiness.
 9. **Environment and props:** Ordinary storefront corner, pavement, alley opening and side-street junction only. No new fixture, weapon or device. **Background rendering:** BG-2. Corner and two possible routes need simplified street geometry. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1433,6 +1459,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira's near shoulder/head edge anchors foreground; watcher small and farther inside the passage, back turned. Keep visible distance between them. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira partly visible in foreground; Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`. Watcher visible at distance: Watcher: adult-sized anonymous human figure in plain dark neutral clothing; face entirely unidentifiable by distance and angle. Visual anchor limited to Chapter 001 Panel 31. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Watcher walks inward at ordinary pace without turning back. Akira holds position and does not follow yet.
 8. **Expression and performance:** Akira's attention fixed on the figure; watcher face unseen.
 9. **Environment and props:** Alley mouth, pavement, plain walls and depth of passage. No portal or open threshold. **Background rendering:** BG-3. Alley depth and distance between Akira and watcher must read. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1442,6 +1469,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Footsteps fade. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Japanese manga over-Akira's-shoulder view into a narrow ordinary city alley; a small anonymous adult-sized dark-neutral figure walks inward with back to camera, while Akira's shoulder is a soft foreground anchor, realistic distance and perspective. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
+   **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. These references apply only to characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** No watcher face, insignia, weapon, special accessory, portal, glow, teleportation, extra person or watermark. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Watcher continues inward; Akira remains at the mouth. P25 cuts to Akira's hand on his bag strap.
 16. **QC acceptance criteria:** Both figures' distance reads clearly; watcher back remains turned; no identity detail; Akira stays outside.
@@ -1455,7 +1483,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective close-up at hand height, slight side angle, natural 70mm feel.
 5. **Composition and blocking:** Hand and strap fill frame; include sleeve edge and strap anchor. Do not show face or unrelated body parts. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
 
-6. **Character identity and appearance:** Akira's hand/forearm only; canonical black sleeve where visible. No face, hair or full-character description.
+6. **Character identity and appearance:** Akira's hand/forearm only; canonical black sleeve where visible. No face, hair or full-character description. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Capture instant of brief strap tension; five fingers and thumb placed naturally. Do not depict tighten-and-release as a multi-action composite.
 8. **Expression and performance:** Face not visible; emotion carried by grip alone.
 9. **Environment and props:** School-bag strap and attached bag edge only; no phone, notebook or pendant. **Background rendering:** BG-0. Hand and bag strap only; no environmental reconstruction. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
@@ -1479,6 +1508,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Strong converging wall lines lead toward the far end. Akira enters near lower foreground/center; pipe runs, one utility cabinet and closed metal service gate are readable. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira only, entering in canonical outfit with school bag. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** One cautious step into passage, torso slightly inclined, gaze toward far end; no stealth crouch or weapon.
 8. **Expression and performance:** Focused caution; shoulders slightly held, eyes forward.
 9. **Environment and props:** Narrow masonry alley, fixed pipe runs, one utility cabinet near far end, continuous terminal wall with closed metal service gate. One entrance only; no side door, roof opening or hidden gap. **Background rendering:** BG-3. Establish alley length, fixed fixtures and dead-end landmarks. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1502,6 +1532,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira centered near/midground with walls converging ahead; cabinet and gate remain faintly visible in distance. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira only from behind; canonical hoodie silhouette and bag on same shoulder. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Several measured walking steps, eyes toward far end; mouth open only enough to call “Hey.” No crouch or tactical posture.
 8. **Expression and performance:** Shoulders slightly tense; face mostly not visible.
 9. **Environment and props:** Same continuous walls, fixed pipes, utility cabinet and closed service gate. No new object or side exit. **Background rendering:** BG-2. Keep wall convergence and fixed fixtures as simplified route cues. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1525,6 +1556,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Watcher small near far wall and partly occluded by cabinet. Continuous masonry wall and shut gate remain visible behind/adjacent; no gap behind cabinet. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Watcher only; Akira is off-panel POV. Watcher: adult-sized anonymous human figure in plain dark neutral clothing; face entirely unidentifiable by distance and angle. Visual anchor limited to Chapter 001 Panel 31. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE; do not attach a named character sheet or infer identity.
+
 7. **Pose and action:** Figure pauses or settles near cabinet; stance ordinary, no magical gesture or abrupt movement.
 8. **Expression and performance:** No facial expression or eye detail visible.
 9. **Environment and props:** Same fixed pipe runs, cabinet, continuous wall and closed gate from P26. Cabinet is an obstacle, not a doorway. **Background rendering:** BG-3. Show far wall, cabinet and gate to preserve disappearance geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1548,6 +1580,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Same wall lines, cabinet and closed gate. Headlight sweep changes illumination/shadow only; vehicle remains off-screen outside entrance. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** No character visible; camera is Akira's POV. Do not show watcher or Akira's face.
+
 7. **Pose and action:** Akira blinks off-panel; hold one instant during the headlight sweep.
 8. **Expression and performance:** No face visible; no expression displayed.
 9. **Environment and props:** Same fixed alley, pipework, cabinet, continuous far wall and shut gate; no new prop. **Background rendering:** BG-2. Same alley geometry; only headlight sweep changes illumination. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1571,6 +1604,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Position occupied by watcher in P28 is now empty. Cabinet, continuous wall, closed gate and pipework are identical in position and scale. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** No character visible. Watcher is absent; do not show Akira or any other figure.
+
 7. **Pose and action:** No visible disappearance action; only absence in the matched frame.
 8. **Expression and performance:** No face or expression shown.
 9. **Environment and props:** Same utility cabinet, locked gate, pipe runs and uninterrupted masonry wall. No open door, gap or altered fixture. **Background rendering:** BG-3. Matched empty view requires gate, cabinet and pipes to remain fixed. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1594,6 +1628,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira foreground/midground, looking from fixed cabinet to side walls; hands visibly away from cabinet and gate. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira only; approved identity, canonical outfit and school bag. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Head/eyes scan left and right; arms stay at sides or lightly manage bag strap without contacting fixtures.
 8. **Expression and performance:** Puzzled and wary; brows drawn, eyes searching, jaw lightly set; no panic.
 9. **Environment and props:** Same cabinet, pipework, continuous masonry and closed gate. No side passage or moved fixture. **Background rendering:** BG-2. Akira's search needs cabinet and wall relationships. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1617,6 +1652,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira stops short of terminal wall; closed locked metal gate and continuous masonry fill upper/middle frame, making dead-end geometry undeniable. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira only from behind, canonical outfit and same bag. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Final ordinary steps and stop just short of wall; arms relaxed, no reaching or climbing.
 8. **Expression and performance:** Face not visible; body language puzzled and cautious.
 9. **Environment and props:** Same continuous masonry, service gate, intact lock, utility cabinet and fixed pipes; no side door or roof access. **Background rendering:** BG-3. Dead-end wall, gate and approach distance must be unmistakable. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1640,6 +1676,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Frame intact lock, latch and surrounding masonry seam; enough gate edge to anchor location. No hand in frame. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** No character visible; no hands or body parts.
+
 7. **Pose and action:** No action; lock and latch remain fixed.
 8. **Expression and performance:** No face visible.
 9. **Environment and props:** Same closed gate/lock as P32; ordinary metal wear, intact latch, continuous masonry; no new mechanism. **Background rendering:** BG-1. Lock and latch insert needs gate edge and masonry seam only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1663,6 +1700,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira turns away from gate; a sliver of wall/gate edge anchors his position near far end. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Akira only; approved face, black layered hair, deep-black eyes and canonical daily outfit. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Slow head and shoulder turn away from gate; eyes move back down empty passage; arms relaxed.
 8. **Expression and performance:** Confusion rather than panic: drawn brows, searching gaze, lightly set jaw.
 9. **Environment and props:** Same gate, continuous wall and alley depth; no newly revealed object or exit. **Background rendering:** BG-1. Reaction close-up; retain a narrow wall/gate cue. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1686,6 +1724,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira isolated near lower center; long negative space along walls; fixed pipes, cabinet and closed gate remain subtly readable. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira only, small figure in canonical outfit; no other person or source visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue straps, black-white-blue high-top sneakers. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Posture stiffens slightly through neck/shoulder tension; no exaggerated shiver.
 8. **Expression and performance:** Subtle alertness and searching eyes; no fear caricature.
 9. **Environment and props:** Same unchanged walls, pipes, cabinet, gate and single entrance; no cold source visible. **Background rendering:** BG-2. Atmospheric alley axis and fixed landmarks remain faintly readable. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1695,6 +1734,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Low, brief hush. Lettering remains post-production; no text is rendered inside artwork.
 13. **Image-generation prompt:** Japanese manga tall vertical shot of Akira alone in unchanged narrow alley, small near lower center, posture subtly stiffening from unexplained chill, ordinary dusk atmosphere and long negative space, no frost, mist, breath plume, energy or visible source. Full-color Japanese manga illustration with expressive but scene-appropriate acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
+   **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. These references apply only to characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** No ice, frost, breath vapor, mist, aura, glow, portal, visible source, extra person or supernatural VFX. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** Akira remains in same far-end area. P36 cuts to his hand flexing once; alley remains unchanged.
 16. **QC acceptance criteria:** Cold conveyed only through restrained posture; environment unchanged; no VFX or source.
@@ -1708,7 +1748,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective close-up at hand height, natural 70mm macro feel.
 5. **Composition and blocking:** Show one hand and wrist beside bag strap; include sleeve and small strap section; face/full body excluded. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
 
-6. **Character identity and appearance:** Akira's hand/forearm only; no face or full appearance description; canonical black sleeve where visible.
+6. **Character identity and appearance:** Akira's hand/forearm only; no face or full appearance description; canonical black sleeve where visible. Approved identity sheet: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; outfit authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Fingers flex once in one natural hand pose; no before-and-after composite.
 8. **Expression and performance:** Face not visible; reaction carried only by fingers.
 9. **Environment and props:** School-bag strap and sleeve only; no new object; bag remains on same shoulder. **Background rendering:** BG-0. Isolated hand response; no literal environment. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
@@ -1801,6 +1842,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Locked service gate at far end, fixed utility pipes, utility cabinet and entrance all visible. No person or silhouette anywhere. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** No character visible; Akira is off-panel POV. No character reference is required.
+
 7. **Pose and action:** No action; static empty-space hold.
 8. **Expression and performance:** No face visible.
 9. **Environment and props:** All fixtures exactly as established: locked gate, cabinet, pipes, continuous wall and one entrance. **Background rendering:** BG-3. Static POV must retain the full alley, gate and entrance geometry. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1870,6 +1912,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira enters in the near foreground at the threshold; Amaya sits or stands in the living-room midground and turns toward him. Keep the entry door and living-room depth readable without inventing a detailed floorplan. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** Akira and Amaya both visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
+
 7. **Pose and action:** Akira completes one step inside with school bag still on his shoulder; Amaya looks up from the living-room area. The door closes behind him as an off-frame or frame-edge action.
 8. **Expression and performance:** Akira looks distracted and unsettled but composed. Amaya notices immediately; brows lift slightly and her attention fixes on him.
 9. **Environment and props:** Apartment entrance, living-room threshold and only the minimum visible furnishings needed to establish the space. Notebook remains in Akira's hallway desk drawer and is not visible. **Background rendering:** BG-3. Apartment entrance and living-room depth establish the return home. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -1893,6 +1936,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira stands frame-left or near the entrance; Amaya faces him from the living-room side. Leave clear floor space between them and show the bag landing beside Akira. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira and Amaya both visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
+
 7. **Pose and action:** Akira lowers the school bag to the floor and remains standing, shoulders slightly guarded. Amaya faces him without moving into his personal space.
 8. **Expression and performance:** Akira is direct but not aggressive. Amaya asks why with a calm, attentive expression; neither shouts.
 9. **Environment and props:** Same living-room threshold and floor area; school bag now rests beside Akira and stays there through P48. Notebook remains stored away and unseen. **Background rendering:** BG-2. Two-shot needs threshold, floor and sibling positions. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1916,6 +1960,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira's face and upper shoulders fill the frame. Amaya is off-frame; do not include her shoulder unless deliberately needed as a narrow axis anchor. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Akira speaks while holding his gaze toward Amaya off-frame; hands and bag remain outside the crop.
 8. **Expression and performance:** Focused and factual, brows lightly drawn, mouth articulating the line; no embellishment, anger or theatrical fear.
 9. **Environment and props:** Softly blurred apartment interior only; bag remains off-frame on the floor, notebook stays in its drawer. **Background rendering:** BG-2. Face-led account; soft interior cue only. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1939,6 +1984,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Amaya's face and upper torso in frame, with restrained negative space around her. Akira is off-frame. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Amaya only. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
+
 7. **Pose and action:** Amaya holds her position and speaks firmly; shoulders steady, hands outside the crop unless naturally visible.
 8. **Expression and performance:** Her expression hardens with genuine fear beneath a controlled exterior: brows draw in, eyelids narrow slightly, jaw firms. No tears or theatrical panic.
 9. **Environment and props:** Softly blurred living-room interior only. No pendant, crescent mark or lore object is shown. **Background rendering:** BG-1. Amaya's reaction carries the beat; soft living-room cue only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -1962,6 +2008,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Keep Akira and Amaya in their established positions; bag remains on floor beside Akira and may appear at the lower edge. Maintain clear eyelines and space between them. **Background separation:** Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
 
 6. **Character identity and appearance:** Akira and Amaya both visible. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`. Amaya Kurogane: approved face, long voluminous wavy silver-lavender hair, violet eyes and dark-violet star-shaped earrings; canonical lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights and black shoes where visible. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`; wardrobe authority: `04_CHARACTERS/amaya_daily_outfit.md`.
+
 7. **Pose and action:** Akira turns toward Amaya with a restrained frustrated posture; Amaya answers without stepping forward or reaching for him.
 8. **Expression and performance:** Akira's frustration is controlled, brows drawn and mouth firm. Amaya shows protective urgency, not anger; her jaw and eyes remain steady.
 9. **Environment and props:** Same living-room background and bag location; no notebook, pendant or additional prop. **Background rendering:** BG-2. Two-shot requires established positions and bag location. Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter.
@@ -1985,6 +2032,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Akira's face and upper shoulders fill the frame as he looks away from Amaya off-frame. Keep the background soft; do not show Amaya as a separate visible figure. **Background separation:** Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
 
 6. **Character identity and appearance:** Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic proportions; canonical predominantly black zip hoodie, white crew-neck T-shirt, black cargo joggers with narrow blue straps and black-white-blue high-tops. Reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; wardrobe authority: `04_CHARACTERS/akira_daily_outfit.md`.
+
 7. **Pose and action:** Akira's mouth opens as if to answer, then closes. He lowers his gaze and lets the question drop; hands and bag remain outside the crop.
 8. **Expression and performance:** His eyes shift away; the jaw loosens, but his lips stay pressed together. He does not smile or concede.
 9. **Environment and props:** Soft living-room background; school bag remains on floor beside him but is outside crop; notebook remains stored in hallway desk drawer. **Background rendering:** BG-1. Close-up reaction; soft living-room tone only. Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted.
@@ -2008,6 +2056,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 5. **Composition and blocking:** Apartment façade fills the frame with several ordinary windows; exactly one upper-floor window is dark and contains a barely discernible humanlike shape behind glass. Keep the shape very small and indistinct. **Background separation:** Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
 
 6. **Character identity and appearance:** No identifiable character. One distant humanlike silhouette-like shape only; no approved character reference, face, outfit, age, gender, identity or relationship can be assigned.
+
 7. **Pose and action:** The shape appears stationary behind the glass; no gesture or movement is readable.
 8. **Expression and performance:** No facial expression is visible or inferable.
 9. **Environment and props:** Ordinary apartment façade, night sky and street frontage. Do not show people at street level, readable address, signage or a distinct apartment number. **Background rendering:** BG-3. Exterior façade and single dark upper window establish distance. Render only the spatial anchors named in Field 9; soften incidental architecture and signage.
@@ -2017,6 +2066,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 12. **Dialogue / narration / SFX:** Dialogue: NONE | SFX: Night ambience. Lettering remains post-production; do not render text inside the artwork.
 13. **Image-generation prompt:** Distant nighttime Japanese manga exterior of an ordinary apartment building across a street, one dark upper-floor window with a barely discernible humanlike shape behind the glass, shape too small and shadowed to identify, restrained urban night atmosphere, no readable address or text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-3; Render only the spatial anchors named in Field 9; soften incidental architecture and signage. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
+   **Panel-specific character-sheet attachments:** `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png`. These references apply only to characters visible in this panel crop; do not add off-panel characters.
 14. **Negative prompt / prohibitions:** No recognizable face, hair, clothing, insignia, weapon, eye color, distinct pose, visible room interior, apartment identification, watcher confirmation, duplicate figure, glowing eyes or text. No logos, watermarks, speech balloons, captions or generated text.
 15. **Continuity handoff:** P50 cuts immediately to an isolated eye in unlocated darkness. Do not prove that the P49 shape and P50 eye are the same individual or that the building is the siblings' window.
 16. **QC acceptance criteria:** One dark upper-floor window only contains an indistinct shape; no identifiable character or window ownership; no relation to earlier silhouettes is established.
@@ -2030,7 +2080,8 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 4. **POV and camera:** Objective extreme macro close-up level with one eye, shallow depth of field; crop tightly to exclude full facial structure.
 5. **Composition and blocking:** Exactly one eye occupies the focal area, with only minimal surrounding skin and darkness. Exclude nose bridge, full brow line, ear, hair silhouette, neck and background landmarks. **Background separation:** Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
 
-6. **Character identity and appearance:** One isolated anonymous eye only. No full character identity, name, gender, age, species, faction or character-sheet reference is assigned.
+6. **Character identity and appearance:** One isolated anonymous eye only. Use the approved Red-Eyed Stranger internal eye-design reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/THE RED-EYED STRANGER — Eryndor Kest.png` solely for the pupil/iris design visible in this crop. Do not reveal the full face, name, gender, age, species, faction or any other identity feature; do not imply that every watcher silhouette is the same person.
+
 7. **Pose and action:** The eye opens just enough for the pupil to contract once into the sharp red shape; capture the instant the anomaly is visible, not a sequence.
 8. **Expression and performance:** No broader facial expression can be inferred; only the isolated eye is shown.
 9. **Environment and props:** Deep unlocated darkness with no props, architecture, insignia or spatial clue. **Background rendering:** BG-0. Isolated eye reveal; no location clue or background architecture. Do not render a literal environment; use negative space, a restrained gradient or screentone, preserving only the focal subject/prop.
