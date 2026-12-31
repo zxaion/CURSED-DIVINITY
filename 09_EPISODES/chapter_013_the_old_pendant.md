@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 013  
-**Script status:** DRAFT — pending publisher review  
+**Script status:** CANON — assistant-authored revision under the creator's direct 2026-12-31 delegated story-development authority; artwork and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary location:** Kurogane apartment  
@@ -1067,7 +1067,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 ### PANEL 43
 - **Camera:** Close-up Akira.
 - **Visual:** Akira does not attempt to hide the pendant. He looks back at her.
-- **Dialogue:** Akira: “I was careful.”
+- **Dialogue:** Akira: “I didn't break anything.”
 - **SFX:** —
 - **Image prompt:** Close-up Akira facing Amaya, guarded but not defensive, pendant blurred in foreground, Japanese manga illustration.
 
@@ -1083,7 +1083,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 9. **Environment and props:** Use only the apartment, table, drawer/storage place, window/moonlight, pendant cloth, pendant, phone and notebook as established by the source. Pendant keeps approved silhouette, chain, material, existing engraving and wear. Incomplete subsurface pattern is faint, incomplete and angle-dependent only; phone light washes it out. Do not invent components.
 10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials. Moonlight direction remains fixed from the established window; warm practical fill restrained. No decorative rim light or supernatural glow.
 11. **Motion and effects:** Natural movement only as described. Pendant does not glow, open, vibrate, heat, emit sound, project, signal, speak or respond. No aura, particles, image, memory, map or directional effect.
-12. **Dialogue / narration / SFX:** Exact dialogue/narration: Akira: “I was careful.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order; add lettering separately. No text, balloons or SFX glyphs in generated art.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: Akira: “I didn't break anything.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order; add lettering separately. No text, balloons or SFX glyphs in generated art.
 13. **Self-contained image-generation prompt:** Close-up Akira facing Amaya, guarded but not defensive, pendant blurred in foreground, Japanese manga illustration.. Japanese manga visual language, expressive Japanese manga character acting, confident variable-weight ink linework, painterly full-color anime background and intentional facial performance. Vertical Webtoon scroll composition only; use exact source camera, pose, object custody, room geometry and lighting. One standalone still; no lettering, captions, balloons, SFX glyphs, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only. No pendant activation/projection/voice/memory/map/signal, no completed symbol, readable glyph, invented family history, new watcher/faction/flashback, altered pendant model, photorealism, CGI/3D, extra fingers, random writing, watermark or logo.
 15. **Continuity handoff:** Match Panel 42 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states. Pendant begins wrapped in Amaya's drawer/storage place; Akira briefly inspects it with no response; Amaya retrieves it in Panel 48 and retains custody in Panels 49–50. No unexplained handoff or duplicate prop.
@@ -1211,7 +1211,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 ### PANEL 49
 - **Camera:** Tight two-shot, pendant foreground.
 - **Visual:** Amaya holds the pendant close to herself. Akira watches, waiting for an explanation she is not ready to give.
-- **Dialogue:** Amaya: “It was never meant to answer you.”
+- **Dialogue:** Amaya: “You weren't supposed to open it.”
 - **SFX:** —
 - **Image prompt:** Tight emotional two-shot, Amaya holding passive pendant in foreground, Akira watching with unanswered questions, cinematic painterly Japanese manga illustration.
 
@@ -1227,7 +1227,7 @@ When Amaya returns, she immediately understands that he has handled it. Their co
 9. **Environment and props:** Use only the apartment, table, drawer/storage place, window/moonlight, pendant cloth, pendant, phone and notebook as established by the source. Pendant keeps approved silhouette, chain, material, existing engraving and wear. Incomplete subsurface pattern is faint, incomplete and angle-dependent only; phone light washes it out. Do not invent components.
 10. **Lighting and palette:** Quiet evening interior with subdued warm practical fill and cool ambient window light; preserve consistent direction and exposure. Keep palette restrained and consistent with the apartment's established materials. Moonlight direction remains fixed from the established window; warm practical fill restrained. No decorative rim light or supernatural glow.
 11. **Motion and effects:** Natural movement only as described. Pendant does not glow, open, vibrate, heat, emit sound, project, signal, speak or respond. No aura, particles, image, memory, map or directional effect.
-12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “It was never meant to answer you.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order; add lettering separately. No text, balloons or SFX glyphs in generated art.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “You weren't supposed to open it.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order; add lettering separately. No text, balloons or SFX glyphs in generated art.
 13. **Self-contained image-generation prompt:** Tight emotional two-shot, Amaya holding passive pendant in foreground, Akira watching with unanswered questions, cinematic painterly Japanese manga illustration.. Japanese manga visual language, expressive Japanese manga character acting, confident variable-weight ink linework, painterly full-color anime background and intentional facial performance. Vertical Webtoon scroll composition only; use exact source camera, pose, object custody, room geometry and lighting. One standalone still; no lettering, captions, balloons, SFX glyphs, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. Pendant remains a passive solid physical object: no glow, opening, latch, projection, voice, memory, map, coordinates, complete symbol, readable glyphs, activation or response. Pattern is incomplete and angle-dependent only. No pendant activation/projection/voice/memory/map/signal, no completed symbol, readable glyph, invented family history, new watcher/faction/flashback, altered pendant model, photorealism, CGI/3D, extra fingers, random writing, watermark or logo.
 15. **Continuity handoff:** Match Panel 48 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states. Pendant begins wrapped in Amaya's drawer/storage place; Akira briefly inspects it with no response; Amaya retrieves it in Panel 48 and retains custody in Panels 49–50. No unexplained handoff or duplicate prop.
