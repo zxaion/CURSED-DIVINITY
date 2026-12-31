@@ -25,12 +25,12 @@ Build suspense through environmental evidence before revealing the active enemy 
   Chapter 028 Amaya search remains pending; Chapter 030 metadata only provenance comparison remains queued but not performed; Chapter 031 narrow information request remains pending review. These remain separate.
   Amaya remains missing and off page. Her Chapter 043 transfer HOLD remains unknown to Akira and unrelated to the field mission.
   Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
-  Soren's restricted registry access suspension and escort scope remain unchanged; Chapter 038 orientation slot still requires rescheduling.
-  oael's conditional truce and unidentified sealed case trace remain unresolved and unconnected.
+  Soren's restricted registry access suspension and escort scope remain unchanged; Chapter 038 orientation window expired; no replacement appointment exists.
+  Kael's conditional truce and unidentified sealed case trace remain unresolved and unconnected.
 
 ## Visual execution contract
 - Japanese manga visual language; vertical Webtoon scroll paneling; expressive character acting, variable-weight ink linework and full-color painterly anime-film backgrounds.
-  District geography: entry barricade at south edge; quiet main street running north; shuttered storefronts on both sides; maintenance barriers and access covers along the east curb; a service conduit route bends toward an underground maintenance passage at the north end. oeep screen direction consistent.
+  District geography: entry barricade at south edge; quiet main street running north; shuttered storefronts on both sides; maintenance barriers and access covers along the east curb; a service conduit route bends toward an underground maintenance passage at the north end. Keep screen direction consistent.
   The team moves in controlled formation: Reina ahead on the safe public route; team leader near the center; Lucien and Seraphine at the observation station; Soren with Akira behind the marked observer boundary. No one crowds the access covers.
   Show recent activity through non graphic signs: fresh wheel marks, disturbed dust, a recently moved barrier, a warm but safe utility status light, and a clean strip on a dusty door. Do not show a person or culprit.
   Residue is faint, non luminous or only subtly visible under controlled Arcana mapping. No sentient anatomy or monster reveal in this chapter.
@@ -44,7 +44,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** The unnamed abandoned district sits beneath a pale overcast sky. Quiet streets, shuttered storefronts, maintenance barriers, and an old service road establish the route.
 **Dialogue:** —
 **SFX:** WIND.
-- Japanese manga visual language; vertical Webtoon scroll paneling; expressive character acting, variable-weight ink linework and full-color painterly anime-film backgrounds.
+**Image prompt:** Wide atmospheric abandoned urban service district beneath a pale overcast sky, quiet streets, shuttered storefronts, maintenance barriers and an old service road; Japanese manga visual language, vertical Webtoon scroll paneling, painterly anime-film environment, no text or watermark.
 
 ### Panel 02
 **Camera:** Wide from behind the entry barricade.
@@ -259,7 +259,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 ### Panel 32
 **Camera:** Medium leader.
 **Visual:** The leader acknowledges the report and keeps the team moving.
-**Dialogue:** Team Leader: “Confirmed for this sweep only. oeep the perimeter watched.”
+**Dialogue:** Team Leader: “Confirmed for this sweep only. Keep the perimeter watched.”
 **SFX:** —
 **Image prompt:** Leader acknowledging radio, no implication of district wide permanent vacancy.
 
@@ -426,7 +426,7 @@ Build suspense through environmental evidence before revealing the active enemy 
   A sealed underground maintenance access door is found ajar from the inside. No entity is revealed.
 
 ## Chapter 050 handoff
-The team must confirm the threshold and respond to an active cursed entity emerging from the maintenance passage. oeep Akira behind the marked line, with the team leader controlling any movement. Reina handles the front line, Lucien uses a limited Arcana barrier, and Seraphine identifies the pattern without claiming the source. Akira may record movement and report observable repetition only. The entity should remain visually incomplete in its first reveal, and its repeated return to a patch below street level should become an unresolved tactical clue.
+The team must confirm the threshold and respond to an active cursed entity emerging from the maintenance passage. Keep Akira behind the marked line, with the team leader controlling any movement. Reina handles the front line, Lucien uses a limited Arcana barrier, and Seraphine identifies the pattern without claiming the source. Akira may record movement and report observable repetition only. The entity should remain visually incomplete in its first reveal, and its repeated return to a patch below street level should become an unresolved tactical clue.
 
 ## QA checklist
   [x] 54 narrative panels, sequential 01–54.
@@ -439,7 +439,7 @@ The team must confirm the threshold and respond to an active cursed entity emerg
   [ ] Miko does not join the field mission.
   [ ] Chapter 045 archive fragment, Chapter 047 sample, and district readings remain unlinked.
   [ ] Missing surveillance records remain unresolved and not attributed to sabotage.
-  [ ] Amaya, three requests, pendant, injury, Soren, and oael continuity preserved.
+  [ ] Amaya, three requests, pendant, injury, Soren, and Kael continuity preserved.
   [ ] English lettering remains separate from artwork.
 
    
