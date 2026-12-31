@@ -115,7 +115,7 @@ His gaze passes briefly over Akira's provisional badge. “A referral gets you t
 A few students turn toward Akira. He keeps his eyes on the headmaster.
 
 ### Panel 32
-Yuto says students are judged by what they do with what they learn, and by what their choices cost other people.
+Yuto says: “I judge you by what you do with what you learn—and what your choices cost other people.”
 
 ### Panel 33
 He warns that access to restricted research, field assignments, and advanced training is earned through separate reviews.
