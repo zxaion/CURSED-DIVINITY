@@ -1,6 +1,6 @@
 # CH076 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_076_crimson_vs_unwritten.md` — SHA `d7e9174afedaab6f5b4aa511b6fb1b00ffa2d086`
+**Source master:** `09_EPISODES/chapter_076_crimson_vs_unwritten.md` — SHA `5e4c71723649ee0e351ba5a65c8cd73eb79ffdbb`
 **Scope:** 50 narrative panels; exactly 16 fields per panel.
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling.
 **Environment references:** TEXT-LOCK ONLY — no approved recurring academy location sheet is verified. Do not invent one.
