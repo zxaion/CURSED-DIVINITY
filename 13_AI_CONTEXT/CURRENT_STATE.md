@@ -2095,3 +2095,11 @@ Last updated: 2026-12-30
 - [x] Verified 455 narrative panels and 455 matching 16-field visual locks across the batch: 50 panels each in Chapters 020–025, 55 in Chapter 026, and 50 each in Chapters 027–028; 7,280 lock fields total. Edited dialogue references were synchronized in corresponding visual locks.
 - [x] Canon safeguards preserved: Akira remains Stage 0 and injured; pendant remains passive/in Akira's custody; Amaya remains missing and off-page except for the non-identifying Chapter 026 scene; no Veil clue/identity, statue activation, special-character identity or early NULL GENESIS event was added.
 - **Production boundary:** Written scripts and visual specifications only. No artwork, lettering, visual QC, archival or publication release is implied.
+
+## 2026-12-31 — Chapters 029–037 handoff
+- Chapters 029–037 English master scripts are recorded as assistant-authored CANON under delegated creative authority; narrative beats were retained during this pass.
+- Chapter 030 visual-lock source SHA is synchronized with the current script.
+- Chapters 030–037 retain separate 16-field visual-lock coverage matching their narrative panel counts.
+- Chapter 029 remains a production-format exception: 50 sequential panels exist, but a separate 16-field visual-lock file is still required. Do not claim the batch has full visual-lock completion until this is resolved.
+- Story continuity remains: Astaroth attribution is limited to incomplete records; Akira remains Stage 0, injured, unclassified and observer-only; Amaya remains missing with her independent Chapter 034 beat; no new Veil clue, statue activation, special-character naming or NULL GENESIS event.
+- Next batch after resolving the Chapter 029 lock debt: Chapters 038–046, with special attention to the handover task in Chapter 038 and Kael's debut in Chapter 039.
