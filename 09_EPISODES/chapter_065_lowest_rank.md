@@ -2,12 +2,12 @@
 
 **Saga:** II — Arcane Academy  
 **Block:** The First Sun  
-**Script status:** English-master production script — development draft  
-**Narrative panel count:** 50  
+**Script status:** Assistant-authored CANON under delegated story-development authority — visual locks pending  
+**Narrative panel count:** 55  
 **Continuity source:** Chapters 061–064; Eidolon system; Batch 02 and Batch 09 character registers; Phase 20 Saga I carry-forward controls.
 
 ## Chapter intent
-Resolve the Chapter 064 ranking review without treating Akira's medically unassessed physical stations as failures. Give him the academy's lowest provisional cohort standing based only on completed eligible components. Introduce Shirome Akio as an intellectual rival whose planning is rigorous but limited by incomplete information. Preserve Hiroki's distinct status/ranking rivalry and Haruto's social-strategy function.
+Resolve the Chapter 064 ranking review without treating Akira's medically unassessed physical stations as failures. Give him the academy's lowest provisional cohort standing based only on completed eligible components. Introduce Shirome Akio as an intellectual rival whose planning is rigorous but limited by incomplete information. Preserve Hiroki's distinct status/ranking rivalry and Haruto's social-strategy function. Add a brief, non-identifying Amaya intercut that advances her independent response to the alignment sketch without revealing her location, captor, source, or recipient.
 
 ## Canon and continuity locks
 - Akira remains **PROVISIONAL — ASSESSMENT PENDING**, unclassified, and without an Eidolon path.
@@ -169,7 +169,22 @@ Elowen hands him the updated schedule. “Tomorrow's class is theory. No physica
 Across the courtyard, a classroom display lights up with the title **THE SIX EIDOLON DISCIPLINES**.
 
 ### Panel 50
-Akira closes his notebook and follows the posted route toward the lecture hall. His position is low, his classification remains blank, and the next step is still his to take. **END CHAPTER 065.**
+Akira closes his notebook and follows the posted route toward the lecture hall. His position is low, his classification remains blank, and the next step is still his to take.
+
+### Panel 51
+In a visually unidentifiable room, Amaya places the folded alignment sketch beside a blank sheet. Two fingers remain on the original.
+
+### Panel 52
+She copies only the two visible guide marks and the direction of their offset. The missing space between them stays empty.
+
+### Panel 53
+An unseen voice asks, “That still doesn't confirm the whole mark.”
+
+### Panel 54
+Amaya answers, “I didn't see the whole mark.”
+
+### Panel 55
+She slides the partial drawing out of frame. Her other hand keeps the folded original beneath her palm. **END CHAPTER 065.**
 
 ## End-state and QA
 - Akira receives the **lowest current provisional cohort band**, based only on completed written-judgment and observation components.
@@ -184,4 +199,4 @@ Akira closes his notebook and follows the posted route toward the lecture hall. 
 - Artwork, camera breakdown, image prompts, lettering, visual QC and publisher approval remain separate pending gates.
 
 ## Phase 20 re-audit — Chapter 065
-**Verdict: PASS WITH CONTROLS.** The 50 narrative panels are sequential (01–50) and within the 45–70 rule. Akira's lowest current provisional cohort band is based only on completed written/observation components; it is explicitly not a formal Eidolon rank. Physical stations remain NOT ASSESSED — CLEARANCE REQUIRED, not failed or scored as zero. Shirome Akio debuts as a student strategist whose model respects missing inputs; she is neither precognitive nor an administrator. Hiroki, Haruto, and Maren retain separate functions. No physical training, medical clearance, or power progression. No story rewrite was warranted.
+**Verdict: PASS WITH CONTROLS.** The original 50 academy panels remain sequential and preserve the audited ranking result. Five new closing panels (51–55) advance Amaya's independent thread through a carefully bounded decision: she shares only the two guide marks she can confirm and keeps her original sketch. This is the next agency beat after Chapter 057's five-panel scene; no location, source, captor, recipient or route is identified, and the sketch is not connected to any other evidence thread. Akira's lowest current provisional cohort band remains based only on completed written/observation components; physical stations remain NOT ASSESSED — CLEARANCE REQUIRED. No formal Eidolon rank, precognition, medical clearance, physical training or power progression is added.
