@@ -3,7 +3,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — The Awakening / The Broken Moon  
 **Block:** I — Chapters 001–030 (closing chapter)  
-**Status:** DRAFT — English master, newly authored from the Chapter 029 handoff and integrated canon under delegated creative authority  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates.
 **Target:** 50 vertical WEBTOON panels  
 **Chronology:** Direct continuation from Chapter 029; exact date, time and elapsed duration remain OPEN.  
 **Primary location:** Eclipse Order administrative registry, review booth and adjacent records corridor  
