@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Academy Tournament  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Follows Akira's second-round loss to Shirome; his medical restrictions remain active.  
 **Primary focus:** Akira develops a new combat-planning approach on paper: separate the opponent's observable action, the objective deadline, and the fallback cost before choosing a response.
@@ -130,7 +130,7 @@ Akira creates a blank column titled UNKNOWN. He leaves it empty rather than fill
 Maren notices that the page now has more space for uncertainty than for conclusions.
 
 ### Panel 40
-Akira says, “If I don't know, I need to leave room for not knowing.”
+Akira says, “I keep writing an answer there before I have one.”
 
 ### Panel 41
 Elowen Calder arrives with the administrative review notice. She confirms that the review remains open and no physical clearance has been issued.
@@ -151,7 +151,7 @@ Shirome suggests one more limitation: the framework cannot decide which value ma
 Akira adds a fourth line beneath the diagram: CHOICE AND CONSEQUENCE.
 
 ### Panel 47
-Reina says that when he is medically cleared, the first lesson will still be how to move safely—not how to win by reading a page.
+Reina says, “When you're cleared, don't mistake that page for footwork.”
 
 ### Panel 48
 Akira closes the folder. The framework is marked “PROVISIONAL — PAPER REVIEW ONLY.”
@@ -160,7 +160,7 @@ Akira closes the folder. The framework is marked “PROVISIONAL — PAPER REVIEW
 He places the tournament results behind it, keeping the original scores and corrections intact rather than rewriting his past performance.
 
 ### Panel 50
-The page shows four separate questions, several unanswered margins, and no technique name. Akira has found a way to prepare his thinking, not permission to fight. **END CHAPTER 079.**
+Akira closes the folder. The word UNKNOWN remains the largest entry on the page. **END CHAPTER 079.**
 
 ## End-state and QA
 - The roadmap's “new combat approach” beat is fulfilled as a provisional written combat-planning framework, not a physical technique or supernatural ability.
