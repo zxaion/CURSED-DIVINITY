@@ -107,3 +107,12 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Visual locks:** 48/48 panels with 16 fields each (768 total); source SHA synchronized; exact camera, dialogue, SFX and image-prompt checks pass.
 - **Continuity:** One public introductory Eidolon class with Soren present is permitted, with registration pending, and is separate from Chapter 038's supervised public-service handover observation.
 - **Production:** Akira and Soren approved identity references mapped; Candidate A–D remain text-lock-only where no approved sheet exists. Artwork, lettering, final visual QC, archival and chapter/release approval remain pending.
+
+## Verified written-specification closeout — Chapters 065–073 (2027-01-01)
+- **Active script files:** Chapters 065–073 are present in `09_EPISODES/`.
+- **Written status:** Assistant-authored CANON under delegated story-development authority. This is not artwork or publisher approval.
+- **Narrative panels:** Ch065 55 (P01–P50 academy sequence preserved, P51–P55 Amaya intercut); Ch066–072 50 each; Ch073 48. Total 453 sequential panels.
+- **Visual specifications:** Nine matching 16-field execution-lock documents cover 453/453 panels (7,248 fields). Source SHA, panel sequence, 16-field grouping, Field 6 and Field 13 presence, and visible-character sheet references were verified.
+- **Character-sheet use:** Per-panel identity assignments use approved sheets only for characters actually framed; no named sheet is assigned to anonymous roles. Environment/background remains text-locked where no approved location sheet exists.
+- **Continuity:** Akira's provisional/unclassified state and medical restrictions remain unchanged. NULL TRACE remains one involuntary, limited interruption with the redundant anchor holding; no repeat, control or recovery interval is added. Amaya's Chapter 065 intercut remains separate from all other evidence.
+- **Production boundary:** No artwork generation, lettering, final visual QC, asset archival, chapter completion or publication/release approval is claimed. The current approval log continues to show no chapter-level publisher completion approval for 065–073.
