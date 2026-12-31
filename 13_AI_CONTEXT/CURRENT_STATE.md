@@ -2161,3 +2161,4 @@ Last updated: 2026-12-30
 - Preserved anonymous observer/silhouette restrictions in Chapters 002–003 and 006–008. No Mirelle or Veil sheet is assigned to an unconfirmed silhouette.
 - Chapter 002 P01–P02 remain untouched. No narrative dialogue, plot beat or canon state was changed.
 - Verified 457/457 panels, 16 fields per panel (7,312 fields), sequential IDs and matching Field 6/Field 13 sheet paths for all named visible characters.
+- Added `11_VISUAL_BIBLE/CH002-010_CHARACTER_VISIBILITY_MATRIX.md`, a 457-row panel-by-panel index of visible cast, exact character-sheet attachments and crop restrictions.
