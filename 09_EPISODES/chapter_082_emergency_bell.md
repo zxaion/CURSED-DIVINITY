@@ -88,7 +88,7 @@ Akira asks the instructor whether he should help count the class. The instructor
 Akira uses the printed roster and the instructor's confirmed attendance list. He does not use a device or handle emergency equipment.
 
 ### Panel 26
-Maren checks the names against the people physically present. One student, Nao Fujita, is not in the group.
+Maren checks the names against the people physically present. Nao Fujita, listed on the linked attendance roster, is not among them.
 
 ### Panel 27
 The instructor checks the attendance record and confirms that Nao was marked present earlier in the morning.
@@ -100,7 +100,7 @@ Shirome compares the time of the last verified attendance with the corridor clos
 Daichi reports that the alternate safe hall's inventory remains unconfirmed. He recommends not redirecting the group unless staff verify the route and supplies.
 
 ### Panel 30
-A campus marshal arrives and confirms that Nao's class was transferred to the east lecture annex before the alarm.
+A campus marshal arrives and confirms that Nao's class group was transferred to the east lecture annex before the alarm.
 
 ### Panel 31
 The group is told that the east annex doors have sealed automatically. Staff are checking whether its occupants are inside the designated safe room.
