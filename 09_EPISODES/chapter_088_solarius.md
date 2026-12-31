@@ -8,7 +8,7 @@
 ## Panel-by-panel script
 
 ### Panel 1
-Akira lies awake. A narrow bar of morning light reaches the edge of his blanket.
+Akira lies in a plain patient gown. A narrow bar of morning light reaches the edge of his blanket.
 
 ### Panel 2
 His right hand twitches once. He leaves it open.
