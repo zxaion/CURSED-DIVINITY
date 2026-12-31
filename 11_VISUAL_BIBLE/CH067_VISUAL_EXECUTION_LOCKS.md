@@ -1,7 +1,7 @@
 # CHAPTER 067 — THE TRAINING GROUND — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_067_the_training_ground.md` — SHA `60cdbd330036b9fb2de695807017c92217b42df9`  
+**Source master:** `09_EPISODES/chapter_067_the_training_ground.md` — SHA `d018ef9006db6bbcd1b2354d20d895161dc89f6b`  
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
