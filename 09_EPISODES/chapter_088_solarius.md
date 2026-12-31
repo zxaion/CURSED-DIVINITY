@@ -93,7 +93,7 @@ Akira looks down at the light.
 **AKIRA:** I don't know how.
 
 ### Panel 27
-The glow strengthens. A narrow sunlit pattern crosses his jacket and collar.
+The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar.
 
 ### Panel 28
 The monitor alarm sounds.
