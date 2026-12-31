@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panels:** 45 (Panels 01–45, sequential)  
 **Primary location:** Eclipse Order curse-research observation suite  
 **POV:** Akira Kurogane
@@ -19,12 +19,12 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 - The three Akira-side requests remain distinct and unchanged: Chapter 028 Amaya search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow information request pending review.
 - Amaya remains missing and off-page from Akira's perspective. Her Chapter 043 transfer HOLD is separate, unknown to Akira, and not connected to this research.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
-- Soren's restricted-registry access suspension remains active; escort scope unchanged. Chapter 038 orientation slot still requires rescheduling.
+- Soren's restricted-registry access suspension remains active; escort scope unchanged. No replacement orientation session is scheduled after Chapter 038. Any future session requires a new request and approval.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected.
 - The field report introduced at the end concerns unexplained readings in a district; it does not identify a source, culprit, faction, or connection to the Chapter 045 index fragment.
 
 ## Visual execution contract
-- Premium Korean manhwa panel composition with Japanese anime character identity; clean strong lineart, painterly full color, cinematic but legible research-room geography.
+- Japanese manga character drawing and acting, vertical Webtoon panel composition, clean variable-weight linework, painterly full-color anime backgrounds, and legible research-room geography.
 - Establish one continuous suite: visitor line in foreground; observation glass and sealed sample chamber midground; monitoring desk and staff stations beyond; emergency isolation door at the far wall. Maintain screen direction.
 - The sample is a sealed inert residue specimen, not a creature in a jar. No living victim is displayed. Avoid body horror or procedural details that could be read as instructions for creating or weaponizing a curse.
 - Seraphine's capsule remains clipped securely to her belt and is not opened. Her ink-stained fingertips are a recurring visual detail.
@@ -93,7 +93,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 09
 **Camera:** Medium-wide, diagram display.
 **Visual:** Seraphine displays three separate abstract diagrams: a trace pattern, a bounded entity silhouette, and a site map with scattered contamination marks.
-**Dialogue:** Seraphine: “A signature is a trace pattern. An entity is an acting subject. Contamination describes a place affected by residue. Related evidence, different claims.”
+**Dialogue:** Seraphine: “A signature is a trace left behind. An entity is something acting. Contamination describes a place affected by residue. The records may overlap; the claims still need separate support.”
 **SFX:** CLICK.
 **Image prompt:** One integrated three-column research diagram: left, trace pattern; center, bounded entity silhouette; right, contaminated site map. Keep labels minimal and all three categories visually separate.
 
@@ -121,7 +121,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 13
 **Camera:** Insert record.
 **Visual:** Seraphine points to the blank field without touching the glass.
-**Dialogue:** Seraphine: “Because the collection team could not verify it. A blank field is not an invitation to invent an answer.”
+**Dialogue:** Seraphine: “The collection team couldn't verify the source.”
 **SFX:** TAP.
 **Image prompt:** Close-up blank source field and gloved pointing hand.
 
@@ -184,14 +184,14 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 22
 **Camera:** Two-shot, glass dividing frame.
 **Visual:** Akira listens; Seraphine stands on the staff side, the barrier remains visually dominant.
-**Dialogue:** Seraphine: “A person is not evidence inventory. Their safety, consent, and account matter.”
+**Dialogue:** Seraphine: “Their safety comes first. We explain what we know and ask what they're willing to share.”
 **SFX:** —
 **Image prompt:** Two-shot with strong boundary composition and quiet emotional weight.
 
 ### Panel 23
 **Camera:** Insert, three-step safety board.
 **Visual:** A staff-facing board shows broad stages only: isolate exposure, assess independently, obtain informed consent where possible.
-**Dialogue:** Seraphine: “Contain the risk. Assess what is actually present. Explain the uncertainty before asking for consent.”
+**Dialogue:** Seraphine: “We contain the risk first. Then we tell them what we know.”
 **SFX:** —
 **Image prompt:** High-level ethics checklist, no operational curse procedure.
 
@@ -205,7 +205,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 25
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine folds her arms, not defensive but deliberate.
-**Dialogue:** Seraphine: “Then the justification must be narrower, documented, reviewable, and limited to immediate protection. Incapacity is not permission for anything.”
+**Dialogue:** Seraphine: “Then we do only what's needed to protect them right now. Every step stays under review.”
 **SFX:** —
 **Image prompt:** Seraphine firm ethical stance, restrained pose.
 
@@ -226,7 +226,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 28
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine writes two competing interpretations in separate columns.
-**Dialogue:** Seraphine: “We preserve both hypotheses, state what would distinguish them, and avoid acting as if either is confirmed.”
+**Dialogue:** Seraphine: “We record both. Then we ask what evidence would separate them.”
 **SFX:** SCRITCH.
 **Image prompt:** Two-column research notes, ink-stained fingertips.
 
@@ -317,7 +317,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 41
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine hears them but does not look up from the pending request.
-**Dialogue:** Seraphine: “Curiosity is not a substitute for informed consent.”
+**Dialogue:** Seraphine: “You're still free to decline.”
 **SFX:** —
 **Image prompt:** Seraphine calm, firm, papers in foreground.
 
@@ -331,7 +331,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 43
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine stops writing and reads the report.
-**Dialogue:** Seraphine: “Do not merge those readings into one entity until the evidence supports it.”
+**Dialogue:** Seraphine: “Keep those readings separate. We haven't seen what connects them.”
 **SFX:** —
 **Image prompt:** Seraphine alert but controlled, pale-gold eyes.
 
@@ -345,7 +345,7 @@ Introduce Seraphine Noctis through a consequential ethical decision rather than 
 ### Panel 45
 **Camera:** Final wide, restrained push-in.
 **Visual:** Seraphine stands before the unresolved district grid while the sealed sample remains unchanged behind glass. The visual keeps the specimen and field report separate.
-**Dialogue:** Seraphine: “Then we investigate the evidence—not the story we want it to tell.”
+**Dialogue:** Seraphine: “Open a separate investigation file for the district readings.”
 **SFX:** LOW HUM.
 **Image prompt:** Seraphine framed between sealed sample and unresolved district grid, no causal link implied.
 ## Chapter-end state
