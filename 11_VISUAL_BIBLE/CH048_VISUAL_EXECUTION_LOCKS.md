@@ -1,7 +1,7 @@
 # CHAPTER 048 — FIELD ASSIGNMENT — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under the creator's delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_048_field_assignment.md` — SHA `d33a6ff24a057cfb472268241cbabb7a6cd3113b`
+**Source master:** `09_EPISODES/chapter_048_field_assignment.md` — SHA `4dd6f14fdde88614621d66bac03ed38ded4ab2bd`
 **Coverage:** 52 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting and variable-weight ink lines; full-color manga illustration with polished painterly anime-film backgrounds. Webtoon controls scroll rhythm only.
 **Primary location(s):** Eclipse Order briefing room; supervised transit corridor; departure bay
