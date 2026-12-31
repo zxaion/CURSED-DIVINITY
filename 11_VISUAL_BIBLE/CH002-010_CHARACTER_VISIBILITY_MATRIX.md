@@ -144,14 +144,14 @@
 | CH004-P24 | Alaric Voss (internal identity; in-story label: the visitor) | THE UNIDENTIFIED VISITOR — Alaric Voss.png | Alaric Voss — internal production identity for the in-story “visitor”; the reader-facing name remains undisclo |
 | CH004-P25 | Akira Kurogane; Alaric Voss (internal identity; in-story label: the visitor) | Akira.png; THE UNIDENTIFIED VISITOR — Alaric Voss.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH004-P26 | Alaric Voss (internal identity; in-story label: the visitor) | THE UNIDENTIFIED VISITOR — Alaric Voss.png | Alaric Voss — internal production identity for the in-story “visitor”; the reader-facing name remains undisclo |
-| CH004-P27 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH004-P27 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH004-P28 | Alaric Voss (internal identity; in-story label: the visitor) | THE UNIDENTIFIED VISITOR — Alaric Voss.png | Alaric Voss — internal production identity for the in-story “visitor”; the reader-facing name remains undisclo |
-| CH004-P29 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH004-P29 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH004-P30 | Akira Kurogane; Alaric Voss (internal identity; in-story label: the visitor) | Akira.png; THE UNIDENTIFIED VISITOR — Alaric Voss.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH004-P31 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH004-P31 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH004-P32 | Alaric Voss (internal identity; in-story label: the visitor) | THE UNIDENTIFIED VISITOR — Alaric Voss.png | Alaric Voss — internal production identity for the in-story “visitor”; the reader-facing name remains undisclo |
 | CH004-P33 | Alaric Voss (internal identity; in-story label: the visitor) | THE UNIDENTIFIED VISITOR — Alaric Voss.png | Alaric Voss — internal production identity for the in-story “visitor”; the reader-facing name remains undisclo |
-| CH004-P34 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH004-P34 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH004-P35 | Alaric Voss (internal identity; in-story label: the visitor) | THE UNIDENTIFIED VISITOR — Alaric Voss.png | Alaric Voss — internal production identity for the in-story “visitor”; the reader-facing name remains undisclo |
 | CH004-P36 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH004-P37 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
@@ -176,31 +176,31 @@
 | CH005-P03 | No character visible | — | No featured character in frame; location/prop insert only. Do not add a person unless explicitly described in  |
 | CH005-P04 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P05 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P06 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P06 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P07 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P08 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P09 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P10 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P10 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P11 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P12 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P12 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P13 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P14 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P15 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P16 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P17 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P18 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P19 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P20 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P21 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P22 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P23 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P19 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P20 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P21 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P22 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P23 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P24 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P25 | No character visible | — | No featured character in frame; location/prop insert only. Do not add a person unless explicitly described in  |
-| CH005-P26 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P27 | Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | — | Incidental commuter — non-recurring adult passerby, no character sheet. Ordinary contemporary clothing in neut |
+| CH005-P26 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P27 | Non-recurring extras (no sheet) | — | Incidental commuter — non-recurring adult passerby, no character sheet. Ordinary contemporary clothing in neut |
 | CH005-P28 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P29 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
-| CH005-P30 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P29 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
+| CH005-P30 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P31 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P32 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
 | CH005-P33 | Akira Kurogane | Akira.png | Akira Kurogane — attach approved sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and canonical outfi |
@@ -264,13 +264,13 @@
 | CH006-P41 | Akira Kurogane | Akira.png | Akira Kurogane: approved face, layered deep-black hair, deep-black eyes, youthful lean-athletic proportions; c |
 | CH006-P42 | No character visible | — | NONE — no character is visible in this panel. |
 | CH006-P43 | No character visible | — | NONE — no character is visible in this panel. |
-| CH006-P44 | Unidentified observer/silhouette (no sheet) | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
+| CH006-P44 | No named character-sheet assignment | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
 | CH006-P45 | Akira Kurogane | Akira.png | Akira Kurogane: approved face, layered deep-black hair, deep-black eyes, youthful lean-athletic proportions; c |
-| CH006-P46 | Unidentified observer/silhouette (no sheet) | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
+| CH006-P46 | No named character-sheet assignment | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
 | CH006-P47 | Akira Kurogane | Akira.png | Akira Kurogane: only his visible hand/forearm shown; no face, hair, or full-body description. png; md. |
-| CH006-P48 | Unidentified observer/silhouette (no sheet) | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
-| CH006-P49 | Unidentified observer/silhouette (no sheet) | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
-| CH006-P50 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira Kurogane: approved face, layered deep-black hair, deep-black eyes, youthful lean-athletic proportions; c |
+| CH006-P48 | No named character-sheet assignment | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
+| CH006-P49 | No named character-sheet assignment | — | One distant, unidentified tall humanlike silhouette only; keep face, clothing, age, gender, species, and affil |
+| CH006-P50 | Akira Kurogane | Akira.png | Akira Kurogane: approved face, layered deep-black hair, deep-black eyes, youthful lean-athletic proportions; c |
 | CH007-P01 | Amaya Kurogane | Amaya.png | Amaya Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; outfit authority |
 | CH007-P02 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; outfit authority |
 | CH007-P03 | Akira Kurogane | Akira.png | Akira Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; outfit authority |
@@ -279,16 +279,16 @@
 | CH007-P06 | Non-recurring extras (no sheet) | — | NO NAMED CHARACTER. Streetlight-focused low-angle insert. Pedestrians may appear only as indistinct background |
 | CH007-P07 | Akira Kurogane | Akira.png | Akira Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; outfit authority |
 | CH007-P08 | Amaya Kurogane | Amaya.png | Amaya Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; outfit authority |
-| CH007-P09 | Amaya Kurogane; Unidentified observer/silhouette (no sheet) | Amaya.png | Amaya Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; outfit authority |
+| CH007-P09 | Amaya Kurogane | Amaya.png | Amaya Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; outfit authority |
 | CH007-P10 | No character visible | — | NO CHARACTER VISIBLE. Akira POV of the Moon and rooftops only; no face, body, reflection or character sheet. |
 | CH007-P11 | Amaya Kurogane | Amaya.png | Amaya Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; outfit authority |
-| CH007-P12 | Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | — | ANONYMOUS NON-RECURRING PEDESTRIANS ONLY. A small crowd looking upward; no named character sheet and no distin |
-| CH007-P13 | Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | — | ONE ANONYMOUS PEDESTRIAN ONLY, primarily hand/phone. No named character, no identifiable face and no character |
-| CH007-P14 | Unidentified observer/silhouette (no sheet) | — | ONE ANONYMOUS PERSON'S PHONE/HAND ONLY. No named character, no identifiable face and no character sheet. |
+| CH007-P12 | Non-recurring extras (no sheet) | — | ANONYMOUS NON-RECURRING PEDESTRIANS ONLY. A small crowd looking upward; no named character sheet and no distin |
+| CH007-P13 | Non-recurring extras (no sheet) | — | ONE ANONYMOUS PEDESTRIAN ONLY, primarily hand/phone. No named character, no identifiable face and no character |
+| CH007-P14 | No named character-sheet assignment | — | ONE ANONYMOUS PERSON'S PHONE/HAND ONLY. No named character, no identifiable face and no character sheet. |
 | CH007-P15 | No character visible | — | NO CHARACTER VISIBLE. Moon and rooftops only. |
 | CH007-P16 | No character visible | — | NO CHARACTER VISIBLE. Streetlight sequence only; no character sheet. |
 | CH007-P17 | No character visible | — | NO CHARACTER VISIBLE. Pavement and signpost shadow only; no character sheet. |
-| CH007-P18 | Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | — | TWO ANONYMOUS NON-RECURRING PEDESTRIANS ONLY: one woman pausing and one companion checking on her. No named ch |
+| CH007-P18 | Non-recurring extras (no sheet) | — | TWO ANONYMOUS NON-RECURRING PEDESTRIANS ONLY: one woman pausing and one companion checking on her. No named ch |
 | CH007-P19 | Akira Kurogane | Akira.png | Akira Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; outfit authority |
 | CH007-P20 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; outfit authority |
 | CH007-P21 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; outfit authority |
@@ -312,7 +312,7 @@
 | CH007-P39 | Amaya Kurogane | Amaya.png | Amaya Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png; outfit authority |
 | CH007-P40 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; outfit authority |
 | CH007-P41 | No named character-sheet assignment | — | UNIDENTIFIED ROOFTOP FIGURE ONLY. Distant outline and roofline; do not attach Mirelle Sable or any other chara |
-| CH007-P42 | Unidentified observer/silhouette (no sheet) | — | UNIDENTIFIED ROOFTOP SILHOUETTE ONLY. No face, age, gender, hair, clothing detail, species, faction, insignia  |
+| CH007-P42 | No named character-sheet assignment | — | UNIDENTIFIED ROOFTOP SILHOUETTE ONLY. No face, age, gender, hair, clothing detail, species, faction, insignia  |
 | CH007-P43 | No character visible | — | NO CHARACTER VISIBLE. Akira POV of the lunar seam only. |
 | CH007-P44 | Akira Kurogane | Akira.png | AKIRA KUROGANE — hand/forearm and phone only. Approved identity sheet 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_0 |
 | CH007-P45 | No character visible | — | NO CHARACTER VISIBLE. Wide skyline and angle-dependent lunar seam only. |
@@ -329,7 +329,7 @@
 | CH008-P06 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Both visible. Akira: approved sheet and canonical black jacket, white T-shirt, black cargo joggers/blue straps |
 | CH008-P07 | Amaya Kurogane | Amaya.png | Amaya only; approved sheet and canonical daily outfit. Akira is off-panel and must not be described. png; md. |
 | CH008-P08 | Akira Kurogane | Akira.png | Only Akira's hand and small sleeve/forearm portion visible; no face, hair, eyes or full-body description. png; |
-| CH008-P09 | Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | — | Anonymous background students only, in non-distinct school clothing. No named recurring character or identity  |
+| CH008-P09 | Non-recurring extras (no sheet) | — | Anonymous background students only, in non-distinct school clothing. No named recurring character or identity  |
 | CH008-P10 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira Kurogane, approved face, layered black hair, deep-black eyes, lean-athletic proportions, canonical black |
 | CH008-P11 | Unidentified observer/silhouette (no sheet) | — | Watcher only; Akira is off-panel POV. Anonymous adult-sized human figure in plain dark neutral clothing; no fa |
 | CH008-P12 | Akira Kurogane | Akira.png | Akira only as featured character; approved identity and canonical outfit. png; canonical md. png; md. |
@@ -347,7 +347,7 @@
 | CH008-P24 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira partly visible in foreground; Akira Kurogane: approved face, messy layered deep-black hair, deep-black e |
 | CH008-P25 | Akira Kurogane | Akira.png | Akira's hand/forearm only; canonical black sleeve where visible. No face, hair or full-character description.  |
 | CH008-P26 | Akira Kurogane | Akira.png | Akira only, entering in canonical outfit with school bag. Akira Kurogane: approved face, messy layered deep-bl |
-| CH008-P27 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira only from behind; canonical hoodie silhouette and bag on same shoulder. Akira Kurogane: approved face, m |
+| CH008-P27 | Akira Kurogane | Akira.png | Akira only from behind; canonical hoodie silhouette and bag on same shoulder. Akira Kurogane: approved face, m |
 | CH008-P28 | Unidentified observer/silhouette (no sheet) | — | Watcher only; Akira is off-panel POV. Watcher: adult-sized anonymous human figure in plain dark neutral clothi |
 | CH008-P29 | Unidentified observer/silhouette (no sheet) | — | No character visible; camera is Akira's POV. Do not show watcher or Akira's face. |
 | CH008-P30 | Unidentified observer/silhouette (no sheet) | — | No character visible. Watcher is absent; do not show Akira or any other figure. |
@@ -357,7 +357,7 @@
 | CH008-P34 | Akira Kurogane | Akira.png | Akira only; approved face, black layered hair, deep-black eyes and canonical daily outfit. Akira Kurogane: app |
 | CH008-P35 | Akira Kurogane | Akira.png | Akira only, small figure in canonical outfit; no other person or source visible. Akira Kurogane: approved face |
 | CH008-P36 | Akira Kurogane | Akira.png | Akira's hand/forearm only; no face or full appearance description; canonical black sleeve where visible. png;  |
-| CH008-P37 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira partly visible from behind only; approved outfit silhouette. Akira Kurogane: approved face, messy layere |
+| CH008-P37 | Akira Kurogane | Akira.png | Akira partly visible from behind only; approved outfit silhouette. Akira Kurogane: approved face, messy layere |
 | CH008-P38 | Akira Kurogane | Akira.png | Akira only, approved facial identity and black hair/eye design. Akira Kurogane: approved face, messy layered d |
 | CH008-P39 | Akira Kurogane | Akira.png | Akira only; approved identity and canonical outfit. Akira Kurogane: approved face, messy layered deep-black ha |
 | CH008-P40 | No character visible | — | No character visible; Akira is off-panel POV. No character reference is required. |
@@ -371,7 +371,7 @@
 | CH008-P48 | Akira Kurogane | Akira.png | Akira only. Akira Kurogane: approved face, messy layered deep-black hair, deep-black eyes and lean-athletic pr |
 | CH008-P49 | Unidentified observer/silhouette (no sheet) | — | No identifiable character. One distant humanlike silhouette-like shape only; no approved character reference,  |
 | CH008-P50 | Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | THE RED-EYED STRANGER — Eryndor Kest.png | One isolated anonymous eye only. Use the approved Red-Eyed Stranger internal eye-design reference 11_VISUAL_BI |
-| CH009-P01 | Akira Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png | Akira only, full figure at a distance; two anonymous pedestrian silhouettes far in the background, with no ide |
+| CH009-P01 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira only, full figure at a distance; two anonymous pedestrian silhouettes far in the background, with no ide |
 | CH009-P02 | Akira Kurogane | Akira.png | Akira only, medium tracking view. Visible outfit: canonical predominantly solid-black zip-front hooded jacket  |
 | CH009-P03 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Only an indistinct humanlike stranger beside the kiosk, in neutral dark clothing; face and eye appearance are  |
 | CH009-P04 | Akira Kurogane | Akira.png | Akira only, tight facial crop. Only face, black hair and deep-black eyes are visible; do not describe his unse |
@@ -385,9 +385,9 @@
 | CH009-P12 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger only, medium close-up. Neutral dark clothing and partial face; eyes remain in shadow/ord |
 | CH009-P13 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira and stranger both visible in the walkway. Akira: approved identity and canonical predominantly solid-bla |
 | CH009-P14 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira and unidentified stranger both visible. Akira's canonical outfit and approved face; Stranger in neutral  |
-| CH009-P15 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira and stranger only as natural figures reflected in the mirror; no direct face detail beyond what the refl |
+| CH009-P15 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira and stranger only as natural figures reflected in the mirror; no direct face detail beyond what the refl |
 | CH009-P16 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | The stranger's reflected face only, distorted mildly by ordinary convex curvature; no clear signature feature  |
-| CH009-P17 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Keep the mirror as a soft blur only; no full stranger design. **Character/background separation:** the visible |
+| CH009-P17 | Akira Kurogane | Akira.png | Keep the mirror as a soft blur only; no full stranger design. **Character/background separation:** the visible |
 | CH009-P18 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger only in a medium frontal shot; dark neutral clothing, face concealed by angle/shadow, no |
 | CH009-P19 | Akira Kurogane | Akira.png | Akira only. Visible face, black hair/eyes and upper portion of canonical black jacket. Do not describe or atta |
 | CH009-P20 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira and unidentified stranger. Akira's canonical outfit where visible; stranger's face and eyes remain ordin |
@@ -404,9 +404,9 @@
 | CH009-P31 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | The stranger and a partial portion of Akira only. The stranger's red eyes are established; Akira's clothing fr |
 | CH009-P32 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira and a partial stranger hand/arm at the loosened jacket grip; faces only if actually within crop. Do not  |
 | CH009-P33 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira and a few evacuating pedestrians only; the stranger is not in this frame. Akira's canonical outfit as vi |
-| CH009-P34 | Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | THE RED-EYED STRANGER — Eryndor Kest.png | The stranger's fragmented silhouette only through wet glass; no clear facial detail or eye appearance. Do not  |
+| CH009-P34 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | The stranger's fragmented silhouette only through wet glass; no clear facial detail or eye appearance. Do not  |
 | CH009-P35 | Akira Kurogane; Non-recurring extras (no sheet) | Akira.png | Akira and several ordinary pedestrians. Akira's canonical outfit where visible; no stranger in this frame. Do  |
-| CH009-P36 | Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger alone at the fully open exit doorway. At this distance, show only the human silhouette,  |
+| CH009-P36 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger alone at the fully open exit doorway. At this distance, show only the human silhouette,  |
 | CH009-P37 | Akira Kurogane | Akira.png | Akira only. Approved face, messy black hair, black eyes and visible canonical hoodie collar. Do not describe o |
 | CH009-P38 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira outside in the foreground and the stranger at the open threshold in the background. Describe only clothi |
 | CH009-P39 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | The stranger's upper face and deep crimson eyes only; no neck mark, ear ornament, full figure or Akira. The ap |
@@ -420,7 +420,7 @@
 | CH009-P47 | Akira Kurogane | Akira.png | Akira's hand and phone only; no face or full outfit. Do not describe or attach visual identity references for  |
 | CH009-P48 | Akira Kurogane | Akira.png | Phone in foreground, Akira's hand only if visible; no face required. Do not describe or attach visual identity |
 | CH009-P49 | Akira Kurogane | Akira.png | Akira's face and phone at ear; approved face, hair and black eyes, canonical outfit collar only. Do not descri |
-| CH009-P50 | Akira Kurogane; Unidentified observer/silhouette (no sheet) | Akira.png | Akira Kurogane is visible only as a partial shoulder/arm silhouette. Canonical black zip-front hooded jacket w |
+| CH009-P50 | Akira Kurogane | Akira.png | Akira Kurogane is visible only as a partial shoulder/arm silhouette. Canonical black zip-front hooded jacket w |
 | CH010-P01 | Akira Kurogane | Akira.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
 | CH010-P02 | Akira Kurogane | Akira.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P03 | Akira Kurogane | Akira.png | Akira Kurogane — only the visible hand/forearm and black jacket sleeve. png; md. |
@@ -431,16 +431,16 @@
 | CH010-P08 | Amaya Kurogane | Amaya.png | Amaya Kurogane — approved face/shoulder crop: silver-lavender hair, violet eyes and dark-violet star earrings; |
 | CH010-P09 | Akira Kurogane | Akira.png | Akira Kurogane — approved face/shoulder crop: messy layered deep-black hair and deep-black eyes; only the visi |
 | CH010-P10 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
-| CH010-P11 | Akira Kurogane; Amaya Kurogane; Unidentified observer/silhouette (no sheet); Non-recurring extras (no sheet) | Akira.png; Amaya.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
-| CH010-P12 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — distant full-body figure in the approved black zip-front jacket, white T-shirt and dark cargo |
+| CH010-P11 | Akira Kurogane; Amaya Kurogane; Non-recurring extras (no sheet) | Akira.png; Amaya.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
+| CH010-P12 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — distant full-body figure in the approved black zip-front jacket, white T-shirt and dark cargo |
 | CH010-P13 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger — visible face and silver-white layered hair only; pale cool-toned skin and narrow refin |
-| CH010-P14 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
+| CH010-P14 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P15 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
-| CH010-P16 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
+| CH010-P16 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
 | CH010-P17 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P18 | Akira Kurogane | Akira.png | Akira Kurogane — approved face/shoulder crop: messy layered deep-black hair and deep-black eyes; only the visi |
-| CH010-P19 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
-| CH010-P20 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
+| CH010-P19 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
+| CH010-P20 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
 | CH010-P21 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger — visible face and silver-white layered hair only; pale cool-toned skin and narrow refin |
 | CH010-P22 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P23 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger — only the visible eyes and upper bridge of the nose; natural dark eyes, with no superna |
@@ -449,7 +449,7 @@
 | CH010-P26 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P27 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P28 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
-| CH010-P29 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
+| CH010-P29 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
 | CH010-P30 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P31 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P32 | Amaya Kurogane | Amaya.png | Amaya Kurogane — only the visible hand/forearm; cool-lavender cardigan cuff only if inside the crop. png; md. |
@@ -460,9 +460,9 @@
 | CH010-P37 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P38 | Red-Eyed Stranger (internal identity: Eryndor Kest) | THE RED-EYED STRANGER — Eryndor Kest.png | Unidentified stranger — visible head and upper-body crop; pale cool-toned skin, silver-white layered hair, nar |
 | CH010-P39 | Amaya Kurogane | Amaya.png | Amaya Kurogane — approved face/shoulder crop: silver-lavender hair, violet eyes and dark-violet star earrings; |
-| CH010-P40 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
+| CH010-P40 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
 | CH010-P41 | Akira Kurogane; Amaya Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; Amaya.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
-| CH010-P42 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest); Unidentified observer/silhouette (no sheet) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved face/shoulder crop: messy layered deep-black hair and deep-black eyes; only the visi |
+| CH010-P42 | Akira Kurogane; Red-Eyed Stranger (internal identity: Eryndor Kest) | Akira.png; THE RED-EYED STRANGER — Eryndor Kest.png | Akira Kurogane — approved face/shoulder crop: messy layered deep-black hair and deep-black eyes; only the visi |
 | CH010-P43 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved upper-body identity: messy layered deep-black hair, deep-black eyes; canonical black |
 | CH010-P44 | Akira Kurogane | Akira.png | Akira Kurogane — approved face/shoulder crop: messy layered deep-black hair and deep-black eyes; only the visi |
 | CH010-P45 | Akira Kurogane; Amaya Kurogane | Akira.png; Amaya.png | Akira Kurogane — approved full-body identity: messy layered deep-black hair, deep-black eyes, tall lean-athlet |
