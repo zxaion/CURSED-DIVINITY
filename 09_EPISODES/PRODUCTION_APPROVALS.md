@@ -59,3 +59,12 @@
 - **Injury lock:** Chapter 010 bruise = RIGHT shoulder; Chapter 011 impact = LEFT shoulder and LEFT side; cut = RIGHT palm. Chapter 012 and 024 contain no contradictory side assignment.
 - **Production boundary:** Artwork generation, lineart, color, lettering/layout, final visual QC, archival and publication release remain separate pending gates.
 - **Approval authority:** Creator's explicit instruction, 2026-12-30.
+
+
+## Script audit and revision — Chapters 002–010 (2026-12-31)
+
+- **Authority:** Creator explicitly directed the assistant to audit and revise Chapters 002–010 directly in the repository under delegated story-development authority. No further story approval checkpoint is required for this revision pass; panel visualization/artwork remains a separate creator-review stage.
+- **Scope:** Narrative and dialogue revisions, matching 16-field visual-lock synchronization, Chapter 002 panel-ID repair, and continuity correction in Chapters 002–010.
+- **Status:** Assistant-authored CANON revision under delegated authority, 2026-12-31. Earlier publisher/creator script approvals remain historical approvals of their previous snapshots only; they do not certify this revised wording or generated artwork.
+- **Canon safeguards:** Chapter 001 remains unchanged. Akira remains Stage 0 through Chapter 010. Amaya's Chapter 010 silver pulse remains accidental and incomplete. Chapter 007 now shows Amaya retrieving the still-inactive pendant from its established drawer before the street sequence; no new pendant function is introduced. The Chapter 007 rooftop observer remains silent and unidentified. Chapter 009 ends on Akira's unanswered call; its prior off-panel repeated voice is removed.
+- **Production boundary:** No artwork, lettering, final visual QC, asset archival, chapter-completion or publication approval is implied by this script revision.
