@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
 **Production language:** English master  
-**Status:** CANON — assistant authored English master under the creator's delegated story development authority; artwork, lettering, final visual QC and publication remain separate gates
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panels:** 52 (Panels 01–52, sequential)  
 **POV:** Akira Kurogane  
 **Primary locations:** Eclipse Order briefing room; supervised transit corridor; departure bay
@@ -28,7 +28,7 @@ Assemble the first supervised field team and establish its mission objectives, i
   Chapter 045 archive fragment, Chapter 047 laboratory specimen, monitoring discrepancy, and district readings remain unlinked.
 
 ## Visual execution contract
-  Premium Korean manhwa composition, Japanese anime character identity, strong clean lineart and full color painterly finish.
+- Japanese manga visual language; vertical Webtoon scroll paneling; expressive character acting, variable-weight ink linework and full-color painterly anime-film backgrounds.
   Briefing room geography: long central table with district map; wall display at rear; team leader at head; Reina and Lucien on one side; Seraphine at the evidence display; Soren beside Akira near the door; Miko in a supervised visitor alcove. Kael is visible briefly near the far side doorway.
   Keep Akira physically behind the table boundary and near Soren. No tactical gear implying combat readiness.
   The district map shows a bounded urban service district, several reading marks, a blank surveillance record strip, and maintenance access routes. Do not label a real world place.
