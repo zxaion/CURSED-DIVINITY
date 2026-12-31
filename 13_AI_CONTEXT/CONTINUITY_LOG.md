@@ -2051,6 +2051,6 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Chapter 086 amber/gold trace and heat spike are unexplained. Chapter 087 solar-symbol perception is internal/dreamlike, with no voice, entity or explanation.
 - Chapter 088 first SOLARIUS awakening is incomplete Classic Radiance. Chapter 089 shows unstable intensity; Chapter 090 involuntary flare; Chapter 091 one supervised Radiant Edge output at approx. 1 m for less than one second. It cuts a pre-scored ceramic strip once; repeat use is not established.
 - SOLARIUS costs: rapid heat rise, acute fatigue and worsened right-hand tremor. It does not heal the left forearm, restore fine-motor control or remove NULL TRACE strain. No armour mastery, healing, flight, projectile, area effect or repeatable attack.
-- Amaya's Chapter 086 intercut advances her independent thread: she retains the original drawing and refuses to overstate the partial copy. The unseen voice remains anonymous and unconnected to Veil.
+- Amaya's Chapter 086 intercut advances her independent thread: she retains the original drawing and refuses to overstate the partial copy. Amaya's line is self-directed; no additional speaker or identity clue appears.
 - Nao's location/condition remain unknown. The east-wing support fault is not attributed to sabotage or supernatural action.
 - The copied-key audit, Kanda's claim, the sealed-hall access failure and the structural fault remain separate evidence threads.
