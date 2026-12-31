@@ -366,13 +366,13 @@ Akira briefly sees pale symbols suspended in the sky, but cannot retain their ex
 - **Image prompt:** Very distant unidentified humanlike observer on a rooftop looking toward the lunar disturbance below, no face, no insignia, no recognizable clothing, no aura, no text.
 
 ### PANEL 42
-- **Camera:** Extreme long shot, observer silhouette.
-- **Visual:** The observer remains a still silhouette against the sky. No other figure, device, or recipient is visible.
-- **Dialogue:** NONE
-- **SFX:** None.
-- **Image prompt:** Extreme long shot of an unidentified rooftop observer in silhouette, head lowered slightly as if delivering a quiet report, city and Moon in distance, no visible communication device, no identity details, no text.
+- **Camera:** Extreme long shot, static rooftop silhouette.
+- **Visual:** The observer remains motionless on the distant rooftop, facing the lunar disturbance. No other figure, device, recipient or identifying detail is visible.
+- **Dialogue:** None.
+- **SFX:** Wind over rooftops.
+- **Image prompt:** Extreme long shot of one anonymous humanlike silhouette standing still on a distant rooftop beneath the night sky, facing the lunar distortion. No head-lowering gesture, communication device, second figure, insignia or readable details. Japanese manga illustration, restrained atmospheric lighting, no text.
+- **Continuity:** This panel does not establish communication or an explanatory statement. The observer remains unidentified and separate from every earlier watcher unless a later chapter proves otherwise.
 
-## Sequence E — The broken moon (Panels 43–50)
 
 ### PANEL 43
 - **Camera:** Akira POV, upward.
@@ -454,7 +454,7 @@ Akira briefly sees pale symbols suspended in the sky, but cannot retain their ex
 - **Pendant resemblance:** The final sky seam briefly resembles the pendant's engraved symbol. This does not establish that the pendant caused or projected the event.
 
 ### Unidentified observer
-- **Observed statement:** “The lunar seal has reacted.”
+- **Observed action:** Remains a distant, motionless silhouette facing the lunar disturbance; no communication or spoken report is shown.
 - **Identity/faction/species/recipient:** OPEN.
 - **Connection to Chapter 006 rooftop silhouette, Chapter 002 watcher, and Chapter 004 visitor:** NOT CONFIRMED.
 
@@ -463,7 +463,7 @@ Akira briefly sees pale symbols suspended in the sky, but cannot retain their ex
 - Why does it appear differently from different viewing angles and camera devices?
 - What did Amaya whisper?
 - What is the meaning of the pendant-like pattern?
-- Who is the observer, and what does “lunar seal” mean to them?
+- Who is the observer, and what was the observer watching for?
 - Is the observer the same individual seen in earlier chapters? OPEN.
 
 ## 6. Production and lettering QC
@@ -725,9 +725,9 @@ This pass supplements the existing script without replacing its dialogue, SFX, o
 - **Continuity/QC:** No face, outfit, age, gender, species, insignia, faction or link to earlier observers.
 
 **PANEL 42**
-- **Camera/composition:** Extreme long shot on same roof and observer, slight head-lowering gesture only.
-- **Pose/acting:** The line is delivered quietly to an off-panel recipient; no device shown.
-- **Continuity/QC:** Keep exact anonymous silhouette; no visible recipient, comms device or added dialogue.
+- **Camera/composition:** Extreme long shot on the same roof and observer; the figure remains completely still.
+- **Pose/acting:** No gesture, speech or communication is shown.
+- **Continuity/QC:** Keep the anonymous silhouette; no visible recipient, device or identifying detail.
 
 **PANEL 43**
 - **Camera/composition:** Akira POV upward; Moon and seam visible more sharply from this particular angle.
@@ -821,24 +821,24 @@ This pass supplements the existing script without replacing its dialogue, SFX, o
 15. **Continuity handoff:** Carry forward screen positions, outfit, hand used, prop location, background geometry, time, and character knowledge from preceding panel. Change only what this panel explicitly changes. Hand off resulting state to Panel 02; no prop teleportation or unmotivated axis reversal. Panel 01 establishes sequence geography and initial prop state.
 16. **QC acceptance criteria:** (a) Correct identity and canonical outfit; (b) camera/blocking match scripted beat; (c) face, hands, anatomy pass; (d) exact dialogue/SFX preserved and absent from art; (e) no prohibited reveal/effect; (f) adjacent-panel continuity passes. Establish street layout, shop signs abstract and unreadable; no moon seam yet.
 
-### PANEL 01 — 16-FIELD VISUAL LOCK
+### PANEL 02 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 007-01. Before leaving home, Amaya retrieves the old pendant from its familiar drawer. This bridges its established storage in Chapters 003–004 with its later appearance in this chapter.
-2. **Scroll function and format:** Tall vertical establishing/action panel, approximately 2:3. **Background BG-3:** retain the hallway cabinet, adjoining doorway and room geography; omit incidental household detail. Webtoon controls scroll layout only; illustration remains Japanese manga.
-3. **Location and time:** Kurogane apartment hallway beside the familiar cabinet, early evening, immediately before Akira and Amaya leave home.
-4. **POV and camera:** Objective eye-level wide-medium shot from the living-area side, 35 mm feel; maintain the established apartment axis.
-5. **Composition and blocking:** Cabinet and open drawer occupy the lower-left midground; Amaya stands screen-right in three-quarter profile; adjoining room doorway remains visible behind her to establish where Akira is without showing him. Keep pendant and hand legible but small.
-6. **Character identity and appearance:** Amaya Kurogane only. Approved face; long voluminous silver-lavender layered hair; violet eyes; dark-violet star earrings; mature-young facial identity. Canonical outfit: cool lavender knitted cardigan, plain black high-neck top, black pleated skirt, black tights, understated black shoes. Attach the approved Amaya character sheet and the canonical daily outfit reference.
-7. **Pose and action:** Amaya lifts the pendant by its chain with her RIGHT hand from the folded dark wrapping. Her LEFT hand rests on the open drawer edge. Her torso angles toward the cabinet; her head turns slightly toward the adjoining room. Capture only this instant.
-8. **Expression and performance:** Quietly guarded. Her eyes flick toward the adjoining room; brows barely tighten; lips closed. No dramatic fear or smile.
-9. **Environment and props:** Familiar hallway cabinet and drawer established in Chapter 004; folded dark wrapping remains inside. The pendant is small, old and unlit. Preserve the apartment's modest contemporary design. **Background rendering:** BG-3; render the cabinet, hallway and adjoining doorway clearly, but omit decorative clutter.
-10. **Lighting and palette:** Warm ordinary early-evening practical light from the living area; soft cool hallway shadow; no supernatural rim light.
-11. **Motion and effects:** A single hand-lift and slight chain movement only. No glow, aura, symbol projection, pulse, sound effect from the pendant or other supernatural response.
-12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: Soft drawer slide; faint chain movement. Add lettering separately; no text inside generated art.
-13. **Image-generation prompt:** Japanese manga illustration with expressive natural character acting and variable-weight ink linework, full-color painterly anime environment; vertical Webtoon paneling only. Early-evening Kurogane apartment hallway. Wide-medium eye-level view from living-area side, 35 mm feel. Familiar hallway cabinet and open drawer lower-left; Amaya screen-right in three-quarter profile; adjoining room doorway visible behind her. Amaya Kurogane with approved silver-lavender hair, violet eyes, dark-violet star earrings, canonical cool lavender cardigan, black high-neck top, black pleated skirt, black tights and understated black shoes. Her RIGHT hand lifts a small old pendant by its chain from folded dark wrapping; LEFT hand rests on drawer edge. She glances toward the adjoining room. Warm practical light and restrained cool shadows. BG-3: keep only the cabinet, hallway and doorway spatial anchors. No rendered lettering, speech balloons, SFX glyphs, readable text, logo or watermark.
-14. **Negative prompt / prohibitions:** No Akira visible; no extra person; no new artifact design; no engraving close-up; no symbol, glow, aura, activation, pulse or supernatural reaction; no pendant already worn; no changed cabinet or wrapping; no outfit drift; no generated text.
-15. **Continuity handoff:** The pendant leaves the drawer with Amaya. Before P02, she conceals it beneath her black high-neck top; no chain remains visible. Akira has not seen it. The drawer is left closed.
-16. **QC acceptance criteria:** Amaya's identity/outfit match; right hand lifts chain; left hand rests on drawer; pendant emerges from dark wrapping; same cabinet geography; no supernatural effect or visible Akira.
+1. **Panel ID and story beat:** 007-02. Amaya walks with Akira through the commercial lane, carrying a shopping bag while the pendant remains concealed beneath her top; Akira is unaware.
+2. **Scroll function and format:** Medium vertical side-tracking two-shot, approximately 4:5. **Background BG-2:** retain only street, shopfront and walking-route anchors; simplify everything else. Webtoon controls scroll layout only; illustration remains Japanese manga.
+3. **Location and time:** Neighborhood commercial lane, early evening, immediately after the apartment departure in P01.
+4. **POV and camera:** Objective medium two-shot, side tracking at waist-to-head height, 40 mm natural perspective; preserve the sequence screen direction.
+5. **Composition and blocking:** Akira and Amaya move screen-left to screen-right. Amaya carries one small shopping bag in her outside hand; Akira walks beside her, phone in hand. Frame both from waist up; no visible chain or pendant.
+6. **Character identity and appearance:** Akira Kurogane: approved face, layered deep-black hair, black eyes; canonical predominantly black zip-front hooded jacket with one narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with blue straps and side pockets, black-white-blue high-top sneakers. Amaya Kurogane: approved face, long silver-lavender hair, violet eyes, dark-violet star earrings; cool lavender knitted cardigan, black high-neck top, charcoal/black pleated skirt, black tights, understated black shoes. Attach approved character sheets and canonical outfit references.
+7. **Pose and action:** Amaya walks naturally with the shopping bag in her outside hand; the pendant is concealed beneath her black high-neck top, with no chain visible. Akira glances down at his phone as they walk. Their shoulders remain relaxed; no hand reaches toward the pendant.
+8. **Expression and performance:** Akira is casually distracted. Amaya answers with a small knowing side glance; keep her guardedness subtle, not fearful.
+9. **Environment and props:** Ordinary commercial lane, shopfronts, sidewalk and distant intersection. Props: Akira's phone and Amaya's small shopping bag only. Pendant remains concealed under clothing; no visible chain. **Background rendering:** BG-2; retain only route and storefront anchors.
+10. **Lighting and palette:** Natural early-evening ambient light, soft street reflections, consistent with the time established in P01.
+11. **Motion and effects:** Ordinary walking and slight bag movement only. No lunar anomaly, glow, aura or supernatural effect yet.
+12. **Dialogue / narration / SFX:** Akira: “You could've asked me to carry that.” Amaya: “You were busy investigating the internet.” SFX: Footsteps. Lettering added separately.
+13. **Image-generation prompt:** Full-color Japanese manga side-tracking medium two-shot of Akira and Amaya walking screen-left to screen-right along a lived-in neighborhood commercial lane at early evening. Amaya carries one small shopping bag in her outside hand; the old pendant is fully hidden beneath her black high-neck top and no chain is visible. Akira walks beside her, glancing at his phone, unaware she retrieved the pendant. Preserve approved identities and canonical outfits: Akira's black zip hoodie, white T-shirt, black cargo joggers with blue straps and black-white-blue high-tops; Amaya's silver-lavender hair, violet eyes, star earrings, lavender cardigan, black high-neck top, black pleated skirt and black tights. Natural sibling banter, subtle expressions, BG-2 simplified shopfront/sidewalk anchors, ordinary street light. Japanese manga character acting and variable-weight linework; vertical Webtoon paneling only. No lettering, speech balloons, SFX text, readable signage, logo or watermark.
+14. **Negative prompt / prohibitions:** No visible pendant, chain, necklace, exposed jewelry at neckline, glow, symbol, aura, activation or transformation; no outfit drift, extra bag, duplicate phone, extra people, readable signs or generated text.
+15. **Continuity handoff:** P01 shows Amaya taking the pendant from the drawer. It remains hidden beneath her top through the street sequence until she deliberately reaches beneath her collar in P35. Akira remains unaware.
+16. **QC acceptance criteria:** Correct identities and outfits; bag remains in Amaya's outside hand; phone remains with Akira; pendant and chain are fully concealed; direction and street geography stay consistent; no supernatural effect.
 
 
 ### PANEL 03 — 16-FIELD VISUAL LOCK
@@ -1740,26 +1740,23 @@ This pass supplements the existing script without replacing its dialogue, SFX, o
 
 ### PANEL 42 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** 007-42. The observer remains a still silhouette against the sky. No other figure, device, or recipient is visible. Purpose: advance the established mystery or sibling beat without adding information.
-2. **Scroll function and format:** Vertical Webtoon scroll paneling, mobile-first. Vary height and whitespace against adjacent panels; use a tall 9:16 reveal/establishing beat, a compact 4:5 close-up/insert, or a standard 4:5 panel according to this shot. Webtoon governs layout only; illustration style is Japanese manga. **Background BG-2:** retain only the named continuity anchors and simplify the surrounding setting.
+1. **Panel ID and story beat:** 007-42. A distant observer remains motionless on a rooftop, facing the lunar disturbance; no report or communication is shown.
+2. **Scroll function and format:** Tall vertical extreme-long-shot hold, approximately 2:3. **Background BG-2:** retain rooftop silhouette, roofline and lunar viewing direction; simplify the rest. Webtoon controls scroll layout only; illustration remains Japanese manga.
+3. **Location and time:** Separate distant rooftop within the same city skyline, exterior night, concurrent with the lunar distortion.
+4. **POV and camera:** Objective extreme long shot from street level, compressed 100–135 mm feel; no camera movement.
+5. **Composition and blocking:** Small anonymous silhouette stands on the established roofline, positioned against a dark section of sky; the lunar disturbance remains distant. The figure's body and head stay still. Preserve the same skyline direction as P41.
+6. **Character identity and appearance:** One unidentified humanlike silhouette only. No face, age, gender, hair, clothing detail, species, faction, insignia or character-sheet identity can be read at this distance.
+7. **Pose and action:** The observer stands motionless, facing the lunar disturbance. No head turn, hand signal, device use, speech or interaction with anyone outside the frame.
+8. **Expression and performance:** No facial expression is visible or inferable.
+9. **Environment and props:** Distant rooftop edge, skyline and night sky only. No communication device, second person, vehicle or readable sign. **Background rendering:** BG-2; retain silhouette and roofline; simplify incidental buildings.
+10. **Lighting and palette:** Natural night exposure with restrained city glow; no spotlight or supernatural rim light on the observer.
+11. **Motion and effects:** Natural wind only. The lunar seam is visible in the wider sky if the composition permits; no new effect is emitted by the observer.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: Wind over rooftops. Add lettering separately; no text inside generated art.
+13. **Image-generation prompt:** Japanese manga illustration, extreme long shot of one anonymous humanlike silhouette standing motionless on a distant rooftop beneath the night sky, facing the lunar distortion. Only the roofline, distant skyline and broad sky are visible. No face, no identifiable clothing, no insignia, no head-lowering gesture, no communication device, no second figure and no recipient. Restrained natural city glow, BG-2 simplified skyline, variable-weight ink linework, vertical Webtoon panel layout only. No text, lettering, balloons, logo or watermark.
+14. **Negative prompt / prohibitions:** No implied conversation, reporting gesture, head movement, hand signal, phone, radio, receiver, additional watcher, faction marker, face reveal, aura, magic, symbol, portal, lunar debris, generated text or watermark.
+15. **Continuity handoff:** Observer remains unidentified. Do not link it to the Chapter 002 watcher, Chapter 006 rooftop silhouette, Chapter 008 watcher, Chapter 009 entity or Chapter 004 visitor. The chapter proceeds to the lunar seam without confirming a reporting chain.
+16. **QC acceptance criteria:** One distant silhouette; still pose; no recipient/device; no speech; skyline direction matches P41; lunar phenomenon stays separate from the observer.
 
-3. **Location and time:** Neighborhood commercial lane, intersection, side street, and rooftop skyline; exterior early evening into night; ordinary weather unless wind is explicitly scripted. Keep the commercial lane, intersection, side street, rooftop, and lunar viewing axis spatially consistent.
-4. **POV and camera:** Extreme long shot, observer silhouette. Maintain sequence master axis and screen direction. Use objective POV unless source explicitly identifies character POV or over-shoulder. Keep lens perspective plausible.
-5. **Composition and blocking:** Extreme long shot on same roof and observer, slight head-lowering gesture only. Separate foreground, subject, and background; preserve headroom, safe crop around face/hands/props, and scripted gaze direction. **Background separation:** retain only the named continuity anchors and simplify the surrounding setting; keep character and story-critical prop contrast above environmental detail.
-
-6. **Character identity and appearance:** Akira Kurogane: approved face, layered deep-black hair, black eyes, stable youthful proportions; predominantly black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. Amaya Kurogane when visible: approved silver-lavender hair, violet eyes, star-shaped earrings, cool lavender-purple cardigan, black high-neck top, charcoal/black pleated skirt, black tights, understated black shoes. Only include characters explicitly visible in this panel. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE until approved PNGs are attached.
-7. **Pose and action:** The line is delivered quietly to an off-panel recipient; no device shown. The observer remains a still silhouette against the sky. No other figure, device, or recipient is visible. Capture only this instant. Specify visible torso/head orientation, limb placement, hand used, contact point, and weight distribution; five-finger anatomy and natural balance required.
-8. **Expression and performance:** Use specific, readable Japanese manga facial acting. Brows, eyelids, pupils, mouth, jaw and posture must visibly communicate the beat; avoid blank, identical or repeatedly neutral faces. Exaggerate only when motivated by the scene.
-9. **Environment and props:** Keep the commercial lane, intersection, side street, rooftop, and lunar viewing axis spatially consistent. The observer remains a still silhouette against the sky. No other figure, device, or recipient is visible. Preserve architecture, furniture, phone/notebook/shopping bag/pendant/streetscape as applicable; maintain object count, material, position, and condition. Do not add unlisted props. **Background rendering:** BG-2; retain only the named continuity anchors and simplify the surrounding setting.
-
-10. **Lighting and palette:** Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. Match stated time of day and adjacent-panel exposure; no unmotivated palette shift.
-11. **Motion and effects:** Only the scripted streetlight flicker, angle-dependent optical seam, localized refractive fold, brief shadow anomaly, abstract pale shapes, or natural wind when explicitly present; otherwise NONE. Never imply a physical lunar crack or pendant activation.
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: NONE Exact SFX/ambience: None. Add text only during lettering; never render text in the image.
-13. **Image-generation prompt:** Extreme long shot of an unidentified rooftop observer in silhouette, head lowered slightly as if delivering a quiet report, city and Moon in distance, no visible communication device, no identity details, no text. Akira Kurogane: approved face, layered deep-black hair, black eyes, stable youthful proportions; predominantly black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. Amaya Kurogane when visible: approved silver-lavender hair, violet eyes, star-shaped earrings, cool lavender-purple cardigan, black high-neck top, charcoal/black pleated skirt, black tights, understated black shoes. Only include characters explicitly visible in this panel. TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE until approved PNGs are attached. The observer remains a still silhouette against the sky. No other figure, device, or recipient is visible. Composition: Extreme long shot on same roof and observer, slight head-lowering gesture only. Pose: The line is delivered quietly to an off-panel recipient; no device shown. Environment: Keep the commercial lane, intersection, side street, rooftop, and lunar viewing axis spatially consistent. Lighting: Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. owner-approved Japanese manga illustration finish with Webtoon vertical scroll paneling, single captured instant, accurate anatomy, deliberate negative space, no text or lettering. Japanese manga visual language: expressive manga character design and facial acting, confident variable-weight ink linework, intentional silhouettes and graphic emphasis; full-color manga illustration with painterly anime background detail. Webtoon applies only to vertical scroll paneling, mobile-first pacing, variable panel heights and reveal spacing. Preserve the exact source action, identity, costume, props, camera, lighting and canon. Background enforcement: BG-2; retain only the named continuity anchors and simplify the surrounding setting. Do not add unlisted environment details.
-
-14. **Negative prompt / prohibitions:** No physically broken Moon, lunar debris, giant magic circle, readable symbols, portal, pendant glow/projection/animation, power activation, aura, transformation, named faction, identifiable observer, mass panic, injury, gore, readable UI/signage, lettering, balloons, logo, watermark. The Moon remains physically whole; the seam is an angle-dependent cross-realm continuity distortion. The pendant remains static and inactive.
-15. **Continuity handoff:** Carry forward screen positions, outfit, hand used, prop location, background geometry, time, and character knowledge from preceding panel. Change only what this panel explicitly changes. Hand off resulting state to Panel 43; no prop teleportation or unmotivated axis reversal. Panel 01 establishes sequence geography and initial prop state.
-16. **QC acceptance criteria:** (a) Correct identity and canonical outfit; (b) camera/blocking match scripted beat; (c) face, hands, anatomy pass; (d) exact dialogue/SFX preserved and absent from art; (e) no prohibited reveal/effect; (f) adjacent-panel continuity passes. Keep exact anonymous silhouette; no visible recipient, comms device or added dialogue.
 
 ### PANEL 43 — 16-FIELD VISUAL LOCK
 
