@@ -83,7 +83,7 @@ An unidentified infiltrator breaches the academy records annex using a forged se
 
 ## 4. Production carry-forward
 
-All ten scripts currently lack dedicated camera-breakdown and image-prompt fields. This is a separate visual-production backlog item, not a narrative continuity failure and not a reason to rewrite otherwise passing scripts. Artwork, lettering, visual QC, and publisher approval remain separate gates.
+Chapters 071–073 now have dedicated 16-field camera/composition/image-prompt locks in separate files. Chapters 074–080 retain their own visual-production status as recorded in their active files; do not infer completion from this report. Artwork, lettering, final visual QC and publisher approval remain separate gates.
 
 ## 5. Required next actions
 1. Continue Saga II development from Chapter 081, using the 700-chapter roadmap and Batch 09 debut schedule.
@@ -92,3 +92,11 @@ All ten scripts currently lack dedicated camera-breakdown and image-prompt field
 4. Track visual-production fields and artwork as separate tasks.
 
 **Final audit disposition:** All ten chapters PASS WITH CARRY-FORWARD CONTROLS. No wholesale narrative rewrite was warranted in this audit.
+
+
+## 6. Visual execution update — Chapters 071–073 (2027-01-01)
+
+- Created dedicated 16-field execution locks for all Chapter 071–073 panels: 50 + 50 + 48 = **148/148** panel locks.
+- Verified source SHA synchronization, sequential panel IDs, exactly 16 numbered fields per panel, populated identity/prompt fields, and Field 6/Field 13 sheet-path matching.
+- The three chapters' written canon status is assistant-authored under delegated story-development authority; this does not imply artwork, lettering, publisher approval or chapter completion.
+- Chapter 072 remains a single involuntary NULL TRACE event with the independent secondary anchor intact. Chapter 073 preserves the unresolved immediate cost and no-repeat restriction.
