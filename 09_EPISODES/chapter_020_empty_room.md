@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 020  
-**Script status:** DRAFT — pending publisher review  
+**Script status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Damaged apartment, apartment building entrance, nearby street  
 **Characters:** Akira Kurogane, police officers, emergency responders  
