@@ -124,7 +124,7 @@ Assemble the first supervised field team and establish its mission objectives, i
 ### Panel 13
 **Camera:** Close-up Seraphine.
 **Visual:** Seraphine looks around the group.
-**Dialogue:** Seraphine: “I'll log each reading separately. No cause goes into the report until it is verified.”
+**Dialogue:** Seraphine: “I'll keep each reading separate. We don't have a cause yet.”
 **SFX:** —
 **Image prompt:** Seraphine measured expression, precise scholarly presence.
 
@@ -257,7 +257,7 @@ Assemble the first supervised field team and establish its mission objectives, i
 ### Panel 32
 **Camera:** Medium team leader.
 **Visual:** The leader closes the map layer showing the missing blocks.
-**Dialogue:** Team Leader: “Possible is not confirmed. The gap is a data problem until evidence says otherwise.”
+**Dialogue:** Team Leader: “We have missing intervals. Keep them marked as missing.”
 **SFX:** CLICK.
 **Image prompt:** Leader calmly closing the display layer, no dramatic accusation.
 
@@ -285,7 +285,7 @@ Assemble the first supervised field team and establish its mission objectives, i
 ### Panel 36
 **Camera:** Medium leader.
 **Visual:** The leader keeps the discussion focused on the assignment.
-**Dialogue:** Team Leader: “It tells us what we can verify today. That is where this mission begins.”
+**Dialogue:** Team Leader: “It gives us a route to inspect. Start there.”
 **SFX:** —
 **Image prompt:** Leader firm, map behind.
 
