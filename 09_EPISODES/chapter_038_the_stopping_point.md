@@ -53,7 +53,7 @@ His recovery is measured by what he does after correction: he stops, states what
 - **Visual:** The common service concourse is active but orderly. Reception counter at screen-left, public waiting area center, handover station behind the counter at screen-right. Akira and Soren enter from the public corridor.
 - **Dialogue / narration:** Soren: “This is still a common-area observation. Stay on the public side.”
 - **SFX:** Low room murmur.
-- **Image prompt:** Wide cinematic anime manhwa view of a clean underground public-service concourse, clear reception and waiting-area geography, Akira and Soren entering, premium painterly environment.
+- **Image prompt:** Wide cinematic Japanese manga view of a clean underground public-service concourse, clear reception and waiting-area geography, Akira and Soren entering, premium painterly environment.
 - **Visual execution:** Establish geography and divider before any close-up. Akira's bag stays closed.
 
 ### PANEL 02
