@@ -88,3 +88,4 @@ Approval and file integrity are separate states: the three 2-byte root-level PNG
 - The Red-Eyed Stranger is internally mapped to Eryndor Kest's sheet for the single eye insert in Chapter 008 P50, the visible stranger crops in Chapter 009, and the returning stranger crops in Chapter 010. Use only the sheet details visible in each crop; keep the in-story name undisclosed.
 - Anonymous observers remain deliberately unassigned: Chapter 002 P52–P54; Chapter 003 observer crops; Chapter 006–007 rooftop silhouettes; and Chapter 008 watcher silhouettes. Do not attach Mirelle Sable or Veil without explicit canon confirmation.
 - Chapter 002 P01–P02 remain unchanged and approved.
+- **Per-panel visibility index:** `11_VISUAL_BIBLE/CH002-010_CHARACTER_VISIBILITY_MATRIX.md` — all 457 panels, visible cast, exact sheet attachment and crop note.
