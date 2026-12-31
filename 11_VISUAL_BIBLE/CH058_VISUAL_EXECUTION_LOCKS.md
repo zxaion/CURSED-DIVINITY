@@ -1,7 +1,7 @@
 # CHAPTER 058 — THE BLACK SERAPHIM — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_058_the_black_seraphim.md` — SHA `1d80d59f4738c245f81db7698317ee2a8456ea2f`
+**Source master:** `09_EPISODES/chapter_058_the_black_seraphim.md` — SHA `d1e982871f9c05ef364588402a0a36be9d85a782`
 **Coverage:** 53 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting, variable-weight ink lines and full-color manga illustration. No embedded text or lettering.
 **Environment references:** TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE unless an exact approved asset is listed below. Do not invent environment filenames.
@@ -392,19 +392,19 @@
 
 ### CH058-P20
 
-1. **Panel ID and story beat:** CH058-P20. She adds: “That establishes a faction association for the token. It does not identify who carried it.” Purpose: communicate this single beat without adding a second action or unsupported information.
+1. **Panel ID and story beat:** CH058-P20. She adds: “The mark ties the token to the faction. It tells us nothing about who carried it.” Purpose: communicate this single beat without adding a second action or unsupported information.
 2. **Scroll function and format:** Short pause/reaction insert, approximate 4:5. Vary height and gutter according to the adjacent beat; one captured instant.
 3. **Location and time:** Exact source-stated scene location; no additional geography. Time/weather: NONE unless stated in the source; do not infer.
 4. **POV and camera:** Objective camera, medium shot, eye-level unless the panel is a clear prop insert; neutral lens feel. Maintain the scene axis and screen direction established by the preceding panel.
 5. **Composition and blocking:** Stage only the people and props required by the beat. Keep the primary action in the central reading lane, preserve eye-lines and hand/object contact, and reserve balloon-safe space. **Background level:** BG-0. **Reason:** A pause or expression carries the beat; literal background detail is unnecessary. **Environment continuity anchor:** Exact source-stated scene location; no additional geography. **Simplification:** Use clean negative space or restrained tone; retain essential silhouette only. Character/background separation: crisp character linework, reduced background contrast, clear negative space.
 6. **Character identity and appearance:** No recurring visible identity confirmed; show only the unnamed role explicitly present.. Follow the exact approved sheet for face, hair, eyes, proportions and outfit; unnamed roles remain generic.
-7. **Pose and action:** Capture only this instant: She adds: “That establishes a faction association for the token. It does not identify who carried it.” Use the source-specified hand and contact point; if unspecified, keep hands neutral and visible. No multi-action composition.
+7. **Pose and action:** Capture only this instant: She adds: “The mark ties the token to the faction. It tells us nothing about who carried it.” Use the source-specified hand and contact point; if unspecified, keep hands neutral and visible. No multi-action composition.
 8. **Expression and performance:** Use individually motivated manga acting: attentive gaze and slight brow tension for analysis; restrained mouth/jaw for formal exchange; visible posture shifts for discomfort or disagreement. Do not label emotion in place of facial mechanics.
 9. **Environment and props:** Include only source-named objects and preserve their state, orientation and custody. No invented insignia, screens, documents, furniture or symbols.
 10. **Lighting and palette:** Match the established location and adjacent panels. Use soft ambient fill with a clear key direction; keep character faces readable and avoid dramatic lighting unsupported by the source.
 11. **Motion and effects:** NONE unless the source explicitly describes physical movement or a power effect. No decorative particles, glows or speedlines.
-12. **Dialogue / narration / SFX:** Balloon 1: “That establishes a faction association for the token. It does not identify who carried it.” Add lettering in post; no embedded text, speech balloons or SFX glyphs.
-13. **Image-generation prompt:** Original full-color Japanese manga illustration with vertical Webtoon paneling. Depict this exact beat: She adds: “That establishes a faction association for the token. It does not identify who carried it.” Use the specified canonical character references, accurate outfit continuity, readable hand anatomy, expressive but controlled facial acting, deliberate variable-weight ink lines and a purposeful BG-0 background. No text, no balloons, no logos, no watermark.
+12. **Dialogue / narration / SFX:** Balloon 1: “The mark ties the token to the faction. It tells us nothing about who carried it.” Add lettering in post; no embedded text, speech balloons or SFX glyphs.
+13. **Image-generation prompt:** Original full-color Japanese manga illustration with vertical Webtoon paneling. Depict this exact beat: She adds: “The mark ties the token to the faction. It tells us nothing about who carried it.” Use the specified canonical character references, accurate outfit continuity, readable hand anatomy, expressive but controlled facial acting, deliberate variable-weight ink lines and a purposeful BG-0 background. No text, no balloons, no logos, no watermark.
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra characters, extra props, invented lore, readable incidental text, wrong hand, extra fingers, unapproved symbols, decorative supernatural effects, Veil, unsupported power use or any result that contradicts the source.
 15. **Continuity handoff:** Match the previous panel's location, camera axis, costume, injury, prop custody and screen direction. Change only the state explicitly stated in this panel; preserve all other objects and knowledge.
 16. **QC acceptance criteria:** (a) exact visible cast and canonical appearance; (b) one clear instant; (c) correct prop position/custody; (d) BG level and geometry match the scene; (e) no unsupported text or lore; (f) exact source dialogue available for lettering.
