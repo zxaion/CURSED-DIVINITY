@@ -1138,7 +1138,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 11 — BOARD FALLS
 
-1. **Panel ID / story beat / purpose:** CH002-P12. Freeze the instant the unstable board tips after the door closes.
+1. **Panel ID / story beat / purpose:** CH002-P11. Freeze the instant the unstable board tips after the door closes.
 2. **Scroll function / format:** Tall action panel 2:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom, morning, immediately after P09.
 4. **POV / camera:** Objective low three-quarter angle toward display, 35 mm; door visible behind.
@@ -1159,7 +1159,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 12 — IMMEDIATE REACTION
 
-1. **Panel ID / story beat / purpose:** CH002-P13. Show the board down and the first accusation begins without violence.
+1. **Panel ID / story beat / purpose:** CH002-P12. Show the board down and the first accusation begins without violence.
 2. **Scroll function / format:** Wide eye-level 16:10. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom, seconds after P11.
 4. **POV / camera:** Objective eye-level view from front-left corner, 35 mm.
@@ -1180,7 +1180,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 13 — THE ACCUSED STUDENT
 
-1. **Panel ID / story beat / purpose:** CH002-P14. Give the accused a generic, readable denial reaction.
+1. **Panel ID / story beat / purpose:** CH002-P13. Give the accused a generic, readable denial reaction.
 2. **Scroll function / format:** Medium close-up 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom beside fallen display, morning.
 4. **POV / camera:** Objective eye-level 55 mm portrait.
@@ -1201,7 +1201,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 14 — ACCUSATION
 
-1. **Panel ID / story beat / purpose:** CH002-P15. Show the accuser's premature conclusion and pointing gesture.
+1. **Panel ID / story beat / purpose:** CH002-P14. Show the accuser's premature conclusion and pointing gesture.
 2. **Scroll function / format:** Over-shoulder 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom, immediate continuation.
 4. **POV / camera:** Objective over-shoulder behind Student 1, eye-level 45 mm.
@@ -1243,7 +1243,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 16 — AKIRA PAUSES
 
-1. **Panel ID / story beat / purpose:** CH002-P18. Akira hesitates at the doorway after initially deciding to leave.
+1. **Panel ID / story beat / purpose:** CH002-P16. Akira hesitates at the doorway after initially deciding to leave.
 2. **Scroll function / format:** Medium side view 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Classroom doorway, morning, seconds after incident.
 4. **POV / camera:** Objective eye-level side camera, 40 mm; doorway natural frame.
@@ -1264,7 +1264,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 17 — OBSERVATION
 
-1. **Panel ID / story beat / purpose:** CH002-P19. Show ordinary visual attention as Akira scans the physical evidence.
+1. **Panel ID / story beat / purpose:** CH002-P17. Show ordinary visual attention as Akira scans the physical evidence.
 2. **Scroll function / format:** Extreme eye close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same doorway perspective, morning.
 4. **POV / camera:** Objective close on both eyes/nose bridge, 85 mm portrait feel.
@@ -1285,7 +1285,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 18 — MARKER EVIDENCE
 
-1. **Panel ID / story beat / purpose:** CH002-P20. Establish marker location without proving the accused touched the stand.
+1. **Panel ID / story beat / purpose:** CH002-P18. Establish marker location without proving the accused touched the stand.
 2. **Scroll function / format:** Top-down insert 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Floor/table area beside fallen display, morning.
 4. **POV / camera:** Objective top-down, 50 mm; straight geometry.
@@ -1306,7 +1306,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 19 — REAR SUPPORT EVIDENCE
 
-1. **Panel ID / story beat / purpose:** CH002-P21. Make the unsecured brace the decisive observable clue.
+1. **Panel ID / story beat / purpose:** CH002-P19. Make the unsecured brace the decisive observable clue.
 2. **Scroll function / format:** Low close-up 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Behind fallen display stand, same classroom, morning.
 4. **POV / camera:** Objective low 50 mm close insert, rear three-quarter angle.
@@ -1327,7 +1327,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 20 — AKIRA EXAMINES
 
-1. **Panel ID / story beat / purpose:** CH002-P22. Akira checks the stand from a safe position without touching it.
+1. **Panel ID / story beat / purpose:** CH002-P20. Akira checks the stand from a safe position without touching it.
 2. **Scroll function / format:** Medium low three-quarter 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom beside fallen display, morning.
 4. **POV / camera:** Objective slightly below eye level, 40 mm.
@@ -1348,7 +1348,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 21 — PUSHBACK
 
-1. **Panel ID / story beat / purpose:** CH002-P23. The accuser questions Akira's observation with frustration and uncertainty.
+1. **Panel ID / story beat / purpose:** CH002-P21. The accuser questions Akira's observation with frustration and uncertainty.
 2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom near fallen display, morning.
 4. **POV / camera:** Objective eye-level 55 mm portrait on accuser.
@@ -1369,7 +1369,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 22 — EXPLANATION
 
-1. **Panel ID / story beat / purpose:** CH002-P24. Akira links the unsecured brace and door movement as a plausible explanation.
+1. **Panel ID / story beat / purpose:** CH002-P22. Akira links the unsecured brace and door movement as a plausible explanation.
 2. **Scroll function / format:** Side evidence insert 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom, fallen display and door line, morning.
 4. **POV / camera:** Objective side-angle 40 mm; place brace, gesture and door in one line.
@@ -1390,7 +1390,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 23 — PRINCIPLE
 
-1. **Panel ID / story beat / purpose:** CH002-P25. Akira rejects the assumption that proximity proves responsibility.
+1. **Panel ID / story beat / purpose:** CH002-P23. Akira rejects the assumption that proximity proves responsibility.
 2. **Scroll function / format:** Medium two-shot 16:10. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom near fallen display, morning.
 4. **POV / camera:** Objective eye-level camera on same axis, 40 mm.
@@ -1411,7 +1411,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 24 — DOOR MECHANISM
 
-1. **Panel ID / story beat / purpose:** CH002-P26. Show ordinary door closer movement that could shift air and move the unstable stand.
+1. **Panel ID / story beat / purpose:** CH002-P24. Show ordinary door closer movement that could shift air and move the unstable stand.
 2. **Scroll function / format:** Tight mechanism insert 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom door/frame, morning.
 4. **POV / camera:** Objective side-angle close-up, 50 mm; hinge/closer geometry clear.
@@ -1432,7 +1432,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 25 — SAFE RESET
 
-1. **Panel ID / story beat / purpose:** CH002-P27. The display is stabilized and brace reseated with teacher supervision before testing.
+1. **Panel ID / story beat / purpose:** CH002-P25. The display is stabilized and brace reseated with teacher supervision before testing.
 2. **Scroll function / format:** Medium-wide side view 16:10. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom display area, morning, after P24.
 4. **POV / camera:** Objective side camera, 35 mm, eye-level.
@@ -1453,7 +1453,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 26 — VERIFICATION
 
-1. **Panel ID / story beat / purpose:** CH002-P28. Confirm the repaired board remains stable when the door closes.
+1. **Panel ID / story beat / purpose:** CH002-P26. Confirm the repaired board remains stable when the door closes.
 2. **Scroll function / format:** Tall three-quarter 2:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom display area, morning, immediately after P25.
 4. **POV / camera:** Objective slightly high three-quarter camera, 35 mm; safe spacing visible.
@@ -1474,7 +1474,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 27 — RESOLUTION
 
-1. **Panel ID / story beat / purpose:** CH002-P29. The accused is relieved; Akira deflects praise with dry humor.
+1. **Panel ID / story beat / purpose:** CH002-P27. The accused is relieved; Akira deflects praise with dry humor.
 2. **Scroll function / format:** Medium close two-shot 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom after verification, morning.
 4. **POV / camera:** Objective eye-level medium close-up, accused foreground-left, Akira beside them; accuser soft behind.
@@ -1495,7 +1495,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 28 — CORRIDOR FOLLOW-UP
 
-1. **Panel ID / story beat / purpose:** CH002-P30. The invitation classmate catches up and renews the conversation.
+1. **Panel ID / story beat / purpose:** CH002-P28. The invitation classmate catches up and renews the conversation.
 2. **Scroll function / format:** Wide hallway perspective 3:4. One frozen image, paced for vertical reading.
 3. **Location / time:** School corridor outside classroom, late morning.
 4. **POV / camera:** Objective eye-level tracking, 35 mm; lines lead to foreground-right.
@@ -1516,7 +1516,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 29 — WALKING CONVERSATION
 
-1. **Panel ID / story beat / purpose:** CH002-P31. Akira explains he intervened to prevent an unfair accusation.
+1. **Panel ID / story beat / purpose:** CH002-P29. Akira explains he intervened to prevent an unfair accusation.
 2. **Scroll function / format:** Medium side two-shot 16:10. One frozen image, paced for vertical reading.
 3. **Location / time:** Same school corridor, late morning.
 4. **POV / camera:** Objective eye-level side tracking, 40 mm; left-to-right direction.
@@ -1537,7 +1537,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 30 — DEFLECTION
 
-1. **Panel ID / story beat / purpose:** CH002-P32. Akira reframes compassion as concern for accurate information.
+1. **Panel ID / story beat / purpose:** CH002-P30. Akira reframes compassion as concern for accurate information.
 2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same corridor, continuous late morning.
 4. **POV / camera:** Objective three-quarter portrait on Akira, 50 mm, facing down corridor.
@@ -1558,7 +1558,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 31 — SECOND INVITATION
 
-1. **Panel ID / story beat / purpose:** CH002-P33. The classmate offers the schedule again, giving Akira room to reconsider.
+1. **Panel ID / story beat / purpose:** CH002-P31. The classmate offers the schedule again, giving Akira room to reconsider.
 2. **Scroll function / format:** Medium frontal shot 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same corridor, late morning.
 4. **POV / camera:** Objective frontal eye-level medium view, 40 mm; Akira shoulder/back edge foreground.
@@ -1579,7 +1579,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 32 — TAKES ONE SHEET
 
-1. **Panel ID / story beat / purpose:** CH002-P34. Akira accepts one schedule sheet without yet committing.
+1. **Panel ID / story beat / purpose:** CH002-P32. Akira accepts one schedule sheet without yet committing.
 2. **Scroll function / format:** Hand insert 1:1. One frozen image, paced for vertical reading.
 3. **Location / time:** Same corridor, late morning.
 4. **POV / camera:** Objective chest-height close insert, 60 mm natural detail perspective.
@@ -1600,7 +1600,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 33 — SURPRISE
 
-1. **Panel ID / story beat / purpose:** CH002-P35. The classmate realizes Akira has not refused outright.
+1. **Panel ID / story beat / purpose:** CH002-P33. The classmate realizes Akira has not refused outright.
 2. **Scroll function / format:** Medium close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same corridor, late morning.
 4. **POV / camera:** Objective eye-level 55 mm portrait on classmate.
@@ -1621,7 +1621,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 34 — BOUNDARY
 
-1. **Panel ID / story beat / purpose:** CH002-P36. Akira permits a possibility while setting expectations.
+1. **Panel ID / story beat / purpose:** CH002-P34. Akira permits a possibility while setting expectations.
 2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same corridor, late morning.
 4. **POV / camera:** Objective slight low-angle close-up on Akira, 50 mm.
@@ -1642,7 +1642,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 35 — LATER CLASSROOM
 
-1. **Panel ID / story beat / purpose:** CH002-P37. Akira reviews the single schedule sheet alone later in the afternoon.
+1. **Panel ID / story beat / purpose:** CH002-P35. Akira reviews the single schedule sheet alone later in the afternoon.
 2. **Scroll function / format:** Wide classroom 16:10. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom, late afternoon time jump.
 4. **POV / camera:** Objective wide eye-level from back/side corner, 35 mm; display remains beside same door.
@@ -1663,7 +1663,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 36 — SCHEDULE INSERT
 
-1. **Panel ID / story beat / purpose:** CH002-P38. Akira considers the time commitment shown on the schedule.
+1. **Panel ID / story beat / purpose:** CH002-P36. Akira considers the time commitment shown on the schedule.
 2. **Scroll function / format:** Top-down close-up 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same desk/classroom, late afternoon.
 4. **POV / camera:** Objective overhead directly above paper, 50 mm, straight desk edges.
@@ -1684,7 +1684,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 37 — LEAVES
 
-1. **Panel ID / story beat / purpose:** CH002-P39. Akira packs the single schedule sheet before leaving school.
+1. **Panel ID / story beat / purpose:** CH002-P37. Akira packs the single schedule sheet before leaving school.
 2. **Scroll function / format:** Rear three-quarter medium 3:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same classroom, late afternoon.
 4. **POV / camera:** Objective rear three-quarter 40 mm; Akira and desk visible.
@@ -1705,7 +1705,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 38 — APARTMENT EXTERIOR
 
-1. **Panel ID / story beat / purpose:** CH002-P40. Re-establish the Kurogane residence as Akira returns home.
+1. **Panel ID / story beat / purpose:** CH002-P38. Re-establish the Kurogane residence as Akira returns home.
 2. **Scroll function / format:** Tall exterior 2:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same modest apartment facade as Chapter 001, early evening.
 4. **POV / camera:** Objective across-street three-quarter view, 35 mm, natural verticals.
@@ -1726,7 +1726,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 39 — ENTRY
 
-1. **Panel ID / story beat / purpose:** CH002-P42. Akira arrives with school bag; Amaya is sorting ordinary household items.
+1. **Panel ID / story beat / purpose:** CH002-P39. Akira arrives with school bag; Amaya is sorting ordinary household items.
 2. **Scroll function / format:** Medium interior 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Kurogane apartment entrance/living area, early evening.
 4. **POV / camera:** Objective from living area toward entrance, eye-level 35 mm.
@@ -1747,7 +1747,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 40 — SHOES
 
-1. **Panel ID / story beat / purpose:** CH002-P43. Akira removes and neatly places his high-top sneakers; Amaya watches.
+1. **Panel ID / story beat / purpose:** CH002-P40. Akira removes and neatly places his high-top sneakers; Amaya watches.
 2. **Scroll function / format:** Medium two-shot 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same apartment entrance, early evening.
 4. **POV / camera:** Objective entrance-side camera slightly above waist, 40 mm; include lower footwear zone.
@@ -1789,7 +1789,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 42 — FOLDED SCHEDULE
 
-1. **Panel ID / story beat / purpose:** CH002-P45. Amaya notices the folded schedule sheet Akira holds.
+1. **Panel ID / story beat / purpose:** CH002-P42. Amaya notices the folded schedule sheet Akira holds.
 2. **Scroll function / format:** Close portrait 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same living area near entrance, early evening.
 4. **POV / camera:** Objective eye-level three-quarter portrait, 55 mm; Amaya faces Akira off-left.
@@ -1810,7 +1810,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 43 — TABLE
 
-1. **Panel ID / story beat / purpose:** CH002-P47. Akira sets the folded schedule on the table and explains what happened.
+1. **Panel ID / story beat / purpose:** CH002-P43. Akira sets the folded schedule on the table and explains what happened.
 2. **Scroll function / format:** Medium side two-shot 16:10. One frozen image, paced for vertical reading.
 3. **Location / time:** Apartment living/dining table, early evening.
 4. **POV / camera:** Objective side view eye-level, 40 mm; stable axis Akira left, Amaya right.
@@ -1831,7 +1831,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 44 — BRIEF EMBARRASSMENT
 
-1. **Panel ID / story beat / purpose:** CH002-P48. Akira is embarrassed by the implication that helping mattered to him.
+1. **Panel ID / story beat / purpose:** CH002-P44. Akira is embarrassed by the implication that helping mattered to him.
 2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same table, early evening.
 4. **POV / camera:** Objective eye-level 50 mm three-quarter close-up on Akira.
@@ -1852,7 +1852,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 45 — AMAYA UNDERSTANDS
 
-1. **Panel ID / story beat / purpose:** CH002-P49. Amaya names a familiar pattern in Akira's behavior.
+1. **Panel ID / story beat / purpose:** CH002-P45. Amaya names a familiar pattern in Akira's behavior.
 2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same table, early evening.
 4. **POV / camera:** Objective gentle three-quarter portrait, 55 mm eye-level.
@@ -1894,7 +1894,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 47 — THE WRAPPED CLOTH
 
-1. **Panel ID / story beat / purpose:** CH002-P51. Akira asks what is wrapped in the dark cloth; Amaya answers briefly and closes the drawer.
+1. **Panel ID / story beat / purpose:** CH002-P47. Akira asks what is wrapped in the dark cloth; Amaya answers briefly and closes the drawer.
 2. **Scroll function / format:** Medium two-shot 16:10. One frozen image, paced for vertical reading.
 3. **Location / time:** Same living/dining room, early evening.
 4. **POV / camera:** Objective table-height stable profile two-shot, 40 mm; Akira left, Amaya right.
@@ -1915,7 +1915,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 48 — THE ORIGIN QUESTION
 
-1. **Panel ID / story beat / purpose:** CH002-P52. Akira asks where the old pendant came from; Amaya gives only the established limited description.
+1. **Panel ID / story beat / purpose:** CH002-P48. Akira asks where the old pendant came from; Amaya gives only the established limited description.
 2. **Scroll function / format:** Close-up 5:4. One frozen image, paced for vertical reading.
 3. **Location / time:** Same living/dining area beside closed drawer, evening.
 4. **POV / camera:** Objective slight three-quarter 55 mm portrait at eye-level.
@@ -1936,7 +1936,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 49 — REDIRECT
 
-1. **Panel ID / story beat / purpose:** CH002-P53. The question ends without revelation as Amaya redirects to dinner.
+1. **Panel ID / story beat / purpose:** CH002-P49. The question ends without revelation as Amaya redirects to dinner.
 2. **Scroll function / format:** Medium close two-shot 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same apartment table/drawer area, evening.
 4. **POV / camera:** Objective medium close two-shot, Akira near foreground-left, Amaya opposite plane-right, 40–50 mm.
@@ -1957,7 +1957,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 50 — EXTERIOR DISTANCE
 
-1. **Panel ID / story beat / purpose:** CH002-P54. Establish the residence at nightfall before showing the observer.
+1. **Panel ID / story beat / purpose:** CH002-P50. Establish the residence at nightfall before showing the observer.
 2. **Scroll function / format:** Wide exterior 16:9-feeling. One frozen image, paced for vertical reading.
 3. **Location / time:** Same apartment building, nightfall.
 4. **POV / camera:** Objective distant eye-level across-street view, natural 50 mm compression.
@@ -1978,7 +1978,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 51 — SILHOUETTES
 
-1. **Panel ID / story beat / purpose:** CH002-P55. Show siblings as indistinct silhouettes without exposing their private conversation.
+1. **Panel ID / story beat / purpose:** CH002-P51. Show siblings as indistinct silhouettes without exposing their private conversation.
 2. **Scroll function / format:** Exterior through-window frame 3:2. One frozen image, paced for vertical reading.
 3. **Location / time:** View from outside same apartment, nightfall.
 4. **POV / camera:** Objective distant static long-lens perspective through window.
@@ -1999,7 +1999,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 52 — PHOTOGRAPH
 
-1. **Panel ID / story beat / purpose:** CH002-P56. Introduce an anonymous observer's photo of Akira and Amaya without revealing provenance.
+1. **Panel ID / story beat / purpose:** CH002-P52. Introduce an anonymous observer's photo of Akira and Amaya without revealing provenance.
 2. **Scroll function / format:** Over-shoulder close-up 4:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Unidentified observer location, night, background nondescript.
 4. **POV / camera:** Objective over-shoulder from behind anonymous figure, 55 mm; face entirely outside crop.
@@ -2020,7 +2020,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 53 — RED CIRCLE
 
-1. **Panel ID / story beat / purpose:** CH002-P57. Mark Amaya alone in the photograph with an ordinary red pen.
+1. **Panel ID / story beat / purpose:** CH002-P53. Mark Amaya alone in the photograph with an ordinary red pen.
 2. **Scroll function / format:** Extreme top-down 1:1. One frozen image, paced for vertical reading.
 3. **Location / time:** Same unidentified observer location, night.
 4. **POV / camera:** Objective top-down close view, 70 mm feel without distortion.
@@ -2041,7 +2041,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
 
 ### VISUAL LOCK — PANEL 54 — TARGETED PHOTOGRAPH
 
-1. **Panel ID / story beat / purpose:** CH002-P58. End on the selectively marked photograph; identity and motive remain unknown.
+1. **Panel ID / story beat / purpose:** CH002-P54. End on the selectively marked photograph; identity and motive remain unknown.
 2. **Scroll function / format:** Tall final close-up 2:3. One frozen image, paced for vertical reading.
 3. **Location / time:** Same anonymous observer location, night.
 4. **POV / camera:** Objective close-up slightly above paper, 65 mm controlled shallow focus.
