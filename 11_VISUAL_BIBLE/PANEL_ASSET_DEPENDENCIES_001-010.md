@@ -84,7 +84,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **terminal/screen:** P18, P47
 
 **Generic / unidentified roles**
-- **Unidentified observer / silhouette (no identity sheet assigned):** P48. Preserve anonymity; do not infer a named character from silhouette similarity.
+- **Unidentified observer / silhouette (no identity sheet assigned):** P46–P48, P50. Preserve anonymity; do not infer a named character from silhouette similarity.
 - **No character visible:** P01, P20, P37. Environment/prop/sky insert only.
 
 ### CHAPTER 004 — THE UNUSUAL VISITOR
@@ -108,7 +108,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **notebook:** P21, P37
 
 **Generic / unidentified roles**
-- None recorded.
+- **Unidentified observer / silhouette (no identity sheet assigned):** P27, P29, P31, P34. Preserve anonymity; do not infer a named character from silhouette similarity.
 
 ### CHAPTER 005 — A STRANGE INCIDENT
 
@@ -128,7 +128,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **notebook:** P43, P50
 
 **Generic / unidentified roles**
-- **Unidentified observer / silhouette (no identity sheet assigned):** P27. Preserve anonymity; do not infer a named character from silhouette similarity.
+- **Unidentified observer / silhouette (no identity sheet assigned):** P06, P10, P12, P19–P23, P26–P27, P29–P30. Preserve anonymity; do not infer a named character from silhouette similarity.
 - **Non-recurring civilians / students / pedestrians:** P06, P10, P12, P19–P23, P26–P27, P29–P30. Use generic, non-repeating designs; no named character sheet.
 - **No character visible:** P03, P25. Environment/prop/sky insert only.
 
@@ -152,7 +152,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **records/documents:** P33
 
 **Generic / unidentified roles**
-- **Unidentified observer / silhouette (no identity sheet assigned):** P44, P46, P48–P49. Preserve anonymity; do not infer a named character from silhouette similarity.
+- **Unidentified observer / silhouette (no identity sheet assigned):** P44, P46, P48–P50. Preserve anonymity; do not infer a named character from silhouette similarity.
 - **No character visible:** P04, P12–P13, P16, P18, P37, P42–P43. Environment/prop/sky insert only.
 
 ### CHAPTER 007 — THE BROKEN MOON
@@ -174,7 +174,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **pendant:** P35, P37–P39, P46, P48–P50
 
 **Generic / unidentified roles**
-- **Unidentified observer / silhouette (no identity sheet assigned):** P12–P14, P18, P41–P42. Preserve anonymity; do not infer a named character from silhouette similarity.
+- **Unidentified observer / silhouette (no identity sheet assigned):** P09, P12–P14, P18, P42. Preserve anonymity; do not infer a named character from silhouette similarity.
 - **Non-recurring civilians / students / pedestrians:** P05–P06, P12–P13, P18, P22. Use generic, non-repeating designs; no named character sheet.
 - **No character visible:** P10, P15–P17, P24, P28, P31, P36, P43, P45, P49. Environment/prop/sky insert only.
 
@@ -196,7 +196,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **bag:** P10, P25, P44
 
 **Generic / unidentified roles**
-- **Unidentified observer / silhouette (no identity sheet assigned):** P09, P11, P17–P18, P22, P28–P30, P49. Preserve anonymity; do not infer a named character from silhouette similarity.
+- **Unidentified observer / silhouette (no identity sheet assigned):** P09–P11, P13–P20, P22, P24, P27–P30, P37, P42, P49. Preserve anonymity; do not infer a named character from silhouette similarity.
 - **Non-recurring civilians / students / pedestrians:** P09, P19. Use generic, non-repeating designs; no named character sheet.
 - **No character visible:** P29–P30, P33, P40. Environment/prop/sky insert only.
 
@@ -217,6 +217,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **terminal/screen:** P33, P47
 
 **Generic / unidentified roles**
+- **Unidentified observer / silhouette (no identity sheet assigned):** P01, P17, P50. Preserve anonymity; do not infer a named character from silhouette similarity.
 - **Non-recurring civilians / students / pedestrians:** P01, P30, P33, P35. Use generic, non-repeating designs; no named character sheet.
 - **No character visible:** P44. Environment/prop/sky insert only.
 
@@ -240,4 +241,5 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 - **records/documents:** P39
 
 **Generic / unidentified roles**
+- **Unidentified observer / silhouette (no identity sheet assigned):** P11. Preserve anonymity; do not infer a named character from silhouette similarity.
 - **Non-recurring civilians / students / pedestrians:** P11. Use generic, non-repeating designs; no named character sheet.
