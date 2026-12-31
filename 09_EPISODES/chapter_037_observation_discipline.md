@@ -3,7 +3,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
 **Block:** II — The Hidden World (Chapters 031–060)  
-**Status:** DRAFT — revised English-master production script  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates.
 **Narrative panel count:** 48 (within the owner-approved 45–70 range)  
 **Chronology:** Direct continuation from Chapter 036; no unsupported elapsed time is stated.  
 **Primary location:** Eclipse Order candidate facility — supervised common room and adjoining public corridor  
