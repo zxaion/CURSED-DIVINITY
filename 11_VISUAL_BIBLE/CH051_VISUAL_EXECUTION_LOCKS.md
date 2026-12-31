@@ -1,7 +1,7 @@
 # CHAPTER 051 — THE WRONG MOVE — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under the creator's delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_051_the_wrong_move.md` — SHA `ad897b317a5a5aacf78aec1d7391900d72da8019`
+**Source master:** `09_EPISODES/chapter_051_the_wrong_move.md` — SHA `5c051e643edeefa9043d01d8eb024dfd1eb38d9d`
 **Coverage:** 51 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting and variable-weight ink lines; full-color manga illustration with polished painterly anime-film backgrounds. Webtoon controls scroll rhythm only.
 **Primary location(s):** See the chapter's exact panel location.
