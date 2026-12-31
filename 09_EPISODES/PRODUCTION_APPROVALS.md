@@ -35,3 +35,6 @@
 - **Scope of Chapter 065 addition:** P51–P55 advance Amaya's independent sketch thread only. The room, unseen voice, source, captor, recipient, route and location remain unidentified. No other evidence thread is linked.
 - **Artwork approval:** NONE ADDED by this record. This entry is not creator approval of artwork or publisher approval of the chapters.
 - **Separate pending gates:** Artwork generation/approval, lineart/color QC, lettering/layout, final visual QC, binary asset archival, chapter completion and publication/release remain separate.
+
+
+- **Panels 03–08:** Approved by creator on 2027-01-01. Approval scope: artwork approval; individual line-art/color version details were not specified. Asset archival and chapter-level completion remain separate gates.
