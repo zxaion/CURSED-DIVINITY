@@ -650,7 +650,7 @@ Source: `09_EPISODES/chapter_081_the_false_student.md` · Blob SHA: `2592c5307d9
 
 ### chapter 082 emergency bell
 
-Source: `09_EPISODES/chapter_082_emergency_bell.md` · Blob SHA: `7fe29d70e8eba87bb198c4826e937251298bebec` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_082_emergency_bell.md` · Blob SHA: `e446355df6142aa7b36fdd7c50995c98ca34fc11` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (visible cast only) | Location | Visual cue |
 |---|---|---|---|---|
@@ -679,11 +679,11 @@ Source: `09_EPISODES/chapter_082_emergency_bell.md` · Blob SHA: `7fe29d70e8eba8
 | P23 | — | Haruto Shimizu | TEXT-LOCK ONLY | He tells them that splitting up will make the headcount less reliable. He does not claim to know where their friends are. |
 | P24 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira asks the instructor whether he should help count the class. The instructor agrees that he may call names from the roster while remaining seated or in the group. |
 | P25 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira uses the printed roster and the instructor's confirmed attendance list. He does not use a device or handle emergency equipment. |
-| P26 | — | Maren Whitlock | TEXT-LOCK ONLY | Maren checks the names against the people physically present. One student, Nao Fujita, is not in the group. |
+| P26 | — | Maren Whitlock | TEXT-LOCK ONLY | Maren checks the names against the people physically present. Nao Fujita, listed on the linked attendance roster, is not among them. |
 | P27 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The instructor checks the attendance record and confirms that Nao was marked present earlier in the morning. |
 | P28 | — | Shirome Akio | TEXT-LOCK ONLY | Shirome compares the time of the last verified attendance with the corridor closure notice. She says the gap is too large to infer Nao's current location. |
 | P29 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi reports that the alternate safe hall's inventory remains unconfirmed. He recommends not redirecting the group unless staff verify the route and supplies. |
-| P30 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A campus marshal arrives and confirms that Nao's class was transferred to the east lecture annex before the alarm. |
+| P30 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A campus marshal arrives and confirms that Nao's class group was transferred to the east lecture annex before the alarm. |
 | P31 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The group is told that the east annex doors have sealed automatically. Staff are checking whether its occupants are inside the designated safe room. |
 | P32 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The instructor asks everyone to remain together while the marshal verifies the annex roster. |
 | P33 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira records the names already confirmed present and leaves Nao's location marked UNKNOWN rather than assuming she is trapped. |
