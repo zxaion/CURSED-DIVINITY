@@ -549,13 +549,13 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 ### PANEL 46
 - **Camera:** Medium shot, Akira seated at table.
 - **Visual:** Akira studies the two matching fragments, then looks at the pendant without touching it.
-- **Dialogue:** Akira: “This is the lead. Not you.”
+- **Dialogue:** Akira: “You're not helping.”
 - **SFX:** —
 - **Image prompt:** Akira seated at table studying sketch and record, passive pendant nearby, focused restrained expression, Japanese manga illustration.
 - **Visual execution detail:**
   - **Camera/composition:** Medium shot of Akira seated at the table, evidence in front of him and pendant nearby in the same frame.
   - **Pose/acting:** He studies the sketch and record, then shifts his gaze toward the pendant without reaching for it. His torso remains guarded.
-  - **Dialogue:** “This is the lead. Not you.” The line is directed at the passive pendant as a dry reminder to himself, not evidence that it has spoken.
+  - **Dialogue:** “You're not helping.” The line is directed at the passive pendant as a dry reminder to himself, not evidence that it has spoken.
 
 ### PANEL 47
 - **Camera:** Wide shot, apartment.
@@ -1519,14 +1519,14 @@ A second message exploits Akira's financial and personal vulnerabilities. Akira 
 2. **Scroll function and format:** Vertical WEBTOON; standard panel; preserve a deliberate quiet-scroll rhythm, with no extra montage or multi-instant composite.
 3. **Location and time:** Damaged apartment interior, later return; established living room/table and entry geometry, exact time unspecified. Weather and exact clock time are not established; do not add date/time labels.
 4. **POV and camera:** — Objective camera; no subjective supernatural viewpoint. Maintain the established scene axis; no unexplained 180-degree reversal.
-5. **Composition and blocking:** — Frame as —; preserve clear foreground/midground/background separation, a readable focal subject, safe mobile crop and balloon-safe negative space. Panel source execution notes: - **Camera/composition:** Medium shot of Akira seated at the table, evidence in front of him and pendant nearby in the same frame.   - **Pose/acting:** He studies the sketch and record, then shifts his gaze toward the pendant without reaching for it. His torso remains guarded.   - **Dialogue:** “This is the lead. Not you.” The line is directed at the passive pendant as a dry reminder to himself, not evidence that it has spoken.
+5. **Composition and blocking:** — Frame as —; preserve clear foreground/midground/background separation, a readable focal subject, safe mobile crop and balloon-safe negative space. Panel source execution notes: - **Camera/composition:** Medium shot of Akira seated at the table, evidence in front of him and pendant nearby in the same frame.   - **Pose/acting:** He studies the sketch and record, then shifts his gaze toward the pendant without reaching for it. His torso remains guarded.   - **Dialogue:** “You're not helping.” The line is directed at the passive pendant as a dry reminder to himself, not evidence that it has spoken.
 6. **Character identity and appearance:** No character is required in the focal composition; if a partial human element is shown, it must be limited to the source-described hand/arm and must not introduce a new identity. Approved visual references: No character sheet required for this object/environment-only panel.
 7. **Pose and action:** Capture one instant only: — Hands are not a focal action; keep any visible hands relaxed, anatomically correct, and consistent with body orientation. Keep shoulder, hip and weight alignment physically plausible; Akira's injured side remains guarded whenever he is standing, sitting, reaching or walking.
 8. **Expression and performance:** No expressive character performance is required unless the source panel explicitly includes a person; keep the focal object/environment emotionally restrained.
 9. **Environment and props:** — Preserve the exact described furniture, debris, device, record, notebook, cloth, pendant and key positions. Use ordinary modern materials and realistic scale; no new clue or decorative symbol.
 10. **Lighting and palette:** Neutral subdued daylight across investigation scenes; ordinary indoor practical light in café and apartment. No supernatural color grading or emissive effects. Match adjacent panels' light direction and temperature.
 11. **Motion and effects:** NONE beyond the stillness inherent in the composition.
-12. **Dialogue / narration / SFX:** Dialogue/narration exactly: Akira: “This is the lead. Not you.”. SFX/ambience exactly: NONE. Preserve the source's exact words, punctuation, speaker, and sequence. Add lettering separately; never render text, captions, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration exactly: Akira: “You're not helping.”. SFX/ambience exactly: NONE. Preserve the source's exact words, punctuation, speaker, and sequence. Add lettering separately; never render text, captions, balloons or SFX glyphs in artwork.
 13. **Image-generation prompt:** — Preserve the approved SEVEN SAGA Japanese manga visual language with painterly full-color backgrounds, correct character reference and canonical outfit where applicable, exact camera/composition, realistic anatomy and prop scale. Clean artwork only; no text, lettering, balloons, SFX, logos or watermark.
 14. **Negative prompt / prohibitions:** No Amaya appearance or location reveal; no sender identity, contact details, precise address or traceable person/device; no supernatural perception, power, memory effect or explanation; no completed insignia or faction identification; no physical contact or aggression toward the innocent passerby; no sudden injury recovery, random text, logos, watermarks or malformed anatomy.
 15. **Continuity handoff:** Pendant is a passive object and is not the investigative lead; the lead is the sketch-to-record comparison. Preserve screen direction, hand/prop custody, costume, injury, time progression and character knowledge into the next panel.
