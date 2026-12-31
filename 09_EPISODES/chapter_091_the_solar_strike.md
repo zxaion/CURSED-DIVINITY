@@ -8,7 +8,7 @@
 ## Panel-by-panel script
 
 ### Panel 1
-A small medical observation room. Akira sits supported against the bed, left forearm secured.
+A small medical observation room. Akira sits supported against the bed in a plain patient gown, left forearm secured.
 
 ### Panel 2
 A physician places a thin ceramic test strip inside a remote clamp one metre away.
