@@ -52,7 +52,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Continue from Chapter 053. Akira sits within the observer boundary, one hand at his temple. The corridor still bends beyond the line.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -88,7 +88,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “You don't have to stand.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Soren places a closed water bottle beside Akira's notebook, not in his hand. “You don't have to stand.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -126,7 +126,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “I'm not going closer.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Akira looks toward the floor mark. “I'm not going closer.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -164,7 +164,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Good. We plan from here.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The team leader watches the passage. “Good. We plan from here.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -202,7 +202,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Seraphine checks the reader. The signal has settled but not disappeared.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -240,7 +240,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Same region beneath the conduit,” / “The reading supports a fixed point. It doesn't tell me what the point is.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: “Same region beneath the conduit,” she says. “The reading supports a fixed point. It doesn't tell me what the point is.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -278,7 +278,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Lucien studies his barrier diagram. The lost anchor position remains crossed out.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -316,7 +316,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “I can shape one short diversion,” / “Not a full enclosure.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: “I can shape one short diversion,” he says. “Not a full enclosure.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -354,7 +354,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “I can draw its attention. I need a retreat call that everyone recognizes.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Reina tests the threshold with her eyes, not her feet. “I can draw its attention. I need a retreat call that everyone recognizes.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -392,7 +392,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Two short pulses. No improvisation.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader answers: “Two short pulses. No improvisation.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -430,7 +430,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Akira opens his notebook. The three recorded observations remain separate: mark flash, signal rise, corridor shift.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -468,7 +468,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: He draws a rough diagram from memory: surface mark, a line toward a buried point, and a line toward the corridor effect.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -506,7 +506,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “ONE PERCEPTION — NOT VERIFIED.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: He writes beneath it: “ONE PERCEPTION — NOT VERIFIED.” The handwriting is uneven.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -544,7 +544,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “This is what you remember seeing?”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Seraphine examines the sketch from the safe side of the boundary. “This is what you remember seeing?”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -582,7 +582,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “I can't check it again. Don't build the plan around the drawing alone.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Akira nods. “I can't check it again. Don't build the plan around the drawing alone.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -620,7 +620,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “The location is consistent with my measurements. The rest remains a hypothesis.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Seraphine points to the conduit region on her reader. “The location is consistent with my measurements. The rest remains a hypothesis.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -658,7 +658,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Then we use the location, not the theory.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader studies the floor plan. “Then we use the location, not the theory.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -696,7 +696,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: A low scrape travels through the corridor. The Cursed Spirit's partial shape returns beyond the bend.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -734,7 +734,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “It's watching the threshold.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Reina shifts into her assigned front position. “It's watching the threshold.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -772,7 +772,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Lucien places a small Arcana marker at the edge of his remaining barrier field. Its light is weaker than before.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -810,7 +810,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Once I divert it, the field will hold briefly,” / “I cannot promise a second use.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: “Once I divert it, the field will hold briefly,” Lucien says. “I cannot promise a second use.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -848,7 +848,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Reina draws it left. Lucien opens the passage. Seraphine tracks the signal. Soren keeps Akira here.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader confirms each role: “Reina draws it left. Lucien opens the passage. Seraphine tracks the signal. Soren keeps Akira here.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -886,7 +886,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “The mark dims before the corridor bends back. There may be a gap after the dimming.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Akira raises one finger. “The mark dims before the corridor bends back. There may be a gap after the dimming.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -924,7 +924,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Observed how many times?”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader asks: “Observed how many times?”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -962,7 +962,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Not enough to call it a rule,” / “It's one timing estimate.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: “Not enough to call it a rule,” Akira replies. “It's one timing estimate.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1000,7 +1000,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “We treat it as a possibility. I call the movement.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader nods. “We treat it as a possibility. I call the movement.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1038,7 +1038,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Reina checks the retreat signal with the others. Two short pulses. Everyone repeats it.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1076,7 +1076,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Signal is rising.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Seraphine watches the reader. “Signal is rising.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1114,7 +1114,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The floor mark flashes. The spirit shifts toward Reina.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1152,7 +1152,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Reina steps laterally along the marked safe strip, keeping the creature's attention away from the conduit.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1190,7 +1190,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Lucien releases the limited barrier edge. A narrow plane redirects the spirit's path without striking it.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1228,7 +1228,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader gives the advance signal. The field team moves as one; Akira remains behind the observer line.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1266,7 +1266,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The corridor distortion tightens. The wall reference established in Chapter 052 keeps the team oriented.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1304,7 +1304,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “Mark dimming—now.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Seraphine calls the signal's fall. “Mark dimming—now.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1342,7 +1342,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader authorizes the next step. Reina holds the spirit's attention while Lucien maintains the narrow opening.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1380,7 +1380,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The team reaches a recessed service hatch beneath the street-side conduit.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1418,7 +1418,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: A second pulse runs through the hatch. The corridor bends again, but the opening remains visible.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1456,7 +1456,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Lucien's barrier plane fractures at one edge. He releases it before it destabilizes.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1494,7 +1494,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Reina gives the agreed retreat signal when the spirit turns back toward the passage.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1532,7 +1532,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader orders a controlled withdrawal to the hatch threshold, not a chase.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1570,7 +1570,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “The strongest reading is below this casing.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Seraphine scans the hatch. “The strongest reading is below this casing.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1608,7 +1608,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: A maintenance panel is found beneath a layer of old sealant. Its fasteners are physical, not magical.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1646,7 +1646,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader authorizes a visual inspection only. No one forces the casing.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1684,7 +1684,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Through a narrow gap, a compact relay housing can be seen below the hatch.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1722,7 +1722,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: A thin secondary layer surrounds it. The layer flickers when the floor mark flashes.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1760,7 +1760,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “This is likely the local relay. I cannot identify who made it.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Seraphine records the reading. “This is likely the local relay. I cannot identify who made it.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1798,7 +1798,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “My remaining field can't safely break that.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Lucien looks at the secondary layer. “My remaining field can't safely break that.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1836,7 +1836,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The Cursed Spirit presses against the corridor's far edge. The distortion persists.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1874,7 +1874,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: “We have the location. We do not have access. Fall back to the defensible point.”. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: The leader closes the inspection. “We have the location. We do not have access. Fall back to the defensible point.”. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
@@ -1914,7 +1914,7 @@ No separate visual execution contract; derive only from the exact panel descript
 
 11. **Motion and effects:** NONE unless the visual beat explicitly requires motion. Keep Aura, Arcana, residue, signal and distortion effects within the exact source scale. No generic particles, aura, explosion, teleportation, gore or extra power effects.
 
-12. **Dialogue / narration / SFX:** Exact English master: — SFX: —. Preserve speaker attribution and balloon order. Add lettering separately; no text in artwork.
+12. **Dialogue / narration / SFX:** Exact English master dialogue from the source, in reading order: —. Speaker attribution follows the narrative context; do not invent a speaker where none is named. SFX: NONE unless explicitly present in the source. Add lettering separately; no text in artwork.
 
 13. **Image-generation prompt:** Render this exact source beat: Close on the relay housing beneath its protective layer. A second, fainter pulse travels away from it, deeper than the visible casing. **END CHAPTER 054.** ## End-state and QA - The team has reached and visually located a likely local relay beneath the conduit. - Secondary protection prevents access; the curse and corridor distortion remain active. - Akira provides a qualified timing observation from the observer boundary. No combat, command authority, or second NULL SIGHT. - Seraphine's instrument independently supports location/timing only. - Lucien's barrier capacity remains reduced; the lost anchor is not restored. - Reina executes the plan and uses the agreed retreat signal. - The relay is not the curse's source. The deeper pulse is recorded as a new unresolved feature, not proof of a wider network. - No connection is made to other evidence groups or Veil. ## Phase 20 re-audit — Chapter 054 **Verdict: PASS WITH CONTROLS.** The 50 narrative panels are sequential (01–50) and within the 45–70 rule. The operation uses Akira's single remembered observation only as a qualified report; Seraphine independently supports the location/timing but not the full mechanism. The leader authorizes the movement, Reina uses the agreed retreat signal, and Lucien's lost anchor is not restored. The relay remains protected, the curse and distortion remain active, and the deeper pulse is not promoted into proof of a wider network. No NULL SIGHT repeat, Batch 09 cameo, or Veil appearance is introduced. No story rewrite was warranted.. Use the approved character references and the established scene master; preserve the exact pose, prop, geography and lighting. Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink linework, full-color manga illustration with painterly anime-film backgrounds; no text, balloons, captions, SFX, logos or watermark.
 
