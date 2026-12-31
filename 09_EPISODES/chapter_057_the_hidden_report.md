@@ -2,7 +2,7 @@
 
 **Saga:** I — The Broken Moon  
 **Script status:** English-master production script — development draft  
-**Narrative panel count:** 54  
+**Narrative panel count:** 59  
 **Continuity source:** Chapters 053–056; Saga I outline 031–060; evidence separation and character-state ledgers.
 
 ## Chapter intent
@@ -15,8 +15,8 @@ Shift to the records office and show how a restricted file can move through inst
 - The missing document is recorded as absent from its expected archive location; its contents and remover are unknown.
 - The access log's ordering discrepancy is preserved exactly as an administrative anomaly: a restricted file was opened before the Kurogane residence incident was formally entered into the Order's system. Do not infer how the earlier access occurred.
 - The hunter/investigator receives only a formal escalation notice, not the sealed report.
-- Akira may ask whether Amaya is named; the answer is limited to what the investigator can verify.
-- E-13, the lab specimen, Amaya's transfer HOLD, Kael's sealed-case trace, and Veil remain separate.
+- Akira may ask whether Amaya is named; the answer is limited to what the investigator can verify. Amaya receives one separate, non-identifying agency beat: she keeps her Chapter 050 sketch and refuses to confirm anything without the original. This does not connect her to the archive discrepancy or the duplicate-copy request.
+- E-13, the lab specimen, Amaya's transfer HOLD, Kael's sealed-case trace, the Chapter 050 sketch, and the records-office discrepancies remain separate.
 - Veil is absent.
 
 ## Panel-by-panel production script
@@ -166,21 +166,36 @@ The clerk signs the custody note and returns the older sealed case index to its 
 The missing document's sleeve remains empty. The inventory discrepancy is still unresolved.
 
 ### Panel 49
-At the field office, the hunter files the escalation notice with the existing Kurogane case notes.
+In a separate, visually unidentifiable room, Amaya sits with one hand tucked beneath the table edge. She draws the folded scrap from inside her sleeve.
 
 ### Panel 50
-Akira asks whether he can see the report. The hunter says access has not been granted and will not be bypassed.
+She opens it just enough to see the small alignment sketch she made earlier. The fold has softened the pencil line, but the offset remains visible.
 
 ### Panel 51
-Akira accepts the answer but asks that the investigation keep Amaya's case separate from assumptions about his anomaly.
+An unseen voice asks, “Can you confirm it now?”
 
 ### Panel 52
-The hunter records that request in the field notes. “Separate evidence. Separate questions.”
+Amaya keeps her eyes on the scrap. “Bring me the original.”
 
 ### Panel 53
-Back at the records office, the clerk closes the discrepancy screen. The access sequence remains highlighted for the auditor.
+She folds the paper along its old crease and slips it back inside her sleeve. Her hand stays there as the unseen conversation continues beyond the panel.
 
 ### Panel 54
+At the field office, the hunter files the escalation notice with the existing Kurogane case notes.
+
+### Panel 55
+Akira asks whether he can see the report. The hunter says access has not been granted and will not be bypassed.
+
+### Panel 56
+Akira accepts the answer but asks that the investigation keep Amaya's case separate from assumptions about his anomaly.
+
+### Panel 57
+The hunter records that request in the field notes. “Keep her case separate from yours.”
+
+### Panel 58
+Back at the records office, the clerk closes the discrepancy screen. The access sequence remains highlighted for the auditor.
+
+### Panel 59
 Close on the access register: **RESTRICTED FILE OPENED — BEFORE FORMAL INCIDENT ENTRY.** The user identity field is masked from the clerk's role. **END CHAPTER 057.**
 
 ## End-state and QA
@@ -189,9 +204,10 @@ Close on the access register: **RESTRICTED FILE OPENED — BEFORE FORMAL INCIDEN
 - The duplicate-copy request from Chapter 056 remains pending verification; no second copy is released.
 - The hunter receives only an escalation notice. Akira does not gain access to restricted material.
 - The access log establishes an ordering discrepancy: restricted file access predates formal entry of the Kurogane residence incident. Cause and user identity remain unknown.
+- Amaya retains the Chapter 050 alignment sketch and refuses a further confirmation request without seeing the original. The room, voice, original document, and reason for the request remain unidentified; no connection to the Order's records discrepancy is established.
 - The older case's family references remain partial; no parent identities, lineage explanation, or definitive relationship is revealed.
 - E-13 and all unrelated evidence groups remain separate.
 - No Veil appearance or inference is introduced.
 
 ## Phase 20 re-audit — Chapter 057
-**Verdict: PASS WITH CONTROLS.** The 54 narrative panels are sequential (01–54) and within the 45–70 rule. The clerk uses index metadata only and does not open the sealed report; the absent sleeve is an unresolved inventory exception, not proof of theft. The access-order discrepancy is preserved without inventing a cause or identity. The Chapter 056 duplicate-copy request remains pending verification. Akira receives no restricted access, and Amaya's presence/location is not confirmed. Unrelated evidence groups and Veil remain separate/absent. No Batch 09 cameo is appropriate; no story rewrite was warranted.
+**Verdict: REVISED — PASS WITH CONTROLS.** The 59 narrative panels are sequential (01–59) and within the 45–70 rule. The clerk uses index metadata only and does not open the sealed report; the absent sleeve is an unresolved inventory exception, not proof of theft. The access-order discrepancy is preserved without inventing a cause or identity. The Chapter 056 duplicate-copy request remains pending verification. Akira receives no restricted access. Amaya's separate five-panel beat preserves her agency at the 6–8 chapter interval after Chapter 050 without confirming her location, captor, route, recipient, or the original document's identity. Unrelated evidence groups and Veil remain separate/absent. No Batch 09 cameo is appropriate; no story rewrite was warranted.
