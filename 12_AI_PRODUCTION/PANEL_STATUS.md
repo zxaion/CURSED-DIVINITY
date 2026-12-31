@@ -117,3 +117,16 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | P03–P54 | CANON under owner-directed revision | Updated/rechecked within the complete 54-panel lock set | No new artwork, lineart, color, lettering, final QC, archival or release approval recorded |
 
 **Chapter total:** 54 narrative panels; 54 matching 16-field locks. No panel count or artwork-completion status is changed by this script revision.
+
+
+## Chapter 002 — Panels 03–08 (creator-approved artwork)
+
+| Panel | Artwork status | Line art | Color version | Notes |
+|---:|---|---|---|---|
+| 03 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
+| 04 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
+| 05 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
+| 06 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
+| 07 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
+| 08 | Complete — creator approved | Approval recorded; version detail not specified | Approval recorded; version detail not specified | Creator confirmed Panels 03–08 approved. |
+
