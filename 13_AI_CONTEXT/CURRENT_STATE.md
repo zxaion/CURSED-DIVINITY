@@ -2171,3 +2171,13 @@ Last updated: 2026-12-30
 - Created visual-lock files `CH065_VISUAL_EXECUTION_LOCKS.md` through `CH073_VISUAL_EXECUTION_LOCKS.md`: 453/453 panels, 16 fields per panel, 7,248 numbered fields. Sequential IDs, source SHAs, Field 6/13 and exact character-sheet paths were verified.
 - Added voice cards at `13_AI_CONTEXT/CH065_073_CHARACTER_VOICE_CARDS.md` and a 453-row visibility matrix at `11_VISUAL_BIBLE/CH065-073_CHARACTER_VISIBILITY_MATRIX.md`.
 - Artwork, lettering, final rendered-panel QC, binary asset archival, chapter completion and publisher/release approval remain separate pending gates.
+
+## 2027-01-01 — Chapters 074–082 story and visual-production checkpoint
+- Chapters 074–082 are assistant-authored CANON under delegated story-development authority. Chapter 074 now has 54 panels; Chapters 075–082 each have 50. Total: **454 narrative panels**.
+- Chapter 074 introduces Natsuki Kisaragi at her assigned debut. Counterstep remains a learned, fallible close-range method. P51–P54 add Amaya's next independent decision: she sends only the partial drawing, retains the original sketch and refuses to sign what she cannot verify.
+- Reina Ashford's first on-page appearance is Chapter 040. Chapter 076 continues her established role; the Batch 01 register and Chapter 076 wording are corrected to remove the false Saga II debut.
+- Akira remains provisional, unclassified and without written medical clearance. The written tactical bracket is non-contact only. His Chapter 075 and 076 wins and Chapter 078 loss do not change his physical restrictions or formal standing.
+- The Chapter 077 reserved gauntlet was damaged in storage; it was never issued to Akira. The equipment rack is held and the gauntlet quarantined. No replacement or fitting is approved.
+- Chapter 080–081 expose Shunpei Kanda as the person using the false student identity Itsuki Arai. His intermediary and final recipient remain unknown; token evidence supports only a Black Seraphim marker association. Chapter 082 leaves Nao Fujita unaccounted for, with location and condition unknown.
+- Created 16-field visual locks for 454/454 panels (7,264 fields), plus the 454-row visible-cast matrix and Chapter 074–082 voice cards. Source SHAs, sequential panel IDs, Field 6/13 sheet paths and BG-0–BG-3 assignments were verified.
+- Artwork, lettering, final rendered-panel QC, binary asset archival, chapter completion and publication/release approval remain separate pending gates.
