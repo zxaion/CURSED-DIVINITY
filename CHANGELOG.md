@@ -1984,3 +1984,16 @@
 - Created nine 16-field visual-lock files for 454/454 panels (7,264 fields), with exact per-panel visible-cast references, selective BG-0–BG-3 levels and source SHA synchronization.
 - Added the Chapter 074–082 character visibility matrix and voice cards; rebuilt Chapter 074–082 rows in the 071–084 asset dependency map.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release approval remain separate pending gates.
+
+## 2027-01-01 — Chapters 083–091 written canon and visual execution
+
+- Revised Chapters 083–084 and promoted their written scripts to assistant-authored CANON under delegated authority.
+- Created Chapters 085–091 as 45-panel English-master scripts, continuing the Arcane Academy emergency and the first SOLARIUS awakening.
+- Chapter 085: Akira crosses an uncleared service boundary to rescue a trapped student and sustains a serious left-forearm injury plus blunt impact trauma. His unsafe choice has lasting consequences.
+- Chapter 086: unexplained amber/gold light and heat traces appear under medical observation; Amaya preserves the original drawing after sending a partial copy. The unseen voice remains anonymous.
+- Chapter 087: Akira sees an unexplained solar symbol in an internal/dreamlike perception; no entity or voice appears.
+- Chapter 088: first unstable SOLARIUS awakening as incomplete Classic Radiance. Chapter 089 records difficulty controlling it; Chapter 090 records an involuntary flare; Chapter 091 records one supervised non-contact Radiant Edge observation.
+- Defined first-awakening SOLARIUS limits in `05_POWER_SYSTEM/eidolon_system.md` and synchronized Akira's character dossier.
+- Created nine 16-field visual-lock files for 405/405 panels and a 405-row character visibility matrix with exact visible recurring-character references.
+- Updated character state, continuity, chronology, current state, next tasks, chapter status and production approval records.
+- No artwork, lettering, final visual QC, archival, chapter completion or publication/release approval is claimed.
