@@ -2,7 +2,7 @@
 
 **Project:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
-**Status:** DRAFT — English master, newly authored from the approved Saga I outline  
+**Status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 50 vertical WEBTOON panels  
 **Chronology:** Follows Chapter 026; exact elapsed time and calendar date remain OPEN.  
 **Primary locations:** Ordinary street-level building; concealed threshold; layered access corridors; descent lift; medical ward; sealed containment observation room; underground concourse threshold  
