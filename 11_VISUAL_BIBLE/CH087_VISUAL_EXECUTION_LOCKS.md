@@ -11,8 +11,9 @@
 2. **Scroll function and format:** Tall establishing, 4:5. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** Darkness. A low, steady pulse sounds once.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -29,8 +30,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-3**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-3**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an internal dreamlike perception, not his physical room.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -47,8 +49,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** He looks down. A thin gold line runs across the ground and stops at his feet.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -65,8 +68,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira turns. No one stands behind him.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -83,8 +87,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A distant circular shape hangs in the darkness, its center dim.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -101,8 +106,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira takes one step toward it.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -119,8 +125,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The circle brightens at its outer edge. A few broken rays appear.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -137,8 +144,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira squints.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -155,8 +163,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** No voice answers.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -173,8 +182,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The circle expands, filling more of his view.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -191,8 +201,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A pattern forms inside it: a central disc surrounded by uneven radial marks.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -209,8 +220,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira raises his right hand. The fingers shake.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -227,8 +239,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The pattern responds with a brief pulse.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -245,8 +258,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The surface beneath his feet warms to a pale gold.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -263,8 +277,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira looks over his shoulder. The space behind him remains empty.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -281,8 +296,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The circle contracts sharply.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -299,8 +315,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A thin line of light crosses his chest and vanishes.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -317,8 +334,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira drops to one knee. The ground does not crack.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -335,8 +353,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** He catches his balance with his right hand.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -353,8 +372,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The circle returns, now clearly visible as a solar symbol.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -371,8 +391,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira studies its broken outer ring.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -389,8 +410,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The symbol gives no answer.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -407,8 +429,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** A warm pulse moves from the symbol toward him, stopping short of contact.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -425,8 +448,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira doesn't reach for it.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -443,8 +467,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The pulse slows. The symbol dims.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -461,8 +486,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The empty space behind the circle remains featureless. No figure appears.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -479,8 +505,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** Akira's view narrows around the central disc.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -497,8 +524,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The outer rays become indistinct.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -515,8 +543,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** He tries to step forward. His leg doesn't move.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -533,8 +562,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The light draws inward, leaving only a small amber point.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -551,8 +581,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
 4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira reaches once, but the point fades before his fingers touch it.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -569,8 +600,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** He wakes abruptly in the medical ward.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -587,8 +619,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** His breathing is quick. The monitor shows a brief rise, then settles.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -605,8 +638,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** The nurse checks the bedside.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -623,8 +657,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira looks at his right palm.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -641,8 +676,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** No light remains on his skin.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -659,8 +695,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** He looks toward Elowen, who has been waiting outside the room.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -677,8 +714,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen steps closer.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -695,8 +733,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira hesitates.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -713,8 +752,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The physician reviews the overnight trace.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -731,8 +771,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+
 7. **Pose and action:** Elowen looks at the trace, then at Akira.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -749,8 +790,9 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira turns toward the window. Morning light reaches the edge of the bed.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -767,8 +809,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** The gold reflection in the glass looks ordinary now.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -785,8 +828,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+
 7. **Pose and action:** Akira closes his eyes again, but the symbol does not return.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
@@ -803,8 +847,9 @@
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
-5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+
 7. **Pose and action:** On the medical monitor, the final trace is flat and ordinary.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
