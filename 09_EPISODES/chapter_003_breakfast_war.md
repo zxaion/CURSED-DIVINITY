@@ -8,7 +8,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 003  
-**Script status:** CANON — creator-approved audit status for Chapters 001–009 (2026-12-29); this status supersedes any prior DRAFT label for written story canon/script scope only. Artwork, lettering, visual QC, archival and publication release remain separate gates.
+**Script status:** CANON — assistant-authored revision under the owner's direct 2026-12-31 direction and delegated creative authority; this revision supersedes the previous narrative/dialogue snapshot. Artwork, lettering, visual QC, and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scrolling · Japanese manga illustration with vertical Webtoon paneling illustration  
 **Dialogue and on-art text:** English master  
@@ -266,21 +266,21 @@ Use the approved Japanese manga illustration with vertical Webtoon paneling visu
 ### PANEL 30
 - **Shot / camera:** Close-up on Amaya.
 - **Visual action:** She meets Akira's eyes briefly.
-- **Text:** Amaya: “You don't have to turn every bit of help into a debt.”
+- **Text:** Amaya: “I didn't ask you to pay me back.”
 - **SFX:** Quiet room tone.
 - **Image prompt:** Japanese manga illustration with vertical Webtoon paneling close-up of Amaya speaking gently but firmly, violet eyes steady, silver-lavender hair and star earrings consistent, no text.
 
 ### PANEL 31
 - **Shot / camera:** Close-up on Akira.
 - **Visual action:** Akira looks away toward the window.
-- **Text:** Akira: “I don't like being a burden.”
+- **Text:** Akira: “I don't want you covering everything.”
 - **SFX:** None.
 - **Image prompt:** Japanese manga illustration with vertical Webtoon paneling close-up of Akira looking toward a window, restrained vulnerability under his usual composed expression, no text.
 
 ### PANEL 32
 - **Shot / camera:** Medium two-shot, quiet profile.
 - **Visual action:** Amaya sits opposite him, leaving a little space between them.
-- **Text:** Amaya: “You're my brother. That's not a bill.”
+- **Text:** Amaya: “This is breakfast, Akira.”
 - **SFX:** Chair creak.
 - **Image prompt:** Japanese manga illustration with vertical Webtoon paneling quiet profile two-shot of Amaya and Akira seated across a modest kitchen table, warm daylight, sincere sibling bond, no text.
 
@@ -1471,7 +1471,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
    **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm key with soft window fill; natural eye color.
 11. **Motion / effects:** NONE.
-12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You don't have to turn every bit of help into a debt.”. SFX/ambience: Quiet room tone.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “I didn't ask you to pay me back.”. SFX/ambience: Quiet room tone.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained palette. One standalone still panel only. Same table, morning. Objective eye-level three-quarter portrait, 55 mm. Amaya face/shoulders with table edge soft in lower frame; Akira off-camera. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, black pleated skirt, black tights and simple understated black shoes. Head level, shoulders relaxed, gaze meets Akira briefly. Gentle firmness, direct but not patronizing; small calm mouth movement. Star earring, cardigan and black high-neck top; container/envelope out of focus below. Warm key with soft window fill; natural eye color. NONE. Add lettering later; no rendered words, speech balloons, SFX glyphs, readable signs, logos or watermark.”
    **Prompt enforcement:** Render at BG-1: Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No pitying smile, stern lecture, eye glow, alternate outfit or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved effects.
@@ -1492,7 +1492,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
    **Background treatment:** BG-1; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm daylight across profile with cool soft shadow.
 11. **Motion / effects:** Tiny gaze shift only.
-12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I don't like being a burden.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “I don't want you covering everything.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained palette. One standalone still panel only. Same table, morning. Objective 50 mm side-profile close-up; window light in soft background. Akira profile, one eye remains visible through fringe; envelope on table within reach. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. Head turns toward window, gaze away from envelope/Amaya; jaw relaxed but set. Controlled discomfort, brows subtly drawn; no tears or melodrama. Same envelope, note, grocery list; kitchen window softly visible. Warm daylight across profile with cool soft shadow. Tiny gaze shift only. Add lettering later; no rendered words, speech balloons, SFX glyphs, readable signs, logos or watermark.”
    **Prompt enforcement:** Render at BG-1: Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No tears, clenched teeth, dramatic shadow, or envelope removal. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved effects.
@@ -1513,7 +1513,7 @@ This execution layer clarifies the existing 50 panels. It does not add story eve
    **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Soft morning light with restrained warmth.
 11. **Motion / effects:** NONE.
-12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You're my brother. That's not a bill.”. SFX/ambience: Chair creak.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “This is breakfast, Akira.”. SFX/ambience: Chair creak.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, clean controlled linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained palette. One standalone still panel only. Same small table, morning. Objective stable side/profile two-shot, 40 mm. Akira and Amaya opposite sides with visible space; table line horizontal; no touching across table. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, black pleated skirt, black tights and simple understated black shoes. Both sit naturally; hands rest near own place settings, not reaching for each other. Amaya sincere and direct; Akira listens without interrupting, gaze held. Envelope, note, grocery list and container remain on table. Soft morning light with restrained warmth. NONE. Add lettering later; no rendered words, speech balloons, SFX glyphs, readable signs, logos or watermark.”
    **Prompt enforcement:** Render at BG-2: Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No touching hands, romantic framing, tears, broad sentimental smile or new props. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved effects.
