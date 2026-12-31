@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 022  
-**Status:** DRAFT — script only  
+**Status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 50 panels · vertical WEBTOON · English master  
 **Locations:** Akira's apartment, public records terminal, old transit district, disused station service entrance  
 **Characters:** Akira Kurogane, two unidentified figures, one hostile creature, unidentified person behind Akira  
