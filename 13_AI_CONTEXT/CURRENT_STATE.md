@@ -2162,3 +2162,12 @@ Last updated: 2026-12-30
 - Chapter 002 P01–P02 remain untouched. No narrative dialogue, plot beat or canon state was changed.
 - Verified 457/457 panels, 16 fields per panel (7,312 fields), sequential IDs and matching Field 6/Field 13 sheet paths for all named visible characters.
 - Added `11_VISUAL_BIBLE/CH002-010_CHARACTER_VISIBILITY_MATRIX.md`, a 457-row panel-by-panel index of visible cast, exact character-sheet attachments and crop restrictions.
+
+## 2027-01-01 — Chapters 065–073 canon and visual execution checkpoint
+- Chapters 065–073 have assistant-authored CANON written scripts under delegated story-development authority. Chapter 065 contains 55 panels: the original academy P01–P50 remain intact, with Amaya's limited agency intercut at P51–P55. Chapters 066–072 contain 50 panels each; Chapter 073 contains 48.
+- Amaya's P51–P55 action is limited to copying only two visible alignment marks and their offset while retaining the original sketch. The room, unseen voice, source, recipient, captor, route and location remain unidentified. Her sketch is not connected to any other Order, courier or archive evidence.
+- Akira's provisional cohort band, unclassified field, physical NOT ASSESSED — CLEARANCE REQUIRED status, and Chapter 072 NULL TRACE restrictions remain unchanged.
+- NULL TRACE is still one involuntary interruption of one narrow primary link. The redundant secondary anchor holds; the source/formula remains intact. Fine-motor impairment, Eidolon strain and weakened ordinary reinforcement remain unresolved. No repeat, control, diagnosis or recovery date.
+- Created visual-lock files `CH065_VISUAL_EXECUTION_LOCKS.md` through `CH073_VISUAL_EXECUTION_LOCKS.md`: 453/453 panels, 16 fields per panel, 7,248 numbered fields. Sequential IDs, source SHAs, Field 6/13 and exact character-sheet paths were verified.
+- Added voice cards at `13_AI_CONTEXT/CH065_073_CHARACTER_VOICE_CARDS.md` and a 453-row visibility matrix at `11_VISUAL_BIBLE/CH065-073_CHARACTER_VISIBILITY_MATRIX.md`.
+- Artwork, lettering, final rendered-panel QC, binary asset archival, chapter completion and publisher/release approval remain separate pending gates.
