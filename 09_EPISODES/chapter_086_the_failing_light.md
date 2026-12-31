@@ -12,7 +12,7 @@ A monitor beside Akira's bed gives a short, uneven tone.
 **SFX:** BEEP… BEEP…
 
 ### Panel 2
-Akira lies awake, left forearm secured. His right hand rests open on the sheet.
+Akira lies awake in a plain patient gown, left forearm secured. His right hand rests open on the sheet.
 
 ### Panel 3
 A nurse adjusts the monitor lead.
