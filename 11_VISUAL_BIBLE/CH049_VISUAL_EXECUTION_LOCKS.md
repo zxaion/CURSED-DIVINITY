@@ -1,7 +1,7 @@
 # CHAPTER 049 — THE ABANDONED DISTRICT — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under the creator's delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_049_the_abandoned_district.md` — SHA `fb213192f274076d67932fc8d5df8ecebb646829`
+**Source master:** `09_EPISODES/chapter_049_the_abandoned_district.md` — SHA `a55580c4e65ea432c17c5d8d9f84fe6ecad86d3e`
 **Coverage:** 54 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting and variable-weight ink lines; full-color manga illustration with polished painterly anime-film backgrounds. Webtoon controls scroll rhythm only.
 **Primary location(s):** Unnamed abandoned service district and underground maintenance approach
