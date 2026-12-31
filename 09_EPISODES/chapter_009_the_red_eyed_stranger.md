@@ -595,16 +595,15 @@ Akira survives through a desperate environmental choice, not a new power or comb
   - **Continuity and QC:** Do not add tears, panic, or injury.
 
 ### PANEL 50
-- **Camera:** Final wide.
-- **Visual:** Akira keeps the phone to his ear. Far across the city, one apartment window stays lit; the call continues unanswered.
-- **Dialogue:** NONE
-- **SFX:** —
-- **Image prompt:** Final vertical cinematic city nightfall shot, one illuminated apartment window among many, ominous restrained atmosphere, no figure reveal. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
+- **Camera:** Final wide city composition from behind Akira, with the phone in the near foreground.
+- **Visual:** Akira's shoulder and hand holding the phone to his ear occupy the dark foreground. Across the city, one upper apartment window stays lit. The call remains unanswered.
+- **Dialogue:** None.
+- **SFX:** Ring… ring…
+- **Image prompt:** Japanese manga illustration, nightfall city view from behind Akira. His cropped shoulder and one hand holding a generic phone to his ear occupy the near dark foreground; a distant residential skyline recedes behind him, with one upper apartment window remaining lit. No face or figure is visible at the window. The unanswered call is the final emotional focus. Restrained city light, vertical Webtoon composition, no text or logos.
 - **Visual execution detail:**
-  - **Camera and composition:** Final wide vertical city composition at nightfall; several residential windows, one upper window illuminated.
-  - **Blocking and acting:** The stranger's off-panel voice carries over the cut; no figure or source is visible in the final image.
-  - **Continuity and QC:** Do not show the stranger at the building, inside the apartment, or entering the residence. Preserve uncertainty.
-
+  - **Camera and composition:** Final wide vertical composition at nightfall; Akira's cropped shoulder and hand holding the phone at his ear occupy the dark lower-left foreground; residential skyline recedes behind him, one upper window illuminated.
+  - **Blocking and acting:** Akira keeps the phone to his ear and waits; no one answers. No other figure or voice source appears.
+  - **Continuity and QC:** Phone remains in the same hand from P49; do not show the stranger at the building, inside the apartment, or entering the residence. Preserve uncertainty.
 ## 5. End state
 
 - Akira has confirmed that at least one hostile entity can approach him in public and overpower him physically.
@@ -615,7 +614,7 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - The stranger does not pursue Akira. It remains standing at the fully open arcade exit doorway throughout Panels 36–42 and speaks across the open threshold. It is not shown entering, approaching, or appearing at the Kurogane residence.
 - The phone is pocketed after P02, pressed through the pocket fabric in P10, checked while still in the pocket in P35, and first removed in P45. It remains in Akira's hand through the call sequence in Panels 46–49.
 - Moonveil Pendant remains absent from this chapter; no pendant clue, activation, lunar mechanism, or residue connection is introduced.
-- The final P50 voice remains visually unlocated over the city cut; no figure is shown at the illuminated apartment window.
+- The final P50 holds on Akira's unanswered call and one distant lit window; no figure is shown at the window and no off-panel voice is heard.
 
 ## 6. Continuity and production QA
 
@@ -1946,15 +1945,15 @@ This production layer is subordinate to the main script and does not create stor
 
 4. **POV and camera:** Close-up.. Preserve the source's shot size, angle, screen direction and lens feel; do not introduce an unmotivated axis reversal.
 
-5. **Composition and blocking:** Crop to Akira's face and upper torso with one hand visible low in frame; his fingers tremble as he closes them into a fist. **Background BG-1:** Akira's reaction outside is the focus. **Environment continuity anchor:** soft streetlight and generic storefront bokeh only. **Simplification:** Keep the background indistinct and include no props. **Character/background separation:** keep Akira's visible face and hair clear against a low-detail background; no hands or props need to appear.
+5. **Composition and blocking:** Crop to Akira's face, upper torso and one partially visible hand at the lower edge. **Background BG-1:** Akira's reaction outside is the focus. **Environment continuity anchor:** soft streetlight and generic storefront bokeh only. **Simplification:** Keep the background indistinct; no additional props. **Character/background separation:** keep Akira's face, hair and fist clear against a low-detail background.
 
 6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar. Do not describe or attach visual identity references for off-panel characters. Do not carry full-body wardrobe, eye details, accessories or dossier traits into a crop that cannot show them.
 
-7. **Pose and action:** Akira catches his breath and turns his head slightly, directing his gaze just off-frame behind him; both hands remain outside the crop. Capture one instant only. Preserve natural head/neck posture; add no unshown gesture or action.
+7. **Pose and action:** Akira takes two uneven breaths and closes his trembling hand into a fist at the lower edge of the crop; his gaze remains directed toward the arcade behind him. Capture one instant only. Preserve natural head/neck posture; add no unshown gesture or action.
 
 8. **Expression and performance:** Shaken and struggling to steady himself; uneven breathing, slightly raised brows, jaw tightening as he closes his hand. Use only facial mechanics visible in the crop. When a face is not visible, do not invent facial acting.
 
-9. **Environment and props:** NONE visible. Add no prop or object to this close-up.
+9. **Environment and props:** One partially visible closed fist at the lower edge; no phone or other prop. Soft generic streetlight only. **Background rendering:** BG-1.
 
 10. **Lighting and palette:** Ordinary street lighting on Akira; arcade light remains soft in the background. Maintain exposure and color temperature continuity with adjacent panels in the same scene. No unmotivated rim light, glow, or color cast.
 
@@ -2380,39 +2379,22 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 50 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P50. Akira keeps the phone to his ear. Far across the city, one apartment window stays lit; the call continues unanswered. Purpose: preserve this exact narrative beat without adding a new event or explanation.
-
-2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
-
-3. **Location and time:** Generic city residential skyline at nightfall; exact building and window identity remain OPEN. Do not append other locations or hidden parts of the set that are outside this panel's crop.
-
-4. **POV and camera:** Final wide.. Preserve the source's shot size, angle, screen direction and lens feel; do not introduce an unmotivated axis reversal.
-
-5. **Composition and blocking:** No visible character/action; the off-panel voice carries over the cut. **Background BG-3:** The final city/window cut establishes distance while preserving the source's unknown location. **Environment continuity anchor:** generic skyline and one upper illuminated window among ordinary windows. **Simplification:** Show a few apartment blocks/windows, but do not identify a residence or show a figure. **Character/background separation:** the visible face, hand, silhouette and story-critical prop remain more legible than the background; reduce background line weight and contrast as needed.
-
-6. **Character identity and appearance:** No character is visible. Include no human figure, silhouette, reflection, face, or character reference.
-
-7. **Pose and action:** No visible character/action; the off-panel voice carries over the cut.  Capture one instant only. Preserve natural weight, joint angles, contact points and hand use; add no unshown gesture or action.
-
-8. **Expression and performance:** NONE. Use only facial mechanics visible in the crop. When a face is not visible, do not invent facial acting.
-
-9. **Environment and props:** Ordinary apartment windows only; one upper window illuminated. Preserve material, position and state only for the items visible in this frame. Do not render concealed or off-panel objects as visible.
-
-10. **Lighting and palette:** Nightfall blue-grey city ambience with restrained warm window lights; no supernatural beacon. Maintain exposure and color temperature continuity with adjacent panels in the same scene. No unmotivated rim light, glow, or color cast.
-
-11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
-
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: NONE Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
-
-13. **Image-generation prompt:** Final vertical city shot at nightfall, generic residential blocks with several ordinary windows and one upper apartment window softly illuminated. No person, silhouette or figure is visible; no building or residence is identifiable. Japanese manga visual storytelling; Webtoon vertical cut; no text. Camera: Final wide.. No visible character/action; the off-panel voice carries over the cut. Visible: No character visible; the stranger is off-panel and unlocated. Location: Generic city residential skyline at nightfall; exact building and window identity remain OPEN. Visible props: Ordinary apartment windows only; one upper window illuminated. Background BG-3: The final city/window cut establishes distance while preserving the source's unknown location.. Show a few apartment blocks/windows, but do not identify a residence or show a figure. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
-
-14. **Negative prompt and prohibitions:** No identity/outfit drift; no invented character, object, weapon, insignia, location or supernatural capability. No readable text/UI, lettering, balloons, logos or watermarks. No malformed hands or extra fingers.  No portal, teleportation, magical counter, aura or power activation for Akira. No gore or graphic injury. Do not explain “moon-blood,” identify the stranger, or confirm any watcher connection. No Moonveil Pendant.
-
-15. **Continuity handoff:** End on the same generic illuminated-window city cut; the voice is off-panel and no person appears.
-
-16. **QC acceptance criteria:** (1) Camera and visible composition match the source; (2) only on-panel characters, locations and props are described; (3) anatomy, hand contact and gaze are physically correct; (4) background level is justified; (5) exact dialogue/SFX is preserved and absent from artwork; (6) continuity and mystery limits pass.
-
-
+1. **Panel ID and story beat:** CH009-P50. Akira waits with the phone at his ear; one distant apartment window remains lit and the call is unanswered.
+2. **Scroll function and format:** Tall final vertical city panel, approximately 2:3. **Background BG-3:** retain the cropped foreground phone/shoulder, city depth and one lit window; simplify incidental buildings. Webtoon controls scroll layout only; illustration remains Japanese manga.
+3. **Location and time:** Public sidewalk near the bus stop, nightfall; generic residential skyline in the distance. Exact city block and window identity remain OPEN.
+4. **POV and camera:** Objective wide shot from slightly behind Akira, natural 35 mm perspective; keep the established street-to-skyline axis.
+5. **Composition and blocking:** Akira's cropped shoulder and phone hand occupy the lower-left foreground; the phone is held to his ear. Residential buildings recede into the background; exactly one upper window remains lit. No face is visible.
+6. **Character identity and appearance:** Akira Kurogane is visible only as a partial shoulder/arm silhouette. Canonical black zip-front hooded jacket with narrow upper-back light stripe; show no unapproved accessory. Use the approved Akira outfit reference. No other character is visible or identifiable.
+7. **Pose and action:** Akira remains still with the same hand holding the phone at his ear as in P49. He waits; the call is not answered.
+8. **Expression and performance:** Face remains outside the crop. Convey his tension through the still hand and rigid shoulder only; do not invent facial acting.
+9. **Environment and props:** Cropped shoulder/arm, one generic phone, public sidewalk, residential skyline and one lit upper window. No visible person inside the window, address, signage or distinct building feature. **Background rendering:** BG-3; preserve depth and spatial relationship, soften incidental architecture.
+10. **Lighting and palette:** Nightfall blue-grey city ambience with restrained warm window lights; no supernatural beacon or glow.
+11. **Motion and effects:** Minimal natural stillness; phone remains at ear. No visualized voice, signal wave or supernatural effect.
+12. **Dialogue / narration / SFX:** Dialogue/narration: NONE. SFX: Ring… ring… Add lettering separately; no text inside generated art.
+13. **Image-generation prompt:** Japanese manga illustration, final wide vertical city view at nightfall from behind Akira. His cropped black hoodie shoulder and the hand holding a generic phone to his ear occupy the dark lower-left foreground; no face is visible. A residential skyline recedes behind him, with exactly one upper apartment window remaining lit and no visible person inside. The call remains unanswered. Restrained city lighting, BG-3 selective spatial detail, expressive visual storytelling without a face reveal; vertical Webtoon panel layout only. No voice source, lettering, speech balloons, SFX glyphs, readable signage, logo or watermark.
+14. **Negative prompt / prohibitions:** No stranger, no entity, no person at the lit window, no off-panel spoken line, no confirmed surveillance link, no apartment identity, no face reveal, no text, no logo, no watermark.
+15. **Continuity handoff:** The call remains unanswered at the end of Chapter 009. Chapter 010 may continue the siblings' contact without implying that Amaya answered this call. No new information about the lit window is established.
+16. **QC acceptance criteria:** Correct phone/hand continuity from P49; Akira only partially visible; one lit window only; no visible receiver or voice source; no new identity or location clue; all dialogue remains post-lettering.
 ## Visual-lock completion gate
 - 50 source panels map to exactly 50 visual locks.
 - Each lock contains all 16 mandatory fields.
