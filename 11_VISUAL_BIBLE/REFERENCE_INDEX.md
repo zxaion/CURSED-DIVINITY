@@ -89,3 +89,8 @@ Approval and file integrity are separate states: the three 2-byte root-level PNG
 - Anonymous observers remain deliberately unassigned: Chapter 002 P52–P54; Chapter 003 observer crops; Chapter 006–007 rooftop silhouettes; and Chapter 008 watcher silhouettes. Do not attach Mirelle Sable or Veil without explicit canon confirmation.
 - Chapter 002 P01–P02 remain unchanged and approved.
 - **Per-panel visibility index:** `11_VISUAL_BIBLE/CH002-010_CHARACTER_VISIBILITY_MATRIX.md` — all 457 panels, visible cast, exact sheet attachment and crop note.
+
+## Chapter 065–073 visibility references — 2027-01-01
+- **Panel-by-panel character index:** `11_VISUAL_BIBLE/CH065-073_CHARACTER_VISIBILITY_MATRIX.md` — 453 panels, actual visible cast, exact approved sheet paths and crop notes.
+- **Visual-lock files:** `CH065_VISUAL_EXECUTION_LOCKS.md` through `CH073_VISUAL_EXECUTION_LOCKS.md` — one 16-field lock per panel, matching Field 6/13 character-sheet attachments and BG-0–BG-3 reasoning.
+- Academy environment and location references remain text-locked; no unapproved environment filenames or insignia are inferred.
