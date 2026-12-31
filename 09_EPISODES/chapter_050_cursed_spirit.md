@@ -357,7 +357,11 @@ Introduce the field mission's active threat through a restrained, incomplete rev
 **Image prompt:** Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration with painterly anime-film backgrounds, The leader orders a perimeter hold and requests a second controlled approach plan. Preserve the established character designs, exact screen geography and restrained painterly full-color style; clean lineart, coherent anatomy, clear mobile-readable composition. No gore, no text overlay, no watermark, no invented symbols or extra effects.
 
 ### Panel 48
-
+**Camera:** Wide vertical shot.
+**Visual:** Final long shot from the upper landing: below, the fractured mask edge appears for a moment in darkness, angled toward the marked tile. The red slit narrows. Cliffhanger image suggests guarding or returning, not a confirmed motive.
+**Dialogue:** —
+**SFX:** one low scrape.
+**Image prompt:** Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration with painterly anime-film backgrounds, Final long shot from the upper landing: below, the fractured mask edge appears for a moment in darkness, angled toward the marked tile. The red slit narrows. Cliffhanger image suggests guarding or returning, not a confirmed motive. Preserve the established character designs, exact screen geography and restrained painterly full-color style; clean lineart, coherent anatomy, clear mobile-readable composition. No gore, no text overlay, no watermark, no invented symbols or extra effects.
 ### Panel 49
 **Camera:** Tight overhead insert, deliberately non-identifying.
 **Visual:** In an anonymous administrative space, the review sleeve from Chapter 043 rests on a bare surface. Amaya's hand stops beside it; the sleeve remains closed.
@@ -378,7 +382,7 @@ Introduce the field mission's active threat through a restrained, incomplete rev
 **Dialogue:** Unnamed voice (off): “You can still confirm the copy.”
 Amaya: “I can't confirm what's missing.”
 **SFX:** —
-**Image prompt:** Amaya's canonical face, silver-lavender hair and violet eyes; default clothing only if visible in the source context; no second person shown.
+**Image prompt:** Amaya's canonical face, silver-lavender hair and violet eyes; no second person shown.
 
 ### Panel 52
 **Camera:** Extreme close-up on Amaya's hand and private scrap.
@@ -387,16 +391,11 @@ Amaya: “I can't confirm what's missing.”
 **SFX:** FOLD.
 **Image prompt:** Amaya's hand recording a simple alignment sketch on a blank scrap; no readable words, no supernatural effect, no location reveal. **END CHAPTER 050.**
 
-**Camera:** Wide vertical shot.
-**Visual:** Final long shot from the upper landing: below, the fractured mask edge appears for a moment in darkness, angled toward the marked tile. The red slit narrows. Cliffhanger image suggests guarding or returning, not a confirmed motive.
-**Dialogue:** —
-**SFX:** one low scrape.
-**Image prompt:** Japanese manga visual language; vertical Webtoon scroll paneling; full-color manga illustration with painterly anime-film backgrounds, Final long shot from the upper landing: below, the fractured mask edge appears for a moment in darkness, angled toward the marked tile. The red slit narrows. Cliffhanger image suggests guarding or returning, not a confirmed motive. Preserve the established character designs, exact screen geography and restrained painterly full-color style; clean lineart, coherent anatomy, clear mobile-readable composition. No gore, no text overlay, no watermark, no invented symbols or extra effects.
 ## End-state and next-chapter handoff
 The team withdraws to the upper landing without pursuing. The entity remains below and unresolved. Akira notes one repeated return to the same floor patch, but the chapter does not establish a signal sequence, timing relationship, or causal mechanism. In a separate non-identifying thread, Amaya leaves the review sleeve unsigned and privately records a physical alignment discrepancy; she does not identify its source or reveal her location. Chapter 052 owns the later discovery of the mark → buried signal → corridor-distortion sequence. Chapter 051 begins with the team resetting and reviewing the pattern; Akira's plausible inference will become a consequential, unauthorized tactical call.
 
 ## Visual and continuity QA
-- [x] Exactly 48 narrative panels; numbering is sequential and no production note is counted as a panel.
+- [x] Exactly 52 narrative panels; numbering is sequential and no production note is counted as a panel.
 - [ ] Preserve screen geography, team positions, and clear action causality.
 - [ ] Akira never crosses the observer line, issues an authorized tactical order, fights, touches evidence, activates power, or receives status/medical clearance.
 - [ ] No unapproved identity, anatomy, lore, source, faction, or motive is assigned to the Cursed Spirit or curse anchor.
@@ -408,7 +407,7 @@ The team withdraws to the upper landing without pursuing. The entity remains bel
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
 **Audit verdict:** PASS — no narrative rewrite required.  
-**Structural verification:** 48 panels, sequential 01–48; 48 camera fields and 48 image-prompt fields.  
+**Structural verification:** 52 panels, sequential 01–52; all panels retain a single camera and visual beat.  
 **Finding:** The Cursed Spirit receives a restrained incomplete reveal. Team capabilities remain differentiated: Reina handles frontline defense, Lucien uses a limited Arcana barrier, Seraphine interprets only the observed pattern, and Akira records movement from the observer position. The team withdraws rather than pursuing.  
 **Continuity:** The entity's repeated return to a floor patch is an unresolved tactical clue only. Chapter 052 owns the later mark → buried signal → corridor-distortion discovery; Chapter 050 does not establish a signal sequence, timing relationship, cause, source, faction, or motive. Akira does not cross the observer line or issue an authorized tactical order.  
 **Batch 09:** No insertion is warranted in this first field encounter; preserve the established cast's agency and planned later debuts.  
