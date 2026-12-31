@@ -250,3 +250,11 @@ Every Akira appearance in every panel uses the same latest outfit:
 - No former broad white jacket panels, blue sleeve patch, low-top shoes, or superseded wardrobe elements.
 
 This instruction supersedes older outfit/wardrobe options elsewhere in this profile. Preserve Akira's established hair, eyes, face, body proportions, and all story details. The outfit replacement does not authorize changes to panel blocking, action, expression, setting, props, or chronology.
+
+## SOLARIUS first awakening — Chapters 088–091 (assistant-authored canon, 2027-01-01)
+
+Akira's first solar transformation awakens as an incomplete **Classic Radiance** state. It begins as a brief amber/gold radiance close to his torso and right arm; it is not armour, healing, flight, a projectile or a sustained aura. Akira cannot reliably activate or stop it. The first manifestation follows his conscious attention to an internal pulse, but the Chapter 090 flare demonstrates that it can also occur without his intent.
+
+The first measured output, provisionally described as **Radiant Edge**, is a narrow, straight blade-like line projected from his open right palm. It was observed once at approximately one metre for less than one second, cutting a pre-scored thin ceramic strip in a supervised, seated, non-contact test. This does not establish a combat technique or repeatable attack.
+
+The immediate cost is rapid heat rise, acute fatigue and worsening right-hand fine-motor tremor. SOLARIUS does not heal his left-forearm injury or resolve the previous NULL TRACE strain. Akira remains medically restricted and has no physical-training or combat clearance. The full transformation mechanics remain open beyond these first observations; see `05_POWER_SYSTEM/eidolon_system.md`.
