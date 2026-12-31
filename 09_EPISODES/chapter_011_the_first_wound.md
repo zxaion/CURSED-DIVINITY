@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 011  
-**Script status:** DRAFT — assistant-authored under delegated creative authority; pending publisher review  
+**Script status:** CANON — creator-directed narrative and synchronized 16-field visual specifications, 2026-12-30; artwork and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 54 panels · vertical scroll · English master  
 **Primary locations:** Kurogane apartment / nearby parking structure / street  
