@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 019  
-**Script status:** DRAFT — pending publisher review  
+**Script status:** CANON — assistant-authored script retained under the creator's direct 2026-12-31 delegated story-development authority; no narrative alteration in this pass. Artwork and publication remain separate gates.
 **Target:** 50 panels · vertical scroll · English master  
 **Primary location:** Temporary resting place and surrounding street  
 **Characters:** Akira Kurogane, Amaya Kurogane, the Envoy, unnamed Black Seraphim operatives  
