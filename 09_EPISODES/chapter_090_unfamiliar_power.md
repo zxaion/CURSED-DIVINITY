@@ -8,7 +8,7 @@
 ## Panel-by-panel script
 
 ### Panel 1
-A night monitor glows beside Akira's bed. The room is quiet.
+A night monitor glows beside Akira's bed. He wears a plain patient gown. The room is quiet.
 
 ### Panel 2
 Akira wakes with a sharp inhale.
