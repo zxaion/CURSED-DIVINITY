@@ -1932,3 +1932,12 @@
 - Added a four-panel, non-identifying Amaya agency beat to Chapter 050, bringing it to 52 panels; she privately records a physical alignment discrepancy while leaving the review sleeve closed and unsigned.
 - Created and synchronized 16-field visual locks for 471/471 panels (7,536 fields), with panel-specific BG-0–BG-3 decisions and source SHA checks.
 - Updated the character-state ledger, production approvals, continuity log, current state, next tasks and voice guidance. Artwork and publication remain separate pending gates.
+
+## 2026-12-31 — Chapters 056–064 audit, Amaya continuation and visual locks
+- Audited Chapters 056–064 and retained the existing medical, institutional, evidence-research and academy progression where it remained consistent with canon.
+- Expanded Chapter 057 from 54 to 59 panels with a five-panel Amaya interlude. She privately keeps her Chapter 050 alignment sketch and refuses to confirm it without the original; the room, unseen voice and original remain unidentified.
+- Preserved the pending second-copy request, unresolved archive sleeve and access-order discrepancy without inferring a culprit or cause.
+- Kept the Black Seraphim courier token as faction-level evidence only and the ancient fragment's interpretations unconfirmed.
+- Preserved the Chapter 060 provisional invitation / Chapter 061 orientation-only intake transition and the Chapter 062–064 academy character introductions and assessment limits.
+- Created nine visual-lock files for 489/489 panels, exactly 16 fields per panel (7,824 fields total), with selective BG-0–BG-3 choices and synchronized source SHAs.
+- Updated Production Approvals, Character State Ledger, Continuity Log, Current State and Next Tasks. Artwork, lettering, final visual QC, archival and publication remain separate pending gates.
