@@ -140,14 +140,14 @@ Build suspense through environmental evidence before revealing the active enemy 
 ### Panel 15
 **Camera:** Close up Akira.
 **Visual:** Akira looks at the mapped trace, then at the district route.
-**Dialogue:** Akira: “So this isn't proof of the same source.”
+**Dialogue:** Akira: “So we compare the next point.”
 **SFX:** —
 **Image prompt:** Akira analytical close up, soft trace reflection.
 
 ### Panel 16
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine nods.
-**Dialogue:** Seraphine: “Correct. A partial match narrows a comparison. It does not identify an entity.”
+**Dialogue:** Seraphine: “Exactly. We need another reading before we can say more.”
 **SFX:** —
 **Image prompt:** Seraphine measured response, no overstatement.
 
