@@ -1,7 +1,7 @@
 # CHAPTER 070 — A PRODIGY'S PRIDE — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_070_a_prodigys_pride.md` — SHA `c036c70f27d19cee0b690d449059594abd263f47`  
+**Source master:** `09_EPISODES/chapter_070_a_prodigys_pride.md` — SHA `27e3e173b24b3a10941affbd09039f4fd696fd3d`  
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
