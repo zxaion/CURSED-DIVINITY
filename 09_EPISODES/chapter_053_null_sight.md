@@ -158,7 +158,7 @@ Seraphine asks whether the relation revealed the source. Akira answers: “No. O
 The leader repeats the report in operational terms. Dialogue: LEADER: “Trigger mark. Likely buried anchor. Return path and corridor distortion as effects. Unverified mechanism.”
 
 ### Panel 46
-Seraphine confirms the wording. Dialogue: SERAPHINE: “That's the strongest statement the evidence allows.”
+Seraphine confirms the wording. Dialogue: SERAPHINE: “That's all the instrument can support.”
 
 ### Panel 47
 Lucien marks the likely conduit region on the map but leaves the anchor symbol as provisional. Dialogue: LUCIEN: “I can plan around a location. I cannot build a counter from a guess.”
@@ -182,7 +182,7 @@ Soren asks: “Can you see it again?” Akira answers: “No.”
 Close-up on Akira's hand lowering the pencil. Dialogue: AKIRA: “I don't know if I can do it again. I don't even know what I did.”
 
 ### Panel 54
-The leader turns back to the field. Dialogue: LEADER: “Then we treat it as one observation, not a tool.”
+The leader turns back to the field. Dialogue: LEADER: “One event. No one plans around a repeat.”
 
 ### Panel 55
 Wide shot: Reina holds the front; Lucien remains without the lost anchor; Seraphine monitors the reader; Soren stays beside Akira. The entity and distortion remain active. The team has information, not victory.
