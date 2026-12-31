@@ -300,7 +300,7 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 ### PANEL 24
 - **Camera:** Insert shot of officer's notebook.
 - **Visual:** The officer writes a preliminary description: damaged entry, missing person, possible abduction. Keep the writing small and not emphasized.
-- **Dialogue:** Officer: “We'll record this as a suspected abduction until we know more.”
+- **Dialogue:** Officer: “For now, we're treating this as a suspected abduction.”
 - **SFX:** Pen scratching
 - **Image prompt:** Close-up police notebook with indistinct small notes, officer writing preliminary incident details, no legible large text, manhwa.
 - **Visual execution detail:**
@@ -1102,7 +1102,7 @@ His shock gradually gives way to anger and guilt. He replays the moment he faile
 9. **Environment and props:** — Preserve the exact described furniture, debris, device, record, notebook, cloth, pendant and key positions. Use ordinary modern materials and realistic scale; no new clue or decorative symbol.
 10. **Lighting and palette:** Cool subdued night ambience and natural moonlight; emergency red/blue washes only when sourced from vehicles outside. Maintain restrained low-key contrast. Match adjacent panels' light direction and temperature.
 11. **Motion and effects:** NONE beyond the stillness inherent in the composition.
-12. **Dialogue / narration / SFX:** Dialogue/narration exactly: Officer: “We'll record this as a suspected abduction until we know more.”. SFX/ambience exactly: Pen scratching. Preserve the source's exact words, punctuation, speaker, and sequence. Add lettering separately; never render text, captions, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration exactly: Officer: “For now, we're treating this as a suspected abduction.”. SFX/ambience exactly: Pen scratching. Preserve the source's exact words, punctuation, speaker, and sequence. Add lettering separately; never render text, captions, balloons or SFX glyphs in artwork.
 13. **Image-generation prompt:** — Preserve the approved SEVEN SAGA Japanese manga visual language with painterly full-color backgrounds, correct character reference and canonical outfit where applicable, exact camera/composition, realistic anatomy and prop scale. Clean artwork only; no text, lettering, balloons, SFX, logos or watermark.
 14. **Negative prompt / prohibitions:** No Amaya present-day cutaway or location reveal; no new faction or clue; no supernatural ability, aura, perception or combat; no pendant glow, activation, message, map, signal or readable symbol; no secret police knowledge; no graphic injury; no extra props, random text, logos, watermarks, malformed anatomy.
 15. **Continuity handoff:** Carry forward exact room damage, prop positions, injury, clothing disarray, pendant custody and night lighting; change only the action stated in this panel. Preserve screen direction, hand/prop custody, costume, injury, time progression and character knowledge into the next panel.
