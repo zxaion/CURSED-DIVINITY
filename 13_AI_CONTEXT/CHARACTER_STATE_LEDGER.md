@@ -478,3 +478,9 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
 - Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
 - Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
+
+## Amaya independent-thread update — Chapter 065 (2027-01-01)
+- After her Chapter 057 scene, Amaya takes a limited next step in Chapter 065 P51–P55: she lays out the original folded alignment sketch, copies only the two guide marks and their visible offset to a separate partial drawing, states that she has not seen the whole mark, and keeps the original folded beneath her palm.
+- The partial drawing is a limited disclosure, not confirmation of the mark's source or meaning. The room and unseen voice remain unidentified. Amaya's location, captor, route, destination and recipient remain unknown.
+- Do not connect this sketch to the Chapter 056 second-copy request, Chapter 057 missing archive sleeve, restricted-file access-order discrepancy, Black Seraphim courier marker, ancient fragment, E-13 or Akira's NULL TRACE event without later independent proof.
+- No Veil appearance, voice, identity clue or attribution is introduced. This entry records the Chapter 065 beat only and does not override later Chapter 074–082 state entries already present in this ledger.
