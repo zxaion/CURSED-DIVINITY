@@ -159,3 +159,7 @@
 - **Technical verification:** 489 sequential narrative panels across Chapters 056–064; 489 matching 16-field locks (7,824 fields). All panel IDs are sequential, Field 1 and Field 16 counts match source panel counts, and each lock's source SHA matches the active script.
 - **Canon safeguards:** Akira remains unclassified and unranked through Chapter 064. The older shoulder injury and Chapter 053 sensory-overload record remain separate. No NULL SIGHT repeat, NULL GENESIS, Veil clue, statue event, special-character naming or unsupported evidence connection is introduced.
 - **Production boundary:** No artwork generation, lettering, final visual QC, archival or publication/release approval is implied.
+### Dialogue and lock synchronization addendum — 2026-12-31
+- Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
+- Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
+- Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
