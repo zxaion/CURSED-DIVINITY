@@ -406,9 +406,9 @@ The team withdraws to the upper landing without pursuing. The entity remains bel
 
 ## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
 
-**Audit verdict:** PASS — no narrative rewrite required.  
+**Audit verdict:** PASS WITH CONTROL — one non-identifying Amaya agency beat was added to restore the independent-arc cadence.  
 **Structural verification:** 52 panels, sequential 01–52; all panels retain a single camera and visual beat.  
-**Finding:** The Cursed Spirit receives a restrained incomplete reveal. Team capabilities remain differentiated: Reina handles frontline defense, Lucien uses a limited Arcana barrier, Seraphine interprets only the observed pattern, and Akira records movement from the observer position. The team withdraws rather than pursuing.  
-**Continuity:** The entity's repeated return to a floor patch is an unresolved tactical clue only. Chapter 052 owns the later mark → buried signal → corridor-distortion discovery; Chapter 050 does not establish a signal sequence, timing relationship, cause, source, faction, or motive. Akira does not cross the observer line or issue an authorized tactical order.  
+**Finding:** The Cursed Spirit receives a restrained incomplete reveal. Team capabilities remain differentiated: Reina handles frontline defense, Lucien uses a limited Arcana barrier, Seraphine interprets only the observed pattern, and Akira records movement from the observer position. The team withdraws rather than pursuing. Amaya's added non-identifying scene shows her keeping a private sketch of a physical alignment discrepancy after refusing to certify the copy; no location, source, captor or route is disclosed.  
+**Continuity:** The entity's repeated return to a floor patch is an unresolved tactical clue only. Chapter 052 owns the later mark → buried signal → corridor-distortion discovery; Chapter 050 does not establish a signal sequence, timing relationship, cause, source, faction, or motive. Akira does not cross the observer line or issue an authorized tactical order. Amaya's alignment sketch is a private record, not an identified clue or confirmed connection.  
 **Batch 09:** No insertion is warranted in this first field encounter; preserve the established cast's agency and planned later debuts.  
 **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
