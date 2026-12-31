@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Academy Tournament  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Follows Chapter 076; Akira remains under medical restriction.  
 **Primary focus:** A damaged, newly issued training gauntlet exposes an equipment-accountability failure and forces Akira to confront the gap between being enrolled and being ready.
@@ -160,7 +160,7 @@ Daichi agrees. “The correction should explain what was wrong. It shouldn't era
 Elowen closes Akira's allocation file with the status unchanged: RESERVED — NOT ISSUED — CLEARANCE REQUIRED.
 
 ### Panel 50
-The broken gauntlet is sealed in the evidence case while the entire rack remains out of service. Akira leaves with a report, not a weapon, and no new permission. **END CHAPTER 077.**
+The broken gauntlet is sealed in its case. The rack remains behind the quarantine line; Akira folds the incident receipt and leaves. **END CHAPTER 077.**
 
 ## End-state and QA
 - The roadmap's damaged-equipment beat is fulfilled: Akira's reserved training gauntlet is destroyed during a non-combat storage failure. Akira never wears, handles, tests, or approaches it.
