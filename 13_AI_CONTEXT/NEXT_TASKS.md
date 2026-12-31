@@ -1758,6 +1758,6 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 3. Preserve Akira's Chapter 085 left-forearm injury, prior right-hand fine-motor impairment and NULL TRACE strain. No physical training or combat without explicit in-story medical clearance.
 4. Chapter 093's first victory must depend on team contribution; Akira cannot win alone through a newly mastered transformation.
 5. Chapter 094 must address aftermath/recovery without implying full recovery or inventing a medical timeline unsupported by the script.
-6. Keep Amaya's original drawing concealed and the Chapter 086 unseen voice unidentified. Her next independent decision is due within the next 6–8 chapters.
+6. Keep Amaya's original drawing concealed; Chapter 086 adds no new speaker or identity clue. Her next independent decision is due within the next 6–8 chapters.
 7. Keep Nao Fujita's location and condition unknown until an actual scene establishes them. Do not connect her absence to Kanda or the structural fault without evidence.
 8. Create and verify the next batch's exact character visibility matrix and 16-field locks before visual generation.
