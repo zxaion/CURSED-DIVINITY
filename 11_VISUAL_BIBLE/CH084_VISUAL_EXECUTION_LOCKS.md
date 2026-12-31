@@ -8,14 +8,14 @@
 ### CH084-P01
 1. **Panel ID and story beat:** CH084-P01. The public emergency board updates: EAST WING — STRUCTURAL REVIEW IN PROGRESS.. Purpose: execute this source beat.
 2. **Scroll function and format:** Tall establishing, 4:5. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Public emergency board outside the east-wing restricted zone; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-3**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The public emergency board updates: EAST WING — STRUCTURAL REVIEW IN PROGRESS.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Public emergency board outside the east-wing restricted zone; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -27,14 +27,14 @@
 ### CH084-P02
 1. **Panel ID and story beat:** CH084-P02. Akira watches from the permitted seating area outside the restricted zone.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira watches from the permitted seating area outside the restricted zone.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -46,14 +46,14 @@
 ### CH084-P03
 1. **Panel ID and story beat:** CH084-P03. His right hand trembles around a pencil. He puts it down.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** His right hand trembles around a pencil. He puts it down.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -65,14 +65,14 @@
 ### CH084-P04
 1. **Panel ID and story beat:** CH084-P04. Maren's route map is displayed on the public board. Akira studies the printed symbols.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Maren's route map is displayed on the public board. Akira studies the printed symbols.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -84,14 +84,14 @@
 ### CH084-P05
 1. **Panel ID and story beat:** CH084-P05. A message arrives from Haruto: E-3 HEADCOUNT CONFIRMED. STUDENTS WAITING.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** A message arrives from Haruto: E-3 HEADCOUNT CONFIRMED. STUDENTS WAITING.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -103,14 +103,14 @@
 ### CH084-P06
 1. **Panel ID and story beat:** CH084-P06. Akira exhales.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira exhales.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -122,14 +122,14 @@
 ### CH084-P07
 1. **Panel ID and story beat:** CH084-P07. A student reads a forwarded message.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** A student reads a forwarded message.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -141,14 +141,14 @@
 ### CH084-P08
 1. **Panel ID and story beat:** CH084-P08. Akira looks up.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira looks up.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -160,14 +160,14 @@
 ### CH084-P09
 1. **Panel ID and story beat:** CH084-P09. The student checks the chat.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The student checks the chat.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -179,14 +179,14 @@
 ### CH084-P10
 1. **Panel ID and story beat:** CH084-P10. Akira taps the public board.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira taps the public board.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -198,14 +198,14 @@
 ### CH084-P11
 1. **Panel ID and story beat:** CH084-P11. Haruto enters with a marshal's permission.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane / Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
 
 7. **Pose and action:** Haruto enters with a marshal's permission.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -217,14 +217,14 @@
 ### CH084-P12
 1. **Panel ID and story beat:** CH084-P12. Akira points at the map.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira points at the map.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -236,14 +236,14 @@
 ### CH084-P13
 1. **Panel ID and story beat:** CH084-P13. Haruto shakes his head.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
 
 7. **Pose and action:** Haruto shakes his head.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -255,14 +255,14 @@
 ### CH084-P14
 1. **Panel ID and story beat:** CH084-P14. Akira notices two route labels printed in similar grey-green tones.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira notices two route labels printed in similar grey-green tones.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -274,14 +274,14 @@
 ### CH084-P15
 1. **Panel ID and story beat:** CH084-P15. Close on the legend: GREY — STAFF ACCESS ONLY. GREEN — STUDENT EVACUATION ROUTE.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** Close on the legend: GREY — STAFF ACCESS ONLY. GREEN — STUDENT EVACUATION ROUTE.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -293,14 +293,14 @@
 ### CH084-P16
 1. **Panel ID and story beat:** CH084-P16. AKIRA: The staff corridor's sitting right beside the student route.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** AKIRA: The staff corridor's sitting right beside the student route.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** AKIRA: The staff corridor's sitting right beside the student route. Lettering added separately.
@@ -312,14 +312,14 @@
 ### CH084-P17
 1. **Panel ID and story beat:** CH084-P17. Haruto compares the public summary with the map.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
 
 7. **Pose and action:** Haruto compares the public summary with the map.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -331,14 +331,14 @@
 ### CH084-P18
 1. **Panel ID and story beat:** CH084-P18. Akira turns the map so the marshal can see it.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira turns the map so the marshal can see it.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** Only source-described movement/SFX; no extra effects.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -350,14 +350,14 @@
 ### CH084-P19
 1. **Panel ID and story beat:** CH084-P19. The nearby marshal checks the revision code.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The nearby marshal checks the revision code.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -369,14 +369,14 @@
 ### CH084-P20
 1. **Panel ID and story beat:** CH084-P20. Haruto looks from the map to the board operator.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
 
 7. **Pose and action:** Haruto looks from the map to the board operator.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -388,14 +388,14 @@
 ### CH084-P21
 1. **Panel ID and story beat:** CH084-P21. The operator edits the public notice.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The operator edits the public notice.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -407,14 +407,14 @@
 ### CH084-P22
 1. **Panel ID and story beat:** CH084-P22. The board updates: STUDENT ROUTE — GREEN MARKERS ONLY. STAFF ACCESS — RESTRICTED.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The board updates: STUDENT ROUTE — GREEN MARKERS ONLY. STAFF ACCESS — RESTRICTED.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -426,14 +426,14 @@
 ### CH084-P23
 1. **Panel ID and story beat:** CH084-P23. Akira watches the correction.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira watches the correction.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -445,14 +445,14 @@
 ### CH084-P24
 1. **Panel ID and story beat:** CH084-P24. A student approaches him.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** A student approaches him.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -464,14 +464,14 @@
 ### CH084-P25
 1. **Panel ID and story beat:** CH084-P25. Akira shakes his head.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira shakes his head.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -483,14 +483,14 @@
 ### CH084-P26
 1. **Panel ID and story beat:** CH084-P26. He nods toward the marshal.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** He nods toward the marshal.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -502,14 +502,14 @@
 ### CH084-P27
 1. **Panel ID and story beat:** CH084-P27. Elowen receives the corrected summary and compares it with the schematic.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Command room / E-3 voice relay; exact time not specified.
+3. **Location and time:** East-wing response coordination area; exact time not specified.nd room / E-3 voice relay; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
 
 7. **Pose and action:** Elowen receives the corrected summary and compares it with the schematic.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Command room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** East-wing response coordination area; only objects explicitly present in the source beat, with their positions and condition preserved.nd room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -521,14 +521,14 @@
 ### CH084-P28
 1. **Panel ID and story beat:** CH084-P28. ELOWEN: No student movement until the structural team releases a route.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Command room / E-3 voice relay; exact time not specified.
+3. **Location and time:** East-wing response coordination area; exact time not specified.nd room / E-3 voice relay; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
 
 7. **Pose and action:** ELOWEN: No student movement until the structural team releases a route.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Command room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** East-wing response coordination area; only objects explicitly present in the source beat, with their positions and condition preserved.nd room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** ELOWEN: No student movement until the structural team releases a route. Lettering added separately.
@@ -540,14 +540,14 @@
 ### CH084-P29
 1. **Panel ID and story beat:** CH084-P29. Yuto authorizes a one-way voice relay between E-3 and the command room.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Command room / E-3 voice relay; exact time not specified.
+3. **Location and time:** Arcane Academy command room; exact time not specified.nd room / E-3 voice relay; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Yuto Takamine in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Yuto Takamine: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`.
 
 7. **Pose and action:** Yuto authorizes a one-way voice relay between E-3 and the command room.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Command room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy command room; only objects explicitly present in the source beat, with their positions and condition preserved.nd room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -559,14 +559,14 @@
 ### CH084-P30
 1. **Panel ID and story beat:** CH084-P30. A technician checks the relay.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Command room / E-3 voice relay; exact time not specified.
+3. **Location and time:** East-wing communication relay station; exact time not specified.nd room / E-3 voice relay; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** A technician checks the relay.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Command room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** East-wing communication relay station; only objects explicitly present in the source beat, with their positions and condition preserved.nd room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -578,14 +578,14 @@
 ### CH084-P31
 1. **Panel ID and story beat:** CH084-P31. The speaker in E-3 clicks on.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Command room / E-3 voice relay; exact time not specified.
+3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.nd room / E-3 voice relay; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The speaker in E-3 clicks on.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Command room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Lecture Hall E-3, east wing; only objects explicitly present in the source beat, with their positions and condition preserved.nd room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -597,14 +597,14 @@
 ### CH084-P32
 1. **Panel ID and story beat:** CH084-P32. A student asks from inside.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Command room / E-3 voice relay; exact time not specified.
+3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.nd room / E-3 voice relay; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** A student asks from inside.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Command room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Lecture Hall E-3, east wing; only objects explicitly present in the source beat, with their positions and condition preserved.nd room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -616,14 +616,14 @@
 ### CH084-P33
 1. **Panel ID and story beat:** CH084-P33. A marshal answers through the speaker.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Command room / E-3 voice relay; exact time not specified.
+3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.nd room / E-3 voice relay; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** A marshal answers through the speaker.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Command room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Lecture Hall E-3, east wing; only objects explicitly present in the source beat, with their positions and condition preserved.nd room / E-3 voice relay; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -635,14 +635,14 @@
 ### CH084-P34
 1. **Panel ID and story beat:** CH084-P34. The room absorbs the answer. One student looks at Nao's empty desk, then sits.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The room absorbs the answer. One student looks at Nao's empty desk, then sits.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Lecture Hall E-3, east wing; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -654,14 +654,14 @@
 ### CH084-P35
 1. **Panel ID and story beat:** CH084-P35. Daichi checks the accessible supplies.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Daichi Moriyama in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Daichi Moriyama: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Daichi Moriyama.png`.
 
 7. **Pose and action:** Daichi checks the accessible supplies.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Lecture Hall E-3, east wing; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -673,14 +673,14 @@
 ### CH084-P36
 1. **Panel ID and story beat:** CH084-P36. Maren checks the group's position.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Lecture Hall E-3, east wing; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Maren Whitlock in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Maren Whitlock: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png`.
 
 7. **Pose and action:** Maren checks the group's position.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Lecture Hall E-3, east wing; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -692,14 +692,14 @@
 ### CH084-P37
 1. **Panel ID and story beat:** CH084-P37. Haruto returns to Akira.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane / Haruto Shimizu in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Haruto Shimizu: exact approved appearance and academy clothing from the referenced character sheet; exact reference `New character/Haruto Shimizu .png`.
 
 7. **Pose and action:** Haruto returns to Akira.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** Only source-described movement/SFX; no extra effects.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -711,14 +711,14 @@
 ### CH084-P38
 1. **Panel ID and story beat:** CH084-P38. Akira glances at his trembling hand.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira glances at his trembling hand.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -730,14 +730,14 @@
 ### CH084-P39
 1. **Panel ID and story beat:** CH084-P39. A marshal brings Elowen a structural update: a localized ceiling-support fault sits near the service partition.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** East-wing response corridor; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
 
 7. **Pose and action:** A marshal brings Elowen a structural update: a localized ceiling-support fault sits near the service partition.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** East-wing response corridor; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -749,14 +749,14 @@
 ### CH084-P40
 1. **Panel ID and story beat:** CH084-P40. Elowen reads the notice.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** East-wing response corridor; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Elowen Calder in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Elowen Calder: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
 
 7. **Pose and action:** Elowen reads the notice.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** East-wing response corridor; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -768,14 +768,14 @@
 ### CH084-P41
 1. **Panel ID and story beat:** CH084-P41. Yuto receives confirmation that E-3 is calm, accounted for and reachable by voice.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy command room; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Yuto Takamine in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Yuto Takamine: exact approved appearance and academy clothing from the referenced character sheet; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png`.
 
 7. **Pose and action:** Yuto receives confirmation that E-3 is calm, accounted for and reachable by voice.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy command room; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -787,14 +787,14 @@
 ### CH084-P42
 1. **Panel ID and story beat:** CH084-P42. Akira reaches for the pencil again. His fingers fail to close around it.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira reaches for the pencil again. His fingers fail to close around it.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -806,14 +806,14 @@
 ### CH084-P43
 1. **Panel ID and story beat:** CH084-P43. He leaves it on the desk and watches the corrected route notice.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** He leaves it on the desk and watches the corrected route notice.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -825,14 +825,14 @@
 ### CH084-P44
 1. **Panel ID and story beat:** CH084-P44. The board reads: E-3 — OCCUPANTS ACCOUNTED FOR. NAO FUJITA — STATUS UNCONFIRMED. STRUCTURAL WORK PENDING.. Purpose: execute this source beat.
 2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established axis.
 5. **Composition and blocking:** Foreground: source-described prop, display or structural feature; no named recurring character visible; background: one stable location cue. Do not add a person or silhouette. Background level: **BG-1**; omit unnecessary architecture.
 6. **Character identity and appearance:** No named recurring character visible. Anonymous students/staff are generic and must not be assigned an invented identity or sheet.
 
 7. **Pose and action:** The board reads: E-3 — OCCUPANTS ACCOUNTED FOR. NAO FUJITA — STATUS UNCONFIRMED. STRUCTURAL WORK PENDING.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
@@ -844,14 +844,14 @@
 ### CH084-P45
 1. **Panel ID and story beat:** CH084-P45. Akira stays behind the permitted boundary as staff coordinate the response.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
-3. **Location and time:** Arcane Academy public waiting area; exact time not specified.
+3. **Location and time:** Arcane Academy public waiting area; exact time not specified.ne Academy public waiting area; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain scene axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named prop/hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve the established axis, readable hands and balloon-safe space. Background level: **BG-2**; omit unnecessary architecture.
 6. **Character identity and appearance:** Akira Kurogane: black zip-front hooded jacket, narrow light stripe on upper back only, white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
 7. **Pose and action:** Akira stays behind the permitted boundary as staff coordinate the response.. One captured instant; preserve hand choice and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; no generic reaction. NONE if no character visible.
-9. **Environment and props:** Arcane Academy public waiting area; only objects named in the beat, fixed positions preserved.
+9. **Environment and props:** Arcane Academy public waiting area; only objects explicitly present in the source beat, with their positions and condition preserved.ne Academy public waiting area; only objects named in the beat, fixed positions preserved.
 10. **Lighting and palette:** Neutral academy institutional light. Preserve direction and character separation.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
