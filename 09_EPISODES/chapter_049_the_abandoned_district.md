@@ -3,48 +3,48 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
 **Production language:** English master  
-**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
+**Status:** CANON — assistant authored English master under the creator's delegated story development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panels:** 54 (Panels 01–54, sequential)  
-**POV:** Akira Kurogane  
+**POV:** Akira ourogane  
 **Primary location:** Unnamed abandoned service district and underground maintenance approach
 
 ## Chapter intent
 Build suspense through environmental evidence before revealing the active enemy in Chapter 050. The team enters a district officially marked abandoned but finds signs of recent activity. Akira notices contamination readings cluster along a route rather than around a single building and reports the observation without acting alone. Lucien maps visible residue with a controlled Arcana marker, Reina checks physical access points and preserves formation, and Seraphine finds a partial—not exact—match to the laboratory sample. The team finds evidence of recent equipment movement and follows a distant sound to a maintenance passage. A sealed access door is ajar from the inside.
 
 ## Canon and continuity locks
-- Akira remains a provisional supervised observer only, Stage 0 and unclassified. He records observations under direct supervision and does not engage, touch residue, inspect equipment, enter the active hazard zone, or issue tactical orders.
-- Akira remains with Soren and behind any field boundary set by the team leader. No physical training, combat, path, power, supernatural perception, medical clearance, or injury change.
-- Akira's approved daily outfit remains exact: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
-- Reina handles defensive/frontline duties and access checks; Lucien performs controlled Arcana mapping only; Seraphine provides curse research oversight; the unnamed team leader retains command. Soren remains Akira's escort.
-- Miko remains at the supervised base/visitor area and does not accompany the field team. It is not a combat asset.
-- The district is unnamed. No exact address, real-world locality, faction ownership, or verified Black Seraphim connection is established.
-- The immediate search zone is confirmed clear of civilians at the time of the sweep; the outer perimeter remains watched. Do not imply the whole district is permanently empty or that no civilian could return.
-- The laboratory sample and field residue show only a partial signature match. This does not prove a common entity, source, maker, mechanism, or causal link.
-- The Chapter 045 damaged public archive fragment remains incomplete and unlinked to the district.
-- Missing surveillance records from Chapter 048 remain an unresolved data gap, not proof of sabotage.
-- Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued but not performed; Chapter 031 narrow information request remains pending review. These remain separate.
-- Amaya remains missing and off-page. Her Chapter 043 transfer HOLD remains unknown to Akira and unrelated to the field mission.
-- Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
-- Soren's restricted-registry access suspension and escort scope remain unchanged; Chapter 038 orientation slot still requires rescheduling.
-- Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected.
+  Akira remains a provisional supervised observer only, Stage 0 and unclassified. He records observations under direct supervision and does not engage, touch residue, inspect equipment, enter the active hazard zone, or issue tactical orders.
+  Akira remains with Soren and behind any field boundary set by the team leader. No physical training, combat, path, power, supernatural perception, medical clearance, or injury change.
+  Akira's approved daily outfit remains exact: predominantly solid black zip front hooded jacket, one narrow light stripe on upper back only, plain white crew neck T shirt, loose black cargo joggers with side cargo pockets and narrow blue hanging straps, black white blue high top sneakers.
+  Reina handles defensive/frontline duties and access checks; Lucien performs controlled Arcana mapping only; Seraphine provides curse research oversight; the unnamed team leader retains command. Soren remains Akira's escort.
+  Miko remains at the supervised base/visitor area and does not accompany the field team. It is not a combat asset.
+  The district is unnamed. No exact address, real world locality, faction ownership, or verified Black Seraphim connection is established.
+  The immediate search zone is confirmed clear of civilians at the time of the sweep; the outer perimeter remains watched. Do not imply the whole district is permanently empty or that no civilian could return.
+  The laboratory sample and field residue show only a partial signature match. This does not prove a common entity, source, maker, mechanism, or causal link.
+  The Chapter 045 damaged public archive fragment remains incomplete and unlinked to the district.
+  Missing surveillance records from Chapter 048 remain an unresolved data gap, not proof of sabotage.
+  Chapter 028 Amaya search remains pending; Chapter 030 metadata only provenance comparison remains queued but not performed; Chapter 031 narrow information request remains pending review. These remain separate.
+  Amaya remains missing and off page. Her Chapter 043 transfer HOLD remains unknown to Akira and unrelated to the field mission.
+  Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+  Soren's restricted registry access suspension and escort scope remain unchanged; Chapter 038 orientation slot still requires rescheduling.
+  oael's conditional truce and unidentified sealed case trace remain unresolved and unconnected.
 
 ## Visual execution contract
-- Premium Korean manhwa composition, Japanese anime character identity, strong lineart and full-color painterly finish.
-- District geography: entry barricade at south edge; quiet main street running north; shuttered storefronts on both sides; maintenance barriers and access covers along the east curb; a service conduit route bends toward an underground maintenance passage at the north end. Keep screen direction consistent.
-- The team moves in controlled formation: Reina ahead on the safe public route; team leader near the center; Lucien and Seraphine at the observation station; Soren with Akira behind the marked observer boundary. No one crowds the access covers.
-- Show recent activity through non-graphic signs: fresh wheel marks, disturbed dust, a recently moved barrier, a warm but safe utility status light, and a clean strip on a dusty door. Do not show a person or culprit.
-- Residue is faint, non-luminous or only subtly visible under controlled Arcana mapping. No sentient anatomy or monster reveal in this chapter.
-- Akira's injury affects no new movement; keep his ordinary careful posture and do not assign a side or diagnosis.
-- Dialogue/SFX remain separate overlays; no baked-in text beyond short map/UI labels. No watermark. Accurate hands, footwear, access covers, and route geography.
+  Premium oorean manhwa composition, aapanese anime character identity, strong lineart and full color painterly finish.
+  District geography: entry barricade at south edge; quiet main street running north; shuttered storefronts on both sides; maintenance barriers and access covers along the east curb; a service conduit route bends toward an underground maintenance passage at the north end. oeep screen direction consistent.
+  The team moves in controlled formation: Reina ahead on the safe public route; team leader near the center; Lucien and Seraphine at the observation station; Soren with Akira behind the marked observer boundary. No one crowds the access covers.
+  Show recent activity through non graphic signs: fresh wheel marks, disturbed dust, a recently moved barrier, a warm but safe utility status light, and a clean strip on a dusty door. Do not show a person or culprit.
+  Residue is faint, non luminous or only subtly visible under controlled Arcana mapping. No sentient anatomy or monster reveal in this chapter.
+  Akira's injury affects no new movement; keep his ordinary careful posture and do not assign a side or diagnosis.
+  Dialogue/SFX remain separate overlays; no baked in text beyond short map/UI labels. No watermark. Accurate hands, footwear, access covers, and route geography.
 
-## Panel-by-panel production script
+## Panel by panel production script
 
 ### Panel 01
 **Camera:** Extreme wide establishing, high angle.
 **Visual:** The unnamed abandoned district sits beneath a pale overcast sky. Quiet streets, shuttered storefronts, maintenance barriers, and an old service road establish the route.
 **Dialogue:** —
 **SFX:** WIND.
-**Image prompt:** Wide atmospheric abandoned urban service district, overcast daylight, quiet but not ruined, Korean manhwa cinematic environment.
+**Image prompt:** Wide atmospheric abandoned urban service district, overcast daylight, quiet but not ruined, oorean manhwa cinematic environment.
 
 ### Panel 02
 **Camera:** Wide from behind the entry barricade.
@@ -61,7 +61,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Image prompt:** Soren escorting Akira, exact Akira approved outfit, boundary visible on pavement.
 
 ### Panel 04
-**Camera:** Close-up Akira.
+**Camera:** Close up Akira.
 **Visual:** Akira looks down at the lane marker, then toward the quiet street.
 **Dialogue:** Akira: “Understood.”
 **SFX:** —
@@ -79,14 +79,14 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** A shop shutter is closed, but a narrow clean strip cuts through dust near its lower edge.
 **Dialogue:** —
 **SFX:** —
-**Image prompt:** Close-up metal shutter with recent clean disturbance, no person present.
+**Image prompt:** Close up metal shutter with recent clean disturbance, no person present.
 
 ### Panel 07
 **Camera:** Medium Reina.
 **Visual:** Reina checks the shutter and adjacent access point without opening either.
 **Dialogue:** Reina: “Recent contact. No visible entry damage.”
 **SFX:** TAP.
-**Image prompt:** Reina in canonical forest-green/copper/bronze attire, checking a doorway from safe distance.
+**Image prompt:** Reina in canonical forest green/copper/bronze attire, checking a doorway from safe distance.
 
 ### Panel 08
 **Camera:** Medium team leader.
@@ -103,7 +103,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Image prompt:** Shifted maintenance barrier and wheel tracks, grounded environmental clue.
 
 ### Panel 10
-**Camera:** Close-up Akira's notebook.
+**Camera:** Close up Akira's notebook.
 **Visual:** Akira records the shifted barrier and wheel tracks from behind the observer lane.
 **Dialogue:** Akira: “Barrier moved. Two parallel wheel marks. Direction uncertain.”
 **SFX:** SCRITCH.
@@ -117,7 +117,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Image prompt:** Lucien canonical sapphire/ivory/ink design, controlled focus, faint residue.
 
 ### Panel 12
-**Camera:** Close-up rune focus.
+**Camera:** Close up rune focus.
 **Visual:** Lucien's rune focus emits a small steady geometric marker, projecting a thin outline over the visible trace.
 **Dialogue:** Lucien: “Mapping only. No attempt to alter it.”
 **SFX:** TING.
@@ -135,14 +135,14 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** Seraphine compares the trace pattern to a summary from the laboratory record, keeping the two records visibly separate.
 **Dialogue:** Seraphine: “There is a partial signature match. Not an exact one.”
 **SFX:** FLIP.
-**Image prompt:** Seraphine canonical design reviewing two separate record pages, ink-stained fingertips.
+**Image prompt:** Seraphine canonical design reviewing two separate record pages, ink stained fingertips.
 
 ### Panel 15
-**Camera:** Close-up Akira.
+**Camera:** Close up Akira.
 **Visual:** Akira looks at the mapped trace, then at the district route.
 **Dialogue:** Akira: “So this isn't proof of the same source.”
 **SFX:** —
-**Image prompt:** Akira analytical close-up, soft trace reflection.
+**Image prompt:** Akira analytical close up, soft trace reflection.
 
 ### Panel 16
 **Camera:** Medium Seraphine.
@@ -159,7 +159,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Image prompt:** Overhead district route with multiple reading markers, clear spatial clustering.
 
 ### Panel 18
-**Camera:** Close-up Akira's eyes and map board.
+**Camera:** Close up Akira's eyes and map board.
 **Visual:** Akira compares the positions, tracing the route visually without touching the map.
 **Dialogue:** —
 **SFX:** —
@@ -205,7 +205,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** Dust around the cover is disturbed in a narrow crescent. The cover itself remains seated.
 **Dialogue:** —
 **SFX:** —
-**Image prompt:** Close-up access cover with disturbed dust, no visible handprints or identity clue.
+**Image prompt:** Close up access cover with disturbed dust, no visible handprints or identity clue.
 
 ### Panel 25
 **Camera:** Medium Lucien.
@@ -226,10 +226,10 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** The team passes two more access covers. Each has a small disturbance in the dust, but neither is open.
 **Dialogue:** —
 **SFX:** STEP… STEP…
-**Image prompt:** Repeating access-cover sequence along curb, strong visual continuity.
+**Image prompt:** Repeating access cover sequence along curb, strong visual continuity.
 
 ### Panel 28
-**Camera:** Close-up Akira notebook.
+**Camera:** Close up Akira notebook.
 **Visual:** Akira records the repeated dust disturbance and keeps the direction marked as uncertain.
 **Dialogue:** Akira: “Three covers. Similar disturbance. Direction not established.”
 **SFX:** SCRITCH.
@@ -253,18 +253,18 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Camera:** Insert, perimeter status.
 **Visual:** The leader receives a perimeter confirmation from the outer watch. The immediate search zone is clear of civilians at this time.
 **Dialogue:** Perimeter Voice (radio): “Immediate zone clear. Outer watch remains active.”
-**SFX:** RADIO CLICK.
+**SFX:** RADIO CLICo.
 **Image prompt:** Small radio and leader's hand, simple status indicator.
 
 ### Panel 32
 **Camera:** Medium leader.
 **Visual:** The leader acknowledges the report and keeps the team moving.
-**Dialogue:** Team Leader: “Confirmed for this sweep only. Keep the perimeter watched.”
+**Dialogue:** Team Leader: “Confirmed for this sweep only. oeep the perimeter watched.”
 **SFX:** —
-**Image prompt:** Leader acknowledging radio, no implication of district-wide permanent vacancy.
+**Image prompt:** Leader acknowledging radio, no implication of district wide permanent vacancy.
 
 ### Panel 33
-**Camera:** Close-up Akira.
+**Camera:** Close up Akira.
 **Visual:** Akira glances at the empty storefronts.
 **Dialogue:** Akira: “Officially abandoned, but someone has been here recently.”
 **SFX:** —
@@ -299,7 +299,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Image prompt:** Seraphine reviewing route overlay, faint markers, no exact source.
 
 ### Panel 38
-**Camera:** Close-up Lucien.
+**Camera:** Close up Lucien.
 **Visual:** Lucien's mapping marker becomes slightly brighter near the north bend, still controlled and stable.
 **Dialogue:** Lucien: “The visible trace is denser ahead.”
 **SFX:** TING.
@@ -331,10 +331,10 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** Reina checks the door from the side, keeping clear of the opening.
 **Dialogue:** Reina: “No visible damage. Something may have moved through here.”
 **SFX:** —
-**Image prompt:** Reina cautious, side-on stance, no touching door.
+**Image prompt:** Reina cautious, side on stance, no touching door.
 
 ### Panel 43
-**Camera:** Close-up Akira notebook.
+**Camera:** Close up Akira notebook.
 **Visual:** Akira records the clean strip and status light separately.
 **Dialogue:** Akira: “Door edge recently cleared. Status light active. Cause unknown.”
 **SFX:** SCRITCH.
@@ -351,7 +351,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Camera:** Wide, low angle.
 **Visual:** A distant metallic sound echoes from the underground maintenance passage beyond the utility structure.
 **Dialogue:** —
-**SFX:** KLANG… KLANG…
+**SFX:** oLANG… oLANG…
 **Image prompt:** Darkened maintenance passage entrance in daylight, long perspective, no entity visible.
 
 ### Panel 46
@@ -369,7 +369,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Image prompt:** Leader issuing controlled hold, service passage in background.
 
 ### Panel 48
-**Camera:** Close-up Akira.
+**Camera:** Close up Akira.
 **Visual:** Akira listens from behind the observer boundary, notebook held close.
 **Dialogue:** Akira: “It repeated twice. Same interval?”
 **SFX:** —
@@ -379,7 +379,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Camera:** Wide passage approach.
 **Visual:** A second metallic sound comes from deeper inside the maintenance passage, followed by silence.
 **Dialogue:** —
-**SFX:** KLANG… (silence)
+**SFX:** oLANG… (silence)
 **Image prompt:** Deep service passage with strong perspective, no visible creature.
 
 ### Panel 50
@@ -390,7 +390,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Image prompt:** Seraphine beside map display, careful expression.
 
 ### Panel 51
-**Camera:** Over-shoulder leader.
+**Camera:** Over shoulder leader.
 **Visual:** The leader approaches only to the established safe threshold with Reina ahead and the others held back.
 **Dialogue:** Team Leader: “We inspect the threshold. The observer stays behind the line.”
 **SFX:** STEP.
@@ -400,12 +400,12 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Camera:** Insert, maintenance door.
 **Visual:** A heavy sealed access door stands slightly ajar. The seal strip is split inward, and the gap is dark. No movement is visible.
 **Dialogue:** —
-**SFX:** CREAK.
+**SFX:** CREAo.
 **Image prompt:** Heavy maintenance access door ajar from inside, split seal strip, dark gap, no entity reveal.
 
 ### Panel 53
-**Camera:** Close-up Akira and Soren.
-**Visual:** Akira's gaze fixes on the inward-split seal. Soren remains beside him, holding the observer boundary.
+**Camera:** Close up Akira and Soren.
+**Visual:** Akira's gaze fixes on the inward split seal. Soren remains beside him, holding the observer boundary.
 **Dialogue:** Akira: “That seal opened from the inside.”
 **SFX:** —
 **Image prompt:** Akira and Soren in foreground, door blurred behind, restrained suspense.
@@ -415,40 +415,40 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** The team holds position around the partly open door. The black gap fills the upper portion of the vertical frame, while the observer line remains visible below.
 **Dialogue:** Team Leader: “Nobody crosses. We confirm what is beyond the threshold first.”
 **SFX:** LOW METAL GROAN.
-**Image prompt:** Suspenseful vertical-scroll cliffhanger, ajar underground access door, team held at safe threshold, no creature or identity revealed.
+**Image prompt:** Suspenseful vertical scroll cliffhanger, ajar underground access door, team held at safe threshold, no creature or identity revealed.
 
-## Chapter-end state
-- The immediate search zone is confirmed clear of civilians for this sweep; the outer perimeter remains watched.
-- Recent activity is evidenced by moved barriers, wheel marks, disturbed dust, a cleared door edge, and an active status light. No person or culprit is identified.
-- Readings cluster along a service route rather than a single building. This is a spatial observation, not a confirmed cause.
-- Lucien's mapping shows visible residue; Seraphine identifies only a partial signature match to the laboratory sample, not an exact identity.
-- Akira contributes accurate observations and route notes from the observer lane under Soren's escort. He does not act independently or enter the hazard zone.
-- A sealed underground maintenance access door is found ajar from the inside. No entity is revealed.
+## Chapter end state
+  The immediate search zone is confirmed clear of civilians for this sweep; the outer perimeter remains watched.
+  Recent activity is evidenced by moved barriers, wheel marks, disturbed dust, a cleared door edge, and an active status light. No person or culprit is identified.
+  Readings cluster along a service route rather than a single building. This is a spatial observation, not a confirmed cause.
+  Lucien's mapping shows visible residue; Seraphine identifies only a partial signature match to the laboratory sample, not an exact identity.
+  Akira contributes accurate observations and route notes from the observer lane under Soren's escort. He does not act independently or enter the hazard zone.
+  A sealed underground maintenance access door is found ajar from the inside. No entity is revealed.
 
 ## Chapter 050 handoff
-The team must confirm the threshold and respond to an active cursed entity emerging from the maintenance passage. Keep Akira behind the marked line, with the team leader controlling any movement. Reina handles the front line, Lucien uses a limited Arcana barrier, and Seraphine identifies the pattern without claiming the source. Akira may record movement and report observable repetition only. The entity should remain visually incomplete in its first reveal, and its repeated return to a patch below street level should become an unresolved tactical clue.
+The team must confirm the threshold and respond to an active cursed entity emerging from the maintenance passage. oeep Akira behind the marked line, with the team leader controlling any movement. Reina handles the front line, Lucien uses a limited Arcana barrier, and Seraphine identifies the pattern without claiming the source. Akira may record movement and report observable repetition only. The entity should remain visually incomplete in its first reveal, and its repeated return to a patch below street level should become an unresolved tactical clue.
 
 ## QA checklist
-- [x] 54 narrative panels, sequential 01–54.
-- [ ] District geography and team screen direction remain consistent.
-- [ ] Immediate search zone clear only for this sweep; outer perimeter remains watched.
-- [ ] Recent activity is shown without identifying a culprit.
-- [ ] Partial signature match is not treated as entity/source identity.
-- [ ] Akira stays observer-only behind the marked boundary with Soren.
-- [ ] No supernatural perception, power, combat, physical clearance, or unauthorized access.
-- [ ] Miko does not join the field mission.
-- [ ] Chapter 045 archive fragment, Chapter 047 sample, and district readings remain unlinked.
-- [ ] Missing surveillance records remain unresolved and not attributed to sabotage.
-- [ ] Amaya, three requests, pendant, injury, Soren, and Kael continuity preserved.
-- [ ] English lettering remains separate from artwork.
+  [x] 54 narrative panels, sequential 01–54.
+  [ ] District geography and team screen direction remain consistent.
+  [ ] Immediate search zone clear only for this sweep; outer perimeter remains watched.
+  [ ] Recent activity is shown without identifying a culprit.
+  [ ] Partial signature match is not treated as entity/source identity.
+  [ ] Akira stays observer only behind the marked boundary with Soren.
+  [ ] No supernatural perception, power, combat, physical clearance, or unauthorized access.
+  [ ] Miko does not join the field mission.
+  [ ] Chapter 045 archive fragment, Chapter 047 sample, and district readings remain unlinked.
+  [ ] Missing surveillance records remain unresolved and not attributed to sabotage.
+  [ ] Amaya, three requests, pendant, injury, Soren, and oael continuity preserved.
+  [ ] English lettering remains separate from artwork.
 
----
+   
 
-## PHASE 20 — CHAPTER-BY-CHAPTER RE-AUDIT (2026-12-25)
+## PHASE 20 — CHAPTER BY CHAPTER RE AUDIT (2026 12 25)
 
 **Audit verdict:** PASS — no narrative rewrite required.  
-**Structural verification:** 54 panels, sequential 01–54; 54 camera fields and 54 image-prompt fields.  
+**Structural verification:** 54 panels, sequential 01–54; 54 camera fields and 54 image prompt fields.  
 **Finding:** Suspense is built from physical traces and spatial readings rather than immediate enemy exposition. The immediate search zone is clear only for this sweep; the outer perimeter remains watched. Seraphine's match is partial, not an identity claim. Akira records the route pattern from the observer lane and does not enter the hazard area.  
 **Continuity:** The archive fragment, lab sample and district readings remain unlinked. The open maintenance door reveals no entity until Chapter 050. Missing surveillance records remain unresolved.  
-**Batch 09:** No insertion is needed; Shiori's later dimensional cartography and Kaito's later information role must not pre-empt the grounded field evidence here.  
+**Batch 09:** No insertion is needed; Shiori's later dimensional cartography and oaito's later information role must not pre empt the grounded field evidence here.  
 **Production status:** Artwork, lettering, visual QC and publisher approval remain pending.
