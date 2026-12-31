@@ -1941,3 +1941,7 @@
 - Preserved the Chapter 060 provisional invitation / Chapter 061 orientation-only intake transition and the Chapter 062–064 academy character introductions and assessment limits.
 - Created nine visual-lock files for 489/489 panels, exactly 16 fields per panel (7,824 fields total), with selective BG-0–BG-3 choices and synchronized source SHAs.
 - Updated Production Approvals, Character State Ledger, Continuity Log, Current State and Next Tasks. Artwork, lettering, final visual QC, archival and publication remain separate pending gates.
+### Dialogue and lock synchronization addendum — 2026-12-31
+- Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
+- Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
+- Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
