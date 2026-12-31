@@ -68,7 +68,7 @@ Elowen checks the clerk's note, then looks at Akira. “You will not enter a phy
 Akira answers, “I understand. I'll complete the sections I'm allowed to take.”
 
 ### Panel 16
-Elowen gives a brief nod. “Good. Don't turn a limitation into a performance. The test measures what it can measure.”
+Elowen gives a brief nod. “Good. Take the sections you can. Leave the rest blank.”
 
 ### Panel 17
 Across the court, Hiroki Arisawa adjusts the brass tag on his right collar while reviewing the station order.
@@ -83,7 +83,7 @@ He notices Akira's schedule. “You're taking the ranking test?”
 Hiroki glances at the incomplete practical mark. “Then the board won't have much to compare.”
 
 ### Panel 21
-Elowen hears him. “The board compares recorded evidence. It does not invent evidence to make a neat table.”
+Elowen hears him. “We'll score what's on the page. Nothing else.”
 
 ### Panel 22
 Hiroki straightens. “Understood, Instructor.”
@@ -188,7 +188,7 @@ Hiroki approaches after his station. “You found an error in the test?”
 “I found two labels that don't agree,” Akira says. “That's all I can prove.”
 
 ### Panel 56
-Elowen closes the assessment ledger. “The scores will be reviewed before any rank is posted. An incomplete assessment is not a verdict, and a confident guess is not a result.” Akira looks at the unfilled rank field on his badge. **END CHAPTER 064.**
+Elowen closes the assessment ledger. “We'll post the scores after the disputed label has been checked.” Akira looks at the unfilled rank field on his badge. **END CHAPTER 064.**
 
 ## End-state and QA
 - Elowen Calder makes her first on-page appearance as the practical/field-safety instructor and ranking-test overseer.
