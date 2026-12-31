@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Academy Tournament  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Follows Chapter 077; Akira remains restricted and enters only the supplemental written tactical bracket.  
 **Primary focus:** Akira faces a more difficult second-round scenario that tests uncertainty, competing priorities, and the limits of his first-round method.
@@ -124,16 +124,16 @@ The evaluator scores the plans against the stated priorities. Both preserve the 
 Shirome wins the second round by a narrow margin. Her plan accepts a documented contingency risk to meet the fixed relay deadline.
 
 ### Panel 38
-Akira studies the score sheet. “I treated the fallback as if it had the same priority as the warning deadline.”
+Akira studies the score sheet. “I kept saving the cell for a shelter we hadn't needed yet.”
 
 ### Panel 39
 Shirome replies, “You protected against the failure that would be hardest to reverse. I protected the objective whose deadline was explicit.”
 
 ### Panel 40
-Akira says, “And your plan accepted a risk the scenario allowed, but didn't make harmless.”
+Akira says, “You spent the cell before the shelter was secure.”
 
 ### Panel 41
-Shirome agrees. “A winning model is not a risk-free model. It is a model whose assumptions and costs can be stated.”
+Shirome glances at the empty reserve-cell box on the sheet. “Yes. I knew what that could cost.”
 
 ### Panel 42
 The evaluator records the result as a written tactical decision, not a physical tournament victory or a universal ranking of either student.
@@ -165,7 +165,7 @@ The bracket advances Shirome to the next round. Akira's run ends here, not with 
 ## End-state and QA
 - Chapter 078 is a written, non-contact second-round scenario. Akira does not enter the physical tournament, handle apparatus, observe an active demonstration, spar, or fight.
 - Shirome Akio wins narrowly by meeting the explicit time-sensitive relay objective while accepting a stated contingency risk. Her reasoning is strong but not infallible or precognitive.
-- Akira's loss identifies a specific analytical weakness: he gave the fallback resource the same priority as an objective with a fixed deadline. He does not receive an automatic tactical upgrade or universal leadership status.
+- Akira's loss identifies a specific analytical weakness: he kept the reserve cell for a fallback and missed the relay's fixed deadline. He does not receive an automatic tactical upgrade or universal leadership status.
 - The result is separate from formal cohort rank and does not change Akira's provisional, unclassified status.
 - The Chapter 077 gauntlet remains quarantined; no replacement, fitting, or permission is granted.
 - Fine-motor impairment, Eidolon strain, and weakened reinforcement from Chapter 072 remain unresolved. Clerk transcription is read back and confirmed. No diagnosis or exact recovery duration is invented.
@@ -177,4 +177,5 @@ The bracket advances Shirome to the next round. Akira's run ends here, not with 
 
 
 ## Phase 20 re-audit — Chapter 078
+**Verdict: REVISED — assistant-authored CANON.** Dialogue now states the competing resource choices in concrete terms rather than turning the result into a general maxim.
 **Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Shirome narrowly wins a written scenario by meeting a fixed relay deadline; Akira's specific priority error is recorded. No physical contest or rank change. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
