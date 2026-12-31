@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panels:** 50 (Panels 01–50, sequential)  
 **Primary location:** Eclipse Order controlled curse laboratory and adjacent observation gallery  
 **POV:** Akira Kurogane
