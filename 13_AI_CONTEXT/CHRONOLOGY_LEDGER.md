@@ -121,3 +121,16 @@ Do not resolve these questions by assumption. Update this ledger only when a scr
 - **Chapter 050:** Field team encounters an incompletely visible Cursed Spirit emerging from the underground maintenance passage. Three returns toward the same floor patch are observed; the entity slips through a barrier/formation gap and remains unresolved.
 - **Chapter 051:** Akira issues an unauthorized formation instruction based on an assumed stable interval. Reina is displaced while blocking; Lucien loses one barrier anchor; team retreats to a defensible corridor. Seraphine identifies evidence consistent with a fixed curse anchor, location unknown.
 - **Chapter 051 end:** A localized curse distortion activates along the retreat corridor. This is not realm travel or time manipulation. The next event belongs to Chapter 052.
+
+## Chapter 083–091 chronology checkpoint — 2027-01-01
+
+- **C-083:** Chapter 083 — E-3 remains automatically sealed during an unresolved east-wing structural review. Nao Fujita remains unaccounted for; no location or condition is established.
+- **C-084:** Chapter 084 — Akira identifies a public route-summary ambiguity and helps staff separate student evacuation markers from staff-only access. He remains behind the medical/restricted boundary.
+- **C-085:** Chapter 085 — Akira crosses the uncleared service corridor boundary to reach a trapped student. A falling support brace causes a serious left-forearm injury and blunt impact trauma. The student is rescued; Akira is transported for urgent medical assessment.
+- **C-086:** Chapter 086 — Under medical observation, Akira experiences unexplained amber/gold light and heat traces. In a separate Amaya intercut, she preserves the original drawing after sending a partial copy; an unseen voice remains unidentified.
+- **C-087:** Chapter 087 — Akira experiences an internal/dreamlike perception of a solar symbol. No voice, entity, explanation or in-world classification appears.
+- **C-088:** Chapter 088 — First SOLARIUS awakening: incomplete Classic Radiance, body-close amber/gold output, uncontrolled duration and heat rise.
+- **C-089:** Chapter 089 — Classic Radiance appears during a supervised observation; Akira cannot regulate intensity and the team ends the attempt.
+- **C-090:** Chapter 090 — An involuntary flare nearly overwhelms Akira. Attention shift and environmental cooling help it subside, but no universal counter is established.
+- **C-091:** Chapter 091 — One supervised seated non-contact observation produces Radiant Edge at approximately one metre for less than one second, cutting a pre-scored ceramic strip. No repeat attempt or combat clearance.
+- Exact dates and elapsed time remain OPEN. Do not infer a recovery interval between Chapters 085–091.
