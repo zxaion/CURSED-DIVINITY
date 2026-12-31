@@ -1946,13 +1946,13 @@ This production layer is subordinate to the main script and does not create stor
 
 4. **POV and camera:** Close-up.. Preserve the source's shot size, angle, screen direction and lens feel; do not introduce an unmotivated axis reversal.
 
-5. **Composition and blocking:** Crop to Akira's face and upper torso; his gaze angles just off-frame behind him. **Background BG-1:** Akira's reaction outside is the focus. **Environment continuity anchor:** soft streetlight and generic storefront bokeh only. **Simplification:** Keep the background indistinct and include no props. **Character/background separation:** keep Akira's visible face and hair clear against a low-detail background; no hands or props need to appear.
+5. **Composition and blocking:** Crop to Akira's face and upper torso with one hand visible low in frame; his fingers tremble as he closes them into a fist. **Background BG-1:** Akira's reaction outside is the focus. **Environment continuity anchor:** soft streetlight and generic storefront bokeh only. **Simplification:** Keep the background indistinct and include no props. **Character/background separation:** keep Akira's visible face and hair clear against a low-detail background; no hands or props need to appear.
 
 6. **Character identity and appearance:** Akira only. Approved Akira identity reference: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; controlling outfit spec: `04_CHARACTERS/akira_daily_outfit.md`. Approved face, messy black hair, black eyes and visible canonical hoodie collar. Do not describe or attach visual identity references for off-panel characters. Do not carry full-body wardrobe, eye details, accessories or dossier traits into a crop that cannot show them.
 
 7. **Pose and action:** Akira catches his breath and turns his head slightly, directing his gaze just off-frame behind him; both hands remain outside the crop. Capture one instant only. Preserve natural head/neck posture; add no unshown gesture or action.
 
-8. **Expression and performance:** Shaken and processing; breath caught, brows slightly raised, lips minimally parted. Use only facial mechanics visible in the crop. When a face is not visible, do not invent facial acting.
+8. **Expression and performance:** Shaken and struggling to steady himself; uneven breathing, slightly raised brows, jaw tightening as he closes his hand. Use only facial mechanics visible in the crop. When a face is not visible, do not invent facial acting.
 
 9. **Environment and props:** NONE visible. Add no prop or object to this close-up.
 
@@ -1962,7 +1962,7 @@ This production layer is subordinate to the main script and does not create stor
 
 12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: NONE Exact SFX/ambience: Traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
-13. **Image-generation prompt:** Close-up of Akira Kurogane outside under neutral street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Crop to face and upper torso. Use approved Akira identity reference for face and hair only: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Background is an indistinct low-detail night street blur with soft storefront bokeh. BG-1. Japanese manga facial acting, full-color manga illustration and confident variable-weight linework; vertical Webtoon close-up crop only; no lettering, text, logo or watermark.
+13. **Image-generation prompt:** Close-up of Akira Kurogane outside under neutral street lighting, taking two uneven breaths; one trembling hand closes into a fist at the bottom of the crop, gaze still angled toward the arcade behind him. Crop to face, upper torso and one hand. Use approved Akira identity reference for face and hair only: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Background is an indistinct low-detail night street blur with soft storefront bokeh. BG-1. Japanese manga facial acting, full-color manga illustration and confident variable-weight linework; vertical Webtoon close-up crop only; no lettering, text, logo or watermark.
 
 14. **Negative prompt and prohibitions:** No identity/outfit drift; no invented character, object, weapon, insignia, location or supernatural capability. No readable text/UI, lettering, balloons, logos or watermarks. No malformed hands or extra fingers.  No portal, teleportation, magical counter, aura or power activation for Akira. No gore or graphic injury. Do not explain “moon-blood,” identify the stranger, or confirm any watcher connection. No Moonveil Pendant.
 
