@@ -80,3 +80,11 @@ Approval and file integrity are separate states: the three 2-byte root-level PNG
 - No approved location/environment reference sheet has been verified. Use script-defined environment locks and label missing references TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 - Transformation filenames are candidate labels only. Solaris.png has a filename mismatch against canonical Solarius. Resonara.png is confirmed as Akira's seventh named transformation, while Genesis remains the seventh Divine Origin. Null genesis.png is a separate final-conflict transformation/manifestation; its revised visual remains a proposal. Do not attach any transformation asset to a panel without visual approval.
 - Full visual certification of all eight transformation binaries remains pending; no binary was promoted to APPROVED by this pass.
+
+## Chapter 002–010 character-sheet visibility audit — 2027-01-01
+- The authoritative panel-by-panel character mapping for Chapters 002–010 is `11_VISUAL_BIBLE/PANEL_ASSET_DEPENDENCIES_001-010.md`.
+- Field 6 of every 16-field visual lock now names only the characters visible in that panel crop and identifies the exact approved character-sheet path. Field 13 carries the matching panel-specific attachment paths. Do not add a named character merely because the character is mentioned in dialogue or exists elsewhere in the scene.
+- Chapter 004's in-story Unidentified Visitor is internally mapped to Alaric Voss's approved sheet in P24–P26, P28, P30, P32–P33 and P35. Keep the name Alaric Voss out of reader-facing dialogue, narration and visible lettering.
+- The Red-Eyed Stranger is internally mapped to Eryndor Kest's sheet for the single eye insert in Chapter 008 P50, the visible stranger crops in Chapter 009, and the returning stranger crops in Chapter 010. Use only the sheet details visible in each crop; keep the in-story name undisclosed.
+- Anonymous observers remain deliberately unassigned: Chapter 002 P52–P54; Chapter 003 observer crops; Chapter 006–007 rooftop silhouettes; and Chapter 008 watcher silhouettes. Do not attach Mirelle Sable or Veil without explicit canon confirmation.
+- Chapter 002 P01–P02 remain unchanged and approved.
