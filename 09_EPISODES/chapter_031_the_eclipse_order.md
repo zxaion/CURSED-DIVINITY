@@ -3,7 +3,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — The Awakening  
 **Block:** II — The Hidden World (Chapters 031–060)  
-**Status:** DRAFT — English master, newly authored from the approved detailed outline and current repository canon under delegated creative authority  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates.
 **Target:** 50 vertical WEBTOON panels  
 **Chronology:** Immediate continuation from Chapter 030; exact date, time and elapsed duration remain OPEN.  
 **Primary locations:** Underground civic concourse; Eclipse Order administrative/medical wing; intake room  
