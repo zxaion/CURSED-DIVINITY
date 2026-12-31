@@ -1,7 +1,7 @@
 # CHAPTER 068 — UNWANTED ATTENTION — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_068_unwanted_attention.md` — SHA `e290d5bde7094769504a106c1b816d39bfa0f438`  
+**Source master:** `09_EPISODES/chapter_068_unwanted_attention.md` — SHA `d182310768eea431c62076d903196e42cf34e7f8`  
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
