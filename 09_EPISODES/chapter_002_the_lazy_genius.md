@@ -8,7 +8,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 002  
-**Script status:** APPROVED — publisher-approved 54-panel script (2026-12-26) and creator-approved audit canon status for the 001–009 range (2026-12-29); narrative structure and dialogue locked for production; lettering and artwork QC remain separate.
+**Script status:** CANON — assistant-authored revision under the owner's direct 2026-12-31 direction and delegated creative authority; this revision supersedes the previous narrative/dialogue snapshot. Artwork, lettering, visual QC, and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 54 panels · vertical scrolling · Japanese manga illustration with vertical Webtoon paneling illustration · lineart-first / matching full-color workflow  
 **Dialogue and on-art text:** English only  
@@ -228,7 +228,7 @@ Use Japanese manga visual language for character design and expression: confiden
 ### PANEL 22
 - **Shot / camera:** Insert shot, side angle.
 - **Visual action:** Akira points from a safe distance toward the straight support tab, its intact receiving slot, and the classroom door, keeping his hands away from the broken display.
-- **Text:** Akira: “The tab isn't bent, and the slot isn't torn. It wasn't locked in. The door moved, and the board shifted.”
+- **Text:** Akira: “The brace wasn't seated. The door shut, and the board went over.”
 - **SFX:** None.
 - **Image prompt:** Japanese manga illustration with vertical Webtoon paneling insert composition of Akira's hand pointing toward a straight partly inserted support tab, intact receiving slot and classroom door in the same visual line, clear spatial explanation, no text.
 - **Continuity:** Akira is explaining a mechanical cause, not claiming certainty beyond the visible evidence.
@@ -236,7 +236,7 @@ Use Japanese manga visual language for character design and expression: confiden
 ### PANEL 23
 - **Shot / camera:** Medium two-shot.
 - **Visual action:** The accused student looks relieved but still uncertain. Akira looks toward the teacher.
-- **Text:** Akira: “Being nearby isn't proof.”
+- **Text:** Akira: “Let's check before we blame him.”
 - **SFX:** None.
 - **Image prompt:** Japanese manga illustration with vertical Webtoon paneling medium two-shot of Akira calmly speaking beside a confused student, classmates in soft background focus, restrained emotional acting, no text.
 
@@ -403,7 +403,7 @@ Use Japanese manga visual language for character design and expression: confiden
 ### PANEL 45
 - **Shot / camera:** Close-up on Amaya, gentle three-quarter angle.
 - **Visual action:** Amaya's expression softens, but she remains matter-of-fact.
-- **Text:** Amaya: “You always notice when someone is being cornered. You just pretend it isn't your problem.”
+- **Text:** Amaya: “You still turned back.”
 - **SFX:** Quiet room tone.
 - **Image prompt:** Japanese manga illustration with vertical Webtoon paneling close-up of Amaya with a gentle, knowing expression, silver-lavender hair and violet eyes, warm domestic lighting, no text.
 
@@ -1381,7 +1381,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
    **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight, no clue spotlight.
 11. **Motion / effects:** One restrained pointing gesture.
-12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “The tab isn't bent, and the slot isn't torn. It wasn't locked in. The door moved, and the board shifted.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “The brace wasn't seated. The door shut, and the board went over.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom, fallen display and door line, morning. Objective side-angle 40 mm; place brace, gesture and door in one line. Brace lower foreground, Akira's pointing hand midground, door background; distinct layers. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Akira points with right index finger from safe distance; other fingers relaxed; hand does not cover brace. Calm and explanatory; eyes shift between brace and door; no triumph. Same stand/brace, classroom door/table; accused marker hand soft background. Neutral daylight, no clue spotlight. One restrained pointing gesture. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
    **Prompt enforcement:** Render at BG-2: Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No contact with brace, literal arrows, magic, impossible door force or extra fingers. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
@@ -1402,7 +1402,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
    **Background treatment:** BG-2; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Neutral daylight.
 11. **Motion / effects:** Minimal head turn.
-12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Being nearby isn't proof.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Akira: “Let's check before we blame him.”. SFX/ambience: NONE. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same classroom near fallen display, morning. Objective eye-level camera on same axis, 40 mm. Akira slightly forward left; accused right behind display edge; teacher may be soft observer. Akira Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png and 04_CHARACTERS/akira_daily_outfit.md. Preserve medium-length layered messy deep-black hair, deep-black eyes with visible iris/highlights, youthful refined face and tall lean-athletic build. Canonical outfit: predominantly solid-black zip-front hooded jacket with one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers; no extra accessories. Unnamed generic students only, text-lock only; no distinct recurring design. Accused student and Student 1 remain distinguishable from each other but otherwise unassigned. Akira shifts gaze briefly toward teacher; accused shoulders begin lowering, marker still in hand. Akira matter-of-fact; accused slightly reassured; no victory grin. Fallen board and papers; no one touches marker/stand. Neutral daylight. Minimal head turn. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
    **Prompt enforcement:** Render at BG-2: Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No applause, cheering, humiliation or readable background writing. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
@@ -1864,7 +1864,7 @@ This pass supplements the existing panel actions and dialogue. It does not add s
    **Background treatment:** BG-0; Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel.
 10. **Lighting / palette:** Warm key with cool far-hair fill; not supernatural.
 11. **Motion / effects:** NONE.
-12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You always notice when someone is being cornered. You just pretend it isn't your problem.”. SFX/ambience: Quiet room tone.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Amaya: “You still turned back.”. SFX/ambience: Quiet room tone.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga illustration with expressive manga character acting, confident variable-weight ink linework and painterly full-color anime backgrounds; Webtoon vertical paneling only, controlled clean linework, stylized anime faces, painterly detailed environments, coherent perspective, natural anatomy and restrained colors. One standalone still panel only. Same table, early evening. Objective gentle three-quarter portrait, 55 mm eye-level. Face/shoulders; one star earring visible; eyeline toward Akira off-left. Amaya Kurogane: attach 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png and 04_CHARACTERS/amaya_daily_outfit.md. Preserve long voluminous wavy silver-lavender layered hair, violet eyes, approved face and dark-violet star-shaped dangling earrings. Canonical outfit: cool lavender knitted button-front cardigan, black high-neck top, charcoal/black pleated skirt, black tights and simple understated black shoes. Head slightly inclined; shoulders relaxed; hands outside crop. Eyes soften, brows neutral, mouth gently knowing, no broad smile. Lavender cardigan, black high-neck, silver-lavender hair, violet eyes, star earring. Warm key with cool far-hair fill; not supernatural. NONE. No rendered lettering, speech balloons, SFX glyphs, readable signage, logos or watermark.”
    **Prompt enforcement:** Render at BG-0: Keep all nonessential environment detail omitted or soft. Preserve only spatial anchors required by this panel. Do not add complete environmental detail beyond the required spatial anchors.
 14. **Negative prompt / prohibitions:** No patronizing, glowing eyes, missing earring, tears or text. Global negatives: photorealism, 3D render, face/hair/eye drift, outfit drift, malformed hands, extra/missing fingers, duplicated limbs/props, broken perspective, readable generated text, speech balloons, logos, watermarks, unapproved symbols or effects.
