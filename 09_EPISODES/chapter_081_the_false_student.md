@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The First Sun  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Direct continuation of Chapter 080. The records annex remains sealed; the infiltrator escaped the inner corridor but left a recoverable evidence trail.  
 **Primary focus:** Academy security exposes the identity used by the infiltrator: an impostor posing as a scholarship-transfer student under the name Itsuki Arai. The verified identity is Shunpei Kanda, a former temporary facilities contractor whose old access was revoked. His precise employer and ultimate patron remain unverified.
