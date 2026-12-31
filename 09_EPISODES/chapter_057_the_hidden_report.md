@@ -124,7 +124,7 @@ The hunter checks the notice and the accessible case summary. “I can confirm t
 Akira looks down at his notebook. “So it doesn't tell us where she is.”
 
 ### Panel 35
-“Not from what I have,” the hunter says. “We won't turn a surname into an answer.”
+“Not from what I have,” the hunter says. “All I can confirm is the family reference. It doesn't tell us where Amaya is.”
 
 ### Panel 36
 Back in the records office, the clerk compares the access log with the formal incident-entry register.
