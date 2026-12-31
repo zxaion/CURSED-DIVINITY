@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Unstable Trace  
-**Status:** Drafted under delegated creative authority  
+**Status:** Assistant-authored CANON under delegated creative authority — synchronized visual locks created; artwork/lettering approval pending  
 **Narrative panel count:** 48  
 **Continuity position:** Direct aftermath of Chapter 072.  
 **Primary focus:** Consequences, uncertainty, and the difference between an observed anomaly and a repeatable technique.
