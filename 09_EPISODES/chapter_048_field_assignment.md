@@ -24,7 +24,7 @@ Assemble the first supervised field team and establish its mission objectives, i
   Chapter 028 Amaya search remains pending; Chapter 030 metadata only provenance comparison remains queued but not performed; Chapter 031 narrow information request remains pending review. These are separate.
   Amaya remains missing and off page. Her Chapter 043 transfer HOLD remains unknown to Akira and unrelated to this assignment.
   Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
-  Chapter 038 orientation slot remains to be rescheduled. Soren's restricted registry access suspension and escort scope remain unchanged.
+  Chapter 038 orientation window expired; no replacement appointment exists. Soren's restricted registry access suspension and escort scope remain unchanged.
   Chapter 045 archive fragment, Chapter 047 laboratory specimen, monitoring discrepancy, and district readings remain unlinked.
 
 ## Visual execution contract
