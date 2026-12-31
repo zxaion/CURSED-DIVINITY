@@ -52,6 +52,6 @@
 - **Written script status:** Chapters 083–091 are assistant-authored CANON under delegated story-development authority. Each contains 45 narrative panels (405 total).
 - **Visual specification status:** Nine separate 16-field visual-lock files cover 405/405 panels (6,480 numbered fields). A 405-row character visibility matrix records recurring visible cast and exact sheet paths.
 - **Story scope:** Chapter 085 gives Akira a serious left-forearm injury and blunt impact trauma after an unsafe boundary violation. Chapter 086 advances Amaya's independent drawing thread. Chapter 088 is the first SOLARIUS awakening; Chapter 091 contains one bounded Radiant Edge observation.
-- **Continuity boundaries:** Nao Fujita remains unaccounted for. The structural fault is not attributed to sabotage or a supernatural cause. The unseen voice in Chapter 086 remains unidentified and is not connected to Veil.
+- **Continuity boundaries:** Nao Fujita remains unaccounted for. The structural fault is not attributed to sabotage or a supernatural cause. Chapter 086 shows Amaya speaking to herself; no additional speaker or identity clue is added.
 - **Artwork approval:** NONE ADDED. This record does not approve generated artwork, lineart, color, lettering/layout, final visual QC, archival, chapter completion or publication/release.
 - **Separate pending gates:** Artwork generation/approval, lettering/layout, final visual QC, binary asset archival, chapter completion and publication/release remain separate.
