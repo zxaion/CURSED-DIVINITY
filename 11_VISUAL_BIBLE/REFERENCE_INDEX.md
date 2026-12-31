@@ -94,3 +94,9 @@ Approval and file integrity are separate states: the three 2-byte root-level PNG
 - **Panel-by-panel character index:** `11_VISUAL_BIBLE/CH065-073_CHARACTER_VISIBILITY_MATRIX.md` — 453 panels, actual visible cast, exact approved sheet paths and crop notes.
 - **Visual-lock files:** `CH065_VISUAL_EXECUTION_LOCKS.md` through `CH073_VISUAL_EXECUTION_LOCKS.md` — one 16-field lock per panel, matching Field 6/13 character-sheet attachments and BG-0–BG-3 reasoning.
 - Academy environment and location references remain text-locked; no unapproved environment filenames or insignia are inferred.
+
+## Chapter 074–082 visibility and visual execution references — 2027-01-01
+- **Panel-by-panel visible-cast index:** `11_VISUAL_BIBLE/CH074-082_CHARACTER_VISIBILITY_MATRIX.md` — 454 panels, actual visible recurring cast, exact character-sheet paths and crop notes.
+- **Visual locks:** `CH074_VISUAL_EXECUTION_LOCKS.md` through `CH082_VISUAL_EXECUTION_LOCKS.md` — one 16-field lock per panel; source SHA and Field 6/13 references must match the active scripts.
+- **Environment references:** Academy rooms, corridors, tournament floor, records annex and safe halls remain TEXT-LOCK ONLY; no approved recurring environment sheet is verified.
+- **Voice cards:** `13_AI_CONTEXT/CH074_082_CHARACTER_VOICE_CARDS.md` — Akira, Amaya, Natsuki, Reina Ashford, Shirome, Haruto, Hiroki, Daichi, Maren, Elowen, Yuto and unnamed institutional roles.
