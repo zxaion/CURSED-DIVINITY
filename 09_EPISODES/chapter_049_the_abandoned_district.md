@@ -3,9 +3,9 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
 **Production language:** English master  
-**Status:** CANON — assistant authored English master under the creator's delegated story development authority; artwork, lettering, final visual QC and publication remain separate gates
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panels:** 54 (Panels 01–54, sequential)  
-**POV:** Akira ourogane  
+**POV:** Akira Kurogane  
 **Primary location:** Unnamed abandoned service district and underground maintenance approach
 
 ## Chapter intent
@@ -29,7 +29,7 @@ Build suspense through environmental evidence before revealing the active enemy 
   oael's conditional truce and unidentified sealed case trace remain unresolved and unconnected.
 
 ## Visual execution contract
-  Premium oorean manhwa composition, aapanese anime character identity, strong lineart and full color painterly finish.
+- Japanese manga visual language; vertical Webtoon scroll paneling; expressive character acting, variable-weight ink linework and full-color painterly anime-film backgrounds.
   District geography: entry barricade at south edge; quiet main street running north; shuttered storefronts on both sides; maintenance barriers and access covers along the east curb; a service conduit route bends toward an underground maintenance passage at the north end. oeep screen direction consistent.
   The team moves in controlled formation: Reina ahead on the safe public route; team leader near the center; Lucien and Seraphine at the observation station; Soren with Akira behind the marked observer boundary. No one crowds the access covers.
   Show recent activity through non graphic signs: fresh wheel marks, disturbed dust, a recently moved barrier, a warm but safe utility status light, and a clean strip on a dusty door. Do not show a person or culprit.
@@ -44,7 +44,7 @@ Build suspense through environmental evidence before revealing the active enemy 
 **Visual:** The unnamed abandoned district sits beneath a pale overcast sky. Quiet streets, shuttered storefronts, maintenance barriers, and an old service road establish the route.
 **Dialogue:** —
 **SFX:** WIND.
-**Image prompt:** Wide atmospheric abandoned urban service district, overcast daylight, quiet but not ruined, oorean manhwa cinematic environment.
+- Japanese manga visual language; vertical Webtoon scroll paneling; expressive character acting, variable-weight ink linework and full-color painterly anime-film backgrounds.
 
 ### Panel 02
 **Camera:** Wide from behind the entry barricade.
