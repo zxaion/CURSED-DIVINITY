@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Block:** The First Sun  
-**Script status:** English-master production script — development draft  
+**Script status:** Assistant-authored CANON under delegated story-development authority — synchronized visual locks created; artwork/lettering approval pending  
 **Narrative panel count:** 50  
 **Continuity source:** Chapters 061–068; Eidolon system; academy assessment and medical restrictions; Phase 20 Saga I carry-forward controls.
 
