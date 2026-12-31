@@ -46,7 +46,7 @@ A small group of students debate whether the morning's theory lecture will inclu
 A young man with messy black hair and grey-blue eyes pauses beside the group. His dark academy jacket is worn slightly open over a muted slate shirt; a small pocket notebook rests in one hand.
 
 ### Panel 08
-The young man asks, “Are you arguing about whether the lecture has a practical session, or whether provisional students can attend it? Those are two different questions.” The group pauses. He has simply separated the issues they were mixing together.
+The young man asks, “One argument's about the lecture. The other's about who gets to attend.” The group pauses. He has simply separated the issues they were mixing together.
 
 ### Panel 09
 He checks the campus map and follows the route toward the student services hall.
@@ -121,7 +121,7 @@ Hiroki gives a short, skeptical laugh. “We'll see what the board says.”
 Akira looks at the ranking display. “The test hasn't happened yet.”
 
 ### Panel 33
-The young man notices Hiroki's exchange with Akira and approaches without taking either side. “Haruto Shimizu,” he says. “I keep track of how people move through groups here. It saves time when a conversation starts drawing an audience.”
+The young man notices Hiroki's exchange with Akira and approaches without taking either side. “Haruto Shimizu. I notice when a room starts choosing sides.”
 
 ### Panel 34
 Hiroki taps the brass tag on his collar. “Some of us have already spent years earning a place here.”
@@ -130,7 +130,7 @@ Hiroki taps the brass tag on his collar. “Some of us have already spent years 
 Akira does not dismiss that effort. “Then you have more to lose if you stop improving.”
 
 ### Panel 36
-Haruto glances at the students who have gathered around the board. “Half the group is watching the ranking board now. The other half has stopped listening. You have an audience, not an answer.” Hiroki gives him a narrowed look.
+Haruto glances at the students who have gathered around the board. “Look around. They're watching you now, not the board.” Hiroki gives him a narrowed look.
 
 ### Panel 37
 Before he can answer, a bell sounds from the adjoining hall.
