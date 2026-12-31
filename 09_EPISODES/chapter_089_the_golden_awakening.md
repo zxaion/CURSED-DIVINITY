@@ -8,7 +8,7 @@
 ## Panel-by-panel script
 
 ### Panel 1
-A dim medical observation room. Akira sits propped against the bed, left forearm secured.
+A dim medical observation room. Akira sits propped against the bed in a plain patient gown, left forearm secured.
 
 ### Panel 2
 A physician places a small ceramic marker on a table within Akira's sight.
