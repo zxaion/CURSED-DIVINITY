@@ -70,7 +70,7 @@ The closing beat belongs to Kael. He notices a faint trace pattern on a sealed d
 - **Visual:** The candidate-floor observation gallery is visible through reinforced glass. Candidates move through a supervised routine at a distance. Akira and Soren enter the public corridor in the foreground.
 - **Dialogue / narration:** Soren: “We stay on the common route. The restricted corridor is off-limits.”
 - **SFX:** Distant training calls, softened by glass.
-- **Image prompt:** Premium anime manhwa establishing view of an underground candidate-floor observation gallery, reinforced glass, public corridor, Akira and Soren entering, restrained institutional atmosphere.
+- **Image prompt:** Premium Japanese manga establishing view of an underground candidate-floor observation gallery, reinforced glass, public corridor, Akira and Soren entering, restrained institutional atmosphere.
 - **Visual execution:** Establish the glass, public corridor, and restricted boundary in one readable geography. Akira's bag remains closed.
 
 ### PANEL 02
