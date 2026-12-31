@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Academy Tournament  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Direct continuation of the tournament and Akira's administrative review.  
 **Primary focus:** Akira earns a narrow strategic victory in a written tactical bracket without bypassing his medical restrictions.
@@ -112,7 +112,7 @@ The evaluator records a narrow result: Akira advances by preserving the objectiv
 Hiroki reads the result and frowns. “You won because you waited.”
 
 ### Panel 34
-Akira answers, “I won because the report had a timestamp and I treated it as evidence.”
+Akira answers, “The report had a timestamp. I read it.”
 
 ### Panel 35
 Hiroki says the next scenario may not reward caution.
