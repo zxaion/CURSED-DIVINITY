@@ -170,7 +170,7 @@ Akira steps back with Soren. His contribution is entered as a mechanical observa
 Seraphine photographs the relay casing. A thin branching trace remains beneath the sealant, unlike the local curse signature.
 
 ### Panel 50
-She marks it as a separate evidence item and refuses to label it as a maker's mark. “Pattern difference is not an identity.”
+She marks it as a separate evidence item. “I can't assign a maker from a branching line.”
 
 ### Panel 51
 The leader orders the relay and casing secured under documented custody. The deeper pulse's destination remains unknown.
