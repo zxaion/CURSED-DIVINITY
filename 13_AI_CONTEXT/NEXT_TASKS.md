@@ -1725,3 +1725,15 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Synchronize source script, locks/prompts, Production Approvals, Panel Status, Continuity Log, Current State and Change Log.
 - [ ] Artwork for P03–P54, lettering, final visual QC, binary asset archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** Apply the same owner-directed production brief to Chapter 003 without revealing the pendant or observer identity.
+
+## Chapters 065–073 closeout — 2027-01-01
+- [x] Verify Chapters 065–073 against canon, continuation guidance, current character-state ledger, relevant character registers and adjacent Chapter 064/074.
+- [x] Preserve the academy ranking sequence and provisional result in Chapter 065; append five non-identifying Amaya panels P51–P55 without connecting evidence threads.
+- [x] Preserve Haruna's six-path taxonomy, Daichi's distinct logistics role, the non-contact Lucien contest and Akira's 5/9 loss.
+- [x] Preserve Akira's restrictions through Chapter 073 and keep NULL TRACE as one involuntary, limited event with an immediate unresolved cost.
+- [x] Promote audited written scripts 066–073 to assistant-authored CANON under delegated authority; 065 was already CANON.
+- [x] Create 453 matching 16-field visual locks (7,248 fields) and verify panel order, field count, Field 6/13, approved character-sheet paths and source SHA.
+- [x] Correct the visible-cast assignments for the first Shirome, Haruna and Daichi appearances, Amaya's hand-only crops, the roster/score-sheet false positives, and named speakers whose identity was initially carried by a pronoun.
+- [x] Add character voice cards and the 453-row panel-level character visibility matrix; refresh adjacent asset-dependency map source SHAs.
+- [ ] Artwork generation, lettering, final rendered-panel QC, binary asset archival, chapter completion and publisher/release approval remain separate pending gates.
+- **Next working batch:** Chapters 074–082. The active scripts already exist; audit them against current canon and Chapter 073/083 adjacency before revising. Preserve Natsuki's debut and Counterstep limits, Akira's post-NULL TRACE restrictions, and the unresolved Chapter 080 intrusion evidence. Do not infer artwork approval from script/lock status.
