@@ -2103,3 +2103,17 @@ Last updated: 2026-12-30
 - Chapter 029 remains a production-format exception: 50 sequential panels exist, but a separate 16-field visual-lock file is still required. Do not claim the batch has full visual-lock completion until this is resolved.
 - Story continuity remains: Astaroth attribution is limited to incomplete records; Akira remains Stage 0, injured, unclassified and observer-only; Amaya remains missing with her independent Chapter 034 beat; no new Veil clue, statue activation, special-character naming or NULL GENESIS event.
 - Next batch after resolving the Chapter 029 lock debt: Chapters 038–046, with special attention to the handover task in Chapter 038 and Kael's debut in Chapter 039.
+
+
+## 2026-12-31 — Chapters 038–046 handoff
+- Chapters 038–046 are marked assistant-authored English-master CANON under the creator's delegated story-development authority.
+- 450 sequential narrative panels across the batch; created and verified 450 separate 16-field visual locks (7,200 fields), with field 1 and field 16 present once per panel and each source SHA synchronized to its live script.
+- Added panel-specific BG-0–BG-3 selection, rationale, environment anchor/simplification and character/background separation in the visual-lock documents.
+- Added 13_AI_CONTEXT/CH038_046_CHARACTER_VOICE_CARDS.md covering the main voices and recurring unnamed role voices.
+- Akira remains Stage 0, injured, unclassified and provisional observer-only; Chapter 038's orientation window expired with no replacement appointment. Soren's restricted-registry access suspension remains active.
+- Kael is introduced with his independent evidence-protection objective and conditional truce; his Covenant, Ash Register and deeper history remain undisclosed. Reina and Lucien are introduced without making either an automatic mentor or friend.
+- Amaya's Chapter 041 review-copy deferral remains distinct from the Chapter 043 transfer-level HOLD. Her location, route, captor, packet contents/destination and message recipient remain unknown.
+- Miko remains a supervised visitor with partial memory; the damaged archive mark is non-actionable. Seraphine's non-invasive follow-up is only proposed for later explanation; no test consent or test has occurred.
+- District readings, specimen, archive fragment, sealed-case trace and Amaya transfer HOLD remain unlinked.
+- Chapter 047 adjacency review made a small handoff clarification, but Chapter 047 itself is not part of the audited/locked 038–046 batch.
+- Next batch: 047–055. Chapter 047 begins with the controlled laboratory continuation and should receive a full audit, not inherit an assumption of approval.
