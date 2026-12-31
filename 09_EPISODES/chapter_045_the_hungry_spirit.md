@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panels:** 49 (Panels 01–49, sequential)  
 **Primary location:** Eclipse Order supervised storage annex and public archive reading annex  
 **POV:** Akira Kurogane, with limited Miko perspective/reaction beats
@@ -21,13 +21,13 @@ Develop Akira and Miko's comic rhythm while establishing the limits of Miko's me
 - The damaged index fragment identifies only an old category associated with curse contamination. It does not prove an actual case, culprit, entity, victim, location or causal mechanism.
 - Akira records only visible marks and missing portions, distinguishing observation from inference. He does not fill gaps or claim a confirmed lead.
 - Amaya's Chapter 043 transfer hold is not explained or connected to the archive fragment. Akira does not learn of Amaya's parallel action.
-- Akira's injury, approved outfit, Soren escort scope, Soren's access suspension and Chapter 038 rescheduling requirement remain unchanged.
+- Akira's injury, approved outfit, Soren escort scope, Soren's access suspension and expired Chapter 038 orientation session; no replacement appointment exists remain unchanged.
 - Chapter 028 search, Chapter 030 metadata-only provenance comparison and Chapter 031 narrow information request remain separate and unchanged. Moonveil Pendant remains wrapped, passive and in Akira's custody.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected. Seraphine Noctis is reserved for Chapter 046.
 
 ## Visual execution contract
 
-- Premium Korean manhwa panel composition with Japanese anime character identity, clean strong lineart and painterly full color.
+- Japanese manga character drawing and acting, vertical Webtoon panel composition, confident linework and painterly full-color anime backgrounds.
 - Miko must match the official design: compact original non-human spirit silhouette; warm persimmon, cream and deep indigo palette; oversized expressive eyes; persimmon-colored hair tuft; small ring of floating paper charms. Do not assign a species or exact age.
 - Miko is small enough to hover among shelves and supplies but remains readable at WEBTOON scale. Keep the paper-charm ring and persimmon tuft consistent in every panel.
 - Akira's owner-approved daily outfit remains exact: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
@@ -389,7 +389,7 @@ Develop Akira and Miko's comic rhythm while establishing the limits of Miko's me
 - The damaged index fragment identifies only an old category associated with curse contamination. It does not prove an actual case, culprit, entity, victim, location or causal mechanism.
 - Akira records only visible marks and missing portions, distinguishing observation from inference. He does not fill gaps or claim a confirmed lead.
 - Amaya's Chapter 043 transfer hold is not explained or connected to the archive fragment. Akira does not learn of Amaya's parallel action.
-- Akira's injury, approved outfit, Soren escort scope, Soren's access suspension and Chapter 038 rescheduling requirement remain unchanged.
+- Akira's injury, approved outfit, Soren escort scope, Soren's access suspension and expired Chapter 038 orientation session; no replacement appointment exists remain unchanged.
 - Chapter 028 search, Chapter 030 metadata-only provenance comparison and Chapter 031 narrow information request remain separate and unchanged. Moonveil Pendant remains wrapped, passive and in Akira's custody.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected. Seraphine Noctis is reserved for Chapter 046.
 
