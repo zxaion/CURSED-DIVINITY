@@ -456,10 +456,10 @@ Akira survives through a desperate environmental choice, not a new power or comb
 - **Visual:** Outside the arcade, Akira catches two uneven breaths. His fingers keep trembling until he closes them into a fist.
 - **Dialogue:** NONE
 - **SFX:** Traffic
-- **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Keep the crop on his face and upper torso, with a low-detail background. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
+- **Image prompt:** Close-up of Akira outside under street lighting, taking two uneven breaths; his fingers tremble and close into a fist at the lower edge of the crop, gaze still angled toward the arcade behind him. Keep the crop on his face, upper torso and partial fist, with a low-detail background. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
-  - **Camera and composition:** Close-up of Akira outside under street lighting; keep both hands out of frame or relaxed, with no phone visible.
-  - **Blocking and acting:** He catches his breath and processes what happened while looking toward the doorway; he does not touch or remove his phone in this panel.
+  - **Camera and composition:** Close-up of Akira outside under street lighting; one partially visible hand enters the lower edge of the crop; no phone visible.
+  - **Blocking and acting:** He takes two uneven breaths; his fingers tremble and close into a fist while he looks toward the doorway. The phone stays pocketed.
   - **Continuity and QC:** Clothing is damp only where sprinkler spray reached; phone remains pocketed; no bruises, wounds, or graphic injury.
 
 ### PANEL 38
