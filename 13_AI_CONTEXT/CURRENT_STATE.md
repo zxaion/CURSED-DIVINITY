@@ -2065,3 +2065,18 @@ Last updated: 2026-12-30
 - [x] Verified sequential panel numbering and matching visual-lock counts across Chapters 002–010: 457 narrative panels and 457 locks; all locks retain 16 numbered fields.
 - [x] Existing selective background assignments remain the production reference; no blanket full-background requirement was added. BG-0 to BG-3 remain a per-panel choice.
 - **Production boundary:** This entry records script and written visual-lock changes only. Panel visualization, generated artwork, lettering, visual review and publication remain separate stages.
+
+
+## 2026-12-31 — direct story audit and revision: Chapters 011–019
+- [x] Chapter 011's script status now matches its existing creator-directed canon approval; story and 54 16-field locks were retained unchanged.
+- [x] Chapter 012 dialogue was tightened around the sibling confrontation. Akira no longer recites a neat clue list; the parents' deaths remain an unanswered question, not a confirmed consequence of surveillance.
+- [x] Chapter 013's pendant confrontation now lands on Amaya's boundary (“You weren't supposed to open it.”); no new pendant function is introduced.
+- [x] Chapter 014 escape dialogue was made more immediate without changing the route, intruder, barrier, or Amaya's unstable defense.
+- [x] Chapter 015 Envoy dialogue was tightened to reduce ceremonial repetition while preserving the coercive offer, his evasions, and the siblings' attempted escape.
+- [x] Chapter 016 lineage dialogue was tightened; Amaya's self-definition remains central, and no additional cosmological explanation was added.
+- [x] Chapter 017 narrative retained; its sibling dinner, shared food, spare key and encrypted warning remain intact.
+- [x] Chapter 018 report dialogue was made less bureaucratic; Astaroth's order, the operative's civilian objection, and the instruction concerning Akira remain intact.
+- [x] Chapter 019 narrative retained; Amaya's deliberate choice to stop forcing the unstable seal and her abduction remain unchanged.
+- [x] Sequential panel numbering and 16-field lock coverage verified: 454 panels/locks across Chapters 011–019 (54 in Ch011; 50 each in Ch012–019); all checked fields 1–16 are present and ordered.
+- [x] Character State Ledger and Production Approvals updated. Akira remains unawakened; Amaya's seal remains unstable; the pendant passes to Akira on-page after the threshold closes.
+- **Production boundary:** Script and written visual specifications only; no artwork, lettering, visual QC, archival or publication release is implied.
