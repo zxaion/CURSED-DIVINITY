@@ -125,7 +125,7 @@ She immediately qualifies it. Dialogue: SERAPHINE: “A physical connection is l
 Akira compares the timestamps from the light flash and signal peak. He marks them separately and does not draw a causal arrow. Dialogue: AKIRA: “The signal rises first. The light follows.”
 
 ### Panel 35
-Seraphine looks at his notes. Dialogue: SERAPHINE: “Good. Keep them as two events until we verify the link.”
+Seraphine looks at his notes. Dialogue: SERAPHINE: “Leave them separate until we can test the link.”
 
 ### Panel 36
 The leader orders a controlled reset. Dialogue: LEADER: “Reina, move on my signal. Lucien, release the edge after she clears. Soren, keep Akira behind the mark.”
