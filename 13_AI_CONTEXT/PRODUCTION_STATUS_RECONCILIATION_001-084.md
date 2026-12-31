@@ -32,7 +32,7 @@
 | 004–029 | Active scripts present; header statuses are DRAFT / pending publisher review | Script-development status varies by chapter; no chapter-level completion approval found | NO |
 | 030–049 | Active English-master production scripts present; headers identify drafts / publisher review pending | Development and editorial completion do not constitute publisher approval | NO |
 | 050–072 | Active English-master production scripts present; development-draft status in headers | No chapter-level completion approval found | NO |
-| 073–082 | Active scripts present; headers say drafted under delegated creative authority | No chapter-level completion approval found | NO |
+| 073–082 | Active scripts present; Chapters 073–082 are assistant-authored CANON under delegated authority | No chapter-level completion approval found; 454 visual locks cover 074–082 | NO |
 | 083–084 | Active production script drafts present | No chapter-level completion approval found | NO |
 
 ## Declared narrative panel counts
@@ -58,7 +58,7 @@ The values below are taken from active chapter header/target statements. This ta
 | 015 | 50 | 043 | 52 | 071 | 50 |
 | 016 | 50 | 044 | 45 | 072 | 50 |
 | 017 | 50 | 045 | 49 | 073 | 48 |
-| 018 | 50 | 046 | 45 | 074 | 50 |
+| 018 | 50 | 046 | 45 | 074 | 54 |
 | 019 | 50 | 047 | 50 | 075 | 50 |
 | 020 | 50 | 048 | 52 | 076 | 50 |
 | 021 | 50 | 049 | 54 | 077 | 50 |
@@ -125,3 +125,11 @@ The active Chapter 008 file was re-fetched and checked after the staged revision
 3. Establish artwork evidence for Chapters 003–084 without assuming tracker absence means no off-repository images.
 4. Continue Chapter 008 editorial work only against the latest active script and cross-reference sources; maintain DRAFT until publisher review.
 5. Keep all chapter-level completion, script approval, panel-art approval, lettering, archive, and release states separate.
+
+
+## Chapters 074–082 written-script and visual-lock update — 2027-01-01
+- The active header panel count for Chapter 074 is now 54 after the four-panel Amaya intercut; Chapters 075–082 remain 50 panels each.
+- Chapters 074–082 are assistant-authored CANON for written story under delegated authority. This does not alter the artwork tracker or establish publisher chapter completion.
+- Nine separate 16-field visual-lock files cover 454/454 panels (7,264 fields). The per-panel character visibility matrix contains 454 rows. Source SHAs, sequential IDs, exact field count and Field 6/13 character-sheet references were verified.
+- No artwork approval, lettering completion, final visual QC, binary archival or chapter-level completion approval is added. The existing artwork evidence summary for Chapters 003–084 remains unchanged.
+- This update does not convert the entire 001–084 range into a fully re-audited production manifest; only Chapters 074–082 received the described panel/lock verification in this pass.
