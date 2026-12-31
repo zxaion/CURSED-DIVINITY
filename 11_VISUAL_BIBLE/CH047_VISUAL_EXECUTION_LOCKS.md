@@ -1,7 +1,7 @@
 # CHAPTER 047 — THE CURSED LABORATORY — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under the creator's delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_047_the_cursed_laboratory.md` — SHA `a3809367d581e8c72e4011f8f488a34697804e65`
+**Source master:** `09_EPISODES/chapter_047_the_cursed_laboratory.md` — SHA `d21971f5d5ead5a6bc6f1b7245099d4a6141fb67`
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting and variable-weight ink lines; full-color manga illustration with polished painterly anime-film backgrounds. Webtoon controls scroll rhythm only.
 **Primary location(s):** Eclipse Order controlled curse laboratory and adjacent observation gallery  
