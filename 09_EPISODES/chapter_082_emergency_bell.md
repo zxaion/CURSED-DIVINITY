@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The First Sun  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Follows the exposure and detention of Shunpei Kanda in Chapter 081.  
 **Primary focus:** A second, independent access-control failure triggers the academy emergency protocol. The campus enters staged lockdown while students are moved to designated safe halls. Akira remains medically restricted and contributes only through calm communication and accurate headcounts.
@@ -139,7 +139,7 @@ The announcement system repeats: “Do not attempt to open sealed doors. Wait fo
 Haruto helps stop the rumor that the missing student has been taken by the intruder. No one has verified that claim.
 
 ### Panel 43
-Shirome notes that the emergency response has three separate unknowns: the access fault's source, the missing student's location, and the reason the door sealed early.
+Shirome looks from the access log to the sealed corridor. “The log still doesn't explain the door. And Nao's not accounted for.”
 
 ### Panel 44
 Daichi asks the marshal to confirm the safe hall's water and first-aid stock before the class settles in for a longer wait.
