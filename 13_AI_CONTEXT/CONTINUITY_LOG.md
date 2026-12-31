@@ -1978,3 +1978,20 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Continuity retained: Akira remains Stage 0, injured and observer-only; Soren's restricted access suspension persists; the three Akira-side requests stay separate; Amaya's Ch041 review deferral is distinct from Ch043 transfer HOLD; pendant remains passive/in Akira's custody; no new Veil clue, statue event, special-character identification or NULL GENESIS activation is introduced.
 - Chapter 047 was read as the next-chapter adjacency check and received only a small continuity/style handoff adjustment; it was not counted as part of the 038–046 450-panel/lock batch.
 - Production boundary: no artwork, lettering, final rendered-panel QC, asset archival, chapter completion or publication/release approval is implied.
+
+
+## 2026-12-31 — Chapters 047–055 audit, revision and visual locks
+- Re-audited Chapters 047–055 with the active Canon Rules, Story Bible, AI Continuation Guide, visual standard, character sheets, state ledger, and adjacent Chapters 046/056.
+- Chapters 047–055 are recorded as assistant-authored English-master CANON under the creator's standing delegated authority. Saga metadata in Chapters 047–049 is aligned to Saga I — The Broken Moon.
+- Chapter 047 retains the inert sealed sample and monitoring-system discrepancy. Akira reports what he sees from the visitor gallery; staff isolate the station through pre-established controls. District readings are escalated to supervised investigation only.
+- Chapter 048 preserves the mission leader's authority and Akira's observer-only assignment. Kael's brief presence does not make him part of the roster. Missing surveillance intervals remain unexplained.
+- Chapter 049 preserves the abandoned service district route and the inward-split maintenance-door seal without identifying who opened it.
+- Chapter 050 style wording is normalized to Japanese manga visual language. The chapter now has 52 sequential panels: its 48-panel field encounter is retained, followed by a four-panel non-identifying Amaya agency beat. Amaya privately sketches an alignment discrepancy while leaving the review sleeve closed and unsigned; no identity, source, location or route is revealed.
+- Chapter 051 preserves Akira's unauthorized tactical call and the consequences for Reina and Lucien. The leader orders fallback; Akira accepts responsibility. Chapter 052 recovers the formation through the fixed wall strip without resolving the curse source.
+- Chapter 053 remains the first and only Saga I NULL SIGHT event. It shows one bounded information-only relation and causes sensory overload/headache; no repeat, control, cancellation, new path or permanent eye change is established.
+- Chapter 054 uses the single observation only as a qualified planning input. The leader authorizes movement; the relay remains protected and the deeper pulse remains unresolved.
+- Chapter 055 interrupts the local relay output through coordinated action and one leader-authorized mechanical release by Akira. The Cursed Spirit is weakened and contained, not erased. Lucien's lost anchor remains lost. E-13 remains separate and source-unknown.
+- Dialogue tightened in selected panels to reduce repeated procedural and “not X but Y” phrasing. All obsolete manhwa style anchors in the batch were normalized.
+- Created separate 16-field visual-lock documents for 471/471 panels (7,536 numbered fields). Verified sequential panel IDs, field 1 and field 16 counts per chapter, and source SHA synchronization. Every lock includes a selective BG-0–BG-3 choice, reason, environment anchor and simplification guidance.
+- Continuity safeguards: Akira remains Stage 0, observer-only except the single authorized mechanical release; shoulder injury unresolved; NULL SIGHT only once. Amaya's private alignment sketch is not a confirmed lead. Evidence groups remain separate. Pendant remains passive and in Akira's custody. No Veil clue, statue event, special-character naming or early NULL GENESIS event is introduced.
+- Production boundary: no artwork, lettering, final visual QC, asset archival or publication/release approval is implied.
