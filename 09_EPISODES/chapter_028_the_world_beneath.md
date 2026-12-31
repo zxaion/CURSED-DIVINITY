@@ -2,7 +2,7 @@
 
 **Project:** SEVEN SAGA  
 **Saga:** I — The Awakening / The Broken Moon  
-**Status:** DRAFT — English master, newly authored from the Saga I roadmap and Chapter 027 handoff under delegated creative authority  
+**Status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 50 vertical WEBTOON panels  
 **Chronology:** Direct continuation from Chapter 027; exact date, elapsed time, and time spent in the concourse remain OPEN.  
 **Primary location:** Underground concourse and connected public lanes within the hidden district  
