@@ -536,174 +536,174 @@ Source: `09_EPISODES/chapter_079_the_unseen_technique.md` · Blob SHA: `2b8ed05c
 
 ### chapter 080 the intruder
 
-Source: `09_EPISODES/chapter_080_the_intruder.md` · Blob SHA: `012ec2d7ecc893e123ddb10c177b2d828ef4438e` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_080_the_intruder.md` · Blob SHA: `72995f92fe1b24d0c48b275022eb6d94e9c69907` · Unique panel IDs: **50**
 
-| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
+| Panel | Beat label | Character dependency (visible cast only) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named character reference detected | Not separately stated | A morning bell sounds across Arcane Academy. Students move between the central hall, general library, and lecture buildings. |
-| P02 | — | No named character reference detected | Not separately stated | In the records annex, an administrator reviews a maintenance request for a climate-control panel near the historical catalog room. |
-| P03 | — | No named character reference detected | Not separately stated | The request carries a service credential number and a permitted access window. The administrator checks the form against the day's schedule. |
-| P04 | — | No named character reference detected | Not separately stated | The credential appears valid at a glance, but the issuing office field is abbreviated. |
-| P05 | — | No named character reference detected | Not separately stated | The administrator places the request in the pending tray and asks a junior clerk to confirm the issuing office before granting access. |
-| P06 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | At the general library, Akira reviews the written planning framework from Chapter 079. His access remains limited to the public study area. |
-| P07 | — | No named character reference detected | Not separately stated | A printed service notice on the public board lists the day's maintenance windows and the departments authorized to work in each building. |
-| P08 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira notices that the annex maintenance window listed on the credential does not match the public schedule. |
-| P09 | — | No named character reference detected | Not separately stated | He checks the date and building code twice. The discrepancy is visible on the documents; he does not infer the person's identity or motive. |
-| P10 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks the library attendant whether the schedule has been updated. |
-| P11 | — | No named character reference detected | Not separately stated | The attendant checks the public notice register and confirms that no revision has been posted. |
-| P12 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira dictates a short report to the clerk: the credential's time window conflicts with the current public service schedule. He includes the document references and no accusation. |
-| P13 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | The clerk reads the report back. Akira confirms that the wording says “unverified discrepancy,” not “intruder.” |
-| P14 | — | No named character reference detected | Not separately stated | The report is sent to the annex administrator through the ordinary internal channel. |
-| P15 | — | No named character reference detected | Not separately stated | At the annex service entrance, a person in a neutral maintenance coat presents the credential to the duty attendant. |
-| P16 | — | No named character reference detected | Not separately stated | The attendant scans the code. The system returns a provisional match but flags the issuing office as unconfirmed. |
-| P17 | — | No named character reference detected | Not separately stated | The person says the work order was approved verbally and asks to be let through before the service window closes. |
-| P18 | — | No named character reference detected | Not separately stated | The attendant refuses. “A provisional match is not access authorization.” |
-| P19 | — | No named character reference detected | Not separately stated | The person steps back from the desk and asks for the administrator by name. The attendant does not disclose the administrator's location. |
-| P20 | — | No named character reference detected | Not separately stated | A second staff member arrives with the discrepancy report from the library. The time mismatch is confirmed. |
-| P21 | — | No named character reference detected | Not separately stated | The attendant activates the annex's identity-verification protocol and asks the person to remain in the public service vestibule. |
-| P22 | — | No named character reference detected | Not separately stated | The person places the credential on the counter and claims it was issued by a central maintenance office. |
-| P23 | — | No named character reference detected | Not separately stated | The administrator checks the issuing-office register. No matching authorization exists for that number. |
-| P24 | — | No named character reference detected | Not separately stated | The person turns toward the outer corridor. The attendant orders the service door kept closed and calls campus security. |
-| P25 | — | No named character reference detected | Not separately stated | A second access alarm sounds deeper inside the annex. A separate internal door has been opened with a copied service key. |
-| P26 | — | No named character reference detected | Not separately stated | Security staff move to contain the records wing. Students in the nearby corridor are directed away from the annex. |
-| P27 | — | No named character reference detected | Not separately stated | The intruder reaches the historical catalog room before the inner alarm locks the next door. |
-| P28 | — | No named character reference detected | Not separately stated | A gloved hand opens a narrow drawer containing catalog index cards and a sealed access log. No original artifact or character file is removed. |
-| P29 | — | No named character reference detected | Not separately stated | The intruder photographs one index card and returns the drawer to its slot. The card's full contents are not shown to the reader. |
-| P30 | — | No named character reference detected | Not separately stated | A security officer enters the adjacent corridor. The intruder leaves through a staff passage before the officer reaches the catalog room. |
-| P31 | — | No named character reference detected | Not separately stated | The annex doors seal. The staff account for everyone who was authorized to be inside. |
-| P32 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira remains in the public library with the attendant. He is not sent toward the annex and does not join the response. |
-| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen arrives at the library desk and confirms that Akira's report helped identify the credential discrepancy before access was granted at the main service entrance. |
-| P34 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the person was caught. |
-| P35 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen answers that the annex has been secured, but one person may have entered through an internal service route. The search is being handled by trained security staff. |
-| P36 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome reviews the access log with the administrator. She notes that the forged credential and the copied key are separate access failures; neither proves who supplied the other. |
-| P37 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi checks the maintenance roster and finds no authorized team assigned to the annex during the disputed window. |
-| P38 | — | No named character reference detected | Not separately stated | He confirms that the service inventory remains intact. No equipment has been removed from the annex. |
-| P39 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto hears students claiming that the intruder came for Akira's gauntlet. He corrects them: the damaged gauntlet is quarantined in a different inventory process, and no evidence connects it to the breach. |
-| P40 | — | No named character reference detected | Not separately stated | A security officer reports that one catalog index card was photographed. The card is being identified through its drawer number and the access log. |
-| P41 | — | No named character reference detected | Not separately stated | Near the outer service gate, a small dark token is found beside the copied-key sleeve. It bears a feather-like mark over a narrow ring. |
-| P42 | — | No named character reference detected | Not separately stated | The token is photographed in place, sealed, and entered into evidence under a new custody number. |
-| P43 | — | No named character reference detected | Not separately stated | The records specialist compares the design with the institutional reference archive. “Consistent with the Black Seraphim faction marker. It does not identify the person who carried it.” |
-| P44 | — | No named character reference detected | Not separately stated | The headmaster orders the records annex closed to nonessential access until the credential system and key inventory are independently checked. |
-| P45 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto Takamine tells the staff that the academy will not announce an identity or motive before the evidence supports one. |
-| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether the photographed index card concerns the Kurogane family. |
-| P47 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Amaya Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png` + outfit authority `04_CHARACTERS/amaya_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen replies that the card's contents have not been verified and that Akira has no access to the restricted investigation. She does not imply that Amaya's location is involved. |
-| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira accepts the boundary. He returns to the public library and adds only the confirmed schedule discrepancy to his notes. |
-| P49 | — | No named character reference detected | Not separately stated | In an unseen location, the infiltrator places a small image of the index card beside a blank report sheet. No face, name, rank, or command contact is shown. |
-| P50 | — | No named character reference detected | Not separately stated | The report sheet receives one line: **ACADEMY CATALOG — ACCESS CONFIRMED, CONTENTS UNRESOLVED.** The Black Seraphim's interest is now inside the academy, but the target and operative remain unknown. **END CHAPTER 080.** |
+| P01 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A morning bell sounds across Arcane Academy. Students move between the central hall, general library, and lecture buildings. |
+| P02 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | In the records annex, an administrator reviews a maintenance request for a climate-control panel near the historical catalog room. |
+| P03 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The request carries a service credential number and a permitted access window. The administrator checks the form against the day's schedule. |
+| P04 | — | No character visible | TEXT-LOCK ONLY | The credential appears valid at a glance, but the issuing office field is abbreviated. |
+| P05 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The administrator places the request in the pending tray and asks a junior clerk to confirm the issuing office before granting access. |
+| P06 | — | Akira Kurogane | TEXT-LOCK ONLY | At the general library, Akira reviews the written planning framework from Chapter 079. His access remains limited to the public study area. |
+| P07 | — | No character visible | TEXT-LOCK ONLY | A printed service notice on the public board lists the day's maintenance windows and the departments authorized to work in each building. |
+| P08 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira notices that the annex maintenance window listed on the credential does not match the public schedule. |
+| P09 | — | Akira Kurogane | TEXT-LOCK ONLY | He checks the date and building code twice. The discrepancy is visible on the documents; he does not infer the person's identity or motive. |
+| P10 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira asks the library attendant whether the schedule has been updated. |
+| P11 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The attendant checks the public notice register and confirms that no revision has been posted. |
+| P12 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira dictates a short report to the clerk: the credential's time window conflicts with the current public service schedule. He includes the document references and no accusation. |
+| P13 | — | Akira Kurogane | TEXT-LOCK ONLY | The clerk reads the report back. Akira confirms that the wording says “unverified discrepancy,” not “intruder.” |
+| P14 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The report is sent to the annex administrator through the ordinary internal channel. |
+| P15 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | At the annex service entrance, a person in a neutral maintenance coat presents the credential to the duty attendant. |
+| P16 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The attendant scans the code. The system returns a provisional match but flags the issuing office as unconfirmed. |
+| P17 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The person says the work order was approved verbally and asks to be let through before the service window closes. |
+| P18 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The attendant refuses. “A provisional match is not access authorization.” |
+| P19 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The person steps back from the desk and asks for the administrator by name. The attendant does not disclose the administrator's location. |
+| P20 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A second staff member arrives with the discrepancy report from the library. The time mismatch is confirmed. |
+| P21 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The attendant activates the annex's identity-verification protocol and asks the person to remain in the public service vestibule. |
+| P22 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The person places the credential on the counter and claims it was issued by a central maintenance office. |
+| P23 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The administrator checks the issuing-office register. No matching authorization exists for that number. |
+| P24 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The person turns toward the outer corridor. The attendant orders the service door kept closed and calls campus security. |
+| P25 | — | No character visible | TEXT-LOCK ONLY | A second access alarm sounds deeper inside the annex. A separate internal door has been opened with a copied service key. |
+| P26 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | Security staff move to contain the records wing. Students in the nearby corridor are directed away from the annex. |
+| P27 | — | No character visible | TEXT-LOCK ONLY | The intruder reaches the historical catalog room before the inner alarm locks the next door. |
+| P28 | — | No character visible | TEXT-LOCK ONLY | A gloved hand opens a narrow drawer containing catalog index cards and a sealed access log. No original artifact or character file is removed. |
+| P29 | — | No character visible | TEXT-LOCK ONLY | The intruder photographs one index card and returns the drawer to its slot. The card's full contents are not shown to the reader. |
+| P30 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A security officer enters the adjacent corridor. The intruder leaves through a staff passage before the officer reaches the catalog room. |
+| P31 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The annex doors seal. The staff account for everyone who was authorized to be inside. |
+| P32 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira remains in the public library with the attendant. He is not sent toward the annex and does not join the response. |
+| P33 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Elowen arrives at the library desk and confirms that Akira's report helped identify the credential discrepancy before access was granted at the main service entrance. |
+| P34 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira asks whether the person was caught. |
+| P35 | — | Elowen Calder | TEXT-LOCK ONLY | Elowen answers that the annex has been secured, but one person may have entered through an internal service route. The search is being handled by trained security staff. |
+| P36 | — | Shirome Akio | TEXT-LOCK ONLY | Shirome reviews the access log with the administrator. She notes that the forged credential and the copied key are separate access failures; neither proves who supplied the other. |
+| P37 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi checks the maintenance roster and finds no authorized team assigned to the annex during the disputed window. |
+| P38 | — | Daichi Moriyama | TEXT-LOCK ONLY | He confirms that the service inventory remains intact. No equipment has been removed from the annex. |
+| P39 | — | Haruto Shimizu | TEXT-LOCK ONLY | Haruto hears students claiming that the intruder came for Akira's gauntlet. He corrects them: the damaged gauntlet is quarantined in a different inventory process, and no evidence connects it to the breach. |
+| P40 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A security officer reports that one catalog index card was photographed. The card is being identified through its drawer number and the access log. |
+| P41 | — | No character visible | TEXT-LOCK ONLY | Near the outer service gate, a small dark token is found beside the copied-key sleeve. It bears a feather-like mark over a narrow ring. |
+| P42 | — | No character visible | TEXT-LOCK ONLY | The token is photographed in place, sealed, and entered into evidence under a new custody number. |
+| P43 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The records specialist compares the design with the institutional reference archive. “Consistent with the Black Seraphim faction marker. It does not identify the person who carried it.” |
+| P44 | — | Yuto Takamine | TEXT-LOCK ONLY | The headmaster orders the records annex closed to nonessential access until the credential system and key inventory are independently checked. |
+| P45 | — | Yuto Takamine | TEXT-LOCK ONLY | Yuto Takamine tells the staff that the academy will not announce an identity or motive before the evidence supports one. |
+| P46 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira asks whether the photographed index card concerns the Kurogane family. |
+| P47 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Elowen replies that the card's contents have not been verified and that Akira has no access to the restricted investigation. She does not imply that Amaya's location is involved. |
+| P48 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira accepts the boundary. He returns to the public library and adds only the confirmed schedule discrepancy to his notes. |
+| P49 | — | No character visible | TEXT-LOCK ONLY | In an unseen location, the infiltrator places a small image of the index card beside a blank report sheet. No face, name, rank, or command contact is shown. |
+| P50 | — | No character visible | TEXT-LOCK ONLY | The report sheet receives one line: **ACADEMY CATALOG — ACCESS CONFIRMED, CONTENTS UNRESOLVED.** The Black Seraphim's interest is now inside the academy, but the target and operative remain unknown. **END CHAPTER 080.** |
 
 ### chapter 081 the false student
 
-Source: `09_EPISODES/chapter_081_the_false_student.md` · Blob SHA: `621c0fa99ceec14800e329348cc6d711d58fbdc0` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_081_the_false_student.md` · Blob SHA: `2592c5307d9cb392a48e3b4cb258be463e037e68` · Unique panel IDs: **50**
 
-| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
+| Panel | Beat label | Character dependency (visible cast only) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named character reference detected | Not separately stated | The records annex remains closed. A temporary security desk has been set up outside the sealed corridor, with the photographed token and copied-key sleeve logged separately. |
-| P02 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`<br>Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto Takamine convenes a small review with Elowen Calder, the records administrator, and the campus security chief. |
-| P03 | — | No named character reference detected | Not separately stated | The administrator displays the maintenance credential from Chapter 080 beside the academy's current enrollment list. |
-| P04 | — | Shunpei Kanda / Itsuki Arai [MENTION — VISIBILITY CHECK] → TEXT-LOCK ONLY — no approved individual sheet; do not substitute another character reference. | Not separately stated | A second document appears: an application for a scholarship-transfer student named Itsuki Arai. |
-| P05 | — | No named character reference detected | Not separately stated | The application lists a residence assignment, a student number, and a transfer approval stamp. |
-| P06 | — | No named character reference detected | Not separately stated | The student number belongs to an inactive record created during a previous database migration. It was never assigned to a living student. |
-| P07 | — | No named character reference detected | Not separately stated | The transfer approval stamp is authentic, but it belongs to a different office and a different date. |
-| P08 | — | Shunpei Kanda / Itsuki Arai [MENTION — VISIBILITY CHECK] → TEXT-LOCK ONLY — no approved individual sheet; do not substitute another character reference. | Not separately stated | The security chief states that the person using the name Itsuki Arai had no valid student status and no permission to enter the academy. |
-| P09 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen asks whether the false application was created inside the academy. |
-| P10 | — | No named character reference detected | Not separately stated | The administrator replies that the record was submitted through an external intake channel. The source account is still being traced. |
-| P11 | — | No named character reference detected | Not separately stated | A corridor camera still shows the same maintenance-coated person from Chapter 080 entering a public student passage after leaving the annex. |
-| P12 | — | No named character reference detected | Not separately stated | The image is compared with the visitor register. The face is partially obscured, but the height, clothing, and carried case are consistent. |
-| P13 | — | No named character reference detected | Not separately stated | The security chief identifies the case as a model previously issued to temporary facilities contractors. |
-| P14 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi Moriyama is asked to verify the old equipment-issue record. He checks the inventory number without entering the sealed annex. |
-| P15 | — | Shunpei Kanda / Itsuki Arai [MENTION — VISIBILITY CHECK] → TEXT-LOCK ONLY — no approved individual sheet; do not substitute another character reference. | Not separately stated | The case was issued years earlier to Shunpei Kanda, a temporary facilities contractor whose campus contract ended and whose access was revoked. |
-| P16 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi confirms that the case number is a match. He does not claim that the person in the image is Kanda solely from the case. |
-| P17 | — | No named character reference detected | Not separately stated | The administrator finds a second independent match: the old contractor file contains the same service credential suffix as the forged request. |
-| P18 | — | No named character reference detected | Not separately stated | The security chief orders a controlled check of the public transit gate and contractor exit register. |
-| P19 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | In the public library, Akira is told only that the identity review is underway. He remains in the permitted study area. |
-| P20 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks whether his schedule report was useful. The attendant confirms that it helped flag the first credential, but the rest is a security matter. |
-| P21 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira returns to his written framework and marks the distinction between a verified discrepancy and an unverified identity. |
-| P22 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren Whitlock notices the correction. She says that a reliable observation can still lead to an unreliable conclusion if the next step is guessed. |
-| P23 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira agrees and leaves the identity column blank in his own notes. |
-| P24 | — | No named character reference detected | Not separately stated | At the public transit gate, security staff ask a departing contractor to present a current visitor pass. |
-| P25 | — | Shunpei Kanda / Itsuki Arai [MENTION — VISIBILITY CHECK] → TEXT-LOCK ONLY — no approved individual sheet; do not substitute another character reference. | Not separately stated | The person presents a student card under the name Itsuki Arai. |
-| P26 | — | No named character reference detected | Not separately stated | The card's barcode returns the same inactive student number found in the application file. |
-| P27 | — | No named character reference detected | Not separately stated | The security chief asks the person to accompany staff to the public verification room. The person refuses and tries to move toward the exit. |
-| P28 | — | No named character reference detected | Not separately stated | Two security officers block the gate without striking or chasing the person. The crowd is redirected to another exit. |
-| P29 | — | No named character reference detected | Not separately stated | The person drops the student card and stops. Security staff maintain distance and repeat the request to verify identity. |
-| P30 | — | Shunpei Kanda / Itsuki Arai [MENTION — VISIBILITY CHECK] → TEXT-LOCK ONLY — no approved individual sheet; do not substitute another character reference. | Not separately stated | The person finally gives the name Shunpei Kanda. The name matches the former contractor record, but the identity is still subject to formal verification. |
-| P31 | — | No named character reference detected | Not separately stated | The security chief confirms Kanda's identity through the retained contractor record and a current in-person verification process. |
-| P32 | — | No named character reference detected | Not separately stated | Kanda is detained for unauthorized entry, credential fraud, and suspected theft of restricted information. No one calls him a Black Seraphim member. |
-| P33 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto is informed that the academy has exposed the false student identity and detained the person using it. |
-| P34 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen asks whether the photographed index card has been recovered. |
-| P35 | — | No named character reference detected | Not separately stated | The records administrator says the original card remains in the drawer. Only a photograph was taken; its contents are still being reviewed by authorized archivists. |
-| P36 | — | No named character reference detected | Not separately stated | During a recorded interview, Kanda admits that an intermediary paid him to obtain one image from the catalog room. |
-| P37 | — | No named character reference detected | Not separately stated | He says he was given a time window, a route, and a description of the drawer. He was not told what the card meant. |
-| P38 | — | No named character reference detected | Not separately stated | Kanda refuses or is unable to identify the final recipient. The payment trail passes through a temporary account that has not yet been attributed to a person. |
-| P39 | — | No named character reference detected | Not separately stated | The recovered token is shown to him. Kanda says it was included with the instructions and that he was told to leave it near the service gate. |
-| P40 | — | No named character reference detected | Not separately stated | The security chief records the statement as uncorroborated. It does not establish whether Kanda understood the token's factional meaning. |
-| P41 | — | No named character reference detected | Not separately stated | A records specialist confirms that the token's design remains consistent with the Black Seraphim marker. The evidence now links the job's instructions to that marker, not to a known command office. |
-| P42 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome Akio reviews the timeline and points out that the forged student record, old contractor credential, and copied key are three distinct access components. |
-| P43 | — | No named character reference detected | Not separately stated | She warns that one verified identity does not prove who supplied the application or who received the photograph. |
-| P44 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi submits the equipment case number and old issue record as a separate exhibit. The gauntlet storage failure from Chapter 077 remains unrelated. |
-| P45 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto orders the academy to preserve all original records and to suspend the affected intake channel pending an independent audit. |
-| P46 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto Shimizu hears students calling Kanda a “secret student” and corrects the rumor: he was not enrolled, and the academy has not identified a second infiltrator. |
-| P47 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen confirms Akira's report is closed as a public-schedule discrepancy. His medical review and restrictions are unaffected. |
-| P48 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Akira asks whether the false student had been watching the tournament. Elowen says there is no verified evidence of that. |
-| P49 | — | No named character reference detected | Not separately stated | A sealed evidence envelope contains the false student card, the contractor credential record, and the token's custody reference—three exhibits with separate labels. |
-| P50 | — | Shunpei Kanda / Itsuki Arai [MENTION — VISIBILITY CHECK] → TEXT-LOCK ONLY — no approved individual sheet; do not substitute another character reference. | Not separately stated | The case summary records: **SHUNPEI KANDA — IDENTITY VERIFIED; INTERMEDIARY AND FINAL RECIPIENT UNKNOWN.** The academy has exposed the false student, but the larger operation remains unresolved. **END CHAPTER 081.** |
+| P01 | — | No character visible | TEXT-LOCK ONLY | The records annex remains closed. A temporary security desk has been set up outside the sealed corridor, with the photographed token and copied-key sleeve logged separately. |
+| P02 | — | Elowen Calder; Yuto Takamine | TEXT-LOCK ONLY | Yuto Takamine convenes a small review with Elowen Calder, the records administrator, and the campus security chief. |
+| P03 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The administrator displays the maintenance credential from Chapter 080 beside the academy's current enrollment list. |
+| P04 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A second document appears: an application for a scholarship-transfer student named Itsuki Arai. |
+| P05 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The application lists a residence assignment, a student number, and a transfer approval stamp. |
+| P06 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The student number belongs to an inactive record created during a previous database migration. It was never assigned to a living student. |
+| P07 | — | No character visible | TEXT-LOCK ONLY | The transfer approval stamp is authentic, but it belongs to a different office and a different date. |
+| P08 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The security chief states that the person using the name Itsuki Arai had no valid student status and no permission to enter the academy. |
+| P09 | — | Elowen Calder | TEXT-LOCK ONLY | Elowen asks whether the false application was created inside the academy. |
+| P10 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The administrator replies that the record was submitted through an external intake channel. The source account is still being traced. |
+| P11 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A corridor camera still shows the same maintenance-coated person from Chapter 080 entering a public student passage after leaving the annex. |
+| P12 | — | No character visible | TEXT-LOCK ONLY | The image is compared with the visitor register. The face is partially obscured, but the height, clothing, and carried case are consistent. |
+| P13 | — | No character visible | TEXT-LOCK ONLY | The security chief identifies the case as a model previously issued to temporary facilities contractors. |
+| P14 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi Moriyama is asked to verify the old equipment-issue record. He checks the inventory number without entering the sealed annex. |
+| P15 | — | No character visible | TEXT-LOCK ONLY | The case was issued years earlier to Shunpei Kanda, a temporary facilities contractor whose campus contract ended and whose access was revoked. |
+| P16 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi confirms that the case number is a match. He does not claim that the person in the image is Kanda solely from the case. |
+| P17 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The administrator finds a second independent match: the old contractor file contains the same service credential suffix as the forged request. |
+| P18 | — | No character visible | TEXT-LOCK ONLY | The security chief orders a controlled check of the public transit gate and contractor exit register. |
+| P19 | — | Akira Kurogane | TEXT-LOCK ONLY | In the public library, Akira is told only that the identity review is underway. He remains in the permitted study area. |
+| P20 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira asks whether his schedule report was useful. The attendant confirms that it helped flag the first credential, but the rest is a security matter. |
+| P21 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira returns to his written framework and marks the distinction between a verified discrepancy and an unverified identity. |
+| P22 | — | Akira Kurogane; Maren Whitlock | TEXT-LOCK ONLY | Maren Whitlock notices the correction. She says that a reliable observation can still lead to an unreliable conclusion if the next step is guessed. |
+| P23 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira agrees and leaves the identity column blank in his own notes. |
+| P24 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | At the public transit gate, security staff ask a departing contractor to present a current visitor pass. |
+| P25 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The person presents a student card under the name Itsuki Arai. |
+| P26 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The card's barcode returns the same inactive student number found in the application file. |
+| P27 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The security chief asks the person to accompany staff to the public verification room. The person refuses and tries to move toward the exit. |
+| P28 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | Two security officers block the gate without striking or chasing the person. The crowd is redirected to another exit. |
+| P29 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The person drops the student card and stops. Security staff maintain distance and repeat the request to verify identity. |
+| P30 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The person finally gives the name Shunpei Kanda. The name matches the former contractor record, but the identity is still subject to formal verification. |
+| P31 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The security chief confirms Kanda's identity through the retained contractor record and a current in-person verification process. |
+| P32 | — | No character visible | TEXT-LOCK ONLY | Kanda is detained for unauthorized entry, credential fraud, and suspected theft of restricted information. No one calls him a Black Seraphim member. |
+| P33 | — | Yuto Takamine | TEXT-LOCK ONLY | Yuto is informed that the academy has exposed the false student identity and detained the person using it. |
+| P34 | — | Elowen Calder | TEXT-LOCK ONLY | Elowen asks whether the photographed index card has been recovered. |
+| P35 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The records administrator says the original card remains in the drawer. Only a photograph was taken; its contents are still being reviewed by authorized archivists. |
+| P36 | — | No character visible | TEXT-LOCK ONLY | During a recorded interview, Kanda admits that an intermediary paid him to obtain one image from the catalog room. |
+| P37 | — | No character visible | TEXT-LOCK ONLY | He says he was given a time window, a route, and a description of the drawer. He was not told what the card meant. |
+| P38 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | Kanda refuses or is unable to identify the final recipient. The payment trail passes through a temporary account that has not yet been attributed to a person. |
+| P39 | — | No character visible | TEXT-LOCK ONLY | The recovered token is shown to him. Kanda says it was included with the instructions and that he was told to leave it near the service gate. |
+| P40 | — | No character visible | TEXT-LOCK ONLY | The security chief records the statement as uncorroborated. It does not establish whether Kanda understood the token's factional meaning. |
+| P41 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A records specialist confirms that the token's design remains consistent with the Black Seraphim marker. The evidence now links the job's instructions to that marker, not to a known command office. |
+| P42 | — | Shirome Akio | TEXT-LOCK ONLY | Shirome Akio reviews the timeline and points out that the forged student record, old contractor credential, and copied key are three distinct access components. |
+| P43 | — | Shirome Akio | TEXT-LOCK ONLY | She warns that one verified identity does not prove who supplied the application or who received the photograph. |
+| P44 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi submits the equipment case number and old issue record as a separate exhibit. The gauntlet storage failure from Chapter 077 remains unrelated. |
+| P45 | — | Yuto Takamine | TEXT-LOCK ONLY | Yuto orders the academy to preserve all original records and to suspend the affected intake channel pending an independent audit. |
+| P46 | — | Haruto Shimizu | TEXT-LOCK ONLY | Haruto Shimizu hears students calling Kanda a “secret student” and corrects the rumor: he was not enrolled, and the academy has not identified a second infiltrator. |
+| P47 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Elowen confirms Akira's report is closed as a public-schedule discrepancy. His medical review and restrictions are unaffected. |
+| P48 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Akira asks whether the false student had been watching the tournament. Elowen says there is no verified evidence of that. |
+| P49 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A sealed evidence envelope contains the false student card, the contractor credential record, and the token's custody reference—three exhibits with separate labels. |
+| P50 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The case summary records: **SHUNPEI KANDA — IDENTITY VERIFIED; INTERMEDIARY AND FINAL RECIPIENT UNKNOWN.** The academy has exposed the false student, but the larger operation remains unresolved. **END CHAPTER 081.** |
 
 ### chapter 082 emergency bell
 
-Source: `09_EPISODES/chapter_082_emergency_bell.md` · Blob SHA: `88e8fb03206663a3399d4ee3b47567fefd0be685` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_082_emergency_bell.md` · Blob SHA: `7fe29d70e8eba87bb198c4826e937251298bebec` · Unique panel IDs: **50**
 
-| Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
+| Panel | Beat label | Character dependency (visible cast only) | Location | Visual cue |
 |---|---|---|---|---|
-| P01 | — | No named character reference detected | Not separately stated | The academy's morning classes resume under visible security restrictions. The records annex remains sealed and the public corridors have temporary staff checkpoints. |
-| P02 | — | No named character reference detected | Not separately stated | At the security office, the access log from Chapter 080 is displayed beside the old key inventory. |
-| P03 | — | No named character reference detected | Not separately stated | A technician confirms that the copied key was used on an internal service door before the annex alarm fully engaged. |
-| P04 | — | No named character reference detected | Not separately stated | The record does not show who used it. The timestamp is reliable, but the door sensor did not capture an identity. |
-| P05 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto orders the east lecture wing's access points checked before classes continue. |
-| P06 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen receives a roster of students and staff assigned to the east wing. She confirms that Akira's name is not on any practical training or demonstration list. |
-| P07 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Akira is in a general theory classroom with Maren and several students. The class is permitted under his provisional access status. |
-| P08 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto notices that students are exchanging conflicting claims about the detained intruder and a supposed second attacker. |
-| P09 | — | No named character reference detected | Not separately stated | He refuses to repeat either claim. “We have one detained suspect and one unresolved access log. That is what we know.” |
-| P10 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome checks the posted emergency guidance and notices that the east wing has two separate assembly routes, depending on which corridor is open. |
-| P11 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi checks the public supply board. The nearest safe hall has water and basic first-aid supplies, but the secondary hall's inventory has not yet been confirmed. |
-| P12 | — | No named character reference detected | Not separately stated | A soft warning tone sounds from the east lecture wing. The classroom instructor pauses the lesson. |
-| P13 | — | No named character reference detected | Not separately stated | The warning tone changes to the academy's full emergency bell. |
-| P14 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto's voice comes through the public announcement system: “This is an active campus security response. Follow staff instructions. Do not enter restricted corridors.” |
-| P15 | — | No named character reference detected | Not separately stated | The instructor directs the class toward the nearest marked safe hall, following the posted route. |
-| P16 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira remains with the group. He does not move ahead or attempt to inspect the alarm. |
-| P17 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren checks the corridor map against the visible route marker and confirms that the class is using the designated north passage. |
-| P18 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi tells the instructor that the safe hall's supply count is adequate for the class, but the secondary inventory is unverified. |
-| P19 | — | No named character reference detected | Not separately stated | The instructor acknowledges the information and keeps the group on the primary route. |
-| P20 | — | No named character reference detected | Not separately stated | At the east wing junction, an access door closes automatically. A staff member confirms that the safe hall remains reachable from the north passage. |
-| P21 | — | No named character reference detected | Not separately stated | Another alarm sounds from the opposite side of the wing. The public announcement repeats the instruction to stay with the assigned group. |
-| P22 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto notices two students trying to leave the line to find friends in another class. |
-| P23 | — | No named character reference detected | Not separately stated | He tells them that splitting up will make the headcount less reliable. He does not claim to know where their friends are. |
-| P24 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira asks the instructor whether he should help count the class. The instructor agrees that he may call names from the roster while remaining seated or in the group. |
-| P25 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira uses the printed roster and the instructor's confirmed attendance list. He does not use a device or handle emergency equipment. |
-| P26 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren checks the names against the people physically present. One student, Nao Fujita, is not in the group. |
-| P27 | — | No named character reference detected | Not separately stated | The instructor checks the attendance record and confirms that Nao was marked present earlier in the morning. |
-| P28 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome compares the time of the last verified attendance with the corridor closure notice. She says the gap is too large to infer Nao's current location. |
-| P29 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi reports that the alternate safe hall's inventory remains unconfirmed. He recommends not redirecting the group unless staff verify the route and supplies. |
-| P30 | — | No named character reference detected | Not separately stated | A campus marshal arrives and confirms that Nao's class was transferred to the east lecture annex before the alarm. |
-| P31 | — | No named character reference detected | Not separately stated | The group is told that the east annex doors have sealed automatically. Staff are checking whether its occupants are inside the designated safe room. |
-| P32 | — | No named character reference detected | Not separately stated | The instructor asks everyone to remain together while the marshal verifies the annex roster. |
-| P33 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira records the names already confirmed present and leaves Nao's location marked UNKNOWN rather than assuming she is trapped. |
-| P34 | — | Maren Whitlock [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png` | Not separately stated | Maren says the map shows two internal corridors to the annex, but both are now marked restricted. |
-| P35 | — | No named character reference detected | Not separately stated | The instructor refuses to send students toward either corridor. The security team must verify the access conditions first. |
-| P36 | — | Yuto Takamine [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png` | Not separately stated | Yuto's announcement states that the academy is moving from a local response to a full staged lockdown. No cause is confirmed. |
-| P37 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen reaches the safe hall and confirms that the group followed the correct route. She checks Akira's location and tells him to remain with the class. |
-| P38 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md`<br>Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Akira asks whether the missing student has been found. Elowen says the roster check is still in progress. |
-| P39 | — | No named character reference detected | Not separately stated | A heavy mechanical sound travels through the corridor as the east lecture wing's secondary doors seal. |
-| P40 | — | No named character reference detected | Not separately stated | The marshal reports that one group has been accounted for inside the annex, but the count is short by one. |
-| P41 | — | No named character reference detected | Not separately stated | The announcement system repeats: “Do not attempt to open sealed doors. Wait for the safety team.” |
-| P42 | — | Haruto Shimizu [VISUAL] → `New character/Haruto Shimizu .png` | Not separately stated | Haruto helps stop the rumor that the missing student has been taken by the intruder. No one has verified that claim. |
-| P43 | — | Shirome Akio [VISUAL] → `New character/Shirome akio.png` | Not separately stated | Shirome notes that the emergency response has three separate unknowns: the access fault's source, the missing student's location, and the reason the door sealed early. |
-| P44 | — | Daichi Moriyama [VISUAL] → `New character/Daichi Moriyama.png` | Not separately stated | Daichi asks the marshal to confirm the safe hall's water and first-aid stock before the class settles in for a longer wait. |
-| P45 | — | No named character reference detected | Not separately stated | The marshal confirms the primary hall inventory and assigns a staff member to check the secondary hall from the secure side. |
-| P46 | — | Akira Kurogane [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png` + outfit authority `04_CHARACTERS/akira_daily_outfit.md` | Not separately stated | Akira looks at the names on his roster. Nao Fujita remains the only unconfirmed person in their linked class group. |
-| P47 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen receives a short message from the security chief: the east annex is sealed, and a second access event has been logged beyond the first known fault. |
-| P48 | — | Elowen Calder [VISUAL] → `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png` | Not separately stated | Elowen does not share the restricted details. She tells the instructor to keep the class together and await the next official instruction. |
-| P49 | — | No named character reference detected | Not separately stated | Inside the east lecture annex, a student group stands behind the sealed internal doors. One empty place remains beside the wall roster. |
-| P50 | — | No named character reference detected | Not separately stated | The emergency bell continues over the academy. The public board changes to **STAGED LOCKDOWN — EAST WING UNACCOUNTED PERSON: 1.** **END CHAPTER 082.** |
+| P01 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The academy's morning classes resume under visible security restrictions. The records annex remains sealed and the public corridors have temporary staff checkpoints. |
+| P02 | — | No character visible | TEXT-LOCK ONLY | At the security office, the access log from Chapter 080 is displayed beside the old key inventory. |
+| P03 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A technician confirms that the copied key was used on an internal service door before the annex alarm fully engaged. |
+| P04 | — | No character visible | TEXT-LOCK ONLY | The record does not show who used it. The timestamp is reliable, but the door sensor did not capture an identity. |
+| P05 | — | Yuto Takamine | TEXT-LOCK ONLY | Yuto orders the east lecture wing's access points checked before classes continue. |
+| P06 | — | Elowen Calder | TEXT-LOCK ONLY | Elowen receives a roster of students and staff assigned to the east wing. She confirms that Akira's name is not on any practical training or demonstration list. |
+| P07 | — | Akira Kurogane; Maren Whitlock | TEXT-LOCK ONLY | Akira is in a general theory classroom with Maren and several students. The class is permitted under his provisional access status. |
+| P08 | — | Haruto Shimizu | TEXT-LOCK ONLY | Haruto notices that students are exchanging conflicting claims about the detained intruder and a supposed second attacker. |
+| P09 | — | Haruto Shimizu | TEXT-LOCK ONLY | He refuses to repeat either claim. “We have one detained suspect and one unresolved access log. That is what we know.” |
+| P10 | — | Shirome Akio | TEXT-LOCK ONLY | Shirome checks the posted emergency guidance and notices that the east wing has two separate assembly routes, depending on which corridor is open. |
+| P11 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi checks the public supply board. The nearest safe hall has water and basic first-aid supplies, but the secondary hall's inventory has not yet been confirmed. |
+| P12 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A soft warning tone sounds from the east lecture wing. The classroom instructor pauses the lesson. |
+| P13 | — | No character visible | TEXT-LOCK ONLY | The warning tone changes to the academy's full emergency bell. |
+| P14 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | Yuto's voice comes through the public announcement system: “This is an active campus security response. Follow staff instructions. Do not enter restricted corridors.” |
+| P15 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The instructor directs the class toward the nearest marked safe hall, following the posted route. |
+| P16 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira remains with the group. He does not move ahead or attempt to inspect the alarm. |
+| P17 | — | Maren Whitlock | TEXT-LOCK ONLY | Maren checks the corridor map against the visible route marker and confirms that the class is using the designated north passage. |
+| P18 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi tells the instructor that the safe hall's supply count is adequate for the class, but the secondary inventory is unverified. |
+| P19 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The instructor acknowledges the information and keeps the group on the primary route. |
+| P20 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | At the east wing junction, an access door closes automatically. A staff member confirms that the safe hall remains reachable from the north passage. |
+| P21 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | Another alarm sounds from the opposite side of the wing. The public announcement repeats the instruction to stay with the assigned group. |
+| P22 | — | Haruto Shimizu | TEXT-LOCK ONLY | Haruto notices two students trying to leave the line to find friends in another class. |
+| P23 | — | Haruto Shimizu | TEXT-LOCK ONLY | He tells them that splitting up will make the headcount less reliable. He does not claim to know where their friends are. |
+| P24 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira asks the instructor whether he should help count the class. The instructor agrees that he may call names from the roster while remaining seated or in the group. |
+| P25 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira uses the printed roster and the instructor's confirmed attendance list. He does not use a device or handle emergency equipment. |
+| P26 | — | Maren Whitlock | TEXT-LOCK ONLY | Maren checks the names against the people physically present. One student, Nao Fujita, is not in the group. |
+| P27 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The instructor checks the attendance record and confirms that Nao was marked present earlier in the morning. |
+| P28 | — | Shirome Akio | TEXT-LOCK ONLY | Shirome compares the time of the last verified attendance with the corridor closure notice. She says the gap is too large to infer Nao's current location. |
+| P29 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi reports that the alternate safe hall's inventory remains unconfirmed. He recommends not redirecting the group unless staff verify the route and supplies. |
+| P30 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | A campus marshal arrives and confirms that Nao's class was transferred to the east lecture annex before the alarm. |
+| P31 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The group is told that the east annex doors have sealed automatically. Staff are checking whether its occupants are inside the designated safe room. |
+| P32 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The instructor asks everyone to remain together while the marshal verifies the annex roster. |
+| P33 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira records the names already confirmed present and leaves Nao's location marked UNKNOWN rather than assuming she is trapped. |
+| P34 | — | Maren Whitlock | TEXT-LOCK ONLY | Maren says the map shows two internal corridors to the annex, but both are now marked restricted. |
+| P35 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The instructor refuses to send students toward either corridor. The security team must verify the access conditions first. |
+| P36 | — | No character visible | TEXT-LOCK ONLY | Yuto's announcement states that the academy is moving from a local response to a full staged lockdown. No cause is confirmed. |
+| P37 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Elowen reaches the safe hall and confirms that the group followed the correct route. She checks Akira's location and tells him to remain with the class. |
+| P38 | — | Akira Kurogane; Elowen Calder | TEXT-LOCK ONLY | Akira asks whether the missing student has been found. Elowen says the roster check is still in progress. |
+| P39 | — | No character visible | TEXT-LOCK ONLY | A heavy mechanical sound travels through the corridor as the east lecture wing's secondary doors seal. |
+| P40 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The marshal reports that one group has been accounted for inside the annex, but the count is short by one. |
+| P41 | — | No character visible | TEXT-LOCK ONLY | The announcement system repeats: “Do not attempt to open sealed doors. Wait for the safety team.” |
+| P42 | — | Haruto Shimizu | TEXT-LOCK ONLY | Haruto helps stop the rumor that the missing student has been taken by the intruder. No one has verified that claim. |
+| P43 | — | Shirome Akio | TEXT-LOCK ONLY | Shirome looks from the access log to the sealed corridor. “The log still doesn't explain the door. And Nao's not accounted for.” |
+| P44 | — | Daichi Moriyama | TEXT-LOCK ONLY | Daichi asks the marshal to confirm the safe hall's water and first-aid stock before the class settles in for a longer wait. |
+| P45 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The marshal confirms the primary hall inventory and assigns a staff member to check the secondary hall from the secure side. |
+| P46 | — | Akira Kurogane | TEXT-LOCK ONLY | Akira looks at the names on his roster. Nao Fujita remains the only unconfirmed person in their linked class group. |
+| P47 | — | Elowen Calder | TEXT-LOCK ONLY | Elowen receives a short message from the security chief: the east annex is sealed, and a second access event has been logged beyond the first known fault. |
+| P48 | — | Elowen Calder | TEXT-LOCK ONLY | Elowen does not share the restricted details. She tells the instructor to keep the class together and await the next official instruction. |
+| P49 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | Inside the east lecture annex, a student group stands behind the sealed internal doors. One empty place remains beside the wall roster. |
+| P50 | — | Unnamed role / generic insert | TEXT-LOCK ONLY | The emergency bell continues over the academy. The public board changes to **STAGED LOCKDOWN — EAST WING UNACCOUNTED PERSON: 1.** **END CHAPTER 082.** |
 
 ### chapter 083 the sealed hall
 
