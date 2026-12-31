@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panels:** 52 (Panels 01–52, sequential)  
 **Primary location:** Eclipse Order candidate training hall, Arcana demonstration floor and observation gallery  
 **POV:** Akira Kurogane, with limited Lucien Valcrest reaction beats
@@ -30,7 +30,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 
 ## Visual execution contract
 
-- Finished panels use premium Korean manhwa rendering with Japanese anime character identity, cinematic depth, strong clean lineart and painterly full color.
+- Finished panels use Japanese manga visual language rendering with Japanese anime character identity, cinematic depth, strong clean lineart and painterly full color.
 - Keep floor geography stable: active demonstration zone, marked safety boundary, fixed gallery station and Soren's escort position.
 - Arcana effects are geometrically legible, bounded and causally connected to rune/control actions; no generic aura spectacle.
 - Reserve negative space for English lettering; do not bake dialogue, captions, logos or watermarks into artwork.
@@ -216,7 +216,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 ### Panel 26
 **Camera:** Close-up Lucien  
 **Visual:** He answers quickly and precisely.  
-**Dialogue:** Lucien: “Similar geometry is not identical function. One anchors; one stabilizes output.”  
+**Dialogue:** Lucien: “They look alike on the slate. One anchors the focus; the other steadies the construct.”  
 **SFX:** —  
 **Image prompt:** Lucien precise diction, defensive edge.
 
@@ -244,7 +244,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 ### Panel 30
 **Camera:** Wide environment  
 **Visual:** Vents are still, floor level, indicators stable; demonstration conditions are unusually controlled.  
-**Dialogue:** Akira: “You proved it works here. Not when the reference shifts.”  
+**Dialogue:** Akira: “It works in this room. What happens when the reference shifts?”  
 **SFX:** —  
 **Image prompt:** Training hall environmental details, stable vents and floor.
 
@@ -258,7 +258,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 ### Panel 32
 **Camera:** Two-shot Akira/Soren  
 **Visual:** Akira remains still; Soren keeps the boundary clear.  
-**Dialogue:** Akira: “I'm questioning the conditions, not claiming I can cast it.”  
+**Dialogue:** Akira: “I'm asking about the conditions. I can't cast it.”  
 **SFX:** —  
 **Image prompt:** Akira and Soren at gallery station.
 
@@ -293,7 +293,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 ### Panel 37
 **Camera:** Close-up Akira  
 **Visual:** Akira accepts the limitation without abandoning the question.  
-**Dialogue:** Akira: “Every analysis does. That's why conditions matter.”  
+**Dialogue:** Akira: “I can only judge what we've tested.”  
 **SFX:** —  
 **Image prompt:** Akira composed close-up.
 
