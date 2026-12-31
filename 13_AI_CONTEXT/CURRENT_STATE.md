@@ -2151,3 +2151,13 @@ Last updated: 2026-12-30
 - P26 has only one installed brace; P39's drawer is already slightly ajar during Amaya's tidying; P43 places the schedule on the table before Akira sits; P46 isolates the cloth corner; P47 uses a reaction/dialogue two-shot and no drawer image.
 - The unnamed school-role visuals remain non-recurring. The anonymous observer remains faceless; no watcher sheet is attached.
 - Chapter 3 is the next sequential production update. Artwork, lettering, final rendered-panel QC, asset archival, chapter completion and publication/release approval remain separate gates.
+
+## 2027-01-01 — Character-sheet visibility audit, Chapters 002–010
+- Re-audited every panel in Chapters 002–010 for visible character identity, crop-specific appearance and exact character-sheet usage.
+- Corrected Chapter 004's visitor to use Alaric Voss's approved sheet internally while preserving the reader-facing anonymity of the visitor.
+- Added Eryndor Kest's approved visual sheet to the Red-Eyed Stranger's visible crops in Chapter 008 P50, Chapter 009 and Chapter 010. The internal identity is not exposed in dialogue, narration or lettering.
+- Added exact Akira and Amaya sheet references to Field 6 and matching Field 13 prompts wherever they are visible, including partial hand/face/footwear crops.
+- Rewrote Chapter 007 Field 6 and panel-specific image prompt locks so each panel lists only its actual visible cast; environment/prop inserts and anonymous pedestrians are explicitly distinguished.
+- Preserved anonymous observer/silhouette restrictions in Chapters 002–003 and 006–008. No Mirelle or Veil sheet is assigned to an unconfirmed silhouette.
+- Chapter 002 P01–P02 remain untouched. No narrative dialogue, plot beat or canon state was changed.
+- Verified 457/457 panels, 16 fields per panel (7,312 fields), sequential IDs and matching Field 6/Field 13 sheet paths for all named visible characters.
