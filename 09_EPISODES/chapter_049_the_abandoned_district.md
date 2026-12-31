@@ -1,7 +1,7 @@
 # CHAPTER 049 — THE ABANDONED DISTRICT
 
 **Series:** SEVEN SAGA  
-**Saga:** I — The Hidden World  
+**Saga:** I — The Broken Moon  
 **Production language:** English master  
 **Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panels:** 54 (Panels 01–54, sequential)  
