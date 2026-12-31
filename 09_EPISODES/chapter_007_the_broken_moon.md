@@ -481,7 +481,7 @@ Akira briefly sees pale symbols suspended in the sky, but cannot retain their ex
 - [ ] Pendant remains physically static and unlit; no projection, speech, or independent activation.
 - [ ] Amaya's whispered name is indistinct and not lettered.
 - [ ] Observer remains unidentified and visually distant.
-- [ ] “The lunar seal has reacted” is the only explicit observer report; do not add lore exposition.
+- [ ] The rooftop observer remains silent and motionless; no report, recipient, communication method, or named lunar mechanism is established.
 - [ ] Final sky pattern resembles the pendant engraving only briefly and incompletely.
 - [ ] Hands, pendant, phone, reflections, and perspective pass visual QC.
 - [ ] No dialogue, captions, logos, or watermark baked into artwork.
