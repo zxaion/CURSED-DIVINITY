@@ -1,7 +1,7 @@
 # CHAPTER 052 — BROKEN FORMATION — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under the creator's delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_052_broken_formation.md` — SHA `23f9892686d0db455cbc569501fced3ad6fb0e48`
+**Source master:** `09_EPISODES/chapter_052_broken_formation.md` — SHA `2443af19966ce666fa2d221c575db3b77adf79af`
 **Coverage:** 54 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting and variable-weight ink lines; full-color manga illustration with polished painterly anime-film backgrounds. Webtoon controls scroll rhythm only.
 **Primary location(s):** See the chapter's exact panel location.
