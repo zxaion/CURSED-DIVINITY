@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 008  
-**Script status:** CANON — creator-approved audit status for Chapters 001–009 (2026-12-29); this status supersedes any prior DRAFT label for written story canon/script scope only. Artwork, lettering, visual QC, archival and publication release remain separate gates.
+**Script status:** CANON — assistant-authored revision under the owner's direct 2026-12-31 direction and delegated creative authority; this revision supersedes the previous narrative/dialogue snapshot. Artwork, lettering, visual QC, and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Kurogane apartment / school route / city shopping street / narrow dead-end alley  
@@ -403,14 +403,14 @@ At home, Akira confronts Amaya. She tells him to stop following strangers, empha
 - **Camera:** Medium two-shot.
 - **Visual:** Akira looks at her, frustrated by the lack of explanation.
 - **Dialogue:** Akira: “You keep telling me to stop. You never tell me why.”
-  Amaya: “Because I can't make you understand by putting you in more danger.”
+  Amaya: “Would you have stopped if I told you?”
 - **SFX:** Quiet room tone.
 - **Image prompt:** Medium two-shot of Akira and Amaya in a tense but caring conversation, no shouting, no text.
 
 ### PANEL 48
 - **Camera:** Close-up on Akira.
-- **Visual:** He looks away, realizing she is not simply trying to control him.
-- **Dialogue:** Akira (thought): “She's scared.”
+- **Visual:** Akira's mouth opens, then shuts. He looks away and lets the question drop.
+- **Dialogue:** NONE
 - **SFX:** Clock tick.
 - **Image prompt:** Close-up of Akira recognizing the fear behind Amaya's warning, thoughtful expression, no text.
 
@@ -1968,7 +1968,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 10. **Lighting and palette:** Consistent warm evening interior lighting; no dramatic palette shift.
 11. **Motion and effects:** Natural speaking gestures only, no physical confrontation or reconciliation touch.
-12. **Dialogue / narration / SFX:** Akira: “You keep telling me to stop. You never tell me why.” Amaya: “Because I can't make you understand by putting you in more danger.” | SFX: Quiet room tone. Lettering remains post-production; do not render text inside the artwork.
+12. **Dialogue / narration / SFX:** Akira: “You keep telling me to stop. You never tell me why.” Amaya: “Would you have stopped if I told you?” | SFX: Quiet room tone. Lettering remains post-production; do not render text inside the artwork.
 13. **Image-generation prompt:** Full-color Japanese manga medium two-shot of Akira and Amaya in a tense but caring sibling conversation at home. Keep Akira restrained and frustrated, Amaya protective and urgent rather than angry, approved appearances and canonical outfits, bag on floor beside Akira, same room axis, warm evening light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-2; Render a simplified setting using only the continuity anchors named in Field 9; omit decorative clutter. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
 14. **Negative prompt / prohibitions:** No shouting, physical confrontation, grabbing, pointing, embrace, reconciliation gesture, tears, lore flashback, pendant, extra character or text. No logos, watermarks, speech balloons, captions or generated text.
@@ -1991,7 +1991,7 @@ This is a production-clarity layer. Preserve the original panel order, dialogue,
 
 10. **Lighting and palette:** Same warm evening key light and natural catchlights.
 11. **Motion and effects:** Small eye/head turn only; no montage or sudden emotional closure.
-12. **Dialogue / narration / SFX:** Akira (thought): “She's scared.” | SFX: Clock tick. Lettering remains post-production; do not render text inside the artwork.
+12. **Dialogue / narration / SFX:** NONE | SFX: Clock tick. Lettering remains post-production; do not render text inside the artwork.
 13. **Image-generation prompt:** Japanese manga close-up of Akira looking away during a serious conversation, recognizing the fear behind Amaya's warning; thoughtful softened expression without a smile, approved face and canonical outfit, warm evening apartment light, no text. Premium full-color Japanese manga illustration with scene-appropriate expressive acting, confident variable-weight linework and background rendering strictly limited to the assigned BG level; Webtoon applies only to vertical scroll paneling. No text or lettering. Background enforcement: BG-1; Use only the named location cue, surface or prop context; leave the wider setting unrendered or softly abstracted. Japanese manga character drawing and visual storytelling remain dominant; vertical Webtoon scroll paneling only. Do not add unlisted environment details.
 
 14. **Negative prompt / prohibitions:** No smile, tears, full reconciliation, Amaya visibly in frame, pendant, notebook, memory flashback, supernatural effect or lettering. No logos, watermarks, speech balloons, captions or generated text.
