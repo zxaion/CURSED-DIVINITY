@@ -2,7 +2,7 @@
 
 **Project:** SEVEN SAGA  
 **Saga:** I — The Broken Moon  
-**Status:** DRAFT — English master, newly authored from the approved Chapter 026 outline  
+**Status:** CANON — assistant-authored revision under the creator's direct delegated 2026-12-31 story-development authority; artwork and publication remain separate gates
 **Target:** 55 vertical WEBTOON panels  
 **Chronology:** Immediate continuation of Chapter 025's secure assessment; no calendar date or elapsed interval is assigned.  
 **Primary locations:** Eclipse Order secure assessment suite; adjacent interview room; restricted administrative observation area  
