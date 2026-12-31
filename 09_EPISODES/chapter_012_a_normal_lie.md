@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 012  
-**Script status:** DRAFT — pending publisher review  
+**Script status:** CANON — assistant-authored revision under the creator's direct 2026-12-31 delegated story-development authority; artwork and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary location:** Kurogane apartment and immediate building surroundings  
@@ -489,7 +489,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 ### PANEL 19
 - **Camera:** Two-shot.
 - **Visual:** Akira draws his evidence together into a single line across the table.
-- **Dialogue:** Akira: “A watcher. A stranger who knew about you. Something in your hand. A mark. A pendant. And now this.”
+- **Dialogue:** Akira: “You recognized him. Then that mark reacted to my blood. And you still won't tell me what the pendant has to do with any of it.”
 - **SFX:** Paper slide
 - **Image prompt:** Overhead-leaning two-shot of evidence spread across table, siblings facing each other, no readable notes.
 
@@ -505,7 +505,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 9. **Environment and props:** Akira draws his evidence together into a single line across the table. Retain only objects explicitly established in the panel and chapter continuity. Preserve the apartment's fixed layout and prop custody; do not invent notes, labels, messages, symbols or additional objects. Moonveil Pendant is not shown, touched, activated or moved in this chapter.
 10. **Lighting and palette:** Late-afternoon window key from the established window side, soft warm-neutral fill, gentle contrast; maintain the same direction across table reverse shots. Keep palette restrained and consistent with the apartment's established materials.
 11. **Motion and effects:** Natural motion only as stated in the source. No aura, decorative particles, camera shake or supernatural distortion unless the source explicitly depicts it. SFX ambience is handled in lettering/audio, not embedded in the artwork.
-12. **Dialogue / narration / SFX:** Exact dialogue/narration: Akira: “A watcher. A stranger who knew about you. Something in your hand. A mark. A pendant. And now this.”. Exact SFX/ambience: Paper slide. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: Akira: “You recognized him. Then that mark reacted to my blood. And you still won't tell me what the pendant has to do with any of it.”. Exact SFX/ambience: Paper slide. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
 13. **Self-contained image-generation prompt:** Overhead-leaning two-shot of evidence spread across table, siblings facing each other, no readable notes. Japanese manga visual language: expressive Japanese manga character acting, confident variable-weight ink linework, designed facial planes and eyes, intentional graphic emphasis, painterly full-color anime environments. Vertical Webtoon scroll paneling only; use mobile-first composition and variable panel heights.  Restate the exact source camera, characters/outfits, pose, environment, prop custody and lighting. Generate one standalone still panel only. No lettering, captions, speech balloons, SFX glyphs, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. No graphic wound, no supernatural healing, no second silver pulse, no active pendant, no confirmed identity/faction for watchers, no explanation of parents' deaths, no invented extraction sender/target/organization. Additional: no photorealism, CGI/3D, generic manhwa shorthand, flat/repeated expressions, altered costume, incorrect pendant custody/state, extra fingers/limbs, unreadable random text, logos or watermark.
 15. **Continuity handoff:** Match Panel 18 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states. Carry forward the previous panel's screen direction, geography, time/light, outfit and prop state. Only change the position/state explicitly changed by the current action.
@@ -609,7 +609,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 ### PANEL 24
 - **Camera:** Two-shot.
 - **Visual:** Amaya nods once.
-- **Dialogue:** Amaya: “I noticed signs when we were younger. I thought they had stopped.”
+- **Dialogue:** Amaya: “I saw things when we were younger. I thought they'd stopped.”
 - **SFX:** —
 - **Image prompt:** Two-shot at apartment table, Amaya explaining while Akira listens, quiet tension.
 
@@ -625,7 +625,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 9. **Environment and props:** Amaya nods once. Retain only objects explicitly established in the panel and chapter continuity. Preserve the apartment's fixed layout and prop custody; do not invent notes, labels, messages, symbols or additional objects. Moonveil Pendant is not shown, touched, activated or moved in this chapter.
 10. **Lighting and palette:** Late-afternoon window key from the established window side, soft warm-neutral fill, gentle contrast; maintain the same direction across table reverse shots. Keep palette restrained and consistent with the apartment's established materials.
 11. **Motion and effects:** Natural motion only as stated in the source. No aura, decorative particles, camera shake or supernatural distortion unless the source explicitly depicts it. SFX ambience is handled in lettering/audio, not embedded in the artwork.
-12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “I noticed signs when we were younger. I thought they had stopped.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “I saw things when we were younger. I thought they'd stopped.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
 13. **Self-contained image-generation prompt:** Two-shot at apartment table, Amaya explaining while Akira listens, quiet tension. Japanese manga visual language: expressive Japanese manga character acting, confident variable-weight ink linework, designed facial planes and eyes, intentional graphic emphasis, painterly full-color anime environments. Vertical Webtoon scroll paneling only; use mobile-first composition and variable panel heights.  Restate the exact source camera, characters/outfits, pose, environment, prop custody and lighting. Generate one standalone still panel only. No lettering, captions, speech balloons, SFX glyphs, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. No graphic wound, no supernatural healing, no second silver pulse, no active pendant, no confirmed identity/faction for watchers, no explanation of parents' deaths, no invented extraction sender/target/organization. Additional: no photorealism, CGI/3D, generic manhwa shorthand, flat/repeated expressions, altered costume, incorrect pendant custody/state, extra fingers/limbs, unreadable random text, logos or watermark.
 15. **Continuity handoff:** Match Panel 23 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states. Carry forward the previous panel's screen direction, geography, time/light, outfit and prop state. Only change the position/state explicitly changed by the current action.
@@ -705,7 +705,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 ### PANEL 28
 - **Camera:** Close-up Akira.
 - **Visual:** He looks up, voice quieter.
-- **Dialogue:** Akira: “Did they die because of those people?”
+- **Dialogue:** Akira: “Were they involved in that too?”
 - **SFX:** —
 - **Image prompt:** Akira asking about his parents, vulnerable but controlled expression, close-up.
 
@@ -721,7 +721,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 9. **Environment and props:** He looks up, voice quieter. Retain only objects explicitly established in the panel and chapter continuity. Preserve the apartment's fixed layout and prop custody; do not invent notes, labels, messages, symbols or additional objects. Moonveil Pendant is not shown, touched, activated or moved in this chapter.
 10. **Lighting and palette:** Late-afternoon window key from the established window side, soft warm-neutral fill, gentle contrast; maintain the same direction across table reverse shots. Keep palette restrained and consistent with the apartment's established materials.
 11. **Motion and effects:** Natural motion only as stated in the source. No aura, decorative particles, camera shake or supernatural distortion unless the source explicitly depicts it. SFX ambience is handled in lettering/audio, not embedded in the artwork.
-12. **Dialogue / narration / SFX:** Exact dialogue/narration: Akira: “Did they die because of those people?”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: Akira: “Were they involved in that too?”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
 13. **Self-contained image-generation prompt:** Akira asking about his parents, vulnerable but controlled expression, close-up. Japanese manga visual language: expressive Japanese manga character acting, confident variable-weight ink linework, designed facial planes and eyes, intentional graphic emphasis, painterly full-color anime environments. Vertical Webtoon scroll paneling only; use mobile-first composition and variable panel heights.  Restate the exact source camera, characters/outfits, pose, environment, prop custody and lighting. Generate one standalone still panel only. No lettering, captions, speech balloons, SFX glyphs, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. No graphic wound, no supernatural healing, no second silver pulse, no active pendant, no confirmed identity/faction for watchers, no explanation of parents' deaths, no invented extraction sender/target/organization. Additional: no photorealism, CGI/3D, generic manhwa shorthand, flat/repeated expressions, altered costume, incorrect pendant custody/state, extra fingers/limbs, unreadable random text, logos or watermark.
 15. **Continuity handoff:** Match Panel 27 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states. Carry forward the previous panel's screen direction, geography, time/light, outfit and prop state. Only change the position/state explicitly changed by the current action.
@@ -801,7 +801,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 ### PANEL 32
 - **Camera:** Medium.
 - **Visual:** Amaya turns back toward him.
-- **Dialogue:** Amaya: “I'm trying to protect you.”
+- **Dialogue:** Amaya: “I'm trying to keep you out of it.”
 - **SFX:** —
 - **Image prompt:** Amaya facing Akira, strained protective expression, natural posture.
 
@@ -817,7 +817,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 9. **Environment and props:** Amaya turns back toward him. Retain only objects explicitly established in the panel and chapter continuity. Preserve the apartment's fixed layout and prop custody; do not invent notes, labels, messages, symbols or additional objects. Moonveil Pendant is not shown, touched, activated or moved in this chapter.
 10. **Lighting and palette:** Late-afternoon window key from the established window side, soft warm-neutral fill, gentle contrast; maintain the same direction across table reverse shots. Keep palette restrained and consistent with the apartment's established materials.
 11. **Motion and effects:** Natural motion only as stated in the source. No aura, decorative particles, camera shake or supernatural distortion unless the source explicitly depicts it. SFX ambience is handled in lettering/audio, not embedded in the artwork.
-12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “I'm trying to protect you.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “I'm trying to keep you out of it.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
 13. **Self-contained image-generation prompt:** Amaya facing Akira, strained protective expression, natural posture. Japanese manga visual language: expressive Japanese manga character acting, confident variable-weight ink linework, designed facial planes and eyes, intentional graphic emphasis, painterly full-color anime environments. Vertical Webtoon scroll paneling only; use mobile-first composition and variable panel heights.  Restate the exact source camera, characters/outfits, pose, environment, prop custody and lighting. Generate one standalone still panel only. No lettering, captions, speech balloons, SFX glyphs, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. No graphic wound, no supernatural healing, no second silver pulse, no active pendant, no confirmed identity/faction for watchers, no explanation of parents' deaths, no invented extraction sender/target/organization. Additional: no photorealism, CGI/3D, generic manhwa shorthand, flat/repeated expressions, altered costume, incorrect pendant custody/state, extra fingers/limbs, unreadable random text, logos or watermark.
 15. **Continuity handoff:** Match Panel 31 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states. Carry forward the previous panel's screen direction, geography, time/light, outfit and prop state. Only change the position/state explicitly changed by the current action.
@@ -849,7 +849,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 ### PANEL 34
 - **Camera:** Close-up Amaya.
 - **Visual:** Amaya's voice sharpens for the first time.
-- **Dialogue:** Amaya: “By keeping you alive.”
+- **Dialogue:** Amaya: “By making sure you're still here tomorrow.”
 - **SFX:** —
 - **Image prompt:** Amaya's face tense with fear beneath anger, close-up Japanese manga illustration.
 
@@ -865,7 +865,7 @@ After Akira withdraws, Amaya quietly checks the apartment locks and prepares an 
 9. **Environment and props:** Amaya's voice sharpens for the first time. Retain only objects explicitly established in the panel and chapter continuity. Preserve the apartment's fixed layout and prop custody; do not invent notes, labels, messages, symbols or additional objects. Moonveil Pendant is not shown, touched, activated or moved in this chapter.
 10. **Lighting and palette:** Late-afternoon window key from the established window side, soft warm-neutral fill, gentle contrast; maintain the same direction across table reverse shots. Keep palette restrained and consistent with the apartment's established materials.
 11. **Motion and effects:** Natural motion only as stated in the source. No aura, decorative particles, camera shake or supernatural distortion unless the source explicitly depicts it. SFX ambience is handled in lettering/audio, not embedded in the artwork.
-12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “By keeping you alive.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
+12. **Dialogue / narration / SFX:** Exact dialogue/narration: Amaya: “By making sure you're still here tomorrow.”. Exact SFX/ambience: —. Preserve punctuation, speaker and order exactly. Apply lettering separately; do not render text, balloons or SFX glyphs in art.
 13. **Self-contained image-generation prompt:** Amaya's face tense with fear beneath anger, close-up Japanese manga illustration. Japanese manga visual language: expressive Japanese manga character acting, confident variable-weight ink linework, designed facial planes and eyes, intentional graphic emphasis, painterly full-color anime environments. Vertical Webtoon scroll paneling only; use mobile-first composition and variable panel heights.  Restate the exact source camera, characters/outfits, pose, environment, prop custody and lighting. Generate one standalone still panel only. No lettering, captions, speech balloons, SFX glyphs, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit drift, extra/missing fingers, malformed hands, extra limbs, duplicated props, random writing, legible background signage, logos, watermarks, speech balloons, gore, unapproved symbols, new characters or supernatural effects. No graphic wound, no supernatural healing, no second silver pulse, no active pendant, no confirmed identity/faction for watchers, no explanation of parents' deaths, no invented extraction sender/target/organization. Additional: no photorealism, CGI/3D, generic manhwa shorthand, flat/repeated expressions, altered costume, incorrect pendant custody/state, extra fingers/limbs, unreadable random text, logos or watermark.
 15. **Continuity handoff:** Match Panel 33 for geography, lighting, costume, injury and screen direction. After this instant, change only the object/pose explicitly described in this panel; preserve all other prop positions and knowledge states. Carry forward the previous panel's screen direction, geography, time/light, outfit and prop state. Only change the position/state explicitly changed by the current action.
