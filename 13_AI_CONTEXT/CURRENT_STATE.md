@@ -2080,3 +2080,18 @@ Last updated: 2026-12-30
 - [x] Sequential panel numbering and 16-field lock coverage verified: 454 panels/locks across Chapters 011–019 (54 in Ch011; 50 each in Ch012–019); all checked fields 1–16 are present and ordered.
 - [x] Character State Ledger and Production Approvals updated. Akira remains unawakened; Amaya's seal remains unstable; the pendant passes to Akira on-page after the threshold closes.
 - **Production boundary:** Script and written visual specifications only; no artwork, lettering, visual QC, archival or publication release is implied.
+
+## 2026-12-31 — direct story audit and revision: Chapters 020–028
+
+- [x] Audited and revised Chapters 020–028 directly in the repository under the creator's delegated story-development authority; Chapter 001 remains untouched.
+- [x] Chapter 020 aftermath remains quiet and grounded; officer dialogue is less bureaucratic. The threat message and sender anonymity are preserved.
+- [x] Chapter 021 preserves Akira's self-directed search, witness memory gap, apology after the mistaken confrontation and incomplete-mark comparison; the pendant aside is shorter and remains clearly self-directed.
+- [x] Chapter 022 and Chapter 023 narrative beats retained: the partial insignia remains unverified, the hostile creature/figures stay unidentified until their assigned reveal, and Soren's test does not grant Akira a power.
+- [x] Chapter 024 removes the direct “I was useless” label and the explanatory courage lesson; Akira's rescue of the civilian and failure to stop the entity both remain clear.
+- [x] Chapter 025 assessment dialogue is tighter; instrument readings remain contradictory and no diagnosis or new ability is established.
+- [x] Chapter 026 negotiation remains provisional; Amaya's independent record refusal and the unnamed official's Divine Watchers instruction are preserved without revealing location or identity.
+- [x] Chapter 027 route explanation is shortened without revealing its mechanism.
+- [x] Chapter 028 clinic/search dialogue is less administrative; the Amaya search remains pending, without result or guarantee.
+- [x] Verified 455 narrative panels and 455 matching 16-field visual locks across the batch: 50 panels each in Chapters 020–025, 55 in Chapter 026, and 50 each in Chapters 027–028; 7,280 lock fields total. Edited dialogue references were synchronized in corresponding visual locks.
+- [x] Canon safeguards preserved: Akira remains Stage 0 and injured; pendant remains passive/in Akira's custody; Amaya remains missing and off-page except for the non-identifying Chapter 026 scene; no Veil clue/identity, statue activation, special-character identity or early NULL GENESIS event was added.
+- **Production boundary:** Written scripts and visual specifications only. No artwork, lettering, visual QC, archival or publication release is implied.
