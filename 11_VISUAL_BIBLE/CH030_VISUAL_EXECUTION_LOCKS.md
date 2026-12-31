@@ -1,7 +1,7 @@
 # CHAPTER 030 — THE FIRST STEP: PANEL VISUAL EXECUTION LOCKS
 
 **Status:** Corrected panel-level execution locks, rebuilt from the active English master on 2026-12-29. Artwork not generated or approved by this document.
-**Source:** `09_EPISODES/chapter_030_the_first_step.md` — SHA `a842bf7b02a76d4a4dc1ec49c1166e0ea6379022`.
+**Source:** `09_EPISODES/chapter_030_the_first_step.md` — SHA `6fade9ec5743f0c65dd32ec43d35b55653b9b1c0`.
 **Panel count:** 50 narrative panels, sequential 01–50.
 **Governing style:** Japanese manga drawing and storytelling; vertical Webtoon panel layout and scroll pacing only. Full-color manga illustration, confident variable-weight linework, expressive manga acting appropriate to scene tone, painterly anime-film backgrounds. No Korean manhwa style anchor.
 **Character references:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`; canonical outfit text authority: `04_CHARACTERS/akira_daily_outfit.md`. Soren: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/SOREN VALE — ECLIPSE ORDER HUNTER.png`. Unnamed staff are text-lock only; do not invent named identities or reuse unrelated sheets.
