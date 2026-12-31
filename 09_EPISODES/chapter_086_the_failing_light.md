@@ -151,11 +151,10 @@ Akira's eyelids grow heavy. His right hand remains open on the sheet.
 In an unidentified room, Amaya studies the original drawing she kept after sending the partial copy in Chapter 074.
 
 ### Panel 43
-An unseen voice speaks from beyond the frame.
-**UNSEEN VOICE:** You sent less than they asked for.
+Amaya studies the blank signature line on the request sheet.
 
 ### Panel 44
-Amaya folds the drawing once.
+Amaya speaks quietly to herself.
 **AMAYA:** I sent what I could stand behind.
 
 ### Panel 45
