@@ -137,7 +137,7 @@ The 700-chapter story will be developed through seven character batches aligned 
 
 ### 11 — Reina Ashford
 - **Status:** Official main-series character; established Batch 01 roster member. Do not classify as a proposal or remove from canon.
-- **Planned debut window:** Saga II, Chapters 061–100; exact chapter not yet assigned.
+- **First on-page appearance:** Chapter 040 — The Crimson Fist (Saga I). Her academy-era role continues in Saga II, including Chapter 076. The earlier planned Saga II debut window is superseded by the completed Chapter 040 script.
 - **Function:** Martial-arts rival and disciplined hunter-clan fighter; challenges Akira physically and ethically.
 - **Personality/voice:** Brave, competitive, disciplined, principled; direct speech, little patience for excuses.
 - **Visual direction:** Female fighter, working age 18; athletic functional build; strong stance; warm copper/bronze palette with dark forest-green contrast; practical training jacket and reinforced wraps. Her silhouette must differ from Amaya's flowing elegant shape and Mirelle's hooded compact shape.
