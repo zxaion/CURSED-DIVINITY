@@ -1,7 +1,7 @@
 # CHARACTER STATE LEDGER — SEVEN SAGA
 
 **Status:** Initial continuity ledger; author-side working record under delegated creative authority.  
-**Last updated:** 2026-12-21  
+**Last updated:** 2026-12-31  
 **Purpose:** Prevent contradictions in location, knowledge, injuries, recovery, power progression, allegiance, and active objectives.
 
 ## 1. State rules
@@ -399,3 +399,14 @@ The following are planned main-series characters. Only Haruto Shimizu is already
 - **Candidates A–D:** Remain unnamed and background-level. Their motives are distinct: Candidate A wants to be useful when someone needs help; Candidate B values reliable tools; Candidate C wants to understand spirits before others decide what they are; Candidate D fears becoming a burden. No friendship, rivalry, mentorship, names, ranks or new recurring identities are established.
 - **Access / scheduling:** Akira is permitted to attend one public introductory Eidolon studies class with Soren present; Soren will complete registration. This is separate from Chapter 038's supervised public-service handover observation. Neither grants field access, restricted-record access, path assignment or physical training.
 - **Amaya / requests / pendant:** Amaya remains missing and off-page. The Chapter 028 search remains pending; the Chapter 030 metadata-only provenance comparison remains queued and unperformed; the Chapter 031 narrow information request remains pending review. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
+
+
+## Chapters 002–010 — revised pre-abduction continuity checkpoint (2026-12-31)
+
+This is a historical checkpoint for the opening Broken Moon sequence. It does not overwrite the later Chapter 019 abduction or the academy-era states recorded above.
+
+- **Akira Kurogane:** Remains Stage 0 — Dormant Irregularity through Chapter 010. The Chapter 005 residue disappears without a known explanation; no NULL SIGHT, NULL TRACE, NULL GENESIS activation, Eidolon classification, Origin transformation or reliable combat ability is gained. His Chapter 010 shoulder soreness/bruising is on the RIGHT shoulder, as separately recorded under Chapter 011 injury continuity. His motivation remains protecting Amaya and finding answers; he is still physically outmatched.
+- **Amaya Kurogane:** Remains in the Human Realm with Akira during this pre-Chapter-019 period. Her Lunar Echo remains latent; the single defensive silver pulse in Chapter 010 is accidental, brief, unstable and incomplete, not a deliberate technique or awakening. The faint crescent afterimage under her hand is observed, but its mechanism, cost, duration and counterplay remain OPEN.
+- **Moonveil Pendant:** After Chapter 004, it remains wrapped in its familiar hallway drawer through Chapter 006. At the start of Chapter 007, Amaya retrieves it from that drawer and conceals it beneath her black high-neck top before leaving; she later holds it in her palm during the lunar event. No independent activation, glow, projection, speech, coordinates, memory effect or ability is established. Custody remains with Amaya unless a later on-page event changes it.
+- **Observers / hostile entity:** Chapter 002 photograph watcher, Chapter 006 rooftop silhouette, Chapter 007 observer, Chapter 008 watcher and Chapter 009 red-eyed entity remain unlinked unless later on-page evidence establishes a connection. Chapter 007's observer remains silent and motionless; no report or recipient is established. The Chapter 009 entity's “moon-blood” wording remains its claim, not objective cosmological exposition.
+- **Chapter 010 aftermath:** Akira remains at Stage 0. Amaya's silver pulse causes the entity to recoil, but no durable victory, repeatable technique or confirmed enemy weakness is established. Her hand tremor and crescent afterimage remain visible consequences with unresolved cause/cost.
