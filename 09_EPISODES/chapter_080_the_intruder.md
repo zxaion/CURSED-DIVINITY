@@ -2,7 +2,7 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Academy Tournament  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Follows Chapter 079; Akira remains restricted to permitted campus areas and written work.  
 **Primary focus:** A Black Seraphim infiltrator breaches the academy's records annex through a forged service credential. Akira contributes by noticing a verifiable schedule discrepancy, while academy staff handle the security response.
