@@ -2139,3 +2139,7 @@ Last updated: 2026-12-30
 - Chapter 060 closes Saga I with provisional invitation; Chapter 061 begins Saga II with conditional intake and orientation-only access. Chapters 062–064 introduce Hiroki, Haruto, Maren and Elowen within their assigned functions.
 - Artwork, lettering, final rendered-panel QC, asset archival, chapter completion and publication/release approval remain separate pending gates.
 - **Next narrative batch:** Chapters 065–073. Preserve Akira's lowest current provisional cohort band, the not-assessed physical stations, and the distinct roles of Shirome, Haruna, Daichi and the existing academy cast.
+### Dialogue and lock synchronization addendum — 2026-12-31
+- Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
+- Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
+- Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
