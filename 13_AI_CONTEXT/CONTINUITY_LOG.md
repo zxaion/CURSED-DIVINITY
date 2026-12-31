@@ -1960,3 +1960,21 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Soren permits one public introductory Eidolon class with him present and will complete registration; it is separate from Chapter 038's supervised public-service handover observation.
 - Both scripts remain DRAFT. Created 54 and 48 panel-specific 16-field visual locks (1,632 total fields); source hashes and exact camera/dialogue/SFX/image-prompt checks are synchronized. Candidate sheets not found remain text-lock-only.
 - Akira's observer status, Stage 0 classification, unresolved injury, bag/pendant custody, three separate Amaya-information processes, and Soren's restricted-registry suspension remain unchanged. No artwork or chapter approval is claimed.
+
+
+## 2026-12-31 — Chapters 038–046 audit, revision and lock creation
+- Re-audited the nine chapter scripts and adjacent handoffs (037 and 047) against CANON_RULES, the Story Bible overview, AI Continuation Guide, character profiles, state ledger and panel execution standard.
+- Marked Chapters 038–046 as assistant-authored English-master CANON under the creator's standing delegated story-development authority. This is not publisher approval or artwork approval.
+- Chapter 038 retains a non-physical public-service handover simulation. Akira delays a report to solve a mismatch himself, loses the session window and acknowledges the mistake. The expired orientation window has no replacement appointment; a later visit would require a separate request and approval.
+- Chapter 039 preserves Kael's first appearance, independent objective, conditional truce and unidentified sealed-case trace. No Covenant, Ash Register or Glass Reliquary exposition is added.
+- Chapter 040's metadata is corrected to 49 sequential panels, matching the actual script. Reina's demonstration is observation-only for Akira.
+- Chapter 041 preserves the failed first communication run and successful simplified repeat. Amaya refuses to sign a non-identifying copy without the original; the review is deferred, not placed on transfer HOLD.
+- Chapter 042 preserves Lucien's bounded Arcana demonstration and technical concession; it does not grant Akira any ability.
+- Chapter 043 preserves the external marker failure and Lucien's corrective response. Amaya's separate duplicated-seal decision causes the first explicit transfer-level HOLD and temporarily removes her supervised folio access.
+- Chapter 044 introduces Miko as a supervised visitor with partial memory. Chapter 045's archive fragment remains an incomplete category only. Chapter 046 introduces Seraphine and a pending non-invasive follow-up proposal; Akira has not consented to or undergone a test.
+- Dialogue tightened in selected panels; moralizing internal thoughts removed from the closing beats of Ch038 and Amaya's relevant beats in Ch041/043. Character voice cards added at 13_AI_CONTEXT/CH038_046_CHARACTER_VOICE_CARDS.md.
+- Normalized obsolete Korean-manhwa style anchors to Japanese manga character drawing/acting and vertical Webtoon scroll paneling.
+- Created separate 16-field visual-lock files for Chapters 038–046. Verified 450 sequential panels and 450/450 locks (7,200 numbered fields). Every lock's fields 1 and 16 count equals its source chapter's panel count; all nine source SHA references match the live English masters. Selective BG-0–BG-3 choices with reasons, anchors and simplification instructions are included.
+- Continuity retained: Akira remains Stage 0, injured and observer-only; Soren's restricted access suspension persists; the three Akira-side requests stay separate; Amaya's Ch041 review deferral is distinct from Ch043 transfer HOLD; pendant remains passive/in Akira's custody; no new Veil clue, statue event, special-character identification or NULL GENESIS activation is introduced.
+- Chapter 047 was read as the next-chapter adjacency check and received only a small continuity/style handoff adjustment; it was not counted as part of the 038–046 450-panel/lock batch.
+- Production boundary: no artwork, lettering, final rendered-panel QC, asset archival, chapter completion or publication/release approval is implied.
