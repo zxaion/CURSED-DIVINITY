@@ -169,7 +169,7 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 ### PANEL 14
 - **Camera:** Medium Soren.
 - **Visual:** Soren answers carefully, neither promising nor dismissing.
-- **Dialogue / narration:** Soren: “If they were treated here, there would be a record. I can request a search through approved channels.”
+- **Dialogue / narration:** Soren: “If she came through this clinic, there'd be a trace. I can ask.”
 - **SFX:** —
 - **Image prompt:** Soren measured response, no promise of result. Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no text or watermark.
 - **Visual execution:** Preserve the established concourse geography and character identity. Akira's latest outfit and injury continuity apply; Soren's established appearance applies. Keep lettering clear of faces and essential props.
@@ -185,7 +185,7 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 ### PANEL 16
 - **Camera:** Medium Soren.
 - **Visual:** Soren gives a small nod and taps a plain wrist communicator with no visible interface detail.
-- **Dialogue / narration:** Soren: “I already submitted the request. This is a confirmation, not a result.”
+- **Dialogue / narration:** Soren: “I sent the request already. We don't have an answer.”
 - **SFX:** Single muted tone.
 - **Image prompt:** Soren wrist communicator, no readable screen. Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no text or watermark.
 - **Visual execution:** Preserve the established concourse geography and character identity. Akira's latest outfit and injury continuity apply; Soren's established appearance applies. Keep lettering clear of faces and essential props.
@@ -409,7 +409,7 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 ### PANEL 44
 - **Camera:** Medium Soren.
 - **Visual:** Soren answers with honest limits.
-- **Dialogue / narration:** Soren: “When there is a verified result. Not before.”
+- **Dialogue / narration:** Soren: “When we hear something solid.”
 - **SFX:** —
 - **Image prompt:** Soren matter-of-fact. Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no text or watermark.
 - **Visual execution:** Preserve the established concourse geography and character identity. Akira's latest outfit and injury continuity apply; Soren's established appearance applies. Keep lettering clear of faces and essential props.
@@ -726,7 +726,7 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 9. **Environment and props:** Soren answers carefully, neither promising nor dismissing. Preserve established location anchors and object count. No new signage, faction emblem, map, artifact property or architecture.
 10. **Lighting and palette:** Clean neutral-cool clinic practicals with soft ambient fill; restrained contrast.
 11. **Motion and effects:** No supernatural or power effects. Natural movement only as scripted: NONE.
-12. **Dialogue / narration / SFX:** Dialogue/narration (exact, lettering only): Soren: “If they were treated here, there would be a record. I can request a search through approved channels.” SFX/ambience: NONE. Add lettering separately; never render words in the art.
+12. **Dialogue / narration / SFX:** Dialogue/narration (exact, lettering only): Soren: “If she came through this clinic, there'd be a trace. I can ask.” SFX/ambience: NONE. Add lettering separately; never render words in the art.
 13. **Image-generation prompt:** Soren measured response, no promise of result. Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no text or watermark.. Japanese manga visual language: expressive manga face acting, confident variable-weight ink linework, intentional stylization and readable silhouettes; premium full-color manga illustration with painterly anime background detail. Webtoon-only vertical scroll composition with deliberate mobile-first pacing and panel-height variation. Preserve approved identity/outfit references, scene geography, camera, pose, props and lighting. Match emotional tone. No text, lettering, speech balloons, SFX, logos or watermark.
 14. **Negative prompt / prohibitions:** No photorealism, live-action, CGI or generic manhwa-default styling; no blank/repeated expressions, stiff mannequin posing, same-size monotonous panels, random chibi gags/speedlines, unscripted props/symbols, pendant reveal/glow, power aura, extra fingers, text, captions, balloons, SFX lettering, readable signage/UI, logos or watermark. Use manga exaggeration only when the exact beat supports it.
 15. **Continuity handoff:** Match next panel's screen direction, location anchors, prop placement and character positions; change only what the next scripted beat changes.
@@ -764,7 +764,7 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 9. **Environment and props:** Soren gives a small nod and taps a plain wrist communicator with no visible interface detail. Preserve established location anchors and object count. No new signage, faction emblem, map, artifact property or architecture.
 10. **Lighting and palette:** Clean neutral-cool clinic practicals with soft ambient fill; restrained contrast.
 11. **Motion and effects:** No supernatural or power effects. Natural movement only as scripted: Single muted tone.
-12. **Dialogue / narration / SFX:** Dialogue/narration (exact, lettering only): Soren: “I already submitted the request. This is a confirmation, not a result.” SFX/ambience (lettering/audio pass only): Single muted tone. Add lettering separately; never render words in the art.
+12. **Dialogue / narration / SFX:** Dialogue/narration (exact, lettering only): Soren: “I sent the request already. We don't have an answer.” SFX/ambience (lettering/audio pass only): Single muted tone. Add lettering separately; never render words in the art.
 13. **Image-generation prompt:** Soren wrist communicator, no readable screen. Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no text or watermark.. Japanese manga visual language: expressive manga face acting, confident variable-weight ink linework, intentional stylization and readable silhouettes; premium full-color manga illustration with painterly anime background detail. Webtoon-only vertical scroll composition with deliberate mobile-first pacing and panel-height variation. Preserve approved identity/outfit references, scene geography, camera, pose, props and lighting. Match emotional tone. No text, lettering, speech balloons, SFX, logos or watermark.
 14. **Negative prompt / prohibitions:** No photorealism, live-action, CGI or generic manhwa-default styling; no blank/repeated expressions, stiff mannequin posing, same-size monotonous panels, random chibi gags/speedlines, unscripted props/symbols, pendant reveal/glow, power aura, extra fingers, text, captions, balloons, SFX lettering, readable signage/UI, logos or watermark. Use manga exaggeration only when the exact beat supports it.
 15. **Continuity handoff:** Match next panel's screen direction, location anchors, prop placement and character positions; change only what the next scripted beat changes.
@@ -1296,7 +1296,7 @@ Character faces, silhouettes, costumes and props remain faithful to approved ref
 9. **Environment and props:** Soren answers with honest limits. Preserve established location anchors and object count. No new signage, faction emblem, map, artifact property or architecture.
 10. **Lighting and palette:** Warm underground civic practicals balanced by neutral/cool ambient fill; modest warm food-stall accents, no theatrical glow.
 11. **Motion and effects:** No supernatural or power effects. Natural movement only as scripted: NONE.
-12. **Dialogue / narration / SFX:** Dialogue/narration (exact, lettering only): Soren: “When there is a verified result. Not before.” SFX/ambience: NONE. Add lettering separately; never render words in the art.
+12. **Dialogue / narration / SFX:** Dialogue/narration (exact, lettering only): Soren: “When we hear something solid.” SFX/ambience: NONE. Add lettering separately; never render words in the art.
 13. **Image-generation prompt:** Soren matter-of-fact. Japanese manga illustration style, expressive manga character design and facial acting, confident variable-weight ink linework, painterly full-color anime background, accurate anatomy, no text or watermark.. Japanese manga visual language: expressive manga face acting, confident variable-weight ink linework, intentional stylization and readable silhouettes; premium full-color manga illustration with painterly anime background detail. Webtoon-only vertical scroll composition with deliberate mobile-first pacing and panel-height variation. Preserve approved identity/outfit references, scene geography, camera, pose, props and lighting. Match emotional tone. No text, lettering, speech balloons, SFX, logos or watermark.
 14. **Negative prompt / prohibitions:** No photorealism, live-action, CGI or generic manhwa-default styling; no blank/repeated expressions, stiff mannequin posing, same-size monotonous panels, random chibi gags/speedlines, unscripted props/symbols, pendant reveal/glow, power aura, extra fingers, text, captions, balloons, SFX lettering, readable signage/UI, logos or watermark. Use manga exaggeration only when the exact beat supports it.
 15. **Continuity handoff:** Match next panel's screen direction, location anchors, prop placement and character positions; change only what the next scripted beat changes.
