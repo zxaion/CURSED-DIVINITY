@@ -2006,3 +2006,7 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Saga I closes at Chapter 060 with a provisional invitation. Saga II begins at Chapter 061 with conditional provisional intake and orientation-only access. Akira remains unclassified and unranked through Chapter 064.
 - Created nine separate visual-lock documents covering 489/489 panels with 16 fields each (7,824 fields). Verified panel sequence, Field 1/Field 16 counts and source SHA synchronization. Backgrounds use selective BG-0–BG-3 choices and missing environment references remain text-locked.
 - Production boundary: artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate gates.
+### Dialogue and lock synchronization addendum — 2026-12-31
+- Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
+- Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
+- Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
