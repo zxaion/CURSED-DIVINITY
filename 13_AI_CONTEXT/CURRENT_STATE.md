@@ -2181,3 +2181,14 @@ Last updated: 2026-12-30
 - Chapter 080–081 expose Shunpei Kanda as the person using the false student identity Itsuki Arai. His intermediary and final recipient remain unknown; token evidence supports only a Black Seraphim marker association. Chapter 082 leaves Nao Fujita unaccounted for, with location and condition unknown.
 - Created 16-field visual locks for 454/454 panels (7,264 fields), plus the 454-row visible-cast matrix and Chapter 074–082 voice cards. Source SHAs, sequential panel IDs, Field 6/13 sheet paths and BG-0–BG-3 assignments were verified.
 - Artwork, lettering, final rendered-panel QC, binary asset archival, chapter completion and publication/release approval remain separate pending gates.
+
+## Current state — Chapters 083–091 (2027-01-01)
+
+- Active written scripts now extend through Chapter 091.
+- Chapters 083–091 are assistant-authored CANON under delegated creative authority; this is written-story status only.
+- All nine chapters contain 45 narrative panels each (405 total) and have matching 16-field visual execution locks.
+- Akira remains medically restricted after the Chapter 085 serious left-forearm injury and blunt impact trauma. Existing right-hand fine-motor impairment and NULL TRACE strain remain active.
+- First SOLARIUS awakening occurs in Chapter 088 as incomplete Classic Radiance. Chapter 091's Radiant Edge is one supervised non-contact observation, not a repeatable combat technique.
+- Amaya's Chapter 086 independent action preserves her original drawing; unseen voice remains unidentified.
+- Nao Fujita remains unaccounted for; no abduction or injury is confirmed.
+- Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
