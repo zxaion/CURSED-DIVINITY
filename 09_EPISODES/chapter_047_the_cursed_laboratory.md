@@ -23,12 +23,12 @@ Turn the ethics established in Chapter 046 into an operational test. A contained
 - Chapter 028 Amaya search pending; Chapter 030 metadata-only provenance comparison queued but not performed; Chapter 031 narrow information request pending review. These remain separate.
 - Amaya remains missing/off-page. Her Chapter 043 transfer HOLD is unknown to Akira and unrelated to this laboratory event.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
-- Soren's restricted-registry access suspension and escort scope remain unchanged; Chapter 038 orientation slot still needs rescheduling.
+- Soren's restricted-registry access suspension and escort scope remain unchanged; No replacement orientation session is scheduled after Chapter 038. Any future session requires a new request and approval.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected.
 - The field report concerns a district with multiple unexplained readings. This chapter does not identify a source, entity, faction, person, or causal link to the Chapter 045 archive fragment.
 
 ## Visual execution contract
-- Premium Korean manhwa composition with Japanese anime character identity; full-color painterly rendering and clean, strong lineart.
+- Japanese manga character drawing and acting, vertical Webtoon panel composition; full-color painterly anime backgrounds and clean variable-weight linework.
 - Geography: observation gallery foreground behind a continuous marked safety line; reinforced glass wall midground; laboratory floor beyond; sample chamber at center-left; monitoring station at right; isolation door at rear. Preserve this map and screen direction.
 - Use independent status indicators with distinct shapes and positions: central chamber status, secondary perimeter monitor, and a separate local warning lamp. One local indicator becomes inconsistent; independent monitors remain stable. Do not depict a complex technical procedure.
 - Staff use pre-established controls and callouts; no improvisation, no heroic manual intervention, no close contact with sample.
@@ -384,7 +384,7 @@ Turn the ethics established in Chapter 046 into an operational test. A contained
 ### Panel 50
 **Camera:** Final close-up on the district grid beside the sealed sample record, both separated on screen.
 **Visual:** The two records remain side by side but unlinked. The district source field is still blank.
-**Dialogue:** Seraphine (off): “A pattern is not an explanation.”
+**Dialogue:** Seraphine (off): “The district file stays open. The sample record stays separate.”
 **SFX:** LOW HUM.
 **Image prompt:** Split composition of two unlinked records, no implied causal connection, restrained cliffhanger.
 
