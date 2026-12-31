@@ -107,3 +107,13 @@ The earlier Chapter 015 Panel 15 record was created from a misread user instruct
 | 01 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator (“ACC”) | Establishing view of the school entrance in spring; Akira approaches the gate. Two-panel 9:16 sheet, single divider, no outer frame, no dialogue or lettering. |
 | 02 | Complete — creator approved | Integrated linework in approved full-color artwork | Full color approved by creator (“ACC”) | Akira walking through the school corridor, medium close-up; same paired sheet and visual continuity. |
 
+
+
+## Chapter 002 — written script and visual-lock production status (2027-01-01)
+
+| Scope | Script | Visual specification | Artwork / release |
+|---|---|---|---|
+| P01–P02 | Retained, canon | Retained, unchanged | Existing creator-approved full-color artwork remains approved |
+| P03–P54 | CANON under owner-directed revision | Updated/rechecked within the complete 54-panel lock set | No new artwork, lineart, color, lettering, final QC, archival or release approval recorded |
+
+**Chapter total:** 54 narrative panels; 54 matching 16-field locks. No panel count or artwork-completion status is changed by this script revision.

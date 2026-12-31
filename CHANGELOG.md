@@ -1945,3 +1945,12 @@
 - Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
 - Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
 - Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
+
+
+## 2027-01-01 — Chapter 002 owner-directed final visual revision
+- Applied the creator's direct instructions to the Chapter 002 English-master script and its existing 54 16-field visual locks; preserved all 54 panels and exact dialogue/SFX.
+- Kept creator-approved P01–P02 source panels and visual locks unchanged.
+- Corrected P26 to show only the installed/seated brace; P39 to establish the already-slightly-open hallway drawer during Amaya's tidying; P43 to place the schedule before Akira sits; P46 to isolate only the dark cloth corner; and P47 to show reactions/dialogue without repeating the drawer image.
+- Added consistent visual-only appearance locks for the specified unnamed students and teacher, anonymous watcher right bare hand/black sleeve, and a per-chapter property register.
+- Normalized image-generation prompts to the single Japanese manga illustration style label and made left/right-hand visibility explicit where relevant while retaining existing BG-0–BG-3 ceilings.
+- Synchronized Production Approvals, Panel Status, Continuity Log, Current State and Next Tasks. Written visual specification only; artwork, lettering, final visual QC, archive and publication remain separate.

@@ -1714,3 +1714,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
 - Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
 - Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
+
+
+## Chapter 002 — final visual-production closeout (2027-01-01)
+- [x] Preserve creator-approved Chapter 002 P01–P02 without changing their script or visual locks.
+- [x] Keep 54 sequential narrative panels and 54 matching 16-field locks.
+- [x] Apply P26, P39, P43, P46 and P47 owner-directed visual corrections without changing dialogue/SFX.
+- [x] Lock the specified unnamed school-role appearances, anonymous observer hand/sleeve and chapter property register.
+- [x] Normalize remaining Chapter 002 image-generation prompts to one style label and make left/right-hand visibility explicit where relevant.
+- [x] Synchronize source script, locks/prompts, Production Approvals, Panel Status, Continuity Log, Current State and Change Log.
+- [ ] Artwork for P03–P54, lettering, final visual QC, binary asset archival, chapter completion and publication/release remain separate pending gates.
+- **Next:** Apply the same owner-directed production brief to Chapter 003 without revealing the pendant or observer identity.

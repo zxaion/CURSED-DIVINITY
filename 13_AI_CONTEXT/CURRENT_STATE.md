@@ -2143,3 +2143,11 @@ Last updated: 2026-12-30
 - Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
 - Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
 - Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
+
+
+## 2027-01-01 — Chapter 002 visual-production handoff
+- Chapter 002 remains a 54-panel English-master CANON script with 54 matching 16-field visual locks. P01–P02 and their creator-approved full-color artwork remain unchanged.
+- The owner-directed visual changes are limited to the P26, P39, P43, P46 and P47 composition corrections plus consistent cast/prop/hand/footwear specifications across the remainder of the chapter.
+- P26 has only one installed brace; P39's drawer is already slightly ajar during Amaya's tidying; P43 places the schedule on the table before Akira sits; P46 isolates the cloth corner; P47 uses a reaction/dialogue two-shot and no drawer image.
+- The unnamed school-role visuals remain non-recurring. The anonymous observer remains faceless; no watcher sheet is attached.
+- Chapter 3 is the next sequential production update. Artwork, lettering, final rendered-panel QC, asset archival, chapter completion and publication/release approval remain separate gates.

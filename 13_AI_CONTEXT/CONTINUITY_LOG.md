@@ -2010,3 +2010,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Tightened selected lines across Chapters 056–064 to reduce long explanatory speech, moralizing endings, repeated “not X but Y” constructions and polished proverb-like phrasing. The edits preserve each scene's information and character intent.
 - Updated matching Field 12 dialogue and source SHA in all nine visual-lock documents after the final script edits.
 - Reverified all 489 source panels, 489 lock panels, 7,824 numbered fields, sequential IDs, exact 16-field grouping and all nine source SHA matches.
+
+
+## 2027-01-01 — Chapter 002 final visual continuity lock
+- Chapter 002 remains 54 panels, with P01–P02 protected and no dialogue/SFX changes. Akira and Amaya retain their canonical identity/outfit references.
+- The classroom board is one cream-faced light-wood display with one rear brace; P26 shows only that brace installed and seated. The unnamed classmate, accused marker student, accuser, door student and adult teacher follow the creator-specified visual designs without gaining names or recurring identities.
+- The one folded schedule remains the same sheet from classroom to apartment. At P39 Amaya is tidying beside the hallway cabinet while its shallow drawer is already slightly open; P46 reveals only a tiny dark charcoal cloth corner; P47 shows the siblings' reaction/dialogue without showing the drawer again; P48 establishes it closed.
+- The photo watcher remains unidentified; only a right bare hand and plain black sleeve may be shown in the close crop. No watcher sheet, face, faction clue or Veil information is added.
+- No pendant detail, power, ability, lore or new cross-chapter observer connection is introduced. This written visual specification update does not change artwork/release status.
