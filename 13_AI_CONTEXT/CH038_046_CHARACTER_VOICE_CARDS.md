@@ -74,3 +74,27 @@
 - Is the sentence longer than the beat needs?
 - Does the line fall into a repeated “not X but Y” construction, a tidy three-part list, or a closing moral?
 - Could a pause, facial change, hand movement or prop action replace the explanation?
+
+
+## Additional role voices — Chapters 047–055
+
+### Unnamed field team leader
+- **Sentence length:** Short, declarative, operational. One instruction or condition at a time.
+- **Evasion:** States the current decision boundary and the next check; does not speculate about missing information.
+- **Anger:** Cuts off unauthorized action and returns the team to the agreed command structure.
+- **Humor:** None during field operations.
+- **Avoid:** Grand speeches, omniscient certainty, repeated moral maxims, or speaking as if the leader personally understands every supernatural mechanism.
+
+### Unnamed laboratory / field technician
+- **Sentence length:** Brief factual observations with the instrument or physical check named.
+- **Evasion:** Says what was not measured or what remains unverified; does not speculate about cause.
+- **Anger:** Rare; uses a direct safety instruction rather than a dramatic outburst.
+- **Humor:** Minimal and situational.
+- **Avoid:** Giving technicians the researcher's interpretation, repeating “confirmed” as a filler response, or turning instrument readings into a diagnosis.
+
+### Unnamed voice in Amaya's Chapter 050 scene
+- **Sentence length:** One short administrative request.
+- **Evasion:** No personal detail or motive is disclosed.
+- **Anger:** Not shown.
+- **Humor:** None.
+- **Avoid:** Giving the voice a name, gender, face, faction, rank, location clue or identifiable relationship to Amaya. Its single line must not imply the speaker is the captor or reveal who controls the document.
