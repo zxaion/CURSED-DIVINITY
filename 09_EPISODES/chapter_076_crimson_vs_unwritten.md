@@ -2,13 +2,13 @@
 
 **Saga:** II — Arcane Academy  
 **Arc:** The Academy Tournament  
-**Status:** Drafted under delegated creative authority  
+**Status:** CANON — assistant-authored under delegated creative authority; visual production and publication remain separate gates  
 **Narrative panel count:** 50  
 **Continuity position:** Supplemental written tactical bracket; follows Akira's narrow win over Hiroki.  
 **Primary focus:** Reina Ashford challenges Akira's reasoning and ethics. Their “fight” is a non-contact tactical contest, preserving her physical-rival role without violating Akira's medical restrictions.
 
 ## Chapter intent
-Reina Ashford debuts in Saga II as a disciplined hunter-clan martial artist and direct physical/ethical rival. She initially expects a direct contest, but Elowen confirms Akira is not cleared for physical participation. Reina accepts the written tactical format rather than pressuring him to break restrictions. The match is titled “Crimson vs Unwritten”: Reina's structured, trained approach versus Akira's incomplete, still-forming strategic method. Akira does not defeat Reina in a physical fight; he wins a narrow scenario by recognizing a false choice and protecting the stated objective. Reina remains the superior trained martial artist, and the result creates respect without instant friendship.
+Reina Ashford returns to the academy storyline as an established disciplined hunter-clan martial artist and direct physical/ethical rival; her first on-page appearance was Chapter 040. She initially expects a direct contest, but Elowen confirms Akira is not cleared for physical participation. Reina accepts the written tactical format rather than pressuring him to break restrictions. The match is titled “Crimson vs Unwritten”: Reina's structured, trained approach versus Akira's incomplete, still-forming strategic method. Akira does not defeat Reina in a physical fight; he wins a narrow scenario by recognizing a false choice and protecting the stated objective. Reina remains the superior trained martial artist, and the result creates respect without instant friendship.
 
 ## Panel-by-panel production script
 
@@ -163,7 +163,7 @@ Akira returns to the review room. The result sheet is placed beside his previous
 The bracket board lists Akira as advancing in the written tactical division and Reina as returning to her own training schedule. Crimson and Unwritten have met, but neither has mistaken a paper victory for a physical one. **END CHAPTER 076.**
 
 ## End-state and QA
-- Reina Ashford debuts in Saga II as an 18-year-old disciplined hunter-clan martial artist and physical/ethical rival. Her copper-red braided high ponytail, bronze eyes, forest-green/charcoal training jacket, copper accents, and clan-knot forearm wraps follow the approved register.
+- Reina Ashford's first on-page appearance remains Chapter 040. Chapter 076 continues her established role as an 18-year-old disciplined hunter-clan martial artist and physical/ethical rival. Her copper-red braided high ponytail, bronze eyes, forest-green/charcoal training jacket, copper accents, and clan-knot forearm wraps follow the approved register.
 - Reina's martial-arts competence and physical-rival function remain intact. The chapter does not downgrade her to a strategist or make her an automatic mentor.
 - The “Crimson vs Unwritten” contest is a separate written tactical scenario, not a physical duel, sparring match, active demonstration, or apparatus-based test.
 - Akira wins narrowly by fulfilling the full printed objective after checking source reliability and avoiding an unnecessary split. This is not proof of superior fighting ability, universal leadership, or predictive power.
@@ -178,4 +178,4 @@ The bracket board lists Akira as advancing in the written tactical division and 
 
 
 ## Phase 20 re-audit — Chapter 076
-**Verdict: PASS WITH CARRY-FORWARD CONTROLS.** Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Reina Ashford debuts as martial/ethical rival; the match is written and non-contact. Her physical skill is not tested or downgraded. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
+**Verdict: REVISED — assistant-authored CANON.** Corrected the false Saga II debut statement; Reina's first on-page appearance remains Chapter 040. Verified 50 sequential narrative panels, within the 45–70 rule, with no duplicate or missing panel numbers. Reina Ashford debuts as martial/ethical rival; the match is written and non-contact. Her physical skill is not tested or downgraded. Camera breakdown and image-prompt fields remain a separate visual-production task and are not treated as narrative defects in this audit. No wholesale rewrite was warranted.
