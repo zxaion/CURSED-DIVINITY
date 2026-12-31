@@ -1,7 +1,7 @@
 # CHAPTER 061 — ARCANE ACADEMY — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_061_arcane_academy.md` — SHA `fe5af2537302578d33b82e859ca86be94fa9ce07`
+**Source master:** `09_EPISODES/chapter_061_arcane_academy.md` — SHA `91e5251c9fea886831f71161a20e8708d6b1f4df`
 **Coverage:** 52 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting, variable-weight ink lines and full-color manga illustration. No embedded text or lettering.
 **Environment references:** TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE unless an exact approved asset is listed below. Do not invent environment filenames.
@@ -620,19 +620,19 @@
 
 ### CH061-P32
 
-1. **Panel ID and story beat:** CH061-P32. Yuto says students are judged by what they do with what they learn, and by what their choices cost other people. Purpose: communicate this single beat without adding a second action or unsupported information.
+1. **Panel ID and story beat:** CH061-P32. Yuto says: “I judge you by what you do with what you learn—and what your choices cost other people.” Purpose: communicate this single beat without adding a second action or unsupported information.
 2. **Scroll function and format:** Standard portrait Webtoon panel, approximate 4:5. Vary height and gutter according to the adjacent beat; one captured instant.
 3. **Location and time:** Exact source-stated scene location; no additional geography. Time/weather: NONE unless stated in the source; do not infer.
 4. **POV and camera:** Objective camera, medium shot, eye-level unless the panel is a clear prop insert; neutral lens feel. Maintain the scene axis and screen direction established by the preceding panel.
 5. **Composition and blocking:** Stage only the people and props required by the beat. Keep the primary action in the central reading lane, preserve eye-lines and hand/object contact, and reserve balloon-safe space. **Background level:** BG-2. **Reason:** The action is readable with a few stable landmarks; full detail would distract. **Environment continuity anchor:** Exact source-stated scene location; no additional geography. **Simplification:** Keep one or two cropped landmarks and soften all incidental detail. Character/background separation: crisp character linework, reduced background contrast, clear negative space.
 6. **Character identity and appearance:** Yuto: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png. Follow the exact approved sheet for face, hair, eyes, proportions and outfit; unnamed roles remain generic.
-7. **Pose and action:** Capture only this instant: Yuto says students are judged by what they do with what they learn, and by what their choices cost other people. Use the source-specified hand and contact point; if unspecified, keep hands neutral and visible. No multi-action composition.
+7. **Pose and action:** Capture only this instant: Yuto says: “I judge you by what you do with what you learn—and what your choices cost other people.” Use the source-specified hand and contact point; if unspecified, keep hands neutral and visible. No multi-action composition.
 8. **Expression and performance:** Use individually motivated manga acting: attentive gaze and slight brow tension for analysis; restrained mouth/jaw for formal exchange; visible posture shifts for discomfort or disagreement. Do not label emotion in place of facial mechanics.
 9. **Environment and props:** Include only source-named objects and preserve their state, orientation and custody. No invented insignia, screens, documents, furniture or symbols.
 10. **Lighting and palette:** Match the established location and adjacent panels. Use soft ambient fill with a clear key direction; keep character faces readable and avoid dramatic lighting unsupported by the source.
 11. **Motion and effects:** NONE unless the source explicitly describes physical movement or a power effect. No decorative particles, glows or speedlines.
-12. **Dialogue / narration / SFX:** NONE — no dialogue/SFX specified. Add lettering in post; no embedded text, speech balloons or SFX glyphs.
-13. **Image-generation prompt:** Original full-color Japanese manga illustration with vertical Webtoon paneling. Depict this exact beat: Yuto says students are judged by what they do with what they learn, and by what their choices cost other people. Use the specified canonical character references, accurate outfit continuity, readable hand anatomy, expressive but controlled facial acting, deliberate variable-weight ink lines and a purposeful BG-2 background. No text, no balloons, no logos, no watermark.
+12. **Dialogue / narration / SFX:** Balloon 1: “I judge you by what you do with what you learn—and what your choices cost other people.” All lettering added in post; no text rendered inside the image.
+13. **Image-generation prompt:** Original full-color Japanese manga illustration with vertical Webtoon paneling. Depict this exact beat: Yuto says: “I judge you by what you do with what you learn—and what your choices cost other people.” Use the specified canonical character references, accurate outfit continuity, readable hand anatomy, expressive but controlled facial acting, deliberate variable-weight ink lines and a purposeful BG-2 background. No text, no balloons, no logos, no watermark.
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra characters, extra props, invented lore, readable incidental text, wrong hand, extra fingers, unapproved symbols, decorative supernatural effects, Veil, unsupported power use or any result that contradicts the source.
 15. **Continuity handoff:** Match the previous panel's location, camera axis, costume, injury, prop custody and screen direction. Change only the state explicitly stated in this panel; preserve all other objects and knowledge.
 16. **QC acceptance criteria:** (a) exact visible cast and canonical appearance; (b) one clear instant; (c) correct prop position/custody; (d) BG level and geometry match the scene; (e) no unsupported text or lore; (f) exact source dialogue available for lettering.
