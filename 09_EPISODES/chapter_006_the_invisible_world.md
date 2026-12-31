@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 006  
-**Script status:** CANON — creator-approved audit status for Chapters 001–009 (2026-12-29); this status supersedes any prior DRAFT label for written story canon/script scope only. Artwork, lettering, visual QC, archival and publication release remain separate gates.
+**Script status:** CANON — assistant-authored revision under the owner's direct 2026-12-31 direction and delegated creative authority; this revision supersedes the previous narrative/dialogue snapshot. Artwork, lettering, visual QC, and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Kurogane apartment / neighborhood streets / apartment window  
@@ -183,7 +183,7 @@ Use Japanese manga illustration for character design, facial acting, linework, a
 ### PANEL 18
 - **Camera:** Close-up on notebook.
 - **Visual:** He circles the wordless time marks, then adds a question mark beside the pattern.
-- **Dialogue:** Akira (thought): “Someone is cleaning up the story. Or I'm seeing a pattern that isn't there.”
+- **Dialogue:** Akira (thought): “It still could be nothing.”
 - **SFX:** Pencil scratch.
 - **Image prompt:** Detailed notebook close-up with circled time marks and a question mark symbol only, no readable words, realistic pencil texture.
 
@@ -249,7 +249,7 @@ Use Japanese manga illustration for character design, facial acting, linework, a
 ### PANEL 27
 - **Camera:** Medium close-up on Akira.
 - **Visual:** He points to the rough location marks.
-- **Dialogue:** Akira: “These incidents are connected. Someone keeps removing the reports.”
+- **Dialogue:** Akira: “Three posts. Same kind of damage. Then they disappear.”
 - **SFX:** Fingertip tap.
 - **Image prompt:** Medium close-up of Akira pointing to rough notes and location marks, analytical expression, no readable writing.
 
@@ -284,7 +284,7 @@ Use Japanese manga illustration for character design, facial acting, linework, a
 ### PANEL 32
 - **Camera:** Medium shot, slight low angle.
 - **Visual:** Amaya sits opposite him, choosing her words carefully.
-- **Dialogue:** Amaya: “There are things in this world that ordinary people cannot perceive.”
+- **Dialogue:** Amaya: “You can't see all of it, Akira.”
 - **SFX:** Chair movement.
 - **Image prompt:** Medium shot of Amaya sitting across from Akira at the kitchen table, serious measured expression, ordinary apartment light, no text.
 
@@ -305,8 +305,8 @@ Use Japanese manga illustration for character design, facial acting, linework, a
 ### PANEL 35
 - **Camera:** Medium two-shot.
 - **Visual:** Akira looks down at the notebook. Amaya keeps her gaze on him.
-- **Dialogue:** Akira: “You expect me to ignore it?”
-  Amaya: “I expect you to stay safe.”
+- **Dialogue:** Akira: “You want me to pretend I didn't see it?”
+  Amaya: “I want you home tomorrow.”
 - **SFX:** Clock tick.
 - **Image prompt:** Medium two-shot across the kitchen table, Akira looking down at notes while Amaya watches him with concern, no text.
 
@@ -336,7 +336,7 @@ Use Japanese manga illustration for character design, facial acting, linework, a
 ### PANEL 39
 - **Camera:** Close-up on window glass.
 - **Visual:** Akira's faint reflection overlays the street below.
-- **Dialogue:** Akira (thought): “If it happens again, I'll have to be ready.”
+- **Dialogue:** Akira (thought): “Next time, I'm keeping my phone out.”
 - **SFX:** Distant vehicle.
 - **Image prompt:** Close-up of apartment window glass with Akira's faint reflection and ordinary city street lights beyond, contemplative mood, no text.
 
@@ -415,7 +415,7 @@ Use Japanese manga illustration for character design, facial acting, linework, a
 ### PANEL 50
 - **Camera:** Tall final panel, Akira foreground / rooftop background.
 - **Visual:** Akira stands in the darkened room by the window. The distant silhouette remains visible outside. Leave large negative space between them.
-- **Dialogue:** Akira (thought): “This world is hiding something.”
+- **Dialogue:** Akira (thought): “I'll find out what she's afraid of.”
 - **SFX:** Night ambience fades.
 - **Image prompt:** Tall vertical Japanese manga illustration WEBTOON final composition with Akira in shadowed foreground at an apartment window and a distant humanlike silhouette on a rooftop facing the ordinary Moon, strong negative space, restrained suspense, no lunar fracture, no supernatural glow, no text.
 
@@ -1246,7 +1246,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 
 10. **Lighting and palette:** Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. Match stated time of day and adjacent-panel exposure; no unmotivated palette shift.
 11. **Motion and effects:** Only scripted scrolling, pencil, hand, or foot movement; otherwise NONE. No aura, particles, magic, or power effect.
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “Someone is cleaning up the story. Or I'm seeing a pattern that isn't there.” Exact SFX/ambience: Pencil scratch. Add text only during lettering; never render text in the image.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “It still could be nothing.” Exact SFX/ambience: Pencil scratch. Add text only during lettering; never render text in the image.
 13. **Image-generation prompt:** Detailed notebook close-up with circled time marks and a question mark symbol only, no readable words, realistic pencil texture. Japanese manga illustration. Webtoon applies only to vertical panel layout and scroll pacing. No lettering, balloons, logos, or watermarks.
    **Prompt enforcement:** Render at BG-1: Notebook macro; paper texture and pencil only. Do not add complete environmental detail beyond the required spatial anchors. Background enforcement: BG-1; show only a minimal location/material cue and leave the wider setting unrendered. Do not add unlisted environment details.
 
@@ -1471,7 +1471,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 
 10. **Lighting and palette:** Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. Match stated time of day and adjacent-panel exposure; no unmotivated palette shift.
 11. **Motion and effects:** Only scripted scrolling, pencil, hand, or foot movement; otherwise NONE. No aura, particles, magic, or power effect.
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “These incidents are connected. Someone keeps removing the reports.” Exact SFX/ambience: Fingertip tap. Add text only during lettering; never render text in the image.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “Three posts. Same kind of damage. Then they disappear.” Exact SFX/ambience: Fingertip tap. Add text only during lettering; never render text in the image.
 13. **Image-generation prompt:** Medium close-up of Akira pointing to rough notes and location marks, analytical expression, no readable writing. Akira Kurogane: approved face, layered deep-black hair, deep-black eyes, youthful lean-athletic proportions; canonical predominantly solid-black zip-front hooded jacket, plain white crew-neck T-shirt, loose black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers. Use the approved Akira character sheet and 04_CHARACTERS/akira_daily_outfit.md. Japanese manga illustration. Webtoon applies only to vertical panel layout and scroll pacing. No lettering, balloons, logos, or watermarks.
    **Prompt enforcement:** Render at BG-1: Pointing gesture; notebook and hand cue only. Do not add complete environmental detail beyond the required spatial anchors. Background enforcement: BG-1; show only a minimal location/material cue and leave the wider setting unrendered. Do not add unlisted environment details.
 
@@ -1596,7 +1596,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 
 10. **Lighting and palette:** Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. Match stated time of day and adjacent-panel exposure; no unmotivated palette shift.
 11. **Motion and effects:** Only scripted scrolling, pencil, hand, or foot movement; otherwise NONE. No aura, particles, magic, or power effect.
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Amaya: “There are things in this world that ordinary people cannot perceive.” Exact SFX/ambience: Chair movement. Add text only during lettering; never render text in the image.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Amaya: “You can't see all of it, Akira.” Exact SFX/ambience: Chair movement. Add text only during lettering; never render text in the image.
 13. **Image-generation prompt:** Medium shot of Amaya sitting across from Akira at the kitchen table, serious measured expression, ordinary apartment light, no text. Amaya Kurogane: approved face, long wavy silver-lavender hair, violet eyes, dark-violet star earrings; canonical cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes. Use the approved Amaya character sheet and 04_CHARACTERS/amaya_daily_outfit.md. Japanese manga illustration. Webtoon applies only to vertical panel layout and scroll pacing. No lettering, balloons, logos, or watermarks.
    **Prompt enforcement:** Render at BG-2: Amaya seated opposite Akira; retain table and chair context. Do not add complete environmental detail beyond the required spatial anchors. Background enforcement: BG-2; retain only the named continuity anchors and simplify the surrounding setting. Do not add unlisted environment details.
 
@@ -1671,7 +1671,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 
 10. **Lighting and palette:** Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. Match stated time of day and adjacent-panel exposure; no unmotivated palette shift.
 11. **Motion and effects:** Only scripted scrolling, pencil, hand, or foot movement; otherwise NONE. No aura, particles, magic, or power effect.
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “You expect me to ignore it?” Amaya: “I expect you to stay safe.” Exact SFX/ambience: Clock tick. Add text only during lettering; never render text in the image.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira: “You want me to pretend I didn't see it?” Amaya: “I want you home tomorrow.” Exact SFX/ambience: Clock tick. Add text only during lettering; never render text in the image.
 13. **Image-generation prompt:** Medium two-shot across the kitchen table, Akira looking down at notes while Amaya watches him with concern, no text. Akira Kurogane: approved face, layered deep-black hair, deep-black eyes, youthful lean-athletic proportions; canonical predominantly solid-black zip-front hooded jacket, plain white crew-neck T-shirt, loose black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers. Use the approved Akira character sheet and 04_CHARACTERS/akira_daily_outfit.md. Amaya Kurogane: approved face, long wavy silver-lavender hair, violet eyes, dark-violet star earrings; canonical cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes. Use the approved Amaya character sheet and 04_CHARACTERS/amaya_daily_outfit.md. Japanese manga illustration. Webtoon applies only to vertical panel layout and scroll pacing. No lettering, balloons, logos, or watermarks.
    **Prompt enforcement:** Render at BG-2: Two-shot with closed notebook between siblings; simplified kitchen. Do not add complete environmental detail beyond the required spatial anchors. Background enforcement: BG-2; retain only the named continuity anchors and simplify the surrounding setting. Do not add unlisted environment details.
 
@@ -1771,7 +1771,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 
 10. **Lighting and palette:** Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. Match stated time of day and adjacent-panel exposure; no unmotivated palette shift.
 11. **Motion and effects:** Only scripted scrolling, pencil, hand, or foot movement; otherwise NONE. No aura, particles, magic, or power effect.
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “If it happens again, I'll have to be ready.” Exact SFX/ambience: Distant vehicle. Add text only during lettering; never render text in the image.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “Next time, I'm keeping my phone out.” Exact SFX/ambience: Distant vehicle. Add text only during lettering; never render text in the image.
 13. **Image-generation prompt:** Close-up of apartment window glass with Akira's faint reflection and ordinary city street lights beyond, contemplative mood, no text. Akira Kurogane: only his visible hand/forearm shown; no face, hair, or full-body description. Japanese manga illustration. Webtoon applies only to vertical panel layout and scroll pacing. No lettering, balloons, logos, or watermarks.
    **Prompt enforcement:** Render at BG-1: Window reflection; glass and faint exterior lights only. Do not add complete environmental detail beyond the required spatial anchors. Background enforcement: BG-1; show only a minimal location/material cue and leave the wider setting unrendered. Do not add unlisted environment details.
 
@@ -2046,7 +2046,7 @@ This pass clarifies visual execution while preserving every existing story beat,
 
 10. **Lighting and palette:** Motivated ambient light consistent with stated time and adjacent panels; no decorative supernatural rim light. Match stated time of day and adjacent-panel exposure; no unmotivated palette shift.
 11. **Motion and effects:** Only scripted scrolling, pencil, hand, or foot movement; otherwise NONE. No aura, particles, magic, or power effect.
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “This world is hiding something.” Exact SFX/ambience: Night ambience fades. Add text only during lettering; never render text in the image.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “I'll find out what she's afraid of.” Exact SFX/ambience: Night ambience fades. Add text only during lettering; never render text in the image.
 13. **Image-generation prompt:** Japanese manga illustration final composition with vertical Webtoon panel framing: Akira in the shadowed foreground at the apartment window, a distant humanlike silhouette on a neighboring rooftop facing the ordinary Moon, strong negative space, restrained suspense, no lunar fracture or supernatural glow, no text. Akira Kurogane: approved face, layered deep-black hair, deep-black eyes, youthful lean-athletic proportions; canonical predominantly solid-black zip-front hooded jacket, plain white crew-neck T-shirt, loose black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers. Use the approved Akira character sheet and 04_CHARACTERS/akira_daily_outfit.md. One distant, unidentified tall humanlike rooftop silhouette; keep face, clothing, age, gender, species, and affiliation unreadable. Japanese manga illustration. Webtoon applies only to vertical panel layout and scroll pacing. No lettering, balloons, logos, or watermarks.
    **Prompt enforcement:** Render at BG-3: Final room/window composition must hold Akira and distant rooftop silhouette together. Do not add complete environmental detail beyond the required spatial anchors. Background enforcement: BG-3; retain the spatial geometry needed for this beat and omit incidental detail. Do not add unlisted environment details.
 
