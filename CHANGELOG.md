@@ -1954,3 +1954,13 @@
 - Added consistent visual-only appearance locks for the specified unnamed students and teacher, anonymous watcher right bare hand/black sleeve, and a per-chapter property register.
 - Normalized image-generation prompts to the single Japanese manga illustration style label and made left/right-hand visibility explicit where relevant while retaining existing BG-0–BG-3 ceilings.
 - Synchronized Production Approvals, Panel Status, Continuity Log, Current State and Next Tasks. Written visual specification only; artwork, lettering, final visual QC, archive and publication remain separate.
+
+## 2027-01-01 — Chapters 002–010 character-sheet visibility correction
+- Audited all 457 panels in Chapters 002–010 and corrected Field 6 to identify the actual visible cast per panel rather than reusing broad chapter-level character descriptions.
+- Attached exact approved Akira and Amaya character sheets in Field 6 and matching Field 13 prompts wherever they are visibly present, including hand-only, face-only and footwear-only crops.
+- Mapped Chapter 004's unidentified visitor to Alaric Voss's internal approved sheet for the exact visitor panels while retaining the reader-facing anonymity of the visitor.
+- Mapped the Red-Eyed Stranger to Eryndor Kest's approved sheet in Chapter 008 P50, the visible encounter panels of Chapter 009 and the returning encounter panels of Chapter 010. The name remains hidden from story-facing text.
+- Rewrote Chapter 007's per-panel visible-cast locks; removed false Akira/Amaya presence from sky, pendant, pedestrian and anonymous-rooftop inserts.
+- Kept anonymous observer designs unassigned where canon requires concealment; no Mirelle or Veil sheet was forced onto unidentified silhouettes.
+- Rebuilt `PANEL_ASSET_DEPENDENCIES_001-010.md` with updated source SHAs and corrected panel ranges. Updated the broader dependency map with a supersession notice.
+- Chapter 002 P01–P02 remain unchanged. No story/dialogue canon was altered.
