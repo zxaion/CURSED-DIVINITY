@@ -38,3 +38,11 @@
 
 
 - **Panels 03–08:** Approved by creator on 2027-01-01. Approval scope: artwork approval; individual line-art/color version details were not specified. Asset archival and chapter-level completion remain separate gates.
+
+## Chapters 074–082 — written canon and visual specification record (2027-01-01)
+- **Written script status:** Chapters 074–082 are assistant-authored CANON under delegated story-development authority. Chapter 074 contains 54 narrative panels; Chapters 075–082 contain 50 each (454 total).
+- **Visual specification status:** Nine separate 16-field visual-lock files were created for 454/454 panels. Exact character-sheet paths are assigned per visible panel, including crop-specific restrictions and selective BG-0–BG-3 backgrounds.
+- **Story corrections:** Chapter 074 adds four Amaya agency panels P51–P54; Chapter 076 now correctly identifies Chapter 040 as Reina Ashford's first on-page appearance; selected dialogue in Chapters 074, 075, 078, 079 and 082 was tightened.
+- **Continuity scope:** Natsuki's Counterstep remains fallible; Akira's tactical bracket is written/non-contact only; the reserved gauntlet storage failure remains separate from the academy intrusion; Shunpei Kanda's identity is verified but his intermediary and final recipient remain unknown; Nao Fujita remains unaccounted for.
+- **Artwork approval:** NONE ADDED by this record. This is not creator approval of artwork or publisher approval of the chapters.
+- **Separate pending gates:** Artwork generation/approval, lineart/color QC, lettering/layout, final visual QC, binary asset archival, chapter completion and publication/release remain separate.
