@@ -89,7 +89,7 @@ Panel references are tied to the first sequential narrative-panel run in each ac
 
 ### CHAPTER 004 — THE UNUSUAL VISITOR
 
-- **Source SHA:** `6fdf73db4d2434f9327b8e88b524477e79572281`
+- **Source SHA:** `b824cc73552519dfb791baedae2b5d332fdd427d`
 - **Script:** `09_EPISODES/chapter_004_the_unusual_visitor.md`
 - **Narrative panels found:** 53 sequential panel headings.
 - **Primary locations:** Kurogane apartment  
