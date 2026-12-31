@@ -3,7 +3,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — The Awakening  
 **Block:** II — The Hidden World (Chapters 031–060)  
-**Status:** DRAFT — English-master production script authored under delegated creative development  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates.
 **Narrative panel count:** 60 (within the owner-approved 45–70 range)  
 **Chronology:** Immediate continuation from Chapter 033; exact date, time and elapsed duration remain OPEN.  
 **Primary location:** Eclipse Order candidate facility — evaluation room, movement lane, focus room and controlled-response chamber  
