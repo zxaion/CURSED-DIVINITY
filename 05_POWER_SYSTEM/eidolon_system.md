@@ -70,3 +70,19 @@ It does not grant general anti-magic, automatic adaptation, universal cancellati
 - It is not proof that Akira is an eighth Origin, a direct vessel of Genesis, or a guaranteed counter to the Nameless Subject.
 
 See `13_AI_CONTEXT/PHASE_9_COSMOLOGY_BROKEN_MOON_NULL_GENESIS.md` for the full author-side specification.
+
+## SOLARIUS — first-awakening operating limits (assistant-authored canon, 2027-01-01)
+
+This entry governs Akira's first awakening in Chapters 088–091 only. It does not define later SOLARIUS stages or the complete Origin system.
+
+- **Source:** Akira's latent transformation affinity associated with the Solar Origin, SOLARIUS. The academy has not yet identified or classified the event in-world.
+- **Initial state:** Classic Radiance — an incomplete, body-close amber/gold radiance. It is not armour, a projectile, a healing field, flight, or a sustained aura.
+- **Activation:** At first awakening, Akira consciously follows the internal pulse with his breathing, but cannot reliably start or stop the manifestation. The first event is unstable and not repeatable on command.
+- **Observed output:** A brief radiance around torso/right arm. In Chapter 091, one supervised non-contact event produces a narrow, straight blade-like edge from the open right palm, provisionally called **Radiant Edge**.
+- **Range and duration:** The one observed Radiant Edge event reaches approximately one metre and lasts less than one second. This is an observation, not a mastered specification.
+- **Cost:** Rapid body-heat rise, acute fatigue, and worsening of Akira's existing right-hand fine-motor tremor. It does not heal the left-forearm injury, restore Eidolon control, or remove prior NULL TRACE strain.
+- **Limits:** No repeated strike, sustained output, wide-area effect, remote tracking, free-form shaping, flight, armour mastery, or automatic defence is established.
+- **Failure / counterplay:** Loss of focus may reduce the manifestation but is not a guaranteed shutdown. Distance and sufficiently thick barriers may prevent the narrow edge from reaching a target. Environmental cooling and a shift of attention helped the involuntary flare subside in Chapter 090; this is not yet a universal counter.
+- **Safety boundary:** The Chapter 091 event is one medically supervised, seated, non-contact observation. It does not grant physical-training or combat clearance.
+
+Later SOLARIUS abilities, costs, counters, forms, and mastery remain OPEN until earned and documented.
