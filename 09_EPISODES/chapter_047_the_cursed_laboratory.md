@@ -223,7 +223,7 @@ Turn the ethics established in Chapter 046 into an operational test. A contained
 ### Panel 27
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine turns toward the gallery, acknowledging the distinction.
-**Dialogue:** Seraphine: “That is what the evidence supports so far.”
+**Dialogue:** Seraphine: “Leave the cause open.”
 **SFX:** —
 **Image prompt:** Seraphine calm, professional, glass boundary visible.
 
@@ -300,7 +300,7 @@ Turn the ethics established in Chapter 046 into an operational test. A contained
 ### Panel 38
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine nods once.
-**Dialogue:** Seraphine: “Good. That is the most useful sentence in this room.”
+**Dialogue:** Seraphine: “Then leave it there.”
 **SFX:** —
 **Image prompt:** Seraphine faint approval, understated.
 
@@ -335,7 +335,7 @@ Turn the ethics established in Chapter 046 into an operational test. A contained
 ### Panel 43
 **Camera:** Medium Seraphine.
 **Visual:** Seraphine reads the updated report without linking it to the laboratory sample.
-**Dialogue:** Seraphine: “The readings persist across separate observations.”
+**Dialogue:** Seraphine: “They recur in separate observations.”
 **SFX:** —
 **Image prompt:** Seraphine focused on report, lab background stable.
 
@@ -384,7 +384,7 @@ Turn the ethics established in Chapter 046 into an operational test. A contained
 ### Panel 50
 **Camera:** Final close-up on the district grid beside the sealed sample record, both separated on screen.
 **Visual:** The two records remain side by side but unlinked. The district source field is still blank.
-**Dialogue:** Seraphine (off): “The district file stays open. The sample record stays separate.”
+**Dialogue:** Seraphine (off): “Keep the district report in its own queue.”
 **SFX:** LOW HUM.
 **Image prompt:** Split composition of two unlinked records, no implied causal connection, restrained cliffhanger.
 
