@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panels:** 45 (Panels 01–45, sequential)  
 **Primary location:** Eclipse Order supervised storage annex and public archive reading annex  
 **POV:** Akira Kurogane, with limited Miko perspective/reaction beats
@@ -19,14 +19,14 @@ Introduce Miko as an ancient but incomplete source of knowledge and a natural co
 - Miko is ancient but incomplete, mischievous and food-motivated. It recognizes only a fragment of an old angular symbol and explicitly cannot interpret the missing section.
 - Miko is a known, supervised spirit visitor, not a captured specimen. No one treats the incident as a containment breach.
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. He does not enter restricted areas, perform physical activity, use a power or gain institutional access.
-- Akira's injury continuity, exact approved daily outfit, Soren escort scope and Soren's restricted-registry access suspension remain unchanged. Chapter 038 orientation slot still requires rescheduling.
+- Akira's injury continuity, exact approved daily outfit, Soren escort scope and Soren's restricted-registry access suspension remain unchanged. No replacement orientation session is scheduled after Chapter 038. Any future session requires a new request and approval.
 - Amaya remains missing and off-page in Chapter 044. Her Chapter 043 transfer hold remains unknown to Akira and is not connected to Miko, the symbol, the archive or the ration incident.
 - Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. Keep the three processes separate.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody. Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected.
 
 ## Visual execution contract
 
-- Premium Korean manhwa panel composition with Japanese anime character identity, clean strong lineart and painterly full color.
+- Japanese manga character drawing and acting, vertical Webtoon panel composition, confident linework and painterly full-color anime backgrounds.
 - Miko must match the official design: compact original non-human spirit silhouette; warm persimmon, cream and deep indigo palette; oversized expressive eyes; persimmon-colored hair tuft; small ring of floating paper charms. Do not assign a species or exact age.
 - Miko is small enough to hover among shelves and supplies but remains readable at WEBTOON scale. Keep the paper-charm ring and persimmon tuft consistent in every panel.
 - Akira's owner-approved daily outfit remains exact: predominantly solid-black zip-front hooded jacket, one narrow light stripe on upper back only, plain white crew-neck T-shirt, loose black cargo joggers with side pockets and narrow blue hanging straps, black-white-blue high-top sneakers.
@@ -357,7 +357,7 @@ Introduce Miko as an ancient but incomplete source of knowledge and a natural co
 - Miko is ancient but incomplete, mischievous and food-motivated. It recognizes only a fragment of an old angular symbol and explicitly cannot interpret the missing section.
 - Miko is a known, supervised spirit visitor, not a captured specimen. No one treats the incident as a containment breach.
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. He does not enter restricted areas, perform physical activity, use a power or gain institutional access.
-- Akira's injury continuity, exact approved daily outfit, Soren escort scope and Soren's restricted-registry access suspension remain unchanged. Chapter 038 orientation slot still requires rescheduling.
+- Akira's injury continuity, exact approved daily outfit, Soren escort scope and Soren's restricted-registry access suspension remain unchanged. No replacement orientation session is scheduled after Chapter 038. Any future session requires a new request and approval.
 - Amaya remains missing and off-page in Chapter 044. Her Chapter 043 transfer hold remains unknown to Akira and is not connected to Miko, the symbol, the archive or the ration incident.
 - Chapter 028 Amaya search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. Keep the three processes separate.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody. Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected.
