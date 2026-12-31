@@ -66,7 +66,7 @@ She opens the current reference sheet for the six recognized Eidolon paths.
 The symbol does not match any of the six path marks in the reference set.
 
 ### Panel 16
-Seraphine says: “That rules out a direct match to these six examples. It does not prove a seventh path.”
+Seraphine says: “It isn't one of the six marks in this reference set. We still don't know what it is.”
 
 ### Panel 17
 Akira takes out his Chapter 053 notebook but keeps it closed for a moment.
@@ -108,7 +108,7 @@ Miko offers another possibility: the shape could mark a boundary or a place.
 Akira asks what evidence would distinguish those readings.
 
 ### Panel 30
-Seraphine lists the missing requirements: a longer inscription, a verified source context, and a reliable comparison corpus.
+Seraphine taps the damaged edge. “We need more of the inscription, a trustworthy find location, and other marks to compare.”
 
 ### Panel 31
 The junior researcher proposes a clean digital reconstruction of the damaged edge.
@@ -129,7 +129,7 @@ A separate working layer is created with uncertain strokes shown as dotted lines
 Miko studies the dotted reconstruction. “It looks more complete now.”
 
 ### Panel 37
-Seraphine answers: “It looks more complete because we drew the missing parts. That doesn't make them real.”
+Seraphine answers: “We supplied those strokes. The fragment didn't.”
 
 ### Panel 38
 Akira closes his notebook. “Keep the gaps visible.”
@@ -147,7 +147,7 @@ Seraphine checks the six-path reference once more and adds a note that no direct
 Miko asks whether the symbol is dangerous.
 
 ### Panel 43
-Seraphine says the fragment itself has shown no active response during the documented observation. That is not a universal safety finding.
+Seraphine says the fragment showed no response during this observation. “That's all we can say.”
 
 ### Panel 44
 The fragment remains inside its sealed case. No activation or contact test is authorized.
