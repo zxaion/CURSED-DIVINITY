@@ -22,7 +22,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 - Lucien's official identity and visual anchors remain: 18-year-old male student, pale ash-blond side-swept hair, sapphire-blue eyes, geometric rune focus, sapphire/ivory/ink academy tailoring and short asymmetric mantle.
 - Lucien's skill is genuine. Perfectionism and defensiveness must not erase his technical competence or turn him into a caricature.
 - Arcana is formula-based rune and elemental magic within the six-path Eidolon framework. The construct is controlled and bounded; no new universal rules are established.
-- Soren's escort scope and restricted-registry access suspension remain unchanged. Chapter 038's orientation slot still needs rescheduling.
+- Soren's escort scope and restricted-registry access suspension remain unchanged. No replacement orientation session is scheduled after Chapter 038. Any future session requires a separate request and approval.
 - Amaya remains missing; her exact location, captor identities, message recipient and captivity details remain concealed. Chapter 043 must deliver the planned independent consequence.
 - Chapter 028 search remains pending; Chapter 030 metadata-only provenance comparison remains queued and unperformed; Chapter 031 narrow verified-information request remains pending review. Keep these processes separate.
 - Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
@@ -407,7 +407,7 @@ Introduce Lucien Valcrest through a technically credible Arcana demonstration an
 - Lucien is introduced as a genuinely skilled Arcana prodigy. His insecurity appears when mastery is questioned; he remains technically competent and revises terminology when evidence supports it.
 - Akira identifies a real limitation in the demonstration conditions but does not claim mastery or attempt Arcana. He remains behind the gallery boundary.
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. No medical clearance, diagnosis, recovery event, physical practice, power or status expansion occurs.
-- Soren's escort scope and restricted-registry access suspension remain unchanged; Chapter 038's orientation slot still requires rescheduling.
+- Soren's escort scope and restricted-registry access suspension remain unchanged; No replacement orientation session is scheduled after Chapter 038. Any future session requires a separate request and approval.
 - Amaya remains missing and off-page in this chapter. Chapter 043 carries the first verifiable non-location-specific consequence of her independent decision.
 - The three request processes remain separate and unchanged. Moonveil Pendant remains wrapped, passive, concealed in Akira's closed bag and in his custody.
 - Kael's conditional truce and unidentified sealed-case trace remain unresolved and unconnected to Lucien.
