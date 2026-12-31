@@ -13,11 +13,13 @@
 - Location cues are text-derived; no dedicated environment sheet is implied.
 - Chapter-end state, audit notes and handoff sections are excluded from panel matching.
 
+> **Character-visibility update — 2027-01-01:** For Chapters 065–073, the authoritative panel-by-panel cast and character-sheet list is `11_VISUAL_BIBLE/CH065-073_CHARACTER_VISIBILITY_MATRIX.md`. This index predates the visual-lock expansion and may retain older speaker/mention candidates. The active Field 6 and matching Field 13 in each `CH065–CH073_VISUAL_EXECUTION_LOCKS.md` take precedence.
+
 ## Panel map
 
 ### chapter 071 the cost of failure
 
-Source: `09_EPISODES/chapter_071_the_cost_of_failure.md` · Blob SHA: `987ff0123d00672add48a9ac585d58e7850523f4` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_071_the_cost_of_failure.md` · Blob SHA: `e072905ab7c0eb2f0725f9684373882c8bbcec0f` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
@@ -74,7 +76,7 @@ Source: `09_EPISODES/chapter_071_the_cost_of_failure.md` · Blob SHA: `987ff0123
 
 ### chapter 072 null trace
 
-Source: `09_EPISODES/chapter_072_null_trace.md` · Blob SHA: `9da43cb873c05b5ae1336e1b6d8da7bf5f611899` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_072_null_trace.md` · Blob SHA: `8b742aef936ca17bd3cea51d63a69d326ea866dc` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
@@ -131,7 +133,7 @@ Source: `09_EPISODES/chapter_072_null_trace.md` · Blob SHA: `9da43cb873c05b5ae1
 
 ### chapter 073 the unstable trace
 
-Source: `09_EPISODES/chapter_073_the_unstable_trace.md` · Blob SHA: `83e9fb38be8cb3c7c5bbdfac98be23d9718263f4` · Unique panel IDs: **48**
+Source: `09_EPISODES/chapter_073_the_unstable_trace.md` · Blob SHA: `d30c3e16dc8e2e7d6d9ad9d7cfa448f15d864ad8` · Unique panel IDs: **48**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
