@@ -1,7 +1,7 @@
 # CHAPTER 050 — CURSED SPIRIT — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated creative authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_050_cursed_spirit.md` — SHA `13f4d1b376a2944209dbf123cf77d3b92cf744d0`
+**Source master:** `09_EPISODES/chapter_050_cursed_spirit.md` — SHA `d6389d2f6e6cbef503fd69eb00fc0c2e290f3ad8`
 **Coverage:** 52 sequential narrative panels; one matching 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and full-color manga illustration with painterly anime-film backgrounds.
 **Primary locations:** Unnamed abandoned service district, underground maintenance stairwell and corridor; one deliberately non-identifying parallel administrative space in Amaya's thread.
