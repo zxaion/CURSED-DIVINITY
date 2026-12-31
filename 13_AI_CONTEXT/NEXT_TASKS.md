@@ -1737,3 +1737,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Add character voice cards and the 453-row panel-level character visibility matrix; refresh adjacent asset-dependency map source SHAs.
 - [ ] Artwork generation, lettering, final rendered-panel QC, binary asset archival, chapter completion and publisher/release approval remain separate pending gates.
 - **Next working batch:** Chapters 074–082. The active scripts already exist; audit them against current canon and Chapter 073/083 adjacency before revising. Preserve Natsuki's debut and Counterstep limits, Akira's post-NULL TRACE restrictions, and the unresolved Chapter 080 intrusion evidence. Do not infer artwork approval from script/lock status.
+
+## Chapters 074–082 closeout — 2027-01-01
+- [x] Audit Chapters 074–082 against canon, continuation guidance, character-state ledger, relevant character registers and adjacent Chapters 073/083.
+- [x] Add Amaya's four-panel Chapter 074 agency beat without identifying her location, recipient or destination or connecting her sketch to unrelated evidence.
+- [x] Correct Reina Ashford's first-appearance continuity to Chapter 040 in the Batch 01 register and Chapter 076.
+- [x] Preserve Natsuki's fallible Counterstep, Akira's written-only bracket and all post-NULL TRACE restrictions.
+- [x] Preserve the Chapter 077 equipment storage failure as separate from the Chapter 080 intrusion.
+- [x] Resolve the Chapter 080–081 false-student identity as Shunpei Kanda while leaving intermediary, final recipient and Black Seraphim membership unconfirmed.
+- [x] Preserve Nao Fujita as unaccounted for at the end of Chapter 082 without assuming abduction or injury.
+- [x] Create 454 matching 16-field visual locks (7,264 fields) and verify panel sequence, field count, Field 6/13, character-sheet paths, background levels and source SHAs.
+- [x] Create the 454-row panel-by-panel character visibility matrix and voice cards; refresh the Chapter 074–082 dependency-map rows.
+- [ ] Artwork generation, lettering, final rendered-panel QC, binary asset archival, chapter completion and publisher/release approval remain separate pending gates.
+- **Next working batch:** Chapters 083–091. Begin with the full Chapter 083 audit and read adjacent Chapter 082/092, then follow the active story scripts and character-state ledger. Preserve the sealed-hall situation and Nao Fujita's unresolved whereabouts; do not infer the intruder's larger operation or connect Amaya's partial sketch to the academy case.
