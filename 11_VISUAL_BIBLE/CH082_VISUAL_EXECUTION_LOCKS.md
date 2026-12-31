@@ -1,6 +1,6 @@
 # CH082 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_082_emergency_bell.md` — SHA `7fe29d70e8eba87bb198c4826e937251298bebec`
+**Source master:** `09_EPISODES/chapter_082_emergency_bell.md` — SHA `e446355df6142aa7b36fdd7c50995c98ca34fc11`
 **Scope:** 50 narrative panels; exactly 16 fields per panel.
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling.
 **Environment references:** TEXT-LOCK ONLY — no approved recurring academy environment sheet is verified.
