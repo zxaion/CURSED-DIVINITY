@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 005  
-**Script status:** CANON — creator-approved audit status for Chapters 001–009 (2026-12-29); this status supersedes any prior DRAFT label for written story canon/script scope only. Artwork, lettering, visual QC, archival and publication release remain separate gates.
+**Script status:** CANON — assistant-authored revision under the owner's direct 2026-12-31 direction and delegated creative authority; this revision supersedes the previous narrative/dialogue snapshot. Artwork, lettering, visual QC, and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** Neighborhood street / pedestrian crossing / Kurogane apartment  
@@ -307,7 +307,7 @@ Use the approved Japanese manga / Japanese manga illustration with vertical Webt
 ### PANEL 35
 - **Camera:** Medium tracking shot.
 - **Visual:** Akira walks home more slowly than before, his attention returning to his fingertips.
-- **Dialogue:** Akira (thought): “I saw it. I know I saw it.”
+- **Dialogue:** Akira (thought): “What was that?”
 - **SFX:** Footsteps.
 - **Image prompt:** Vertical tracking shot of Akira walking alone along a city sidewalk, glancing at his fingertips, thoughtful and unsettled, late-afternoon light, no text.
 
@@ -1769,7 +1769,7 @@ This pass clarifies staging, camera, expression, environmental continuity, and i
 10. **Lighting / palette:** Late-afternoon natural exterior light, soft neutral sky fill, ordinary neighborhood colors.
 
 11. **Motion / effects:** Only the physical motion stated in the panel: Footsteps.. No decorative speed lines or supernatural energy. No aura, curse, glyph, magic, energy beam or added supernatural effect unless explicitly present in the original beat; for these chapters, no such power effect is permitted.
-12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “I saw it. I know I saw it.”. SFX/ambience: Footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
+12. **Dialogue / narration / SFX:** Dialogue/narration: Akira (thought): “What was that?”. SFX/ambience: Footsteps.. Preserve exact source wording, speaker, punctuation and order; add all lettering separately. Do not render text, balloons or SFX glyphs in artwork.
 13. **Self-contained image-generation prompt:** “Japanese manga visual language; expressive manga character acting, confident variable-weight ink linework, full-color manga rendering and polished painterly anime backgrounds; vertical Webtoon scroll paneling only. Neighborhood sidewalk on Akira's route home, late afternoon; exterior tracking view. Medium tracking shot. Akira walks home more slowly than before, his attention returning to his fingertips. Akira Kurogane must match the approved character sheet and canonical daily outfit: solid-black zip-front hooded jacket, plain white crew-neck T-shirt, black cargo joggers with narrow blue hanging straps, black-white-blue high-top sneakers; layered deep-black hair and deep-black eyes. Visible props and environment only: Akira walking alone with his shoulder bag on the same shoulder; sidewalk and ordinary neighborhood frontage only. No crossing crack, crossing signal, commuter, apartment interior, or home furniture. Late-afternoon natural exterior light, soft neutral sky fill, ordinary neighborhood colors. If the right hand is visible, the tiny residue remains on the tips of the RIGHT index and middle fingers; do not enlarge it. One frozen instant. No rendered text, dialogue, speech balloons, SFX letters, readable signage or UI, logos, or watermark. No attacker, creature, projectile, aura, glyph, wound, or new power effect.”
 
 
