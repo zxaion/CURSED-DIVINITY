@@ -6,7 +6,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — THE BROKEN MOON  
 **Chapter:** 009  
-**Script status:** CANON — creator-approved audit revision (2026-12-29). This approval covers the narrative script and synchronized visual specifications only; artwork, lettering, archival, and publication release remain separate production gates.  
+**Script status:** CANON — assistant-authored revision under the owner's direct 2026-12-31 direction and delegated creative authority; this revision supersedes the previous narrative/dialogue snapshot. Artwork, lettering, visual QC, and publication remain separate gates.
 **Outline source:** `08_STORY_ARCS/saga_01_the_broken_moon_detailed_outline.md`  
 **Target:** 50 panels · vertical scroll · English master  
 **Primary locations:** quiet public pedestrian arcade / arcade exit / city street  
@@ -453,8 +453,8 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 37
 - **Camera:** Close-up.
-- **Visual:** Outside the arcade, Akira catches his breath and turns his gaze back over his shoulder.
-- **Dialogue:** Akira (thought): “That was not human.”
+- **Visual:** Outside the arcade, Akira catches two uneven breaths. His fingers keep trembling until he closes them into a fist.
+- **Dialogue:** NONE
 - **SFX:** Traffic
 - **Image prompt:** Close-up of Akira outside under street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Keep the crop on his face and upper torso, with a low-detail background. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
@@ -596,8 +596,8 @@ Akira survives through a desperate environmental choice, not a new power or comb
 
 ### PANEL 50
 - **Camera:** Final wide.
-- **Visual:** Far across the city, an upper apartment window is lit. The stranger's voice carries over the cut, though its source remains visually unconfirmed.
-- **Dialogue:** Stranger (off-panel): “The moon-blood is still there.”
+- **Visual:** Akira keeps the phone to his ear. Far across the city, one apartment window stays lit; the call continues unanswered.
+- **Dialogue:** NONE
 - **SFX:** —
 - **Image prompt:** Final vertical cinematic city nightfall shot, one illuminated apartment window among many, ominous restrained atmosphere, no figure reveal. Japanese manga visual language and Japanese manga character acting; full-color manga illustration with expressive linework and variable-weight ink contours; vertical Webtoon scroll panel composition only. No generated lettering, dialogue, balloons, SFX text, readable UI, logos, or watermark.
 - **Visual execution detail:**
@@ -1938,7 +1938,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 37 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P37. Outside the arcade, Akira catches his breath and turns his gaze back over his shoulder. Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P37. Outside the arcade, Akira catches two uneven breaths. His fingers keep trembling until he closes them into a fist. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Compact portrait close-up/insert; reserve negative space around the focal face, hand, reflection, or object. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -1960,7 +1960,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No added visual effects; ordinary street ambience only.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Akira (thought): “That was not human.” Exact SFX/ambience: Traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: NONE Exact SFX/ambience: Traffic. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Close-up of Akira Kurogane outside under neutral street lighting, shaken and catching his breath, gaze angled just off-frame behind him. Crop to face and upper torso. Use approved Akira identity reference for face and hair only: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Background is an indistinct low-detail night street blur with soft storefront bokeh. BG-1. Japanese manga facial acting, full-color manga illustration and confident variable-weight linework; vertical Webtoon close-up crop only; no lettering, text, logo or watermark.
 
@@ -2380,7 +2380,7 @@ This production layer is subordinate to the main script and does not create stor
 
 ### PANEL 50 — 16-FIELD VISUAL LOCK
 
-1. **Panel ID and story beat:** CH009-P50. Far across the city, an upper apartment window is lit. The stranger's voice carries over the cut, though its source remains visually unconfirmed. Purpose: preserve this exact narrative beat without adding a new event or explanation.
+1. **Panel ID and story beat:** CH009-P50. Akira keeps the phone to his ear. Far across the city, one apartment window stays lit; the call continues unanswered. Purpose: preserve this exact narrative beat without adding a new event or explanation.
 
 2. **Scroll function and format:** Portrait Webtoon narrative panel; preserve the spatial read and mobile scroll rhythm. Webtoon governs layout and reading flow only; drawing and acting remain Japanese manga.
 
@@ -2402,7 +2402,7 @@ This production layer is subordinate to the main script and does not create stor
 
 11. **Motion and effects:** No additional effects beyond the exact source action; use NONE where the frame is still.
 
-12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: Stranger (off-panel): “The moon-blood is still there.” Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
+12. **Dialogue / narration / SFX:** Exact dialogue and speaker order: NONE Exact SFX/ambience: —. Add lettering in post-production in English; preserve the source wording and speaker labels exactly.
 
 13. **Image-generation prompt:** Final vertical city shot at nightfall, generic residential blocks with several ordinary windows and one upper apartment window softly illuminated. No person, silhouette or figure is visible; no building or residence is identifiable. Japanese manga visual storytelling; Webtoon vertical cut; no text. Camera: Final wide.. No visible character/action; the off-panel voice carries over the cut. Visible: No character visible; the stranger is off-panel and unlocated. Location: Generic city residential skyline at nightfall; exact building and window identity remain OPEN. Visible props: Ordinary apartment windows only; one upper window illuminated. Background BG-3: The final city/window cut establishes distance while preserving the source's unknown location.. Show a few apartment blocks/windows, but do not identify a residence or show a figure. Japanese manga character drawing and visual storytelling; expressive acting and confident variable-weight linework; vertical Webtoon scroll paneling only; full-color manga illustration; one captured instant; no generated dialogue, lettering, balloons, SFX text, readable signage/UI, logo or watermark.
 
