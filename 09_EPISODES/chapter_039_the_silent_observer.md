@@ -2,7 +2,7 @@
 
 **Series:** SEVEN SAGA  
 **Saga / Block:** Saga I — The Hidden World  
-**Script status:** English-master production draft  
+**Script status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panel count:** 52  
 **Continuity position:** Immediately follows Chapter 038 — The Stopping Point  
 **Primary function:** Introduce Kael Veyron through behavior and establish his independent evidence-protection agenda without disclosing his history or the Forced Soul Covenant.  
@@ -14,7 +14,7 @@ Akira notices a quiet young man observing the candidate floor and the movement o
 
 Akira catches a small inconsistency in Kael's route: Kael's attention follows the reflected movement of a sealed case while his feet are already positioned toward a different corridor, suggesting he is tracking the route's handoff point rather than the case itself. Akira follows only within the designated common-area route and stops at the public boundary when Kael moves toward a restricted corridor.
 
-Kael notices him immediately. Their conversation is guarded, occasionally dry, and deliberately incomplete. Kael has a limited page bearing Akira's provisional status, but the method by which he obtained it is not revealed. He knows the term “Black Seraphim,” yet gives no explanation of his past. He warns Akira that institutional records and truth are not necessarily identical.
+Kael notices him immediately. Their conversation is guarded, occasionally dry, and deliberately incomplete. Kael has a limited page bearing Akira's provisional status, but the method by which he obtained it is not revealed. He knows the term “Black Seraphim,” yet gives no explanation of his past. He warns Akira that a clean record can still leave out the part that matters.
 
 A narrow conditional truce forms: Akira will not escalate Kael's presence as a confirmed violation based on suspicion alone, but he will report any concrete threat or safety breach. In return, Kael will share only information he can verify. This is not friendship, recruitment, or a promise of loyalty.
 
@@ -30,7 +30,7 @@ The closing beat belongs to Kael. He notices a faint trace pattern on a sealed d
 - The trace pattern on the sealed case is not identified as Kael's Covenant trace, a prepared relay, an artifact, or a Black Seraphim mark. It remains a visual clue of unknown origin.
 - Akira remains a provisional supervised observer only. He is not a field candidate, combat trainee, or Eclipse Order member.
 - Akira remains in designated common areas with Soren as escort. He does not cross the restricted corridor boundary, enter staff-only areas, touch a sealed case, inspect restricted records, or move unsupervised.
-- The Chapter 038 orientation slot still requires rescheduling. That consequence does not revoke Akira's provisional observer status or grant a new access window. This chapter occurs during an already authorized escorted transit through a common area; do not assign an exact date or imply the lost slot has been restored.
+- The Chapter 038 orientation session ended without a replacement appointment. Any future session requires a separate request and approval; this chapter's escorted common-area transit does not reopen it.
 - Soren's independent restricted-registry access suspension remains active. He may escort Akira within his permitted scope but does not access or disclose restricted records.
 - Akira remains Stage 0 and unclassified: no registered Eidolon path, no reliable supernatural ability, no supernatural perception, and no NULL SIGHT or NULL GENESIS activation.
 - Akira's established injury profile remains unresolved. No physical practice, partner drill, lifting, carrying, medical test, diagnosis, treatment, or recovery timeline is introduced.
@@ -316,7 +316,7 @@ The closing beat belongs to Kael. He notices a faint trace pattern on a sealed d
 ### PANEL 32
 - **Camera:** Close-up on Akira.
 - **Visual:** Akira does not accept the bait. His eyes remain on Kael.
-- **Dialogue / narration:** Akira: “I let the rules define where I stand. Not what I think.”
+- **Dialogue / narration:** Akira: “The rules tell me where I can stand. That's it.”
 - **SFX:** —
 - **Image prompt:** Akira answering calmly, firm expression, public boundary visible in soft background.
 - **Visual execution:** This line echoes Chapter 038's lesson without repeating its dialogue.
@@ -340,7 +340,7 @@ The closing beat belongs to Kael. He notices a faint trace pattern on a sealed d
 ### PANEL 35
 - **Camera:** Close-up on Kael.
 - **Visual:** Kael glances toward the closed restricted door, then returns his gaze to Akira.
-- **Dialogue / narration:** Kael: “A route that should not exist on the record.”
+- **Dialogue / narration:** Kael: “A route the file doesn't account for.”
 - **SFX:** —
 - **Image prompt:** Kael looking toward a closed restricted corridor door, guarded expression, no supernatural effects.
 - **Visual execution:** This establishes an independent investigation without revealing the route or record.
@@ -491,7 +491,7 @@ The closing beat belongs to Kael. He notices a faint trace pattern on a sealed d
 - Kael notices an unfamiliar faint trace pattern on the sealed document case and changes his route. The trace is not identified or connected to any known faction, artifact, or Covenant.
 - Akira remains provisional supervised observer only, Stage 0 and unclassified. He does not enter restricted space, touch the case, or gain new access.
 - Soren's restricted-registry access suspension remains active. His escort role and authority do not expand.
-- Akira's Chapter 038 orientation slot still requires rescheduling; this chapter does not silently restore it.
+- No replacement orientation session is scheduled after Chapter 038. Any future session requires a new request and approval.
 - No physical training, medical event, diagnosis, or injury recovery change occurs.
 - Amaya remains missing and off-page. No location, condition, captor, message recipient, or direct captivity sequence is shown. Her independent first consequence must appear by Chapter 043 through a separate, verifiable, non-location-specific trace. Do not connect her to the case mark without evidence.
 - The Chapter 028 Amaya search remains pending; the Chapter 030 metadata-only provenance comparison remains queued and unperformed; the Chapter 031 narrow request remains pending review. All three processes remain separate.
