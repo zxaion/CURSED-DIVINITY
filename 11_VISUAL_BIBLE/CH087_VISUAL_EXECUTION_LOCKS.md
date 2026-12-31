@@ -1,16 +1,820 @@
 # CH087 VISUAL EXECUTION LOCKS
 
 **Source master:** `09_EPISODES/chapter_087_the_first_origin.md` — SHA `e6de43f0a23c155c198e9be3f82f5ce5f69cc155`
-**Scope:** 0 narrative panels; exactly 16 fields per panel.
-**Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling.
-**Character visibility:** Field 6 lists visible recurring characters only. Field 13 repeats exact reference paths. Anonymous students/staff remain generic.
-**Environment references:** No approved recurring academy or medical-ward environment sheet verified. Use TEXT-LOCK ONLY; do not invent reference filenames.
-**Background policy:** Selective BG-0–BG-3; no blanket detailed backgrounds.
+**Scope:** 45 panels; exactly 16 fields per panel.
+**Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
+**Character visibility:** Field 6 names visible recurring cast; Field 13 repeats exact reference paths. No verified medical-ward environment sheet; TEXT-LOCK ONLY.
+**Special continuity:** Chapter 087 internal perception is not a physical location and contains no additional being. Chapter 086 Amaya scene keeps the room anonymous.
 
+### CH087-P01
+1. **Panel ID and story beat:** CH087-P01. Darkness. A low, steady pulse sounds once.. Purpose: execute this source beat.
+2. **Scroll function and format:** Tall establishing, 4:5. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** Darkness. A low, steady pulse sounds once.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Darkness. A low, steady pulse sounds once.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Opening beat; establish internal or medical setting.. Current: Darkness. A low, steady pulse sounds once.. Next: Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an intern. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
 
+### CH087-P02
+1. **Panel ID and story beat:** CH087-P02. Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an internal dreamlike perception, not his physical room.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-3**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an internal dreamlike perception, not his physical room.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an internal dreamlike perception, not his physical room.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-3. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Darkness. A low, steady pulse sounds once.. Current: Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an internal dreamlike perception, not his physical room.. Next: He looks down. A thin gold line runs across the ground and stops at his feet.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-3 background; no extra entity, text or effects.
 
-## End-state / QA
-- 0/0 panels represented.
-- Exactly 16 numbered fields per panel.
-- Source SHA synchronized at creation.
-- Artwork, lettering, final visual QC, archival and publication remain separate gates.
+### CH087-P03
+1. **Panel ID and story beat:** CH087-P03. He looks down. A thin gold line runs across the ground and stops at his feet.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** He looks down. A thin gold line runs across the ground and stops at his feet.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: He looks down. A thin gold line runs across the ground and stops at his feet.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an intern. Current: He looks down. A thin gold line runs across the ground and stops at his feet.. Next: Akira turns. No one stands behind him.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P04
+1. **Panel ID and story beat:** CH087-P04. Akira turns. No one stands behind him.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira turns. No one stands behind him.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira turns. No one stands behind him.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: He looks down. A thin gold line runs across the ground and stops at his feet.. Current: Akira turns. No one stands behind him.. Next: A distant circular shape hangs in the darkness, its center dim.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P05
+1. **Panel ID and story beat:** CH087-P05. A distant circular shape hangs in the darkness, its center dim.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** A distant circular shape hangs in the darkness, its center dim.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: A distant circular shape hangs in the darkness, its center dim.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira turns. No one stands behind him.. Current: A distant circular shape hangs in the darkness, its center dim.. Next: Akira takes one step toward it.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P06
+1. **Panel ID and story beat:** CH087-P06. Akira takes one step toward it.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira takes one step toward it.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira takes one step toward it.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: A distant circular shape hangs in the darkness, its center dim.. Current: Akira takes one step toward it.. Next: The circle brightens at its outer edge. A few broken rays appear.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P07
+1. **Panel ID and story beat:** CH087-P07. The circle brightens at its outer edge. A few broken rays appear.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The circle brightens at its outer edge. A few broken rays appear.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The circle brightens at its outer edge. A few broken rays appear.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira takes one step toward it.. Current: The circle brightens at its outer edge. A few broken rays appear.. Next: Akira squints.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P08
+1. **Panel ID and story beat:** CH087-P08. Akira squints.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira squints.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira squints.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The circle brightens at its outer edge. A few broken rays appear.. Current: Akira squints.. Next: No voice answers.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P09
+1. **Panel ID and story beat:** CH087-P09. No voice answers.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** No voice answers.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: No voice answers.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira squints.. Current: No voice answers.. Next: The circle expands, filling more of his view.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P10
+1. **Panel ID and story beat:** CH087-P10. The circle expands, filling more of his view.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The circle expands, filling more of his view.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The circle expands, filling more of his view.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: No voice answers.. Current: The circle expands, filling more of his view.. Next: A pattern forms inside it: a central disc surrounded by uneven radial marks.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P11
+1. **Panel ID and story beat:** CH087-P11. A pattern forms inside it: a central disc surrounded by uneven radial marks.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** A pattern forms inside it: a central disc surrounded by uneven radial marks.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: A pattern forms inside it: a central disc surrounded by uneven radial marks.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The circle expands, filling more of his view.. Current: A pattern forms inside it: a central disc surrounded by uneven radial marks.. Next: Akira raises his right hand. The fingers shake.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P12
+1. **Panel ID and story beat:** CH087-P12. Akira raises his right hand. The fingers shake.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira raises his right hand. The fingers shake.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira raises his right hand. The fingers shake.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: A pattern forms inside it: a central disc surrounded by uneven radial marks.. Current: Akira raises his right hand. The fingers shake.. Next: The pattern responds with a brief pulse.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P13
+1. **Panel ID and story beat:** CH087-P13. The pattern responds with a brief pulse.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The pattern responds with a brief pulse.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The pattern responds with a brief pulse.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira raises his right hand. The fingers shake.. Current: The pattern responds with a brief pulse.. Next: The surface beneath his feet warms to a pale gold.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P14
+1. **Panel ID and story beat:** CH087-P14. The surface beneath his feet warms to a pale gold.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The surface beneath his feet warms to a pale gold.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The surface beneath his feet warms to a pale gold.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The pattern responds with a brief pulse.. Current: The surface beneath his feet warms to a pale gold.. Next: Akira looks over his shoulder. The space behind him remains empty.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P15
+1. **Panel ID and story beat:** CH087-P15. Akira looks over his shoulder. The space behind him remains empty.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira looks over his shoulder. The space behind him remains empty.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira looks over his shoulder. The space behind him remains empty.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The surface beneath his feet warms to a pale gold.. Current: Akira looks over his shoulder. The space behind him remains empty.. Next: The circle contracts sharply.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P16
+1. **Panel ID and story beat:** CH087-P16. The circle contracts sharply.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The circle contracts sharply.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The circle contracts sharply.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira looks over his shoulder. The space behind him remains empty.. Current: The circle contracts sharply.. Next: A thin line of light crosses his chest and vanishes.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P17
+1. **Panel ID and story beat:** CH087-P17. A thin line of light crosses his chest and vanishes.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** A thin line of light crosses his chest and vanishes.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: A thin line of light crosses his chest and vanishes.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The circle contracts sharply.. Current: A thin line of light crosses his chest and vanishes.. Next: Akira drops to one knee. The ground does not crack.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P18
+1. **Panel ID and story beat:** CH087-P18. Akira drops to one knee. The ground does not crack.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira drops to one knee. The ground does not crack.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira drops to one knee. The ground does not crack.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: A thin line of light crosses his chest and vanishes.. Current: Akira drops to one knee. The ground does not crack.. Next: He catches his balance with his right hand.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P19
+1. **Panel ID and story beat:** CH087-P19. He catches his balance with his right hand.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** He catches his balance with his right hand.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: He catches his balance with his right hand.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira drops to one knee. The ground does not crack.. Current: He catches his balance with his right hand.. Next: The circle returns, now clearly visible as a solar symbol.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P20
+1. **Panel ID and story beat:** CH087-P20. The circle returns, now clearly visible as a solar symbol.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The circle returns, now clearly visible as a solar symbol.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The circle returns, now clearly visible as a solar symbol.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: He catches his balance with his right hand.. Current: The circle returns, now clearly visible as a solar symbol.. Next: Akira studies its broken outer ring.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P21
+1. **Panel ID and story beat:** CH087-P21. Akira studies its broken outer ring.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira studies its broken outer ring.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira studies its broken outer ring.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The circle returns, now clearly visible as a solar symbol.. Current: Akira studies its broken outer ring.. Next: The symbol gives no answer.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P22
+1. **Panel ID and story beat:** CH087-P22. The symbol gives no answer.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The symbol gives no answer.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The symbol gives no answer.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira studies its broken outer ring.. Current: The symbol gives no answer.. Next: A warm pulse moves from the symbol toward him, stopping short of contact.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P23
+1. **Panel ID and story beat:** CH087-P23. A warm pulse moves from the symbol toward him, stopping short of contact.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** A warm pulse moves from the symbol toward him, stopping short of contact.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: A warm pulse moves from the symbol toward him, stopping short of contact.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The symbol gives no answer.. Current: A warm pulse moves from the symbol toward him, stopping short of contact.. Next: Akira doesn't reach for it.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P24
+1. **Panel ID and story beat:** CH087-P24. Akira doesn't reach for it.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira doesn't reach for it.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira doesn't reach for it.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: A warm pulse moves from the symbol toward him, stopping short of contact.. Current: Akira doesn't reach for it.. Next: The pulse slows. The symbol dims.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P25
+1. **Panel ID and story beat:** CH087-P25. The pulse slows. The symbol dims.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The pulse slows. The symbol dims.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The pulse slows. The symbol dims.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira doesn't reach for it.. Current: The pulse slows. The symbol dims.. Next: The empty space behind the circle remains featureless. No figure appears.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P26
+1. **Panel ID and story beat:** CH087-P26. The empty space behind the circle remains featureless. No figure appears.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The empty space behind the circle remains featureless. No figure appears.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The empty space behind the circle remains featureless. No figure appears.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The pulse slows. The symbol dims.. Current: The empty space behind the circle remains featureless. No figure appears.. Next: Akira's view narrows around the central disc.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P27
+1. **Panel ID and story beat:** CH087-P27. Akira's view narrows around the central disc.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira's view narrows around the central disc.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira's view narrows around the central disc.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The empty space behind the circle remains featureless. No figure appears.. Current: Akira's view narrows around the central disc.. Next: The outer rays become indistinct.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P28
+1. **Panel ID and story beat:** CH087-P28. The outer rays become indistinct.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The outer rays become indistinct.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The outer rays become indistinct.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira's view narrows around the central disc.. Current: The outer rays become indistinct.. Next: He tries to step forward. His leg doesn't move.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P29
+1. **Panel ID and story beat:** CH087-P29. He tries to step forward. His leg doesn't move.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-0**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** He tries to step forward. His leg doesn't move.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: He tries to step forward. His leg doesn't move.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-0. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The outer rays become indistinct.. Current: He tries to step forward. His leg doesn't move.. Next: The light draws inward, leaving only a small amber point.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-0 background; no extra entity, text or effects.
+
+### CH087-P30
+1. **Panel ID and story beat:** CH087-P30. The light draws inward, leaving only a small amber point.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The light draws inward, leaving only a small amber point.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The light draws inward, leaving only a small amber point.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: He tries to step forward. His leg doesn't move.. Current: The light draws inward, leaving only a small amber point.. Next: Akira reaches once, but the point fades before his fingers touch it.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P31
+1. **Panel ID and story beat:** CH087-P31. Akira reaches once, but the point fades before his fingers touch it.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Internal dreamlike perception — abstract pale plane and dark void; exact time not specified.
+4. **POV and camera:** Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira reaches once, but the point fades before his fingers touch it.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Internal dreamlike perception — abstract pale plane and dark void; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Pale gold symbol light against deep neutral darkness; no celestial landscape or extra symbols.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira reaches once, but the point fades before his fingers touch it.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Internal dreamlike perception — abstract pale plane and dark void. Camera: Close-up or medium subjective view inside the abstract perception; no external observer, no figure behind the symbol. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: pale gold against dark neutral void. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The light draws inward, leaving only a small amber point.. Current: Akira reaches once, but the point fades before his fingers touch it.. Next: He wakes abruptly in the medical ward.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P32
+1. **Panel ID and story beat:** CH087-P32. He wakes abruptly in the medical ward.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** He wakes abruptly in the medical ward.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: He wakes abruptly in the medical ward.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira reaches once, but the point fades before his fingers touch it.. Current: He wakes abruptly in the medical ward.. Next: His breathing is quick. The monitor shows a brief rise, then settles.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
+
+### CH087-P33
+1. **Panel ID and story beat:** CH087-P33. His breathing is quick. The monitor shows a brief rise, then settles.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** His breathing is quick. The monitor shows a brief rise, then settles.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: His breathing is quick. The monitor shows a brief rise, then settles.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: He wakes abruptly in the medical ward.. Current: His breathing is quick. The monitor shows a brief rise, then settles.. Next: The nurse checks the bedside.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P34
+1. **Panel ID and story beat:** CH087-P34. The nurse checks the bedside.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The nurse checks the bedside.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The nurse checks the bedside.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: His breathing is quick. The monitor shows a brief rise, then settles.. Current: The nurse checks the bedside.. Next: Akira looks at his right palm.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
+
+### CH087-P35
+1. **Panel ID and story beat:** CH087-P35. Akira looks at his right palm.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira looks at his right palm.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira looks at his right palm.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The nurse checks the bedside.. Current: Akira looks at his right palm.. Next: No light remains on his skin.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
+
+### CH087-P36
+1. **Panel ID and story beat:** CH087-P36. No light remains on his skin.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** No light remains on his skin.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: No light remains on his skin.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira looks at his right palm.. Current: No light remains on his skin.. Next: He looks toward Elowen, who has been waiting outside the room.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
+
+### CH087-P37
+1. **Panel ID and story beat:** CH087-P37. He looks toward Elowen, who has been waiting outside the room.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+7. **Pose and action:** He looks toward Elowen, who has been waiting outside the room.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: He looks toward Elowen, who has been waiting outside the room.. Visible cast: Elowen Calder. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: No light remains on his skin.. Current: He looks toward Elowen, who has been waiting outside the room.. Next: Elowen steps closer.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
+
+### CH087-P38
+1. **Panel ID and story beat:** CH087-P38. Elowen steps closer.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+7. **Pose and action:** Elowen steps closer.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Elowen steps closer.. Visible cast: Elowen Calder. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or hand action; midground: Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: He looks toward Elowen, who has been waiting outside the room.. Current: Elowen steps closer.. Next: Akira hesitates.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P39
+1. **Panel ID and story beat:** CH087-P39. Akira hesitates.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira hesitates.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira hesitates.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Elowen steps closer.. Current: Akira hesitates.. Next: The physician reviews the overnight trace.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
+
+### CH087-P40
+1. **Panel ID and story beat:** CH087-P40. The physician reviews the overnight trace.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The physician reviews the overnight trace.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The physician reviews the overnight trace.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira hesitates.. Current: The physician reviews the overnight trace.. Next: Elowen looks at the trace, then at Akira.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P41
+1. **Panel ID and story beat:** CH087-P41. Elowen looks at the trace, then at Akira.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Elowen Calder: exact approved appearance and clothing as depicted in the referenced character sheet; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png`.
+7. **Pose and action:** Elowen looks at the trace, then at Akira.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Elowen looks at the trace, then at Akira.. Visible cast: Akira Kurogane, Elowen Calder. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane / Elowen Calder in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The physician reviews the overnight trace.. Current: Elowen looks at the trace, then at Akira.. Next: Akira turns toward the window. Morning light reaches the edge of the bed.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P42
+1. **Panel ID and story beat:** CH087-P42. Akira turns toward the window. Morning light reaches the edge of the bed.. Purpose: execute this source beat.
+2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira turns toward the window. Morning light reaches the edge of the bed.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira turns toward the window. Morning light reaches the edge of the bed.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Elowen looks at the trace, then at Akira.. Current: Akira turns toward the window. Morning light reaches the edge of the bed.. Next: The gold reflection in the glass looks ordinary now.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
+
+### CH087-P43
+1. **Panel ID and story beat:** CH087-P43. The gold reflection in the glass looks ordinary now.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** The gold reflection in the glass looks ordinary now.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The gold reflection in the glass looks ordinary now.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira turns toward the window. Morning light reaches the edge of the bed.. Current: The gold reflection in the glass looks ordinary now.. Next: Akira closes his eyes again, but the symbol does not return.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P44
+1. **Panel ID and story beat:** CH087-P44. Akira closes his eyes again, but the symbol does not return.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
+5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or additional costume; reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
+7. **Pose and action:** Akira closes his eyes again, but the symbol does not return.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira closes his eyes again, but the symbol does not return.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: The gold reflection in the glass looks ordinary now.. Current: Akira closes his eyes again, but the symbol does not return.. Next: On the medical monitor, the final trace is flat and ordinary.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+### CH087-P45
+1. **Panel ID and story beat:** CH087-P45. On the medical monitor, the final trace is flat and ordinary.. Purpose: execute this source beat.
+2. **Scroll function and format:** Short insert, 5:4. Maintain scroll rhythm.
+3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
+4. **POV and camera:** Close-up/insert, eye-level to object plane; preserve established medical-room axis.
+5. **Composition and blocking:** Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-1**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff remain generic; no invented identity.
+7. **Pose and action:** On the medical monitor, the final trace is flat and ordinary.. One captured instant; preserve hand choice, limb position and contact.
+8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
+9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
+10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
+11. **Motion and effects:** NONE.
+12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: On the medical monitor, the final trace is flat and ordinary.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
+15. **Continuity handoff:** Previous: Akira closes his eyes again, but the symbol does not return.. Current: On the medical monitor, the final trace is flat and ordinary.. Next: Final beat; preserve end-state.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
+
+## QA
+45/45 panels represented; one 16-field lock per panel. Artwork and publication gates remain separate.
