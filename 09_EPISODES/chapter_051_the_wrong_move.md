@@ -34,7 +34,7 @@ Wide shot of the upper service corridor: the team has reset behind a concrete co
 Close-up on Akira reviewing his three return timestamps. He overlays the floor tile positions from his own notes, not a supernatural interface. Dialogue: AKIRA: “Same tile. Similar interval. It has to be a cycle.”
 
 ### Panel 03
-Soren notices the word cycle on Akira's screen. Dialogue: SOREN: “You have three observations, not a rule.”
+Soren notices the word cycle on Akira's screen. Dialogue: SOREN: “Three returns. You haven't tested the interval.”
 
 ### Panel 04
 Akira looks toward the stairwell, frustration restrained. Dialogue: AKIRA: “If we wait, it gets another opening.” SOREN: “That is not evidence.”
@@ -121,7 +121,7 @@ Reina lowers her guard only after the corridor is secured. She is shaken and ann
 Akira looks directly at her, no defensive sarcasm. Dialogue: AKIRA: “That call was mine. I had no authority to move you.”
 
 ### Panel 32
-Reina holds his gaze. Dialogue: REINA: “You saw a pattern. You didn't verify what it meant.”
+Reina holds his gaze. Dialogue: REINA: “You saw it happen. You guessed what came next.”
 
 ### Panel 33
 Lucien checks his construct notes and points to the missing anchor location. Dialogue: LUCIEN: “The barrier failed where the formation changed. I cannot say the spirit caused the anchor loss by itself.”
