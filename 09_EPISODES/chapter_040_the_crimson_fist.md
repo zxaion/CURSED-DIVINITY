@@ -3,8 +3,8 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
-**Narrative panels:** 50 (Panels 01–50, sequential)  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
+**Narrative panels:** 49 (Panels 01–49, sequential)  
 **Primary locations:** Eclipse Order candidate training hall; adjacent observation gallery; common corridor  
 **POV:** Akira Kurogane, with a short closing beat on Reina Ashford  
 **Chapter function:** Introduce Reina through a values-based conflict, not a power spectacle. Convert the original paired drill into an observation-led encounter because Akira has no written medical clearance for physical fundamentals.
@@ -393,7 +393,7 @@ The ending is a conditional agreement to repeat the observation under stricter c
 ### Panel 49
 **Camera:** Vertical-scroll ending composition, close-up on Reina in foreground with the empty marked mat receding behind her.  
 **Visual:** Reina sets the wraps down, then looks toward the gallery exit Akira used. Her expression is firm, not contemptuous.  
-**Dialogue:** Reina: “If he wants to survive outside this place, he has to stop treating training like an argument.”  
+**Dialogue:** Reina: “He notices things. I still want to know whether he'll listen.”  
 **SFX:** None.  
 **Image prompt:** Cinematic final panel, Reina Ashford in three-quarter close-up, empty training mat behind, firm disciplined expression, strong lineart and painterly full color, leave clean upper negative space for final dialogue.
 
@@ -406,7 +406,7 @@ The ending is a conditional agreement to repeat the observation under stricter c
 - Akira correctly revises an initial observation after the demonstration changes. He gains no physical skill or supernatural ability.
 - Akira remains provisional supervised observer only, Stage 0 and unclassified, with physical fundamentals still on hold pending written medical clearance.
 - Soren's escort scope and restricted-registry suspension remain unchanged.
-- Chapter 038's orientation slot still requires rescheduling.
+- No replacement orientation session is scheduled after Chapter 038. Any future session requires a new request and approval.
 - Amaya remains missing/off-page; no new evidence or location information is introduced.
 - The three requests and Moonveil Pendant custody remain unchanged.
 - Kael's independent thread and unidentified sealed-case trace remain open and unconnected to Reina.
