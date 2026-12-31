@@ -13,6 +13,8 @@
 - Location cues are text-derived; no dedicated environment sheet is implied.
 - Chapter-end state, audit notes and handoff sections are excluded from panel matching.
 
+> **Character-visibility update — 2027-01-01:** For Chapters 065–073, the authoritative panel-by-panel cast and character-sheet list is `11_VISUAL_BIBLE/CH065-073_CHARACTER_VISIBILITY_MATRIX.md`. This index predates the visual-lock expansion and may retain older speaker/mention candidates. The active Field 6 and matching Field 13 in each `CH065–CH073_VISUAL_EXECUTION_LOCKS.md` take precedence.
+
 ## Panel map
 
 ### chapter 057 the hidden report
@@ -505,7 +507,7 @@ Source: `09_EPISODES/chapter_064_the_ranking_test.md` · Blob SHA: `675e99efdf9e
 
 ### chapter 065 lowest rank
 
-Source: `09_EPISODES/chapter_065_lowest_rank.md` · Blob SHA: `51b7f50ec068a04477257bdc2f1cc47167442fb7` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_065_lowest_rank.md` · Blob SHA: `1e22b5218629025bdd5b1e8e80a6a871092da6af` · Unique panel IDs: **55**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
@@ -562,7 +564,7 @@ Source: `09_EPISODES/chapter_065_lowest_rank.md` · Blob SHA: `51b7f50ec068a0447
 
 ### chapter 066 the six disciplines
 
-Source: `09_EPISODES/chapter_066_the_six_disciplines.md` · Blob SHA: `2a557bdbe0e4a2eeb7e255e72a092f57a0d11acb` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_066_the_six_disciplines.md` · Blob SHA: `07d2454822d5807b11f8c1238a4fa238c4c11e30` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
@@ -619,7 +621,7 @@ Source: `09_EPISODES/chapter_066_the_six_disciplines.md` · Blob SHA: `2a557bdbe
 
 ### chapter 067 the training ground
 
-Source: `09_EPISODES/chapter_067_the_training_ground.md` · Blob SHA: `60cdbd330036b9fb2de695807017c92217b42df9` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_067_the_training_ground.md` · Blob SHA: `d018ef9006db6bbcd1b2354d20d895161dc89f6b` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
@@ -676,7 +678,7 @@ Source: `09_EPISODES/chapter_067_the_training_ground.md` · Blob SHA: `60cdbd330
 
 ### chapter 068 unwanted attention
 
-Source: `09_EPISODES/chapter_068_unwanted_attention.md` · Blob SHA: `e290d5bde7094769504a106c1b816d39bfa0f438` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_068_unwanted_attention.md` · Blob SHA: `d182310768eea431c62076d903196e42cf34e7f8` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
@@ -733,7 +735,7 @@ Source: `09_EPISODES/chapter_068_unwanted_attention.md` · Blob SHA: `e290d5bde7
 
 ### chapter 069 the duel invitation
 
-Source: `09_EPISODES/chapter_069_the_duel_invitation.md` · Blob SHA: `0107d8c61bea1c4dad97b8cf300201551b52e459` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_069_the_duel_invitation.md` · Blob SHA: `79474e49839d27337c1429041387c2d489a75d02` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
@@ -790,7 +792,7 @@ Source: `09_EPISODES/chapter_069_the_duel_invitation.md` · Blob SHA: `0107d8c61
 
 ### chapter 070 a prodigys pride
 
-Source: `09_EPISODES/chapter_070_a_prodigys_pride.md` · Blob SHA: `c036c70f27d19cee0b690d449059594abd263f47` · Unique panel IDs: **50**
+Source: `09_EPISODES/chapter_070_a_prodigys_pride.md` · Blob SHA: `27e3e173b24b3a10941affbd09039f4fd696fd3d` · Unique panel IDs: **50**
 
 | Panel | Beat label | Character dependency (VISUAL or speaker/mention candidate) | Location | Visual cue |
 |---|---|---|---|---|
