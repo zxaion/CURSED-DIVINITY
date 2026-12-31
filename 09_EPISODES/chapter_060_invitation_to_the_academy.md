@@ -177,7 +177,7 @@ He returns to the meeting room and signs the provisional intake invitation. The 
 The hunter countersigns the recommendation and explains that the academy will send a separate assessment schedule.
 
 ### Panel 52
-Akira asks for two conditions to be attached to his acceptance: preserve every verified lead concerning Amaya, and do not describe his anomaly as a usable ability until it can be reliably established.
+Akira asks for two conditions: “Keep every verified lead on Amaya. Don't call this usable until I can repeat it.”
 
 ### Panel 53
 The hunter adds both conditions to the meeting record and confirms that neither changes the restricted-file rules.
