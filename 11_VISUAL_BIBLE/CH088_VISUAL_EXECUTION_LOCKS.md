@@ -1,6 +1,6 @@
 # CH088 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_088_solarius.md` — SHA `fe12895a68dd23e48d7d4d2297089c1af613c48b`
+**Source master:** `09_EPISODES/chapter_088_solarius.md` — SHA `3c413352641cef3697e346d856222db4d208279f`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Character visibility:** Field 6 names visible recurring cast; Field 13 repeats exact reference paths. No verified medical-ward environment sheet; TEXT-LOCK ONLY.
@@ -497,26 +497,26 @@
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: Akira looks down at the light.. Visible cast: Akira Kurogane. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described relation; background: one stable location cue. Preserve axis and balloon-safe space. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
-15. **Continuity handoff:** Previous: The physician steps back.. Current: Akira looks down at the light.. Next: The glow strengthens. A narrow sunlit pattern crosses his jacket and collar.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+15. **Continuity handoff:** Previous: The physician steps back.. Current: Akira looks down at the light.. Next: The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
 16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
 
 ### CH088-P27
-1. **Panel ID and story beat:** CH088-P27. The glow strengthens. A narrow sunlit pattern crosses his jacket and collar.. Purpose: execute this source beat.
+1. **Panel ID and story beat:** CH088-P27. The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar.. Purpose: execute this source beat.
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Arcane Academy medical ward / observation room; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
 5. **Composition and blocking:** Foreground: source-named prop or hand action; midground: Akira Kurogane in source-described positions; background: one stable location cue. Preserve established axis and balloon-safe space. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
 6. **Character identity and appearance:** Akira Kurogane: plain patient gown; left forearm secured where stated; no armour or extra costume; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`.
 
-7. **Pose and action:** The glow strengthens. A narrow sunlit pattern crosses his jacket and collar.. One captured instant; preserve hand choice, limb position and contact.
+7. **Pose and action:** The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
 9. **Environment and props:** Arcane Academy medical ward / observation room; include only the bed, monitor, symbol, drawing or other prop explicitly stated in the source beat.
 10. **Lighting and palette:** Neutral medical practical light; amber/gold only when explicitly present in the source.
 11. **Motion and effects:** Only source-described amber/gold light or motion; no extra particles or rays.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The glow strengthens. A narrow sunlit pattern crosses his jacket and collar.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
-15. **Continuity handoff:** Previous: Akira looks down at the light.. Current: The glow strengthens. A narrow sunlit pattern crosses his jacket and collar.. Next: The monitor alarm sounds.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+15. **Continuity handoff:** Previous: Akira looks down at the light.. Current: The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar.. Next: The monitor alarm sounds.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
 16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
 
 ### CH088-P28
@@ -535,7 +535,7 @@
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
 13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: The monitor alarm sounds.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Arcane Academy medical ward / observation room. Camera: Close-up/insert, eye-level to object plane; preserve established medical-room axis. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: neutral medical light with only source-stated amber glow. Background: BG-1. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
-15. **Continuity handoff:** Previous: The glow strengthens. A narrow sunlit pattern crosses his jacket and collar.. Current: The monitor alarm sounds.. Next: Elowen moves the nurse clear of the bed.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
+15. **Continuity handoff:** Previous: The glow strengthens. A narrow sunlit pattern crosses the patient gown at his collar.. Current: The monitor alarm sounds.. Next: Elowen moves the nurse clear of the bed.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
 16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-1 background; no extra entity, text or effects.
 
 ### CH088-P29
