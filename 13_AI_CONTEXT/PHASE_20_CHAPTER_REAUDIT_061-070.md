@@ -10,7 +10,7 @@
 
 All ten chapters pass the Phase 20 re-audit. Chapters 061–064 required no narrative rewrite; their existing chapter-specific audit notes were verified. Chapters 065–070 were developed, then individually audited. No wholesale rewrite was justified.
 
-The Saga II opening now has a clear progression: conditional intake, orientation and social dynamics, cautious roommate rapport, a fair but incomplete assessment, a provisional low cohort standing, a theory lesson that reinforces the six-path taxonomy, a logistics-led training rotation, social pressure around Akira's status, and a non-contact contest that allows Lucien to defeat Akira without violating the unresolved medical restriction.
+The Saga II opening now has a clear progression: conditional intake, orientation and social dynamics, cautious roommate rapport, a fair but incomplete assessment, a provisional low cohort standing, a theory lesson that reinforces the six-path taxonomy, a logistics-led training rotation, social pressure around Akira's status, and a non-contact contest that allows Lucien to defeat Akira without violating the unresolved medical restriction. Chapter 065 now also carries a five-panel Amaya intercut after the original academy sequence; the ranking result and first 50 academy panels are unchanged.
 
 ## 2. Panel integrity
 
@@ -20,7 +20,7 @@ The Saga II opening now has a clear progression: conditional intake, orientation
 | 062 | The New Student | 54 | 01–54, sequential | PASS |
 | 063 | Roommates | 50 | 01–50, sequential | PASS |
 | 064 | The Ranking Test | 56 | 01–56, sequential | PASS |
-| 065 | Lowest Rank | 50 | 01–50, sequential | PASS |
+| 065 | Lowest Rank | 55 | 01–55, sequential | PASS WITH AMAYA INTERCUT |
 | 066 | The Six Disciplines | 50 | 01–50, sequential | PASS |
 | 067 | The Training Ground | 50 | 01–50, sequential | PASS |
 | 068 | Unwanted Attention | 50 | 01–50, sequential | PASS |
@@ -29,7 +29,7 @@ The Saga II opening now has a clear progression: conditional intake, orientation
 
 All ten chapters meet the 45–70 narrative-panel requirement. No duplicate panel headings, gaps, or numbering resets were found.
 
-**Production distinction:** The ten scripts currently use narrative panel descriptions without per-panel `Camera:` and `Image prompt:` fields. This is a separate visual-production expansion, not a narrative continuity failure. Artwork, camera breakdown, image prompts, lettering, visual QC, and publisher approval remain pending.
+**Production distinction:** The nine Chapters 065–073 now have separate 16-field visual-lock documents. Those written execution specifications do not constitute generated/approved artwork, lettering, final visual QC, asset archival, chapter completion or publisher approval.
 
 ## 3. Chapter-by-chapter findings
 
@@ -46,7 +46,7 @@ All ten chapters meet the 45–70 narrative-panel requirement. No duplicate pane
 **PASS WITH CONTROLS.** Elowen Calder oversees a fair, safety-led assessment. Akira completes only eligible written/observation components; physical stations remain NOT ASSESSED — CLEARANCE REQUIRED, not failed. The north-gate/west-gate packet mismatch is reported without assigning sabotage or a culprit. Chapter 065 properly carries the review forward.
 
 ### Chapter 065 — Lowest Rank
-**PASS WITH CONTROLS.** Shirome Akio debuts as a student strategist and intellectual rival. Akira receives the lowest current provisional cohort band based only on completed components. This is explicitly not a formal Eidolon rank; the path/classification field remains blank. Physical stations remain not assessed, not failed or scored as zero. Shirome's model respects missing inputs and is not precognition.
+**PASS WITH CONTROLS.** Shirome Akio debuts as a student strategist and intellectual rival. Akira receives the lowest current provisional cohort band based only on completed components. This is explicitly not a formal Eidolon rank; the path/classification field remains blank. Physical stations remain not assessed, not failed or scored as zero. Shirome's model respects missing inputs and is not precognition. The script now has 55 panels: original academy panels P01–P50 are preserved, and P51–P55 add a limited Amaya action following Chapter 057. She shares only two visible guide marks and their offset while retaining the original sketch; the anonymous room and unseen voice remain unidentified. No source, captor, recipient, route or location is revealed, and the sketch is not linked to the archive, second-copy request, access-order discrepancy, courier marker, ancient fragment or Akira's anomaly.
 
 ### Chapter 066 — The Six Disciplines
 **PASS WITH CONTROLS.** Professor Haruna Kisaragi debuts with her approved academic design and voice. The six paths are accurately named Aura, Arcana, Soul, Curse, Divine, and Abyssal. The chapter distinguishes paths from learned techniques, Personal Authority, Domain Manifestation, hybrid disciplines, and Origins. No seventh path or anomalous classification is assigned to Akira.
@@ -105,3 +105,15 @@ No character from the existing cast was removed or had their function reassigned
 - [x] Batch 09 debuts at 062, 065, and 067 checked against approved roles and visual references.
 - [x] Akira's medical restriction preserved through the Lucien contest.
 - [ ] Visual camera breakdown/image prompts, artwork, lettering, visual QC, and publisher approval remain separate production work.
+
+
+## 8. Visual execution closeout — Chapters 065–073 (2027-01-01)
+
+- Created one separate 16-field visual execution lock for every panel in Chapters 065–073.
+- Chapter 065 now has 55 panels; Chapters 066–072 have 50 each; Chapter 073 has 48. Total: **453 narrative panels and 453 visual locks**.
+- Verified sequential panel IDs, exactly 16 numbered fields per panel, populated Field 6 and Field 13, selective BG-0–BG-3 choices, and matching source SHA in all nine lock documents.
+- Attached the exact approved character-sheet files in Field 6 and Field 13 for each assigned visible cast member. Corrected panels where the first visible description precedes a character's spoken name (Shirome in Ch065 P07, Haruna in Ch066 P05, and Daichi in Ch067 P08), and removed false cast assignments where a person was only referenced as the owner of a record or score.
+- Chapter 065 P51–P55 retain Amaya's private, non-identifying follow-up. The additional material does not alter the ranking outcome or connect separate evidence threads.
+- Chapter 071–073 restrictions remain active. NULL TRACE is one involuntary interruption of one primary link; the independent secondary anchor holds. No repeat, mastery, diagnosis or recovery interval is added.
+- **Verification total:** 453 × 16 = **7,248 numbered visual fields**.
+- Artwork generation, lettering, visual QC, binary asset archival, chapter completion and publication/release remain separate pending gates.
