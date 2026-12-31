@@ -78,7 +78,7 @@ The hunter asks whether the mark is familiar.
 The auditor replies: “The design is consistent with a Black Seraphim faction marker in our reference archive.”
 
 ### Panel 20
-She adds: “That establishes a faction association for the token. It does not identify who carried it.”
+She adds: “The mark ties the token to the faction. It tells us nothing about who carried it.”
 
 ### Panel 21
 The token is placed beside the courier's route slip. The two items are logged as separate exhibits with a documented association through the handover record.
