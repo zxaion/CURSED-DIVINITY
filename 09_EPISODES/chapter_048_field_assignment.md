@@ -1,7 +1,7 @@
 # CHAPTER 048 — FIELD ASSIGNMENT
 
 **Series:** SEVEN SAGA  
-**Saga:** I — The Hidden World  
+**Saga:** I — The Broken Moon  
 **Production language:** English master  
 **Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panels:** 52 (Panels 01–52, sequential)  
