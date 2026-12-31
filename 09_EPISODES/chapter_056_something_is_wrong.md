@@ -142,7 +142,7 @@ Akira asks who will be allowed to read the report.
 The officer explains that access will be logged and limited to authorized review. He does not provide a list of names.
 
 ### Panel 41
-Akira sets his boundary clearly: “No invasive testing. No claims that I can use something I can't repeat. And don't write a story about me that the record doesn't support.”
+Akira sets his boundary clearly: “No invasive tests. Don't say I can repeat it. And don't put words in the record that aren't there.”
 
 ### Panel 42
 Seraphine writes the boundary into the review notes as Akira's stated condition for further voluntary participation.
