@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates  
 **Narrative panels:** 52 (Panels 01–52, sequential)  
 **Primary locations:** Eclipse Order candidate training hall; one deliberately non-identifying parallel administrative space  
 **POV:** Akira Kurogane in the training thread; Amaya Kurogane in a tightly restricted parallel thread
@@ -34,7 +34,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 
 ## Visual execution contract
 
-- Finished panels use premium Korean manhwa rendering with Japanese anime character identity, strong clean lineart and painterly full color.
+- Finished panels use Japanese manga visual language rendering with Japanese anime character identity, strong clean lineart and painterly full color.
 - Keep training hall geography stable: active floor and calibration plate below; marked observation boundary; Akira and Soren at the fixed gallery station.
 - Arcana visuals are precise, geometric and low-output. The triangle drifts slightly relative to the plate, but no explosion, attack, creature, portal or destructive effect occurs.
 - Amaya's cutaway uses detail-only framing and featureless backgrounds. Never show a recognizable room, exterior, route, window, insignia, staff face or destination.
@@ -348,7 +348,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 ### Panel 44
 **Camera:** Two-shot through boundary  
 **Visual:** Akira remains in place; transparent barrier line is clear.  
-**Dialogue:** Akira: “That doesn't mean I understood the whole calibration.” Lucien: “No. It means the marker mattered.”  
+**Dialogue:** Akira: “I only caught one part of it.” Lucien: “And that part mattered.”  
 **SFX:** —  
 **Image prompt:** Akira and Lucien separated by clear safety line.
 
@@ -376,7 +376,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 ### Panel 48
 **Camera:** Close-up Amaya  
 **Visual:** Against a featureless background, Amaya looks tired but composed. No location clue or magic effect.  
-**Dialogue:** Amaya (thought): “A delay is still a choice.”  
+**Dialogue:** —  
 **SFX:** —  
 **Image prompt:** Amaya silver-lavender hair, violet eyes, star earrings, quiet resolve.
 
@@ -404,7 +404,7 @@ In parallel, Amaya independently prevents an inaccurate transfer confirmation by
 ### Panel 52
 **Camera:** Vertical-scroll final  
 **Visual:** Lucien studies the roster, unconvinced. Akira and Soren recede along the approved gallery corridor.  
-**Dialogue:** Lucien: “Then his observations must be reviewed before anyone treats them as conclusions.”  
+**Dialogue:** Lucien: “Then I'll check every observation against the setup.”  
 **SFX:** —  
 **Image prompt:** Cinematic ending, Lucien foreground with slate, Akira and Soren distant.
 
