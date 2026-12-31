@@ -3,7 +3,7 @@
 **Project:** SEVEN SAGA  
 **Saga:** I — The Awakening  
 **Block:** II — The Hidden World (Chapters 031–060)  
-**Status:** DRAFT — new English-master production script authored from the approved Saga I outline and current canon  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; visual production and publication remain separate gates.
 **Target:** 50 vertical WEBTOON panels  
 **Chronology:** Immediate continuation from Chapter 032; exact date, time and elapsed duration remain OPEN.  
 **Primary location:** Eclipse Order candidate training floor and adjacent observation area  
