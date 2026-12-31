@@ -1,7 +1,7 @@
 # CHAPTER 053 — NULL SIGHT — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under the creator's delegated development authority. Artwork, lettering, final visual QC, archival and publication remain separate gates.
-**Source master:** `09_EPISODES/chapter_053_null_sight.md` — SHA `9e94a5e1bb86f7535663501fbdd87ebb6c2add5d`
+**Source master:** `09_EPISODES/chapter_053_null_sight.md` — SHA `cfb032c38ef69de5b24d39b3be13393b898f50bb`
 **Coverage:** 56 narrative panels, sequential; one unique 16-field lock per panel.
 **Visual language:** Japanese manga visual language; vertical Webtoon scroll paneling; expressive manga acting and variable-weight ink lines; full-color manga illustration with polished painterly anime-film backgrounds. Webtoon controls scroll rhythm only.
 **Primary location(s):** See the chapter's exact panel location.
