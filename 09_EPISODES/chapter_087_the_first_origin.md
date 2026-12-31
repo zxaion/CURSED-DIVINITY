@@ -12,7 +12,7 @@ Darkness. A low, steady pulse sounds once.
 **SFX:** THUM.
 
 ### Panel 2
-Akira stands barefoot on a flat, pale surface. His left forearm is not visibly injured here; this is an internal dreamlike perception, not his physical room.
+Akira stands barefoot on a flat, pale surface. The edges of his clothes dissolve into the surrounding dark.
 
 ### Panel 3
 He looks down. A thin gold line runs across the ground and stops at his feet.
