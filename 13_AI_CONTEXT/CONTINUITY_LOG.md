@@ -2028,3 +2028,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Created 16-field visual execution locks for all 453 panels (7,248 fields) across nine chapters. Verified sequential IDs, field counts, source SHA matches, populated Field 6/13 and exact character-sheet reference synchronization. Selective BG-0–BG-3 rules are applied; academy environment sheets remain text-locked.
 - Created `13_AI_CONTEXT/CH065_073_CHARACTER_VOICE_CARDS.md` and `11_VISUAL_BIBLE/CH065-073_CHARACTER_VISIBILITY_MATRIX.md`. Rebuilt the panel-level character map for the range and refreshed source SHAs in the adjacent asset-dependency maps.
 - Artwork generation, lettering, final rendered-panel QC, binary asset archival, chapter completion and publication/release approval remain separate pending gates.
+
+## Chapters 074–082 closeout — 2027-01-01
+- Audited Chapters 074–082 against active canon, continuation guidance, character-state ledger, Batch 01/02/09 registers, relevant character sheets and adjacent Chapters 073/083.
+- Promoted the written scripts to assistant-authored CANON under delegated story-development authority. Chapter 074 now contains 54 panels; Chapters 075–082 contain 50 each.
+- Added Amaya's four-panel Chapter 074 intercut. She releases only a partial copy, retains the original sketch and leaves the signature field blank. The room, voice, recipient and destination remain unidentified. Her sketch remains separate from all academy and faction evidence.
+- Corrected Reina Ashford's first-appearance continuity: Chapter 040 is her first on-page appearance; Chapter 076 is a continuation of her established martial/ethical rival role. Updated the Batch 01 register and Chapter 076 script.
+- Tightened selected dialogue in Chapters 074, 075, 078, 079 and 082 to reduce explanatory or aphoristic phrasing. Chapter 077's ending now closes on the quarantined gauntlet and held rack.
+- Preserved Natsuki Kisaragi's Chapter 074 debut and fallible Counterstep; Akira's written-only tactical participation; the Chapter 077 storage failure; the Chapter 080–081 false-student investigation; and the Chapter 082 missing-student emergency.
+- Akira remains unclassified, provisional, without written medical clearance, and with unresolved NULL TRACE costs. No physical participation, apparatus handling, active demonstration observation or second ability activation is introduced.
+- Shunpei Kanda is verified as the person using the false student identity Itsuki Arai and is detained. Intermediary, payment source and final recipient remain unknown; Black Seraphim membership remains unproven.
+- Nao Fujita remains unaccounted for in Chapter 082; no injury, abduction or culprit is confirmed.
+- Created nine 16-field visual-lock files for 454/454 panels (7,264 fields), a 454-row character visibility matrix and voice cards for all recurring cast and unnamed institutional roles. Refreshed the 071–084 asset-dependency map from the final visible-cast locks.
+- Verified panel order, field count, Field 6/13 sheet-path consistency, selective BG-0–BG-3 choices and source SHA synchronization. No approved academy environment sheet is available; all academy locations remain text-locked.
+- Artwork generation, lettering, final visual QC, binary asset archival, chapter completion and publisher/release approval remain separate pending gates.
