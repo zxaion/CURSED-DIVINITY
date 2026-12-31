@@ -1,6 +1,6 @@
 # CH087 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_087_the_first_origin.md` — SHA `e6de43f0a23c155c198e9be3f82f5ce5f69cc155`
+**Source master:** `09_EPISODES/chapter_087_the_first_origin.md` — SHA `252678354e3fa23adf0b86319e9bcaa3807c65ff`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Character visibility:** Field 6 names visible recurring cast; Field 13 repeats exact reference paths. No verified medical-ward environment sheet; TEXT-LOCK ONLY.
