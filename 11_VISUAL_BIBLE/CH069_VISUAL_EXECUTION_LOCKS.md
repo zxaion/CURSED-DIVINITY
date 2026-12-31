@@ -1,7 +1,7 @@
 # CHAPTER 069 — THE DUEL INVITATION — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_069_the_duel_invitation.md` — SHA `0107d8c61bea1c4dad97b8cf300201551b52e459`  
+**Source master:** `09_EPISODES/chapter_069_the_duel_invitation.md` — SHA `79474e49839d27337c1429041387c2d489a75d02`  
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
