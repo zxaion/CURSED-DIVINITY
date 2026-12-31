@@ -531,7 +531,7 @@ Last updated: 2026-12-30
 - [x] Akira and Amaya encounter a localized fold in the air; Amaya pulls Akira away before he reaches it.
 - [x] Akira briefly sees pale abstract symbols but cannot remember their exact shapes.
 - [x] Amaya touches the inactive pendant and whispers an indistinct name; no pendant projection or independent activation occurs.
-- [x] A distant unidentified observer reports: “The lunar seal has reacted.”
+- [x] A distant unidentified observer remains motionless and silent; no report, recipient or communication is established.
 - [x] The final lunar seam briefly resembles the pendant's engraved symbol.
 - Akira remains Stage 0; no new power, NULL SIGHT, NULL TRACE, or Eidolon path.
 - Observer identity, faction, recipient, pendant provenance/function, and the cause of the event remain OPEN.
@@ -1663,7 +1663,7 @@ Last updated: 2026-12-30
 - [x] Chapter 008 watcher remains unidentified; ordinary reflections remain physically plausible; alley geometry and locked wall remain continuous; the red pupil anomaly appears only in Panel 50.
 - [x] Chapter 009 uses the approved Red-Eyed Stranger visual sheet only as a controlled design reference; story identity, species, faction, rank, motive, and information source remain unrevealed. Silver-white hair and crimson iris details are revealed only at scripted points.
 - [x] Akira's escape remains an improvised ordinary fire-alarm/sprinkler response, not a repeatable tactic or confirmed entity weakness. Akira remains Stage 0 with no new ability.
-- [x] Exact dialogue/SFX, including final off-panel line “The moon-blood is still there,” were checked against source panels.
+- [x] Exact dialogue/SFX were checked against source panels; the revised final panel holds on Akira’s unanswered call and a distant lit window, with no off-panel voice.
 - **Total:** Chapters 001–009 now contain 450/450 narrative panels with 16-field written visual locks.
 - **Not complete:** No artwork generation, lettering proofread, adjacent-panel visual approval, or publisher sign-off is claimed.
 - **Next pair at that checkpoint:** Chapters 010–011 (completed below).
@@ -2050,3 +2050,18 @@ Last updated: 2026-12-30
 - [x] Added explicit BG levels and enforcement language to all 50 Chapter 007 visual locks; made Chapter 006 levels explicit in Fields 2, 5 and 13 and corrected P41 to BG-1.
 - [x] Existing Chapter 002–005 background audits and Chapter 009–010 lock assignments were consolidated in the master index; no narrative/dialogue/canon changes were made.
 - [ ] Final artwork-stage validation remains pending; the audit verifies written background instructions, not rendered artwork.
+
+## 2026-12-31 — direct story audit and revision: Chapters 002–010
+- [x] Revised all nine English-master scripts directly in the repository under the creator's explicit delegation; no artwork was generated or approved.
+- [x] Chapter 002: tightened the mechanical explanation and sibling subtext; repaired all 54 inline visual-lock Field 1 panel IDs so each matches its heading (41 corrected, 13 already correct).
+- [x] Chapter 003: retained the established breakfast/routine comedy, including Akira's reconnaissance joke and Amaya's “Denied”; made the envelope exchange less explanatory and more action-led.
+- [x] Chapter 004: replaced Akira's explanatory internal monologue at the end with a silent visual choice to stop questioning Amaya; preserved the unexplained “Miss Amahara” address and no-confirmed-theft boundary.
+- [x] Chapter 005: removed repetitive internal narration after the crossing incident; Akira remains Stage 0 and the residue remains unexplained.
+- [x] Chapter 006: made Akira's working theory more tentative and his decision more concrete; Amaya's warning now carries a personal consequence without revealing additional lore.
+- [x] Chapter 007: added P01 retrieval of the pendant from its established drawer and P02 concealment beneath Amaya's high-neck top; removed the observer's premature “lunar seal” report. The Moon remains physically whole and the seam remains angle-dependent.
+- [x] Chapter 008: made the sibling disagreement less explicitly interpreted; Akira's silence replaces an emotion label. Watcher identity remains open.
+- [x] Chapter 009: carried Akira's physical trembling into the aftermath and ended on his unanswered call; removed the redundant off-panel repetition of “moon-blood.” The fire alarm remains an improvised escape, not a repeatable weakness.
+- [x] Chapter 010: removed repeated bloodline phrasing and made Amaya's pulse explicitly accidental through her response; its mechanism and cost remain unresolved.
+- [x] Verified sequential panel numbering and matching visual-lock counts across Chapters 002–010: 457 narrative panels and 457 locks; all locks retain 16 numbered fields.
+- [x] Existing selective background assignments remain the production reference; no blanket full-background requirement was added. BG-0 to BG-3 remain a per-panel choice.
+- **Production boundary:** This entry records script and written visual-lock changes only. Panel visualization, generated artwork, lettering, visual review and publication remain separate stages.
