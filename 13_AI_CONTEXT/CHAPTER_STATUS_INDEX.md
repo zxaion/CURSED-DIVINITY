@@ -1,6 +1,6 @@
 # CHAPTER STATUS INDEX — MAIN SERIES
 
-**Last checked:** 2026-12-30 — Chapter 010 creator-directed audit status synchronized  
+**Last checked:** 2027-01-01 — Chapters 074–082 written canon and visual-lock closeout synchronized  
 **Scope:** Main-series numbered chapters 001–700.  
 **Important:** This is a repository-presence and evidence index, not an approval register.
 
@@ -116,3 +116,13 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Character-sheet use:** Per-panel identity assignments use approved sheets only for characters actually framed; no named sheet is assigned to anonymous roles. Environment/background remains text-locked where no approved location sheet exists.
 - **Continuity:** Akira's provisional/unclassified state and medical restrictions remain unchanged. NULL TRACE remains one involuntary, limited interruption with the redundant anchor holding; no repeat, control or recovery interval is added. Amaya's Chapter 065 intercut remains separate from all other evidence.
 - **Production boundary:** No artwork generation, lettering, final visual QC, asset archival, chapter completion or publication/release approval is claimed. The current approval log continues to show no chapter-level publisher completion approval for 065–073.
+
+
+## Verified written and visual-specification closeout — Chapters 074–082 (2027-01-01)
+- **Active scripts:** Chapters 074–082 remain present in 09_EPISODES.
+- **Written status:** Assistant-authored CANON under delegated story-development authority; this is not artwork or publisher approval.
+- **Narrative panels:** Chapter 074 54; Chapters 075–082 50 each; 454 sequential panels total.
+- **Visual specifications:** Nine matching 16-field execution-lock files cover 454/454 panels (7,264 fields). Panel sequence, field grouping, source SHA, Field 6/13 and character-sheet paths were verified.
+- **Visibility:** The 454-row character matrix distinguishes visible recurring cast from unnamed roles and prop-only inserts. Academy locations remain text-locked because no approved environment sheet is verified.
+- **Continuity:** Akira remains restricted and unclassified; the written tactical bracket does not grant physical clearance. Reina Ashford's first on-page appearance remains Chapter 040. Amaya's Chapter 074 partial-copy decision preserves the original and does not identify the recipient or destination. Kanda's intermediary/final recipient remain unknown; Nao Fujita remains unaccounted for.
+- **Production boundary:** No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
