@@ -1964,3 +1964,4 @@
 - Kept anonymous observer designs unassigned where canon requires concealment; no Mirelle or Veil sheet was forced onto unidentified silhouettes.
 - Rebuilt `PANEL_ASSET_DEPENDENCIES_001-010.md` with updated source SHAs and corrected panel ranges. Updated the broader dependency map with a supersession notice.
 - Chapter 002 P01–P02 remain unchanged. No story/dialogue canon was altered.
+- Added `11_VISUAL_BIBLE/CH002-010_CHARACTER_VISIBILITY_MATRIX.md` with all 457 panel-level visible-cast assignments and exact sheet attachments.
