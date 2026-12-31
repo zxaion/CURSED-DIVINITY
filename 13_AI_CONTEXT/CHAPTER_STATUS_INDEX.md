@@ -126,3 +126,13 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Visibility:** The 454-row character matrix distinguishes visible recurring cast from unnamed roles and prop-only inserts. Academy locations remain text-locked because no approved environment sheet is verified.
 - **Continuity:** Akira remains restricted and unclassified; the written tactical bracket does not grant physical clearance. Reina Ashford's first on-page appearance remains Chapter 040. Amaya's Chapter 074 partial-copy decision preserves the original and does not identify the recipient or destination. Kanda's intermediary/final recipient remain unknown; Nao Fujita remains unaccounted for.
 - **Production boundary:** No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
+
+## Verified written and visual-specification closeout — Chapters 083–091 (2027-01-01)
+
+- Active scripts: Chapters 083–091 now exist in `09_EPISODES/`.
+- Written status: assistant-authored CANON under delegated story-development authority; not artwork or publisher approval.
+- Narrative panels: 45 each; 405 sequential panels total.
+- Visual specifications: nine matching 16-field execution-lock files cover 405/405 panels (6,480 fields).
+- Character visibility: `11_VISUAL_BIBLE/CH083-091_CHARACTER_VISIBILITY_MATRIX.md` contains 405 panel rows and exact recurring-character sheet references.
+- Continuity: Akira's Chapter 085 serious injury remains unresolved; SOLARIUS first awakens in Chapter 088 and remains unstable through Chapter 091; Radiant Edge is observed once only. Amaya preserves her original drawing in Chapter 086. Nao remains unaccounted for.
+- Production boundary: No artwork generation, lettering, final visual QC, binary archival, chapter completion or publication/release approval is claimed.
