@@ -1,7 +1,7 @@
 # CHAPTER 072 — NULL TRACE — 16-FIELD VISUAL EXECUTION LOCKS
 
 **Status:** Assistant-authored visual specification under delegated development authority; this is not artwork, lettering, visual QC, archival or publication approval.  
-**Source master:** `09_EPISODES/chapter_072_null_trace.md` — SHA `9da43cb873c05b5ae1336e1b6d8da7bf5f611899`  
+**Source master:** `09_EPISODES/chapter_072_null_trace.md` — SHA `8b742aef936ca17bd3cea51d63a69d326ea866dc`  
 **Coverage:** 50 narrative panels, sequential; one unique 16-field lock per panel.  
 **Visual language:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling; expressive acting, variable-weight ink lines and painterly environment rendering. No embedded text or lettering.  
 **Environment references:** TEXT-LOCK ONLY — no approved academy location sheet is listed in the active reference index. Do not invent an environment filename.
