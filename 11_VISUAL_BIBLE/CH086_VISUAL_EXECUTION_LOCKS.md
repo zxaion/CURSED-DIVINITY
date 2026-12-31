@@ -1,6 +1,6 @@
 # CH086 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_086_the_failing_light.md` — SHA `209dc8332fe657d71b280401216895a02f498a43`
+**Source master:** `09_EPISODES/chapter_086_the_failing_light.md` — SHA `72d7ee2517bd8d59b738148bc379a37c26258b87`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Character visibility:** Field 6 names visible recurring cast; Field 13 repeats exact reference paths. No verified medical-ward environment sheet; TEXT-LOCK ONLY.
@@ -809,8 +809,8 @@
 2. **Scroll function and format:** Standard vertical, 3:4. Maintain scroll rhythm.
 3. **Location and time:** Unidentified interior — Amaya parallel thread; exact time not specified.
 4. **POV and camera:** Medium eye-level shot; maintain bed, doorway and monitor positions.
-5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
-6. **Character identity and appearance:** No named recurring character visible. Anonymous medical staff / off-panel voice remain generic; no invented identity or sheet.
+5. **Composition and blocking:** Foreground: source-described monitor, symbol or prop; Amaya Kurogane visible; background: minimal cue. Do not add a figure or silhouette. Background level: **BG-2**. Preserve the abstract internal space or medical-room geometry as applicable.
+6. **Character identity and appearance:** Amaya Kurogane: approved cool lavender-purple knitted cardigan, black turtleneck, black pleated skirt, dark tights, understated black shoes and dark-violet star earrings; exact reference `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png`.
 
 7. **Pose and action:** An unseen voice speaks from beyond the frame.. One captured instant; preserve hand choice, limb position and contact.
 8. **Expression and performance:** Source-matched brows, eyelids, gaze, mouth and jaw; internal perception uses restrained, readable acting. NONE if no character visible.
@@ -818,7 +818,7 @@
 10. **Lighting and palette:** Restrained neutral practical light; keep the room anonymous.
 11. **Motion and effects:** NONE.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; narration/SFX: NONE. Lettering added separately.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: An unseen voice speaks from beyond the frame.. Visible cast: no named recurring character. References: none; anonymous roles only. Location: Unidentified interior — Amaya parallel thread. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: restrained neutral practical light. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon scroll paneling. Exact instant: An unseen voice speaks from beyond the frame.. Visible cast: no named recurring character. References: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Amaya.png. Location: Unidentified interior — Amaya parallel thread. Camera: Medium eye-level shot; maintain bed, doorway and monitor positions. Blocking: Foreground: source-described symbol, monitor or prop; no named recurring character visible; background: minimal cue. Do not add a figure or silhouette. Lighting: restrained neutral practical light. Background: BG-2. Preserve identity, outfit, injury, props and continuity. No text, captions, balloons, logos or watermark.
 14. **Negative prompt / prohibitions:** No identity drift, outfit redesign, extra fingers, extra characters, unapproved symbols, extra rays, invented entities, invented power mechanics, readable incidental text, speech balloons or watermark. Do not add Veil or a voice/body to the symbol.
 15. **Continuity handoff:** Previous: In an unidentified room, Amaya studies the original drawing she kept after sending the partial copy in Chapter. Current: An unseen voice speaks from beyond the frame.. Next: Amaya folds the drawing once.. Preserve injury, costume, prop, light and knowledge state; do not imply recovery or a confirmed source.
 16. **QC acceptance criteria:** Correct internal/medical location; visible cast matches Field 6; exact outfit and injury state; BG-2 background; no extra entity, text or effects.
