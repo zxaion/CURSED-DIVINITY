@@ -3,7 +3,7 @@
 **Series:** SEVEN SAGA  
 **Saga:** I — The Hidden World  
 **Production language:** English master  
-**Status:** DRAFT — script development complete; publisher review pending  
+**Status:** CANON — assistant-authored English master under the creator's delegated story-development authority; artwork, lettering, final visual QC and publication remain separate gates
 **Narrative panels:** 54 (Panels 01–54, sequential)  
 **POV:** Akira Kurogane  
 **Primary location:** Unnamed abandoned service district and underground maintenance approach
