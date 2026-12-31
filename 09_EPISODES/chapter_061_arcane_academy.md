@@ -103,19 +103,19 @@ At the front of the chamber, Headmaster Yuto Takamine steps to the lectern. His 
 The room quiets without a shouted command.
 
 ### Panel 28
-Yuto welcomes the students and states that the Academy exists to teach disciplined understanding, not to manufacture symbols for public admiration.
+Yuto welcomes the students. “The Academy teaches discipline. We don't hand out titles to impress the outside world.”
 
 ### Panel 29
 He explains that the Academy's independence includes the right to assess referrals on their own evidence.
 
 ### Panel 30
-His gaze passes briefly over Akira's provisional badge. “A referral is a reason to examine someone. It is not a conclusion about them.”
+His gaze passes briefly over Akira's provisional badge. “A referral gets you through the gate. The work starts here.”
 
 ### Panel 31
 A few students turn toward Akira. He keeps his eyes on the headmaster.
 
 ### Panel 32
-Yuto says that students are measured by conduct, learning, reliability, and the consequences of their decisions—not by a label printed on an arrival card.
+Yuto says students are judged by what they do with what they learn, and by what their choices cost other people.
 
 ### Panel 33
 He warns that access to restricted research, field assignments, and advanced training is earned through separate reviews.
