@@ -2042,3 +2042,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Created nine 16-field visual-lock files for 454/454 panels (7,264 fields), a 454-row character visibility matrix and voice cards for all recurring cast and unnamed institutional roles. Refreshed the 071–084 asset-dependency map from the final visible-cast locks.
 - Verified panel order, field count, Field 6/13 sheet-path consistency, selective BG-0–BG-3 choices and source SHA synchronization. No approved academy environment sheet is available; all academy locations remain text-locked.
 - Artwork generation, lettering, final visual QC, binary asset archival, chapter completion and publisher/release approval remain separate pending gates.
+
+## Chapters 083–091 continuity checkpoint — 2027-01-01
+
+- Chapters 083–084 preserve the sealed E-3 condition and Nao Fujita's unconfirmed status. Akira remains outside the east wing; his map-label correction does not grant access or authority.
+- Chapter 085 adds a serious left-forearm injury and blunt impact trauma after Akira crosses the uncleared service boundary. The trapped student is rescued. The injury is distinct from his pre-existing right-hand fine-motor impairment and prior NULL TRACE strain.
+- Chapters 086–091 keep Akira in medical observation. No physical training, combat, or medical clearance occurs.
+- Chapter 086 amber/gold trace and heat spike are unexplained. Chapter 087 solar-symbol perception is internal/dreamlike, with no voice, entity or explanation.
+- Chapter 088 first SOLARIUS awakening is incomplete Classic Radiance. Chapter 089 shows unstable intensity; Chapter 090 involuntary flare; Chapter 091 one supervised Radiant Edge output at approx. 1 m for less than one second. It cuts a pre-scored ceramic strip once; repeat use is not established.
+- SOLARIUS costs: rapid heat rise, acute fatigue and worsened right-hand tremor. It does not heal the left forearm, restore fine-motor control or remove NULL TRACE strain. No armour mastery, healing, flight, projectile, area effect or repeatable attack.
+- Amaya's Chapter 086 intercut advances her independent thread: she retains the original drawing and refuses to overstate the partial copy. The unseen voice remains anonymous and unconnected to Veil.
+- Nao's location/condition remain unknown. The east-wing support fault is not attributed to sabotage or supernatural action.
+- The copied-key audit, Kanda's claim, the sealed-hall access failure and the structural fault remain separate evidence threads.
