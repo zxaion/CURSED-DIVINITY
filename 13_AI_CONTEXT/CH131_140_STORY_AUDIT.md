@@ -19,7 +19,7 @@
 | 139 | Determine whether the lunar rubbing names Tsukuyomi (P01–45) | The rubbing is partial and its provenance is Kaito's uncorroborated account (P05–20) | Aoi preserves it separately and refuses to over-translate the mark (P34–45) | A lunar association is established, not a confirmed name or lineage | Miko: “Moon. That's all I can give you.” (P37) | Can the independent household record corroborate it? |
 | 140 | Learn whether Amaya's family line is tied to the lunar mark (P01–47) | Damaged strokes and mixed-source records (P01–22) | Akira accepts a limited conclusion and asks Aoi to preserve the missing stroke (P33–47) | The surviving comparison supports a Tsukuyomi bloodline connection to Amaya's family line, not her current condition or location | Akira recognizes the sibling relation marker beside the lunar notation (P14–22) | What did Astaroth need from Amaya, and where is she? |
 
-## Visual production synchronization — Chapters 131–136
+## Visual production synchronization — Chapters 131–138
 
 - CH131 script: 46 sequential panels (P01–P46); matching 16-field lock: 736 fields.
 - CH132 script: 46 sequential panels (P01–P46); duplicate closing heading corrected to P46 without changing either narrative beat; matching 16-field lock: 736 fields.
@@ -32,7 +32,10 @@
 - CH135 and CH136 scripts: 46 sequential panels each after duplicate heading IDs were normalized; story beats and dialogue were preserved. Matching 16-field locks contain 736 fields each and record exact current source SHAs.
 - `11_VISUAL_BIBLE/CH135-136_CHARACTER_VISIBILITY_MATRIX.md` contains 92 panel rows; `CH135-136_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment artwork is available.
 - `13_AI_CONTEXT/CH135-136_CHARACTER_VOICE_CARDS.md` extends the established voice guidance; no new speaking identity or power mechanic is introduced.
-- CH137–140 visual locks and visibility matrices remain pending.
+- CH137 and CH138 scripts: 46 sequential panels each after duplicate heading IDs were normalized; story beats and dialogue were preserved. Matching 16-field locks contain 736 fields each and record exact current source SHAs.
+- `11_VISUAL_BIBLE/CH137_CHARACTER_VISIBILITY_MATRIX.md` and `CH138_CHARACTER_VISIBILITY_MATRIX.md` each contain 46 panel rows. `CH137-138_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment artwork is available.
+- `13_AI_CONTEXT/CH137-138_CHARACTER_VOICE_CARDS.md` confirms existing voice guidance is sufficient; no new speaking identity is introduced.
+- CH139–140 visual locks and matrices remain pending; CH139 also has a duplicate P45 heading requiring metadata normalization.
 
 ## Continuity checks
 
@@ -61,8 +64,20 @@
 
 ## Verdict
 
-**REVISI RINGAN before visual production.** Chapters 131–136 now have synchronized visual locks and visibility matrices, but CH137–140 remain pending. CH133–136 panel metadata is sequential at 46 panels each; the narrative beats and dialogue were not rewritten. Varkesh's observed line interruption remains a limited field observation, while Chapter 134's route error and Chapter 136's abrasive cooperation have concrete consequences. The ten-chapter range is not yet SIAP PANEL because later production assets and crop verification remain incomplete.
+**REVISI RINGAN before visual production.** Chapters 131–136 now have synchronized visual locks and visibility matrices, but CH137–140 remain pending. CH133–136 panel metadata is sequential at 46 panels each; the narrative beats and dialogue were not rewritten. Varkesh's observed line interruption remains a limited field observation, while Chapter 134's route error and Chapter 136's abrasive cooperation have concrete consequences. The ten-chapter range is not yet SIAP PANEL because CH139–140 production assets and crop verification remain incomplete. CH137–138 are now script-aligned at 46 panels each; their six story questions are answered by the existing scenes, with the key cost in CH137 being the lost shelter and supplies, and in CH138 the blocked lower archive route.
 
 
 ## Correction — Chapter 140 panel count (2027-01-01)
 - The source script contains 47 sequential narrative panels, not 45 or 46. The script header is corrected to 47; the reconciled CH131–140 batch total is 458 narrative panels. The earlier count was a metadata error; no story beat was changed.
+
+
+## CH137–138 audit and production synchronization — 2027-01-01
+
+- **CH137 intent / obstacle / choice / change:** Akira wants to force an activation to regain leverage (P06–12); Seraphine stops him and the damaged shelter plus supply loss compounds the retreat (P17–22, P39–45); he accepts the stop and leaves without another attempt (P40–45). The group ends without its shelter and with fewer supplies.
+- **CH137 memorable beat / next-chapter pull:** Amaya rejects the misaligned copied curve and preserves her original (P23–29); the group turns toward Shiori's side passage with the pursuit still unresolved (P38–45).
+- **CH138 intent / obstacle / choice / change:** The group wants to preserve the surviving copies and get out (P12–27); tremors and the failing lower structure block the route (P01–11, P28–40); they cross with the case and leave the originals behind (P24–27, P36–45). The archive route is lost, while the copies survive.
+- **CH138 memorable beat / next-chapter pull:** The keeper panel gives one dim pulse while the deeper threshold remains closed (P31–35); the surviving lunar/archival copies provide the next information thread.
+- **Continuity:** Akira remains on the transport board with unresolved injuries and right-hand impairment; Reina's ankle remains strained; Kael's gauntlet remains dark; Kaito's motive remains unknown; Amaya's scene remains locationless and unsynchronized. No deeper presence crosses its threshold, no realm crossing occurs, and no new power is used.
+- **Drawability:** Both scripts provide concrete actions and props, but visual locks still require crop verification; text-derived matrices are candidate lists, not proof that every named speaker is visible.
+- **Metadata note:** CH139 contains 46 panel blocks despite a 45-panel header and duplicate P45 heading; defer normalization to the CH139–140 batch. Current CH131–140 total from actual panel blocks is 461.
+- **Verdict for CH137–138 written scripts:** REVISI RINGAN before artwork generation: no structural rewrite is indicated, but the source numbering metadata required correction and the character visibility matrices still require crop-level verification. No dialogue or story beat was changed.
