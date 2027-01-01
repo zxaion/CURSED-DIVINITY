@@ -724,15 +724,15 @@
 2. **Scroll / format:** Standard vertical Webtoon panel, 9:16; vary height. Leave lettering-safe negative space.
 3. **Location / time:** Abyss ridge beside portable frame. Date/weather unestablished.
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
-5. **Composition / blocking:** Prop / environment insert for the exact source beat: The group takes the lighter frame, route map and sealed evidence. The discarded tripod remains behind. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
-6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
+5. **Composition / blocking:** Medium-wide group composition: Akira, Shiori, Kael and Aoi gather the lighter portable frame, route map and sealed evidence for departure. Keep the discarded tripod clearly separated on the ground behind them. Do not assign an unestablished individual carrying role; show coordinated shared handling.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit controlled by `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Group takes lighter frame and evidence;
 8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
 12. **Dialogue / narration / SFX:** NONE Lettering added separately; no embedded text.
-13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, expressive but restrained acting, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Depict this exact panel beat: The group takes the lighter frame, route map and sealed evidence. The discarded tripod remains behind. Visible characters: none; object / environment only. Do not add symbols, supernatural effects, text, lettering or SFX absent from the source.
+13. **Image prompt:** Full-color hand-painted anime / Japanese manga visual language; strong indigo-brown lineart, two-step cel shadows, dry-brush edges, cool blue-violet mineral shadows, restrained warm bounce, gouache-like background and subtle paper grain. Vertical 9:16. Show Akira, Kael, Shiori and Aoi coordinating to take the lighter portable frame, route map and sealed evidence. Keep the discarded tripod clearly on the ground behind them, visibly left behind. Do not assign a specific prop to an individual unless established by adjacent panels. Use all four approved character references and Akira's controlling daily outfit. No extra characters, symbols, supernatural effects, text, lettering or SFX.
 14. **Negative prompt:** No extra characters/props, identity/outfit drift, invented glyphs, magic/aura, Veil/statue/portal, readable text, hand swap, anatomy errors or watermark.
 15. **Continuity handoff:** Match prior prop position, screen direction, costume and injury. No new power, route, permission, identity or causal explanation.
 16. **QC:** Exact beat legible; correct identity/prop/hand; geography and screen direction match; no text, effects or reveal absent from source.
