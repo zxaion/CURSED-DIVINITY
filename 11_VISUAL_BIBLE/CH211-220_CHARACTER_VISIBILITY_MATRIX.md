@@ -317,10 +317,10 @@
 | CH217 P40 | Object / action insert; no full character explicitly staged | The gauge rises slightly. The threshold stays closed; the adjustment explains nothing about the earlier rejection. | Threshold / side platform |
 | CH217 P41 | Kael Veyron, Shiori Amane | Shiori refuses a second forced attempt | Threshold / side platform |
 | CH217 P42 | Akira | Akira waits. | Threshold / side platform |
-| CH217 P43 | Object / action insert; no full character explicitly staged | Figure appears on far side | Threshold / side platform |
-| CH217 P44 | Object / action insert; no full character explicitly staged | it points toward a narrow side platform | Threshold / side platform |
-| CH217 P45 | Object / action insert; no full character explicitly staged | platform has separate boundary line and socket. | Threshold / side platform |
-| CH218 P01 | anonymous watcher | Watcher with basket of stone fragments approaches side platform | Side platform / socket |
+| CH217 P43 | anonymous basket-carrying watcher | Distant figure with basket appears near far-side platform; face unreadable | Threshold / side platform |
+| CH217 P44 | anonymous basket-carrying watcher | Same basket carrier points toward narrow side platform | Threshold / side platform |
+| CH217 P45 | Object / platform insert | Separate boundary line and shallow socket remain unused | Threshold / side platform |
+| CH218 P01 | same anonymous basket-carrying watcher | Same basket carrier approaches and stops outside the platform boundary | Side platform / socket |
 | CH218 P02 | Object / action insert; no full character explicitly staged | it carries a compact anchor stone | Side platform / socket |
 | CH218 P03 | Shiori Amane | Shiori keeps frame back. | Side platform / socket |
 | CH218 P04 | Aoi Akane | Aoi photographs stone before placement | Side platform / socket |
@@ -405,12 +405,12 @@
 | CH219 P38 | Akira | Akira: "The route continues past them." | Outer inhabited shelf |
 | CH219 P39 | Kael Veyron | Kael looks toward deeper ridge | Outer inhabited shelf |
 | CH219 P40 | Object / action insert; no full character explicitly staged | smoke hides next marker. | Outer inhabited shelf |
-| CH219 P41 | Shiori Amane | Shiori leads the group toward the outer shelter, keeping the portable frame behind the marked line. | Outer inhabited shelf |
-| CH219 P42 | Object / action insert; no full character explicitly staged | One resident resumes carrying water; the other watches the frame rather than the travelers. | Outer inhabited shelf |
-| CH219 P43 | Kael Veyron | Kael looks back toward them, waiting. Neither resident moves to join the group. | Outer inhabited shelf |
-| CH219 P44 | Akira | Akira studies the obscured cadence marker beyond the wall; the final stroke remains unreadable. | Outer inhabited shelf |
-| CH219 P45 | Object / action insert; no full character explicitly staged | The group reaches the outer shelter approach. No escort or help finding Amaya has been offered. | Outer inhabited shelf |
-| CH220 P01 | anonymous resident (hand / action only where stated) | The party waits beside the outer shelter while the resident repairs the boundary groove from the wall's side | Outer shelter / boundary groove |
+| CH219 P41 | Shiori Amane, Akira Kurogane, Kael Veyron, Aoi Akane | Group begins permitted outer approach; narrow path and raised lip constrain the frame | Outer inhabited shelf / narrow approach |
+| CH219 P42 | Portable frame; party partials | Frame foot catches against raised lip; group halts before brace takes more strain | Outer inhabited shelf / narrow approach |
+| CH219 P43 | Kael Veyron, Shiori Amane | Kael reaches to lift frame; Shiori stops him before the brace twists | Outer inhabited shelf / narrow approach |
+| CH219 P44 | Akira Kurogane | Akira delivers dry line while standing clear of the caught frame | Outer inhabited shelf / narrow approach |
+| CH219 P45 | Shiori Amane, Kael Veyron, Aoi Akane, Akira Kurogane | Group backs damaged frame to broad shelf; shelter approach abandoned for now | Outer inhabited shelf / broad shelf |
+| CH220 P01 | Akira Kurogane, Kael Veyron, Shiori Amane, Aoi Akane, anonymous resident | At first light party waits on broad shelf while resident repairs boundary groove | Outer shelf / boundary groove |
 | CH220 P02 | Shiori Amane | Shiori keeps frame out of work space. | Outer shelter / boundary groove |
 | CH220 P03 | Aoi Akane | Aoi presents registry copy without crossing marked line | Outer shelter / boundary groove |
 | CH220 P04 | anonymous resident (hand / action only where stated) | resident compares cadence with worn wall mark | Outer shelter / boundary groove |
@@ -450,8 +450,8 @@
 | CH220 P38 | Object / action insert; no full character explicitly staged | distant cadence remains visible beyond wall | Outer shelter / boundary groove |
 | CH220 P39 | Akira | he looks toward the deeper ridge. | Outer shelter / boundary groove |
 | CH220 P40 | Akira | Akira: "They keep this place standing one stone at a time." | Outer shelter / boundary groove |
-| CH220 P41 | Shiori Amane | Shiori records the visible layers of repeated maintenance, leaving the age of the wall undated. | Outer shelter / boundary groove |
-| CH220 P42 | Object / action insert; no full character explicitly staged | Aoi notes layered boundary system has no single controlling anchor | Outer shelter / boundary groove |
-| CH220 P43 | Kael Veyron | Kael asks for an escort | Outer shelter / boundary groove |
-| CH220 P44 | anonymous resident (hand / action only where stated) | resident points only to outer path. | Outer shelter / boundary groove |
-| CH220 P45 | Shiori Amane, anonymous resident (hand / action only where stated) | Shiori accepts the limit; the resident returns to the boundary groove; the path inward remains unverified. | Outer shelter / boundary groove |
+| CH220 P41 | anonymous resident | Resident indicates only the outer path, then returns to boundary repair | Outer shelf / boundary groove |
+| CH220 P42 | Shiori Amane | Shiori compares narrow shelter approach with wider outer path and keeps party outside line | Outer shelf / path junction |
+| CH220 P43 | Kael Veyron | Kael guides flexed frame toward wider outer path, checking clearance | Outer shelf / wider outer path |
+| CH220 P44 | Akira Kurogane | Akira turns toward wider outer path and chooses the direction | Outer shelf / wider outer path |
+| CH220 P45 | Akira Kurogane, Kael Veyron, Shiori Amane, Aoi Akane | Party starts along outer path; Aoi records only the visible stretch | Outer path / outside boundary |
