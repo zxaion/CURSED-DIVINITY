@@ -1,6 +1,6 @@
 # CH093 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_093_the_first_victory.md` — SHA `9e42c87b64722b7ff84f005e679852737bedefcf`
+**Source master:** `09_EPISODES/chapter_093_the_first_victory.md` — SHA `9b86d233f58850a678998bd99be0f1a0389b1745`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **Continuity boundary:** Akira remains medically restricted. No combat, physical training, ability use or medical recovery. Amaya's location and recipient remain unknown.
@@ -848,23 +848,23 @@
 16. **QC acceptance criteria:** Exact beat and dialogue; correct visible cast and approved refs; anonymous roles; correct prop/injury continuity; justified BG level; no unapproved power or text.
 
 ### CH093-P43
-1. **Panel ID and story beat:** CH093-P43. Reina folds the route sheet. **REINA:** That's the win. Not one person's call.
+1. **Panel ID and story beat:** CH093-P43. Reina folds the route sheet. **REINA:** We changed course before it cost us the cache.
 2. **Scroll function and format:** Short reaction/insert, approx. 5:4. Vary panel height.
 3. **Location and time:** Arcane Academy strategy room; exact time not specified; no weather. Environment TEXT-LOCK ONLY — REFERENCE NOT YET AVAILABLE.
 4. **POV and camera:** Objective eye-level medium-wide shot.
 5. **Composition and blocking:** Foreground: source-named map, tablet, sheet or hand action. Midground: Reina in source-described positions. Background: one stable room cue. Preserve screen positions and balloon-safe space. Background level: **BG-1**. Reason: focus on reaction or prop. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded furniture and signage.
 6. **Character identity and appearance:** Reina: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png. Generic roles remain anonymous
 
-7. **Pose and action:** Reina folds the route sheet. **REINA:** That's the win. Not one person's call. Capture one instant only; preserve exact hand and prop contact.
+7. **Pose and action:** Reina folds the route sheet. **REINA:** We changed course before it cost us the cache. Capture one instant only; preserve exact hand and prop contact.
 8. **Expression and performance:** Source-accurate acting; specify restrained brows, gaze, mouth and jaw. Do not add triumph or hostility beyond the beat.
 9. **Environment and props:** Only source-named tablet, route map, scenario sheet, timer, bed, sheet, drawing, scrap or drawer; preserve positions.
 10. **Lighting and palette:** Neutral medical/academy practical lighting; unidentified Amaya room remains restrained and text-locked. No power light.
 11. **Motion and effects:** NONE unless source explicitly describes tremor or screen update.
 12. **Dialogue / narration / SFX:** REINA: “That's the win. Not one person's call.” Add lettering separately; no text rendered in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive manga acting, strong lineart and painterly controlled shading. Depict exactly: Reina folds the route sheet. **REINA:** That's the win. Not one person's call. Visible recurring cast: Reina; anonymous roles only if stated. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png. Location: Arcane Academy strategy room, text-locked with no invented environment sheet. Background BG-1. Preserve props, outfit, injury and exact blocking. No lettering, speech balloons, readable incidental text, logos or watermark.
+13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; expressive manga acting, strong lineart and painterly controlled shading. Depict exactly: Reina folds the route sheet. **REINA:** We changed course before it cost us the cache. Visible recurring cast: Reina; anonymous roles only if stated. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Reina Ashford sheet.png. Location: Arcane Academy strategy room, text-locked with no invented environment sheet. Background BG-1. Preserve props, outfit, injury and exact blocking. No lettering, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented character design, extra figures, extra props, power effects, transformation, armor, weapon, healing, combat, physical training or readable text. Do not reveal Amaya's location or any recipient.
-15. **Continuity handoff:** Previous: preceding panel and Chapter 092 medical restriction. Current: Reina folds the route sheet. **REINA:** That's the win. Not one person's call. Next: next source panel only. Preserve screen direction, prop custody, injury and knowledge; no unshown recovery or access.
+15. **Continuity handoff:** Previous: preceding panel and Chapter 092 medical restriction. Current: Reina folds the route sheet. **REINA:** We changed course before it cost us the cache. Next: next source panel only. Preserve screen direction, prop custody, injury and knowledge; no unshown recovery or access.
 16. **QC acceptance criteria:** Exact beat and dialogue; correct visible cast and approved refs; anonymous roles; correct prop/injury continuity; justified BG level; no unapproved power or text.
 
 ### CH093-P44
