@@ -2521,3 +2521,12 @@ Last updated: 2027-01-01
 - CH176 Dream Eater exit-mechanic defect remains unresolved. Amaya's CH186 decision remains location-opaque, 14 chapters after CH172.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval.
 - **Next pair:** CH185–186. Preserve CH185 false positive as ordinary perception error, not TSUKUYOMI. CH186 is Amaya's next independent action: preserve its location opacity and consequential choice without adding identifying environment or connecting her to the sanctuary case. Track the long agency gap honestly.
+
+## Latest production checkpoint — CH185–186 (2027-01-02)
+- CH185 — The Cost of Looking: 45 panels; REVISI RINGAN; visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- CH186 — The Stroke She Kept: 46 panels; REVISI RINGAN; visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
+- English master scripts unchanged; source SHAs embedded in locks. Shared environment / prop continuity lock added.
+- CH185 false positive remains an ordinary grout-seam misidentification; no TSUKUYOMI response. Akira remains seated and medically restricted.
+- CH186 Amaya rejects unsupported interval, preserves original and leaves final stroke blank; location opacity remains intact.
+- No artwork, lettering, rendered-panel QC, binary archival, chapter completion or publication/release approval implied.
+- **Next pair:** CH187–188. Preserve CH187's two faint metallic ticks from Akira's sheathed katana as an unexplained observation only; no bond, recognition, awakening or activation. Recheck CH188 source and carry-forward.
