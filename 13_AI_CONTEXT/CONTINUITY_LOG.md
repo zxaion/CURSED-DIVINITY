@@ -2724,3 +2724,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 
 ### Amaya cadence additions — 2027-01-02
 - CH281, CH289 and CH297 advance Amaya's independent thread at eight-chapter intervals: she records a changing pulse interval, compares and preserves the shortened measurement, then moves the concealed original to a second hiding fold. No location, captor, route, destination or recipient is revealed; no power is used.
+
+
+## CH291–300 continuity additions — 2027-01-02
+- CH291 four travelers retain individual identity references, informed choice and ability to withdraw; Akira chooses to cross on his own feet with a handline for balance, not as cargo.
+- CH292 a limited Black Seraphim team attempts to seize the remaining archive. CH293 the party escapes without defeating the unit; only duplicate working notes are left behind, while sealed originals remain with the party. CH294 completes the controlled crossing.
+- CH295 confirms arrival in the Human Realm at the Sanctuary Court with no time displacement; route is spent and cannot be reused without new verification.
+- CH296 archive seals and source references are checked. The faint outer-wrap mark may be custody or route indexing; no active tracking behavior is observed and no definitive classification is made.
+- CH297 acknowledges persistent costs and advances Amaya's independent thread eight chapters after CH289: she moves her concealed original to a second hiding fold after the pulse interval shortens. No location or captor is revealed.
+- CH298 limited sealed disclosure to one Sanctuary Court archive custodian; no public verdict or faction-wide accusation.
+- CH299 public notices show multiple factions preparing for confrontation over Veil Accord jurisdiction and crossing/archival authority. No hidden individual identity, appearance or personal clue is introduced.
+- CH300 closes Saga IV with the party in the Human Realm, incomplete Cinder evidence, lasting injuries and no verified Amaya location.
+- Akira's reflected-perception limitation, right-hand impairment and medical restrictions persist. Kael's gauntlet remains drained; portable frame remains in Abyss with flexed brace. The sealed lunar case remains unopened.
