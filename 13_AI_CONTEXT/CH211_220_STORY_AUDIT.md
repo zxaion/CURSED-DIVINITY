@@ -159,3 +159,13 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - **Still open:** full scene-level expansion of shorthand panel beats and final reader-facing audit. Visual locks improve drawability but do not automatically repair weak story beats or replace fully staged scene writing.
 - **Reference limitation:** Shiori / Aoi sheets were not found in inspected folders; they remain TEXT-LOCK ONLY. Anonymous watchers / residents remain generic. No unsupported reference path is supplied.
 - **CH221 limitation:** no CH221 script was found in the inspected episode directory. The batch handoff therefore stops at CH220 without inventing the next chapter.
+
+
+## Additional production pass — character voices and reference reconciliation
+
+- [x] Added 11_VISUAL_BIBLE/CH211-220_CHARACTER_VOICE_CARDS.md for Akira, Shiori, Kael, Aoi, Amaya and the unnamed local figures.
+- [x] Corrected all ten visual locks to use the approved Batch 09 references: New character/Akane aoi.png (Aoi Akane) and New character/Shiori Amane.png (Shiori Amane). The uploaded Batch 09 README confirms their identities and roles.
+- [x] Corrected the visibility matrix and shared environment lock to match the approved sheets.
+- [x] Confirmed all ten visual locks contain exactly 45 panel sections and 720 numbered fields each (450 panels / 7,200 fields total); visibility matrix contains 450 rows.
+- **Remaining story-writing work:** several master-script panel beats remain shorthand. The 16-field locks now specify visual execution, but the source scripts still need a separate scene-writing pass to strengthen action / reaction / subtext where required. Do not mark the story batch SIAP PANEL until that pass and final audit are complete.
+- **Akira outfit:** all locks must follow the 2026-12-24 controlling specification in 04_CHARACTERS/akira_daily_outfit.md; older outfit PNG variants are not default permission.
