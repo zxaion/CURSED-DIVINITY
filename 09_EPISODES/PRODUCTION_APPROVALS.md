@@ -315,3 +315,12 @@
 - **Continuity:** Akira's missing nickname cadence and the unexplained soul-response discontinuity remain separate; no causal link, Amaya location, diagnosis, awakening, new ability or power activation. Akira's medical restrictions persist.
 - **Voice guidance:** Existing `13_AI_CONTEXT/CH151_160_CHARACTER_VOICE_CARDS.md` remains sufficient for all speakers; no new speaking identity or voice card required.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 161–162 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH161 has 45 narrative panels and CH162 has 46 (91 total).
+- **Audit verdict:** CH161 — REVISI RINGAN; CH162 — REVISI RINGAN before artwork. Six-question audits and panel-specific findings are recorded in `13_AI_CONTEXT/CH151_160_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH161_VISUAL_EXECUTION_LOCKS.md` and `CH162_VISUAL_EXECUTION_LOCKS.md`, with 45 × 16 = 720 and 46 × 16 = 736 fields and exact source script blob SHAs. Added individual 45- and 46-row character visibility matrices and shared text-only environment continuity lock.
+- **Continuity:** Second Origin remains an unverified survey possibility, not a lineage, transformation or power. Sanctuary is a local Human Realm ruin; no active passage or stable threshold. Guardians first emerge at CH163 P04. Akira's medical restrictions persist; Amaya remains off-panel and independent beat is due CH164–166.
+- **Voice guidance:** Added Shiori Amane to `13_AI_CONTEXT/CH161_170_CHARACTER_VOICE_CARDS.md`; existing cards remain active for the other speakers.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
