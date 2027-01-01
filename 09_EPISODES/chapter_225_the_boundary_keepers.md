@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 53
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,30 @@ The keeper points toward the well. "The people who need the path argue about tha
 Outside the yard, raised voices carry from the direction of the well.
 
 ### Panel 43
+The keeper asks Aoi to turn the photograph so the marker's base is visible.
+
+### Panel 44
+Aoi enlarges the image on her device. A hairline crack runs beneath the old repair.
+
+### Panel 45
+The keeper says that crack is why the wide wedge was rejected.
+
+### Panel 46
+The apprentice touches the rejected wedge, then pulls their hand back when the keeper looks over.
+
+### Panel 47
+Shiori asks whether the double notch is a local repair sign. The keeper says no.
+
+### Panel 48
+Kael compares the notch with the repeated cut in his notes. The angles are similar, but the spacing is different.
+
+### Panel 49
+Akira asks whether the difference is enough to rule out the same maker. The keeper says it is enough to avoid claiming one.
+
+### Panel 50
+The apprentice carries the narrow wedge to the next marker. The party is not asked to follow.
+
+### Panel 43
 Shiori folds the map. The party follows the sound without leaving the marked walkway.
 
 ### Panel 44
@@ -143,6 +167,7 @@ The keeper stays behind to inspect the next damaged base.
 At the yard entrance, the apprentice returns the rejected wide wedge to a separate tray instead of discarding it.
 
 ## End-state
+- Expanded chapter length: 53 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
