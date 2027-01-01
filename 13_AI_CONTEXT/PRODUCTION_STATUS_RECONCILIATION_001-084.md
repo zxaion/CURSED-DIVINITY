@@ -32,7 +32,7 @@
 | 004–029 | Active scripts present; header statuses are DRAFT / pending publisher review | Script-development status varies by chapter; no chapter-level completion approval found | NO |
 | 030–049 | Active English-master production scripts present; headers identify drafts / publisher review pending | Development and editorial completion do not constitute publisher approval | NO |
 | 050–072 | Active English-master production scripts present; development-draft status in headers | No chapter-level completion approval found | NO |
-| 073–082 | Active scripts present; Chapters 073–082 are assistant-authored CANON under delegated authority | No chapter-level completion approval found; 454 visual locks cover 074–082 | NO |
+| 073–082 | Active scripts present; Chapter 081 now contains 54 panels; Chapters 073–082 are assistant-authored CANON under delegated authority | No chapter-level completion approval found; 458 visual locks cover 074–082 | NO |
 | 083–084 | Active production script drafts present | No chapter-level completion approval found | NO |
 
 ## Declared narrative panel counts
