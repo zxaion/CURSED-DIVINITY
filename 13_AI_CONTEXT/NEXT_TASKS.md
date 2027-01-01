@@ -2511,3 +2511,18 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] End Saga IV at CH300 with multiple factions preparing to contest Veil Accord jurisdiction, without revealing any hidden identity or personal clue.
 - [ ] Begin Saga V / CH301–310 with the party in the Human Realm, the Cinder evidence under limited custody, and a credible political conflict over Veil Accord authority. Preserve Akira's reflected-perception limitation and medical restrictions; do not reuse the spent route.
 - [ ] Continue the 700-chapter master plan with varied 50–70 narrative panel counts; no padding.
+
+
+## Saga V — CH301–310 completion and Arc B handoff (2027-01-02)
+- [x] Write CH301–310 as scene-level English-master scripts with varied panel counts: 56, 53, 59, 51, 57, 54, 52, 58, 55 and 60 (555 total; sequential, all at least 50).
+- [x] Enter the Cinder case into restricted custody and keep missing archive components as distinct unresolved gaps.
+- [x] Identify a responding Human Realm route marker without opening a threshold or claiming a usable crossing.
+- [x] Independently compare permitted archive copies; authenticate only three matching entries and preserve the altered page / missing custody signature uncertainty.
+- [x] Confirm one local route-seal renewal without a required witness chain; do not infer operator or motive.
+- [x] Protect the unnamed municipal worker and keep their identity, original carbon copy and private account out of public material.
+- [x] Separate procedural resemblance, local oversight failure and observed Black Seraphim retrieval; do not assert one conspiracy.
+- [x] Advance Amaya's independent thread at CH305, eight chapters after CH297, with location opacity preserved.
+- [ ] Begin CH311–320: issue the Sixfold Notice to the six realm representatives, then develop denial, limited witness testimony, unauthorized route use and the Human Realm cost. Preserve each realm's distinct interests and jurisdiction.
+- [ ] Amaya's next independent action is due by CH313 at the latest (6–8 chapters after CH305); keep location, captor, route, destination and recipient unknown and do not add a new technique without setup.
+- [ ] Maintain Akira's reflected-perception limitation and medical restrictions; do not reuse the spent Abyss route or repair Kael's equipment without a grounded scene and cost.
+- [ ] Maintain varied 50–70 narrative panel counts; do not pad scenes.
