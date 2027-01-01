@@ -2638,3 +2638,10 @@ Last updated: 2027-01-01
 - CH208 preserves separate registry lines and Amaya's independent location-opaque refusal; no identity / condition / destination inference.
 - Akira remains medically restricted; tremor, visual strain and left forearm injury persist; Kael's gauntlet drained.
 - Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
+
+## Current production checkpoint — CH209–210 (2027-01-02)
+- CH209 (45 panels) and CH210 (47 panels) audited: both REVISI RINGAN; English master scripts unchanged.
+- Added 16-field visual locks (720 / 752 fields), visibility matrices (45 / 47 rows), and shared boundary environment / prop continuity lock.
+- Three watchers remain unidentified; group remains outside pale boundary. CH210 permits repair work and approach to one narrow sheltered path only; no settlement entry.
+- Akira remains medically restricted and does not perform repair work; Kael's gauntlet remains drained. Lunar case remains far behind in sanctuary court.
+- Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
