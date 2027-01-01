@@ -370,7 +370,7 @@
 | CH219 P03 | Object / action insert; character visibility not explicit | smoke rises from one roof. | Outer inhabited shelf |
 | CH219 P04 | Kael | Kael scans wall | Outer inhabited shelf |
 | CH219 P05 | Resident | two residents carry water | Outer inhabited shelf |
-| CH219 P06 | Object / action insert; character visibility not explicit | they stop when they see the party and portable frame. | Outer inhabited shelf |
+| CH219 P06 | Akira, Kael, Shiori, Aoi; two residents (anonymous) | The residents stop when they notice the party and portable frame; neither side approaches | Outer inhabited shelf |
 | CH219 P07 | Shiori | Shiori keeps frame outside wall | Outer inhabited shelf |
 | CH219 P08 | Aoi | Aoi raises registry sleeve | Outer inhabited shelf |
 | CH219 P09 | Resident | one resident points to the sleeve. | Outer inhabited shelf |
@@ -395,7 +395,7 @@
 | CH219 P28 | Shiori | Shiori asks to approach outer shelter. | Outer inhabited shelf |
 | CH219 P29 | Resident | Resident nods once but keeps hand on wall | Outer inhabited shelf |
 | CH219 P30 | Object / action insert; character visibility not explicit | permission remains limited | Outer inhabited shelf |
-| CH219 P31 | Resident | residents return to carrying water. | Outer inhabited shelf |
+| CH219 P31 | Two residents (anonymous) | Both residents resume carrying water; neither offers to guide or join the group | Outer inhabited shelf |
 | CH219 P32 | Aoi | Aoi marks path as possible rest point | Outer inhabited shelf |
 | CH219 P33 | Shiori | Shiori warns stable pressure doesn't prove a safe return | Outer inhabited shelf |
 | CH219 P34 | Akira | Akira looks inward. | Outer inhabited shelf |
@@ -435,7 +435,7 @@
 | CH220 P23 | Object / action insert; character visibility not explicit | wall is shown with a smaller roof. | Outer shelter / boundary groove |
 | CH220 P24 | Shiori | Shiori records carving without assigning date | Outer shelter / boundary groove |
 | CH220 P25 | Object / action insert; character visibility not explicit | no calendar or founding name is provided | Outer shelter / boundary groove |
-| CH220 P26 | Resident | residents continue their work. | Outer shelter / boundary groove |
+| CH220 P26 | Akira, Kael, Shiori, Aoi; residents (anonymous) | Residents return to work while the four-person party remains outside the marked line | Outer shelter / boundary groove |
 | CH220 P27 | Resident | Another resident stacks three stones beside groove | Outer shelter / boundary groove |
 | CH220 P28 | Object / action insert; character visibility not explicit | the stack holds | Outer shelter / boundary groove |
 | CH220 P29 | Object / action insert; character visibility not explicit | a fourth stone makes it slip. | Outer shelter / boundary groove |
