@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** The group attempts a carefully limited counter against Varkesh's exposed drain line; the effort fails because the team cannot sustain a safe output, not because SOLARIUS has suddenly become stronger.
 
 ## Continuity
@@ -149,10 +149,10 @@ Seraphine notices and orders the team to stop the test.
 ### Panel 44
 Varkesh withdraws beyond the ridge.
 
-### Panel 44
+### Panel 45
 Daichi records the remaining supplies before the team leaves the basin.
 
-### Panel 45
+### Panel 46
 Akira's temperature reading is added to the medical log without a new output test.
 
 ## End-state
