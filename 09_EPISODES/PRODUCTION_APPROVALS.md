@@ -114,11 +114,11 @@
 
 
 ## Chapters 131–140 — written canon record (2027-01-01; production synchronization updated)
-- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 458 narrative panels total (CH131–136: 46 each; CH137–139: 45 each; CH140: 47).
+- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 461 narrative panel blocks total (CH131–139: 46 each; CH140: 47).
 - **Story scope:** Black Seraphim pursuit; Varkesh's bounded energy-drain demonstration; Akira's consequential route error; Reina and Kael's defensive retreat; Amaya's separate rejection of an unreliable lunar copy; collapse of the lower archive route; partial lunar notation and bounded Tsukuyomi family-line confirmation.
 - **Continuity:** Akira remains medically restricted; no deliberate SOLARIUS output, new transformation, realm crossing or deeper-chamber breach. Reina's ankle strain and Kael's drained gauntlet remain unresolved. Kaito is not confirmed as the attackers' informant.
 - **Visual specification:** CH131–136 each have 46 sequential narrative panels and matching 16-field locks (736 fields each). Character visibility matrices cover CH131–132, CH133–134 and CH135–136 (92 panel rows per pair). CH133–136 environment continuity is text-locked only; no approved environment artwork is available.
-- **Voice guidance:** Voice-card files exist for CH131–132, CH133–134 and CH135–136. CH137–140 visual locks and matrices remain pending.
+- **Voice guidance:** Voice-card files exist for CH131–132, CH133–134 and CH135–136. CH137–138 now have 46-panel sequential scripts, matching 16-field locks (736 fields each), and individual visibility matrices (46 rows each). CH139–140 visual locks and matrices remain pending; CH139 contains duplicate P45 metadata that is scheduled for normalization.
 - **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
 
 
@@ -213,3 +213,11 @@
 - **Continuity:** The single bread heel is named consistently; one shopping list moves from the counter in P01 to the table by P19; the separate refrigerator note is the household schedule; the closed food container remains on the table after P36; the anonymous observer's only visible clothing detail is a plain neutral dark sleeve.
 - **Preserved:** Original 50-panel order and dialogue, Amaya's pendant custody and concealment, and the observer's unknown identity, capability and purpose.
 - **Separate gates:** Artwork, lettering/layout, visual QC, archival, chapter completion and publication/release remain unapproved unless separately recorded.
+
+
+## Chapters 137–138 — visual production synchronization (2027-01-01)
+- **Written status:** CH137 and CH138 remain assistant-authored CANON scripts. Duplicate panel IDs were normalized to P01–P46 and panel-count headers corrected; no narrative beat or dialogue was changed.
+- **Visual specification:** `11_VISUAL_BIBLE/CH137_VISUAL_EXECUTION_LOCKS.md` and `CH138_VISUAL_EXECUTION_LOCKS.md` each contain 46 sequential panels × 16 fields (736 fields), with source blob SHA recorded. Individual character visibility matrices contain 46 rows each.
+- **Supporting assets:** `CH137-138_ENVIRONMENT_CONTINUITY_LOCK.md` is text-only because no approved environment art is available. `CH137-138_CHARACTER_VOICE_CARDS.md` confirms existing character voice guidance; no new speaking identity.
+- **Approval boundary:** No artwork, lettering/layout, rendered visual QC, archival, chapter completion or publication/release approval is implied.
+- **Range count correction:** CH131–139 each currently contain 46 narrative panel blocks; CH140 contains 47. Total = 461. CH139's duplicate P45 label remains a metadata defect to normalize in its own batch.
