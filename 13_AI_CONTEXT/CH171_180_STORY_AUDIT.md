@@ -251,3 +251,59 @@
 - **Dream Eater exception:** CH176 P33–37 remains unresolved. CH177–178 do not satisfy or explain the missing reflective-anchor disablement; no actor or cause is assigned.
 - No Veil clue/appearance, statue event, special-character clue, portal or realm crossing.
 - **Production status:** CH177 and CH178 visual locks and matrices are script-derived production specs. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication approval is implied.
+
+
+## Verified pair audit — Chapters 179–180 (2027-01-02)
+
+### CH179 — The Violet Moon
+**Verdict: REVISI RINGAN.** The chapter delivers a strong, brief visual anomaly and keeps Akira medically restricted, but several consecutive panels repeat observation / confirmation and the ending reiterates the lack of stable change.
+
+1. Akira wants to understand the silver line's attention-dependent behavior and whether the sudden violet ring means he can fight (P17–20, P28–30, P44–46).
+2. The response remains unconfirmed and transient, while Akira's existing injury and worsening tremor limit him; Seraphine cannot identify a cause (P21, P38–40).
+3. Akira obeys Seraphine's instruction to stay still and sits rather than treating the flash as combat readiness; the immediate cost is accepting that he remains unfit to fight and has no stable new capability (P44–47).
+4. His eyes change for less than a breath, then return to deep black; the team has one transient observation but no cause, repeatable output or combat clearance (P22–32, P38–47).
+5. The pale violet ring appearing around both irises for one instant, then disappearing before Akira understands it, is the chapter's strongest visual beat (P22–29).
+6. The transient ring and worsening tremor lead into CH180's first limited TSUKUYOMI manifestation, while preserving the question of what Akira actually perceived (P39–47; CH180 P16–35).
+
+**Three largest issues / production fixes**
+- **P03–07, P17–21:** pupil check, channel comparison and discussion of the silver line form another observation chain after CH177–178. **Impact:** the opening can feel like repeated lab procedure. **Fix:** preserve the master for this pass; visual locks should vary shot scale and make each check carry a distinct information point rather than repeat a neutral reaction.
+- **P22–32:** reflection, violet ring, Reina's sudden movement, fade and second check occur in quick succession. **Impact:** the reader may mistake the eye ring for a stable eye-color or completed transformation. **Fix:** make the ring clearly momentary and localized to both irises; return to Akira's normal deep-black eyes immediately at P27/P31.
+- **P39–47:** worsening tremor, recording, no other sign, combat question, refusal and final no-stable-change statement repeat the same restriction. **Impact:** the ending risks overexplaining a clear visual beat. **Fix:** preserve the restraint and use the last flash as a visual end-state, not a second transformation reveal.
+
+**Three strengths to preserve**
+- P22–27: the violet ring is a brief visual event, not a permanent eye-color change.
+- P25–26: Reina's ankle gives when she stands too quickly; Kael catches her elbow, preserving both characters' physical continuity.
+- P39–47: Akira's tremor worsens and Seraphine refuses combat clearance; the flash grants no sudden competence.
+
+### CH180 — TSUKUYOMI
+**Verdict: REVISI RINGAN.** The first manifestation has a readable trigger, a single bounded result and an immediate cost; some exposition in P40–45 restates the classification, but the chapter's central action is clear.
+
+1. Akira wants to observe the silver line without chasing the missing memory and understand the nearby reflection (P06–17, P27–31).
+2. The response is involuntary and unstable; his existing injury, the sensory effect and Seraphine's stop instruction constrain him (P18–24, P32–40).
+3. He chooses to hold the line for another breath after one observation, then pulls his hand away when the pattern fractures; the cost is double vision, dimming rings and uneven breathing, with fatigue and worsened tremor carried into CH181 (P32–41; CH181 end-state).
+4. The chapter moves from a faint seam reflection to one nearby distorted reflected continuity that Akira can identify, then the effect ends and cannot be reproduced (P16–17, P27–41).
+5. “That one's out of place” is the memorable moment because Akira identifies one local false image without seeing through a wall or recovering a memory (P29–31).
+6. The first unstable output ends with no repeat on command and a lingering afterimage / fatigue consequence, leading directly into CH181's symptom check and refusal to repeat the test (P34–45; CH181 P01–16).
+
+**Three largest issues / production fixes**
+- **P12–15:** grocery bag, empty chair, hallway and missing nickname return immediately before the manifestation. **Impact:** the proximity may tempt readers to infer that TSUKUYOMI restores memory or is powered by Amaya's missing sound. **Fix:** keep the memory as subjective context only; no image, voice, recovered detail or causal link should appear.
+- **P19–24:** violet rings, right-hand lines and gauge movement could read as a complete transformation. **Impact:** the title may imply a mastered combat form. **Fix:** render a partial, unstable first manifestation only; no armor, full-body change, weapon, aura or combat stance. Keep the lines below the wrist.
+- **P32–45:** the stop instruction, overextension, visual doubling, withdrawal, record and explanatory summary stack confirmations. **Impact:** the ending becomes report-like. **Fix:** let the fracture, double vision and hand withdrawal carry the cost; retain only the minimum classification required by the script. Do not add a new rule or rewrite the CANON master in this pass.
+
+**Three strengths to preserve**
+- P06–17: Akira does not reach for the silver line; the first reflection follows the floor seam and stops at the dark segment.
+- P27–31: the false continuity is local, reflected and recognized visually; no wall vision, mind-reading or memory recovery.
+- P33–41: trying to hold the line longer fractures the pattern, doubles his vision and ends the effect when he withdraws contact; no repeatable control.
+
+### Cross-chapter continuity / power boundary
+- CH179 has 47 panels; CH180 has 45. Both are within the 45–70 target. Both English-master scripts remain unchanged in this production pass.
+- CH179 P24's violet iris rings are transient; Akira's normal eye color remains deep black before and after. The ring is not a stable transformation or new eye color.
+- CH180 is the first limited TSUKUYOMI manifestation, not a mastered / full transformation. The seven-form roster is canon, but the detailed source, activation, duration, costs and counters for all forms remain OPEN unless a first-observation record specifies what was actually observed. Do not infer that Akira's TSUKUYOMI manifestation is directly caused by Amaya, the Eternal Soul Stone, the recovered weapon or the sanctuary.
+- Observed first-output boundary, carried forward by CH181: one nearby reflected false-continuity perception; present tactile contact is the anchor; one brief observation; visual doubling, fatigue and worsened tremor are costs; not repeatable on command. No memory restoration, mind-reading, soul manipulation, domain, wall vision or broad illusion immunity. Covering the reflective surface, breaking contact or blocking the sightline can prevent / end the observation; these are practical conditions, not a newly unlocked technique.
+- Akira remains medically restricted. Left-forearm injury and right-hand fine-motor impairment / tremor persist; no healing, training, combat clearance, blade handling or NULL GENESIS activation. His katana remains sheathed; recovered weapon remains sealed and unlinked.
+- Reina's ankle strain persists; Kael catches her elbow in CH179 P26. No recovery is established.
+- CH179 black disc fragments and dried film remain separate from the basin and sealed weapon case. Seraphine does not touch the film without containment. No attacker identity, faction, information source or route is established.
+- **Amaya arc:** no independent Amaya action occurs in CH179–180. CH181–185 also do not contain a new Amaya action; CH186 is explicitly scheduled for her next location-opaque decision (CH181 end-state and CH182/185 end-states). The gap from CH172 P47–50 to CH186 is 14 chapters, exceeding the 6–8 chapter target. The CH186 action is present in its script, but the spacing is overdue. Do not insert a false Amaya image or Akira memory as agency; no location, captor, route, destination, recipient or additional speaker may be inferred.
+- **Dream Eater carry-forward:** CH176 P33–37 exit-mechanic defect remains unresolved; CH179–180 do not satisfy or explain the missing reflective-anchor disablement.
+- No Veil clue/appearance, statue event, special-character clue, portal or realm crossing.
+- **Production status:** CH179–180 visual locks and visibility matrices are script-derived production specifications. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval is implied.
