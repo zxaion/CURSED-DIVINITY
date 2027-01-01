@@ -25,7 +25,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi lays the relay rubbing beside the registry copy on the shelter's solid ledge. She leaves a narrow gap between the sheets so their edges do not overlap. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi spreads relay rubbing beside registry copy;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** registry copy, relay rubbing; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -43,7 +43,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira leans over the two documents from his seated position. He compares the marks without touching either sheet. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira compares marks;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -61,7 +61,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His gaze stops at a crescent-shaped mark on the rubbing. Its spacing resembles the interval between two strokes on the registry copy. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** crescent shares spacing interval.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -79,7 +79,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira points to the gap between the marks, keeping his finger above the paper. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "That one. The gap between strokes.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -97,7 +97,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori places a small measuring strip beside each copy. She aligns the strip with the same pair of marks. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori measures both;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -115,7 +115,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The measured spacing falls within the limits of the copied material. Shiori shows the two readings side by side without claiming an exact original match. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** spacing matches within copy limits.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -133,7 +133,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael examines the torn edge of the rubbing from the opposite side of the ledge. He does not try to fit it to another fragment. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael checks torn edge;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -151,7 +151,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The torn edge carries no surviving date. Kael turns the sheet only enough for Aoi to inspect the margin. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** no date survives;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -169,7 +169,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: No custodian mark appears along the exposed edge. Aoi checks the remaining margin before setting the sheet flat again. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. custodian — anonymous / unnamed; do not assign a faction, species, rank, allegiance or personal identity.
 7. **Pose / action:** no custodian mark survives.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -187,7 +187,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi studies the ink layers under the shelter's available light. She compares overlaps and pressure changes, not the handwriting style. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi compares ink layers;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -205,7 +205,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Two different copying passes are visible in the interval. Their strokes overlap at one point but do not identify either hand. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** two hands copied interval;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -223,7 +223,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi shifts the rubbing so the two passes can be seen separately. Neither hand can be identified from the surviving marks. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** neither hand identifiable.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -241,7 +241,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the crescent without touching it. His posture stays still while his eyes move between the two copied intervals. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira studies mark without touching;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -259,7 +259,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right hand begins to shake beside his knee. He notices the movement before reaching toward the documents. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** right hand shakes;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -277,7 +277,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira leaves the right hand resting against his knee and continues looking with his left hand clear of the papers. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** he leaves it against knee.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -295,7 +295,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori watches his face, then looks down at the two sheets. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori: "What does it tell us?";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -313,7 +313,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira keeps his eyes on the crescent mark. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "Amaya's lunar cadence passed through this network. We don't know when.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -331,7 +331,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks from the rubbing toward the ridge path beyond the shelter. He does not move toward it yet. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael looks inward;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -349,7 +349,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael returns his attention to the sheets. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael: "A trace. Not a trail.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -367,7 +367,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi writes the network match in the margin of her notes and adds that it is not a locator. She leaves the destination field empty. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi records network match, not locator.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -403,7 +403,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi checks the category marks again. The registry copy identifies a type of station, not a named location. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** registry gives category only;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** registry copy; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -421,7 +421,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: She turns the page toward Akira. No station name appears in the available field. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** no station name appears.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -439,7 +439,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks the map margins for a route code that might correspond to the category. She follows the printed marks without adding a new line. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori checks map margins;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** ridge map; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -457,7 +457,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: No route code matches the registry category. Shiori leaves the map unchanged. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** no route code matches;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -475,7 +475,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She compares the shelter grooves with the same category marks. Their spacing and direction do not match. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** shelter grooves do not match either.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** boundary groove; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -511,7 +511,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi shakes her head and keeps the rubbing flat. The torn edge and surviving ink do not provide a reliable date. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi cannot date rubbing;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** relay rubbing; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -529,7 +529,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She points out the overlapping ink layers. Their order can be observed, but it does not establish when either copy was made. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** ink layers give no chronology.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -547,7 +547,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi looks from the rubbing to the registry copy. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi: "Could be old. Could be copied later.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -565,7 +565,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks at the blank destination field in the notes. He leaves it untouched. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira leaves destination blank;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -583,7 +583,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi closes the notes halfway, leaving the incomplete entry visible. The station and destination fields remain blank. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** record incomplete.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -601,7 +601,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori places the frame plate beside the rubbing, keeping the metal surface clear of both papers. She compares the visible cadence. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori compares cadence with frame plate;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -619,7 +619,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The plate carries the interval but lacks the final stroke visible on the rubbing. Shiori points to the missing portion. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** plate lacks final stroke;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -637,7 +637,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Kael studies the plate's edge and the absent stroke. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael suspects damage.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -655,7 +655,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi records the rubbing and frame plate as two separate versions. She gives each its own entry. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi records both versions separately;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -673,7 +673,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: She moves the sheets apart again and draws a short divider between the notes. No shared source is assigned. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** she does not merge them;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -691,7 +691,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks out toward the ridge. The map rests folded beside him, with the destination still blank. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira watches ridge.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -709,7 +709,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Beyond the shelter, the visible path continues inward along the ridge. No sign or marker identifies where it leads. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Path continues inward;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -727,7 +727,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks back at the rubbing. It offers no direction along the visible path. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** trace gives no direction;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -745,7 +745,7 @@
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The wrapped compass remains beside the folded map. No one reaches for it. No added figure or implied observer. BG level follows the existing scene master; preserve the established camera axis.
 6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** covered compass remains unused.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** wrapped compass; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -763,7 +763,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Akira rises only after shifting his weight carefully and keeping his hands clear of the evidence. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira: "We keep moving. We don't pretend we found her.";
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -781,7 +781,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi slides the rubbing into its own protective sleeve. The registry copy stays separate on the ledge. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
 7. **Pose / action:** Aoi seals rubbing;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** relay rubbing; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -799,7 +799,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori takes the map and leads the group back toward the ridge path. Kael checks that the frame can be carried without striking the shelter. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** group follows ridge.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
@@ -817,7 +817,7 @@
 5. **Composition / blocking:** Single readable instant from the source beat: The rubbing is sealed in a separate sleeve; Akira keeps the map folded; the group follows the ridge without a destination. Preserve the established camera axis and scene-master background level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** The rubbing is sealed in a separate sleeve; Akira keeps the map folded; the group follows the ridge without a destination.;
-8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
+8. **Expression / performance:** No specific expression is prescribed; keep the face neutral unless the source beat establishes a reaction.
 9. **Environment / props:** ridge map, relay rubbing; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
 11. **Motion / effects:** NONE unless source explicitly states movement.
