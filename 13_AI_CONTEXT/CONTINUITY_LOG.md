@@ -2525,3 +2525,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH208 Amaya scene remains locationless. Original lunar sheet stays concealed; copied mark lacks lower hook and is set aside. Astaroth receives no explanation. No link to ridge marker, relay groove or Akira's group.
 - Amaya's meaningful decision at CH208 follows CH203 by five chapters; next meaningful decision should land by CH214–216.
 - Aoi / Shiori and Abyss environment refs remain TEXT-LOCK ONLY where matching approved assets were not found in inspected folders. No new faction, Veil, statue, portal, case transfer, Stone activation or power.
+
+## CH209–210 continuity lock — 2027-01-02
+- Three watchers remain unidentified; only script-established distinguishing traits: wrapped ankle, basket of stone fragments, narrow staff with worn grip. No names, faction, species, settlement membership, motive or allegiance.
+- Group remains on near side of pale-stone boundary; watchers beyond it. Anchor frame remains on group side throughout. CH209 ends without invitation.
+- CH210 permission P17–19 is only for approaching damaged work area. One displaced boundary stone repaired P22–27. Kael uses ordinary leverage, Shiori aligns, Aoi records, basket carrier adds wedge. Akira remains behind frame and performs no repair work.
+- One narrow sheltered path indicated P30–35; permission at P40 is to approach path only, not enter settlement. No escort, alliance or broad passage authorization.
+- Registry copy with source marked is placed on repaired stone and accepted; original impression is not surrendered.
+- CH210 P43 arrival route is no longer visible from ridge; this is ordinary blocked sightline, not disappearance or time displacement. P44 sealed lunar case remains far behind in sanctuary court; no transfer or opening.
+- Akira medical restriction, right-hand tremor, visual strain and left forearm injury persist; no power activation or combat/training clearance. Kael gauntlet remains drained.
+- Amaya absent CH209–210; next meaningful independent decision due CH214–216, location opaque.
