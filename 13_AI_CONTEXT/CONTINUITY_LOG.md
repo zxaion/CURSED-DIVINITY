@@ -2353,3 +2353,11 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Case remains sealed and in team custody. Aoi recognizes the disc casing's black-feather mark from an earlier Black Seraphim token; the attackers' identities and information source remain unknown.
 - Amaya CH172 P47–50: original and duplicate are separate; false clean endpoint appears only on duplicate. She refuses to reproduce it, scrapes away her own tracing and keeps original untouched; accurate duplicate/tracing is lost. Scene remains location-opaque and unconnected to the sanctuary.
 - Akira remains medically restricted; no combat, training, blade handling, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+
+
+## Chapters 173–174 continuity lock (2027-01-02)
+- CH173: prepared dark-disc fragments/film, basin cover, polished buckle and stone arch are distinct reflective surfaces. Dream Eater needs target sight of a prepared reflective surface plus Avelune's three-note resonance. Covering basin and buckle removes the reflected images from those anchors; no reality rewrite or physical obstacle.
+- CH173: moonlit kitchen is an overlay confined to reflective surfaces. Avelune remains outside marked floor line; doubled outline reflects her sensory-orientation cost. Faction OPEN; no link to CH172 attackers' intelligence source.
+- CH174: actual location remains sanctuary court; apartment, academy, Glass Reliquary, banquet, archive, map and gauge are false sensory scenes. No physical travel or portal.
+- Akira's bandage/injury persists even when absent from reflection. Amaya's voice-like impression contains no formed words; missing childhood nickname remains unresolved. Silver seam/line is unverified, not a route or real clue.
+- Reina's ankle strain persists. No medical recovery, power activation, Veil clue, statue event, special-character clue or realm crossing.
