@@ -92,9 +92,9 @@
 
 **4. POV / camera / shot / axis:** Objective camera unless a close detail is required; eye-level 35–50mm feel for people, macro close-up for paper/marks. Preserve table-to-doorway axis: table foreground/midground, doorway beyond; do not reverse screen direction without an explicit establishing transition.
 
-**5. Composition / blocking / crop:** Isolate the stated document, prop or environment detail; do not add a face. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
+**5. Composition / blocking / crop:** Tight crop on Akira's impaired right hand keeping the notebook page flat; no full face required. Keep the active object legible by shape and material, not readable invented text. Preserve negative space for lettering.
 
-**6. Character identity / approved refs:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Crop is limited to the right hand and notebook; preserve Akira's established injury/impairment without exaggerating it.. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
+**6. Character identity / approved refs:** Akira: `11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png`. Crop is limited to the right hand and notebook; preserve Akira's established injury/impairment without exaggerating it. For Akira use current black zip hoodie, white tee, black cargo joggers with narrow blue hanging straps and black-white-blue high-top sneakers; match approved face/hair/eyes exactly. Other visible recurring cast must match their exact approved sheet and current canon outfit; no redesign.
 
 **7. Pose / action / contact:** His right hand struggles to keep the page flat. Capture one instant only. Specify the hand only where the script establishes it; CH142 Akira grips the rail with his left hand (P12), writes with his left hand (P39). No invented hand swaps, extra gestures or contact.
 
