@@ -2355,3 +2355,10 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Continue detailed source-to-lock QA on the next unreviewed chapters, then return for full expression, props, camera axis, injury/outfit and continuity-handoff review across all 450 panels.
 - [ ] Complete final six-question reader audit and three weakest-panel review for each chapter. Keep REVISI BESAR until the evidence supports a change.
 - [ ] Do not invent CH221; stop at CH220 unless the next master script becomes available.
+### CH211–220 action / motion lock synchronization — 2027-01-02
+- [x] Rebuild all 450 Pose / action fields from their source panel beats, excluding dialogue text.
+- [x] Clarify all 450 Motion / effects fields as source-stated movement or static beats.
+- [x] Verify 10/10 source-to-lock hashes, 45 panels and 720 numbered fields per chapter.
+- [ ] Continue the remaining full visual-lock QA: expression, environment / props, camera axis, injury / outfit, spatial handoff and exact prompt fidelity.
+- [ ] Complete final reader-facing audit, including six one-sentence answers with panel evidence, continuity, repetition, voice, Amaya cadence and three weakest panels per chapter.
+- [ ] Keep REVISI BESAR until final evidence supports a lower verdict. CH221 is absent; do not invent a continuation.
