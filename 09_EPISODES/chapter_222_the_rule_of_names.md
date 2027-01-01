@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** B — The Quiet Country  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 45
+**Narrative panel count:** 54
 
 ## Panel-by-panel production script
 
@@ -134,6 +134,33 @@ Shiori accepts the index terms. She does not ask for an exception.
 Outside, the missing marker dispute has moved away from the lane. The board remains where it was.
 
 ### Panel 43
+The clerk brings out a second tray. Its strips are folded so the names face inward.
+
+### Panel 44
+Aoi asks whether those strips are older. The clerk says some are, but the tray is arranged by witness date, not age.
+
+### Panel 45
+One strip has two witness marks and a third mark crossed out.
+
+### Panel 46
+Akira asks whether the crossed mark means the witness withdrew. The clerk says it means the mark was copied incorrectly.
+
+### Panel 47
+Shiori asks who may correct it. The clerk points to the two people whose marks remain.
+
+### Panel 48
+Neither person is present. The strip stays in the tray.
+
+### Panel 49
+Kael notices that the ink on the copied name is darker than the witness marks.
+
+### Panel 50
+The clerk says the name was recopied after the paper tore. The original strip is no longer here.
+
+### Panel 51
+Aoi closes her sleeve. She will not treat the darker ink as a newer statement.
+
+### Panel 43
 Akira looks at the blank witness line on the disputed strip before the tray is carried out.
 
 ### Panel 44
@@ -143,6 +170,7 @@ He says, "A copied name can travel farther than its owner."
 The older resident answers, "That's why we ask who stood there."
 
 ## End-state
+- Expanded chapter length: 54 panels; panel numbers are sequential and unique.
 - The party is inside the Quiet Country under limited local supervision; no settlement-wide alliance, escort or unrestricted archive access is granted.
 - The public name-record system distinguishes a witnessed living presence from a copied claim; it does not establish supernatural identity detection.
 - The route discrepancy and missing resident remain unresolved; the resident's absence is not confirmed as supernatural or as a death.
