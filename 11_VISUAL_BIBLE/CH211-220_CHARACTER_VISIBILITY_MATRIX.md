@@ -180,7 +180,7 @@
 | CH214 P38 | Akira | Akira: "It points that way. Doesn't make prints true." | Abyss ridge / shelter |
 | CH214 P39 | Aoi | Aoi seals photos | Abyss ridge / shelter |
 | CH214 P40 | Shiori | Shiori orders trail untouched | Abyss ridge / shelter |
-| CH214 P41 | Object / action insert; character visibility not explicit | group walks around it. | Abyss ridge / shelter |
+| CH214 P41 | Akira, Kael, Shiori, Aoi | The four-person group walks around the repeated prints on intact ground without crossing or disturbing them | Abyss ridge / shelter |
 | CH214 P42 | Object / action insert; character visibility not explicit | Copied prints end at broken lip | Abyss ridge / shelter |
 | CH214 P43 | Object / action insert; character visibility not explicit | no passage lies beyond | Abyss ridge / shelter |
 | CH214 P44 | Object / action insert; character visibility not explicit | team returns to ridge. | Abyss ridge / shelter |
@@ -222,14 +222,14 @@
 | CH215 P35 | Unidentified watcher | watcher points along ridge but stays | Scarred threshold shelf |
 | CH215 P36 | Kael | Kael: "Direction, not an escort." | Scarred threshold shelf |
 | CH215 P37 | Unidentified watcher | Watcher taps staff twice on intact stone | Scarred threshold shelf |
-| CH215 P38 | Object / action insert; character visibility not explicit | vibration travels | Scarred threshold shelf |
+| CH215 P38 | Akira, Kael, Shiori, Aoi; watcher (anonymous) | Faint vibration travels through stone beneath the watcher's staff; the group registers it without a visible shelf change | Abyss ridge / scarred shelf |
 | CH215 P39 | Object / action insert; character visibility not explicit | no threshold opens. | Scarred threshold shelf |
 | CH215 P40 | Shiori | Shiori records repeated use as stability risk | Scarred threshold shelf |
 | CH215 P41 | Object / action insert; character visibility not explicit | group withdraws along intact ridge | Scarred threshold shelf |
 | CH215 P42 | Unidentified watcher | watcher stays. | Scarred threshold shelf |
 | CH215 P43 | Akira | Akira: "One crossing got us here. It doesn't buy the next one." | Scarred threshold shelf |
 | CH215 P44 | Object / action insert; character visibility not explicit | scar remains untouched | Scarred threshold shelf |
-| CH215 P45 | Object / action insert; character visibility not explicit | party continues. | Scarred threshold shelf |
+| CH215 P45 | Akira, Kael, Shiori, Aoi; watcher (anonymous) | Party continues along the indicated ridge while the watcher remains behind; no escort or confirmed safe route | Abyss ridge / scarred shelf |
 | CH216 P01 | Shiori | Shiori lays out frame, tools and evidence | Abyss ridge / Amaya intercut |
 | CH216 P02 | Object / action insert; character visibility not explicit | lower brace is bent | Abyss ridge / Amaya intercut |
 | CH216 P03 | Kael | Kael tests it. | Abyss ridge / Amaya intercut |
