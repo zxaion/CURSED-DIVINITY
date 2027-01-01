@@ -611,3 +611,12 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Kael Veyron:** Gauntlet charge remains drained; he uses leverage and positioning, not gauntlet output.
 - **Recovered lunar weapon:** Remains sealed; provenance, function and owner remain unknown.
 
+
+
+## Chapters 181–190 character-state update — 2027-01-01
+- **Akira Kurogane:** Remains medically restricted with unresolved Chapter 085 injury, right-hand fine-motor tremor and prior strain. Chapter 181 records residual visual doubling, not a second TSUKUYOMI activation. Chapter 185's false positive is an ordinary perception error. Chapter 188's inability to locate one weak trace while the instrument detects it remains unexplained and unlinked to the Chapter 159–160 anomalies. No deliberate/repeatable TSUKUYOMI, SOLARIUS or NULL GENESIS activation; no training or combat clearance. The Chapter 190 inner-latch click follows one soft metallic tick from his still-sheathed katana, but no bond or mechanism is established.
+- **Amaya Kurogane:** Chapter 186 rejects an unsupported second lunar interval, destroys only the inaccurate copy strip, preserves the original and leaves the final stroke blank. Scene remains location-opaque; no captor, route, destination, recipient or additional speaker.
+- **Reina Ashford:** Ankle strain remains unresolved after the Chapter 189 defense; she stops pursuit and takes a guarded watch role.
+- **Kael Veyron:** Gauntlet charge remains drained; he relies on positioning, leverage and cord control.
+- **Avelune / attackers:** No new appearance or faction assignment for Avelune. Sanctuary attackers remain unidentified; their intelligence source and route are unknown. Prepared reflective disc is covered and separately contained.
+- **Recovered lunar katana:** Remains sealed with unknown provenance, owner and function. Akira's own katana remains sheathed. No activation or confirmed relationship between the weapons.

@@ -264,3 +264,20 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 
 - Total: **466 narrative panels**. Story audit: CH171_180_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.
 
+
+
+## Chapters 181–190 — written canon record (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
+|---:|---|---|---:|---|---|
+| 181 | The Afterimage | Assistant-authored CANON | 45 | Pending | Pending |
+| 182 | The Broken Surface | Assistant-authored CANON | 45 | Pending | Pending |
+| 183 | The Sealed Case | Assistant-authored CANON | 46 | Pending | Pending |
+| 184 | The Three Notes | Assistant-authored CANON | 46 | Pending | Pending |
+| 185 | The Cost of Looking | Assistant-authored CANON | 45 | Pending | Pending |
+| 186 | The Stroke She Kept | Assistant-authored CANON | 46 | Pending | Pending |
+| 187 | A Blade Kept Quiet | Assistant-authored CANON | 46 | Pending | Pending |
+| 188 | The Weak Trace | Assistant-authored CANON | 46 | Pending | Pending |
+| 189 | The Measure of the Enemy | Assistant-authored CANON | 45 | Pending | Pending |
+| 190 | The Boundary We Keep | Assistant-authored CANON | 46 | Pending | Pending |
+
+- Total: **456 narrative panels**. Story audit: CH181_190_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.

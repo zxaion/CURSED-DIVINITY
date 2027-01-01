@@ -2087,3 +2087,9 @@
 - Chapter 180 records Akira's first limited TSUKUYOMI manifestation, with strict range, duration, cost and counterplay. Akira remains medically restricted.
 - Added story audit, voice cards, Avelune dossier and TSUKUYOMI first-awakening operating limits. Visual locks, artwork and release gates remain pending.
 
+
+
+## 2027-01-01 — Chapters 181–190
+- Added ten assistant-authored CANON English-master scripts (456 narrative panels), a story audit and character voice cards.
+- Preserved TSUKUYOMI's narrow first-manifestation limits and Akira's medical restrictions; advanced Amaya's independent thread without revealing protected information.
+- Added the sanctuary retrieval defense and unexplained inner-latch event. No artwork or release approval was added.

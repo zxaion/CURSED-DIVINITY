@@ -1,7 +1,7 @@
 # CHAPTERS 181–190 — STORY AUDIT
 
 **Status:** Assistant-authored CANON under delegated creative authority; written-script audit.
-**Panel total:** 450 narrative panels (45 per chapter).
+**Panel total:** 456 narrative panels (45 / 45 / 46 / 46 / 45 / 46 / 46 / 46 / 45 / 46 per chapter).
 **Verdict:** **REVISI RINGAN** before visual production.
 
 ## Six story questions

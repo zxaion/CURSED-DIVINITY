@@ -2289,3 +2289,11 @@ Last updated: 2027-01-01
 - [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate gates.
 - **Next:** Chapters 181–190.
 
+
+
+## Chapters 181–190 — written script record (2027-01-01)
+- **Written status:** Ten assistant-authored CANON English-master scripts under delegated creative authority; 456 narrative panels.
+- **Story scope:** First TSUKUYOMI afterimage and failed repeat, physical reflection cross-checks, renewed retrieval attempt against the sealed lunar case, Amaya's independent rejection of an unsupported lunar interval, and an unexplained inner-latch click following a metallic tick from Akira's sheathed katana.
+- **Continuity:** Akira remains medically restricted; no repeatable TSUKUYOMI, SOLARIUS, NULL GENESIS, training or combat clearance. The recovered lunar weapon remains sealed; attacker identities and source remain unknown. Amaya's location and recipient remain undisclosed.
+- **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
+- **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.

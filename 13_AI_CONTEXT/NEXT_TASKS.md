@@ -1896,3 +1896,14 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate gates.
 - **Next writing batch:** Chapters 181–190. Test TSUKUYOMI's narrow perception and costs without expanding it prematurely; continue the aftermath of the sanctuary attack and the Stone evidence path.
 
+
+
+## Chapters 181–190 closeout — 2027-01-01
+- [x] Add ten sequential English-master scripts (Chapters 181–190; 456 narrative panels, all within 45–70).
+- [x] Add the CH181–190 story audit and character voice cards.
+- [x] Preserve the first TSUKUYOMI manifestation's one-observation limit, tactile anchor, reflected-surface range and established costs; no repeatable activation or combat clearance.
+- [x] Advance Amaya's independent thread in Chapter 186 through rejection of an unsupported lunar interval; no location, captor, route, destination, recipient or additional speaker is revealed.
+- [x] Stage a team-based sanctuary retrieval defense; attackers remain unidentified and the recovered lunar weapon remains sealed.
+- [ ] Matching 16-field visual locks and panel-by-panel character visibility matrices remain pending.
+- [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate pending gates.
+- **Next writing batch:** Chapters 191–200. Follow the inner-latch change and the team's decision about the sealed case; do not infer a weapon bond, Stone activation, realm crossing, attacker identity or a broader TSUKUYOMI technique without a demonstrated source, condition, cost, limit and counterplay.
