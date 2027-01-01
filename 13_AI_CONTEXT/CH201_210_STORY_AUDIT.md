@@ -217,3 +217,63 @@
 - Aoi / Shiori references are TEXT-LOCK ONLY because no matching sheets were found in inspected BATCH_01–08 folders. Abyss environment reference also not verified.
 - CH207's incomplete ridge marker / possible window must remain distinct from CH206 relay groove and copied registry cadence.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
+
+## CH207 — The Price Of Light — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Konflik utamanya kuat: Akira mencoba menawarkan SOLARIUS ketika kondisi belum aman, lalu Shiori menolak dengan alasan personal yang tajam. Struktur tidak perlu dirombak, tetapi beberapa panel penutup terlalu menjelaskan kesimpulan.
+
+1. **Apa yang diinginkan Akira?** Akira ingin membuat marker yang belum lengkap cukup stabil untuk membaca kemungkinan jalur maju (P01–10, P16–26).
+2. **Apa atau siapa yang menghalangi?** Marker bergeser, retak di pangkal, frame hanya memberi stabilisasi singkat, interval belum terkonfirmasi, dan kondisi medis Akira tetap membatasi (P07–08, P17–26, P28–30).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Ia menawarkan output SOLARIUS tetapi menerima penolakan Shiori, lalu mundur dan membiarkan tim mengakhiri pengujian; tremor dan gangguan visual tetap ada (P12–15, P27–30, P40–46).
+4. **Apa yang berbeda di akhir dibanding awal?** Marker berhasil diamankan sebagai rujukan lokal, tetapi tidak menghasilkan jalur maju yang aman dan kelompok tetap harus bergerak terbatas (P31–34, P41–46).
+5. **Momen mana yang akan diingat pembaca?** Shiori memotong usulan Akira dengan “You were offering your body.” (P12–15).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Bentuk jauh di balik broken arch sempat terlihat tetapi hilang sebelum dikenali, sementara marker belum memberi jalan keluar (P35–42; CH208 P01–09).
+
+**Tiga masalah terbesar**
+- **P25–26:** satu interval singkat sejajar dengan frame lalu disebut possible window. Dampak: pembaca dapat menganggapnya sebagai Threshold Window kedua yang sah. Perbaikan: tampilkan hanya satu pembacaan singkat pada needle / catatan Shiori; jangan tampilkan garis cahaya, seam atau pembukaan.
+- **P35–38:** bentuk jauh melintas di belakang broken arch lalu hilang. Dampak: framing bisa memberi identitas tersirat atau menjadikannya teaser Veil. Perbaikan: siluet netral, terlalu jauh untuk ciri anatomi/pakaian, tidak ada close-up atau sudut yang mengunci spesies.
+- **P45–46:** dua panel penutup menyimpulkan harga power dan menegaskan no activation setelah tindakan sudah selesai. Dampak: ending terasa seperti catatan produksi, bukan momen dramatis. Perbaikan visual: P45 fokus pada Akira yang menarik tangan kanan menjauh dari marker / tetap tidak stabil; P46 menutup pada Shiori yang tetap mengawasi, tanpa simbol SOLARIUS. Jangan mengubah teks master tanpa izin.
+
+**Tiga kekuatan yang jangan diubah**
+- P12–15: Akira mencoba mengakali batas; jawaban Shiori mengembalikan taruhan ke tubuh Akira.
+- P17–22: Kael memperbaiki brace secara fisik; marker stabil tanpa power output.
+- P28–30: gangguan visual berujung pada Shiori menghentikan tes; keselamatan menang tanpa kemenangan palsu.
+
+**Kontinuitas / drawability:** Marker CH207 bukan relay groove CH206. Foto relay, registry cadence, groove, marker dan anchor frame harus punya bentuk/posisi berbeda. Crack di base terlihat sebagai garis fisik kecil. Akira tidak menyentuh marker; menunjuk dengan tangan kiri. Tremor kanan dan visual strain tetap. Kael gauntlet drained. Bentuk di balik arch tidak dapat dikenali. Tidak ada crossing, safe window atau aktivasi SOLARIUS.
+
+**Konflik kanon:** Tidak ada konflik fondasi. SOLARIUS belum diaktifkan; medical restriction tetap. Possible window tidak boleh dipromosikan menjadi Threshold Window yang terkonfirmasi.
+
+## CH208 — A Name Misplaced — 2027-01-02
+
+**Vonis: REVISI RINGAN.** Chapter memberi Amaya keputusan mandiri yang tepat waktu dan menjaga misteri identitas, tetapi penutup registry P41 berpotensi menyatakan terlalu banyak tentang orang yang dirujuk.
+
+1. **Apa yang diinginkan Akira?** Akira ingin menentukan apakah partial registry reference dapat dipakai sebagai identitas atau rujukan tujuan bagi kelompok (P01–16, P35–39).
+2. **Apa atau siapa yang menghalangi?** Final stroke bergeser, dua baris ditulis oleh tangan berbeda, dan tidak satu pun menyediakan nama lengkap atau kondisi terkini (P02–11, P21–23, P35–38).
+3. **Pilihan apa yang ia ambil, dan apa harganya?** Akira menarik tangannya ketika tremor muncul dan menerima keputusan untuk tidak menggunakan entry sebagai destination signature; mereka tetap tanpa identitas tujuan yang dapat dipakai (P12–16, P35–39).
+4. **Apa yang berbeda di akhir dibanding awal?** Registry entry dan correction line dipisahkan sebagai dua catatan yang belum terselesaikan; Amaya juga menolak memakai mark salinan yang cacat dan tidak memberi Astaroth penjelasan (P21–26, P27–34, P42–45).
+5. **Momen mana yang akan diingat pembaca?** Amaya menjawab, “Only if you want the wrong door,” lalu menutup penjelasan (P31–34).
+6. **Kenapa pembaca akan membuka chapter berikutnya?** Tiga watcher muncul di batas pale stones dan menolak memberi undangan, membuat kelompok menghadapi aturan lokal yang belum dipahami (CH209 P01–18, P42–45).
+
+**Tiga masalah terbesar**
+- **P27–30:** Amaya melihat “the same kind” of displaced stroke dan menemukan lower hook hilang. Dampak: pembaca bisa menyimpulkan dua catatan berasal dari sumber yang sama. Perbaikan: visual hanya menampilkan kemiripan bentuk yang terbatas; jangan menyatukan tinta, kertas atau tangan penulis.
+- **P31–34:** Astaroth bertanya apakah discrepancy dapat digunakan, Amaya menolak menjelaskan. Dampak: bila Astaroth digambar penuh di lokasi, intercut dapat membuka lokasi atau arsitektur. Perbaikan: pertahankan Astaroth off-panel / voice-only sesuai staging; framing Amaya dan lembar salinan tanpa background pengenal.
+- **P41:** “the person it references has not been erased” lebih pasti daripada bukti yang diperoleh dari registry. Dampak: kalimat dapat dibaca sebagai konfirmasi orang itu hidup atau masih ada. Perbaikan: jangan visualisasikan orang / wajah / kehadiran; pertahankan sebagai kalimat metaforis tentang catatan, bukan bukti status seseorang. Teks master tetap tidak diubah.
+
+**Tiga kekuatan yang jangan diubah**
+- P12–16: Akira menarik tangan ketika tremor datang dan tidak memaksakan kontak dengan dokumen.
+- P21–26: dua baris tidak digabung; Aoi menolak kepastian palsu.
+- P27–34: Amaya membaca cacat salinan, menolak jalan salah, dan tidak memberi Astaroth penjelasan.
+
+**Kontinuitas / drawability:** Registry sleeve, original impression, first line dan second correction line harus terpisah secara visual. Haze P17–20 hanya membuat ink tampak blur sementara; tinta tidak berubah. Amaya tetap di lokasi tak diketahui, original lunar sheet tetap tersembunyi, copy disisihkan; tidak ada route, destination, captor atau recipient. CH208 adalah meaningful Amaya decision setelah CH203, interval lima chapter.
+
+**Konflik kanon:** Tidak ada konflik fondasi yang terkonfirmasi. P41 harus diperlakukan sebagai bahasa metaforis, bukan konfirmasi identitas, keberadaan atau kondisi orang yang dirujuk.
+
+## CH207–208 shared production review
+- English master scripts unchanged: CH207 46 panels; CH208 45 panels.
+- Added 16-field locks and script-derived visibility matrices; exact source blob SHAs embedded.
+- CH207 narrow marker remains distinct from CH206 relay groove / cadence / photograph. One short alignment is possible only; no confirmed safe window, crossing or SOLARIUS output.
+- CH207 distant shape behind broken arch remains unidentified; no species, faction, Veil or identity inference.
+- CH208 registry lines remain separate; no complete identity or current condition. Amaya's independent action is location-opaque and does not connect to the ridge marker.
+- Akira remains medically restricted; tremor, visual strain and left forearm injury persist. Kael's gauntlet remains drained.
+- Aoi / Shiori and Abyss environment references remain TEXT-LOCK ONLY where no matching approved asset was verified in inspected folders.
+- Artwork, lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.
