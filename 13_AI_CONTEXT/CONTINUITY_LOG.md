@@ -2634,3 +2634,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH229 Reina Kurose debuts separately from Reina Ashford. The old broker service slip is voluntary and exploitable through wording; no mind control, faction link, or Astaroth connection is established.
 - CH230 the party signs a separate, limited consultation agreement with a pre-consultation exit clause. It does not settle or assume the broker's earlier debt.
 - No changes to Akira's medical restriction, Kael's drained gauntlet, the frame's flexed brace, the CH218 service debt, Amaya's protected information, Veil restrictions, or power progression.
+
+
+## CH231–240 continuity additions — 2027-01-02
+- CH231 the outer marker has an older inward-turning groove beneath newer surface damage. Kael's Shadow Guild-style comparison is a method resemblance only; no attribution is made.
+- CH232 the party earns one additional shelter night through practical work. East-drain water is temporarily redirected, but the marker bed remains unstable.
+- CH233–234 the unnamed cursed visitor stays outside the settlement boundary and carries medicine for an unnamed dependent resident beyond the drainage cut. Aoi protects the dosage schedule from moisture; the party does not take custody of the medicine or establish a safe route.
+- CH235 one supervised physical-marker comparison is authorized. The keeper retains control; no alteration, removal or second inspection is permitted.
+- CH236 two public notices contain conflicting route intervals. A traveler reports cargo loss after relying on the wider interval. The undated scrap is preserved separately; no author or culprit is identified.
+- CH237 the settlement votes for a limited public warning without naming a faction, culprit, traveler or marker location.
+- CH238 the east drain patch fails during a boundary cycle. Residents and party members redirect water through the lower channel; the marker remains unstable and is roped off. Akira's right-hand tremor briefly worsens; Kael's portable frame lower brace flexes further.
+- CH239 the settlement grants one supervised consultation of older route material, no sealed-page copying, no page images, no rubbings, no removal, no escort and no alliance.
+- CH240 a single historical record beneath the index-room floor shows a Cinder Authority trace linked to old relay notation. It predates the latest marker damage and does not identify a current operator or prove who altered the marker. The keeper reseals it after the one permitted inspection.
+- Akira's medical restriction, left-forearm injury and right-hand tremor persist. Kael's gauntlet remains drained; the portable anchor frame is further damaged and unrepaired. No power or transformation use occurs.
+- The Quiet Country remains independent. The party leaves the arc without a safe deeper route or escort. Amaya's location remains opaque; no Veil clue, statue event or Stone activation is added.
