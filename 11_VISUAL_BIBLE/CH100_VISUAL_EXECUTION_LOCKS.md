@@ -432,7 +432,7 @@
 3. **Location and time:** Arcane Academy medical observation room; morning. Environment TEXT-LOCK ONLY.
 4. **POV and camera:** Objective eye-level medium-wide shot. Preserve axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named citation, sheet, hand or medical prop. Midground: Akira in source-described positions. Background: one stable medical-room cue. Background level: **BG-1**. Reason: emphasize the hand, document or reaction. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded equipment.
-6. **Character identity and appearance:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Akira wears plain patient gown; left forearm secured; right-hand tremor remains. Do not use a transformation costume.
+6. **Character identity and appearance:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Akira wears plain patient gown; left forearm secured; right-hand tremor remains.
 
 7. **Pose and action:** The physician checks Akira's temperature and right-hand tremor. One captured instant only; preserve exact hand use and prop contact.
 8. **Expression and performance:** Source-accurate; restrained gaze, brows and mouth. No triumphant transformation expression.
@@ -440,7 +440,7 @@
 10. **Lighting and palette:** Ordinary morning light and neutral medical practical lighting. No gold body glow.
 11. **Motion and effects:** NONE except natural light movement or source-described tremor.
 12. **Dialogue / narration / SFX:** Dialogue: NONE; SFX: NONE. Lettering separate; no text in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: The physician checks Akira's temperature and right-hand tremor. Visible cast: Akira. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png. Medical room text-locked. Background BG-1. Preserve injuries, patient gown, citations and prop positions. No lettering, balloons, readable incidental text, logos or watermark.
+13. **Image-generation prompt:**Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: The physician checks Akira's temperature and right-hand tremor. Visible cast: Akira Kurogane. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png.png. Medical room text-locked. Background BG-1. Preserve injuries, patient gown, citations and prop positions. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented environment, extra figures, power aura, full SOLARIUS form, Solar Armor costume, Radiant Edge, weapon, healing, flight, combat, Veil or special-character clue, or text.
 15. **Continuity handoff:** Previous: Chapter 099's two incomplete historical accessions and unresolved medical restrictions. Current: The physician checks Akira's temperature and right-hand tremor. Next: next source panel only. Preserve injury, document custody and knowledge boundaries.
