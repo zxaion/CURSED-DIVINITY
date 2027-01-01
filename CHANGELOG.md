@@ -2174,3 +2174,11 @@
 - Added the first limited TSUKUYOMI manifestation boundaries to 05_POWER_SYSTEM/eidolon_system.md. The deeper source / inheritance mechanism and later mastery remain OPEN.
 - Recorded Amaya's next independent action in CH186 and flagged the 14-chapter gap from CH172 as longer than the 6–8 chapter target.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval added.
+
+
+## 2027-01-02 — CH181–182 production synchronization
+- Added CH181 / CH182 16-field visual execution locks and script-derived character visibility matrices; English master scripts unchanged.
+- Added shared sanctuary environment continuity lock and pair audit entries.
+- Updated character-state ledger, continuity log, current state, next tasks, chapter status index and production approvals.
+- Preserved TSUKUYOMI first-manifestation boundary, Akira's medical restrictions, prop custody, guardian position, unknown fleck origin, unresolved CH176 exit mechanic and Amaya's CH186 location-opaque action.
+- No artwork, lettering, rendered-panel QC, archival, chapter completion or publication approval added.
