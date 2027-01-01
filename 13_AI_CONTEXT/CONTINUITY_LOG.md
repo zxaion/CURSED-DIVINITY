@@ -2255,3 +2255,15 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya steps forward before the guards touch her; this movement is explicitly not consent. The test is postponed. No phase-holding, Stone activation, Covenant execution or Threshold Opening occurs.
 - Amaya's sketch remains concealed beneath the loose cot bolt at CH154 P45–47. No new location, route, destination, captor identity or recipient is disclosed.
 - All CH153–154 dialogue and panel beats remain unchanged; visual specifications are separate production documents.
+
+## CH155–156 continuity checkpoint — 2027-01-02
+- CH155's ordinary Nullification affects only one constructed ward-rejection condition along one marked line for eight heartbeats. Other protections remain active; Edmund does not cross; the condition returns at the eighth beat. No permanent ward destruction or broader law rewriting.
+- Edmund's personal token is placed beside the Stone. His chosen mentor correction is accepted as an offering, and its sound leaves his conscious reach. He cannot retrieve it; no flashback, mentor identity or recovered sound.
+- The personal mentor memory is not the Threefold Offering Memory component in CH157. Keep the two events and participants separate.
+- CH155's second participant is behind a partition, head lowered, trembling hands visible. Identity and later role remain unknown; do not merge with the Bound Witness or later Memory component participant.
+- CH155's post-test ward rhythm resumes unevenly; its phase is unchanged. No additional Stone activation occurs.
+- CH156 uses the same Stone chamber. A narrow wall panel contains old lunar records; one damaged page has a repeating three-part arc and an incomplete surviving line. Amaya compares one ink gap with a floor mark.
+- CH156's sensory echo is pressure then pause, explicitly not a message. No voice, image, external source or new ability.
+- The marginal mark only resembles incomplete phase notation from Amaya's pendant. She does not tell Edmund and copies spacing only, not the mark. The pendant itself is not shown, handled or activated.
+- The copied spacing is folded and hidden; Amaya returns to her location-opaque holding room and hides the new sheet separately from her earlier sketch. One interval is longer and marked with a notch; meaning remains unknown.
+- No Stone activation or Threshold Opening in CH156; no location, route, destination, captor identity or message recipient is revealed.
