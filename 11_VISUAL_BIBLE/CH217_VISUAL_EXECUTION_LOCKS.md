@@ -23,7 +23,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A threshold stands between two pale stone faces. Its boundary line is faint but visible across the narrow passage. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A threshold stands between two pale stone faces. Its boundary line is faint but visible across the narrow passage.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
@@ -95,7 +95,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A brief window forms across the boundary. Its edge becomes visible from one stone face to the other. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A brief window forms across the boundary. Its edge becomes visible from one stone face to the other.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -149,7 +149,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The boundary flickers around the lower brace. Kael pauses as the light wavers along the frame's edge. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The boundary flickers around the lower brace. Kael pauses as the light wavers along the frame's edge.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -167,7 +167,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: He steadies the frame without forcing it forward. The boundary stops flickering, but the opening remains brief. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** He steadies the frame without forcing it forward. The boundary stops flickering, but the opening remains brief.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -203,7 +203,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira approaches last from the near side. He stops short of the boundary and watches Shiori's signal. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** Akira approaches last from the near side. He stops short of the boundary and watches Shiori's signal.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -221,7 +221,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori gestures along the marked line from the far side. Akira follows the indicated line without touching the frame. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori gestures along the marked line from the far side. Akira follows the indicated line without touching the frame.
 8. **Expression / performance:** Focused gaze follows the person or direction being signalled; keep the gesture economical.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -239,7 +239,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: As Akira takes the next step, the boundary brightens around his outline. Shiori's hand remains raised across the opening. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** As Akira takes the next step, the boundary brightens around his outline. Shiori's hand remains raised across the opening.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -257,7 +257,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The bright line folds inward and pushes Akira back onto the near side. The rejection is abrupt, but no visible object strikes him. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The bright line folds inward and pushes Akira back onto the near side. The rejection is abrupt, but no visible object strikes him.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -275,7 +275,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira catches himself with his left hand against the stone. His right hand stays away from the wall. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Akira catches himself with his left hand against the stone. His right hand stays away from the wall.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -293,7 +293,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: His right-hand tremor briefly worsens. He draws the hand closer to his side without closing it. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** His right-hand tremor briefly worsens. He draws the hand closer to his side without closing it.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -311,7 +311,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira keeps the right hand open and waits for the tremor to ease. He does not reach toward the boundary again. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Akira keeps the right hand open and waits for the tremor to ease. He does not reach toward the boundary again.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -365,7 +365,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The marker remains intact. Kael checks its visible edges and finds no fresh break. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The marker remains intact. Kael checks its visible edges and finds no fresh break.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
@@ -383,7 +383,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori scans the stone around Akira's position. No physical obstruction is visible that explains the rejection. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Shiori scans the stone around Akira's position. No physical obstruction is visible that explains the rejection.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -419,7 +419,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The signature matches the recorded destination entry. Aoi points to the corresponding marks in both references. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The signature matches the recorded destination entry. Aoi points to the corresponding marks in both references.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -437,7 +437,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The threshold's response to Akira does not match the expected passage. Aoi records the difference without assigning a cause. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** The threshold's response to Akira does not match the expected passage. Aoi records the difference without assigning a cause.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** threshold; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -473,7 +473,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira obeys and moves away from the boundary. He keeps his left hand close to his side. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Akira obeys and moves away from the boundary. He keeps his left hand close to his side.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -491,7 +491,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The boundary settles after he withdraws. The opening remains closed. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The boundary settles after he withdraws. The opening remains closed.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -509,7 +509,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori, Kael and Aoi remain on the far side. Akira stands alone on the near side, with the frame between them. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Shiori, Kael and Aoi remain on the far side. Akira stands alone on the near side, with the frame between them.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -527,7 +527,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks at the frame and offers to move it closer. He waits for Shiori's response rather than shifting it himself. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael looks at the frame and offers to move it closer. He waits for Shiori's response rather than shifting it himself.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -563,7 +563,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The brief window closes. The boundary returns to its earlier faint state. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The brief window closes. The boundary returns to its earlier faint state.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -599,7 +599,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: No new mark appears on Akira. He remains standing on the near side. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** No new mark appears on Akira. He remains standing on the near side.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -689,7 +689,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A close view shows the lower frame foot sitting just outside the worn groove in the stone. The edge is visibly misaligned. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A close view shows the lower frame foot sitting just outside the worn groove in the stone. The edge is visibly misaligned.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** portable anchor frame, boundary groove; no invented signs, symbols or equipment.
@@ -725,7 +725,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The gauge rises slightly after the adjustment. The threshold stays closed, and the earlier rejection remains unexplained. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The gauge rises slightly after the adjustment. The threshold stays closed, and the earlier rejection remains unexplained.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
@@ -743,7 +743,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori signals that there will be no second forced attempt. Kael keeps the frame in place. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori signals that there will be no second forced attempt. Kael keeps the frame in place.
 8. **Expression / performance:** Focused gaze follows the person or direction being signalled; keep the gesture economical.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -779,7 +779,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** Unidentified figure — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -797,7 +797,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side; preserve travel direction, group order and foreground/background geography.
 5. **Composition / blocking:** A distant, anonymous figure stands on the far side and points toward the narrow side platform. Keep the figure small and separated from the group; do not reveal facial features, clothing insignia or identifying details.
-6. **Identity / references:** One distant anonymous figure; identity, affiliation and appearance beyond a generic silhouette remain unknown. Do not use a named character design.
+6. **Identity / references:** Unidentified figure — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The figure points toward a narrow side platform. It does not approach the group.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -815,7 +815,7 @@
 3. **Location / time:** Pale-stone threshold; near / far sides. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** Unidentified figure — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
