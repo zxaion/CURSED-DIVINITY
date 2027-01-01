@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 55
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,21 @@ Akira asks whether this is enough to prevent another one.
 
 ### Panel 50
 Seraphine says it is enough to ask the right inspection questions.
+
+### Panel 51
+Aoi prints the diagram in monochrome so color cannot imply a stronger connection.
+
+### Panel 52
+Kael checks that his separate route strip is not reproduced in the packet.
+
+### Panel 53
+The Human delegate attaches the service-lane closure as a civilian impact note.
+
+### Panel 54
+Seraphine marks the diagram version and its date before distribution.
+
+### Panel 55
+The six offices receive the same gaps, not a polished single-cause story.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
