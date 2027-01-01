@@ -27,7 +27,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** SFX: WEE-OO… WEE-OO…
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The east-wing shutters descend across the corridor. Red emergency light breaks across the polished floor. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Wide establishing eye-level shot; define doors, barriers and stable landmarks. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-2. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -89,7 +89,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** On-screen display: NAO FUJITA — STATUS UNCONFIRMED.
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Nao Fujita's empty place remains visible on the attendance display. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -120,7 +120,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student: “It's locked!”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student pulls the door handle once. It doesn't move. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -151,7 +151,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** On-screen display: SEALED — REMOTE RELEASE DISABLED.
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The door strip changes from amber to red. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -182,7 +182,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student 2: “Nothing. Not even the academy network.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Another student raises a phone. The screen shows no network connection. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -213,7 +213,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Maren Whitlock: “Two marked exits. One is behind that partition.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Maren Whitlock unfolds the printed evacuation map beside the entrance. Location: Lecture Hall E-3, east wing. Visible recurring cast: Maren Whitlock. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Maren Whitlock in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -244,7 +244,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Daichi Moriyama: “Water and first aid are available. The response kit isn't.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Daichi Moriyama checks the public supply shelf without touching the sealed response cabinet. Location: Lecture Hall E-3, east wing. Visible recurring cast: Daichi Moriyama. Other visible roles: none. Use exact approved sheets: New character/Daichi Moriyama.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Daichi Moriyama in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -275,7 +275,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student 3: “What if they can't open it?”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student backs into a desk. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -306,7 +306,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “They haven't said that. Take a breath.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto Shimizu moves beside the student, leaving the aisle clear. Location: Lecture Hall E-3, east wing. Visible recurring cast: Haruto Shimizu. Other visible roles: anonymous student. Use exact approved sheets: New character/Haruto Shimizu .png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Haruto Shimizu in the source-described relation; anonymous student only where placed by the source. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -337,7 +337,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Shirome Akio: “It's a route plan. It doesn't tell us which door still works.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Shirome Akio studies the map. Location: Lecture Hall E-3, east wing. Visible recurring cast: Shirome Akio. Other visible roles: none. Use exact approved sheets: New character/Shirome akio.png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Shirome Akio in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -368,7 +368,7 @@
 
 11. **Motion and effects:** Only source-stated structural movement, dust or debris.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** PA announcement (speaker off-panel): East-wing occupants, remain in your assigned room. Do not force sealed doors.
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The ceiling speaker crackles. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -399,7 +399,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student: “That way's still open.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student points through the interior glass at a narrow service corridor. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-2. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -430,7 +430,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Maren Whitlock: “Staff access. It isn't marked for evacuation.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Maren checks the corridor marker against the map. Location: Lecture Hall E-3, east wing. Visible recurring cast: Maren Whitlock. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Maren Whitlock in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-2. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -461,7 +461,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Daichi Moriyama: “Don't step over that. Let the inspection team see it first.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Daichi notices a loose floor-level panel cover. He keeps his hands away. Location: Lecture Hall E-3, east wing. Visible recurring cast: Daichi Moriyama. Other visible roles: none. Use exact approved sheets: New character/Daichi Moriyama.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Daichi Moriyama in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -523,7 +523,7 @@
 
 11. **Motion and effects:** Only source-stated structural movement, dust or debris.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** SFX: THUMM.
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A low mechanical thud rolls through the wall. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -585,7 +585,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “Away from the wall. Leave the middle clear.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto looks up, then gestures toward the center aisle. Location: Lecture Hall E-3, east wing. Visible recurring cast: Haruto Shimizu. Other visible roles: none. Use exact approved sheets: New character/Haruto Shimizu .png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Haruto Shimizu in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -647,7 +647,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Maren Whitlock: “If it's yours, pick it up. Don't block anyone.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Maren points at it. Location: Lecture Hall E-3, east wing. Visible recurring cast: Maren Whitlock. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Maren Whitlock in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -709,7 +709,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student 4: “Has anyone heard from Fujita?”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student looks toward Nao's empty place. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -771,7 +771,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Shirome Akio: “Still one unaccounted person. No confirmed location.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Shirome checks the public emergency board on her tablet. Location: Lecture Hall E-3, east wing. Visible recurring cast: Shirome Akio. Other visible roles: none. Use exact approved sheets: New character/Shirome akio.png. Camera: Close-up/insert, eye-level to object plane; preserve established axis. Blocking: Foreground: source-named prop or hand action. Midground: Shirome Akio in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -833,7 +833,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Elowen Calder: “No student enters the response corridor. We inspect the structure first.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Outside the sealed zone, Elowen Calder addresses two campus marshals. Location: East-wing response corridor outside Lecture Hall E-3. Visible recurring cast: Elowen Calder. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Elowen Calder in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -864,7 +864,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Unnamed campus marshal: “The second internal door isn't acknowledging release.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A marshal checks the local panel. Location: East-wing response corridor outside Lecture Hall E-3. Visible recurring cast: none. Other visible roles: unnamed campus marshal. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: unnamed campus marshal only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -895,7 +895,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Elowen Calder: “Treat it as sealed. No manual override until the panel is inspected.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Elowen studies the maintenance schematic. Location: East-wing response corridor outside Lecture Hall E-3. Visible recurring cast: Elowen Calder. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Elowen Calder in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -926,7 +926,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Yuto Takamine: “Keep every class group accounted for. No untrained student enters the restricted area.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: In the command room, Yuto Takamine listens to the report. Location: Arcane Academy command room. Visible recurring cast: Yuto Takamine. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Yuto Takamine.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Yuto Takamine in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-2. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -957,7 +957,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** PA announcement (speaker off-panel): A response team is checking east-wing access. Stay clear of internal doors.
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: The E-3 speaker clicks again. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -988,7 +988,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Anonymous student 5: “Maybe they need us to tell them where we are.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A student edges toward the entrance. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: anonymous student. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: anonymous student only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1019,7 +1019,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Haruto Shimizu: “They have the room roster. We can keep the count right.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Haruto holds out an open hand, stopping the student without touching them. Location: Lecture Hall E-3, east wing. Visible recurring cast: Haruto Shimizu. Other visible roles: anonymous student. Use exact approved sheets: New character/Haruto Shimizu .png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Haruto Shimizu in the source-described relation; anonymous student only where placed by the source. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1081,7 +1081,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Daichi Moriyama: “Everyone assigned here is present, except the one already marked missing.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Daichi looks up from the list. Location: Lecture Hall E-3, east wing. Visible recurring cast: Daichi Moriyama. Other visible roles: none. Use exact approved sheets: New character/Daichi Moriyama.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Daichi Moriyama in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1112,7 +1112,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Shirome Akio: “Present in this room. We still don't know where Nao is.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Shirome lowers her tablet. Location: Lecture Hall E-3, east wing. Visible recurring cast: Shirome Akio. Other visible roles: none. Use exact approved sheets: New character/Shirome akio.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Shirome Akio in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1143,7 +1143,7 @@
 
 11. **Motion and effects:** Only source-stated structural movement, dust or debris.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** SFX: KRRR-THUM.
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A harder vibration rattles the ceiling fixtures. Location: Lecture Hall E-3, east wing. Visible recurring cast: none. Other visible roles: none. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop, display or structural feature. Midground empty unless explicitly shown. Background: one stable location cue. No added figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1205,7 +1205,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Maren Whitlock: “Stay here. Don't crowd the door.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Maren points to the open center area. Location: Lecture Hall E-3, east wing. Visible recurring cast: Maren Whitlock. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Maren Whitlock.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Maren Whitlock in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1236,7 +1236,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Unnamed campus marshal: “Structural inspection first.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Outside, a marshal stretches a temporary barrier across the corridor. Location: East-wing corridor / isolated local release panel. Visible recurring cast: none. Other visible roles: unnamed campus marshal. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: unnamed campus marshal only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-2. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1267,7 +1267,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Elowen Calder: “Keep them together. Keep that aisle open.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: Elowen receives the headcount. Location: East-wing corridor / isolated local release panel. Visible recurring cast: Elowen Calder. Other visible roles: none. Use exact approved sheets: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop or hand action. Midground: Elowen Calder in the source-described relation. Background: one stable location cue. Preserve axis, eyelines and balloon-safe space; do not invent contact. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
@@ -1329,7 +1329,7 @@
 
 11. **Motion and effects:** NONE.
 
-12. **Dialogue / narration / SFX:** Dialogue: NONE. Narration: NONE. SFX: NONE.
+12. **Dialogue / narration / SFX:** Dialogue — Unnamed technician: “The release circuit is isolated. We don't know why yet.”
 13. **Image-generation prompt:**   Original full-color Japanese manga visual language, strong clean lineart, vertical Webtoon panel. Exact beat: A technician speaks beside the isolated local release panel. Location: East-wing corridor / isolated local release panel. Visible recurring cast: none. Other visible roles: unnamed technician. Do not invent recurring characters or reference sheets. Camera: Medium eye-level shot; maintain scene axis and screen direction. Blocking: Foreground: source-named prop/door/display. Midground: unnamed technician only where shown by the source. Background: one stable location cue. No additional figure or silhouette. Lighting: Emergency red practical light over neutral academy/service-corridor tones. Background: BG-1. Preserve exact injury, outfit, props and continuity. No captions, speech balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity or outfit drift, extra fingers, invented characters, props, insignia, powers, symbols, readable incidental text, balloons or watermark. Do not depict Nao Fujita; no approved sheet is available.
