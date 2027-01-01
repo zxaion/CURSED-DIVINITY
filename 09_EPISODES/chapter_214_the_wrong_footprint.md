@@ -140,7 +140,7 @@ no passage lies beyond
 team returns to ridge.
 
 ### Panel 45
-The group holds position while the route reading settles; no new passage opens; the unresolved condition remains marked.
+Shiori leads the group away from the copied prints; the compass remains covered; no pursuer is identified.
 
 ## End-state
 - The compass bearing is obsolete; the map still describes the ridge accurately. The compass is covered and not used as route authority.
