@@ -137,7 +137,7 @@ The resident continues alone. The covered lane swallows them from view.
 Shiori looks at the ledger copy. The blank line remains unresolved.
 
 ### Panel 44
-The group holds position while the resident finishes the task. No one claims the missing information or extends the agreement beyond its written terms.
+Aoi places the two ledger copies side by side. Their blank lines align, but the surrounding entries do not.
 
 ### Panel 45
 Aoi closes the sleeve around her notes. She has a discrepancy, not a missing-person report.
