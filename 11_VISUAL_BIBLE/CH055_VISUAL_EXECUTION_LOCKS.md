@@ -1960,11 +1960,11 @@ No separate visual execution contract; derive only from the exact panel descript
 
  Current panel: The leader orders the relay and casing secured under documented custody. The deeper pulse's destination remains unknown. Next panel: Close on Seraphine's evidence label: **E-13 — RELAY CASING TRACE / SOURCE UNKNOWN.** Behind it, the contained Cursed Spirit remains visible in the sealed field. **END CHAPTER 055.**
 
+16. **QC acceptance criteria:** (1) The exact source beat, camera and one-instant action are visible. (2) All visible named characters match the exact approved sheets and outfit references. (3) The BG-1 background level, reason and scene geometry are correct. (4) Props, boundary positions, equipment state and screen direction match adjacent panels. (5) Dialogue/SFX remain exact in separate lettering, never embedded in art. (6) No unauthorized ability, repeat NULL SIGHT, identity, causal link, Veil clue, statue event or extra supernatural effect appears.
+
 ## End-state and QA
 - The local relay's output is interrupted through coordinated team action.
 - The corridor distortion ends locally; the Cursed Spirit is weakened an Preserve costume, screen direction, object custody, equipment condition, injuries, observer boundary, character knowledge and unresolved evidence. Akira remains Stage 0; Chapter 053 is his only NULL SIGHT manifestation and the cost remains separate from the unresolved shoulder injury. Lucien's lost anchor remains lost after Chapter 051. Reina's Chapter 051 displacement remains a consequence. The Cursed Spirit and local curse structure remain unresolved until the exact scripted change in Chapter 055.
-
-16. **QC acceptance criteria:** (1) The exact source beat, camera and one-instant action are visible. (2) All visible named characters match the exact approved sheets and outfit references. (3) The BG-1 background level, reason and scene geometry are correct. (4) Props, boundary positions, equipment state and screen direction match adjacent panels. (5) Dialogue/SFX remain exact in separate lettering, never embedded in art. (6) No unauthorized ability, repeat NULL SIGHT, identity, causal link, Veil clue, statue event or extra supernatural effect appears.
 
 ### CH055-P52
 
