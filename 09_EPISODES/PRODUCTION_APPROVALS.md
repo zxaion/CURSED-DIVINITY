@@ -402,3 +402,12 @@
 - **Continuity:** Akira remains medically restricted; his katana stays sheathed and recovered lunar weapon remains sealed. CH176 Dream Eater exit defect remains unresolved.
 - **Amaya arc:** CH186 contains her next location-opaque decision, but the interval from CH172 P47–50 is 14 chapters, exceeding the 6–8 chapter target. Preserve the CH186 action and track subsequent agency at a tighter interval.
 - **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, archival, chapter completion or publication/release approval is implied.
+
+
+## Chapters 181–182 — visual specification synchronization (2027-01-02)
+- **Written status:** Existing assistant-authored CANON English-master scripts retained unchanged; CH181 and CH182 each have 45 narrative panels (90 total).
+- **Audit verdict:** CH181 — REVISI RINGAN; CH182 — REVISI RINGAN. Six-question audits, three principal issues and three strengths are recorded in `13_AI_CONTEXT/CH181_190_STORY_AUDIT.md`.
+- **Visual specification:** Added `CH181_VISUAL_EXECUTION_LOCKS.md` and `CH182_VISUAL_EXECUTION_LOCKS.md`, each with 45 × 16 = 720 fields and exact source script blob SHAs. Added individual 45-row character visibility matrices and shared sanctuary environment continuity lock.
+- **Continuity:** CH181 afterimage is residual symptom, not a second TSUKUYOMI manifestation. CH182's board / matte tile / blocked sightline interrupt the reflected line in this observed scene only; no universal counter. Akira remains medically restricted; katana sheathed; recovered weapon sealed; guardian remains in western alcove. CH182 fleck inert and origin-unknown.
+- **Amaya:** CH186 remains the next location-opaque decision; interval from CH172 P47–50 is 14 chapters, beyond the 6–8 chapter target. Preserve the scripted action and location opacity.
+- **Artwork approval:** NONE ADDED. No generated artwork, lettering/layout, rendered-panel QC, binary archival, chapter completion or publication/release approval is implied.
