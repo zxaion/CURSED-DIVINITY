@@ -2226,4 +2226,5 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Carry CH197 alcove transfer gap as unresolved unless a written source repair is authorized; do not hide it in visual locks.
 - [ ] Reconcile CH198 P30's sheath handling against Akira's medical restriction before artwork approval; no silent master edit.
 - [ ] Maintain Akira's medical restriction, Reina's ankle strain and Kael's drained gauntlet; no power activation or combat.
+- [ ] Amaya's latest independent decision is CH193. Schedule her next meaningful, location-opaque decision with a concrete consequence by CH199–201 (6–8 chapter cadence); do not connect it to the sanctuary case or reveal her location, captor, route, destination or recipient.
 - [ ] Complete six-question audits, 16-field locks, visibility matrices and continuity/state synchronization; no artwork or publication approval implied.
