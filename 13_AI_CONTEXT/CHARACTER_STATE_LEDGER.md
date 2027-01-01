@@ -912,3 +912,11 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Akira (CH194):** Remains seated and medically restricted; contributes using left index finger on map only. No lifting, weapon handling, training, combat or power activation. Right-hand tremor and left forearm injury remain unresolved.
 - **Reina / Kael:** Reina's ankle strain persists; she rests before the proposed lift and volunteers only to guide. Kael's gauntlet remains drained.
 - **Case:** Still sealed and unmoved at established court position; outer seal closed, inner latch fractionally raised. No new click/tick; katana and case sounds remain unconnected. Rear-floor slope remains a possible factor only.
+
+
+## CH195–196 checkpoint — 2027-01-02
+- **Akira:** Remains seated and medically restricted; route caller only, uses map, keeps hands away from case. Right-hand tremor and left forearm injury persist. No lift, blade handling, combat, training or power activation.
+- **Reina / Kael:** Reina's ankle strain persists; she guides from rear-right but signals a stop when it tightens. Kael's gauntlet remains drained; no power use.
+- **Case:** CH195 empty cradle passes weighted and final level checks before case approach. CH196 case is transferred onto cradle and advances only a few inches past first floor seam. Outer seal closed/unchanged; inner latch fractionally raised; gauge baseline. One internal rattle at CH196 P40, not repeated or attributed.
+- **Next continuity:** CH197 opens with case in inner alcove, but CH196 does not show the complete route. Add a visible transition in CH197 before its watch setup; do not backfill the move as if it occurred on-page in CH196.
+- **Amaya:** No new appearance or action in CH195–196; keep her separate and location-opaque.
