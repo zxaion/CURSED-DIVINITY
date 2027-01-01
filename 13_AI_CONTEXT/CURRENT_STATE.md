@@ -2618,3 +2618,15 @@ Last updated: 2027-01-01
 - Akira remains medically restricted and noncombat-only; tremor worsens after arrival. Reina stays in Human Realm with Miko and sealed case; ankle strain persists. Kael's gauntlet remains drained.
 - Aoi/Shiori sheets and matching environment references not verified in inspected folders; locks use TEXT-LOCK ONLY.
 - CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved. No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
+
+
+## Chapters 205–206 — 2027-01-02 production synchronization
+- CH205 — Air That Remembers: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- CH206 — A Mark In The Dark: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- English-master scripts unchanged; exact source blob SHAs embedded in locks.
+- Added shared CH205–206 environment / prop / continuity lock and six-question audits with three issues and three strengths per chapter.
+- CH205 haze / air effects remain local observations; route line is not altered on paper; Kael's brief hand delay and Akira's transient visual strain do not establish a new power or cause.
+- CH206 relay groove is physical but function unverified; cadence is not personal signature. Single pulse / needle movement are observations only; scratches' age unknown; second branch unverified.
+- Akira remains medically restricted; tremor, visual strain and left forearm injury persist. Kael's gauntlet remains drained. Aoi / Shiori and Abyss environment references remain TEXT-LOCK ONLY.
+- CH207's incomplete ridge marker / possible window remains distinct from CH206 relay groove and copied registry cadence.
+- Artwork, lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.
