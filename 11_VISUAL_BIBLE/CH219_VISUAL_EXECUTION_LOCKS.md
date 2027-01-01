@@ -5,7 +5,7 @@
 **Panels:** 45; **16-field total:** 720.
 
 ## Scene master
-- Geography: Inhabited pale shelf, outside layered wall and outer shelter. Establish the master axis before inserts; never imply unshown travel, crossing or permission.
+- Geography: Inhabited pale shelf outside the layered wall; the narrow outer-shelter approach has a raised stone lip and cannot safely clear the flexed portable frame. CH219 ends with the frame returned to the broad outer shelf; CH220 begins there at first light. The wider outer path remains outside the marked settlement line.
 - Akira medically restricted; right-hand tremor, episodic visual strain and left-forearm injury persist. No combat, training, blade handling, strenuous repair or deliberate power activation.
 - Kael's gauntlet remains drained; ordinary leverage only.
 - Shiori and Aoi use approved Batch 09 sheets: `New character/Shiori Amane.png` and `New character/Akane aoi.png`; preserve their supplied identities and outfits exactly.
