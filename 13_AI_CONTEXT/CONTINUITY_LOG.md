@@ -2767,3 +2767,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Amaya acts independently in CH321 and CH329, eight chapters apart. Her room remains unidentified; pulse measurements remain separate; no captor, route, destination, recipient or new technique is revealed.
 - CH322–330 scene scaffolds are committed with sequential panel numbering and varied declared counts, but are explicitly DRAFT pending a full scene rewrite. Do not treat the scaffolds as production-ready or as canon story completion.
 - CH330 records a Custodian split over central emergency authority; no shared command is signed. The limited pilot remains under discussion.
+
+
+## 2027-01-02 — Saga V Arc B scene-script expansion CH322–330
+- Replaced repetitive scene scaffolds in CH322–330 with scene-level English master scripts: 52 / 54 / 51 / 55 / 53 / 55 / 55 / 55 / 55 panels respectively.
+- CH322: limited Human civilian-alert trial request; circuit delivers notices but cannot verify claims; Divine approval withheld.
+- CH323: Spirit memory-safe index pilot request; private memory content remains sealed; consent and appeal controls retained; damaged index discrepancy remains unresolved.
+- CH324: Cursed local petition accepted for inspection; crossing remains closed; collective-blame label removed; Kael recognizes only a document layout.
+- CH325: Divine central-coordinator proposal remains disputed and unsigned; public-order and memory-access limits are contested.
+- CH326: Abyssal local-control framework remains a proposal; route custody stays local and no route is certified safe.
+- CH327: Lost Dimension catalog exclusion is shown deliberate, but motive and missing-card transfer remain unknown; similar route suffix is not treated as a match.
+- CH328: Closed-session offers and refusals are documented; no realm accepts the conditional bargains.
+- CH329: Akira refuses safe passage conditioned on silence about Quiet Country closures; Amaya's separate measurement beat advances without location or custody disclosure.
+- CH330: Custodian vote fails to restore central emergency command; existing local authorities remain in place.
+- Renji remains an independent advocate without realm vote or command authority. No Veil clue, new ability, Stone activation or statue event is introduced.
