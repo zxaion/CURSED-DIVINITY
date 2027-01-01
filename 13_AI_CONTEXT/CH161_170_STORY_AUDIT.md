@@ -147,3 +147,58 @@
 - No causal link between Akira's trace-perception gap, basin display, Amaya, the Stone, NULL GENESIS, TSUKUYOMI or recovered blade.
 - No Veil clue, special-character clue, new faction, portal, realm crossing or statue event.
 - **Per-chapter verdict:** CH167 — REVISI RINGAN; CH168 — REVISI RINGAN. Story scripts are retained unchanged; visual specification and audit are assistant-authored under delegated authority.
+
+
+## Pair-level review — CH169–170 (2027-01-02)
+
+### CH169 — The Lunar Weapon
+**Verdict: REVISI RINGAN.** The cabinet discovery gives the sanctuary investigation a tangible advance, but Akira's personal stake is mostly carried by his restraint; visual execution must preserve the unknown provenance and avoid turning the object into a solved relic.
+
+1. **What does Akira want?** Akira wants to understand whether the recovered sword-shaped object has any bearing on his search for Amaya (P16–20, P38–45).
+2. **What blocks him?** The cabinet has no visible mechanism, the wrapping's inscription is only partly understood, and no one can establish who placed the object or why (P03–15, P21–29, P38–39).
+3. **What choice does he make, and what does it cost?** He keeps his distance, does not touch the wrapping, and accepts that the team must leave the weapon sealed (P18–20, P30–32, P38–45); the cost is continued uncertainty and no immediate tool for reaching Amaya, not a new injury or power cost.
+4. **What changes by the end?** The team has recovered a wrapped, sheathed sword-shaped object and documented its crescent mark, while its provenance and function remain unknown (P10–15, P21–29, P40–46).
+5. **What moment will readers remember?** Akira recognizes the outline through the cloth and says, “That's a katana,” while remaining unable to act on the discovery (P16–20).
+6. **Why continue to the next chapter?** The object will be examined while still sheathed, and its crescent engraving may be compared with the sanctuary's interrupted curve without assuming a connection (P21–46; CH170 P01 onward).
+
+**Three largest issues**
+- **P16–20:** Akira recognizes the outline and Reina stops him from drawing it. **Impact:** a visually prominent hilt or eager hand could imply he handles the weapon despite his medical restrictions. **Fix:** recognition is through the cloth only; keep his hands away and show Reina's concern through her eye-line and supported-arm glance.
+- **P21–29:** Miko can identify only the word for moon; the rest and the object's placement history are unknown. **Impact:** a fully legible inscription or a clear guardian symbol would prematurely identify the weapon. **Fix:** show one partial, non-readable mark; do not add a maker's seal or owner clue.
+- **P40–46:** The wrapped object is secured and the cabinet left open for a photograph. **Impact:** ambiguous use of “handle” could suggest Reina takes the weapon itself. **Fix:** make clear in visual locks that Reina takes the padded case handle; keep the weapon sealed and separate.
+
+**Three strengths to preserve**
+- **P01–10:** Shiori, Kael and Aoi approach the cabinet through distinct survey, safety and documentation actions.
+- **P16–20:** Akira's recognition and Reina's short intervention create personal tension without a fight.
+- **P28–46:** The team leaves ownership and purpose unresolved while still making a tangible recovery.
+
+### CH170 — The Crescent Blade
+**Verdict: REVISI RINGAN.** The two metallic ticks create a memorable, restrained anomaly and Akira's decision to step back keeps the scene character-led; the cause must remain unresolved.
+
+1. **What does Akira want?** Akira wants to know whether the recovered blade can help him reach Amaya, while keeping the examination within his present limits (P03–04, P17–18, P38–41).
+2. **What blocks him?** The recovered blade remains sealed, the gauge detects no output, and the two ticks provide no explanation or usable function (P05–14, P15–29, P32–39).
+3. **What choice does he make, and what does it cost?** He does not reach for his katana, steps farther away when Reina asks, and accepts that the blade must wait (P17, P23–25, P30–33, P38–41); the cost is postponing a possible lead toward Amaya, not a new supernatural or medical penalty.
+4. **What changes by the end?** The group records two faint proximity-associated ticks from Akira's sheathed katana, then seals the recovered blade again without identifying a cause (P15–32, P44–47).
+5. **What moment will readers remember?** The second, quieter tick follows Kael's small movement of the padded case, and Akira steps back rather than reaching for his weapon (P21–25).
+6. **Why continue to the next chapter?** The two sounds remain unexplained, and Akira still wants a way to reach Amaya; the next chapter must test his judgment without treating the ticks as an awakening (P26–47; CH171 P01 onward).
+
+**Three largest issues**
+- **P15–22:** Two ticks occur from Akira's sheathed katana during the recovered blade's proximity. **Impact:** a glow, vibration transfer or synchronized weapon movement could imply an established bond. **Fix:** depict only the stated sound and the group's look; no visible output, sheath movement or reaction from the recovered blade.
+- **P26–29:** Shiori records two proximity observations and Miko asks whether the swords recognize each other. **Impact:** a confirming expression or answer would turn a character's speculation into canon. **Fix:** keep Seraphine's reply as a clear distinction between a story and two sounds; no one confirms a relationship.
+- **P34–41:** Akira's right hand trembles, then he asks whether the blade can help find Amaya and chooses to wait. **Impact:** overplaying the tremor could invent worsening injury, while an overly heroic pose could imply readiness to fight. **Fix:** keep the tremor brief and localized; Akira stays at a safe distance and does not handle either weapon.
+
+**Three strengths to preserve**
+- **P05–14:** The sheath, hilt and crescent engraving are revealed through a careful, limited examination.
+- **P15–25:** The two ticks are differentiated in volume and followed by Akira's physical withdrawal, not an activation spectacle.
+- **P38–47:** Akira's question about Amaya gives the mystery an emotional target, and “Then it can wait” is a restrained character choice.
+
+### Shared continuity / production check
+- CH169 contains 46 sequential narrative panels; CH170 contains 47. Both meet the 45–70 panel rule.
+- CH169 visual lock: 46 × 16 = 736 fields; CH170 visual lock: 47 × 16 = 752 fields. Each chapter has a script-derived 46-/47-row visibility matrix and exact source-script blob SHA.
+- CH169 cabinet has no visible mechanism. The object is recovered wrapped and remains sheathed. Its provenance, owner, maker and function remain unknown. Miko identifies only the word for moon; the remainder is unreadable.
+- CH169 P40–41: Reina takes the padded case handle, not the weapon hilt. Akira does not touch the wrapping.
+- CH170 reveals only the dark wooden hilt, plain guard and crescent engraving; sheath remains intact and unmarked. No blade is exposed.
+- CH170's two faint ticks are proximity observations from Akira's own sheathed katana. No gauge output, bond, recognition, awakening, activation or causal mechanism is established.
+- Akira remains medically restricted, including unresolved left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain. CH170 P34 is not a new diagnosis. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- No Amaya scene is added in CH169–170. Her next meaningful independent decision/consequence remains due by CH172–174; location, captor, route, destination and recipient stay opaque.
+- No Veil clue, special-character clue, statue event, new faction, portal, stable threshold or realm crossing.
+- **Per-chapter verdict:** CH169 — REVISI RINGAN; CH170 — REVISI RINGAN. Existing CANON English-master scripts and dialogue remain unchanged; visual specifications are assistant-authored under delegated authority.
