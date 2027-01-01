@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 52
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,12 @@ Reina collects the worker request before anyone can copy it.
 
 ### Panel 50
 The session ends with no ruling, and the sealed case still in Kael's custody.
+
+### Panel 51
+The chair asks each delegate to state one source they would accept for review.
+
+### Panel 52
+Only the Human and Lost Dimension offices name a concrete record; the others reserve their answers.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
