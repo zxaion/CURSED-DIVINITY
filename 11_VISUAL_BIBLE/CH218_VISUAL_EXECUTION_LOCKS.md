@@ -24,7 +24,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** Watcher with basket of stone fragments approaches side platform; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Watcher with basket of stone fragments approaches side platform;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -42,7 +42,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: A compact anchor stone rests in the watcher's hands. Its surface is worn, with a thin pale line near the base. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** it carries a compact anchor stone; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** it carries a compact anchor stone;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -60,7 +60,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori keeps the group's frame back from the platform. She does not let its feet cross the separate boundary. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori keeps frame back.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Shiori keeps frame back.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -78,7 +78,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi photographs the anchor stone before it is placed. She captures its base and the thin line from two angles. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi photographs stone before placement; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Aoi photographs stone before placement;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -96,7 +96,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher lowers the stone into the shallow socket. It fits without being forced. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** watcher fits it into shallow socket; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** watcher fits it into shallow socket;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -114,7 +114,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The gauge rises, but remains below the stable window. Aoi watches the reading without calling the platform active. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** gauge rises below stable window.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** gauge rises below stable window.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -132,7 +132,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael examines the stone from the side. He keeps his hands away from the socket. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael checks stone for cracks; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Kael checks stone for cracks;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -150,7 +150,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: A thin line runs close to the stone's base. Kael points it out to Shiori. Stage Kael and Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** thin line runs near base; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** thin line runs near base;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -168,7 +168,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira remains on the near side, separated from the platform. He does not approach the boundary. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira remains on near side.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Akira remains on near side.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -186,7 +186,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher points toward a damaged marker farther down the ridge. The marker is visible beyond the platform. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** Watcher points toward damaged marker farther down ridge; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Watcher points toward damaged marker farther down ridge;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -204,7 +204,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori looks from the damaged marker to the watcher. Stage Shiori and watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`. watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** Shiori asks whether marker is the price; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Shiori asks whether marker is the price;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -222,7 +222,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher gives one nod. No further explanation accompanies the gesture. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** watcher nods.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** watcher nods.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -240,7 +240,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher places a narrow slate on the platform between the group and the socket. The slate is small enough to be read from the near side. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** Watcher places narrow slate on platform; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Watcher places narrow slate on platform;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** service slate; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -258,7 +258,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi leans forward to read the scratched terms. She does not pick up the slate. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi reads scratched terms; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Aoi reads scratched terms;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -276,7 +276,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: One line specifies a single future repair service at the lower shelf marker. No second task or deadline is written. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** one future repair service at lower shelf marker.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** one future repair service at lower shelf marker.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -294,7 +294,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira studies the slate from where he stands. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira: "One marker. One repair. No open-ended claim."; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Akira: "One marker. One repair. No open-ended claim.";
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -312,7 +312,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher taps the service line with one finger. The gesture draws attention to that line alone. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** watcher taps service line; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** watcher taps service line;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -330,7 +330,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The slate remains between them. The watcher does not take it back or add another term. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** slate remains between them.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** slate remains between them.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** service slate; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -348,7 +348,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori points to the service line. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori asks if service applies only if anchor is used; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Shiori asks if service applies only if anchor is used;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -366,7 +366,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher nods once. The obligation is tied to using the anchor for passage. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** watcher nods; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** watcher nods;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -384,7 +384,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The slate shows no other condition. Aoi checks the remaining lines before looking up. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** no other term is offered.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** no other term is offered.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -402,7 +402,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks at the stone in the socket, then at the watcher. Stage Kael and watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** Kael asks whether they may decline and leave anchor unused; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Kael asks whether they may decline and leave anchor unused;
 8. **Expression / performance:** Specific eyeline to addressee or object; conversational, not posed.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -420,7 +420,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher slides the anchor stone halfway out of the socket. The gauge drops as the stone loses contact. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** watcher slides stone halfway from socket.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** watcher slides stone halfway from socket.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -438,7 +438,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher pauses with the stone partly withdrawn. The choice is left visible to the group. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** Choice is clear; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Choice is clear;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -456,7 +456,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Without the anchor, the gauge remains below the window. Assisted passage will not be available. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** no anchor means no assisted passage; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** no anchor means no assisted passage;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -474,7 +474,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira looks toward the damaged marker farther down the ridge. He keeps his distance from the platform. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira studies the damaged marker.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Akira studies the damaged marker.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -492,7 +492,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira turns back to the slate. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira: "We'll take the service. Write the scope exactly."; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Akira: "We'll take the service. Write the scope exactly.";
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -510,7 +510,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi copies the terms into the group's record. She names only the lower shelf marker and the repair service. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi copies terms; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Aoi copies terms;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -528,7 +528,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks Aoi's wording against the slate. She follows each line with her eyes before giving a small nod. Stage Shiori and Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Shiori checks the wording.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Shiori checks the wording.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -546,7 +546,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The written entry states one repair at the lower shelf marker. No other location or service is included. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** Record names only the lower shelf marker and its repair; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Record names only the lower shelf marker and its repair;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary marker; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -564,7 +564,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi checks the slate again. No deadline or additional service appears, and she adds neither to the copy. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** no deadline or additional service appears; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** no deadline or additional service appears;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -582,7 +582,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher adds a small mark beside the service line. The slate remains on the platform. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** watcher adds its mark.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** watcher adds its mark.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -600,7 +600,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher reseats the anchor stone in the socket. It settles into the same shallow position. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** Watcher reseats anchor stone; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Watcher reseats anchor stone;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -618,7 +618,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The gauge rises again. The reading approaches the marked range but does not immediately stabilize. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** gauge rises; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** gauge rises;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -636,7 +636,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The thin crack near the stone's base lengthens slightly. Aoi photographs the change without touching the stone. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** thin crack at its base lengthens; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** thin crack at its base lengthens;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -654,7 +654,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael watches the crack and keeps his hands off the anchor. He does not try to brace it. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael watches the stone.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Kael watches the stone.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -672,7 +672,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori waits for the gauge to settle. The group remains behind the frame until the reading stops fluctuating. Stage Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori waits for stable reading; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Shiori waits for stable reading;
 8. **Expression / performance:** Restrained tension through brow, jaw and guarded shoulders.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -690,7 +690,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A brief window forms across the separate boundary. Its edge holds long enough for the frame to pass. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** the window forms briefly; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** the window forms briefly;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -708,7 +708,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael braces the frame from the near side without touching the anchor stone. He keeps its lower foot aligned. Stage Kael only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
-7. **Pose / action:** Kael braces frame without touching anchor.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Kael braces frame without touching anchor.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** portable anchor frame, compact anchor stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -726,7 +726,7 @@
 4. **POV / camera:** Wide/medium-wide objective view. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi crosses with the evidence sleeve held close. She reaches the far side and turns to keep the sleeve clear of the frame. Stage Aoi only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
-7. **Pose / action:** Aoi crosses with evidence; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Aoi crosses with evidence;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -744,7 +744,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori follows, keeping the route notes secure. She reaches the far side before Akira approaches. Stage Akira and Shiori only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
-7. **Pose / action:** Shiori follows; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Shiori follows;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -762,7 +762,7 @@
 4. **POV / camera:** Eye-level objective medium; OTS only for clear comparison eyeline. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Akira steps through last. The boundary resists briefly, then admits him; no new ability or power effect appears. Stage Akira only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
-7. **Pose / action:** Akira steps through last and is admitted after brief resistance.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Akira steps through last and is admitted after brief resistance.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** Only props stated in source.; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -780,7 +780,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: He lands hard on the far side and catches the frame with his left hand. His right hand stays open as he regains his balance. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
-7. **Pose / action:** Akira lands hard and catches frame with left hand; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** Akira lands hard and catches frame with left hand;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -798,7 +798,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The anchor stone shifts inside the socket. The gauge drops, and the watcher moves toward the platform. Stage watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** anchor stone shifts; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** anchor stone shifts;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
@@ -816,7 +816,7 @@
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher lifts the strained anchor stone from the socket and keeps it. Aoi retains the copied service entry; the obligation remains unpaid. Stage Aoi and watcher only where required; keep the stated contact point and spatial relation legible. Preserve the established camera axis and scene-master BG level.
 6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
-7. **Pose / action:** The watcher lifts the strained anchor stone from the socket and keeps it; Aoi retains the copied service entry; the obligation remains unpaid.; one instant only, no multi-action pose; show hand/contact only when source states it.
+7. **Pose / action:** The watcher lifts the strained anchor stone from the socket and keeps it; Aoi retains the copied service entry; the obligation remains unpaid.;
 8. **Expression / performance:** Attentive, distinct eyelines; no synchronized reaction.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
 10. **Lighting / palette:** Cool mineral ambient, blue-violet shadow, restrained warm bounce; consistent direction; no glow.
