@@ -621,3 +621,25 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH209 Watchers At The Margin: 45 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 720 fields; visibility matrix 45 rows.
 - CH210 Terms Of Passage: 47 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 752 fields; visibility matrix 47 rows.
 - Shared boundary environment / prop continuity lock added. Written audit and visual-spec synchronization only; artwork, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
+
+
+## CH211–220 — 2027-01-02 production checkpoint
+| Chapter | Title | Panels | Story verdict | Visual lock | Visibility matrix |
+|---:|---|---:|---|---:|---:|
+| 211 | The Broken Compass | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 212 | The Narrow Shelter | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 213 | A Familiar Trace | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 214 | The Wrong Footprint | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 215 | The Quiet Warning | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 216 | The Cost of Carrying | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 217 | A Door That Refuses | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 218 | The Anchor's Debt | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 219 | Beyond the First Boundary | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+| 220 | The Country That Stayed | 45 | REVISI BESAR → targeted corrections / visual specification | 720 fields | 45 rows |
+
+- Added ten 16-field visual execution lock files, a 450-row script-derived visibility matrix and one shared environment / prop continuity lock.
+- Targeted script corrections: CH217 P38–40 (misalignment shown without explaining rejection); CH219 P41–45 (repeat beats consolidated); CH220 P41 (unsupported generational age removed).
+- The CH211–220 story audit remains REVISI BESAR as a batch; visual specs do not by themselves resolve every shorthand scene beat. Scene-level script expansion and a final chapter-by-chapter audit pass remain outstanding.
+- Aoi / Shiori have no matching sheets in inspected BATCH_01–08 folders; they remain TEXT-LOCK ONLY. Watchers / residents are anonymous. Do not infer faction or identity.
+- Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate pending gates.
+- CH221 script was not found in the inspected 09_EPISODES directory; no downstream story continuity is assumed.
