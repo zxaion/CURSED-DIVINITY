@@ -452,7 +452,7 @@
 3. **Location and time:** Arcane Academy medical observation room; exact time not specified; no weather. Environment TEXT-LOCK ONLY.
 4. **POV and camera:** Close-up/insert on page, face or monitor. Preserve axis and screen direction.
 5. **Composition and blocking:** Foreground: source-named folio, citation, chart, monitor or hand. Midground: Akira and Elowen in source-described relation. Background: one stable archive/medical cue. Background level: **BG-1**. Reason: focus on active document or reaction. Environment continuity anchor: NONE — LOCATION NOT VISUALLY ESTABLISHED. Simplify unneeded shelves/equipment.
-6. **Character identity and appearance:** Akira: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; Elowen: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Generic physician and nurse remain anonymous, with no invented identity. Akira wears plain patient gown; left forearm secured.
+6. **Character identity and appearance:** Elowen Calder — exact approved reference: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Generic physician and nurse remain anonymous where stated.
 
 7. **Pose and action:** **ELOWEN:** Is this connected to Akira? One captured instant only; preserve exact hand and document contact.
 8. **Expression and performance:** Exact source subtext; restrained brows, gaze and mouth. Avoid generic awe or triumph.
@@ -460,7 +460,7 @@
 10. **Lighting and palette:** Neutral archive or medical practical lighting; no gold body glow unless source explicitly says so.
 11. **Motion and effects:** NONE except source-described trace change or tremor.
 12. **Dialogue / narration / SFX:** ELOWEN: “Is this connected to Akira?” Lettering separate; no text in artwork.
-13. **Image-generation prompt:** Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: **ELOWEN:** Is this connected to Akira? Visible cast: Akira, Elowen. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Location Arcane Academy medical observation room, text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
+13. **Image-generation prompt:**Original full-color Japanese manga visual language; vertical Webtoon paneling; strong lineart and painterly controlled shading. Depict exactly: **ELOWEN:** Is this connected to Akira? Visible cast: Elowen Calder. Approved refs: 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png. Location Arcane Academy medical observation room, text-locked. Background BG-1. Preserve exact injury, props, screen direction and acting. No lettering, balloons, readable incidental text, logos or watermark.
 
 14. **Negative prompt / prohibitions:** No identity/outfit drift, invented archive/medical design, extra figures, unapproved symbols, full SOLARIUS form, Solar Armor, weapon, healing, flight, combat, repeated output or text.
 15. **Continuity handoff:** Previous: Chapter 092–096 restrictions and the one-time Chapter 091 output. Current: **ELOWEN:** Is this connected to Akira? Next: next source panel only. Preserve all injuries, knowledge and document custody; no unshown access or power.
