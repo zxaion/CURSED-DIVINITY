@@ -143,11 +143,11 @@ it points toward a narrow side platform
 platform has separate boundary line and socket.
 
 ## End-state
-- The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
-- Amaya preserves her original and withholds a corrected interval from Astaroth; her location, captor, route, destination and recipient remain unknown.
-- The copied footprint trail remains unattributed and separate from the relay cadence.
-- The party accepts one specific future service: repair of the lower shelf marker. The obligation is recorded and outstanding; no additional debt is implied.
-- Akira remains medically restricted; the threshold rejects his first attempt, and the temporary anchor later admits him. No power activation, training clearance or combat clearance occurs.
-- The party reaches an inhabited boundary shelf but does not enter the inner settlement or gain an escort. No safe return route is established.
-- No faction identity, Veil clue, statue event, Stone activation or new power is introduced.
+- Shiori, Kael and Aoi have crossed the brief window; Akira remains on the near side after the threshold rejects his passage. The frame's lower foot was found outside its worn groove, but resetting it does not establish a viable window.
+- The threshold's response to Akira is unexplained. No incompatibility diagnosis, identity property, power cause or permanent exclusion is established.
+- A narrow side platform with a separate boundary line and socket is indicated; no passage through it has occurred.
+- The relay cadence remains infrastructure evidence, not a personal locator; the copied footprint trail remains separate and unattributed.
+- Amaya's CH216 decision remains location-opaque; no route, destination, captor or recipient is revealed.
+- Akira remains medically restricted; his right-hand tremor briefly worsens. No power activation, training or combat clearance occurs.
+- No safe return route, settlement entry, escort, faction identity, Veil clue, statue event or artifact transfer is established.
 - Visual locks, visibility matrices, artwork, lettering, final visual QC, archival and publication remain separate pending gates.
