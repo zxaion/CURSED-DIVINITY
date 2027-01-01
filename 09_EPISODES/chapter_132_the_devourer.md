@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** The Lost Kingdom  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 45  
+**Narrative panel count:** 46  
 **Primary focus:** Varkesh appears as the Black Seraphim's retrieval weapon, but his first action targets the team's remaining energy reserves rather than pursuing a clean kill.
 
 ## Continuity
@@ -152,7 +152,7 @@ Kaito keeps the evidence case at arm's length.
 ### Panel 45
 Varkesh watches from the ridge as the team withdraws.
 
-### Panel 45
+### Panel 46
 The group waits until Varkesh is no longer visible before leaving the shelter.
 
 ## End-state
