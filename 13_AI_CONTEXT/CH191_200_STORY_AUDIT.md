@@ -264,3 +264,57 @@
 - CH176 Dream Eater exit-mechanic defect remains unresolved. No Avelune attribution, Veil clue, statue event, portal, realm crossing or special-character clue.
 - Amaya's last independent action remains CH193; no independent Amaya action in CH197–198. Her location remains opaque.
 - Visual locks and matrices are production specifications only, not artwork approval.
+
+
+## CH199 — The Space Between — 2027-01-02
+
+**Verdict: REVISI RINGAN.** The practical route decision is clear and protects the case from another risky move, but the back half repeats readiness and waiting without enough new emotional or strategic information.
+
+1. **Want:** Akira and the team want to settle a safe route around the alcove floor crack before moving the cradle again (P14–21, P30–34).
+2. **Obstacle:** The predicted route crosses a pre-existing crack, while the alternative is longer and the rear rail clearance is narrow (P01–18, P30–33).
+3. **Choice and cost:** Akira rejects the shorter route and chooses the longer path on intact stone, accepting delay and a more awkward turn (P14–21, P30–36).
+4. **Change:** The team now has a marked longer route and a closed old route, while the case remains stationary and sealed (P18–21, P41–45).
+5. **Memorable moment:** Akira's blunt order, “Don't take the cradle over that line,” is the decisive beat (P15–16).
+6. **Next-chapter pull:** CH200 asks what can be learned from the unchanged seal and what the team should pursue instead (P41–45; CH200 P01–06, P32–39).
+
+**Three largest issues**
+- **P07–13:** The crack is introduced and confirmed through a sketch comparison in a straight sequence. **Impact:** the discovery feels procedural and predictable. **Fix:** let Reina's seated observation establish the crack, then use one clean comparison insert; avoid redundant confirmation framing.
+- **P22–29:** Rear-guide assignment, drained-gauntlet reminder, palm test and wedge check form a tidy checklist. **Impact:** Kael's “I know what my hand can do” sounds defensive but receives no personal consequence or counterpressure. **Fix:** in a future authorized script revision, make the line carry a visible limitation or personal stake; do not invent one in art.
+- **P35–45:** The chapter repeats readiness, watch, waiting, no movement, crack marked, route safer and no seal contact. **Impact:** momentum drops after the route decision is complete. **Fix:** retain CANON panels in this pass; future written revision can compress repeated end-state beats.
+
+**Three strengths to preserve**
+- **P14–18:** Akira makes a useful decision from his seated position without violating his medical restriction.
+- **P22–27:** Kael volunteers for the rear and tests the rail with his bare hand; his agency is distinct from Akira's map-based role.
+- **P30–34:** Miko catches the wall narrowing and corrects the route marker, giving her a concrete contribution.
+
+**Continuity / drawability:** The crack is pre-existing and confirmed against the earlier floor sketch; do not depict it as newly formed. The alternative route remains on intact stone. The cradle stays level and the case does not move again in CH199. Outer seal remains closed; inner latch fractionally raised. Akira remains seated / medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. CH197 alcove transfer gap and CH198 P30 sheath-handling conflict remain unresolved. No new power, attacker identity or Amaya location is added.
+
+## CH200 — What the Seal Cannot Tell — 2027-01-02
+
+**Verdict: REVISI RINGAN.** The chapter gives the sanctuary group a sensible shift from interpreting the case to returning to the archive route, and Amaya's intercut restores her agency; however, the mark she adds is too vague to create a readable consequence.
+
+1. **Want:** Akira wants to choose the safer route and redirect the team's effort toward archive records rather than force an answer from the sealed case (P11–15, P32–39).
+2. **Obstacle:** The seal and inner latch offer no explanation, the earlier katana tick has not repeated, and the archive copy is incomplete (P03–06, P19–22, P33–40).
+3. **Choice and cost:** Akira accepts that the case cannot answer them and shifts the immediate objective back to the archive approach, leaving the case under watch (P32–39, P42–45).
+4. **Change:** The team's next objective becomes verifying the archive approach; Amaya independently adds a mark but keeps the interval incomplete (P32–44).
+5. **Memorable moment:** “The case. I'm not carrying it.” followed by Reina's “Look at that. Progress.” gives the chapter its character beat (P13–17).
+6. **Next-chapter pull:** Archive papers now point toward a route problem that CH201 begins to examine, while Amaya's new mark remains unexplained (P32–45; CH201 P03–24).
+
+**Three largest issues**
+- **P19–22:** Closed case, unchanged latch and absent tick are consecutive negative results. **Impact:** the chapter risks repeating CH198's “nothing happened” rhythm. **Fix:** let the seal photograph carry the proof, make the latch a concise insert, and let Akira's reaction carry the katana line.
+- **P32–39:** The archive objective shift is meaningful, but the route / archive-copy / record separation is described in several administrative beats. **Impact:** the reader may understand filing more clearly than Akira's personal reason to return. **Fix:** foreground the contrast between the sealed case and the archive copy; let Akira's tap on the copy carry the decision.
+- **P41–44:** Amaya adds one short mark beside the empty interval and closes the page, but the script gives no visible reaction or immediate cost. **Impact:** her agency is present but emotionally thin; readers cannot tell why the mark matters. **Fix:** preserve location opacity, but in a future authorized script revision make the mark alter what she can safely preserve, refuse or conceal. Do not invent a code meaning or identifying surroundings in this visual pass.
+
+**Three strengths to preserve**
+- **P13–17:** Akira's dry joke and Reina's reply keep the team human without weakening the medical boundary.
+- **P26–29:** Seraphine checks Akira from a distance and tells him to rest; his physical limitation remains present without another dramatic symptom.
+- **P32–40:** Akira stops trying to make the case answer and returns attention to the archive copy, giving the next chapter a grounded objective.
+
+**Continuity / drawability:** Late light enters the inner court; case remains level and sealed on the padded cradle; outer seal unchanged; inner latch fractionally raised. No second katana tick or gauge response. Akira stays seated and medically restricted; right-hand tremor and left forearm injury persist. Reina's ankle remains supported; Kael's gauntlet remains drained. Amaya's original stays concealed and unseen; her location, captor, route, destination, recipient and speaker remain unknown. Her P42 mark must not be rendered as a decipherable symbol or message. No link to the sanctuary case.
+
+## CH199–200 shared canon / production review
+- English-master scripts are preserved unchanged; both are existing assistant-authored CANON.
+- CH199 crack is pre-existing; route uses intact stone; case does not move again in that chapter.
+- CH200 restores Amaya's independent action seven chapters after CH193, but its consequence is underwritten; location opacity remains intact.
+- CH197 transfer gap and CH198 P30 weapon-handling conflict remain unresolved written issues; visual specs must not conceal or repair them.
+- Artwork, lettering, rendered-panel QC, archival, chapter completion and publication remain separate gates.
