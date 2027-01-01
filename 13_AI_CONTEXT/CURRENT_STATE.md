@@ -2601,7 +2601,7 @@ Last updated: 2027-01-01
 - CH201 — The Signal Below: 47 panels; REVISI RINGAN; 16-field visual lock 47 × 16 = 752 fields; visibility matrix 47 rows.
 - CH202 — No Safe Threshold: 46 panels; REVISI RINGAN; 16-field visual lock 46 × 16 = 736 fields; visibility matrix 46 rows.
 - English-master scripts unchanged; exact source blob SHAs embedded in locks.
-- Added shared environment / instrument / route continuity lock. No verified sanctuary environment image reference was found; locks explicitly use TEXT-LOCK ONLY rather than statue-place assets.
+- Added shared environment / instrument / route continuity lock. No verified approved sanctuary-court image reference was identified in the inspected environment folders; locks explicitly use TEXT-LOCK ONLY rather than statue-place assets.
 - CH201 repeated notation remains route evidence only, source unknown; no personal signal, identity, destination, coordinates or custodian. CH202 plate pulses do not create a visible seam or portal; old station reference contains a format, not an authenticated destination signature.
 - Akira remains seated and medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. Amaya has no intercut in CH201–202; next scripted location-opaque beat is CH203 P30–38.
 - CH197 transfer gap and CH198 P30 weapon-handling conflict remain unresolved.
