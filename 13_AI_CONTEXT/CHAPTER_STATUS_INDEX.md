@@ -616,3 +616,8 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - CH207 The Price Of Light: 46 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 736 fields; visibility matrix 46 rows.
 - CH208 A Name Misplaced: 45 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 720 fields; visibility matrix 45 rows.
 - Shared continuity lock added. Written / visual-spec synchronization only; artwork, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
+
+## CH209–210 — 2027-01-02
+- CH209 Watchers At The Margin: 45 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 720 fields; visibility matrix 45 rows.
+- CH210 Terms Of Passage: 47 panels; CANON English master unchanged; audit REVISI RINGAN; visual lock 752 fields; visibility matrix 47 rows.
+- Shared boundary environment / prop continuity lock added. Written audit and visual-spec synchronization only; artwork, lettering, rendered QC, archival, chapter completion and publication remain unapproved.
