@@ -1114,3 +1114,18 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Cinder evidence:** source-authenticated where possible, incomplete where not. The faint outer-wrap mark is an unresolved custody or route mark; no active tracking behavior is observed. No inner records are opened.
 - **Political state:** public notices show multiple factions preparing to contest Veil Accord jurisdiction, crossing permissions and archive custody. This does not reveal a hidden individual's identity, appearance or secret role.
 - **Saga IV:** closes at CH300. The party is back in the Human Realm; Amaya's location remains unknown.
+
+
+## CH301–310 checkpoint — 2027-01-02
+- **Akira:** returned to the Human Realm with Shiori, Aoi and Kael. Reflected surfaces still produce doubled positions and cannot be used for navigation or route judgment; ordinary direct vision remains usable. Right-hand fine control and left-forearm medical restrictions persist. No power use, combat, training, strenuous lifting or blade handling.
+- **Amaya:** CH305 independently preserves a pulse record in an unidentified room, eight chapters after CH297. No location, captor, route, destination, recipient or new Lunar Authority technique is revealed. Next independent beat due by CH313 at the latest, maintaining the 6–8 chapter cadence.
+- **Kael:** gauntlet remains drained; portable anchor frame and flexed lower brace remain in the Abyss. He retains the unattributed route strip separately from the Cinder case. No new Soul Rebellion stage is used or implied.
+- **Miko:** compares visible script forms in the Cinder copies; her knowledge is partial and does not identify the author or certify full provenance.
+- **Seraphine Noctis:** returns for a limited independent comparison of permitted Cinder copies with a Sanctuary Court registry facsimile. She authenticates three matching entries only; one altered page and the missing custody signature remain unresolved.
+- **Reina Ashford:** receives an unnamed municipal maintenance worker's private account and agrees not to visit their home/workplace or publish their identity. No protection arrangement beyond a voluntary contact card is established.
+- **Unnamed municipal worker:** retains their original carbon copy and identity. Their bounded account states the second groove was absent at the previous inspection and appeared by the next morning; they saw an unmarked cart leave but did not see its operator. No publication permission.
+- **Local Custodian:** confirms route seal renewal without required witness chain; operator field blank. Refuses the municipal renewal log because it is outside their jurisdiction. Joint inspection remains pending.
+- **Utility annex marker:** briefly responds in CH302 with a blue line but no threshold or crossing. Annex remains sealed; temporary alternate corridor is used by workers.
+- **Evidence:** three Cinder entries match independent registry material; one altered page and missing custody signature prevent full authentication. Public accusation is political messaging and not evidence. Procedural resemblance to Ash Register is not attribution.
+- **Political state:** public notice blames Abyss inhabitants collectively; the party refuses to validate collective blame. Sixfold Notice is being prepared; no party allegiance or emergency mandate accepted.
+- No Veil identity, appearance or personal clue, statue event, Stone activation, new power or transformation.
