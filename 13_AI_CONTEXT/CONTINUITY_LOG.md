@@ -2648,3 +2648,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH240 a single historical record beneath the index-room floor shows a Cinder Authority trace linked to old relay notation. It predates the latest marker damage and does not identify a current operator or prove who altered the marker. The keeper reseals it after the one permitted inspection.
 - Akira's medical restriction, left-forearm injury and right-hand tremor persist. Kael's gauntlet remains drained; the portable anchor frame is further damaged and unrepaired. No power or transformation use occurs.
 - The Quiet Country remains independent. The party leaves the arc without a safe deeper route or escort. Amaya's location remains opaque; no Veil clue, statue event or Stone activation is added.
+
+
+## CH241–250 continuity additions — 2027-01-02
+- CH241 respects CH240's one-time sealed-record permission: the party does not reopen the floor compartment and instead compares permitted notes with public entries. Amaya's location-opaque intercut advances her independent investigation by identifying and removing an added continuation from a working copy while preserving the concealed original.
+- CH242 Tarin's three name versions are distinguished as chosen name, temporary work designation and unauthorized copied variant. The third slip's copied witness mark is blurred and unsigned; no identity change is inferred.
+- CH243–245 the echo broker sells copied recollection impressions with missing provenance. A damaged copy shows a pale-haired figure resembling Amaya but cannot establish her identity, presence, date or location. Akira's emotional certainty is corrected; the copy is not used as a route.
+- CH246 Tarin gives a limited first-hand account but remains with family in the Quiet Country. CH247 the public-side service passage destabilizes and collapses; the group retreats before crossing, and no one is injured or trapped.
+- CH248 Akira refuses an unverified pale-haired impression and chooses to protect Tarin's family when the copied name disturbs recognition.
+- CH249 the Name-Eater's observed curse requires an exposed false record and a spoken false name; it causes temporary misrecognition within roughly one room's width. Each feeding consumes one attached paper tag. Covering the copy and independent living recognition interrupt the effect. No permanent identity erasure or body alteration occurs.
+- CH250 Akira deliberately uses NULL SIGHT once despite medical restriction to identify trigger, anchor and effect. He cannot cancel the curse. Sensory overload, doubled afterimages and worsened right-hand tremor carry forward; no further power use or medical clearance.
+- The third name slip remains locked under keeper control. The echo broker's second pale-haired impression remains with the broker. Tarin and family remain in the settlement.
+- Kael's gauntlet remains drained; portable anchor frame lower brace remains flexed. The service passage is closed and cannot be used as a route without later repair and explicit permission.
+- No Veil clue, statue event, Stone activation, new transformation or new power is introduced; Amaya's actual location remains opaque.
