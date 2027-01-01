@@ -1,6 +1,6 @@
 # CHAPTER 214 — The Wrong Footprint — VISUAL EXECUTION LOCKS
 
-**Source:** `09_EPISODES/chapter_214_the_wrong_footprint.md` (blob `6cb1bf7d683d24cc6545609fcba77084f10c1888`)  
+**Source:** `09_EPISODES/chapter_214_the_wrong_footprint.md` (blob `eb2f8fbe67fce1403a7837377b53ff17add7cd06`)  
 **Status:** Production specification only; artwork, lettering, QC and release remain separate.  
 **Panels:** 45; **16-field total:** 720.
 
