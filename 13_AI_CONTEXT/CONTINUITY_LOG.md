@@ -2323,3 +2323,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH165 western-rim measurement establishes one interval fit only; the second notch remains damaged. CH166 stone token is physical and unclassified; no basin activation or power output.
 - Akira remains medically restricted. No healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
 - Audit verdicts: CH165 REVISI RINGAN; CH166 REVISI RINGAN. Artwork and publication gates remain separate.
+
+
+## 2027-01-02 — CH167–168 production synchronization
+- CH167 retained unchanged at 45 narrative panels; CH168 retained unchanged at 46. Added 16-field visual locks: 720 and 736 fields respectively; added 45- and 46-row script-derived character visibility matrices.
+- CH167 token groove fits the first western-rim notch only; damaged second notch remains unmeasurable. Basin brightening coincides with token placement but no activation mechanism is proven. Rapid family-scene display causes temporary scene-order confusion only; Akira retains independent recall.
+- Token remains separate from recovered blade, lunar plate, survey copies and Akira's personal notebook; padded sleeve is separate from blade case.
+- CH168's weak third trace remains measurable by Seraphine's gauge but imperceptible to Akira. Ordinary sight/hearing intact; cause and duration OPEN. Pale dust band is angle-dependent and non-solid; no barrier. Guardian alcove opens slightly; no emergence.
+- Amaya has no new scene in CH167–168; next independent decision/consequence remains due by CH172–174, preserving location opacity.
+- Akira remains medically restricted; no healing, clearance, training, combat, NULL GENESIS, SOLARIUS or TSUKUYOMI activation.
+- Verdicts: CH167 REVISI RINGAN; CH168 REVISI RINGAN. Artwork, lettering, rendered QC and publication remain separate.
