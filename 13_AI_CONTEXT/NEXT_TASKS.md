@@ -2242,3 +2242,19 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - CH197 transfer gap and CH198 P30 weapon-handling conflict remain unresolved written issues.
 - [ ] Artwork generation, lettering, rendered-crop QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** CH201–202. Audit against CH200 ending and CH203 continuation; preserve CH201 route notation as an observed repeated mark only, not a confirmed source, person, destination or portal. Verify CH202 before planning the next pair.
+
+
+## CH201–202 production closeout — 2027-01-02
+- [x] Audited CH201 (47 panels) and CH202 (46 panels); both REVISI RINGAN.
+- [x] Preserved English-master scripts unchanged and embedded exact source blob SHAs in both 16-field visual locks.
+- [x] Added 16-field visual locks: CH201 752 fields; CH202 736 fields.
+- [x] Added script-derived visibility matrices: 47 and 46 rows.
+- [x] Added shared environment / instrument / route continuity lock; no verified sanctuary image reference was available, so statue-place imagery is explicitly excluded.
+- [x] Appended six-question audits, three principal issues and three strengths per chapter to CH201_210_STORY_AUDIT.md.
+- [x] Synchronized character-state ledger, continuity log, current state, next tasks, chapter status index, production approvals and changelog.
+- CH201 repeated notation remains route evidence only; source unknown; no personal signal or locator.
+- CH202 seam reading remains instrument-only; no visible portal, opening, threshold window or crossing. Old station reference contains format only, not authenticated signature.
+- No Amaya intercut in CH201–202; next scripted location-opaque action is CH203 P30–38.
+- CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved.
+- [ ] Artwork generation, lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate pending gates.
+- **Next pair:** CH203–204. Read CH202 as prior context and CH205 as next context. Preserve CH203's authentic stone impression as distinct from the CH202 format copy; keep the crossing's Origin Anchor, authenticated Destination Signature and brief Threshold Window separate. Akira's travel permission remains noncombat-only and is not medical clearance; Reina stays behind with Miko and the sealed case; the arrival zone separates travelers. Amaya's CH203 P30–38 scene remains location-opaque and unrelated to the sanctuary case.
