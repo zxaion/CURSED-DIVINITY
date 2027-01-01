@@ -1,6 +1,6 @@
 # CH089 VISUAL EXECUTION LOCKS
 
-**Source master:** `09_EPISODES/chapter_089_the_golden_awakening.md` — SHA `4237fd9e3e6d73f0ff7a70f8ce59db4814083d7e`
+**Source master:** `09_EPISODES/chapter_089_the_golden_awakening.md` — SHA `a96c315206857a65c3f2652784a8d86f01f723b2`
 **Scope:** 45 panels; exactly 16 fields per panel.
 **Visual language:** Full-color Japanese manga; vertical Webtoon paneling.
 **SOLARIUS visual boundary:** Do not use the later full-form design in `Seven transform/Solaris.png` or the weapon in `Seven origin weapon/SOLARIUS — REGALIA.png`. Retain Akira's base black hair and current clothing; no full armour or summoned sword in this chapter.
