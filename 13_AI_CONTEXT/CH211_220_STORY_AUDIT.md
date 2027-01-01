@@ -148,3 +148,14 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - Synchronization of the chapter status index, current state, next tasks, and continuity ledger after the complete revision and lock pass.
 
 **Scope:** These three corrections do not add a new power, faction, identity, location, route, settlement-entry permission, Amaya locator, Veil clue, statue event, or additional service obligation. No artwork, lettering, final visual QC, archival, chapter completion, or publication approval is implied.
+
+
+## Production documentation closeout — 2027-01-02
+
+- [x] Created CH211–CH220 visual execution locks: 10 files, 45 panels × 16 fields = 720 fields per chapter.
+- [x] Created `11_VISUAL_BIBLE/CH211-220_CHARACTER_VISIBILITY_MATRIX.md` with 450 script-derived rows. Pronoun-only / object-only beats are flagged rather than assigned invented faces.
+- [x] Created `11_VISUAL_BIBLE/CH211-220_ENVIRONMENT_CONTINUITY_LOCK.md` covering geography, prop identity, permission boundaries, injuries, evidence separation and forbidden additions.
+- [x] Synchronized `CHAPTER_STATUS_INDEX.md`, `CURRENT_STATE.md` and `NEXT_TASKS.md` with the current production state.
+- **Still open:** full scene-level expansion of shorthand panel beats and final reader-facing audit. Visual locks improve drawability but do not automatically repair weak story beats or replace fully staged scene writing.
+- **Reference limitation:** Shiori / Aoi sheets were not found in inspected folders; they remain TEXT-LOCK ONLY. Anonymous watchers / residents remain generic. No unsupported reference path is supplied.
+- **CH221 limitation:** no CH221 script was found in the inspected episode directory. The batch handoff therefore stops at CH220 without inventing the next chapter.
