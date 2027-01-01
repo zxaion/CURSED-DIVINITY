@@ -24,6 +24,7 @@
 - CH131 script: 46 sequential panels (P01–P46); matching 16-field lock: 736 fields.
 - CH132 script: 46 sequential panels (P01–P46); duplicate closing heading corrected to P46 without changing either narrative beat; matching 16-field lock: 736 fields.
 - `11_VISUAL_BIBLE/CH131-132_CHARACTER_VISIBILITY_MATRIX.md` contains 92 panel rows.
+- `11_VISUAL_BIBLE/CH131-132_ENVIRONMENT_CONTINUITY_LOCK.md` defines the lower archive approach and ravine scene masters as text-only references; no approved environment artwork exists yet.
 - Character visibility is text-derived and remains subject to actual crop verification and attaching the exact approved character-sheet images during generation.
 - Chapters 133–140 visual locks and visibility matrices remain pending.
 
