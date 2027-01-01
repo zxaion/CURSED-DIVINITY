@@ -2679,3 +2679,17 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH260 the partial index identifies a candidate route toward an unnamed abandoned Cinder-era transit station. No safe route or crossing conditions are established.
 - Akira's post-NULL TRACE impairment, Kael's drained gauntlet and flexed portable frame brace persist. The service passage remains collapsed and closed; Tarin and family remain in the settlement.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
+
+
+## CH261–270 continuity additions — 2027-01-02
+- CH261 the party reaches an abandoned Cinder-era transit station by visible local markers within the Abyss; no realm crossing occurs. The inner door remains shut.
+- CH262 the door requires a verifiable route credential with origin and destination witness information; the party's partial tag is insufficient and is not inserted.
+- CH263 a limited three-person Black Seraphim retrieval unit recovers one Cinder route leaf using the missing credential half, then leaves. No attack or conquest occurs.
+- CH264 two empty custody sockets establish deliberate archive separation. Miko, still with Reina Ashford and the sealed lunar case in the Human Realm, independently recognizes a two-path custody mark on the case wrapper; no communication or transfer is implied.
+- CH265 confirms Astaroth's former office title, Seraph of Divergence. Amaya advances her location-opaque independent investigation eight chapters after CH257 by separating an original fragment from its working copy after recognizing a second custody mark.
+- CH266 a partial Immutable Concordance draft proposes fixed interpretation of Origin principles; it is not evidence of enacted policy.
+- CH267 a preserved dissent confirms Astaroth opposed the proposal before the later counter-operation authorization. CH268 a later Compulsory Oath record documents refusals while binding continued. His initial objection does not excuse the later coercion.
+- CH269 a damaged Fracture Ledger links the counter-operation to a later fracture onset, but missing pages and lines prevent a complete causal chain or sole-cause conclusion.
+- CH270 records restrictions consistent with the Closed-Gate Edict: crossing authority withdrawn, local Cinder function bounded, prepared anchors required. A brief local flicker forms no threshold and does not prove recent Astaroth exertion.
+- The archive remains split; one Black Seraphim fragment is removed and the second custody path remains unknown. The station door is locked and no realm crossing occurs.
+- Akira's post-NULL TRACE impairment persists; Kael's gauntlet remains drained and portable frame lower brace remains flexed. No new power, transformation, Veil clue or Stone event.
