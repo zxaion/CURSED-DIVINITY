@@ -229,186 +229,186 @@
 | CH087-P43 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical ward / observation room; exact time not specified. |
 | CH087-P44 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical ward / observation room; exact time not specified. |
 | CH087-P45 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P01 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P03 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P04 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P05 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P06 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P07 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P08 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P09 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P10 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P12 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P13 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P15 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P16 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P19 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P20 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P21 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P22 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P23 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P24 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P25 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P26 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P27 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P28 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P29 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P30 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P31 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P32 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P33 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P34 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P35 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P36 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P37 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P38 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P39 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P40 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P41 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P42 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P43 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P44 | Akira Kurogane; Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH088-P45 | No named recurring character | No recurring-character sheet |  Arcane Academy medical ward / observation room; exact time not specified. |
-| CH089-P01 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P03 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P04 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P05 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P06 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P07 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P08 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P09 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P10 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P12 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P13 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P15 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P16 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P19 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P20 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P21 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P22 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P23 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P24 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P25 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P26 | Akira Kurogane; Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P27 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P28 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P29 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P30 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P31 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P32 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P33 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P34 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P35 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P36 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P37 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P38 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P39 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P40 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P41 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P42 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P43 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P44 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH089-P45 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P01 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P03 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P04 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P05 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P06 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P07 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P08 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P09 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P10 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P12 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P13 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P15 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P16 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P19 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P20 | Akira Kurogane; Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P21 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P22 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P23 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P24 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P25 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P26 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P27 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P28 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P29 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P30 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P31 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P32 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P33 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P34 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P35 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P36 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P37 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P38 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P39 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P40 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P41 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P42 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P43 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P44 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH090-P45 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P01 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P03 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P04 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P05 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P06 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P07 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P08 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P09 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P10 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P12 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P13 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P15 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P16 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P19 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P20 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P21 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P22 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P23 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P24 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P25 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P26 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P27 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P28 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P29 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P30 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P31 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P32 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P33 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P34 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P35 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P36 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P37 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P38 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P39 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P40 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P41 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P42 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P43 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P44 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png |  Arcane Academy medical observation room; exact time not specified. |
-| CH091-P45 | No named recurring character | No recurring-character sheet |  Arcane Academy medical observation room; exact time not specified. |
+| CH088-P01 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P03 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P04 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P05 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P06 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P07 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P08 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P09 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P10 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P12 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P13 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P15 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P16 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P19 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P20 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P21 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P22 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P23 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P24 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P25 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P26 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P27 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P28 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P29 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P30 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P31 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P32 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P33 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P34 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P35 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P36 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P37 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P38 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P39 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P40 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P41 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P42 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P43 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P44 | Akira Kurogane; Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH088-P45 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P01 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P03 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P04 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P05 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P06 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P07 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P08 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P09 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P10 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P12 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P13 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P15 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P16 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P19 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P20 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P21 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P22 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P23 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P24 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P25 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P26 | Akira Kurogane; Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P27 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P28 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P29 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P30 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P31 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P32 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P33 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P34 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P35 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P36 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P37 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P38 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P39 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P40 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P41 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P42 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P43 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P44 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH089-P45 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P01 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P03 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P04 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P05 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P06 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P07 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P08 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P09 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P10 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P12 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P13 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P15 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P16 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P19 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P20 | Akira Kurogane; Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png; 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P21 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P22 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P23 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P24 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P25 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P26 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P27 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P28 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P29 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P30 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P31 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P32 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P33 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P34 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P35 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P36 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P37 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P38 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P39 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P40 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P41 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P42 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P43 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P44 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH090-P45 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P01 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P02 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P03 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P04 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P05 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P06 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P07 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P08 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P09 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P10 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P11 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P12 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P13 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P14 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P15 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P16 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P17 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P18 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P19 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P20 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P21 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P22 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P23 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P24 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P25 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P26 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P27 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P28 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P29 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P30 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P31 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P32 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P33 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P34 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P35 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P36 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P37 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P38 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P39 | No named recurring character | No recurring-character sheet | unnamed physician | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P40 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P41 | No named recurring character | No recurring-character sheet | unnamed nurse | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P42 | Akira Kurogane | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_01/Akira.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P43 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P44 | Elowen Calder | 11_VISUAL_BIBLE/CHARACTER_SHEETS/BATCH_02/Elowen Calder.png | None | Arcane Academy medical observation room; exact time not specified. |
+| CH091-P45 | No named recurring character | No recurring-character sheet | None | Arcane Academy medical observation room; exact time not specified. |
 
 ## Production rules
 - Attach every listed character sheet to the corresponding panel generation.
