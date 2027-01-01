@@ -19,3 +19,17 @@
 - **Continuity:** First manifestation occurs in Chapter 180 after the planned preparatory arc. No full armour, weapon manifestation or stable transformation state is established.
 
 All later TSUKUYOMI techniques, duration, costs, counters, progression and mastery remain OPEN until earned and demonstrated.
+
+
+## Second involuntary recurrence and lasting limitation — Chapter 289 (2027-01-02)
+
+This is a second observed recurrence of the same narrow first-manifestation output, not a new technique, mastered form, or voluntary activation method.
+
+- **Activation condition:** During a Boundary Storm, a shallow pool reflects the unstable Threshold Window as two false positions. Akira's attention remains fixed on the real physical anchor while the reflected seam distorts. The TSUKUYOMI manifestation recurs involuntarily.
+- **Observed output:** For one breath, the reflected double image separates enough for Akira to identify the real seam position. It steadies his perception only; it does not stabilize, repair, open or control the threshold.
+- **Attempted extension:** Akira tries to hold the perception beyond the observed one-breath interval. The pattern fractures and he loses reliable depth judgment in the reflection.
+- **Cost:** Persistent doubled positions in reflected surfaces, visual afterimages and worsened right-hand tremor. The cost carries beyond the scene and is not cleared by the successful return crossing.
+- **Lasting limitation:** Until a separately earned recovery/training phase establishes safe limits, Akira cannot use reflected surfaces for navigation, route judgment or reliable positional confirmation. Reflections may show overlapping positions and must be treated as unreliable. His ordinary direct vision remains usable.
+- **Limits:** No new range, duration, remote perception, memory access, illusion cancellation, threshold repair, attack, healing or control over the Boundary Storm is established. This remains a narrow involuntary recurrence, not repeatable on command.
+- **Counterplay / safe response:** Break the reflected sightline, turn away from the reflective surface, and rely on direct physical markers and independent observers. Do not ask Akira to sustain or repeat the perception.
+- **Continuity:** Chapter 290's route crossing uses verified physical and registry components; TSUKUYOMI does not open or repair the route. The lasting reflected-perception limitation persists after crossing.
