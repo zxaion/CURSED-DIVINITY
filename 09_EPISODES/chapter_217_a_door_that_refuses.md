@@ -137,13 +137,13 @@ Shiori signals that there will be no second forced attempt. Kael keeps the frame
 Akira waits on the near side, away from the boundary. His right hand remains open.
 
 ### Panel 43
-A distant figure appears on the far side near the outer platform. Its identity and affiliation remain unseen.
+A distant figure carrying a basket of stone fragments appears on the far side near the outer platform. The figure's face and identifying details remain unreadable.
 
 ### Panel 44
-The figure points toward a narrow side platform. It does not approach the group.
+The basket-carrying figure points toward the narrow side platform with one hand. The basket remains at the figure's side; the figure does not approach the group.
 
 ### Panel 45
-A separate boundary line and a socket are visible on the platform. No one crosses to it or tests the socket.
+A separate boundary line and a shallow socket are visible on the platform the figure indicated. No one crosses to it or tests the socket.
 
 ## End-state
 - Shiori, Kael and Aoi have crossed the brief window; Akira remains on the near side after the threshold rejects his passage. The frame's lower foot was found outside its worn groove, but resetting it does not establish a viable window.
