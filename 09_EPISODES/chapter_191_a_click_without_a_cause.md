@@ -3,7 +3,7 @@
 **Saga:** III — The Lost Kingdom  
 **Arc:** Lunar Legacy  
 **Status:** CANON — assistant-authored under delegated creative authority; artwork and publication remain separate gates  
-**Narrative panel count:** 44  
+**Narrative panel count:** 45  
 **Primary focus:** A Click Without a Cause.
 
 ## Panel-by-panel production script
@@ -139,6 +139,9 @@ The court's ordinary sounds return.
 
 ### Panel 44
 The raised latch remains unexplained.
+
+### Panel 45
+Aoi leaves the case's latch measurement beside the untouched seal photograph.
 
 ## End-state
 - Akira remains medically restricted. TSUKUYOMI is not repeatable on command; no training, combat clearance, SOLARIUS or NULL GENESIS activation occurs. His right-hand tremor remains.
