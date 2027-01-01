@@ -2493,3 +2493,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - Akira remains seated and medically restricted; right-hand tremor and left-forearm injury persist. CH202 P14 left-hand gesture is limited movement only, not recovery or clearance. Reina ankle support / strain and Kael drained gauntlet persist.
 - No Amaya intercut in CH201–202; next scripted location-opaque scene is CH203 P30–38, with no link to sanctuary case or route papers.
 - CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved.
+
+
+## CH203–204 continuity lock — 2027-01-02
+- CH203 P01–29 and P39–45 remain in the sanctuary court. Shiori and Kael leave through the court arch at P27 and return from the local registry cache beyond the inner court at P39–40; cache remains in the Human Realm.
+- Copied destination-signature format, copied outline and authentic stone impression are three distinct physical references. Authentic impression first appears at CH203 P40; do not backfill it into CH202.
+- CH203 P30–38 Amaya intercut remains location-opaque. Astaroth is voice-only; no identifiable architecture, destination or recipient. Amaya keeps the original concealed and folds the altered copy beneath a separate sheet.
+- CH204 crossing requires three separate conditions: sanctuary Origin Anchor, authenticated Destination Signature and brief Threshold Window. CH203 P44 withholds authorization; CH204 P09–11 supplies a later short window.
+- Crossing order: Shiori / impression; Kael / portable anchor frame; Aoi / registry notes; Akira last under Shiori's observation. Reina remains with Miko and sealed case in Human Realm.
+- Threshold closes at CH204 P38. Four travelers are separated within a limited arrival zone: Akira on rough black stone, Shiori several paces away, Kael beyond a low ridge, Aoi near a broken marker. No one vanishes; no return route or time displacement.
+- Akira remains medically restricted and noncombat-only; right-hand tremor worsens at P39. Reina ankle strain and Kael drained gauntlet persist. Case remains sealed in sanctuary.
+- No approved Aoi/Shiori sheets or matching environment images were found in inspected folders; use TEXT-LOCK ONLY. CH197 transfer gap and CH198 P30 sheath-handling conflict remain unresolved.
