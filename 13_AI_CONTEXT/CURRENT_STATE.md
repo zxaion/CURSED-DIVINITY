@@ -2334,3 +2334,12 @@ Last updated: 2027-01-01
 - Recorded current source SHAs for all ten masters. Mapped crop-specific visible cast and exact approved Akira, Amaya and Soren sheet paths; unnamed staff, civilians, attendants, silhouettes and the obscured entity remain generic/non-identifying.
 - Preserved the Chapter 026 Amaya intercut's location opacity. No story script, 16-field lock, character sheet, dialogue or canon was changed.
 - Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain pending.
+
+
+## 2027-01-01 — Stage A4 visual production audit
+- Completed character visibility matrix for Chapters 031–040: 522 unique sequential panel rows, with active script and lock SHAs recorded for all ten chapters.
+- Verified 522/522 visual locks have exactly 16 ordered fields.
+- Mapped visible named characters to exact approved sheet paths; anonymous candidates, staff and partial crops remain text-locked where no approved sheet exists.
+- Resolved all 51 initially ambiguous rows against panel Field 6/13 and crop-specific Visual descriptions. 0 unresolved identity rows remain.
+- 358 rows flag at least one Field 6/Field 13 exact-path attachment gap. These gaps are documented for a later lock reconciliation; no source script, lock, sheet, dialogue or canon was edited.
+- Next matrix batch: Chapters 041–050. Artwork and final rendered-crop QC remain separate gates.

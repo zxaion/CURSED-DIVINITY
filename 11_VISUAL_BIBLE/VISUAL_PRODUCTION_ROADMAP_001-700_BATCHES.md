@@ -60,7 +60,7 @@ The status columns describe the repository snapshot at the date above. “Future
 | 01 | 001–010 | Saga I — The Broken Moon | The Broken Moon | CH002–010 complete; CH001 outside this audit scope | CH002–010 complete; CH001 outside this audit scope | Maintain existing files; do not infer Chapter 001 visual package from this audit. |
 | 02 | 011–020 | Saga I — The Broken Moon | The Broken Moon | Complete; embedded in episode masters | **Complete; 504 unique panel rows** | Matrix created from crop-specific Camera/Visual descriptions; Field 6 conflicts are documented for later reconciliation. |
 | 03 | 021–030 | Saga I — The Broken Moon | The Broken Moon | Complete; embedded in 021–029 masters and separate CH030 file | **Complete; 505 unique panel rows** | Preserve matrix and existing locks; rendered-crop QC remains pending. |
-| 04 | 031–040 | Saga I — The Broken Moon | The Hidden World | Complete; CH031–040 source-current after CH031–037 reconciliation | Missing | Create matrix; preserve reconciled lock content. |
+| 04 | 031–040 | Saga I — The Broken Moon | The Hidden World | Complete; CH031–040 source-current | **Complete; 522 unique panel rows** | Preserve matrix and locks; reconcile documented Field 6/13 attachment gaps in a later lock pass. |
 | 05 | 041–050 | Saga I — The Broken Moon | The Hidden World | Complete; separate files, source-current | Missing | Create matrix. |
 | 06 | 051–060 | Saga I — The Broken Moon | The Hidden World | Complete; separate files, source-current | Missing | Create matrix. |
 | 07 | 061–070 | Saga II — Arcane Academy | The First Sun | Complete; separate files, source-current | Partial; CH065–070 exist in CH065–073 matrix; CH061–064 missing | Create matrix coverage for CH061–064; preserve existing CH065–070 rows. |
@@ -137,7 +137,7 @@ The status columns describe the repository snapshot at the date above. “Future
 | A1 | 031–037 | **COMPLETE 2027-01-01:** all seven lock source SHAs reconciled after confirming metadata-only script changes; 373/373 panels retain exactly 16 fields |
 | A2 | 011–020 | **COMPLETE 2027-01-01:** created 504-row panel-by-panel visibility matrix; source conflicts documented without editing locks |
 | A3 | 021–030 | **COMPLETE 2027-01-01:** created 505-row panel-by-panel visibility matrix; source masters and exact sheet paths recorded; existing locks untouched |
-| A4 | 031–040 | **NEXT:** create missing character visibility matrix; include only verified visible-in-crop characters |
+| A4 | 031–040 | **COMPLETE 2027-01-01:** created 522-row panel-by-panel visibility matrix; 0 unresolved identity rows; 358 Field 6/13 attachment-gap rows documented without editing locks |
 | A5 | 041–050 | Create missing character visibility matrix |
 | A6 | 051–060 | Create missing character visibility matrix |
 | A7 | 061–070 | Add matrix coverage for CH061–064 only; preserve CH065–070 rows already in CH065–073 matrix |

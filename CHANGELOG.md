@@ -2129,3 +2129,11 @@
 - Recorded all ten current source script SHAs and mapped crop-specific visible cast to exact approved Akira, Amaya and Soren sheets where applicable.
 - Preserved anonymous silhouettes, generic roles, the obscured Chapter 024 entity and the location-opaque Chapter 026 Amaya intercut. No script, lock, character sheet, dialogue or canon was changed.
 - Updated the visual audit inventory and 700-chapter roadmap. Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate gates.
+
+
+## 2027-01-01 — Stage A4 CH031–CH040 visibility matrix
+- Added `11_VISUAL_BIBLE/CH031-040_CHARACTER_VISIBILITY_MATRIX.md` with 522 unique sequential panel rows across ten active English masters.
+- Recorded ten active master SHAs and ten matching visual-lock SHAs; verified 522/522 locks contain exactly 16 ordered fields.
+- Mapped recurring characters to approved sheet paths, anonymous roles to text-lock-only status, and partial crops to their visible extent. Resolved all text-derived identity ambiguities against panel Field 6/13; 0 unresolved rows remain.
+- Documented 358 panel-level exact-path attachment gaps between Field 6/Field 13 and the approved sheet paths; no source lock was edited.
+- Updated the audit inventory and roadmap. Artwork, lettering, rendered-crop QC, archival and publication/release remain separate gates.

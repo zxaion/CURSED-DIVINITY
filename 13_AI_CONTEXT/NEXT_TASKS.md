@@ -1960,3 +1960,12 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Left all episode masters, 16-field locks, character sheets, dialogue and canon unchanged.
 - [ ] Rendered-crop QC, artwork, lettering, archival, chapter completion and publication/release remain separate pending gates.
 - **Next task:** Stage A4 — Chapters 031–040 character visibility matrix.
+
+
+## Stage A4 — CH031–CH040 character visibility matrix (2027-01-01)
+- [x] Read all ten active English masters and matching visual-lock files.
+- [x] Verify 522 narrative panels and 522 matching locks; every lock contains exactly 16 ordered fields.
+- [x] Create `11_VISUAL_BIBLE/CH031-040_CHARACTER_VISIBILITY_MATRIX.md` with 522 unique sequential rows and record all active master/lock SHAs.
+- [x] Map named recurring characters to exact approved sheet paths; retain anonymous candidates/staff as generic; resolve text-derived ambiguities against panel Field 6.
+- [x] Document 358 panel-level Field 6/Field 13 attachment-gap rows without modifying source locks; 0 unresolved identity rows remain.
+- **Next task:** Stage A5 — Chapters 041–050 character visibility matrix.

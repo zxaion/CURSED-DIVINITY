@@ -335,3 +335,11 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Sources:** Current active English-master SHAs for CH021–CH030 are recorded in the matrix.
 - **References:** Exact approved Akira, Amaya and Soren sheets are mapped where visible. Anonymous figures, generic staff/civilians and the obscured entity remain non-identifying; Amaya's Chapter 026 intercut remains location-opaque.
 - **Change scope:** No story script, 16-field lock, character sheet, dialogue or canon changed. Matrix is text-derived; rendered-crop QC and artwork/release gates remain pending.
+
+
+## Stage A4 — Chapters 031–040 visibility matrix (2027-01-01)
+- Matrix: `11_VISUAL_BIBLE/CH031-040_CHARACTER_VISIBILITY_MATRIX.md` — 522 unique sequential rows (CH031 50; CH032 53; CH033 50; CH034 60; CH035 58; CH036 54; CH037 48; CH038 48; CH039 52; CH040 49).
+- All ten active English master SHAs and matching lock SHAs recorded.
+- Structural check: 522/522 visual locks contain exactly 16 ordered fields.
+- 0 unresolved identity rows; 358 panel rows document Field 6/Field 13 exact-path attachment gaps for later reconciliation. No source script or lock was changed.
+- Next matrix batch: CH041–CH050.

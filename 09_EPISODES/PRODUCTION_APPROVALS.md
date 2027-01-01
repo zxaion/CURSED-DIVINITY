@@ -188,3 +188,12 @@
 - **Visual matrix:** `11_VISUAL_BIBLE/CH011-020_CHARACTER_VISIBILITY_MATRIX.md` contains 504 unique panel rows (CH011 54; CH012–CH020 50 each), with visible-crop cast, exact approved recurring-character sheet paths and anonymous-role notes.
 - **Source limitations:** The matrix is text-derived. It records Field 6/crop conflicts in CH011, CH012–013, CH016–018 and CH020 for later reconciliation; no embedded 16-field lock or episode script was altered.
 - **Approval boundary:** Matrix creation is not artwork, lettering, rendered visual QC, archival, chapter completion or publication/release approval. No artwork approval added.
+
+
+## Stage A4 — Chapters 031–040 character visibility matrix (2027-01-01)
+- **Matrix:** `11_VISUAL_BIBLE/CH031-040_CHARACTER_VISIBILITY_MATRIX.md` — 522 unique sequential panel rows.
+- **Sources:** All ten active English master SHAs and corresponding visual-lock SHAs are recorded.
+- **Lock integrity:** 522/522 locks verified with exactly 16 ordered fields each.
+- **Identity mapping:** 0 unresolved rows remain; generic roles and partial crops are retained without invented identities.
+- **Attachment follow-up:** 358 rows flag Field 6/Field 13 exact-path attachment gaps. These are documented for later reconciliation; no source lock or canon was changed.
+- **Artwork approval:** NONE ADDED. Lettering, rendered-crop QC, archival, chapter completion and publication/release remain separate gates.

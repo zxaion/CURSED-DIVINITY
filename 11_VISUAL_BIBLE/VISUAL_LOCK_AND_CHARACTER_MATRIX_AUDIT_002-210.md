@@ -10,8 +10,8 @@
 | Deliverable | Coverage | Missing / repair |
 |---|---:|---|
 | 16-field visual lock | 129 of 209 chapters | 80 chapters missing: 131–210 |
-| Lock source synchronization | 122 source-current chapters; 7 stale-source lock files | Reconcile CH031–CH037 |
-| Character visibility matrix | 95 of 209 chapters | 114 chapters missing: 031–064 and 131–210 |
+| Lock source synchronization | 129 source-current chapters; 0 stale-source lock files | No stale source SHA currently identified after Stage 1 reconciliation |
+| Character visibility matrix | 105 of 209 chapters | 104 chapters missing: 041–064 and 131–210 |
 
 **Important interpretation:** Chapters 002–029 contain the 16-field locks inside their active episode scripts. They are not missing simply because they do not have separate files under 11_VISUAL_BIBLE. Chapter 030–130 use separate visual-lock files.
 
@@ -60,13 +60,14 @@ The scripts themselves are present. This is a visual-production specification ga
 
 ## 3. Character visibility matrix inventory
 
-The following 13 matrix files were found and checked for panel-ID coverage and duplicate panel rows.
+The following 14 matrix files were found and checked for panel-ID coverage and duplicate panel rows.
 
 | Matrix file | Chapters | Panel rows | Result |
 |---|---:|---:|---|
 | CH002-010_CHARACTER_VISIBILITY_MATRIX.md | 002–010 | 457 | Complete; unique panel rows |
 | CH011-020_CHARACTER_VISIBILITY_MATRIX.md | 011–020 | 504 | Complete; unique panel rows; text-derived crop conflicts documented |
 | CH021-030_CHARACTER_VISIBILITY_MATRIX.md | 021–030 | 505 | Complete; unique panel rows; Chapter 026 has 55 panels |
+| CH031-040_CHARACTER_VISIBILITY_MATRIX.md | 031–040 | 522 | Complete; unique sequential rows; Field 6/13 attachment gaps documented |
 | CH065-073_CHARACTER_VISIBILITY_MATRIX.md | 065–073 | 453 | Complete; unique panel rows |
 | CH074-082_CHARACTER_VISIBILITY_MATRIX.md | 074–082 | 458 | Complete; unique panel rows |
 | CH083-091_CHARACTER_VISIBILITY_MATRIX.md | 083–091 | 405 | Complete; unique panel rows |
@@ -77,13 +78,13 @@ The following 13 matrix files were found and checked for panel-ID coverage and d
 | CH116-120_CHARACTER_VISIBILITY_MATRIX.md | 116–120 | 225 | Complete; unique panel rows |
 | CH121-125_CHARACTER_VISIBILITY_MATRIX.md | 121–125 | 225 | Complete; unique panel rows |
 | CH126-130_CHARACTER_VISIBILITY_MATRIX.md | 126–130 | 225 | Complete; unique panel rows |
-| **Total** | **95 chapters** | **4,646** | **All checked panel rows unique** |
+| **Total** | **105 chapters** | **5,168** | **All checked panel rows unique** |
 
 ### Missing character visibility matrices
 
-- **Chapters 031–064:** 34 chapters. Chapters 011–030 are now covered; the 061–064 gap remains before the existing combined 065–073 matrix.
+- **Chapters 041–064:** 24 chapters. Chapters 011–040 are now covered; the 061–064 gap remains before the existing combined 065–073 matrix.
 - **Chapters 131–210:** 80 chapters.
-- **Total missing:** 124 chapters.
+- **Total missing:** 104 chapters.
 
 Do not rebuild matrices for 002–010 or 065–130 merely to change file names or split/merge ranges. The existing panel-level records should remain the source until a documented structural reason requires a change.
 
@@ -95,8 +96,8 @@ Do not rebuild matrices for 002–010 or 065–130 merely to change file names o
 | 011–020 | Complete; embedded in masters | Complete; 504 rows | Preserve matrix; reconcile documented Field 6 conflicts in a later lock pass |
 | 021–029 | Complete; embedded in masters | Complete; included in CH021-030 matrix | Preserve matrix and existing locks |
 | 030 | Complete; separate file, source-current | Complete; included in CH021-030 matrix | Preserve matrix and existing lock |
-| 031–037 | Present; exact 16 fields, stale source SHA | Missing | Reconcile lock to active master, then create matrix |
-| 038–060 | Complete; separate files, source-current | Missing | Create matrices |
+| 031–040 | Complete; separate files, source-current; exact 16 fields | Complete; 522 rows | Preserve matrix and locks; reconcile documented Field 6/13 attachment gaps in a later lock pass |
+| 041–060 | Complete; separate files, source-current | Missing | Create matrices |
 | 061–064 | Complete; separate files, source-current | Missing | Add these four chapters to an appropriately scoped matrix |
 | 065–130 | Complete; separate files, source-current | Complete | Preserve; revalidate only if source changes |
 | 131–210 | Missing | Missing | Create both deliverables |
@@ -120,11 +121,10 @@ For every chapter:
 ## 6. Remediation priority
 
 ### Priority 1 — Repair source synchronization
-Reconcile CH031–CH037 lock content against their current source masters. Preserve existing work where it remains accurate; correct only what the active script requires.
+**COMPLETE:** CH031–CH037 were compared against their historical source blobs and active masters. Only script-status metadata had changed; the seven source SHAs were reconciled without changing panel content. No stale source SHA is currently identified in Chapters 030–130.
 
 ### Priority 2 — Fill the matrix gap in existing locked chapters
-Create panel-level matrices for the remaining gap in 031–064. Completed work units: 011–020 and 021–030. Remaining practical work units:
-- 031–040
+Create panel-level matrices for the remaining gap in 041–064. Completed work units: 011–020, 021–030 and 031–040. Remaining practical work units:
 - 041–050
 - 051–060
 - 061–070 (only 061–064 are missing; preserve 065–070 rows already in CH065-073)
