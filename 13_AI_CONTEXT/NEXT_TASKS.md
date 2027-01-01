@@ -2498,3 +2498,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 
 ### Amaya cadence validation — CH281–297
 - [x] CH281, CH289 and CH297 each advance Amaya's independent thread at eight-chapter intervals, preserving location opacity and avoiding new power use.
+
+
+## Saga IV — CH291–300 completion and Saga V handoff (2027-01-02)
+- [x] Write CH291–300 as scene-level English-master scripts with sequential panel counts 51, 58, 54, 60, 51, 58, 53, 59, 55 and 57 (556 total; all at least 50).
+- [x] Preserve individual traveler references and informed consent; Akira is not carried as cargo.
+- [x] Keep Black Seraphim interception limited; the party escapes without defeating the unit, leaves only duplicate working notes, and preserves sealed originals.
+- [x] Complete controlled crossing in CH294 and confirm no time displacement in CH295.
+- [x] Check archive authenticity and isolate the unexplained outer-wrap mark without declaring it a tracker.
+- [x] Acknowledge injuries, debts, equipment damage, Tarin's protected testimony and Amaya's independent action.
+- [x] Limit disclosure to one Sanctuary Court archive custodian; no unsupported public verdict.
+- [x] End Saga IV at CH300 with multiple factions preparing to contest Veil Accord jurisdiction, without revealing any hidden identity or personal clue.
+- [ ] Begin Saga V / CH301–310 with the party in the Human Realm, the Cinder evidence under limited custody, and a credible political conflict over Veil Accord authority. Preserve Akira's reflected-perception limitation and medical restrictions; do not reuse the spent route.
+- [ ] Continue the 700-chapter master plan with varied 50–70 narrative panel counts; no padding.
