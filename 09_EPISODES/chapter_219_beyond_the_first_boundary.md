@@ -137,10 +137,10 @@ no resident offers escort
 no one promises help finding Amaya.
 
 ### Panel 44
-The group holds position while the route reading settles; no new passage opens; the unresolved condition remains marked.
+Residents return to carrying water while the group approaches the outer shelter under limited permission.
 
 ### Panel 45
-The group holds position while the route reading settles; no new passage opens; the unresolved condition remains marked.
+The cadence marker remains farther inward; no resident promises help finding Amaya.
 
 ## End-state
 - The route cadence remains evidence of relay infrastructure, not an Amaya locator; its date and exact source remain unknown.
