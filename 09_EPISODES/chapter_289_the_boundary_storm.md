@@ -3,7 +3,7 @@
 **Saga:** IV — Abyssal Descent  
 **Arc:** E — The Cost of Return  
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates  
-**Narrative panel count:** 58
+**Narrative panel count:** 62
 
 ## Panel-by-panel production script
 
@@ -181,18 +181,31 @@ Shiori looks at the seam's empty place. **SHIORI:** "You didn't hold the route."
 ### Panel 58
 The Boundary Storm passes. The route remains unopenable.
 
+### Panel 59
+Cut to an unidentified room. Amaya compares the interval strip she recorded in CH281 with the latest pulse.
+
+### Panel 60
+The gap is shorter. She marks the new interval beside the old one, keeping both measurements.
+
+### Panel 61
+A third pulse comes before she finishes folding the strip. Amaya stops moving and waits for it to pass.
+
+### Panel 62
+She hides the strip with the concealed original. The next interval remains unknown.
+
 ## End-state
 - The Boundary Storm destabilizes the fixed Origin Anchor and prevents the route from opening; the destination signature at the Sanctuary Court remains stable.
 - Akira's first TSUKUYOMI manifestation recurs involuntarily through a reflection, briefly separating a false seam image from the real anchor position for one breath.
 - Akira tries to hold the perception beyond that brief interval. The effect does not repair the threshold and collapses as the storm worsens.
 - The overuse causes doubled vision and a persistent reflected afterimage, alongside worsened right-hand tremor. This is a lasting limitation to his reflected perception, not a new technique or transformation.
 - The route remains closed. No one crosses.
+- Amaya independently compares the shortened pulse interval eight chapters after CH281 and preserves both measurements. Her location, captor, route, destination and recipient remain unknown; no power is used.
 - Miko and Reina remain at the Sanctuary Court with the sealed lunar case; their receiving marker stays ready but does not open the route.
 - Akira remains medically restricted; no further power use, combat, training or blade handling occurs.
 - Kael's gauntlet remains drained and portable frame lower brace remains flexed.
 - No Veil clue, statue event, Stone activation, new power or transformation is introduced.
 
 ## Continuity handoff
-- CH290 establishes the lasting limitation from Akira's overuse of reflected lunar perception and stabilizes the route using physical/verified components, not another power.
+- CH290 establishes the lasting limitation from Akira's overuse of reflected lunar perception and stabilizes the route using physical/verified components, not another power. Amaya's CH289 intercut advances her independent thread eight chapters after CH281 without revealing location.
 - Akira cannot rely on reflected surfaces for navigation; ordinary direct vision remains usable.
 - The route remains closed until the origin anchor is repaired and the next Threshold Window is stable.
