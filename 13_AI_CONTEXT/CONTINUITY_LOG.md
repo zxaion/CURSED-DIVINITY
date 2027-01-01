@@ -2555,3 +2555,14 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - The Batch 09 directory `New character/` was inspected after the first CH211–220 visual-lock pass. Its README maps `Shiori Amane.png` to Shiori Amane and `Akane aoi.png` to Aoi Akane; both are creator-approved main-series sheets.
 - The earlier text-only fallback for Shiori / Aoi in CH211–220 visual locks is superseded. All ten locks now reference these exact approved sheets. The 450-row matrix and shared continuity lock have been corrected accordingly.
 - Akira's controlling daily outfit remains the 2026-12-24 approved black zip-front hoodie / white T-shirt / black cargo joggers / blue straps / black-white-blue high-top sneakers specification in `04_CHARACTERS/akira_daily_outfit.md`.
+
+
+## CH211–220 scene-expansion sync — 2027-01-02
+- All ten scripts expanded to 45 drawable panel beats each. Dialogue wording was preserved; no new spoken lines were introduced.
+- CH211–212 preserve the obsolete compass bearing, accurate ridge map, temporary shelter and untreated water.
+- CH213–214 keep Amaya-associated relay cadence separate from copied footprints; neither identifies a station, author, destination or Amaya's location.
+- CH215 repeated-use scars establish a stability risk only; no recovery interval or cause is known.
+- CH216 Amaya destroys only her working comparison copy; concealed original remains protected, and the measurements are lost.
+- CH217 rejection remains unexplained after frame-foot realignment; CH218 one service obligation / strained anchor stone retained; no second attempt or extra debt.
+- CH219–220 permission remains limited to outer shelter approach. Residents remain unidentified; no escort or settlement entry.
+- All ten visual-lock source SHA lines refreshed after script updates. Batch still requires final six-question audit and three weakest-panel review.
