@@ -211,3 +211,13 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 2. Validate every visual lock against its current source panel, controlling character references, prop handoff and environment axis.
 3. Complete final cross-chapter audit and report three weakest revised panels per chapter.
 4. Stop at CH220 until CH221 master script is supplied or becomes available in the repository.
+
+
+## Visual-lock specificity pass — 2027-01-02
+
+- [x] Replaced generic composition / blocking, identity / reference, and image-prompt wording with panel-specific source-beat instructions in CH211–CH220 (45 panels each).
+- [x] All ten lock files retain 45 panel sections and 720 numbered fields each; spot-check count confirms 45 panel-specific composition fields, 45 identity fields and 45 prompt fields per chapter.
+- [x] Updated CH220's stale Shiori / Aoi reference text; all locks now identify the approved Batch 09 sheets.
+- [x] Prompts explicitly prohibit added supernatural effects, symbols, lettering and unsupported figures; anonymous residents / watchers remain unnamed.
+- **Still required before SIAP PANEL:** inspect panel-specific prompts for visual accuracy and source fidelity, verify each source blob SHA again, complete full cross-chapter continuity and voice audit, and list three weakest panels per chapter. Field completeness is not a substitute for human-level panel QA.
+- **Verdict remains REVISI BESAR.** CH221 is absent; no continuation is invented.
