@@ -2471,3 +2471,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH198 P28–30 returns katana to Akira; P30 says he secures sheath at side, conflicting with standing no-blade-handling restriction. Flag for written reconciliation before artwork approval; no silent master edit.
 - CH196 one-time internal rattle remains distinct, unexplained and non-repeating. Case seal remains unchanged; inner latch fractionally raised.
 - Reina ankle strain and Kael drained gauntlet persist. Amaya absent; no link to sanctuary.
+
+
+## CH199–200 continuity lock — 2027-01-02
+- CH199 case stays level on padded cradle in inner alcove; no further movement. Rear rail is close to but does not touch the alcove wall.
+- CH199 hairline floor crack is pre-existing and confirmed against earlier sketch; it is not new damage. Selected longer route stays on intact stone; rejected route crosses cracked section. Miko identifies wall narrowing and corrects the route marker.
+- Outer seal closed / unchanged; inner latch slightly raised. No opening, new click, second katana tick, gauge response or cause inferred.
+- CH200 late light enters the same inner court. Aoi's seal-photo comparison shows no visible change; Shiori inspects latch through narrow gap. Case remains sealed and unmoved.
+- Akira remains seated / medically restricted; right-hand tremor and left forearm injury persist. Reina's ankle support / strain and Kael's drained gauntlet persist.
+- CH198 P30 sheath-handling conflict remains unresolved; do not invent a visual workaround or additional handling.
+- Amaya CH200 P41–44 adds one short mark beside the empty interval, leaves line incomplete and closes the page. Location, captor, route, destination, recipient, speaker and mark meaning remain unknown. No link to sanctuary case / archive.
