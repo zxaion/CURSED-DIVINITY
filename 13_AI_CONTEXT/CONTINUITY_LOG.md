@@ -2707,3 +2707,16 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - CH279 Kael preserves an unattributed route strip despite the risk it may implicate former contacts; no person or faction is named.
 - CH280 the party leaves the station but remains in the Abyss, carrying corroborated but incomplete evidence of Astaroth's former office, dissent, Compulsory Oaths, partial fracture link and Closed-Gate restrictions.
 - Akira's post-NULL TRACE impairment and Kael's damaged equipment persist. No realm crossing, Veil clue, Stone activation, new power or transformation occurs.
+
+
+## CH281–290 continuity additions — 2027-01-02
+- CH281 the Threshold Window narrows; old temporary anchor signature is unstable and the flexed portable frame cannot substitute.
+- CH282 party chooses the safer, evidence-poor return route. CH283 Tarin permits only the fact of a witness account to leave, not their name or testimony.
+- CH284 Reina Kurose refuses the echo broker's copy as payment for her old debt and fulfills her personal promise; debt remains open.
+- CH285 the residual CH218 anchor signature fails; physical anchor stone remains with its custodian. CH286 new fixed Origin Anchor and Sanctuary Court destination signature are verified; the Threshold Window remains pending.
+- CH287 Kael protects the route marker and helps the unnamed visitor recover medicine; visitor does not join the party. Temporary rope brace is not an anchor.
+- CH288 verifies four traveler identity references (Akira, Shiori, Aoi, Kael); no copied name, title or Tarin record is used.
+- CH289 Boundary Storm destabilizes the route. Akira's first TSUKUYOMI reflected-continuity manifestation recurs involuntarily for one breath; attempting to sustain it causes persistent doubled reflected positions and worsened tremor. It does not repair the threshold.
+- CH290 the four travelers cross to the Sanctuary Court using the verified route; the route closes behind them. Akira's reflected-perception limitation persists: reflections are unreliable for navigation and route judgment; direct vision remains usable. No further TSUKUYOMI use until separately earned recovery/training.
+- Miko and Reina Ashford remain at the Sanctuary Court with the sealed lunar case unopened. The portable frame remains in the Abyss; Kael's gauntlet remains drained.
+- The Cinder evidence returns incomplete and source-separated. No Veil clue, statue event, Stone activation, new power or transformation.
