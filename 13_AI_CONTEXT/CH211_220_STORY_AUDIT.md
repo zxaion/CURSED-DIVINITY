@@ -276,3 +276,14 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 - Corrected CH212 P01, P02 and P25 prop naming from “boundary stone” to the source-described “loose ceiling stone”; retained the worn staff where applicable.
 - Re-fetched both locks: each still has 45 panel sections and 720 numbered fields; each embedded source SHA matches the current master script. No master script or dialogue changed.
 - This targeted pass does not certify every expression, prop, camera, injury / outfit, handoff or image-prompt field. Continue detailed QA across the remaining chapters; batch verdict remains REVISI BESAR.
+
+### Full visual-lock field QA — CH211–220 — 2027-01-02
+- Rechecked the ten current English master scripts against all 450 visual-lock panels. Each chapter retains 45 panels, 720 numbered fields, 45 Pose / action fields and 45 Motion / effects fields; every embedded source blob SHA matches its current master script.
+- Refined all 450 Expression / performance fields so explicit character beats receive task-appropriate eye-line / performance direction and prop-only beats do not invent faces.
+- Refined 285 camera / POV fields to remove generic OTS / medium defaults and specify a grounded insert, conversational angle or group / travel view while preserving the established axis.
+- Replaced 236 generic prop fallbacks across CH213–220 with source-named objects or explicit no-new-prop / scene-surface instructions; CH211–212's 59 fallback replacements remain continuity-aware and do not add props.
+- Rewrote all 450 continuity handoffs to carry forward the named props, scene axis, character sides, outfits and injury state, changing only what the current source beat changes.
+- Reconciled all 450 identity / reference fields and all 450 image-prompt visibility lines against the source's explicitly staged actors. Corrected the 450-row visibility matrix; 396 rows changed because earlier entries had over-assigned or omitted characters. Anonymous residents, children and watchers remain anonymous; Amaya's intercut remains location-opaque.
+- Final structural check: 10/10 chapters have 45 panels and 720 fields; 450/450 action and motion fields; no generic camera fallback, generic prop fallback, neutral-expression fallback, missing prompt-visibility line or missing continuity handoff detected; all 10 source hashes match.
+- **Limit:** this is source-to-lock text QA, not rendered-art QC. Camera and performance instructions still require visual confirmation during panel rendering. Story clarity / six-question reader audit and the final verdict review remain open.
+- No master episode script, dialogue, production approval entry, power rule or canon event was changed. Batch verdict remains **REVISI BESAR**.
