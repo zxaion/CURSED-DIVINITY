@@ -2539,3 +2539,12 @@ Last updated: 2027-01-01
 - CH188: gauge detects a faint trace Akira cannot visually locate; opaque cap returns gauge to baseline. No diagnosis, TSUKUYOMI connection or new power rule.
 - No artwork, lettering, rendered-panel QC, archival, chapter completion or publication/release approval implied.
 - **Next pair:** CH189–190. Preserve the sanctuary attack as an interrupted defensive encounter; attacker identities / faction / route remain unknown. Akira stays seated; Reina's ankle strain persists; the disc stays covered and secured.
+
+## Latest production state — CH189–190 (2027-01-02)
+- CH189 — The Measure of the Enemy: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720; visibility matrix 45 rows.
+- CH190 — The Boundary We Keep: 46 panels; REVISI RINGAN; 16-field visual lock 46 × 16 = 736; visibility matrix 46 rows.
+- English master scripts unchanged; source blob SHAs embedded in both locks.
+- Shared environment / prop continuity lock created for sanctuary attack geometry, hook / pole / disc, sealed case, Akira's sheathed katana and latch.
+- CH189 attackers remain unidentified; incomplete resonance does not establish a Dream Eater effect. CH190 tick and latch click remain unlinked.
+- Akira remains medically restricted; Reina's ankle strain and Kael's drained gauntlet persist. Amaya's next independent decision remains CH193.
+- No artwork, lettering, rendered-crop QC, binary archival, chapter completion or publication/release approval implied.
