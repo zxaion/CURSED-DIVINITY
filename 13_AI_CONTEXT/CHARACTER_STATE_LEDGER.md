@@ -700,3 +700,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Kael / Reina:** Kael's gauntlet remains drained and gives no response at the ridge. Reina's ankle strain remains unresolved; she stops Kael from touching the stone. No recharge or recovery.
 - **Records / location:** The older lunar fragment photograph has a two-arc crescent; the later academy Seven Origins chart copy has one. The damaged note retains only two strokes; the summary cited by the later chart is unavailable. The ridge grooves remain physically unchanged; the passive ward strip stays still, the grid shifts only with survey-rod movement, and a low vibration does not open the seam. The team withdraws and records a return line. Human Realm remains the team's location; no threshold opens.
 - **Amaya:** No intercut or new information in CH147–148. Her last independent action remains CH144; no present condition, location, captor, route, destination or recipient is established.
+
+
+## Chapters 149–150 character-state checkpoint — 2027-01-01
+
+- **Akira Kurogane:** Remains medically restricted on the supported transport board. Left-forearm injury, blunt impact trauma, right-hand fine-motor impairment and prior NULL TRACE/Eidolon strain remain unresolved. CH149's doubled cup reflection and missing-beat sensation are limited subjective events; no source, mechanism, personal link to Amaya or power activation is established. CH150's uninjured appearance is dream-only; on waking his right hand trembles and he writes with his left. No NULL GENESIS, SOLARIUS or TSUKUYOMI activation, training, healing or medical/combat clearance.
+- **Seraphine:** Checks the passive ward strip in CH149 and observes no active output. In CH150 she confirms only that Akira was asleep; she does not verify or interpret the dream.
+- **Miko:** Her charm ring does not react in CH149. No new ability or conclusion.
+- **Reina / Kael / Daichi:** Reina's ankle strain remains unresolved; Kael's gauntlet remains drained; Daichi handles the lantern. No recovery, recharge or new ability.
+- **Amaya:** No intercut in CH149–150. CH144 remains her previous independent action; CH151 resumes her captivity perspective after a seven-chapter interval. Her location, captor, route, destination, recipient and current condition remain undisclosed by CH149–150.
+- **Location / objects:** Team remains at the Human Realm temporary camp near the closed ridge threshold. Water-cup reflection returns to ordinary; passive ward strip and charm ring remain inactive; no new mark appears. CH150 dream images are not physical evidence. No realm crossing or ridge opening.
