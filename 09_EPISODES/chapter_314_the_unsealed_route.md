@@ -3,7 +3,7 @@
 **Saga:** V — The Divine War
 **Arc:** A — Evidence of Breach
 **Status:** CANON — assistant-authored under delegated creative authority; publisher approval, artwork and publication remain separate gates
-**Narrative panel count:** 50
+**Narrative panel count:** 51
 
 ## Panel-by-panel production script
  
@@ -156,6 +156,9 @@ Reina adds the request to the minutes.
 
 ### Panel 50
 The meeting ends without locating the route or proving a crossing.
+
+### Panel 51
+The chair orders that no route be marked active from the surviving copies alone.
 
 ## End-state
 - The chapter's evidence and jurisdiction boundaries remain as shown in the panel sequence.
