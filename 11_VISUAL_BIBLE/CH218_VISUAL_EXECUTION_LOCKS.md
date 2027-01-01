@@ -23,7 +23,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher with a basket of stone fragments approaches the side platform. The watcher stops outside the separate boundary line.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
@@ -41,7 +41,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: A compact anchor stone rests in the watcher's hands. Its surface is worn, with a thin pale line near the base. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A compact anchor stone rests in the watcher's hands. Its surface is worn, with a thin pale line near the base.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
@@ -95,7 +95,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher lowers the stone into the shallow socket. It fits without being forced. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher lowers the stone into the shallow socket. It fits without being forced.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -113,7 +113,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The gauge rises, but remains below the stable window. Aoi watches the reading without calling the platform active. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The gauge rises, but remains below the stable window. Aoi watches the reading without calling the platform active.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
@@ -149,7 +149,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: A thin line runs close to the stone's base. Kael points it out to Shiori. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A thin line runs close to the stone's base. Kael points it out to Shiori.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -185,7 +185,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher points toward a damaged marker farther down the ridge. The marker is visible beyond the platform. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher points toward a damaged marker farther down the ridge. The marker is visible beyond the platform.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** damaged lower-shelf marker, visible beyond the platform; establish this as the same marker referenced in P11, P15, P26 and the one-service obligation. Do not invent a symbol, inscription or additional damage.
@@ -203,7 +203,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori looks from the damaged marker to the watcher. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`. watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori looks from the damaged marker to the watcher.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** the same damaged lower-shelf marker indicated in P10 and P11; keep its existing visible damage consistent and do not invent a symbol or inscription.
@@ -221,7 +221,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher gives one nod. No further explanation accompanies the gesture. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher gives one nod. No further explanation accompanies the gesture.
 8. **Expression / performance:** A restrained nod with the gaze held on the addressee; no broad smile or extra reaction.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -239,7 +239,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side; preserve travel direction, group order and foreground/background geography.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher places a narrow slate on the platform between the group and the socket. The slate is small enough to be read from the near side. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher places a narrow slate on the platform between the group and the socket. The slate is small enough to be read from the near side.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** service slate; no invented signs, symbols or equipment.
@@ -275,7 +275,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: One line specifies a single future repair service at the lower shelf marker. No second task or deadline is written. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** One line specifies a single future repair service at the lower shelf marker. No second task or deadline is written.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** narrow service slate with the single repair line; the damaged lower-shelf marker remains the referenced future work site, not a second prop in this close insert.
@@ -311,7 +311,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher taps the service line with one finger. The gesture draws attention to that line alone. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher taps the service line with one finger. The gesture draws attention to that line alone.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -329,7 +329,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The slate remains between them. The watcher does not take it back or add another term. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The slate remains between them. The watcher does not take it back or add another term.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** service slate; no invented signs, symbols or equipment.
@@ -365,7 +365,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher nods once. The obligation is tied to using the anchor for passage. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher nods once. The obligation is tied to using the anchor for passage.
 8. **Expression / performance:** A restrained nod with the gaze held on the addressee; no broad smile or extra reaction.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -383,7 +383,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: The slate shows no other condition. Aoi checks the remaining lines before looking up. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The slate shows no other condition. Aoi checks the remaining lines before looking up.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -401,7 +401,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium close-up from the established conversation side; hold the speaker's eyeline on the stated addressee or object.
 5. **Composition / blocking:** Single readable instant from the source beat: Kael looks at the stone in the socket, then at the watcher. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`. watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Kael Veyron — approved `BATCH_01/Kael Veyron sheet.png`.
 7. **Pose / action:** Kael looks at the stone in the socket, then at the watcher.
 8. **Expression / performance:** Natural conversational delivery; eyes on the stated addressee or object, mouth shaped only for the line.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
@@ -419,7 +419,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher slides the anchor stone halfway out of the socket. The gauge drops as the stone loses contact. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher slides the anchor stone halfway out of the socket. The gauge drops as the stone loses contact.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** boundary stone; no invented signs, symbols or equipment.
@@ -437,7 +437,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Wide objective view from the established side; preserve travel direction, group order and foreground/background geography.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher pauses with the stone partly withdrawn. The choice is left visible to the group. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The watcher pauses with the stone partly withdrawn. The choice is left visible to the group.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -455,7 +455,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: Without the anchor, the gauge remains below the window. Assisted passage will not be available. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Without the anchor, the gauge remains below the window. Assisted passage will not be available.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** compact anchor stone; no invented signs, symbols or equipment.
@@ -527,7 +527,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori checks Aoi's wording against the slate. She follows each line with her eyes before giving a small nod. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`. Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori checks Aoi's wording against the slate. She follows each line with her eyes before giving a small nod.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -545,7 +545,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The written entry states one repair at the lower shelf marker. No other location or service is included. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The written entry states one repair at the lower shelf marker. No other location or service is included.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** group record showing the one repair entry; the damaged lower-shelf marker is referenced by the entry but is not physically present in this close insert.
@@ -563,7 +563,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Eye-level medium three-quarter view from the established scene side; keep the action target in frame and preserve the existing screen axis.
 5. **Composition / blocking:** Single readable instant from the source beat: Aoi checks the slate again. No deadline or additional service appears, and she adds neither to the copy. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** Aoi checks the slate again. No deadline or additional service appears, and she adds neither to the copy.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -581,7 +581,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher adds a small mark beside the service line. The slate remains on the platform. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher adds a small mark beside the service line. The slate remains on the platform.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** No distinct hand-held prop is introduced; retain only the source-stated surface, terrain and previously established scene objects.
@@ -599,7 +599,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher reseats the anchor stone in the socket. It settles into the same shallow position. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher reseats the anchor stone in the socket. It settles into the same shallow position.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
@@ -617,7 +617,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: The gauge rises again. The reading approaches the marked range but does not immediately stabilize. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The gauge rises again. The reading approaches the marked range but does not immediately stabilize.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** threshold gauge; no invented signs, symbols or equipment.
@@ -635,7 +635,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The thin crack near the stone's base lengthens slightly. Aoi photographs the change without touching the stone. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The thin crack near the stone's base lengthens slightly. Aoi photographs the change without touching the stone.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** photographs, stone; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -689,7 +689,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Oblique close insert at the evidence plane; retain a visible edge or landmark for spatial orientation.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: A brief window forms across the separate boundary. Its edge holds long enough for the frame to pass. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** A brief window forms across the separate boundary. Its edge holds long enough for the frame to pass.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** frame; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -743,7 +743,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close three-quarter insert at the working surface or hand height; preserve the prop's orientation and the character's approach side.
 5. **Composition / blocking:** Single readable instant from the source beat: Shiori follows, keeping the route notes secure. She reaches the far side before Akira approaches. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`. Shiori Amane — approved `New character/Shiori Amane.png`.
+6. **Identity / references:** Shiori Amane — approved `New character/Shiori Amane.png`.
 7. **Pose / action:** Shiori follows, keeping the route notes secure. She reaches the far side before Akira approaches.
 8. **Expression / performance:** Keep the eye-line tied to the source action; use restrained facial tension without assigning an unstated emotion.
 9. **Environment / props:** route notes, notes; preserve source-stated placement and condition, with no additional equipment or symbols.
@@ -779,7 +779,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Prop / environment insert for the exact source beat: He lands hard on the far side and catches the frame with his left hand. His right hand stays open as he regains his balance. No added figure or implied observer. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** No character explicitly staged; prop / environment insert only. Do not add hands, silhouettes or background figures.
+6. **Identity / references:** Akira — approved `BATCH_01/Akira.png`; daily outfit must follow `04_CHARACTERS/akira_daily_outfit.md`.
 7. **Pose / action:** He lands hard on the far side and catches the frame with his left hand. His right hand stays open as he regains his balance.
 8. **Expression / performance:** Keep faces out of frame; let the exact object state, spacing and placement carry the beat.
 9. **Environment / props:** portable anchor frame; no invented signs, symbols or equipment.
@@ -797,7 +797,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The anchor stone shifts inside the socket. The gauge drops, and the watcher moves toward the platform. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** No character is explicitly staged in this beat; render a prop / environment insert only. Do not add hands, silhouettes or background figures.
 7. **Pose / action:** The anchor stone shifts inside the socket. The gauge drops, and the watcher moves toward the platform.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
@@ -815,7 +815,7 @@
 3. **Location / time:** Side platform and shallow anchor socket. Date/weather unestablished.
 4. **POV / camera:** Close insert at prop/hand height. Preserve axis and eyeline.
 5. **Composition / blocking:** Single readable instant from the source beat: The watcher lifts the strained anchor stone from the socket and keeps it. Aoi retains the copied service entry; the obligation remains unpaid. Preserve the established camera axis and scene-master BG level.
-6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. watcher — anonymous / unnamed; do not assign faction, species, rank or motive.
+6. **Identity / references:** Aoi Akane — approved `New character/Akane aoi.png`. Unidentified watcher — anonymous / unnamed; do not assign an identity, faction, species, rank or motive.
 7. **Pose / action:** The watcher lifts the strained anchor stone from the socket and keeps it. Aoi retains the copied service entry; the obligation remains unpaid.
 8. **Expression / performance:** Concentrated, practical focus on the exact task; keep facial tension subtle and avoid an invented emotional beat.
 9. **Environment / props:** compact anchor stone, boundary stone; no invented signs, symbols or equipment.
