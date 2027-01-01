@@ -138,7 +138,7 @@ Lucien looks at Akira's first proposed move, still visible on the notes.
 **MAREN:** We changed it before the turn closed.
 
 ### Panel 43
-Reina folds the route sheet. **REINA:** That's the win. Not one person's call.
+Reina folds the route sheet. **REINA:** We changed course before it cost us the cache.
 
 ### Panel 44
 The physician's timer sounds through Akira's tablet. Elowen ends the session.
