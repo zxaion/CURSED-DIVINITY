@@ -2550,3 +2550,11 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [x] Create CH322–330 scene scaffolds with sequential numbering and varied counts.
 - [ ] Rewrite CH322–330 from scaffold into complete drawable scenes; replace templated repeated beats with distinct actions, reactions, subtext and dialogue before canon promotion or visual production.
 - [ ] Continue Arc B with CH331–340 only after the current draft batch has received its full scene pass. Preserve distinct realm interests and the unresolved Custodian split.
+
+
+### Saga V — Arc B scripting checkpoint (2027-01-02)
+- [x] Expand CH322–330 into scene-level English master scripts with distinct dramatic turns and panel actions.
+- [x] Preserve Amaya's independent thread in CH329 without revealing her location or custody details.
+- [x] Keep CH330 vote outcome bounded: central emergency command not restored; local authorities remain in place.
+- [ ] Audit CH321–330 against adjacent chapters, character state, canon rules and approved production material before visual-lock work.
+- [ ] Continue scripting CH331–340 only after the Arc B continuity audit; next Amaya independent beat due no later than CH337.
