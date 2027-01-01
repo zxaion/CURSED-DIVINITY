@@ -2020,3 +2020,8 @@
 - Created nine 16-field visual locks for 405/405 panels (6,480 fields), a 405-row character visibility matrix and voice cards.
 - Updated Production Approvals, Character State Ledger, Continuity Log, Current State, Next Tasks and Chapter Status Index.
 - Artwork, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
+
+## 2027-01-01 — Chapters 092–100 lettering and visible-cast precision
+- Added exact display/document text to Field 12 for screens, historical records and Amaya's private index; text is applied as a separate lettering overlay, not generated into artwork.
+- Corrected off-panel character mentions in Fields 6/13 and refreshed the 405-row visibility matrix, including Amaya's pronoun-led intercut panels.
+- Reverified source SHA, sequential panel IDs, 16-field count, dialogue/display-text coverage and approved character-sheet path agreement.
