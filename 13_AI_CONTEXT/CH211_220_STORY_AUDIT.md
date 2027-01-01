@@ -291,3 +291,169 @@ Preserve the story outcomes. Before visual production, clarify the ridge/shelter
 ### Boundary verification — 2027-01-02
 - Located and read the actual preceding master script: `09_EPISODES/chapter_210_terms_of_passage.md` (47 panels). CH210 ends with the group turning toward the narrow sheltered path; the permission is approach-only, with no settlement entry, escort or safe return route.
 - Checked the current `09_EPISODES` directory listing: CH221 is absent. The batch handoff therefore stops at CH220; no next-chapter premise or continuity has been invented.
+
+
+# Reader-facing story audit — CH211–220 — 2027-01-02
+
+**Scope:** English master scripts CH211–220, with CH210 as the preceding boundary. CH221 was not present in the inspected episode directory. This is Stage 1 audit only; no story script, dialogue, or approved production entry is revised by this report.
+
+## Six reader questions — one sentence each per chapter
+
+### CH211 — The Broken Compass
+1. **Akira's want:** Akira wants to keep the search moving toward Amaya by finding a dependable route beyond the ridge (P03, P10–13, P29).
+2. **Obstacle:** The compass repeatedly returns an obsolete bearing and is affected by a mineral seam, while the shelter entrance proves structurally unstable (P06–27, P38–42).
+3. **Choice and price:** Akira chooses the visible terrain over the compass and withdraws from the unstable entrance, sacrificing the only apparent destination bearing and gaining no onward route (P28–37, P41–45).
+4. **End-state change:** The group moves from trusting a failing instrument to following the mapped physical ridge, but still has no destination (P29–37, P45).
+5. **Memorable moment:** Akira's dry line, “We found the roof's opinion of us,” lands after the ceiling begins shedding dust (P40–45).
+6. **Next-chapter pull:** The shelter is only temporarily usable and the group must decide how to secure rest and supplies without trusting the unstable roof (P31–45).
+
+**Chapter verdict: REVISI RINGAN.** The objective and choice are readable; the technical comparison occupies many beats, but the ceiling hazard supplies a clear physical turn.
+
+### CH212 — The Narrow Shelter
+1. **Akira's want:** Akira wants the party to make the shelter workable while contributing without overusing his injured right hand (P14–21, P28–36).
+2. **Obstacle:** The loose ceiling stone, cracked ledge, mineral-contaminated water and nearly depleted charcoal prevent the shelter from being treated as safe (P01–12, P22–27).
+3. **Choice and price:** Akira supports the filter work with his left hand and withdraws his trembling right hand, while the group braces the ceiling and keeps the collected water marked untreated (P13–21, P25–34, P45).
+4. **End-state change:** The shelter changes from an exposed unstable entrance to a temporarily organized rest point, but its water and ceiling remain unsafe (P25–45).
+5. **Memorable moment:** Akira's “I can supervise charcoal” and Kael's “A prestigious post” give the scene a small character-based release without erasing the danger (P17–18).
+6. **Next-chapter pull:** The unexplained pale light outside remains uninvestigated and the group must decide whether it changes their route (P37–42).
+
+**Chapter verdict: REVISI RINGAN.** The survival problem is concrete and drawable; the final light is a useful hook, but its appearance currently has no personal consequence beyond uncertainty.
+
+### CH213 — A Familiar Trace
+1. **Akira's want:** Akira wants to learn whether the crescent interval can lead the group to Amaya (P02–04, P17, P21, P27).
+2. **Obstacle:** The evidence is copied, torn, undated and incomplete, with no named station or matching route code (P07–12, P22–30, P33–37).
+3. **Choice and price:** Akira refuses to treat the network match as finding Amaya and chooses to continue along the ridge, accepting that the clue gives no destination (P17–20, P31–32, P38–45).
+4. **End-state change:** The party gains a bounded network-level clue, but Amaya's location and the next station remain unknown (P17–25, P33–45).
+5. **Memorable moment:** Kael's concise distinction, “A trace. Not a trail,” gives the evidence limit a clear human voice (P18–20).
+6. **Next-chapter pull:** The group must decide whether the physical marks ahead are connected to the relay evidence or are a separate danger (P38–45).
+
+**Chapter verdict: REVISI RINGAN.** The clue is meaningful because it changes the search without solving it; the repeated note-checking and blank-field beats can be compressed.
+
+### CH214 — The Wrong Footprint
+1. **Akira's want:** Akira wants to determine whether the copied prints provide a genuine route toward the obsolete bearing or a misleading trail (P05, P11–12, P37–38).
+2. **Obstacle:** The repeated split-heel impressions, uniform depth, turned marker and later scrape suggest deliberate alteration, but reveal no maker or motive (P01–27, P32–36).
+3. **Choice and price:** Akira and the group keep the print evidence separate from the relay cadence and walk around the impressions, giving up the apparent shortcut (P28–41).
+4. **End-state change:** The trail is classified as a possible deliberate misdirection rather than a usable route, while its author remains unknown (P19–30, P34–45).
+5. **Memorable moment:** “It points that way. Doesn't make prints true” is a strong Akira line because it turns the visual contradiction into a decision (P37–39).
+6. **Next-chapter pull:** The prints terminate at a broken lip with no safe passage, leaving the group to interpret the next warning on the ridge (P41–45).
+
+**Chapter verdict: REVISI RINGAN.** The physical evidence is drawable and the avoidance choice is clear; several measurement and filing beats repeat the same conclusion.
+
+### CH215 — The Quiet Warning
+1. **Akira's want:** Akira wants to understand whether the scarred threshold can be reused safely and whether the watcher will help the group cross (P11–14, P22, P34).
+2. **Obstacle:** The scarred shelf has a low gauge reading, no known recovery interval and a watcher whose gestures communicate warning without explaining cause (P03–12, P16–19, P30–39).
+3. **Choice and price:** Akira agrees not to test the scarred shelf and the group withdraws along intact stone, losing any immediate chance to use that threshold or obtain an escort (P13–25, P34–45).
+4. **End-state change:** The group now knows the shelf was reused and is currently unsafe to test, but the cause, timing and next safe crossing remain unresolved (P07–19, P37–45).
+5. **Memorable moment:** Akira's “One crossing got us here. It doesn't buy the next one” makes the warning personal without turning it into a lecture (P41–44).
+6. **Next-chapter pull:** The party follows a direction without a confirmed safe route, so the next threshold still presents a real obstacle (P20–25, P41–45).
+
+**Chapter verdict: REVISI RINGAN.** The refusal to test is a consequential choice; the watcher is visually active but remains almost entirely a warning-delivery mechanism.
+
+### CH216 — The Cost of Carrying
+1. **Akira's want:** Akira wants to preserve the group's records and prepare the damaged frame for the next threshold without pretending it is repaired (P05–08, P16–17, P28, P37–41).
+2. **Obstacle:** The frame's bent brace, failed tripod clamp and lower cargo tolerance threaten the next crossing, while Akira's right-hand tremor interrupts his writing (P02–06, P10–12, P18–20, P28–30).
+3. **Choice and price:** Akira chooses to discard the broken tripod while retaining the anchor pin and protected evidence; the price is lost equipment, a still-flexed frame and his interrupted written work (P14–27, P28–40).
+4. **End-state change:** The group carries a lighter load but has no confirmed passage, while Amaya independently destroys her working comparison copy and loses the measurements she made (P34–45).
+5. **Memorable moment:** Amaya's quiet destruction of the working copy, followed by the irreversible loss of her own measurements, gives the parallel story a real cost (P43–45).
+6. **Next-chapter pull:** The lighter but still damaged frame must face a threshold whose cargo tolerance and passage status remain uncertain (P34–42).
+
+**Chapter verdict: REVISI RINGAN.** This is the strongest chapter in the batch: Akira's physical limitation affects a practical decision, and Amaya's independent action advances on schedule with a concrete loss.
+
+### CH217 — A Door That Refuses
+1. **Akira's want:** Akira wants to cross with his team and continue toward Amaya (P10–13, P18, P34–36).
+2. **Obstacle:** The threshold rejects him despite the destination signature matching the recorded entry, and no visible obstruction explains the response (P13–24).
+3. **Choice and price:** Akira obeys the instruction to withdraw and does not force a second attempt, remaining separated from the others with a briefly worsened tremor (P14–17, P25–42).
+4. **End-state change:** The group crosses into a split configuration with Akira still on the near side; the frame is realigned but the rejection remains unexplained (P28–42).
+5. **Memorable moment:** “I didn't touch it” is an effective, vulnerable reaction because the boundary's rejection is immediate and inexplicable (P13–18).
+6. **Next-chapter pull:** An unidentified figure points toward a separate platform and socket, creating a possible alternative without promising passage (P43–45).
+
+**Chapter verdict: REVISI RINGAN.** The rejection is a strong character setback and the cause correctly remains open; the transition to the next chapter needs clearer continuity for the distant figure.
+
+### CH218 — The Anchor's Debt
+1. **Akira's want:** Akira wants to cross the boundary and rejoin the team without surrendering an open-ended obligation (P09, P16, P22, P26–27).
+2. **Obstacle:** The temporary anchor raises the gauge but cannot form a passage window unless the group accepts the stated service condition (P05–06, P13–25).
+3. **Choice and price:** Akira accepts one future repair at the lower shelf marker, and the group crosses at the cost of a recorded unpaid service and a strained anchor stone that the custodian retains (P15–20, P27–45).
+4. **End-state change:** Akira rejoins the team beyond the boundary, but the anchor is unavailable for reuse and the repair obligation remains outstanding (P38–45).
+5. **Memorable moment:** “One marker. One repair. No open-ended claim” makes the bargain legible and shows Akira protecting the group from an unlimited debt (P15–20).
+6. **Next-chapter pull:** The party has crossed but must approach an inhabited boundary without the anchor and with the repair service still owed (P43–45).
+
+**Chapter verdict: REVISI RINGAN.** The bargain has a clear scope and price; the watcher / figure continuity from CH217 should be made visually legible without assigning an identity or faction.
+
+### CH219 — Beyond the First Boundary
+1. **Akira's want:** Akira wants to move beyond the boundary shelf and find a route that could eventually lead toward Amaya (P10, P20–24, P34–38).
+2. **Obstacle:** The residents keep the marked settlement line closed, permit only an outer-shelter approach and cannot confirm a safe return or readable onward route (P05–09, P19–32, P33–40).
+3. **Choice and price:** The group accepts the limited outer approach and does not cross the line, paying with no escort, no help finding Amaya and no verified return route (P26–32, P41–45).
+4. **End-state change:** The party moves from the ridge into an inhabited outer boundary area, but gains neither settlement access nor a reliable onward route (P01–02, P26–45).
+5. **Memorable moment:** The child repairing the groove with a loose pebble makes the settlement feel lived-in without exposition (P13–18).
+6. **Next-chapter pull:** The cadence marker beyond the wall remains incomplete and the group must understand what the residents know before moving farther inward (P34–45).
+
+**Chapter verdict: REVISI BESAR.** The first permission exchange is clear, but the second approach / no-help sequence repeats the same information and spends too many panels confirming that the residents will not escort the group.
+
+### CH220 — The Country That Stayed
+1. **Akira's want:** Akira wants to understand whether the relay cadence belongs to this settlement and whether the residents can help the party reach the next marker (P13–20, P37–44).
+2. **Obstacle:** The cadence extends beyond the settlement, the visible carving has no date, and the resident limits assistance to the outer path (P15–25, P38–45).
+3. **Choice and price:** Akira leaves Amaya's destination blank and the party accepts the resident's limit rather than forcing entry or claiming a route (P17–20, P26, P37–45).
+4. **End-state change:** The party learns that the cadence is not local property and sees repeated maintenance in the wall, but remains outside with no escort or verified inward path (P14–25, P27–45).
+5. **Memorable moment:** Kael catches the loose stone and waits for the resident to show where it belongs, allowing the local worker to retain agency (P29–36).
+6. **Next-chapter pull:** The marker remains unreadable and the route beyond the outer path remains unknown, so the party still needs a meaningful next move (P38–45).
+
+**Chapter verdict: REVISI BESAR.** The small repair interaction is characterful, but the chapter repeats the no-escort boundary outcome already established in CH219 and ends without a new personal or strategic turn.
+
+## Cross-chapter continuity and drawability
+
+- **CH210 → CH211:** The party remains outside the pale-stone boundary after repairing one displaced stone; CH211's ridge start is consistent with that state. The approach-only permission is not expanded into settlement entry.
+- **CH211 → CH212 → CH213:** The unstable shelter, loose ceiling stone, wedge, drainage groove, charcoal filter and wrapped compass carry forward in a coherent spatial sequence. CH212 correctly keeps the water marked untreated.
+- **CH213 → CH214:** The relay rubbing, registry copy and later footprint photographs remain separate evidence objects. CH214 does not turn the cadence into a personal locator.
+- **CH214 → CH215 → CH216:** The copied prints are avoided; the group reaches a scarred shelf and then prepares the damaged frame. The script does not establish the prints' maker or a pursuer.
+- **CH216 → CH217:** The frame remains bent and the load is lighter, not repaired. Akira's right-hand tremor and left-forearm injury remain active; no training, combat, blade handling or power activation occurs.
+- **CH217 → CH218:** Akira's unexplained rejection remains unexplained after the lower frame foot is realigned. The figure at CH217 P43–45 and the basket-carrying watcher at CH218 P01 may be the same anonymous person, but the script does not establish that continuity; visual staging must not silently decide it.
+- **CH218 → CH219 → CH220:** The anchor stone is retained by its custodian and unavailable for reuse; the single lower-shelf repair remains unpaid. The party receives outer approach only, no settlement entry, escort or safe return route.
+- **Amaya cadence:** CH208 P47–50 to CH216 P43–45 is eight chapters, within the 6–8 chapter target. Her CH216 action is independent, location-opaque and carries a concrete cost.
+- **Akira:** The medical restriction, right-hand tremor, episodic visual strain and left-forearm injury remain active. CH212 uses the left hand for the cloth; CH216 stops writing when the right-hand tremor interrupts; CH217 rejection and CH218's assisted crossing do not imply healing or clearance.
+- **Drawability:** The physical actions and props are generally drawable. The main staging risks are the identity-continuity ambiguity at CH217 P43–45 / CH218 P01, the exact positions of the frame relative to each separate boundary, and the need to keep all residents / watchers anonymous rather than adding identifying costume or faction cues.
+- **Repetition:** CH213 P20–32, CH214 P17–30 and CH220 P17–25 repeat a compare / qualify / leave blank / record rhythm. CH219 P26–31 and P41–45 repeat the outer-approach / no-escort result; CH220 P43–45 repeats the request for guidance after the previous chapter already establishes no escort.
+- **Character agency:** Akira makes consequential restraint choices; Kael acts practically and waits for a resident's placement instruction in CH220; Shiori controls group safety; Aoi preserves evidence distinctions. The residents have a visible work life, but their motives beyond boundary protection remain deliberately unknown.
+
+## Three largest problems
+
+1. **CH219 P26–31 and P41–45 — repeated permission / no-help beat.**  
+   **Evidence:** P26–31 already establish the outer path, limited permission and residents returning to work; P41–45 repeat the approach, residents remaining at work, Kael waiting for a gesture and no escort.  
+   **Impact:** The chapter loses momentum after its central social decision and makes the final five panels feel like a second confirmation rather than a consequence.  
+   **Repair direction:** Keep the first permission exchange and use the later sequence for a new practical complication or a character choice caused by approaching the shelter; do not grant entry or an escort.
+
+2. **CH220 P15–25 and P41–45 — the chapter repeats CH219's access limitation without enough new forward motion.**  
+   **Evidence:** P15–20 establish the cadence is not local; P21–25 establish the carving cannot date the settlement; P41–45 return to the residents' limit and repeat that the path inward is unverified.  
+   **Impact:** The chapter offers an interesting local repair scene at P27–36, but its ending resets the same obstacle rather than changing the group's plan or relationship with the place.  
+   **Repair direction:** Preserve the resident's refusal and the stone-stack exchange, but make the last sequence reveal a distinct practical consequence of the refusal or force Akira / Shiori to choose a next action. Do not invent a new route, settlement access, faction or Amaya locator.
+
+3. **CH217 P43–45 → CH218 P01 — anonymous figure continuity is under-staged.**  
+   **Evidence:** CH217 ends with an unidentified distant figure pointing to a side platform; CH218 opens with a watcher carrying a basket approaching that platform, without stating or visually anchoring whether this is the same person.  
+   **Impact:** Readers may interpret the watcher as a new arrival or wonder whether a character has moved off-panel; the ambiguity is not a productive mystery because it concerns basic blocking rather than motive.  
+   **Repair direction:** Clarify the physical continuity in the panel staging only, keeping the person anonymous and leaving faction, species, rank, allegiance and motive unknown.
+
+## Three strengths to preserve
+
+1. **Akira's limitation has practical consequences.** His tremor changes what he can do in CH212 and CH216, and the threshold rejection in CH217 is not erased by the assisted crossing in CH218.
+2. **Amaya's parallel arc advances at the correct interval and costs her something.** CH216 P43–45 gives her an independent decision, preserves her original and destroys her own working measurements without revealing her location.
+3. **Evidence categories and local agency remain distinct.** Relay cadence, copied footprints, threshold scars and settlement repair marks are not merged into one explanation; the CH220 resident directs Kael's placement rather than becoming an exposition device.
+
+## Canon conflicts
+
+- **No direct canon contradiction found** in CH211–220 against the checked canon rules, story bible, continuation guide, production approvals and character-state ledger.
+- No new power, Veil appearance/clue, faction identity, Amaya location, destination, recipient, safe return route, settlement entry or extra anchor service is established.
+- The CH217 rejection cause remains OPEN; CH218's frame-foot correction must not be presented as its explanation.
+- CH218's single repair service remains exactly one future repair at the lower shelf marker, with no deadline or extra task.
+- The watcher / figure continuity is a staging ambiguity, not authority to invent an identity.
+
+## Batch verdict and revision plan
+
+**Overall verdict: REVISI BESAR.** The ten chapters have readable goals and consequences, and most individual chapters are structurally sound, but CH219–220 spend too many panels repeating the same access refusal and the CH217–218 handoff needs a clearer physical transition. The batch is not SIAP PANEL because the final two chapters do not yet create enough distinct forward movement and the six reader questions expose a weak next-chapter pull.
+
+**Revision plan (not yet applied):**
+1. Restructure CH219's P41–45 so the outer-shelter arrival produces a new consequence rather than repeating the earlier permission exchange.
+2. Restructure CH220's P41–45 so the resident's limit changes the group's immediate plan or creates a concrete personal choice, without granting access or escort.
+3. Clarify CH217–218 anonymous figure blocking through position / prop continuity only.
+4. Compress repeated evidence-recording beats where they do not add new information, especially CH213, CH214 and CH220.
+5. Preserve CH216's Amaya intercut, Akira's medical restrictions, the single CH218 service debt, the separate evidence categories and all unresolved mysteries.
+
+**Stage boundary:** This report completes Stage 1. No master script or dialogue has been revised. Stage 2 must wait for the publisher's authorization to restructure the flagged scenes.
