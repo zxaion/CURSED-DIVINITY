@@ -385,3 +385,11 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 | 156 | The Memory Keeper | Assistant-authored CANON; unchanged | 48 | Complete — 48 × 16 fields | Complete — 48 rows | Pending |
 - Pair-level audit: REVISI RINGAN for each chapter before artwork. See CH151_160_STORY_AUDIT.md.
 - Environment continuity: text-only; Stone chamber, partition, wall panel and Amaya's holding room remain spatially constrained. No artwork approval added.
+
+## Chapters 157–158 — visual specification record (2027-01-02)
+| Chapter | Title | Written script | Panels | Visual lock | Visibility matrix | Artwork / release |
+|---:|---|---|---:|---|---|---|
+| 157 | The Bloodline's Secret | Assistant-authored CANON; unchanged | 49 | Complete — 49 × 16 fields | Complete — 49 rows | Pending |
+| 158 | A Voice from the Past | Assistant-authored CANON; unchanged | 45 | Complete — 45 × 16 fields | Complete — 45 rows | Pending |
+- Pair-level audit: REVISI RINGAN for each chapter before artwork. See CH151_160_STORY_AUDIT.md.
+- Environment continuity: text-only; Stone chamber geometry, register/folio placement, Bound Witness anonymity, Amaya's holding room and separate lunar relic are locked without approved artwork.
