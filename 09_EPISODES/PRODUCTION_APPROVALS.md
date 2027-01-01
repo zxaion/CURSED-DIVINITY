@@ -143,3 +143,11 @@
 - **Artwork approval:** NONE ADDED. No creator approval is implied for generated artwork, lettering/layout, final visual QC, binary archival, chapter completion or publication/release.
 - **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
 
+## Chapters 171–180 — written script record (2027-01-01)
+
+- **Written status:** Ten assistant-authored CANON scripts under delegated creative authority; 466 narrative panels total (45–50 each).
+- **Story scope:** The sanctuary's balance lesson; Black Seraphim strike for the sealed lunar case; Amaya's independent refusal of an unsupported lunar endpoint; Avelune's bounded Dream Eater sensory overlay; Akira chooses a real companion's voice over a fabricated memory; first limited TSUKUYOMI manifestation in Chapter 180.
+- **Continuity:** Akira remains medically restricted. TSUKUYOMI is a one-observation, nearby reflected false-continuity perception with visual doubling/fatigue/tremor cost. No memory restoration, mind-reading, soul manipulation, domain or combat clearance. Avelune's faction and the attackers' information source remain unknown.
+- **Visual specification:** Matching 16-field locks and character visibility matrices remain pending.
+- **Artwork approval:** NONE ADDED. Lettering/layout, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
+

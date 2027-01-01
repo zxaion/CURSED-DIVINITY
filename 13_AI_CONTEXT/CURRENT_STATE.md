@@ -2279,3 +2279,13 @@ Last updated: 2027-01-01
 - [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate pending gates.
 - **Next:** Chapters 171–180, preserving the Chapter 180 TSUKUYOMI milestone.
 
+## Chapters 171–180 — 2027-01-01
+- [x] Ten English-master scripts committed as assistant-authored CANON under delegated authority (466 narrative panels).
+- [x] Amaya's independent thread advances in Chapter 172 through a costly refusal of an unsupported lunar endpoint.
+- [x] Black Seraphim attack the sanctuary; Avelune appears with bounded Dream Eater technique, faction OPEN.
+- [x] First TSUKUYOMI manifestation occurs in Chapter 180; strict operating limits and costs are documented.
+- [x] Story audit, voice cards, Avelune dossier and TSUKUYOMI first-awakening operating limits added.
+- [ ] Visual locks and character visibility matrices remain pending; revise illusion visual grammar first.
+- [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication/release remain separate gates.
+- **Next:** Chapters 181–190.
+

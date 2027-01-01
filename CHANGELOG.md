@@ -2079,3 +2079,11 @@
 - Audit verdict REVISI BESAR: the basin sequence needs structural/visual differentiation before production.
 - No TSUKUYOMI awakening or artwork approval added; visual locks and artwork gates remain pending.
 
+## 2027-01-01 — Chapters 171–180
+- Added ten English-master scripts (466 narrative panels) as assistant-authored CANON under delegated authority.
+- Advanced the sanctuary balance lesson and Black Seraphim strike; the attackers demand the sealed lunar case but their intelligence source remains unknown.
+- Amaya's independent thread advances in Chapter 172: she refuses an unsupported lunar endpoint, destroys her own accurate duplicate and preserves the original; no location or captor information is revealed.
+- Introduced Avelune's bounded Dream Eater sensory overlay; faction remains OPEN.
+- Chapter 180 records Akira's first limited TSUKUYOMI manifestation, with strict range, duration, cost and counterplay. Akira remains medically restricted.
+- Added story audit, voice cards, Avelune dossier and TSUKUYOMI first-awakening operating limits. Visual locks, artwork and release gates remain pending.
+

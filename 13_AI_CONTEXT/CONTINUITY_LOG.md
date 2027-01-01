@@ -2174,3 +2174,13 @@ Batch 07 is complete as written design documentation. See `04_CHARACTERS/master_
 - A sheathed katana is recovered from the cabinet. Its provenance and function remain unknown. Akira's own sheathed katana gives two faint metallic ticks during proximity; no output, draw or ability activation occurs.
 - Akira remains medically restricted. TSUKUYOMI's first awakening remains planned for Chapter 180.
 
+## 2027-01-01 — Chapters 171–180
+
+- Chapter 171 establishes a practical balance lesson through an uneven two-pull channel test; no power is activated.
+- Chapter 172: Black Seraphim attackers demand the sealed lunar case; the source of their information remains unknown. Amaya independently refuses an unsupported lunar endpoint in a location-opaque intercut, destroys her own tracing and preserves the original.
+- Chapters 173–176 introduce Avelune's Dream Eater: a Soul-path sensory overlay activated by a prepared reflection and three-note resonance. It does not alter physical reality, memory or free will. Tactile cross-checking and disrupting reflective anchors/resonance are counterplay. Avelune's faction remains unknown.
+- Akira chooses the real voice of Reina over a fabricated sound of Amaya's missing childhood nickname. His memory gap remains unresolved.
+- Chapters 177–179 show involuntary lunar response and a transient violet eye-ring; no stable form or repeatable activation is established.
+- Chapter 180 records the first limited TSUKUYOMI manifestation: one nearby false continuity in a reflected surface, brief and anchor-dependent. It causes visual doubling, fatigue and worsened tremor. No memory restoration, mind-reading, soul manipulation, domain or combat clearance.
+- The recovered weapon remains sealed and unidentified; no realm crossing, Veil clue, statue event or special-character identity clue.
+

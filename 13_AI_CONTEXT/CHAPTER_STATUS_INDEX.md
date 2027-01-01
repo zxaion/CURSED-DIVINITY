@@ -248,3 +248,19 @@ Any earlier DRAFT / pending publisher review labels recorded in historical audit
 - **Story audit:** REVISI BESAR before visual production; see CH161_170_STORY_AUDIT.md.
 - **Artwork approval:** NONE ADDED. Lettering, rendered-panel QC, binary archival, chapter completion and publication/release remain separate gates.
 
+## Chapters 171–180 — written canon record (2027-01-01)
+| Chapter | Title | Written script | Panels | Visual lock | Artwork / release |
+|---:|---|---|---:|---|---|
+| 171 | The Moon's Balance | Assistant-authored CANON | 46 | Pending | Pending |
+| 172 | The Black Seraphim's Arrival | Assistant-authored CANON | 50 | Pending | Pending |
+| 173 | The Dream Eater | Assistant-authored CANON | 48 | Pending | Pending |
+| 174 | The False Reality | Assistant-authored CANON | 46 | Pending | Pending |
+| 175 | The Forgotten Face | Assistant-authored CANON | 46 | Pending | Pending |
+| 176 | The Last Memory | Assistant-authored CANON | 46 | Pending | Pending |
+| 177 | The Moon Awakens | Assistant-authored CANON | 47 | Pending | Pending |
+| 178 | The Lunar Awakening | Assistant-authored CANON | 45 | Pending | Pending |
+| 179 | The Violet Moon | Assistant-authored CANON | 47 | Pending | Pending |
+| 180 | TSUKUYOMI | Assistant-authored CANON | 45 | Pending | Pending |
+
+- Total: **466 narrative panels**. Story audit: CH171_180_STORY_AUDIT.md; verdict REVISI RINGAN before visual production. Visual locks and visibility matrices remain pending. Artwork/release gates remain separate.
+

@@ -1883,3 +1883,16 @@ Operating procedure: `00_PROJECT_CONTROL/AI_EDITORIAL_PRODUCTION_PROTOCOL.md`. D
 - [ ] Artwork, lettering, final visual QC, archival, chapter completion and publication remain separate gates.
 - **Next writing batch:** Chapters 171–180. Continue the balance lesson and Black Seraphim pressure while preserving the planned first TSUKUYOMI awakening at Chapter 180; do not accelerate the awakening.
 
+## Chapters 171–180 closeout — 2027-01-01
+
+- [x] Write Chapters 171–180 as English-master assistant-authored CANON (466 narrative panels; 45–50 each).
+- [x] Advance the sanctuary balance lesson and defend the sealed lunar weapon against a Black Seraphim strike.
+- [x] Advance Amaya's independent thread in Chapter 172 through refusal of a false lunar endpoint; she sacrifices her own accurate duplicate while preserving the original.
+- [x] Introduce Avelune's bounded Dream Eater technique without assigning her a faction.
+- [x] Complete the planned first TSUKUYOMI manifestation in Chapter 180 with strict range, duration, cost and counterplay limits.
+- [x] Add CH171_180_STORY_AUDIT.md, CH171_180_CHARACTER_VOICE_CARDS.md, TSUKUYOMI_FIRST_AWAKENING_OPERATING_LIMITS.md and 04_CHARACTERS/avelune.md.
+- [ ] Vary the visual grammar of Chapters 174–176 before creating 16-field locks.
+- [ ] Create matching 16-field visual locks and panel-level character visibility matrices after story revision.
+- [ ] Artwork generation, lettering, final visual QC, binary archival, chapter completion and publication/release remain separate gates.
+- **Next writing batch:** Chapters 181–190. Test TSUKUYOMI's narrow perception and costs without expanding it prematurely; continue the aftermath of the sanctuary attack and the Stone evidence path.
+

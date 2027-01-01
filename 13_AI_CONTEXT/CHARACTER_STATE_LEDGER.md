@@ -601,3 +601,13 @@ This is a historical checkpoint for the opening Broken Moon sequence. It does no
 - **Lunar guardians:** Three unmarked stone figures respond to survey placement and boundary crossing. They allow limited observation; identity, motive and full operating rules remain unknown.
 - **Recovered lunar weapon:** A sheathed katana is removed from a sanctuary cabinet and kept sealed. Provenance, function and owner remain unknown. Akira's own sheathed katana produces two faint metallic ticks during proximity; no measurable output or activation occurs.
 
+## Chapters 171–180 character-state update — 2027-01-01
+
+- **Akira Kurogane:** Remains medically restricted with unresolved Chapter 085 injury, right-hand fine-motor tremor and prior strain. Chapter 176 chooses Reina's real voice over the false sensory image of Amaya. Chapter 177–179 records involuntary lunar responses and a transient violet eye-ring. Chapter 180 is the first unstable TSUKUYOMI manifestation: one brief perception of a nearby false continuity in a reflected surface, anchored by present tactile contact. It causes visual doubling, fatigue and worsened tremor. No repeatable activation, combat clearance, healing, memory restoration or other technique is established.
+- **Amaya Kurogane:** Chapter 172 independently rejects an unsupported lunar endpoint in a duplicate record. She destroys her own accurate tracing while preserving the original, sacrificing her clean comparison. The intercut remains location-opaque; no captor, route, destination, recipient or additional speaker is revealed.
+- **Avelune:** Appears in Chapter 173 and uses a bounded Dream Eater sensory overlay through a prepared reflection and three-note resonance. Faction, motive beyond the immediate attack and personal history remain OPEN. The effect does not alter physical reality, memory or free will.
+- **Black Seraphim attackers:** Strike the sanctuary and demand the sealed lunar case. Aoi recognizes a Black Seraphim mark on the disc casing. The source of their information and the wider operation remain unknown.
+- **Reina Ashford:** Ankle strain remains unresolved; she is rescued from the false sensory scene through teamwork and physical cross-checking.
+- **Kael Veyron:** Gauntlet charge remains drained; he uses leverage and positioning, not gauntlet output.
+- **Recovered lunar weapon:** Remains sealed; provenance, function and owner remain unknown.
+
