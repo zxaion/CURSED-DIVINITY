@@ -2585,3 +2585,13 @@ Last updated: 2027-01-01
 - CH198 passive test produces no second katana tick and no gauge response. P30 has Akira secure his sheath at his side, conflicting with no-blade-handling restriction; flagged for written reconciliation.
 - Case remains sealed; outer seal closed/unchanged; inner latch fractionally raised. Reina's ankle strain and Kael's drained gauntlet persist.
 - No artwork, lettering, rendered-crop QC, archival, chapter completion or publication/release approval implied.
+
+
+## Chapters 199–200 — 2027-01-02 production synchronization
+- CH199 — The Space Between: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- CH200 — What the Seal Cannot Tell: 45 panels; REVISI RINGAN; 16-field visual lock 45 × 16 = 720 fields; visibility matrix 45 rows.
+- English-master scripts unchanged; exact source blob SHAs embedded in visual locks.
+- Added shared environment / prop continuity lock. CH199 pre-existing crack is not new damage; selected route stays on intact stone and case does not move again.
+- CH200 restores Amaya's independent location-opaque action seven chapters after CH193; she adds a short mark but leaves the line incomplete. Meaning remains unknown.
+- CH197 alcove transfer gap and CH198 P30 sheath-handling restriction conflict remain unresolved; no visual workaround added.
+- Artwork, lettering, rendered-panel QC, archival, chapter completion and publication/release remain separate pending gates.
